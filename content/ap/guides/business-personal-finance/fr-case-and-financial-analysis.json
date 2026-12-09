@@ -1,0 +1,142 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "fr-case-and-financial-analysis",
+  "kind": "fr-archetype",
+  "title": "Business & Personal Finance Case Analysis (CASE) workshop guide",
+  "author": "bpf-author",
+  "summary": "How to conquer the three 8-point Case Analysis questions (~21 minutes each) across marketing unit economics, personal borrowing & corporate three-statement ratios, and operations/supply-chain trade-offs.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "case-anatomy",
+      "title": "What Case Analysis prompts test",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Three of the four Section II prompts on the May 2027 exam are Business and Personal Finance Case Analysis (CASE) questions (8 Liminal points each, paced at 21 minutes in workshops). Each CASE blends a realistic scenario table or chart with 3–4 progressive subparts moving from clean quantitative calculation to strategic interpretation and an exhibit-backed recommendation."
+        },
+        {
+          "type": "table",
+          "caption": "Three recurring CASE themes across Units 1–4 and the quantitative anchor for each.",
+          "head": [
+            "CASE archetype",
+            "Units integrated",
+            "Core calculations expected"
+          ],
+          "rows": [
+            [
+              "Marketing, Pricing & Channels",
+              "Units 1 & 2",
+              "Markup vs. gross margin, DTC vs. wholesale contribution, funnel CAC, LTV, payback months, indifference/break-even"
+            ],
+            [
+              "Personal Finance & Corporate Accounting",
+              "Unit 3",
+              "Emergency-fund timeline, DTI, monthly card/loan interest, Income Statement, A = L + E, Current Ratio, D/E, ROE, Indirect OCF, debt vs. equity"
+            ],
+            [
+              "Operations, Inventory & Continuity",
+              "Unit 4 (& 3)",
+              "Bottleneck & shift output, capacity utilization, cross-training gain, Reorder Point (ROP), dual-source premium vs. expected outage loss, KPIs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model wording and common CASE traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining why a profitable firm faced a cash crunch and linking it to a financing recommendation.",
+          "text": "Although Net Income plus non-cash depreciation totaled $50,000 ($34,000 + $16,000), a $22,000 jump in unpaid Accounts Receivable pulled Operating Cash Flow down to $32,000 ($50,000 − $22,000 + $4,000 AP). Because $32,000 OCF comfortably covers Option A's $11,539 annual debt service, recommending Option A saves $4,060 in total interest over Option B—provided management tightens 45-day customer billing terms."
+        },
+        {
+          "type": "trap",
+          "text": "Stopping a debt-vs.-equity or channel recommendation after one qualitative sentence without checking post-decision ratios or net contribution dollars.",
+          "fix": "Show the 'after' number: compute post-loan Debt-to-Equity (e.g., 1.50 → 1.98), total net contribution dollars (buyers × (LTV − CAC)), or expected net savings ($9,750 − $6,000 = $3,750/yr)."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting that personal finance and business finance appear together in Unit 3 cases (e.g., owner DTI and personal credit card interest alongside LLC balance-sheet ratios).",
+          "fix": "Keep household metrics strictly separate from LLC figures: calculate personal DTI using the owner's personal gross monthly income, and never mix personal cash into business Working Capital."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked CASE mini-example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An online leather-bag maker produces tote bags for $28 each and sells them direct for $70. A digital channel acquires buyers at $42 CAC, and each buyer generates $168 in lifetime gross profit. (a) Calculate gross profit margin (%), markup on cost (%), and the LTV:CAC ratio. (b) State whether scaling this ad channel meets standard unit-economics benchmarks and name one operational risk of rapid scaling.",
+          "answer": "(a) Gross profit = $70 − $28 = $42; Gross margin = $42 / $70 = 60.0%; Markup on cost = $42 / $28 = 150.0%; LTV:CAC = $168 / $42 = 4.0:1. (b) Yes—4.0:1 exceeds the standard 3.0:1 threshold and breaks even on Order 1 ($42 gross profit covers $42 CAC immediately). One scaling risk is hitting stitching/assembly bottlenecks or raw-leather stockouts if supplier lead times cannot match faster ad-driven order growth.",
+          "steps": [
+            "Gross margin = ($70 − $28) / $70 = 60.0%; Markup = $42 / $28 = 150.0%.",
+            "LTV:CAC = $168 / $42 = 4.0:1 (above 3.0:1).",
+            "Connect marketing demand surge to Unit 4 operations/inventory bottlenecks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "bpf-fr-case-and-financial-analysis-c1",
+          "prompt": "A firm has Current Assets of $90,000, Current Liabilities of $60,000, Total Assets of $250,000, Total Liabilities of $150,000, and Net Income of $25,000. Compute its Current Ratio, Debt-to-Equity Ratio, and ROE in 60 seconds.",
+          "hint": "Find Owner's Equity (Assets − Liabilities) first.",
+          "answer": "Current Ratio = $90k / $60k = 1.50; Owner's Equity = $250k − $150k = $100,000; Debt-to-Equity = $150k / $100k = 1.50; ROE = $25k / $100k = 25.0%.",
+          "steps": [
+            "Current Ratio = 90,000 / 60,000 = 1.50.",
+            "Equity = 250,000 − 150,000 = 100,000 → D/E = 150,000 / 100,000 = 1.50; ROE = 25,000 / 100,000 = 25.0%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-fr-case-and-financial-analysis-c2",
+          "prompt": "A single supplier charges $5.00/part for 10,000 annual parts with a 10% annual probability of an outage costing $40,000. A dual-sourcing plan blends to $5.25/part. Compare the dual-sourcing premium with expected outage loss and state your recommendation.",
+          "hint": "Compute ($5.25 − $5.00) × 10,000 and compare against 0.10 × $40,000.",
+          "answer": "Dual-sourcing premium = $0.25 × 10,000 = $2,500/year; Expected single-source outage loss = 0.10 × $40,000 = $4,000/year. Recommend dual-sourcing, which saves $1,500/year in expected cost while preventing a $40,000 shutdown.",
+          "steps": [
+            "Premium = ($5.25 − $5.00) × 10,000 = $2,500/year.",
+            "Expected outage loss = 10% × $40,000 = $4,000/year > $2,500 → dual-source."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-fr-case-and-financial-analysis-c3",
+          "prompt": "When a CASE prompt asks you to evaluate a 36-month vs. 60-month equipment loan, what two quantitative figures should you ALWAYS compare before making your recommendation?",
+          "hint": "Think about short-term monthly cash flow versus lifetime borrowing cost.",
+          "answer": "Compare (1) the monthly payment difference (short-term cash-flow relief of the 60-month term) against (2) the extra cumulative total interest paid over the longer 60-month term, evaluated relative to the business's Operating Cash Flow and Current Ratio.",
+          "steps": [
+            "Monthly payment difference tests short-term liquidity comfort.",
+            "Total interest difference tests long-term financing cost."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Case Analysis (CASE) practice set",
+              "ref": "test:fr-case-and-financial-analysis"
+            },
+            {
+              "label": "Case Analysis answer key",
+              "ref": "key:fr-case-and-financial-analysis"
+            },
+            {
+              "label": "Core financial formulas and statements",
+              "ref": "guide:financial-formulas-and-statements"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

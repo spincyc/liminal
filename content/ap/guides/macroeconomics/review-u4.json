@@ -1,0 +1,219 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Financial Sector",
+  "author": "mac-author",
+  "summary": "Retrieval-first review of AP® Macroeconomics Unit 4: financial assets, bond prices and the Fisher equation, functions and measures of money (M1/M2), fractional-reserve T-accounts and the money multiplier, BOTH limited-reserves money markets AND modern ample-reserves reserve markets (IORB & discount rate), and the market for loanable funds.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "mac-review-u4-g1",
+      "alt": "Ample-reserves reserve market with Policy Rate on vertical axis and Quantity of Reserves on horizontal axis. Vertical S_R intersects the flat horizontal floor of D_{R1} (DR_1, IORB_1) at E_1 and moves downward to E_2 when administered rates drop to dashed D_{R2} (DR_2, IORB_2)."
+    },
+    {
+      "id": "mac-review-u4-g2",
+      "alt": "Market for loanable funds with Real Interest Rate on vertical axis and Quantity of Loanable Funds on horizontal axis. Demand shifts right from D_{LF1} to dashed D_{LF2} along upward S_{LF}, raising real interest rate from r_1 to r_2 and quantity from Q_1 to Q_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 4 recall check cold. Unit 4 carries 18–23% of Section I and anchors modern AP® Macroeconomics free-response questions on ample reserves."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "State the relationship between previously issued fixed-rate bond prices and market nominal interest rates, and write the Fisher equation linking nominal interest rates, expected real interest rates, and expected inflation.",
+          "hint": "Think about what happens to an older 4% bond when new bonds suddenly pay 7%.",
+          "answer": "Existing fixed-rate bond prices move INVERSELY with market nominal interest rates (when market i rises, existing bond prices fall; when i falls, bond prices rise). Fisher equation: expected real rate r = nominal rate i − expected inflation π^e (equivalently i = r + π^e).",
+          "steps": [
+            "Inverse bond price rule: i ↑ → existing bond price ↓; i ↓ → existing bond price ↑.",
+            "Fisher equation: r = i − π^e."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast how a $1,000 household cash deposit into checking versus a $1,000 central-bank bond purchase from a commercial bank affects (i) initial M1, (ii) initial excess reserves, and (iii) maximum system-wide ΔM1 when rr = 20%.",
+          "hint": "Ask in each case: was the $1,000 already inside M1, and did demand deposit liabilities rise immediately?",
+          "answer": "Household $1,000 cash deposit: (i) initial ΔM1 = $0 (cash already in M1); (ii) required reserves = $200, excess reserves = $800; (iii) max ΔM1 = $800 × 5 = $4,000 (checkable deposits rise $5,000). Central bank buys $1,000 bond from bank: (i) initial ΔM1 = $0 until lent; (ii) demand deposits unchanged so ALL $1,000 is excess reserves; (iii) max ΔM1 = $1,000 × 5 = $5,000.",
+          "steps": [
+            "Household cash deposit → subtract rr first before multiplying by 1/rr to get max ΔM1.",
+            "Central bank bond purchase from a bank → 100% becomes excess reserves, multiply full amount by 1/rr."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "Compare monetary policy implementation in a LIMITED-RESERVES regime (money market) versus an AMPLE-RESERVES regime (reserve market). Why do small open-market operations fail to change the policy rate under ample reserves?",
+          "hint": "Sketch the downward-kinked demand for reserves curve with ceiling DR and floor IORB.",
+          "answer": "Under limited reserves, central banks change the money supply via open-market operations (OMOs), reserve requirements, or the discount rate to shift vertical MS in the money market. Under ample reserves, vertical reserve supply S_R crosses the flat horizontal floor of D_R anchored at IORB, so small OMOs slide along that floor with zero rate change; instead, the central bank raises or lowers administered rates (IORB and the discount rate).",
+          "steps": [
+            "Limited reserves → Money Market (i vs. Q_M); primary tool = OMOs shifting MS.",
+            "Ample reserves → Reserve Market (Policy Rate vs. Q_R); primary tool = raising/lowering IORB & DR."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u4-c4",
+          "see": "traps-and-models",
+          "prompt": "Name the exact axes of the market for loanable funds and list two shifters of loanable funds supply (S_{LF}) and two shifters of loanable funds demand (D_{LF}).",
+          "hint": "Remember: loanable funds tracks REAL interest rates, saving, and borrowing.",
+          "answer": "Axes: Real Interest Rate (vertical) vs. Quantity of Loanable Funds (horizontal). Supply S_{LF} shifters: private household saving behavior, public saving (budget surpluses/deficits), and foreign net capital inflows. Demand D_{LF} shifters: business expected rates of return on investment, investment tax credits, and government deficit borrowing.",
+          "steps": [
+            "Check consistency on deficits: either shift D_{LF} right (government borrowing demand) OR shift S_{LF} left (lower public saving) — both raise r!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 4 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Verify your Unit 4 quantitative and graphical fluency cold."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u4-c5",
+          "see": "what-to-know",
+          "prompt": "A household deposits $5,000 in cash from home into a checking account when the required reserve ratio is 25% (no excess reserves held after lending, no cash drains). Calculate (a) required reserves on the deposit, (b) initial excess reserves, (c) maximum new loans and ΔM1 across the banking system, and (d) maximum total increase in checkable deposits.",
+          "hint": "Money multiplier = 1 / 0.25 = 4; remember the $5,000 cash was already inside M1.",
+          "answer": "(a) Required reserves = 0.25 × $5,000 = $1,250. (b) Initial excess reserves = $3,750. (c) Max new loans & max ΔM1 = $3,750 × 4 = $15,000. (d) Max total increase in checkable deposits = $5,000 + $15,000 = $20,000.",
+          "steps": [
+            "Required = $1,250; Excess = $3,750; multiplier = 4.",
+            "Max new loans = Max ΔM1 = $3,750 × 4 = $15,000.",
+            "Total checkable deposits rise by initial $5,000 + $15,000 new loans = $20,000."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u4-c6",
+          "see": "what-to-know",
+          "prompt": "A bank charges a 6.8% nominal interest rate on one-year commercial notes when expected annual inflation is 2.3%. Find the expected real interest rate. If actual inflation later surprises at 5.0%, state whether borrowers or lenders gain unexpectedly.",
+          "hint": "Use r = i − π^e for expected real return, then compare actual π against π^e.",
+          "answer": "Expected real interest rate = 6.8% − 2.3% = 4.5%. When actual inflation surprises at 5.0%, realized r drops to 1.8%, so borrowers gain unexpectedly and lenders lose.",
+          "steps": [
+            "Expected r = 6.8% − 2.3% = 4.5%; realized r = 6.8% − 5.0% = 1.8%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u4-c7",
+          "see": "traps-and-models",
+          "prompt": "In an economy with ample reserves experiencing high inflation, describe the exact shift on the reserve-market graph needed to slow aggregate demand and trace the chain to equilibrium real GDP and price level.",
+          "hint": "Which direction do IORB and the discount rate move to tighten monetary policy?",
+          "answer": "The central bank RAISES IORB and the discount rate, shifting the demand for reserves curve D_R UPWARD so the equilibrium policy rate rises along vertical S_R. Higher policy and market borrowing rates reduce investment (I) and interest-sensitive consumption (C), shifting AD leftward and lowering both real GDP and the price level.",
+          "steps": [
+            "Raise IORB & DR → D_R shifts upward → Policy Rate ↑ → borrowing rates ↑ → I ↓, C ↓ → AD shifts left → Y ↓, PL ↓."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mac-review-u4-g1"
+        },
+        {
+          "type": "figure",
+          "id": "mac-review-u4-g2"
+        },
+        {
+          "type": "table",
+          "caption": "Comparing the three Unit 4 financial graphs.",
+          "head": [
+            "Market",
+            "Vertical axis",
+            "Horizontal axis",
+            "Primary policy/shock lever"
+          ],
+          "rows": [
+            [
+              "Reserve Market (Ample Reserves)",
+              "Policy Rate",
+              "Quantity of Reserves",
+              "Administered rates: IORB (floor) & Discount Rate (ceiling)"
+            ],
+            [
+              "Money Market (Limited Reserves)",
+              "Nominal Interest Rate (i)",
+              "Quantity of Money (Q_M)",
+              "OMOs, reserve ratio, discount rate shifting vertical MS; PL/Y shifting MD"
+            ],
+            [
+              "Loanable Funds",
+              "Real Interest Rate (r)",
+              "Quantity of Loanable Funds",
+              "Saving & capital inflows (S_{LF}); business investment & deficits (D_{LF})"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Drawing a Money Market with shifting vertical MS when the prompt explicitly states the banking system has 'ample reserves.'",
+          "fix": "Always scan the prompt for 'ample reserves' versus 'limited reserves.' Under ample reserves, draw the Reserve Market (Policy Rate vs. Quantity of Reserves) with a flat IORB floor and shift administered rates (IORB/DR)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why banks refuse to lend overnight reserves below the IORB rate in an ample-reserves system.",
+          "text": "Because eligible commercial banks can earn the risk-free Interest on Reserve Balances (IORB) rate simply by keeping reserves on deposit at the central bank, no bank will lend reserves overnight to another bank at an interest rate below IORB, establishing a horizontal floor for reserve demand."
+        },
+        {
+          "type": "example",
+          "prompt": "Bank A holds $150,000 in demand deposits and $35,000 in total reserves when rr = 10%. Find Bank A's immediate single-bank lending limit and the banking system's maximum new loan capacity.",
+          "answer": "Bank A can immediately lend $20,000; the entire banking system can expand loans by up to $200,000.",
+          "steps": [
+            "Required reserves = 0.10 × $150,000 = $15,000.",
+            "Excess reserves (single-bank limit) = $35,000 − $15,000 = $20,000.",
+            "Money multiplier = 1 / 0.10 = 10 → system-wide max new loans = $20,000 × 10 = $200,000."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Unit 4 test (15 MC + 2 FR)",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Money, Banking & Monetary Policy FR workshop guide",
+              "ref": "guide:fr-money-banking-and-monetary-policy"
+            },
+            {
+              "label": "Continue to Unit 5 review",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

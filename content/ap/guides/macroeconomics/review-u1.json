@@ -1,0 +1,199 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Basic Economic Concepts",
+  "author": "mac-author",
+  "summary": "Retrieval-first review of AP® Macroeconomics Unit 1: scarcity and opportunity cost, bowed-out versus linear production possibilities curves, absolute versus comparative advantage in output and input tables, mutually beneficial terms of trade, and single and simultaneous supply-demand shifts.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "mac-review-u1-g1",
+      "alt": "Production possibilities graph with Consumer Goods on horizontal axis and Capital Goods on vertical axis. Bowed-out PPC_1 runs from (0, 75) to (75, 0) with a frontier dot labeled Efficient and an interior dot labeled Idle; dashed curve PPC_2 lies outside PPC_1 from (0, 95) to (95, 0) with an outward shift arrow."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every recall check from memory on paper before checking its solution. Use the linked section to repair any missed definitions, formulas, or graph rules."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Explain the economic reason a production possibilities curve (PPC) is bowed outward versus a straight line, and state what points inside, on, and outside the frontier signify.",
+          "hint": "Think about whether resources are specialized across industries or perfectly interchangeable.",
+          "answer": "A bowed-out PPC reflects increasing opportunity cost because resources are specialized and not equally adaptable to both goods; a straight-line PPC reflects constant opportunity cost (perfectly adaptable inputs). Points inside are attainable but inefficient (unemployed resources); points on the curve are productively efficient; points outside are unattainable with current resources and technology.",
+          "steps": [
+            "Bowed out (concave) = increasing OC (specialized inputs); straight line = constant OC (equally adaptable inputs).",
+            "Inside = unemployed/inefficient; On = full employment & productive efficiency; Outside = unattainable today."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "State the exact opportunity-cost formulas for an OUTPUT table (units per day) versus an INPUT table (labor hours per unit), and explain how to identify the range of mutually beneficial terms of trade.",
+          "hint": "Recall OOO ('Output: Other Over') versus IOU ('Input: Other Under').",
+          "answer": "Output table: OC(X) = max Y / max X (Other Over). Input table: OC(X) = hours for X / hours for Y (Other Under). Mutually beneficial terms of trade for 1 unit of X must lie strictly between the two countries' opportunity costs of X.",
+          "steps": [
+            "Output table: divide the alternative good's maximum output by X's maximum output.",
+            "Input table: divide hours required for X by hours required for the alternative good.",
+            "Terms of trade must beat the exporter's cost and undercut the importer's domestic cost."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "Distinguish a change in quantity demanded from a change in demand, and list four non-price determinants that shift a market demand curve.",
+          "hint": "Separate movement along a fixed curve (own price) from a shift of the entire curve.",
+          "answer": "A change in quantity demanded is a movement along a fixed demand curve caused solely by a change in the good's own price. A change in demand shifts the entire curve due to tastes/preferences, income (normal vs. inferior goods), prices of related goods (substitutes and complements), buyer expectations, or number of buyers.",
+          "steps": [
+            "Own price changes → movement along fixed D curve.",
+            "Non-price shifters (TRIBE: Tastes, Related goods, Income, Buyers, Expectations) → shift entire D curve."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u1-c4",
+          "see": "traps-and-models",
+          "prompt": "When BOTH supply and demand shift simultaneously in a competitive market, why is one equilibrium variable (price or quantity) definite while the other is indeterminate?",
+          "hint": "Compare the directional arrows of each individual shift on P and Q.",
+          "answer": "Each individual shift pushes P and Q in known directions. When both shifts push one variable in the SAME direction, that variable's change is definite; when the two shifts pull the other variable in OPPOSITE directions, its net change depends on relative shift sizes and is therefore indeterminate.",
+          "steps": [
+            "Write arrows for Shift 1 (e.g., D right: P ↑, Q ↑) and Shift 2 (e.g., S left: P ↑, Q ↓).",
+            "Matching arrows = definite (P ↑); opposing arrows = indeterminate (Q ?)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 1 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these applied prompts cold before checking the worked solutions."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u1-c5",
+          "see": "traps-and-models",
+          "prompt": "In one day, Country R can manufacture either 48 wooden chairs or 16 dining tables; Country S can manufacture either 40 wooden chairs or 20 dining tables (constant opportunity costs). (a) Compute each country's opportunity cost of 1 dining table. (b) State who should export tables and give one mutually beneficial terms-of-trade ratio.",
+          "hint": "This is an output table (units per day), so divide chairs by tables for each country.",
+          "answer": "(a) Country R: 48/16 = 3 chairs per table; Country S: 40/20 = 2 chairs per table. (b) Country S has comparative advantage in tables (2 < 3) and exports tables; any ratio strictly between 2 and 3 chairs per table (such as 2.5 chairs per table) benefits both countries.",
+          "steps": [
+            "Country R OC(table) = 48 / 16 = 3 chairs; Country S OC(table) = 40 / 20 = 2 chairs.",
+            "Lower OC wins comparative advantage: Country S exports tables, Country R exports chairs.",
+            "Valid terms of trade: 2 < chairs per table < 3 (e.g., 2.5 chairs per table)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u1-c6",
+          "see": "what-to-know",
+          "prompt": "An economy operating on its bowed-out PPC shifts production from heavily consumer goods toward significantly more capital equipment and R&D laboratories. Describe both the immediate short-run trade-off and the long-run effect on its PPC.",
+          "hint": "Distinguish movement along today's curve from shifting tomorrow's curve.",
+          "answer": "In the short run, the economy moves upward along its fixed PPC, sacrificing current consumer goods to produce more capital goods. In the long run, accumulating physical capital and technology expands productive capacity, shifting the entire PPC farther outward.",
+          "steps": [
+            "Today: movement along PPC_1 (more capital, fewer consumer goods).",
+            "Future: larger capital stock → PPC_1 shifts outward to PPC_2."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u1-c7",
+          "see": "traps-and-models",
+          "prompt": "In the competitive market for electric scooters, battery manufacturing technology improves dramatically while city bike-share rental fees (a close substitute) drop by half. Predict the definite and indeterminate effects on equilibrium price and quantity of electric scooters.",
+          "hint": "Identify whether each event shifts supply or demand, and in which direction.",
+          "answer": "Better battery tech shifts supply RIGHT (P ↓, Q ↑) while cheaper substitute bike-shares shift demand LEFT (P ↓, Q ↓). Equilibrium price definitely DECREASES, while equilibrium quantity is INDETERMINATE.",
+          "steps": [
+            "Supply right → P ↓, Q ↑.",
+            "Demand left → P ↓, Q ↓.",
+            "Combine: P definitely decreases; Q is indeterminate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Production possibilities curves and economic growth",
+          "text": "A PPC displays maximum feasible combinations of two goods using all resources efficiently. Shifting the PPC outward requires more resources (labor, land, physical capital), improved human capital, or better technology. A technological improvement affecting only one good pivots the PPC outward solely along that good's axis."
+        },
+        {
+          "type": "figure",
+          "id": "mac-review-u1-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Binding versus non-binding price controls",
+          "text": "A price ceiling (legal maximum) is binding only when set BELOW equilibrium, causing a persistent shortage (Q_d > Q_s). A price floor (legal minimum) is binding only when set ABOVE equilibrium, causing a persistent surplus (Q_s > Q_d).",
+          "conditions": [
+            "A ceiling set above equilibrium or a floor set below equilibrium is non-binding and leaves market price and quantity unchanged."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming a country with an absolute advantage in both goods cannot benefit from trade.",
+          "fix": "Comparative advantage depends on opportunity-cost ratios, never absolute totals. Unless both countries have identical opportunity-cost ratios, one holds comparative advantage in good X and the other in good Y."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why 2.5 chairs per dining table benefits both Country R (OC = 3 chairs) and Country S (OC = 2 chairs).",
+          "text": "Because 2.5 chairs per table lies strictly between Country S's opportunity cost (2 chairs) and Country R's opportunity cost (3 chairs), Country S earns 2.5 chairs per exported table instead of 2 domestically, while Country R pays 2.5 chairs per imported table instead of sacrificing 3 domestically."
+        },
+        {
+          "type": "example",
+          "prompt": "Two shifts hit the market for organic apples simultaneously: new orchard drones lower harvesting costs, and a health report increases consumer demand for apples. Determine the effect on equilibrium price and quantity.",
+          "answer": "Equilibrium quantity definitely increases; equilibrium price is indeterminate.",
+          "steps": [
+            "Lower harvesting costs shift supply right (P ↓, Q ↑).",
+            "Stronger consumer preference shifts demand right (P ↑, Q ↑).",
+            "Both shifts raise quantity unambiguously; opposing price pressures leave equilibrium price indeterminate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Unit 1 test (15 MC + 2 FR)",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Review Unit 1 plan and objectives",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Continue to Unit 2 review",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

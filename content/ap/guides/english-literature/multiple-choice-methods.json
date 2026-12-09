@@ -1,0 +1,133 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for dense poetry and prose sets",
+  "author": "elit-strategy-author",
+  "summary": "Practical strategies for the 55 four-choice AP® English Literature multiple-choice questions: literal paraphrase before symbolic leaps, tracking speaker shifts and antecedents, eliminating half-right distractors, and handling archaic syntax.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "reading-protocol",
+      "title": "The two-pass reading protocol for unfamiliar passages",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most multiple-choice errors on AP® English Literature come not from obscure literary terms, but from skipping literal comprehension and jumping straight to vague thematic guesses. Before reading the choices, pin down the literal dramatic situation in 60 seconds: Who is speaking? What just happened? Where does the attitude shift?"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read sentences, not isolated poetic lines: follow punctuation (periods, semicolons, colons) across enjambments before judging a phrase's meaning.",
+            "Bracket every structural turn: circle pivot words ('Yet', 'But', 'Since then', 'However', 'And now') and note how tone changes across them.",
+            "Check speaker versus author distance: ask whether the narrator or poet affirms the speaker's claim or exposes vanity, naivete, or irony.",
+            "Predict an answer in your own plain words before reading choices A–D so attractive-sounding jargon does not hijack your reading."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The 'half-right is wholly wrong' elimination test",
+          "text": "Strong AP® English Literature distractors frequently pair an accurate observation in the first half with an unsupported claim in the second half—or match the passage's mood while reversing the speaker's actual attitude. Test EVERY clause and adjective inside a choice against the literal text.",
+          "conditions": [
+            "Watch tone pairs (for example, 'urbane yet menacing' vs. 'playful yet apologetic'): if either half contradicts the passage, strike the choice immediately.",
+            "Beware extreme absolutes ('proves forever', 'completely rejects', 'solely because') unless the passage itself takes an uncompromising stance.",
+            "Verify pronoun antecedents and syntax in older texts by mentally reordering inverted verbs ('Rude am I' -> 'I am rude')."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-patterns",
+      "title": "Common AP® Lit distractor traps and worked practice",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Five recurring distractor patterns in poetry and prose multiple choice.",
+          "head": [
+            "Distractor Pattern",
+            "How It Tempts Readers",
+            "Fast Verification Fix"
+          ],
+          "rows": [
+            [
+              "Literal Misreading of Figurative Image",
+              "Treats a metaphor or simile as a literal plot event (for example, mistaking a storm metaphor for an actual shipwreck)",
+              "Re-read two lines before and after the image to check whether the comparison is literal or figurative"
+            ],
+            [
+              "Right Passage, Wrong Line Scope",
+              "States a true fact from stanza 3 when the question asks specifically about stanza 1",
+              "Match your proof strictly to the lines or paragraph named in the question stem"
+            ],
+            [
+              "Surface Reading of Irony",
+              "Takes a satirical or dramatic-monologue speaker at face value",
+              "Check whether narrative details contradict what the speaker boasts or claims"
+            ],
+            [
+              "Flattened Single-Note Tone",
+              "Calls a bittersweet or ambivalent poem simply 'joyful' or 'depressing'",
+              "Look for tension words ('while', 'yet', 'amid') capturing both sides of the speaker's stance"
+            ],
+            [
+              "Outside-Text Extrapolation",
+              "Invents historical context or future plot events never hinted in the excerpt",
+              "Point to exact textual wording; if you cannot underline proof in the passage, eliminate it"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Choosing an option solely because it sounds longer, fancier, or packed with literary terminology.",
+          "fix": "Accurate AP® Lit keys are often crisp and concrete, while distractors regularly dress misreadings in impressive academic language. Judge accuracy to the text, never word count."
+        },
+        {
+          "type": "check",
+          "id": "elit-multiple-choice-methods-c1",
+          "prompt": "Suppose a poem's speaker says of an arrogant ruler's ruined marble statue: 'Look on my works, ye Mighty, and despair! / Nothing beside remains.' Why is a choice claiming 'The speaker celebrates the enduring glory of ancient emperors' an example of the 'surface reading of irony' trap?",
+          "hint": "Compare the boast inscribed on the pedestal against the narrator's blunt sentence right below it.",
+          "answer": "The boast belongs to the vanished tyrant, not the poem's speaker; immediately placing 'Nothing beside remains' under the pedestal turns the ruler's arrogance into biting situational irony mocking imperial hubris.",
+          "steps": [
+            "Separate the quoted voice inside the poem from the overarching perspective of the poem.",
+            "Check the juxtaposition immediately following a grand claim to detect irony."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-multiple-choice-methods-c2",
+          "prompt": "A student encounters inverted seventeenth-century syntax: 'What ever dyes, was not mixt equally.' How should the student unpack the sentence before selecting an interpretive choice?",
+          "hint": "Turn the clause into direct modern English order and identify what 'mixt equally' implies about dying.",
+          "answer": "In plain modern order: 'Anything that dies was not evenly blended.' The speaker applies Renaissance philosophy to argue that because the two lovers' affections are mixed in exact balance, their love cannot decay or die.",
+          "steps": [
+            "Paraphrase inverted syntax literally first without guessing symbolism.",
+            "Link the literal logic directly to the stanza's next line ('If our two loves be one... none can die')."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Exam format and timing",
+              "ref": "guide:exam-format"
+            },
+            {
+              "label": "Practise Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practise Mixed set 2",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Literary terms and rubrics guide",
+              "ref": "guide:literary-terms-and-rubrics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

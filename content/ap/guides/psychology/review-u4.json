@@ -1,0 +1,220 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Social Psychology and Personality",
+  "author": "psy-review-author",
+  "summary": "A retrieval-first review of AP® Psychology Unit 4: attribution biases, cognitive dissonance, persuasion pathways, conformity and obedience, group dynamics, prejudice and prosocial behavior, Big Five and social-cognitive personality theories, and motivation and emotion models.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "psy-review-u4-g1",
+      "alt": "Triangle schematic of Bandura's Reciprocal Determinism with double-headed arrows mutually linking three boxes: Personal/Cognitive Factors (beliefs, self-efficacy, expectations), Behavior (choices, effort, social actions), and Environment (social norms, feedback, peers).",
+      "caption": "Bandura's reciprocal determinism: continuous three-way interaction shaping personality and action."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all four core social psychology, personality, and emotion recall checks cold before reading the summaries."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Distinguish the fundamental attribution error, actor-observer bias, and self-serving bias.",
+          "hint": "Focus on WHO is being judged (another person vs. oneself) and WHETHER the outcome is a success or failure.",
+          "answer": "Fundamental attribution error: overestimating internal personality traits and underestimating situational factors when explaining OTHER people's behavior. Actor-observer bias: blaming others' actions on internal traits while attributing one's OWN identical actions to situational pressures. Self-serving bias: crediting internal skill for personal successes while blaming external luck or unfairness for personal failures.",
+          "steps": [
+            "Map each bias cleanly to self vs. other and win vs. loss."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast groupthink, group polarization, social loafing, social facilitation, and deindividuation in one sentence each.",
+          "hint": "Check whether the group is making flawed consensus choices, intensifying attitudes, slacking in pooled work, watching a solo performer, or losing identity in a crowd.",
+          "answer": "Groupthink: cohesive group suppresses dissent to preserve unanimity. Group polarization: discussion among like-minded people pushes group views toward a stronger extreme. Social loafing: individuals exert less effort in pooled collective tasks. Social facilitation: audience arousal boosts well-learned tasks (and hurts novel complex tasks). Deindividuation: anonymity plus arousal inside crowds lowers personal restraint.",
+          "steps": [
+            "Keep groupthink (flawed consensus) separate from group polarization (stronger preexisting lean)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "List all five traits of the Big Five (OCEAN) personality model and distinguish internal versus external locus of control.",
+          "hint": "Expand O-C-E-A-N, then recall Rotter's control expectancies.",
+          "answer": "OCEAN: Openness to experience, Conscientiousness, Extraversion, Agreeableness, and Neuroticism (emotional instability). Internal locus of control views outcomes as shaped by one's own choices and effort; external locus of control views outcomes as controlled by chance, fate, or outside forces.",
+          "steps": [
+            "Connect high conscientiousness and internal locus of control to stronger academic/health persistence."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u4-c4",
+          "see": "traps-and-models",
+          "prompt": "Compare the James-Lange, Cannon-Bard, and Schachter-Singer two-factor theories of emotion on the sequence of physiological arousal, cognitive labeling, and subjective feeling.",
+          "hint": "Order the arrows: Arousal → Emotion; Arousal + Emotion simultaneously; Arousal + Cognitive Label → Emotion.",
+          "answer": "James-Lange: stimulus → physiological bodily response FIRST → conscious emotion follows perception of bodily state. Cannon-Bard: stimulus → thalamus sends simultaneous independent signals causing physiological arousal AND conscious emotion at the same time. Schachter-Singer two-factor: stimulus → general physiological arousal + situational cognitive label → specific experienced emotion.",
+          "steps": [
+            "Keep the exact causal arrow order crisp for all three theories."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 4 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply social-influence and motivation principles to classic empirical scenarios."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "A club treasurer first asks members to volunteer 20 hours next weekend (everyone refuses), then immediately asks for 1 hour on Saturday morning (most agree). Name the compliance technique and the underlying social norm that powers it.",
+          "hint": "Big refusal first → retreat to modest request → mutual concession expectation.",
+          "answer": "Door-in-the-face technique powered by the reciprocity norm (when the requester appears to make a concession by lowering the demand, listeners feel socially obligated to reciprocate by agreeing to the smaller request).",
+          "steps": [
+            "Large rejected → small accepted = door-in-the-face (opposite of foot-in-the-door)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain why paying a child $2 for every library book read can accidentally reduce voluntary summer reading once payments stop, and name the motivational phenomenon.",
+          "hint": "Consider how extrinsic rewards shift a learner's attribution for an already enjoyable intrinsic hobby.",
+          "answer": "This illustrates the overjustification effect: introducing an expected extrinsic reward causes the child to attribute reading to getting paid rather than intrinsic enjoyment, undermining intrinsic motivation once payments cease.",
+          "steps": [
+            "Intrinsic interest + expected tangible reward → overjustification effect when reward ends."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Social influence, personality, and motivation models",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-review-u4-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Comparing major perspectives on personality.",
+          "head": [
+            "Perspective",
+            "Core emphasis",
+            "Signature concepts & assessment critique"
+          ],
+          "rows": [
+            [
+              "Trait (Big Five OCEAN)",
+              "Quantifiable stable behavioral dimensions across adulthood",
+              "Factor-analyzed self-report inventories have high reliability and strong validity."
+            ],
+            [
+              "Social-Cognitive (Bandura, Rotter)",
+              "Interaction of cognition, behavior, and environment",
+              "Reciprocal determinism, self-efficacy, internal/external locus of control."
+            ],
+            [
+              "Humanistic (Rogers, Maslow)",
+              "Free will, personal growth, and authentic self-concept",
+              "Unconditional positive regard, congruence, self-actualization; critiqued as hard to test falsifiably."
+            ],
+            [
+              "Psychodynamic (Freud)",
+              "Unconscious conflict and early childhood motives",
+              "Defense mechanisms (rationalization, displacement, projection, regression, sublimation); projective tests show weak reliability/validity."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Reducing prejudice and overcoming bystander inaction",
+          "text": "Prejudice decreases most reliably when rival groups interact on equal status toward shared superordinate goals (Sherif's Robbers Cave). Bystander inaction drops sharply when situational ambiguity is removed (countering pluralistic ignorance) and one specific person is assigned responsibility (countering diffusion of responsibility).",
+          "conditions": [
+            "Under the Elaboration Likelihood Model, central-route persuasion relies on systematic data/arguments (durable shift), while peripheral-route relies on superficial cues like attractiveness (temporary shift).",
+            "Under Yerkes-Dodson, moderate arousal optimizes complex tasks while higher arousal aids simple overlearned skills."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Psychology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Confusing cognitive dissonance with simple peer conformity.",
+          "fix": "Cognitive dissonance is an INTERNAL psychological tension between one's own conflicting beliefs and freely chosen actions (resolved by changing an attitude to justify behavior), whereas conformity shifts behavior to match external group norms."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing displacement with projection among psychodynamic defense mechanisms.",
+          "fix": "Displacement redirects anger onto a SAFER TARGET (snapping at a sibling after a boss yells at you). Projection attributes your own unacceptable feeling ONTO SOMEONE ELSE (accusing a rival of hating you when you feel envious)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why Milgram's obedience paradigm raises critical APA ethical concerns.",
+          "text": "Although participants were debriefed afterward, deceiving volunteers into believing they were inflicting dangerous shocks and using coercive verbal prods ('You must continue') compromised protection from intense psychological harm and undermined the uncoerced right to withdraw."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A city transit authority wants commuters to switch to commuter rail. Contrast how a central-route campaign and a peripheral-route campaign would be designed, and explain which will withstand competing car commercials better.",
+          "answer": "Central-route: publishes verified commute-time tables, annual fuel savings, and safety records. Peripheral-route: airs a catchy jingle starring a glamorous actor waving from a train window. The central-route campaign creates stronger, longer-lasting attitude change among commuters who care about cost and time, making it more resistant to counter-ads.",
+          "steps": [
+            "Match central route to logical evidence and peripheral route to superficial cues.",
+            "Connect central-route elaboration to stronger durability."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Practise Mixed set 3",
+              "ref": "test:mixed-3"
+            },
+            {
+              "label": "Evidence-Based Question (EBQ) workshop guide",
+              "ref": "guide:fr-evidence-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

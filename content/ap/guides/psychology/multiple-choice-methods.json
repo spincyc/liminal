@@ -1,0 +1,157 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for AP® Psychology",
+  "author": "psy-strategy-author",
+  "summary": "How to dissect scenario vignettes, distinguish closely paired psychological terms, read graphs and statistical stimuli accurately, and avoid common distractor traps across 75 four-choice questions.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "vignette-routine",
+      "title": "A four-step routine for scenario questions",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most redesigned AP® Psychology multiple-choice items present a realistic clinical, classroom, workplace, or laboratory scenario rather than asking for textbook definitions. Answering reliably depends on translating concrete story clues into precise psychological mechanisms before reading the four options."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the final question sentence first so you know what role or level of analysis is being asked (for example, brain structure vs. neurotransmitter vs. research flaw).",
+            "Underline the decisive behavioral clue in the vignette (for example, did behavior INCREASE or DECREASE? Did an OLD memory block a NEW one, or did a NEW memory block an OLD one?).",
+            "Name the concept silently in your own words before looking at choices A–D so attractive jargon distractors do not hijack your thinking.",
+            "Eliminate options that fail a single direction check (wrong direction of correlation, wrong stage age, wrong conditioning label, or wrong research design) and verify the surviving answer fits every detail of the stem."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "High-frequency easily confused pairs to separate instantly on Section I.",
+          "head": [
+            "Pair",
+            "Quick distinction test",
+            "Classic distractor trap"
+          ],
+          "rows": [
+            [
+              "Negative reinforcement vs. Punishment",
+              "Check behavior direction: reinforcement ALWAYS increases behavior; punishment ALWAYS decreases behavior.",
+              "Assuming 'negative' means 'bad' or 'punishment' instead of 'removing a stimulus.'"
+            ],
+            [
+              "Proactive vs. Retroactive interference",
+              "Ask which memory is LOST: Proactive = Old blocks New; Retroactive = New blocks Old.",
+              "Focusing on which memory is stronger rather than which direction interference flows."
+            ],
+            [
+              "Random sampling vs. Random assignment",
+              "Sampling selects WHO enters the study (generalizability); assignment puts participants into GROUPS (causation).",
+              "Claiming random sampling proves causation or random assignment fixes a narrow convenience sample."
+            ],
+            [
+              "Reliability vs. Validity",
+              "Reliability = consistent repeatable results; Validity = measuring the intended construct accurately.",
+              "Assuming a high test-retest correlation (r = +0.90) automatically proves construct validity."
+            ],
+            [
+              "Broca's vs. Wernicke's aphasia",
+              "Broca's (frontal) = broken, halting speech with intact comprehension; Wernicke's (temporal) = fluent word salad with poor comprehension.",
+              "Swapping frontal speech production with temporal comprehension."
+            ],
+            [
+              "Normative vs. Informational conformity",
+              "Normative = conforming to fit in / avoid ridicule; Informational = conforming because the task is uncertain and peers seem informed.",
+              "Labeling every conformity vignette 'normative' even when participants act privately on ambiguous tasks."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-and-traps",
+      "title": "Reading tables, graphs, and statistical stems",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Check axis units, direction, and design before choosing a data conclusion",
+          "text": "Lower reaction time (ms) or lower anxiety scores mean BETTER performance or FEWER symptoms—never assume taller bars mean better outcomes. Likewise, even a steep scatterplot with r = +0.90 cannot support a causal verb like 'causes' or 'produces' unless the stimulus explicitly describes active variable manipulation and random assignment.",
+          "conditions": [
+            "Check whether error bars represent ±1 SD (spread of individuals) or ±2 SE (precision of the mean).",
+            "For mental math without a calculator, check whether choices ask for mean, median, mode, range, or normal-curve empirical bands (68% / 95% / 99.7%)."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Choosing the longest or most technical-sounding option when torn between two choices.",
+          "fix": "In well-constructed questions, concise answers are right as often as detailed ones. Judge every option strictly by whether its psychological mechanism matches the exact evidence in the stem."
+        },
+        {
+          "type": "example",
+          "prompt": "A commuter always takes the highway until a thunderstorm causes a terrifying two-hour standstill. Afterward, whenever dark storm clouds gather, she immediately takes quiet side streets, which avoids traffic stress and makes her take side streets during every storm. Which operant contingency maintains taking side streets?",
+          "answer": "Negative reinforcement.",
+          "steps": [
+            "Identify the target behavior: taking side streets during storms.",
+            "Check whether the behavior INCREASES or DECREASES: it repeats on every future storm → reinforcement (eliminating both punishment choices).",
+            "Check whether a stimulus is ADDED or REMOVED/AVOIDED: taking side streets removes/avoids traffic stress → negative reinforcement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Quick strategy checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "psy-multiple-choice-methods-c1",
+          "see": "vignette-routine",
+          "prompt": "A hospital tests a new hand-washing poster by randomly assigning 12 hospital wards to display either the new poster or a standard reminder, then secretly counts soap dispenser uses per shift. Which pair of terms correctly classifies random ward assignment and counted soap uses?",
+          "hint": "Distinguish what reduces preexisting group confounds from how the outcome is measured.",
+          "answer": "Random assignment establishes internal validity for causal comparison across wards; counted soap dispenser uses per shift is the operational definition of the dependent variable.",
+          "steps": [
+            "Randomly assigning wards to conditions controls preexisting ward differences (not population sampling).",
+            "Counting soap dispenser uses per shift turns 'hand hygiene' into a concrete measurable DV."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-multiple-choice-methods-c2",
+          "see": "data-and-traps",
+          "prompt": "A scatter diagram reports r = −0.74 between weekly hours of aerobic exercise and resting heart rate among 150 adults. Why must you eliminate any multiple-choice option claiming 'Exercise was weaker than a study reporting r = +0.55'?",
+          "hint": "Recall what the sign versus the absolute magnitude of Pearson r represents.",
+          "answer": "Correlation strength depends on absolute value |r|, not sign: |−0.74| = 0.74 is strictly stronger than |+0.55| = 0.55. The minus sign shows an inverse direction (more exercise tracks lower resting heart rate), not weakness.",
+          "steps": [
+            "Compare magnitudes: 0.74 > 0.55.",
+            "Interpret the negative sign strictly as direction (as X rises, Y falls)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Mixed set 1 (20 MC, 24 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practise Mixed set 2 (20 MC, 24 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Research methods and APA ethics guide",
+              "ref": "guide:research-methods-and-ethics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

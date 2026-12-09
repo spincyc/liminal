@@ -1,0 +1,146 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-quantitative-analysis",
+  "kind": "fr-archetype",
+  "title": "Quantitative Analysis (Q2) workshop guide",
+  "author": "cgov-fr-author",
+  "summary": "Blueprint for Question 2 of Section II (5 points, 20 minutes): reading charts and tables accurately without a calculator, computing exact differences and ratios, linking numbers to comparative concepts, and evaluating data limitations.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "cgov-fr-quantitative-analysis-g1",
+      "alt": "Grouped bar chart of a Model QA Practice Dataset comparing Youth Unemployment (%) and Trust in National Legislature (%) across four core countries: UK 12% and 34%, Mexico 7% and 44%, Iran 24% and 22%, and Nigeria 38% and 18%.",
+      "caption": "Model QA Practice Dataset: Youth unemployment versus citizen trust in national legislatures."
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "What Q2 asks and the 5-point Liminal rubric map",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the May 2027 AP® Comparative Government and Politics Exam (checked 2026-12-09), Question 2 of Section II is Quantitative Analysis (5 points, suggested 20 minutes, no calculator). You receive an original chart, scatterplot, line graph, or data table spanning several core countries and must pair exact empirical reading with comparative political explanation."
+        },
+        {
+          "type": "text",
+          "text": "Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Five atomic 1-point rubric rows practiced across Liminal Quantitative Analysis items.",
+          "head": [
+            "Subpart",
+            "Skill tested",
+            "What earns the 1 point"
+          ],
+          "rows": [
+            [
+              "(a) Identify data",
+              "Read exact maxima, minima, or categories",
+              "Correctly name the exact country and value with proper units."
+            ],
+            [
+              "(b) Calculate / quantify",
+              "Compute exact gap, change, or ratio",
+              "Perform clean mental math (percentage-point gap, percent change, or ratio) with clear direction."
+            ],
+            [
+              "(c) Describe pattern",
+              "Summarize overall trend, contrast, or outlier",
+              "State the direction (positive/negative/divergent) and anchor it with specific countries and numbers."
+            ],
+            [
+              "(d) Connect to concept",
+              "Explain political cause in a named core country",
+              "Apply accurate country-specific institutions (e.g., rentierism, SMD rules, censorship) to explain WHY the plotted pattern occurs."
+            ],
+            [
+              "(e) Methodological limit / extension",
+              "Evaluate survey bias, correlation, or missing indicator",
+              "Explain one real data limitation (small n, preference falsification, cross-sectional snapshot) or name concrete additional data needed."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked QA model with chart and traps",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cgov-fr-quantitative-analysis-g1"
+        },
+        {
+          "type": "example",
+          "prompt": "Using the model chart of Youth Unemployment (%) versus Trust in National Legislature (%) across four countries, draft crisp answers identifying the highest youth unemployment, calculating the gap in legislative trust between Mexico and Nigeria, describing the overall inverse pattern, and explaining one limitation of inferring causation from this chart.",
+          "answer": "Highest youth unemployment: Nigeria (38%). Legislative trust gap: Mexico (44%) exceeds Nigeria (18%) by 44 − 18 = 26 percentage points. Overall pattern: Higher youth unemployment is inversely associated with trust in the national legislature—countries with lower youth unemployment (Mexico 7%, UK 12%) report markedly higher legislative trust (44%, 34%) than countries with high youth unemployment (Iran 24% / 22% trust; Nigeria 38% / 18% trust). Limitation: This cross-sectional snapshot of only four countries cannot prove youth unemployment alone causes low parliamentary trust; confounding variables such as corruption, clerical candidate vetting (Iran), or party-system polarization also depress trust.",
+          "steps": [
+            "Read exact bar values: Nigeria youth unemployment = 38%; Mexico trust = 44%, Nigeria trust = 18%.",
+            "Subtract accurately: 44 − 18 = 26 percentage points.",
+            "Summarize the inverse pattern with exact paired figures and name a real confounder or small-n limit."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'Nigeria is 26% lower than Mexico' when comparing 18% versus 44%.",
+          "fix": "Distinguish percentage points from relative percent change: 44% − 18% = 26 percentage points lower (whereas the relative drop from 44% to 18% is 26 / 44 = 59.1%). Saying '26 percentage points' avoids ambiguity every time."
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Quick Quantitative Analysis self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "cgov-fr-quantitative-analysis-c1",
+          "see": "worked-model",
+          "prompt": "In the model chart above, calculate the ratio of Nigeria's youth unemployment rate (38%) to the United Kingdom's (12%), rounded to one decimal place.",
+          "hint": "Divide 38 by 12 using simple mental division (36 / 12 = 3, remainder 2 / 12 = 1/6).",
+          "answer": "38 / 12 = 3.17, which rounds to 3.2 times higher (accept 3.1–3.2×).",
+          "steps": [
+            "36 / 12 = 3, remaining 2 / 12 = 0.167, so 3.167 ≈ 3.2 times higher."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-fr-quantitative-analysis-c2",
+          "see": "anatomy",
+          "prompt": "Why should a researcher be cautious when comparing legislative-trust survey answers from authoritarian Iran (22%) directly against democratic UK (34%)?",
+          "hint": "Think about survey response bias under state monitoring and what 'legislature' means in each regime.",
+          "answer": "In authoritarian Iran, respondents may fear surveillance (preference falsification), and the Majles operates under Guardian Council candidate vetting and vetoes—making institutional trust reflect very different political realities than in Westminster.",
+          "steps": [
+            "Combine survey response bias (fear/media framing) with institutional non-equivalence (vetted Majles vs. sovereign Commons)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Start the timed Quantitative Analysis workshop (3 QA, 60 min)",
+              "ref": "test:fr-quantitative-analysis"
+            },
+            {
+              "label": "Comparative Analysis (Q3) workshop guide",
+              "ref": "guide:fr-comparative-analysis"
+            },
+            {
+              "label": "Unit 1 empirical vs. normative review",
+              "ref": "guide:review-u1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

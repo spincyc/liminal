@@ -1,0 +1,94 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "fr-no-stimulus",
+  "kind": "fr-archetype",
+  "title": "No-Stimulus Free Response (Q1)",
+  "author": "hg-author",
+  "summary": "How to earn full points on Section II Question 1 (No Stimulus, 7 points in 25 minutes): cross-unit conceptual synthesis, crisp definitions, specific real-world geographic examples, and exact task-verb alignment.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "What Q1 (No Stimulus) asks and what earns points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 1 in Section II presents NO map, table, or chart—just a concise conceptual prompt followed by seven subparts (a–g) worth 1 point each (paced at 25 minutes, no calculator). Because no visual data anchor your memory, Q1 tests whether you can connect core concepts across two or more units (such as migration + urbanization, culture + boundaries, or agriculture + development) with precise AP® terminology. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "rule",
+          "title": "The Q1 concrete-example standard",
+          "text": "Even when a No-Stimulus subpart does not explicitly demand a named country, anchoring your Explain or Describe chain in a brief accurate geographic mechanism—or a verified example when requested (such as Japan as a nation-state, Canada as a multinational federal state, or the Sahel for desertification)—eliminates vague hand-waving.",
+          "conditions": [
+            "Never substitute an example alone for a Definition: define the concept first, then illustrate briefly if helpful.",
+            "Always verify scale of analysis requested in subparts (e) through (g), which frequently shift from local to national or global impacts."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Explain ONE way agricultural mechanization in a Stage 2 country accelerates urbanization.",
+          "text": "Introducing tractors and mechanical harvesters raises output per farm worker while slashing demand for manual rural labor; displaced farmhands and young rural adults migrate toward metropolitan cities in search of factory and service wages, rapidly raising the country's urban population share."
+        },
+        {
+          "type": "trap",
+          "text": "Defining a concept circularly (e.g., writing 'Cultural convergence is when cultures converge together').",
+          "fix": "Define every term using concrete geographic mechanisms: 'Cultural convergence occurs when globalization, mass media, and trade increase interaction among distant societies so their consumer tastes, languages, and built landscapes grow progressively more similar.'"
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "(a) Define the term lingua franca. (b) Explain ONE historical process that established a European language as an administrative lingua franca inside a multilingual African state.",
+          "answer": "(a) A lingua franca is a common bridge language adopted for trade, administration, or diplomacy among speakers of different native languages. (b) During European colonialism, imperial powers mandated metropolitan languages such as English or French across colonial courts, bureaucracies, and schools; after independence, multilingual states often retained the colonial language as an administrative lingua franca to avoid favoring one domestic ethnic group's native tongue over others.",
+          "steps": [
+            "Part (a): Give a non-circular definition specifying communication across different native speakers.",
+            "Part (b): Link colonial administration/schooling -> post-independence multilingual administrative neutrality."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-fr-no-stimulus-c1",
+          "see": "anatomy",
+          "prompt": "Write a 1-point response to: 'Compare the primary spatial mechanism of relocation diffusion with hierarchical expansion diffusion.'",
+          "hint": "Name BOTH diffusion mechanisms explicitly with a contrasting bridge word.",
+          "answer": "Relocation diffusion carries a cultural trait to a new location through the physical migration of people who take the trait with them, whereas hierarchical expansion diffusion spreads a trait outward from influential urban hubs or elite leaders downward to smaller settlements without requiring the origin population to relocate.",
+          "steps": [
+            "State relocation = physical human migration.",
+            "Bridge with 'whereas' -> hierarchical expansion = top-down spread from major nodes/elites without moving the hearth."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-fr-no-stimulus-c2",
+          "see": "anatomy",
+          "prompt": "Write a 1-point response to: 'Explain ONE reason a federal constitution may still face devolutionary pressure in a resource-rich coastal province.'",
+          "hint": "Connect uneven regional tax wealth or distinct ethnic identity to demands for greater fiscal/political autonomy.",
+          "answer": "Even inside a federal system, a wealthy resource-rich coastal province may resent central tax transfers subsidizing poorer inland provinces—especially if coastal residents also share a distinct language or identity—fueling political demands for greater fiscal autonomy or independence.",
+          "steps": [
+            "Identify fiscal resentment over resource wealth redistribution (plus regional identity).",
+            "Connect directly to continued devolutionary or separatist pressure."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the No-Stimulus FR practice set (3 Qs, 75 min)",
+              "ref": "test:fr-no-stimulus"
+            },
+            {
+              "label": "Review FR task-verb rules",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

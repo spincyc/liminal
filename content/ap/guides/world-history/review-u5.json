@@ -1,0 +1,197 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Revolutions (c. 1750–1900)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 5: Enlightenment natural rights, American/French/Haitian/Latin American revolutions, nationalism, British Industrial Revolution origins, Second Industrial Revolution, Meiji/Russian/Ottoman/Qing responses, capitalism vs. socialism, and class/gender shifts.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 5 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Match John Locke, Baron de Montesquieu, Jean-Jacques Rousseau, and Mary Wollstonecraft to the exact Enlightenment argument each championed.",
+          "hint": "Think natural rights/consent, separated powers, general will, and women's civic education.",
+          "answer": "Locke argued for natural rights (life, liberty, property) and consent of the governed; Montesquieu argued for separation of legislative, executive, and judicial branches; Rousseau grounded sovereignty in the popular 'general will'; and Wollstonecraft applied Enlightenment reason to demand equal education and civic dignity for women.",
+          "steps": [
+            "Anchor each Enlightenment writer cleanly to one signature concept."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Compare the social outcomes of the American, French, Haitian, and Spanish-American revolutions between 1775 and 1825.",
+          "hint": "Contrast Haiti's abolition of slavery against persistent hierarchies in creole and U.S. republics.",
+          "answer": "All four broke monarchical or colonial rule using Enlightenment charters, yet only the Haitian Revolution (1791–1804) was led by enslaved people who abolished chattel slavery permanently upon independence; the U.S. preserved slavery until 1865, France cycled through Napoleon's empire, and creole elites retained hacienda dominance across Spanish America.",
+          "steps": [
+            "Highlight both shared Enlightenment inspiration and stark differences in who won social equality."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Explain why industrialization began in Great Britain in the mid-eighteenth century and distinguish the First from the Second Industrial Revolution.",
+          "hint": "Pair British coal/waterways/enclosure/capital/colonies with steam/textiles vs. steel/electricity/chemicals.",
+          "answer": "Britain combined near-surface coal and iron, navigable rivers/canals, agricultural enclosure freeing labor, banking capital, patent laws, and colonial raw cotton/markets. The First Industrial Revolution (c. 1760–1850) centered on coal, iron, steam engines, and cotton textiles; the Second (c. 1870–1914) centered on Bessemer steel, electricity, organic chemicals, oil, and telegraphs—led by Germany and the United States alongside Britain.",
+          "steps": [
+            "List concrete British causal factors and separate First vs. Second Industrial technologies."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "Contrast Adam Smith's laissez-faire capitalism with Karl Marx's scientific socialism AND describe two moderate reforms that softened industrial hardship before 1900.",
+          "hint": "Pair 'invisible hand' vs. class struggle with Factory Acts, unions, public schooling, or Bismarck's social insurance.",
+          "answer": "Adam Smith argued private competition and free trade maximized prosperity via the 'invisible hand,' whereas Karl Marx argued capitalist factory ownership exploited proletarians and would spark socialist revolution. In practice, legalized labor unions, British Factory Acts curbing child labor, expanded suffrage, and Bismarck's German social insurance softened conditions without Marxist revolution in Western Europe.",
+          "steps": [
+            "Contrast both ideologies cleanly, then name real nineteenth-century reform laws."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 5 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Explain why Meiji Japan industrialized rapidly after 1868 while Ottoman Tanzimat reforms and Qing China's Self-Strengthening Movement achieved more limited results.",
+          "hint": "Contrast centralized post-shogunate unity and structural overhaul against court opposition, debt, and unequal treaties.",
+          "answer": "Meiji leaders dismantled feudal samurai domains completely, built state model factories sold to zaibatsu, adopted modern banking and universal schooling, and escaped foreign military conquest; Qing China and the Ottoman Empire faced conservative court elites blocking deep institutional reform alongside crippling war indemnities and unequal treaties stripping tariff autonomy.",
+          "steps": [
+            "Compare internal political unity and institutional overhaul across Japan, Qing China, and the Ottoman Empire."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "How did industrialization reshape daily gender and class norms differently for middle-class families versus working-class families?",
+          "hint": "Contrast the middle-class 'cult of domesticity' against women's paid mill wages.",
+          "answer": "Rising white-collar middle-class incomes separated workplace from home and fostered the 'cult of domesticity' idealizing wives as moral homemakers, whereas low industrial wages compelled working-class women and children into paid textile mills (Britain, New England, Meiji Japan) and domestic service.",
+          "steps": [
+            "Explicitly separate middle-class domestic ideals from working-class wage realities."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Revolutions, industrialization, and defensive modernization (c. 1750–1900)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing state-led defensive modernization across four non-Western empires.",
+          "head": [
+            "State",
+            "Reform movement / Leader",
+            "Concrete policies",
+            "Outcome by 1900"
+          ],
+          "rows": [
+            [
+              "Meiji Japan",
+              "Meiji Restoration (1868), Charter Oath, Iwakura Mission",
+              "Abolished domains, state rail/silk mills, zaibatsu, conscript army",
+              "Full industrial & imperial power (defeated China 1895 & Russia 1905)"
+            ],
+            [
+              "Tsarist Russia",
+              "Serf emancipation (1861), Sergei Witte (1890s)",
+              "Trans-Siberian Railway, protective tariffs, foreign loans, steel plants",
+              "Rapid heavy-industry pockets alongside acute peasant & worker unrest"
+            ],
+            [
+              "Ottoman Empire",
+              "Tanzimat Reforms (1839–1876)",
+              "Secular law codes, modern schools, equal non-Muslim status on paper",
+              "Partial modernization slowed by conservative backlash & European debt"
+            ],
+            [
+              "Qing China",
+              "Self-Strengthening Movement (1861–1895)",
+              "Shipyards, arsenals, telegraph lines inside Confucian bureaucracy",
+              "Curtailed by conservative court resistance, unequal treaties, & 1895 defeat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 5 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming the Ottoman Empire, Qing China, or Egypt refused to modernize at all during the nineteenth century.",
+          "fix": "Muhammad Ali built Egyptian cotton mills, Ottoman reformers launched Tanzimat schools and legal codes, and Qing officials built modern shipyards—the key historical question is why internal politics and Western military/tariff pressure constrained them compared with Meiji Japan."
+        },
+        {
+          "type": "trap",
+          "text": "Treating nineteenth-century nationalism strictly as a unifying force.",
+          "fix": "Nationalism unified fragmented German and Italian states, yet simultaneously fractured multi-ethnic empires like the Ottoman Balkans and Austria-Hungary."
+        },
+        {
+          "type": "model",
+          "prompt": "Model causation sentence linking Atlantic Revolutions to global abolition:",
+          "text": "Drawing directly on Enlightenment natural-rights rhetoric and first-person testimonies like Olaudah Equiano's, transatlantic abolitionists combined with enslaved revolts in Haiti and Jamaica to outlaw the British slave trade in 1807 and emancipate British colonial slaves in 1833."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 5 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain how the transition from cottage spinning to steam-powered mills altered both work schedules and urban living conditions in Britain between 1780 and 1850.",
+          "answer": "Moving production from rural households into steam-powered mills replaced flexible, family-paced seasonal tasks with rigid fourteen-hour clock shifts overseen by factory supervisors, while rapid migration crammed workers into overcrowded tenements lacking clean water or sewage—fueling cholera epidemics until mid-century public-health and Factory Act reforms.",
+          "steps": [
+            "Contrast household work autonomy against factory clock discipline.",
+            "Connect rapid urban crowding to sanitation crises and subsequent reform laws."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Continue to Unit 6 review",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

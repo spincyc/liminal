@@ -1,0 +1,523 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Land-Based Empires (c. 1450–1750)",
+  "author": "wh-unit-author",
+  "directions": "Unit 3 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u3-f1",
+      "alt": "Four-panel diagram comparing military institutions, tax collection systems, and religious or court legitimacy across the Ottoman, Safavid, Mughal, and Qing Empires from c. 1450 to 1750.",
+      "caption": "Comparative consolidation mechanisms across four major land-based empires (c. 1450–1750)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u3-s1",
+      "title": "Public-Domain Excerpt: Ogier Ghiselin de Busbecq, The Turkish Letters (1555–1562; Forster & Daniell Translation, 1881)",
+      "text": "Context: Habsburg ambassador Ogier Ghiselin de Busbecq visited the Ottoman court of Sultan Suleyman the Magnificent and compared Ottoman advancement with European aristocratic privilege.\n\n\"In making his appointments the Sultan pays no regard to any pretensions on the score of wealth or rank, nor does he take into consideration recommendations or popularity; he considers each case on its own merits, and examines carefully into the character, ability, and disposition of the man whose promotion is in question. Among the Turks, therefore, honors, high posts, and judgeships are the rewards of great ability and good service.\""
+    },
+    {
+      "id": "wh-u3-s2",
+      "title": "Public-Domain Excerpt: Abu'l-Fazl, Ain-i-Akbari (c. 1590s; H. Blochmann Translation, 1873)",
+      "text": "Context: Court chronicler Abu'l-Fazl recorded Mughal Emperor Akbar's religious policy and multi-faith philosophical discussions held in the Ibadat Khana (House of Worship) at Fatehpur Sikri.\n\n\"His Majesty invites learned men of every creed—Muslim jurists, Hindu Brahmans, Jain ascetics, Zoroastrian priests, and Christian Jesuits—to assemble and debate with civility. He abolishes the poll tax upon non-Muslim subjects and appoints able Rajput nobles to high military ranks so that harmony may prevail across Hindustan.\""
+    },
+    {
+      "id": "wh-u3-s3",
+      "title": "Adapted Historical Primary-Source Summary: Martin Luther's Ninety-Five Theses (1517) and the Council of Trent (1545–1563)",
+      "text": "Context: Religious schism divided Western Christendom during the sixteenth century, provoking both Protestant reforms and Catholic institutional renewal.\n\n\"Luther challenged the sale of papal indulgences, insisting that salvation comes through faith alone grounded in vernacular Scripture rather than clerical mediation. In response, the Catholic Council of Trent reaffirmed salvation through faith and good works, ended clerical abuses in indulgence sales, established seminaries to educate priests, and backed the Jesuit order to defend Catholicism globally.\""
+    },
+    {
+      "id": "wh-u3-s4",
+      "title": "Adapted Historical Primary-Source Summary: Qing Imperial Edicts and Banner Governance (17th–18th Centuries)",
+      "text": "Context: After Manchu forces overthrew the collapsing Ming Dynasty in 1644, Qing emperors Kangxi and Qianlong governed a vast multi-ethnic realm combining Manchu military dominance with Confucian statecraft.\n\n\"To signal loyalty, all Han male subjects were ordered to shave the front of the head and wear the Manchu braided queue. At the same time, emperors sponsored massive Confucian encyclopedias, retained the classical civil service examinations for provincial magistrates, and commissioned grand imperial portraits displaying themselves as scholarly sage-rulers.\""
+    },
+    {
+      "id": "wh-u3-s5",
+      "title": "Land-Based Empires: Consolidation Mechanisms (c. 1450–1750)",
+      "text": "Study the comparative four-panel diagram detailing military forces, fiscal tax systems, and ideological legitimacy across the Ottoman, Safavid, Mughal, and Qing Empires.",
+      "figureIds": [
+        "wh-u3-f1"
+      ]
+    },
+    {
+      "id": "wh-u3-s6",
+      "title": "Liminal Practice Secondary Source: Fiscal-Military Strains on Early Modern Land Empires",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Early modern land-based empires achieved dramatic territorial expansion using siege cannons and disciplined musketeers, yet sustaining massive standing armies created chronic fiscal tensions. When emperors delegated revenue collection to provincial tax farmers or regional landed elites such as Mughal zamindars and Ottoman iltizam holders, short-term cash flowed to the treasury, but long-term central oversight steadily weakened.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u3-mc01",
+              "prompt": "Which Ottoman institution directly supplied many of the high-ranking soldiers and viziers whose merit-based promotion Busbecq admired?",
+              "choices": [
+                "The zamindar hereditary estate system collecting land revenues in northern Bengal",
+                "The Tokugawa sankin-kotai policy forcing Japanese daimyo to reside periodically in Edo",
+                "The Spanish encomienda grant assigning Indigenous villages to colonial conquistadors",
+                "The devshirme system recruiting Balkan Christian boys into imperial service"
+              ],
+              "key": "D",
+              "rationale": "Through the devshirme levy, Ottoman sultans recruited Christian youths from Balkan provinces, converted and educated them in palace schools, and promoted them by merit into the Janissary infantry or top administrative posts.",
+              "distractorNotes": {
+                "A": "Zamindars were landholding tax collectors in Mughal India, not Ottoman imperial recruits.",
+                "B": "Alternate attendance (sankin-kotai) was used by Japanese shoguns, not Ottoman sultans.",
+                "C": "Encomienda was a colonial labor grant in Spanish America rather than an Ottoman corps."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY",
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "stimulusId": "wh-u3-s1"
+            },
+            {
+              "id": "wh-u3-mc02",
+              "prompt": "Why did Busbecq emphasize Ottoman promotion by 'great ability and good service' in letters addressed to Habsburg European readers?",
+              "choices": [
+                "To warn European nobles that aristocratic privilege weakened Habsburg rivals",
+                "To prove that Ottoman armies lacked gunpowder artillery and naval warships",
+                "To celebrate hereditary European feudalism as militarily invincible against Suleyman",
+                "To persuade the Holy Roman Emperor to convert Vienna to Sunni Islam"
+              ],
+              "key": "A",
+              "rationale": "Writing as a Habsburg envoy alarmed by Ottoman advances in Hungary, Busbecq praised Ottoman meritocracy partly to critique entrenched aristocratic patronage back home.",
+              "distractorNotes": {
+                "B": "Ottoman siege cannons and Mediterranean galleys were widely feared across sixteenth-century Europe.",
+                "C": "Busbecq specifically contrasted European birth-based offices unfavorably against Ottoman meritocratic discipline.",
+                "D": "Busbecq remained a loyal Christian Habsburg diplomat warning against Ottoman military strength."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-u3-s1"
+            },
+            {
+              "id": "wh-u3-mc03",
+              "prompt": "Which decisive 1453 military achievement launched the Ottoman Empire's rise as a premier Eurasian gunpowder empire?",
+              "choices": [
+                "Conquering Cuzco using alliances with Andean ethnic rivals",
+                "Breaching Constantinople's massive walls with bronze siege cannons",
+                "Capturing Beijing's Forbidden City from Ming coastal garrisons",
+                "Defeating the Spanish Armada in the English Channel using steam ironclads"
+              ],
+              "key": "B",
+              "rationale": "Mehmed II used huge cast-bronze artillery pieces to shatter Constantinople's ancient fortifications in 1453, transforming the city into Istanbul, the Ottoman imperial capital.",
+              "distractorNotes": {
+                "A": "Francisco Pizarro's Spanish expedition conquered Inca Cuzco in 1533, not the Ottomans.",
+                "C": "Manchu banner armies—not Ottomans—captured Beijing in 1644 to establish the Qing Dynasty.",
+                "D": "England defeated the Spanish Armada in 1588 with sailing warships, centuries before steam ironclads."
+              },
+              "topics": [
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "stimulusId": "wh-u3-s1"
+            },
+            {
+              "id": "wh-u3-mc04",
+              "prompt": "Why did Mughal Emperor Akbar abolish the jizya poll tax and integrate Hindu Rajput nobles into his military bureaucracy?",
+              "choices": [
+                "To secure loyalty across a largely Hindu empire ruled by a Muslim dynasty",
+                "Because the Ottoman Caliph ordered Mughal courts to outlaw Sunni jurisprudence",
+                "Because British East India Company troops demanded religious reforms in 1590",
+                "To eliminate all agrarian land taxation throughout northern India"
+              ],
+              "key": "A",
+              "rationale": "Governing a vast Hindu majority as a minority Muslim dynasty, Akbar pursued sulh-i-kul (universal tolerance), repealing the jizya and co-opting Rajput warrior elites to stabilize imperial rule.",
+              "distractorNotes": {
+                "B": "Mughal emperors acted independently of Ottoman rulers and maintained Islamic courts alongside pluralism.",
+                "C": "The British East India Company was not even chartered until 1600 and held no political power over Akbar.",
+                "D": "Akbar reformed and regularized land revenue assessments through Todar Mal rather than abolishing agrarian taxes."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION",
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-u3-s2"
+            },
+            {
+              "id": "wh-u3-mc05",
+              "prompt": "How did later Mughal Emperor Aurangzeb (r. 1658–1707) alter the religious approach described in Abu'l-Fazl's chronicle?",
+              "choices": [
+                "He disbanded the standing Mughal army to focus on trade with Portugal",
+                "He declared Sikhism the sole imperial creed across Delhi and Lahore",
+                "He converted the Mughal court to Roman Catholicism under Jesuit tutelage",
+                "He reinstated the jizya tax and enforced stricter Sunni orthodoxy, fueling revolts"
+              ],
+              "key": "D",
+              "rationale": "Reversing Akbar's pluralism, Aurangzeb reimposed the jizya tax and curtailed Hindu temple patronage while waging expensive Deccan wars, provoking fierce Maratha and Sikh resistance.",
+              "distractorNotes": {
+                "A": "Aurangzeb waged decades of costly military campaigns expanding southward into the Deccan plateau.",
+                "B": "Aurangzeb clashed violently with Sikh leaders, including ordering the execution of Guru Tegh Bahadur.",
+                "C": "Aurangzeb was a devout Sunni Muslim who ended syncretic court experimentation rather than adopting Christianity."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION"
+              ],
+              "stimulusId": "wh-u3-s2"
+            },
+            {
+              "id": "wh-u3-mc06",
+              "prompt": "Which new syncretic faith emerged in the Punjab region of South Asia during this era, blending Hindu devotional concepts with Islamic monotheism while rejecting caste divisions?",
+              "choices": [
+                "Zoroastrianism",
+                "Calvinism",
+                "Sikhism",
+                "Shinto"
+              ],
+              "key": "C",
+              "rationale": "Founded by Guru Nanak in the late fifteenth century, Sikhism preached devotion to one God, equality across caste and gender lines, and communal service in Punjab.",
+              "distractorNotes": {
+                "A": "Zoroastrianism was an ancient Persian monotheistic tradition predating Islam by over a millennium.",
+                "B": "Calvinism was a branch of the European Protestant Reformation founded by John Calvin in Geneva.",
+                "D": "Shinto was an indigenous Japanese spiritual tradition centered on kami nature spirits."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION"
+              ],
+              "stimulusId": "wh-u3-s2"
+            },
+            {
+              "id": "wh-u3-mc07",
+              "prompt": "Which technological innovation most dramatically accelerated the spread of Martin Luther's vernacular critiques across sixteenth-century Europe?",
+              "choices": [
+                "Chinese gunpowder rockets deployed during the Siege of Vienna",
+                "Johannes Gutenberg's movable-type printing press",
+                "Dutch fluyt cargo vessels carrying printed Bibles from Batavia",
+                "Mechanical spinning jennies producing cheap cotton paper pulp"
+              ],
+              "key": "B",
+              "rationale": "Movable-type presses multiplied Luther's pamphlets and German Bible translations across European towns within weeks, preventing Catholic authorities from containing his challenge locally.",
+              "distractorNotes": {
+                "A": "Gunpowder weapons transformed siege warfare rather than mass pamphlet circulation.",
+                "C": "Dutch fluyts were seventeenth-century merchant ships sailing a century after Luther's 1517 theses.",
+                "D": "The spinning jenny was an eighteenth-century British textile machine unrelated to 1517 printing."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION"
+              ],
+              "stimulusId": "wh-u3-s3"
+            },
+            {
+              "id": "wh-u3-mc08",
+              "prompt": "What political outcome resulted directly from the religious conflicts sparked by the Protestant and Catholic Reformations in Europe, culminating in the 1648 Peace of Westphalia?",
+              "choices": [
+                "Sovereign territorial states gained authority to determine their own religious policies",
+                "European monarchs abolished standing armies and ended all imperial rivalries",
+                "Protestant princes surrendered Germany to Ottoman direct provincial rule",
+                "The Catholic papacy reunited all European kingdoms under one single tax treasury"
+              ],
+              "key": "A",
+              "rationale": "After devastating religious conflicts—especially the Thirty Years' War—the Peace of Westphalia strengthened territorial state sovereignty and allowed German rulers to choose Catholicism, Lutheranism, or Calvinism.",
+              "distractorNotes": {
+                "B": "Westphalia recognized sovereign states that continued competing fiercely with professional armies.",
+                "C": "Ottoman power remained centered in Southeastern Europe and never annexed Protestant Germany.",
+                "D": "The Reformation permanently shattered Western Christian political and religious unity."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION",
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-u3-s3"
+            },
+            {
+              "id": "wh-u3-mc09",
+              "prompt": "How did the Catholic Counter-Reformation's Jesuit order (Society of Jesus) reshape global religious history between 1545 and 1750?",
+              "choices": [
+                "By uniting Catholic Spain and Safavid Persia into a single Mediterranean federation",
+                "By adopting Martin Luther's principle of salvation by faith alone in Spain",
+                "By banning all European scholars from studying astronomy or cartography",
+                "By founding colleges in Europe and Catholic missions across Asia, Africa, and the Americas"
+              ],
+              "key": "D",
+              "rationale": "Acting as disciplined educators and global missionaries, Jesuits built colleges across Europe and spread Catholicism into Latin America, Japan, India, and Ming-Qing China.",
+              "distractorNotes": {
+                "A": "Jesuits operated as Catholic missionaries and educators, never forming a Spanish-Safavid federation.",
+                "B": "Jesuits defended core Catholic sacraments, papal authority, and Tridentine doctrine vigorously.",
+                "C": "Jesuit astronomers like Matteo Ricci gained Ming court respect precisely through advanced mathematics and astronomy."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION"
+              ],
+              "stimulusId": "wh-u3-s3"
+            },
+            {
+              "id": "wh-u3-mc10",
+              "prompt": "How did Qing emperors Kangxi and Qianlong balance Manchu ethnic minority status with governance over a vast Han Chinese majority?",
+              "choices": [
+                "By abolishing the civil service examination system and outlawing Confucian texts",
+                "By encouraging unrestricted intermarriage between Manchu banner elites and Han peasants",
+                "By blending strict Manchu loyalty symbols with traditional Confucian patronage",
+                "By partitioning China into autonomous republics modeled on the Dutch United Provinces"
+              ],
+              "key": "C",
+              "rationale": "Qing emperors enforced outward obedience (the queue hairstyle and Manchu military banners) while legitimizing their Mandate of Heaven through Confucian scholarship, civil exams, and imperial portraits.",
+              "distractorNotes": {
+                "A": "Qing rulers preserved and heavily patronized the Confucian civil service examination bureaucracy.",
+                "B": "Qing law initially restricted banner-Han intermarriage and barred Han migration into Manchuria to preserve Manchu identity.",
+                "D": "The Qing governed as a centralized autocratic dynasty expanding into Tibet, Xinjiang, and Taiwan."
+              },
+              "topics": [
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION",
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-u3-s4"
+            },
+            {
+              "id": "wh-u3-mc11",
+              "prompt": "Which European absolute monarch used grand royal palaces, court rituals, and commissioned art in a comparable strategy to project state legitimacy between 1450 and 1750?",
+              "choices": [
+                "Otto von Bismarck uniting northern German industrial states via rail tariffs",
+                "Louis XIV of France staging court rituals at the Palace of Versailles",
+                "Bartolome de las Casas petitioning Spain to dismantle colonial labor estates",
+                "Oliver Cromwell abolishing the English monarchy during the English Civil War"
+              ],
+              "key": "B",
+              "rationale": "Just as Qing emperors deployed imperial portraits and rituals and Mughals built the Taj Mahal, Louis XIV used Versailles's architectural splendor and elaborate court etiquette to tether French nobles to royal authority.",
+              "distractorNotes": {
+                "A": "Bismarck governed in the late nineteenth century, more than a century after 1750.",
+                "C": "Las Casas was a Dominican friar advocating Indigenous rights, not an absolute monarch.",
+                "D": "Cromwell led a Puritan parliamentary Commonwealth rejecting courtly royal spectacle."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-u3-s4"
+            },
+            {
+              "id": "wh-u3-mc12",
+              "prompt": "Which neighboring Eurasian land-based empire expanded rapidly eastward across Siberia during this same period (1450–1750), eventually signing border treaties with Qing China?",
+              "choices": [
+                "The Russian Empire",
+                "The Vijayanagara Empire",
+                "The Safavid Empire",
+                "The Songhai Empire"
+              ],
+              "key": "A",
+              "rationale": "Russian tsars from Ivan IV through Peter the Great expanded across Eurasia via Cossack fur-trapping expeditions to the Pacific, negotiating the Treaty of Nerchinsk (1689) with Qing China.",
+              "distractorNotes": {
+                "B": "Vijayanagara ruled southern India until its decline in the late sixteenth century, far from Siberia.",
+                "C": "Safavid Persia centered on the Iranian plateau and clashed with the Ottomans and Uzbeks, not across Siberia.",
+                "D": "Songhai was a West African savanna empire along the Niger River defeated by Moroccan forces in 1591."
+              },
+              "topics": [
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "stimulusId": "wh-u3-s4"
+            },
+            {
+              "id": "wh-u3-mc13",
+              "prompt": "Based on the comparative diagram, which ideological division directly fueled prolonged warfare between the Ottoman and Safavid Empires?",
+              "choices": [
+                "Disputes over whether to adopt Confucian civil exams in Baghdad and Tabriz",
+                "Safavid attempts to impose Hindu caste hierarchies upon Anatolian Turkish peasants",
+                "Ottoman bans on gunpowder muskets that clashed with Safavid artillery factories",
+                "Rivalry between Sunni Ottoman orthodoxy and Twelver Shi'a Safavid identity"
+              ],
+              "key": "D",
+              "rationale": "Shah Ismail's declaration of Twelver Shi'a Islam as Persia's mandatory state faith sharpened territorial and sectarian conflict with the neighboring Sunni Ottoman Empire.",
+              "distractorNotes": {
+                "A": "Neither the Ottoman nor Safavid Empire utilized East Asian Confucian examination systems.",
+                "B": "Safavid Persia was a devout Twelver Shi'a Muslim state, never promoting Hindu caste order.",
+                "C": "Both empires heavily deployed gunpowder infantry; Ottoman artillery actually won the decisive Battle of Chaldiran (1514)."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION",
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-u3-s5"
+            },
+            {
+              "id": "wh-u3-mc14",
+              "prompt": "According to the diagram, what shared administrative strategy helped all four empires maintain vast continental territories between 1450 and 1750?",
+              "choices": [
+                "Delegating provincial governance to elected urban councils modeled on Venice",
+                "Replacing agrarian land taxes with bullion revenues from Pacific silver mines",
+                "Combining gunpowder military corps with monumental architecture and structured taxes",
+                "Eliminating all religious identities from public ceremonies to build secular democracies"
+              ],
+              "key": "C",
+              "rationale": "Each land-based gunpowder empire paired centralized firepower (Janissaries, Qizilbash/slave musketeers, mansabdars, Eight Banners) with visible ideological monuments and organized tax networks.",
+              "distractorNotes": {
+                "A": "These land-based empires relied on centralized monarchs, royal bureaucrats, and military elites rather than republican town councils.",
+                "B": "Agrarian land revenue remained the primary fiscal foundation for the Ottoman, Safavid, Mughal, and Qing states.",
+                "D": "All four empires actively tied imperial sovereignty to religious legitimacy or cosmic mandates."
+              },
+              "topics": [
+                "WH.3.COMPARATIVE_IMPERIAL_POWER",
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-u3-s5"
+            },
+            {
+              "id": "wh-u3-mc15",
+              "prompt": "Which structural vulnerability eventually weakened BOTH the Ottoman tax-farming (iltizam) system and the Mughal zamindar system by the eighteenth century?",
+              "choices": [
+                "Refusal by all four empires to collect taxes in silver or metallic currency",
+                "Provincial revenue collectors skimmed taxes and carved out autonomous power",
+                "Complete exhaustion of domestic grain fields caused by volcanic winters in 1500",
+                "Direct naval conquest of Istanbul and Delhi by Japanese Tokugawa samurais"
+              ],
+              "key": "B",
+              "rationale": "As central military discipline waned, Ottoman tax farmers and Mughal zamindars increasingly retained revenue locally, overtaxed peasants, and built semi-independent regional dynasties.",
+              "distractorNotes": {
+                "A": "Qing, Mughal, and Ottoman states increasingly monetized taxes in silver during this period.",
+                "C": "Fiscal decentralization stemmed chiefly from administrative corruption, war costs, and regional elite autonomy rather than a 1500 volcanic collapse.",
+                "D": "Tokugawa Japan enforced strict maritime restrictions and never invaded South Asia or the Ottoman realm."
+              },
+              "topics": [
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-u3-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u3-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on fiscal-military strains in early modern land-based empires (c. 1450–1750) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.3.COMPARATIVE_IMPERIAL_POWER",
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY",
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE specific military or technological factor that enabled land-based empires to expand rapidly between 1450 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete gunpowder military factor (e.g., Ottoman bronze siege cannons at Constantinople [1453], disciplined Janissary or Safavid slave musketeer infantry, Mughal mobile field artillery at Panipat [1526], or Qing/Russian firearms campaigns)."
+                    }
+                  ],
+                  "answer": "The deployment of heavy siege cannons and disciplined matchlock musketeers—such as Ottoman artillery breaching Constantinople in 1453 or Babur's field cannons at Panipat in 1526—allowed expanding empires to defeat rival cavalry forces and fortified cities.",
+                  "steps": [
+                    "Name a concrete gunpowder weapon/corps and tie it to a named empire's territorial expansion."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way a specific land-based empire (Ottoman, Mughal, Qing, Russian, or French) collected revenue to finance its central state between 1450 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete imperial revenue institution accurately (e.g., Ottoman iltizam tax farming, Mughal zamindar land-revenue collection, Qing Single Whip/silver land-head tax, or French royal intendants collecting the taille)."
+                    }
+                  ],
+                  "answer": "The Mughal Empire employed zamindars—local landholding elites—to collect agrarian land taxes from peasant villages on behalf of the imperial treasury in exchange for keeping a share of the revenue.",
+                  "steps": [
+                    "Name the empire, the exact tax institution, and how it generated funds for the crown."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way religious architecture, art, OR court ritual helped legitimizing rulers strengthen authority in a land-based empire between 1450 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete artistic, architectural, or ritual legitimacy strategy (e.g., Louis XIV's Palace of Versailles binding French nobles to court ceremony, Mughal Taj Mahal or Suleymaniye Mosque displaying Islamic imperial splendor, Qing imperial portraits depicting Confucian sage-kings, or Tokugawa sankin-kotai)."
+                    }
+                  ],
+                  "answer": "French King Louis XIV built the grand Palace of Versailles and required high nobles to reside there performing elaborate court rituals, visibly displaying divine-right splendor while keeping potential aristocratic rivals under direct royal supervision.",
+                  "steps": [
+                    "Name the specific ruler/empire, the cultural monument or ritual, and explain how it reinforced political legitimacy.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u3-s6"
+            },
+            {
+              "id": "wh-u3-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) examining religious divisions and state policies between 1450 and 1750. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION",
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE cause of the Protestant Reformation in sixteenth-century Europe.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete cause (e.g., papal sale of indulgences, clerical corruption/simony, humanist calls for vernacular Scripture, Martin Luther's theology of salvation by faith alone, or German princes seeking autonomy from papal taxation)."
+                    }
+                  ],
+                  "answer": "The Catholic Church's sale of indulgences to finance Saint Peter's Basilica provoked Martin Luther's 1517 Ninety-Five Theses, which challenged clerical corruption and argued that salvation rested on faith and Scripture alone.",
+                  "steps": [
+                    "Identify a specific theological, institutional, or political trigger of the Reformation."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE similarity between how religious conflict shaped politics in Europe and how sectarian rivalry shaped politics in Southwest Asia (Ottoman vs. Safavid) between 1450 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a clear structural parallel: in both regions, rival confessions (Catholic vs. Protestant in Europe; Sunni Ottoman vs. Twelver Shi'a Safavid in Southwest Asia) sharpened territorial borders, justified interstate wars, and pushed rulers to enforce confessional conformity among subjects."
+                    }
+                  ],
+                  "answer": "In both Europe and Southwest Asia, doctrinal splits intensified territorial warfare and state-building: Catholic-Protestant conflicts like the Thirty Years' War hardened European state borders just as the Sunni-Shi'a rivalry fueled repeated Ottoman-Safavid wars over Iraq and Azerbaijan.",
+                  "steps": [
+                    "Connect both regions through a shared political mechanism using accurate historical sects and states."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE difference between the religious policies of the Safavid Empire and those of EITHER the Ottoman Empire OR Mughal India under Akbar.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete policy contrast: Safavid Shah Ismail enforced strict conversion to Twelver Shi'a Islam and suppressed Sunni worship, whereas the Ottoman millet system granted autonomous religious communities to Christians and Jews (with jizya) OR Akbar abolished the jizya and fostered Hindu-Muslim pluralism."
+                    }
+                  ],
+                  "answer": "Whereas Safavid rulers enforced mandatory conversion to Twelver Shi'a Islam and persecuted Sunni elites inside Persia, Mughal Emperor Akbar abolished the jizya tax, invited multi-faith debates at Fatehpur Sikri, and integrated Hindu Rajputs into imperial leadership.",
+                  "steps": [
+                    "State both sides of the contrast clearly with exact policies.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

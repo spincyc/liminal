@@ -1,0 +1,112 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a full practice exam",
+  "author": "usgov-strategy-author",
+  "summary": "Evidence-based protocol for taking Practice exams A and B under authentic May 2027 timing: confidence marking, raw-point prediction, cold rework before checking explanations, and routing every error cause to targeted follow-up drills.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "taking-and-scoring",
+      "title": "Before, during, and right after a full practice exam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Simply reading an answer key after a practice exam builds very little lasting recall. Treating Practice exam A (baseline) and Practice exam B (late check) as structured retrieval-and-diagnosis sessions turns raw points into concrete unit and FR gains."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Simulate May 2027 conditions strictly: 80 minutes for Section I (55 MC, no calculator, no notes), a short 10-minute break, then 100 minutes for Section II (20m Q1, 20m Q2, 20m Q3, 40m Q4).",
+            "Mark confidence next to uncertain MC bubbles ('?' for a 50/50 guess, '*' for a time squeeze) so lucky guesses get audited alongside misses.",
+            "Before opening the key, predict your raw Section I count out of 55 and Section II count out of 17. Calibrating judgment prevents overconfidence.",
+            "Cold rework first: for every missed MC item, cover the rationale and try to identify why your chosen letter failed and which alternative works before reading the explanation.",
+            "Self-score Section II honestly row by row: award a 1-point rubric row ONLY if your written response explicitly included the required mechanism, data figure, case link, or rebuttal—never award 'I meant to say that' credit."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Route every missed item to a specific fix",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Diagnostic error-log routing table.",
+          "head": [
+            "Error cause",
+            "What it looks like",
+            "Next concrete task"
+          ],
+          "rows": [
+            [
+              "Clause or case mix-up",
+              "Paired Engel with Free Exercise, or cited Commerce Clause instead of Supremacy",
+              "Drill the master Foundational Documents & Cases table cold, then take Unit 1 or Unit 3 review"
+            ],
+            [
+              "Institutional rule confusion",
+              "Confused House 218/Rules Committee with Senate 60 cloture / 67 override",
+              "Work Unit 2 review checks cold and re-test Mixed sets 1–2"
+            ],
+            [
+              "Quantitative misread",
+              "Ignored polling margin of error (±%) or subtracted wrong years/groups",
+              "Work Quantitative Analysis workshop guide + practice set"
+            ],
+            [
+              "Incomplete FR linkage",
+              "Named a concept or document accurately but omitted 'how/why' reasoning or rebuttal",
+              "Rewrite ONLY the missed subpart in 5 minutes against the matching FR workshop guide"
+            ],
+            [
+              "Pacing collapse",
+              "Ran short of time on Q4 Argument Essay or rushed final 10 MC items",
+              "Enforce strict 20-minute cutoffs on Q1–Q3 during your next timed workshop"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Space your full-length exams—never cram a full exam in the last four days",
+          "text": "Take Practice exam A early (4–8 weeks out) to map unit weaknesses, complete spaced reviews and FR workshops, and take Practice exam B 10–14 days before exam day. Spend the final four days strictly on light cold recall of clauses, cases, and error-log notes."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A (baseline)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A answer key & rubrics",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B (late check)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format and pacing checkpoints",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

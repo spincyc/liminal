@@ -1,0 +1,587 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Supply and Demand",
+  "author": "mic-units-author",
+  "directions": "This original practice unit test covers Unit 2 of the Course for AP® Microeconomics and reports raw points only. A four-function calculator is permitted on both sections; no formula sheet is provided. Show every midpoint-elasticity and area formula clearly on free-response questions.",
+  "figures": [
+    {
+      "id": "mic-u2-f1",
+      "alt": "Linear supply and demand graph for maple syrup with Quantity from 0 to 80 bottles on the horizontal axis and Price from $0 to $22 on the vertical axis. Demand runs from (0, 20) downward through (20, 16), (40, 12), and (60, 8). Supply runs from (0, 4) upward through (20, 8) and (40, 12). A dashed horizontal price ceiling line is drawn at $8 with the triangle between Q = 20 and Q = 40 shaded and labeled DWL.",
+      "caption": "Market for maple syrup with an $8 price ceiling"
+    },
+    {
+      "id": "mic-u2-f2",
+      "alt": "Domestic wheat market graph with Quantity from 0 to 65 tons and Price from $0 to $18. Domestic demand passes through (0, 16), (30, 10), (40, 8), and (50, 6). Domestic supply passes through (0, 4), (10, 6), (20, 8), and (30, 10). Horizontal lines sit at P_w = $6 and P_w + tariff = $8, with a central shaded rectangle between Q = 20 and Q = 40 and two shaded side triangles on [10, 20] and [40, 50].",
+      "caption": "Domestic wheat market under free trade and a $2 import tariff"
+    },
+    {
+      "id": "mic-u2-f3",
+      "alt": "Competitive market graph for artisan olive oil with Quantity from 0 to 60 liters and Price from $0 to $44. Demand runs from (0, 40) downward through E (40, $20). Supply runs from (0, 4) upward through E (40, $20).",
+      "caption": "Competitive market for artisan olive oil before taxation"
+    },
+    {
+      "id": "mic-u2-f4",
+      "alt": "Completed answer graph for artisan olive oil after a $9 excise tax: dashed shifted supply S + tax runs from (0, 13) through (30, 25), original supply passes through (30, 16), and shaded regions mark Tax Rev from Q = 0 to 30 between $16 and $25 and DWL between Q = 30 and 40.",
+      "caption": "Answer model for Question 1: post-tax equilibrium, tax revenue, and deadweight loss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 15 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-u2-mc01",
+              "prompt": "In the market for residential solar batteries, the price of lithium cells (a key manufacturing input) falls sharply while household electricity rates rise, increasing consumers' desire for backup batteries. What is the definite effect on the equilibrium price and quantity of solar batteries?",
+              "choices": [
+                "Both equilibrium price and equilibrium quantity definitely increase.",
+                "Equilibrium price decreases, while equilibrium quantity remains unchanged.",
+                "Equilibrium price increases, while the change in equilibrium quantity is indeterminate.",
+                "Equilibrium quantity increases, while the change in equilibrium price is indeterminate.",
+                "Both equilibrium price and equilibrium quantity definitely decrease."
+              ],
+              "key": "D",
+              "rationale": "Lower lithium costs shift supply rightward (P↓, Q↑) and higher utility rates shift battery demand rightward (P↑, Q↑). Combining the two shifts guarantees a higher equilibrium quantity, whereas the net price change depends on which shift is larger.",
+              "distractorNotes": {
+                "A": "The rightward supply shift puts downward pressure on price, offsetting the upward pressure from higher demand.",
+                "B": "With both supply and demand shifting rightward, equilibrium quantity definitely increases rather than staying constant.",
+                "C": "Both supply and demand shift rightward, pushing quantity upward together while pushing price in opposite directions.",
+                "E": "Neither lower input costs nor higher demand for backup batteries shifts either curve leftward."
+              },
+              "topics": [
+                "MIC.2.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mic-u2-mc02",
+              "prompt": "Suppose a severe frost destroys 30% of the regional blueberry harvest while buyers simultaneously hear news of a competing berry shortage. Before prices adjust, the market sits temporarily at the original equilibrium price. What condition exists at that original price, and how do market forces restore equilibrium?",
+              "choices": [
+                "A shortage causes the entire demand curve to shift leftward until market equilibrium returns.",
+                "A shortage raises price, increasing quantity supplied and decreasing quantity demanded.",
+                "Equilibrium persists unchanged because higher consumer demand offsets the regional frost damage.",
+                "A surplus pushes price downward until excess inventory clears from regional grocery shelves.",
+                "A shortage pushes the entire supply curve rightward until the original market price returns."
+              ],
+              "key": "B",
+              "rationale": "Leftward supply and rightward demand create excess demand (a shortage) at the initial price. Buyers bid the price upward, which increases quantity supplied and decreases quantity demanded along the new curves until the market clears.",
+              "distractorNotes": {
+                "A": "Rising prices reduce quantity demanded along the demand curve rather than shifting the demand curve itself.",
+                "C": "Only if supply and demand shifted in the same direction could quantity remain offset; here they push price upward together.",
+                "D": "Reduced supply combined with stronger demand makes quantity demanded exceed quantity supplied at the old price, creating a shortage.",
+                "E": "Price adjustment causes movements along the new curves—higher quantity supplied and lower quantity demanded—rather than shifting supply back."
+              },
+              "topics": [
+                "MIC.2.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mic-u2-mc03",
+              "prompt": "Which change causes a movement downward along a stationary demand curve for commuter rail tickets rather than a shift of the demand curve?",
+              "choices": [
+                "A substantial increase in downtown parking fees charged to automobile commuters",
+                "Construction of three large residential apartment complexes near suburban rail stations",
+                "An increase in average household incomes along the commuter rail corridor",
+                "A widely publicized campaign improving perceived safety and cleanliness on rail cars",
+                "A reduction in commuter rail ticket fares offered by the transit authority"
+              ],
+              "key": "E",
+              "rationale": "A change in the good's own price moves buyers along a fixed demand curve (a change in quantity demanded). Changes in substitute prices, income, market size, or preferences shift the entire curve.",
+              "distractorNotes": {
+                "A": "Higher prices for a substitute (driving and parking) shift the entire rail demand curve rightward.",
+                "B": "An increase in the number of buyers in the market shifts the demand curve rightward at every fare.",
+                "C": "Changes in consumer income shift the entire demand curve rather than causing movement along it.",
+                "D": "Changes in consumer tastes and preferences shift the entire demand curve rather than moving along it."
+              },
+              "topics": [
+                "MIC.2.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mic-u2-mc04",
+              "prompt": "When a local bakery raises the price of sourdough loaves from $10 to $14, weekly quantity demanded falls from 60 loaves to 40 loaves. Using the midpoint formula, what is the absolute value of the price elasticity of demand over this price range?",
+              "choices": [
+                "0.50",
+                "0.83",
+                "1.20",
+                "1.50",
+                "2.00"
+              ],
+              "key": "C",
+              "rationale": "Using the midpoint formula: %ΔQ = (40 − 60) / 50 = −0.40 (−40%) and %ΔP = (14 − 10) / 12 = +1/3 (+33.33%). Thus |E_d| = 0.40 / (1/3) = 1.20 (elastic).",
+              "distractorNotes": {
+                "A": "Computing ΔQ/ΔP divided by 10 confuses the slope of the linear segment with the midpoint elasticity ratio.",
+                "B": "This inverts the elasticity fraction, dividing the percentage change in price (33.3%) by the percentage change in quantity (40%).",
+                "D": "This uses the endpoint value Q_2 = 40 as the quantity base instead of the midpoint average of 50 loaves.",
+                "E": "Using P_1 = 10 and Q_2 = 40 mixes initial and final bases instead of averaging endpoints in the midpoint formula."
+              },
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-u2-mc05",
+              "prompt": "A concert hall lowers orchestra ticket prices by 8% and observes that total ticket revenue rises by 5%. What must be true about the price elasticity of demand for orchestra tickets in this price range?",
+              "choices": [
+                "Supply must be perfectly elastic because total revenue cannot rise unless supply shifts.",
+                "Demand is unit elastic (|E_d| = 1) because revenue moved in the opposite direction of price.",
+                "Demand is price inelastic (|E_d| < 1) because total revenue changed by less than 8%.",
+                "Demand is price elastic (|E_d| > 1) because the percentage rise in quantity demanded exceeded 8%.",
+                "Demand is perfectly inelastic (|E_d| = 0) because quantity stayed positive after the discount."
+              ],
+              "key": "D",
+              "rationale": "By the total-revenue test, price and total revenue move in opposite directions whenever demand is elastic (|E_d| > 1): the percentage gain in quantity sold more than offsets the 8% price cut.",
+              "distractorNotes": {
+                "A": "The total-revenue test links price changes and revenue strictly to demand elasticity along a given demand curve.",
+                "B": "Under unit-elastic demand, a price change leaves total revenue completely unchanged.",
+                "C": "When demand is inelastic, lowering price reduces total revenue rather than increasing it.",
+                "E": "Under perfectly inelastic demand, an 8% price cut would lower total revenue by exactly 8%."
+              },
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-u2-mc06",
+              "prompt": "When the price of espresso beans rises by 20%, the quantity demanded of barista-blend oat milk decreases by 12%, holding all else constant. What is the cross-price elasticity of demand, and how are the two goods related?",
+              "choices": [
+                "−0.60; espresso beans and barista-blend oat milk are complements.",
+                "−1.67; espresso beans and barista-blend oat milk are complements.",
+                "−0.60; barista-blend oat milk is an inferior good.",
+                "+0.60; espresso beans and barista-blend oat milk are substitutes.",
+                "+1.67; espresso beans and barista-blend oat milk are substitutes."
+              ],
+              "key": "A",
+              "rationale": "Cross-price elasticity equals %ΔQ_oat / %ΔP_beans = −12% / +20% = −0.60. A negative cross-price elasticity identifies the two goods as complements.",
+              "distractorNotes": {
+                "B": "Dividing 20% by −12% inverts the cross-price elasticity formula, which puts %ΔQ in the numerator and %ΔP in the denominator.",
+                "C": "Cross-price elasticity measures the relationship between two goods (complements vs. substitutes), not income effects (normal vs. inferior).",
+                "D": "Quantity demanded fell (−12%) when the other price rose (+20%), giving a negative elasticity rather than a positive one.",
+                "E": "This both drops the negative sign and inverts the formula by dividing %ΔP by %ΔQ."
+              },
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-u2-mc07",
+              "prompt": "During a regional wage boom, median household income increases by 10%, and unit sales of packaged instant noodles drop by 15% at unchanged prices. What is the income elasticity of demand for instant noodles, and how are they classified?",
+              "choices": [
+                "−1.50; instant noodles are price elastic.",
+                "−1.50; instant noodles are an inferior good.",
+                "+1.50; instant noodles are a normal luxury good.",
+                "+0.67; instant noodles are a normal necessity.",
+                "−0.67; instant noodles are an inferior good."
+              ],
+              "key": "B",
+              "rationale": "Income elasticity equals %ΔQ / %ΔIncome = −15% / +10% = −1.50. Because YED < 0, packaged instant noodles are an inferior good.",
+              "distractorNotes": {
+                "A": "Income elasticity responds to income shifts at fixed prices and does not measure price elasticity of demand.",
+                "C": "Because quantity demanded fell as income rose, the income elasticity is negative, not positive.",
+                "D": "A positive income elasticity below 1 describes a normal necessity, whereas sales here declined with rising income.",
+                "E": "Dividing 10% by −15% reverses the income elasticity formula, which requires %ΔQ divided by %ΔIncome."
+              },
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-u2-mc08",
+              "prompt": "In a competitive market for wooden chess sets, demand is P = 50 − Q and supply is P = 10 + Q, where P is in dollars and Q is sets per day. What is the total economic surplus (consumer surplus plus producer surplus) at market equilibrium?",
+              "choices": [
+                "$100",
+                "$200",
+                "$300",
+                "$360",
+                "$400"
+              ],
+              "key": "E",
+              "rationale": "Equilibrium sets 50 − Q = 10 + Q, giving Q* = 20 and P* = $30. Consumer surplus = 0.5 × ($50 − $30) × 20 = $200 and producer surplus = 0.5 × ($30 − $10) × 20 = $200, so total surplus = $400.",
+              "distractorNotes": {
+                "A": "Using one-quarter of the vertical intercept gap multiplies 0.5 × ($30 − $20) × 20 instead of using intercepts $50 and $10.",
+                "B": "The value $200 equals consumer surplus alone (or producer surplus alone), not their combined total surplus.",
+                "C": "Multiplying equilibrium price ($30) by half of quantity (10) ignores the vertical intercepts at $50 and $10.",
+                "D": "Using $46 instead of the demand choke price $50 understates total surplus by $40 across the 20 traded sets."
+              },
+              "topics": [
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ]
+            },
+            {
+              "id": "mic-u2-mc09",
+              "prompt": "A bookstore values selling a rare out-of-print atlas at a minimum willingness to accept of $45, while a collector is willing to pay up to $78 for it. If they agree on a sale price of $60, how much consumer surplus and producer surplus does this single transaction generate?",
+              "choices": [
+                "Consumer surplus is $15, and producer surplus is $18.",
+                "Consumer surplus is $33, and producer surplus is $0.",
+                "Consumer surplus is $60, and producer surplus is $45.",
+                "Consumer surplus is $18, and producer surplus is $15.",
+                "Consumer surplus is $78, and producer surplus is $15."
+              ],
+              "key": "D",
+              "rationale": "Consumer surplus = willingness to pay − price paid = $78 − $60 = $18. Producer surplus = price received − minimum acceptable price = $60 − $45 = $15.",
+              "distractorNotes": {
+                "A": "This swaps the two surpluses: the buyer gains $78 − $60 = $18, while the seller gains $60 − $45 = $15.",
+                "B": "The total surplus of $33 ($78 − $45) is split between buyer and seller rather than captured entirely by the buyer.",
+                "C": "Market price ($60) and reservation cost ($45) are transaction values, not net surplus above or below the price.",
+                "E": "Consumer surplus subtracts the price paid ($60) from willingness to pay ($78), yielding $18 rather than $78."
+              },
+              "topics": [
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ]
+            },
+            {
+              "id": "mic-u2-mc10",
+              "prompt": "Refer to the market for maple syrup with a binding price ceiling of $8 per bottle. What is the resulting shortage and deadweight loss under this price ceiling?",
+              "choices": [
+                "A shortage of 40 bottles and a deadweight loss of $160",
+                "A surplus of 40 bottles and a deadweight loss of $80",
+                "A shortage of 40 bottles and a deadweight loss of $40",
+                "A shortage of 20 bottles and a deadweight loss of $80",
+                "A shortage of 40 bottles and a deadweight loss of $80"
+              ],
+              "key": "E",
+              "rationale": "At the $8 ceiling, Q_s = 20 and Q_d = 60, leaving a shortage of 40 bottles. Because only 20 bottles are sold instead of 40, DWL = 0.5 × ($16 − $8) × (40 − 20) = $80.",
+              "distractorNotes": {
+                "A": "The value $160 omits the factor of 1/2 when calculating the area of the deadweight-loss triangle: 0.5 × ($16 − $8) × (40 − 20) = $80.",
+                "B": "A binding price ceiling below equilibrium causes quantity demanded to exceed quantity supplied, creating a shortage rather than a surplus.",
+                "C": "Using ($12 − $8) instead of the full vertical gap ($16 − $8) between demand and supply at Q = 20 counts only half of the DWL triangle.",
+                "D": "Quantity demanded at $8 is 60 bottles and quantity supplied is 20 bottles, so the shortage is 60 − 20 = 40 bottles, not 20."
+              },
+              "topics": [
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL",
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ],
+              "figureIds": [
+                "mic-u2-f1"
+              ]
+            },
+            {
+              "id": "mic-u2-mc11",
+              "prompt": "In the maple syrup market with the $8 price ceiling, how much does producer surplus decrease compared with the unregulated equilibrium?",
+              "choices": [
+                "$40",
+                "$80",
+                "$120",
+                "$160",
+                "$200"
+              ],
+              "key": "C",
+              "rationale": "Pre-ceiling producer surplus is 0.5 × ($12 − $4) × 40 = $160. Under the $8 ceiling, quantity supplied falls to 20 bottles, reducing producer surplus to 0.5 × ($8 − $4) × 20 = $40—a decrease of $160 − $40 = $120.",
+              "distractorNotes": {
+                "A": "The value $40 is the remaining producer surplus after the price ceiling (0.5 × ($8 − $4) × 20), not the reduction in producer surplus.",
+                "B": "The value $80 is the total deadweight loss triangle rather than the producer surplus loss (which includes the rectangle transferred to consumers).",
+                "D": "The value $160 is the entire pre-ceiling producer surplus (0.5 × ($12 − $4) × 40); sellers still retain $40 of surplus at $8.",
+                "E": "The value $200 equals post-ceiling consumer surplus rather than the drop in producer surplus."
+              },
+              "topics": [
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL",
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ],
+              "figureIds": [
+                "mic-u2-f1"
+              ]
+            },
+            {
+              "id": "mic-u2-mc12",
+              "prompt": "A state government levies a $5 per-unit excise tax on a prescription eye-drop market where demand is relatively inelastic (|E_d| = 0.4) and supply is relatively elastic (E_s = 1.6). How is the $5 tax burden divided per unit between buyers and sellers?",
+              "choices": [
+                "Buyers bear $3.00 per unit and sellers bear $2.00 per unit.",
+                "Buyers bear $4.00 per unit and sellers bear $1.00 per unit.",
+                "Buyers bear $5.00 per unit and sellers bear $0.00 per unit.",
+                "Buyers bear $2.50 per unit and sellers bear $2.50 per unit.",
+                "Buyers bear $1.00 per unit and sellers bear $4.00 per unit."
+              ],
+              "key": "B",
+              "rationale": "The buyer's share of a per-unit tax is E_s / (|E_d| + E_s) = 1.6 / (0.4 + 1.6) = 80%, so buyers pay 0.80 × $5 = $4.00 per unit and sellers absorb the remaining $1.00 per unit.",
+              "distractorNotes": {
+                "A": "Using E_s / (|E_d| + E_s) = 1.6 / 2.0 gives an 80%/20% split ($4.00/$1.00), not a 60%/40% split.",
+                "C": "Buyers pay 100% of a tax only when demand is perfectly inelastic (|E_d| = 0) or supply is perfectly elastic.",
+                "D": "An equal split occurs only when |E_d| equals E_s; here supply is four times more elastic than demand.",
+                "E": "This reverses incidence: the more inelastic side (buyers) bears the larger share of the tax burden, not the smaller share."
+              },
+              "topics": [
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL",
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-u2-mc13",
+              "prompt": "When a government grants a per-unit production subsidy to a competitive market that has no externalities, which outcome occurs?",
+              "choices": [
+                "Output exceeds the efficient level, creating deadweight loss where marginal cost exceeds marginal benefit.",
+                "Deadweight loss drops to zero because consumers and producers share the per-unit subsidy benefit equally.",
+                "Output falls below the efficient competitive level, creating deadweight loss from chronic underproduction.",
+                "Total surplus increases because both consumer surplus and producer surplus expand without government outlay.",
+                "Buyers pay a higher retail market price while sellers receive a lower net price per unit sold."
+              ],
+              "key": "A",
+              "rationale": "In a market without externalities, competitive equilibrium already maximizes total surplus (MB = MC). A per-unit subsidy pushes output beyond Q* to units where marginal production cost exceeds marginal buyer valuation, generating deadweight loss.",
+              "distractorNotes": {
+                "B": "Even when benefits are shared, overproduction beyond Q* where S > D creates a deadweight-loss triangle.",
+                "C": "A subsidy lowers effective seller costs and increases quantity traded rather than reducing it.",
+                "D": "Government subsidy outlays exceed the combined gains in consumer and producer surplus, leaving a net deadweight loss.",
+                "E": "A subsidy lowers the price buyers pay and raises the net price sellers receive per unit."
+              },
+              "topics": [
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL"
+              ]
+            },
+            {
+              "id": "mic-u2-mc14",
+              "prompt": "Refer to the domestic wheat market graph showing a world price P_w = $6 and a $2 per-ton import tariff raising the domestic price to $8. How much government tariff revenue is collected?",
+              "choices": [
+                "$20",
+                "$30",
+                "$40",
+                "$80",
+                "$160"
+              ],
+              "key": "C",
+              "rationale": "At the tariff-inclusive domestic price of $8, domestic quantity demanded is 40 tons and domestic quantity supplied is 20 tons, so imports equal 40 − 20 = 20 tons. Tariff revenue = $2 × 20 = $40.",
+              "distractorNotes": {
+                "A": "The value $20 equals the combined deadweight loss of the two triangles, not the rectangular tariff revenue.",
+                "B": "The value $30 is the net gain in domestic producer surplus (from $10 to $40), not government tariff revenue.",
+                "D": "Multiplying the $2 tariff by pre-tariff imports (40 tons) ignores the drop in imports from 40 tons to 20 tons.",
+                "E": "The value $160 is post-tariff consumer surplus (0.5 × ($16 − $8) × 40) rather than government revenue."
+              },
+              "topics": [
+                "MIC.2.INTERNATIONAL_TRADE_TARIFFS"
+              ],
+              "figureIds": [
+                "mic-u2-f2"
+              ]
+            },
+            {
+              "id": "mic-u2-mc15",
+              "prompt": "Using the domestic wheat market graph, what is the total deadweight loss caused by the $2 per-ton import tariff?",
+              "choices": [
+                "$20",
+                "$30",
+                "$40",
+                "$60",
+                "$90"
+              ],
+              "key": "A",
+              "rationale": "The tariff creates two deadweight-loss triangles of height $2: domestic overproduction from 10 to 20 tons (0.5 × $2 × 10 = $10) and lost consumption from 50 to 40 tons (0.5 × $2 × 10 = $10), totaling $20.",
+              "distractorNotes": {
+                "B": "The value $30 is the increase in domestic producer surplus, which is a transfer from consumers rather than deadweight loss.",
+                "C": "The value $40 is tariff revenue collected by the government (or double the DWL by omitting the 1/2 factor).",
+                "D": "Adding tariff revenue ($40) to the deadweight loss ($20) double-counts government revenue as lost welfare.",
+                "E": "The value $90 is the entire consumer surplus loss ($250 − $160), most of which is transferred to domestic producers ($30) and tariff revenue ($40)."
+              },
+              "topics": [
+                "MIC.2.INTERNATIONAL_TRADE_TARIFFS",
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ],
+              "figureIds": [
+                "mic-u2-f2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 45,
+          "calculator": "four-function",
+          "directions": "Answer both questions (1 Long question worth 10 raw points, 1 Short question worth 5 raw points). Label all axes, curves, prices, quantities, and shaded areas clearly.",
+          "items": [
+            {
+              "id": "mic-u2-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL",
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ],
+              "prompt": "The graph above shows the competitive market for artisan olive oil, where market demand is P = 40 − 0.5Q and market supply is P = 4 + 0.4Q (price in dollars per liter, quantity in liters per day). Before any government intervention, the market clears at Q* = 40 liters and P* = $20 per liter.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the pre-tax consumer surplus and producer surplus in this market. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates pre-tax consumer surplus as 0.5 × ($40 − $20) × 40 = $400."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates pre-tax producer surplus as 0.5 × ($20 − $4) × 40 = $320."
+                    }
+                  ],
+                  "answer": "Consumer surplus = $400; producer surplus = $320.",
+                  "steps": [
+                    "Demand choke price is $40 (at Q = 0); CS = 0.5 × (40 − 20) × 40 = $400.",
+                    "Supply intercept is $4 (at Q = 0); PS = 0.5 × (20 − 4) × 40 = $320."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Now suppose the regional government imposes a $9 per-liter excise tax collected legally from sellers. Draw a correctly labeled graph showing the supply shift (S + tax), the new equilibrium quantity Q_t, the price buyers pay P_b, the net price sellers receive P_s, and shaded regions for Tax Revenue and Deadweight Loss (DWL).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts supply vertically upward by $9 (to S + tax, intercept $13) and identifies Q_t = 30 liters."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly labels buyer price P_b = $25 on demand and net seller price P_s = $16 on original supply at Q_t = 30."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly shades both the Tax Revenue rectangle (from Q = 0 to 30 between $16 and $25) and the DWL triangle (between Q = 30 and 40)."
+                    }
+                  ],
+                  "answer": "Supply shifts up by $9 to P = 13 + 0.4Q, intersecting demand at Q_t = 30 liters, P_b = $25, and P_s = $16. Tax revenue is the rectangle [0, 30] × [$16, $25] and DWL is the triangle with vertices (30, 16), (30, 25), and (40, 20).",
+                  "steps": [
+                    "Set 40 − 0.5Q = 13 + 0.4Q → 0.9Q = 27 → Q_t = 30 liters.",
+                    "Buyer price P_b = 40 − 0.5(30) = $25; net seller price P_s = 25 − 9 = $16 (verified on S: 4 + 0.4(30) = $16).",
+                    "Shade Tax Revenue rectangle and DWL triangle cleanly (see answer figure)."
+                  ],
+                  "answerFigureIds": [
+                    "mic-u2-f4"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate each of the following after the $9 excise tax is imposed: (i) total government tax revenue, (ii) total tax burden paid by buyers versus sellers, and (iii) deadweight loss.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates total tax revenue as $9 × 30 = $270."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates buyer tax burden as ($25 − $20) × 30 = $150 and seller tax burden as ($20 − $16) × 30 = $120."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates deadweight loss as 0.5 × $9 × (40 − 30) = $45."
+                    }
+                  ],
+                  "answer": "(i) Tax revenue = $270. (ii) Buyers pay $150 ($5/liter × 30) and sellers pay $120 ($4/liter × 30). (iii) Deadweight loss = $45.",
+                  "steps": [
+                    "Tax revenue = t × Q_t = $9 × 30 = $270.",
+                    "Buyers' price rises $5 above $20 → buyer total tax = $5 × 30 = $150; sellers' net price falls $4 below $20 → seller total tax = $4 × 30 = $120.",
+                    "DWL = 0.5 × ($25 − $16) × (40 − 30) = 0.5 × 9 × 10 = $45."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Based on your tax-incidence numbers in part (c), state whether demand or supply is relatively more price inelastic between Q = 30 and Q = 40, and explain how the tax incidence would change if the $9 tax were instead legally collected from buyers rather than sellers.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies demand as relatively more inelastic than supply because buyers bear the larger share of the tax ($5 vs. $4 per liter, or $150 vs. $120)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that economic tax incidence (P_b = $25, P_s = $16, Q_t = 30) does NOT change if the tax is levied legally on buyers instead of sellers."
+                    }
+                  ],
+                  "answer": "Demand is relatively more price inelastic than supply because buyers bear the larger burden ($5 per liter vs. $4 per liter). Statutory incidence does not alter economic incidence: collecting the $9 tax legally from buyers shifts demand down by $9, producing the exact same Q_t = 30, P_b = $25, P_s = $16, and buyer/seller tax shares.",
+                  "steps": [
+                    "Compare per-unit tax burdens: buyers pay $5 > sellers' $4, proving demand is steeper/more inelastic here.",
+                    "State the invariance of tax incidence: shifting legal collection from sellers to buyers yields identical equilibrium quantity, buyer total price, seller net price, and DWL."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "mic-u2-f3"
+              ]
+            },
+            {
+              "id": "mic-u2-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ],
+              "prompt": "A metropolitan transit authority increases the price of a monthly commuter rail pass from $40 to $50. Following the fare hike, monthly pass sales decrease from 11,000 passes to 9,000 passes.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the midpoint formula, calculate the absolute value of the price elasticity of demand for monthly commuter passes. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets up midpoint percentage changes: %ΔQ = −2,000 / 10,000 = −20% and %ΔP = +10 / 45 = +22.22% (2/9)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates |E_d| = 0.20 ÷ (2/9) = 0.90."
+                    }
+                  ],
+                  "answer": "|E_d| = 0.90.",
+                  "steps": [
+                    "Midpoint Q = (11,000 + 9,000)/2 = 10,000 → %ΔQ = −2,000 / 10,000 = −0.20.",
+                    "Midpoint P = ($40 + $50)/2 = $45 → %ΔP = +$10 / $45 = +2/9 ≈ +0.2222.",
+                    "|E_d| = 0.20 ÷ (2/9) = 0.90."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate total monthly pass revenue before and after the fare increase, and explain how this change confirms your elasticity result from part (a).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates initial TR = $440,000 and new TR = $450,000 (an increase of $10,000)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that rising price causing total revenue to increase confirms demand is price inelastic (|E_d| = 0.90 < 1)."
+                    }
+                  ],
+                  "answer": "Total revenue rises from $440,000 ($40 × 11,000) to $450,000 ($50 × 9,000), a gain of $10,000. Because price and total revenue moved in the same direction, this confirms demand is price inelastic (|E_d| < 1).",
+                  "steps": [
+                    "Initial TR = $40 × 11,000 = $440,000; new TR = $50 × 9,000 = $450,000.",
+                    "By the total-revenue test, higher P leading to higher TR confirms inelastic demand (|E_d| = 0.90 < 1)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Over the same period, downtown garage parking volume rose by 15% even though garage prices did not change. State the sign of the cross-price elasticity between rail passes and downtown parking and classify the two services.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States cross-price elasticity is positive (+0.675 using midpoint %ΔP_rail = 22.22%, or simply > 0) and classifies rail passes and downtown parking as substitutes."
+                    }
+                  ],
+                  "answer": "Cross-price elasticity is positive (XED = +15% / +22.22% ≈ +0.68 > 0), which classifies commuter rail passes and downtown parking as substitutes.",
+                  "steps": [
+                    "Higher rail fares caused more commuters to drive and park downtown (+15% quantity demanded).",
+                    "Positive cross-price elasticity identifies substitutes."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

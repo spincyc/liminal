@@ -1,0 +1,501 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: American Political Ideologies and Beliefs",
+  "author": "usgov-units-author",
+  "directions": "This Unit 4 practice test contains 15 multiple-choice questions (22 minutes) and 2 free-response questions: 1 Concept Application (3 points) and 1 Quantitative Analysis (4 points) in 40 minutes (62 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "usgov-u4-f1",
+      "alt": "Grouped bar chart of a simulated national survey (n = 1,200 adult citizens, margin of error ±3.0%) showing policy support by ideology. Expand Federal Health Subsidies: Liberal 82%, Moderate 58%, Conservative 26%. Raise Federal Transit Funding: Liberal 74%, Moderate 64%, Conservative 52%. Cut Federal Business Regulations: Liberal 22%, Moderate 46%, Conservative 78%.",
+      "caption": "Simulated national public-opinion survey: support for three federal policies by political ideology."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-u4-s1",
+      "title": "Simulated Statewide Gubernatorial Pre-Election Poll",
+      "text": "Note: Simulated public-opinion poll created for practice.\n\nMethodology: Telephone and online probability survey of n = 800 randomly selected likely voters conducted October 10–14. Weighted by age, education, region, and past turnout. Sampling margin of error: ±3.5 percentage points at the 95% confidence level.\n\n| Candidate / Choice | Share of Likely Voters |\n| --- | --- |\n| Candidate North | 49% |\n| Candidate South | 46% |\n| Undecided | 5% |"
+    },
+    {
+      "id": "usgov-u4-s2",
+      "title": "Simulated National Policy Survey by Political Ideology",
+      "text": "Note: Simulated public-opinion dataset created for practice. Respondents (n = 1,200 adult citizens, random probability sample, overall margin of error ±3.0%) indicated whether they favored or opposed three federal policy proposals.",
+      "figureIds": [
+        "usgov-u4-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-u4-mc01",
+              "prompt": "Given the ±3.5 percentage-point margin of error in the gubernatorial poll, what is the maximum plausible share of likely voters supporting Candidate North at the 95% confidence level?",
+              "choices": [
+                "45.5%",
+                "49.5%",
+                "52.5%",
+                "56.0%"
+              ],
+              "key": "C",
+              "rationale": "Adding the ±3.5% margin of error to Candidate North's 49% estimate yields a 95% confidence interval from 45.5% to 52.5%.",
+              "distractorNotes": {
+                "A": "Subtracts the margin of error (49% − 3.5%) to find the lower bound rather than the upper bound.",
+                "B": "Adds 3.5% to Candidate South (46%) instead of adding 3.5% to Candidate North (49%).",
+                "D": "Adds twice the margin of error (7.0 percentage points) rather than a single ±3.5% interval."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ],
+              "stimulusId": "usgov-u4-s1"
+            },
+            {
+              "id": "usgov-u4-mc02",
+              "prompt": "Which conclusion about the statewide race is best supported by the polling data and margin of error shown above?",
+              "choices": [
+                "Candidate North holds a statistically clear lead exceeding the sampling margin.",
+                "All undecided voters will split evenly between both candidates on Election Day.",
+                "The survey's random sample of 800 voters is invalid unless 50% of all residents respond.",
+                "The two candidates are in a statistical tie because their confidence intervals overlap."
+              ],
+              "key": "D",
+              "rationale": "Because Candidate North's interval (45.5%–52.5%) overlaps substantially with Candidate South's interval (42.5%–49.5%), the 3-point difference is indistinguishable from random sampling error.",
+              "distractorNotes": {
+                "A": "Candidate North's 3-point edge (49% vs. 46%) falls inside the ±3.5% margin of error, creating overlapping intervals (45.5–52.5% vs. 42.5–49.5%).",
+                "B": "Polls offer a snapshot of current preferences and cannot predict how undecided respondents will ultimately cast ballots.",
+                "C": "Scientific probability polls achieve ±3.5% precision with roughly 800–1,000 randomly selected respondents regardless of total state population."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ],
+              "stimulusId": "usgov-u4-s1"
+            },
+            {
+              "id": "usgov-u4-mc03",
+              "prompt": "Which institution is widely documented by political scientists as the earliest and strongest agent of political socialization shaping a young person's baseline party identification?",
+              "choices": [
+                "Federal circuit appellate courts",
+                "The immediate family household",
+                "Congressional conference committees",
+                "Corporate trade lobbying firms"
+              ],
+              "key": "B",
+              "rationale": "Children absorb basic political attitudes, civic trust, and party leans early in life through everyday discussions and cues inside the family.",
+              "distractorNotes": {
+                "A": "Federal courts resolve legal disputes and rarely interact directly with children during early political development.",
+                "C": "Conference committees reconcile House and Senate bills rather than socializing young citizens into political values.",
+                "D": "Lobbying firms focus on persuading lawmakers and agencies rather than forming children's foundational political beliefs."
+              },
+              "topics": [
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc04",
+              "prompt": "Citizens who came of age during the Great Depression retained higher lifelong support for federal social-insurance programs than cohorts raised during later economic booms. Which phenomenon does this illustrate?",
+              "choices": [
+                "A lifecycle aging effect",
+                "A sample weighting adjustment",
+                "A lasting generational effect",
+                "A partisan realignment mandate"
+              ],
+              "key": "C",
+              "rationale": "A generational effect occurs when a major shared political or economic event—such as the Great Depression or a major war—leaves a lasting ideological imprint on people entering adulthood at that time.",
+              "distractorNotes": {
+                "A": "Lifecycle effects reflect shifts tied to moving through personal stages like college, parenting, or retirement rather than shared historical events.",
+                "B": "Weighting adjusts polling responses mathematically to match census demographics rather than explaining historical attitude shifts.",
+                "D": "Realignment describes a durable shift in party coalitions across elections, not specifically how a single historical event shapes one age cohort."
+              },
+              "topics": [
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc05",
+              "prompt": "Which pairing correctly matches two core American political values widely shared across ideological lines despite fierce disagreement over policy details?",
+              "choices": [
+                "Individualism and equality of opportunity",
+                "Hereditary aristocracy and state monopolies",
+                "Mandatory income equality and press censorship",
+                "Parliamentary fusion and compulsory voting"
+              ],
+              "key": "A",
+              "rationale": "Core American civic values include individualism, equality of opportunity, free enterprise, rule of law, and limited government—even when liberals and conservatives dispute how to balance them.",
+              "distractorNotes": {
+                "B": "American political culture rejects hereditary class rule and centralized state ownership of industry.",
+                "C": "American culture emphasizes equal opportunity rather than guaranteed identical incomes, and prizes press freedom.",
+                "D": "The United States uses constitutional separation of powers and voluntary voter participation."
+              },
+              "topics": [
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc06",
+              "prompt": "A local radio host asks listeners to dial in during morning drive time to vote on whether city property taxes should be repealed. Why will this poll fail to produce scientifically reliable public-opinion estimates?",
+              "choices": [
+                "Telephone surveys cannot compute percentage shares without census approval.",
+                "Margin of error applies exclusively to national presidential election polls.",
+                "City tax referendums violate the First Amendment ban on public opinion tracking.",
+                "Self-selected callers create a biased, non-random sample."
+              ],
+              "key": "D",
+              "rationale": "Opt-in call-in polls suffer from severe self-selection bias because only strongly opinionated listeners of that specific program bother to call, violating equal-probability random sampling.",
+              "distractorNotes": {
+                "A": "Scientific telephone and mixed-mode polls compute valid percentages routinely when they use random probability sampling.",
+                "B": "Sampling margin of error applies to any random probability sample, whether local, state, or national.",
+                "C": "The First Amendment protects public-opinion polling and civic commentary rather than restricting them."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc07",
+              "prompt": "A campaign pollster conducts a baseline survey ten months before an election to gauge candidate name recognition and key voter concerns. What type of poll is this?",
+              "choices": [
+                "An Election Day exit poll",
+                "A benchmark poll",
+                "A daily tracking poll",
+                "A straw focus poll"
+              ],
+              "key": "B",
+              "rationale": "Campaigns commission an initial benchmark poll early in the race to establish baseline voter awareness, favorability, and issue priorities before launching paid messaging.",
+              "distractorNotes": {
+                "A": "Exit polls interview voters immediately after they leave polling places on Election Day.",
+                "C": "Tracking polls run continuously over short rolling windows late in a campaign to chart momentum.",
+                "D": "Straw polls are informal non-scientific votes rather than structured early campaign baseline surveys."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc08",
+              "prompt": "Two national polls conducted during the same week ask voters about public transit funding: Poll 1 asks whether citizens favor 'investing in cleaner commuter rail,' while Poll 2 asks whether they favor 'raising gasoline taxes to subsidize rail.' Poll 1 shows 68% support, whereas Poll 2 shows 39%. Which polling issue best explains the 29-point gap?",
+              "choices": [
+                "Insufficient national sample size",
+                "Constitutional redistricting shifts",
+                "Question-wording framing bias",
+                "Midterm voter drop-off rates"
+              ],
+              "key": "C",
+              "rationale": "Highlighting an appealing benefit ('cleaner commuter rail') versus an explicit cost ('raising gasoline taxes') illustrates how loaded or asymmetric question wording dramatically shifts measured support.",
+              "distractorNotes": {
+                "A": "Sample size affects the width of the margin of error rather than causing a systematic 29-point directional shift.",
+                "B": "Legislative district lines do not alter wording effects inside two concurrent national surveys.",
+                "D": "Turnout drop-off explains election participation differences, not divergent answers to two differently worded questions."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc09",
+              "prompt": "A voter favors legalizing adult marijuana use, opposes government surveillance of personal phones, and also supports eliminating federal business regulations and cutting corporate taxes. Which political ideology best fits this combination of views?",
+              "choices": [
+                "Libertarian ideology",
+                "Modern liberal",
+                "Traditional conservative",
+                "Social democratic"
+              ],
+              "key": "A",
+              "rationale": "Libertarians consistently favor minimal government intervention in BOTH personal/social choices and economic markets, prioritizing individual liberty across both spheres.",
+              "distractorNotes": {
+                "B": "Modern liberals generally support personal privacy liberties alongside stronger federal economic regulation and social safety nets.",
+                "C": "Conservatives generally favor lower taxes and deregulation alongside greater support for traditional social order and law enforcement.",
+                "D": "Social democrats favor robust public social welfare and active government regulation of private markets."
+              },
+              "topics": [
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc10",
+              "prompt": "Which statement best contrasts modern American liberal and conservative views on federal social welfare programs?",
+              "choices": [
+                "Liberals seek to abolish Social Security completely; conservatives want federal wage controls nationwide.",
+                "Liberals oppose all state education funding; conservatives demand uniform national school curricula.",
+                "Liberals reject any federal civil-rights statutes; conservatives favor expanding federal regulatory bureaus.",
+                "Liberals favor federal safety nets to expand equality; conservatives favor private charity and state discretion."
+              ],
+              "key": "D",
+              "rationale": "Modern liberals view federal programs like Medicaid and food assistance as essential tools for equal opportunity, whereas conservatives emphasize individual initiative, market solutions, private charity, and state-level block grants.",
+              "distractorNotes": {
+                "A": "That reverses typical ideological positions: modern liberals strongly defend Social Security while conservatives oppose federal wage controls.",
+                "B": "Conservatives generally favor local and state curriculum autonomy rather than uniform federal school mandates.",
+                "C": "Modern liberals support federal civil-rights enforcement, whereas conservatives typically seek to limit federal bureaucratic scope."
+              },
+              "topics": [
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc11",
+              "prompt": "How do economic policy recommendations under Keynesian economics differ from supply-side economics during an economic recession?",
+              "choices": [
+                "Keynesians raise income taxes to shrink demand; supply-siders expand federal hiring to boost wages.",
+                "Keynesians boost demand via federal spending; supply-siders cut taxes and regulations to spur investment.",
+                "Keynesians abolish the Federal Reserve Board; supply-siders replace private banks with federal agencies.",
+                "Keynesians rely strictly on tariffs; supply-siders rely strictly on federal price freezes."
+              ],
+              "key": "B",
+              "rationale": "Keynesian fiscal theory emphasizes stimulating aggregate demand through increased government spending during downturns, while supply-side theory prioritizes lower marginal tax rates and deregulation to expand production and investment.",
+              "distractorNotes": {
+                "A": "Keynesian policy cuts taxes or boosts federal spending during recessions rather than raising taxes to shrink demand.",
+                "C": "Neither mainstream Keynesian nor supply-side policy calls for abolishing private banks or nationalizing commercial lending.",
+                "D": "Supply-side economists oppose price freezes and favor lower marginal tax rates and reduced regulatory burdens."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc12",
+              "prompt": "Which government institution independently conducts monetary policy by adjusting benchmark interest rates and buying or selling Treasury securities?",
+              "choices": [
+                "The Congressional Budget Office",
+                "The House Ways and Means Committee",
+                "The Federal Reserve System",
+                "The Office of Management and Budget"
+              ],
+              "key": "C",
+              "rationale": "The Federal Reserve—insulated from direct election cycles through long staggered Board terms—manages the money supply and interest rates to promote price stability and maximum employment.",
+              "distractorNotes": {
+                "A": "The CBO provides nonpartisan fiscal cost estimates for proposed congressional legislation rather than setting interest rates.",
+                "B": "Ways and Means writes federal tax legislation (fiscal policy), not central-bank monetary policy.",
+                "D": "The OMB helps the president prepare the executive budget proposal and review agency regulations, not manage the money supply."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc13",
+              "prompt": "When inflation accelerates sharply above 2%, what monetary action does the Federal Reserve typically take to cool price increases?",
+              "choices": [
+                "Raise target interest rates to slow borrowing and curb spending.",
+                "Lower target interest rates to expand business loans and spending.",
+                "Pass a federal balanced-budget amendment to cut entitlement checks.",
+                "Buy massive volumes of Treasury bonds to inject new bank cash."
+              ],
+              "key": "A",
+              "rationale": "Raising benchmark interest rates makes loans more expensive for households and firms, cooling excess aggregate demand and curbing inflationary pressure.",
+              "distractorNotes": {
+                "B": "Lowering interest rates stimulates additional borrowing and demand, which accelerates rather than cools inflation.",
+                "C": "Constitutional amendments and entitlement funding belong to Congress and the states, not the Federal Reserve.",
+                "D": "Purchasing Treasury bonds expands the money supply to fight recession; selling bonds contracts liquidity to curb inflation."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc14",
+              "prompt": "A national poll shows that a majority of voters simultaneously support cutting federal income taxes and increasing federal funding for Medicare and public bridges. What does this pattern highlight about American public opinion?",
+              "choices": [
+                "American voters uniformly follow strict libertarian balanced-budget rules.",
+                "Public opinion polls are banned from asking more than one budget question.",
+                "Federal deficits disappear automatically whenever both taxes fall and spending rises.",
+                "Voters often hold inconsistent policy preferences across fiscal trade-offs."
+              ],
+              "key": "D",
+              "rationale": "Political scientists note that many citizens are 'ideologically conservative' in favoring lower taxes and smaller government in the abstract yet 'operationally liberal' in supporting specific costly federal benefits.",
+              "distractorNotes": {
+                "A": "Supporting higher Medicare and bridge spending conflicts with strict libertarian opposition to federal entitlement expansion.",
+                "B": "Polls routinely measure trade-offs across multiple fiscal items without any legal restriction.",
+                "C": "Cutting taxes while raising outlays increases—rather than eliminates—the federal budget deficit."
+              },
+              "topics": [
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY",
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-u4-mc15",
+              "prompt": "Why do lawmakers and presidents pay particular attention to the demographic weighting and likely-voter screening described in a poll's methodology statement?",
+              "choices": [
+                "Federal law requires Congress to vote strictly in line with any poll exceeding 60%.",
+                "Unweighted raw responses can overrepresent certain groups and misread the actual electorate.",
+                "Weighting eliminates sampling margin of error down to exactly zero percent.",
+                "Likely-voter screens ensure that citizens under age 18 are included in turnout counts."
+              ],
+              "key": "B",
+              "rationale": "Because certain age, education, or partisan groups answer surveys at different rates—and not every adult votes—weighting to census benchmarks and screening for likely voters improve accuracy.",
+              "distractorNotes": {
+                "A": "Public opinion polls have zero binding legal authority over congressional floor votes.",
+                "C": "Even well-weighted random polls always carry a nonzero sampling margin of error.",
+                "D": "Likely-voter screens narrow a sample to eligible adult citizens most likely to cast ballots, excluding non-voters and minors."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Concept Application, 3 points, ~20 minutes) and Question 2 (Quantitative Analysis, 4 points, ~20 minutes) clearly by labeled subpart. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-u4-fr1",
+              "type": "CA",
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY",
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY"
+              ],
+              "prompt": "Following a sharp rise in consumer prices alongside slower small-business hiring, Congress debates two competing economic packages. One coalition proposes a $90 billion federal infrastructure and childcare-subsidy bill funded through higher top marginal corporate tax rates. A rival coalition proposes cutting federal business tax rates by five percentage points and repealing several federal workplace compliance rules. Meanwhile, the Federal Reserve Board announces a half-point increase in its benchmark short-term interest rate.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the economic philosophy reflected by the rival coalition's proposal to cut business taxes and repeal federal compliance rules, and explain how its supporters expect it to stimulate hiring.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies supply-side economics (or conservative free-market fiscal ideology) AND explains that lowering business tax rates and regulatory costs increases private capital available for investment, expansion, and new hiring."
+                    }
+                  ],
+                  "answer": "The rival coalition's proposal reflects supply-side economics. Supporters argue that reducing business taxes and federal regulatory burdens lowers operating costs and leaves firms more capital to reinvest in equipment, production, and new employee hiring.",
+                  "steps": [
+                    "Name supply-side economics.",
+                    "Connect lower tax rates and deregulation directly to private business investment and job creation."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the Federal Reserve's interest-rate hike operates differently from the two congressional fiscal packages in addressing inflation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the Federal Reserve is using independent monetary policy (raising benchmark interest rates to slow borrowing, curb consumer/business spending, and cool inflation), whereas congressional taxing and spending bills represent fiscal policy enacted through the legislative process."
+                    }
+                  ],
+                  "answer": "The Federal Reserve is exercising independent monetary policy rather than congressional fiscal policy: by raising benchmark interest rates, it increases borrowing costs across banks, households, and firms to cool excess demand and slow inflation without waiting for bicameral legislation.",
+                  "steps": [
+                    "Contrast monetary policy (Federal Reserve interest rates/money supply) with fiscal policy (Congress taxing and spending).",
+                    "State how higher interest rates cool inflationary demand."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why a conflict could emerge between the first coalition's Keynesian spending proposal and the Federal Reserve's inflation-fighting goal.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that pumping $90 billion in new federal infrastructure and subsidy spending into the economy stimulates aggregate demand, which can add upward pressure on prices and work against the Federal Reserve's effort to cool inflation via higher interest rates."
+                    }
+                  ],
+                  "answer": "Adding $90 billion in federal infrastructure and childcare spending stimulates aggregate demand, which could push consumer prices higher and force the Federal Reserve to keep interest rates elevated longer—creating direct policy tension between fiscal expansion and monetary tightening.",
+                  "steps": [
+                    "Link expansionary Keynesian demand stimulus to potential upward price pressure.",
+                    "Explain how that pulls against contractionary monetary tightening by the Fed."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-u4-fr2",
+              "type": "QA",
+              "stimulusId": "usgov-u4-s2",
+              "topics": [
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY",
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ],
+              "prompt": "Use the bar chart showing support for three federal policies by political ideology to answer parts (a)–(d).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the policy proposal that received majority support (above 50%) from all three ideological groups.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies Raise Federal Transit Funding (74% Liberal, 64% Moderate, 52% Conservative)."
+                    }
+                  ],
+                  "answer": "Raise Federal Transit Funding was the only policy supported by a majority of all three ideological groups (74% of liberals, 64% of moderates, and 52% of conservatives).",
+                  "steps": [
+                    "Check which policy group has every bar above 50%: Raise Federal Transit Funding."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compare the size of the ideological gap between liberals and conservatives on Expand Federal Health Subsidies versus Raise Federal Transit Funding using exact percentages from the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately calculates BOTH gaps: a 56 percentage-point gap on Expand Federal Health Subsidies (82% − 26%) compared with a much smaller 22 percentage-point gap on Raise Federal Transit Funding (74% − 52%)."
+                    }
+                  ],
+                  "answer": "The liberal-conservative gap is 56 percentage points on Expand Federal Health Subsidies (82% liberal vs. 26% conservative), more than double the 22 percentage-point gap on Raise Federal Transit Funding (74% liberal vs. 52% conservative).",
+                  "steps": [
+                    "Health Subsidies gap: 82% − 26% = 56 percentage points.",
+                    "Transit Funding gap: 74% − 52% = 22 percentage points."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the pattern across Expand Federal Health Subsidies and Cut Federal Business Regulations reflects core ideological differences between liberals and conservatives over the role of government.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that liberals (82% for health subsidies, 22% for deregulation) favor active federal intervention to expand social safety nets and regulate markets, whereas conservatives (78% for deregulation, 26% for health subsidies) favor limited federal intervention, free enterprise, and reduced regulatory burdens."
+                    }
+                  ],
+                  "answer": "The mirror-image results reflect competing views of government's proper role: liberals strongly favor federal intervention to expand healthcare access (82%) and retain marketplace rules (only 22% favor cutting regulations), whereas conservatives favor free-market deregulation (78%) and resist expanding federal social-welfare subsidies (26%).",
+                  "steps": [
+                    "Link liberal bars to active federal welfare and marketplace regulation.",
+                    "Link conservative bars to limited federal social programs and free-market deregulation."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one reason why a congressional strategist should be cautious before concluding from this chart that a clear majority of conservatives support raising federal transit funding.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid polling-methodology caution—specifically that conservative support is 52%, and because the overall margin of error is ±3.0% (and subgroup margins of error for conservatives alone are even wider than ±3.0%), true conservative support could fall below 50% (e.g., 49% or lower); OR notes that question wording omits specific tax/funding trade-offs."
+                    }
+                  ],
+                  "answer": "Conservative support stands at 52%, which is within the ±3.0% overall margin of error—and because conservatives form a smaller subgroup of the 1,200-person sample, their subgroup margin of error is even wider than ±3.0%, meaning actual support among conservatives could be below 50%.",
+                  "steps": [
+                    "Check 52% against ±3.0% (49%–55%) and note that subgroup margins of error exceed the full-sample margin."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "fr-factor-markets-and-market-failure",
+  "kind": "fr-archetype",
+  "title": "Factor Markets and Market Failure FR Workshop",
+  "author": "mic-fr-author",
+  "summary": "How to score full points on Units 5–6 Long and Short AP® Microeconomics free-response questions: side-by-side competitive labor markets, monopsony diagrams with MRC > S_L and minimum wages, MSB/MSC externality diagrams with the DWL arrowhead rule, public-good vertical summation, and Lorenz/tax-incidence proofs.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "mic-fr-factor-markets-and-market-failure-g1",
+      "alt": "Positive consumption externality blueprint showing MPB = 50 − Q, dashed MSB = 70 − Q, MPC = MSC = 10 + Q, unregulated (20, $30), social optimum (30, $40), MSB(20) = $50, and shaded DWL triangle pointing right toward Q_s = 30.",
+      "caption": "Positive externality blueprint: DWL triangle always points toward Q_s"
+    }
+  ],
+  "sections": [
+    {
+      "id": "archetype-anatomy",
+      "title": "Rubric essentials for factor markets and externalities",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 5 and Unit 6 free-response questions reward crisp precision: knowing whether a labor employer is a wage taker (horizontal MRC = W*) or a monopsony (MRC strictly above S_L), choosing the right externality curve split (MSB vs. MPB for consumption, MSC vs. MPC for production), and pointing the DWL triangle toward Q_s."
+        },
+        {
+          "type": "figure",
+          "id": "mic-fr-factor-markets-and-market-failure-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Three rapid checks on every Unit 5–6 FR",
+          "text": "(1) Labor markets: axes are Wage (W) and Quantity of Labor (L)—never Price and Quantity of output. (2) Monopsony: find L_m at MRC = MRP_L first, then drop vertically down to S_L for W_m. (3) Externalities: verify whether Q_m > Q_s (overproduction → Pigouvian tax, DWL points LEFT) or Q_m < Q_s (underproduction → Pigouvian subsidy, DWL points RIGHT)."
+        },
+        {
+          "type": "model",
+          "prompt": "Justify why a monopsony's MRC curve lies strictly above its labor supply curve S_L.",
+          "text": "Because a non-discriminating monopsony faces the entire upward-sloping market labor supply curve and must pay one uniform wage to all workers, offering a higher wage to attract one additional worker requires raising the wage paid to all previously hired workers as well. Therefore, marginal resource cost equals the new worker's wage plus the raise paid to existing workers, placing MRC strictly above S_L."
+        },
+        {
+          "type": "trap",
+          "text": "Setting a Pigouvian tax equal to P_s − P_m (the equilibrium price change) instead of MSC − MPC (the full vertical external cost gap).",
+          "fix": "Because tax incidence splits between buyers and sellers, equilibrium price rises by LESS than the tax; the Pigouvian tax must equal the FULL vertical distance between MSC and MPC at Q_s."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In a positive consumption externality market, MPB = 50 − Q, MSB = 70 − Q, and MPC = MSC = 10 + Q. Find Q_m, Q_s, DWL, and the exact per-unit Pigouvian subsidy.",
+          "answer": "Q_m = 20, Q_s = 30, DWL = $100, and Pigouvian subsidy = $20 per unit.",
+          "steps": [
+            "Private equilibrium (MPB = MPC): 50 − Q = 10 + Q → Q_m = 20, P_m = $30.",
+            "Social optimum (MSB = MSC): 70 − Q = 10 + Q → Q_s = 30, P_s = $40.",
+            "MEB = $70 − $50 = $20/unit → DWL = 0.5 × $20 × (30 − 20) = $100; Pigouvian subsidy = $20/unit."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-fr-factor-markets-and-market-failure-c1",
+          "see": "archetype-anatomy",
+          "prompt": "A competitive labor firm currently employs 10 workers at W = $25/hr where MRP_L = $25. If a new labor-saving machine lowers workers' marginal product across the firm without changing market wage W = $25, what happens on the firm's labor graph?",
+          "hint": "Determine whether lower MP_L shifts MRP_L or shifts the horizontal MRC line.",
+          "answer": "The firm's MRP_L curve shifts LEFTWARD along the unchanged horizontal MRC = $25 line, causing the firm to hire fewer than 10 workers.",
+          "steps": [
+            "Lower MP_L lowers MRP_L = MP_L × P at every worker count → MRP_L shifts left.",
+            "Competitive wage $25 is unchanged → fewer workers hired."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-fr-factor-markets-and-market-failure-c2",
+          "see": "archetype-anatomy",
+          "prompt": "Two residents value a non-excludable village park at marginal benefits of $18 and $14 for the 1st acre, and $10 and $7 for the 2nd acre. If each acre has constant MSC = $20, how many acres are socially optimal?",
+          "hint": "Vertically sum individual marginal benefits for each acre before comparing to MSC = $20.",
+          "answer": "1 acre is socially optimal: MSB(1st) = $18 + $14 = $32 ≥ $20, whereas MSB(2nd) = $10 + $7 = $17 < $20.",
+          "steps": [
+            "Vertical sum: 1st acre MSB = $32 ≥ $20 (provide); 2nd acre MSB = $17 < $20 (stop)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete Factor Markets and Market Failure practice set (60 min)",
+              "ref": "test:fr-factor-markets-and-market-failure"
+            },
+            {
+              "label": "Unit 5 review",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 6 review",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

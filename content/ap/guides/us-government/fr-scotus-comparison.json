@@ -1,0 +1,110 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-scotus-comparison",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: SCOTUS Comparison (Q3)",
+  "author": "usgov-fr-guide-author",
+  "summary": "How to earn 4 of 4 raw points in 20 minutes on Question 3 (SCOTUS Comparison): identifying exact shared constitutional clauses, executing two-part similar-or-different case comparisons, and explaining institutional responses.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "pattern",
+      "title": "Anatomy of a SCOTUS Comparison prompt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 3 describes a real federal or state court decision you are NOT expected to have memorized beforehand and pairs it with one of the 14 required landmark Supreme Court cases. You have 20 minutes (no calculator) to earn 4 atomic points across three subparts."
+        },
+        {
+          "type": "table",
+          "caption": "Standard 4-point SCOTUS Comparison rubric structure.",
+          "head": [
+            "Subpart",
+            "Points",
+            "Task",
+            "What earns credit"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "1",
+              "Identify the constitutional clause or provision shared by both cases",
+              "Name the exact amendment AND specific clause (e.g., First Amendment Establishment Clause, not merely 'First Amendment')"
+            ],
+            [
+              "(b)",
+              "2 (1 + 1)",
+              "Explain how the facts/holding of the required case lead to a SIMILAR or DIFFERENT holding in the non-required case",
+              "Row 1: accurate holding & reasoning of the required case. Row 2: explicit comparison linking that reasoning to the non-required case's facts and outcome."
+            ],
+            [
+              "(c)",
+              "1",
+              "Explain an institutional, state, or interest-group response/impact",
+              "Name a concrete constitutionally valid action (Congress amending a statute, state adjusting policy, interest group filing amicus briefs or test cases)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Critical traps and model comparison wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing only 'the First Amendment' or 'the Fourteenth Amendment' in part (a) when the clause distinction matters.",
+          "fix": "Always name the exact clause: Establishment Clause vs. Free Exercise Clause vs. Free Speech Clause vs. Freedom of the Press; Fourteenth Amendment Due Process Clause (incorporation) vs. Equal Protection Clause (civil rights/redistricting)."
+        },
+        {
+          "type": "trap",
+          "text": "Summarizing the required case cleanly in part (b) but forgetting to explicitly compare it to the non-required case—losing 1 of the 2 points.",
+          "fix": "Always write two explicit sentences in part (b): Sentence 1 begins 'In [Required Case], the Supreme Court held that... because...' Sentence 2 begins 'Similarly [or By contrast], in [Non-Required Case], the facts involved... leading the Court to...'"
+        },
+        {
+          "type": "model",
+          "prompt": "Model two-point part (b) comparison paragraph:",
+          "text": "In United States v. Lopez (1995), the Supreme Court struck down the Gun-Free School Zones Act because possessing a firearm near a school was non-economic local conduct that exceeded Congress's Commerce Clause authority. Similarly, in United States v. Morrison (2000), although Congress gathered data about aggregate productivity impacts, gender-motivated violence remained non-economic local crime reserved to state courts, leading the Court to strike down the federal civil remedy on the same Commerce Clause limit."
+        },
+        {
+          "type": "example",
+          "prompt": "Worked mini-model: Suppose a prompt pairs a non-required state case striking down a mandatory school-led morning scripture reading with Engel v. Vitale (1962). State the exact part (a) clause and the core part (b) bridge.",
+          "answer": "Clause: First Amendment Establishment Clause (applied to states via the Fourteenth Amendment Due Process Clause). Bridge: Just as Engel barred New York from composing and sponsoring a voluntary classroom prayer, mandating daily state-organized scripture readings places public-school institutional backing behind religious devotion, violating Establishment Clause neutrality.",
+          "steps": [
+            "Name the exact First Amendment Establishment Clause (plus 14th Amendment application).",
+            "Pair Engel's anti-sponsorship holding directly with the non-required scripture-reading facts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take SCOTUS Comparison workshop set (3 Qs, 60 min)",
+              "ref": "test:fr-scotus-comparison"
+            },
+            {
+              "label": "SCOTUS Comparison workshop answer key",
+              "ref": "key:fr-scotus-comparison"
+            },
+            {
+              "label": "Master 14 SCOTUS cases reference",
+              "ref": "guide:foundational-documents-and-cases"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

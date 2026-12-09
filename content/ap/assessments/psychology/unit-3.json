@@ -1,0 +1,493 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Development and Learning",
+  "author": "psy-units-author",
+  "directions": "This Unit 3 practice test contains 15 multiple-choice questions (20 minutes) and 1 Article Analysis Question (AAQ, 7 points, 25 minutes; 45 minutes total). No calculator is permitted. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-u3-f1",
+      "alt": "Line graph of four operant reinforcement cumulative records plotting cumulative responses from 0 to 85 against elapsed time from 0 to 10 minutes. Curve 1 rises steeply and smoothly to 80 at 9 min; Curve 2 rises in stair steps with brief flat pauses reaching 70 at 10 min; Curve 3 rises at a steady moderate line to 45 at 10 min; Curve 4 shows four repeated concave upward scallops ending at 10, 20, 30, and 40 responses.",
+      "caption": "Cumulative response curves across four intermittent reinforcement schedules."
+    },
+    {
+      "id": "psy-u3-f2",
+      "alt": "Scatterplot of simulated observational data plotting parent-child conversational turns per hour (10 to 60) on the x-axis against toddler productive vocabulary (100 to 450 words) on the y-axis, showing 12 plotted representative points trending strongly upward around a dashed line with r = +0.89.",
+      "caption": "Simulated observational study: conversational turns per hour versus 24-month toddler vocabulary."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-u3-s1",
+      "title": "Cumulative Response Records Across Reinforcement Schedules",
+      "text": "Behavioral psychologists trained four groups of pigeons to peck an illuminated key under four distinct partial reinforcement schedules and recorded cumulative pecks over a 10-minute session.",
+      "figureIds": [
+        "psy-u3-f1"
+      ]
+    },
+    {
+      "id": "psy-u3-s2",
+      "title": "Simulated Study Summary: Home Conversational Turns and Toddler Vocabulary",
+      "text": "Note: This is an original simulated peer-reviewed study summary created for practice.\n\nBackground: Developmental psychologists examined whether back-and-forth parent-child conversational turns in everyday home life correlate with toddler productive vocabulary size at age 24 months.\n\nParticipants and Sampling: Researchers recruited 72 English-speaking families from two suburban pediatric clinics serving mostly college-educated households. Parents provided written informed consent for themselves and their toddlers after an Institutional Review Board (IRB) reviewed the privacy protocol. Families were told their audio recordings would be stored under anonymous numeric codes and deleted after transcription.\n\nProcedure and Measures: Each toddler wore a lightweight audio recorder clipped to a vest for one full weekend day (10 waking hours) at home. Trained coders blind to family demographics counted back-and-forth conversational turns, operationally defined as an adult utterance followed within 5 seconds by a toddler vocalization (or vice versa). One week later, parents completed a standardized 600-word vocabulary checklist; productive vocabulary was operationally defined as the total number of listed words the parent reported the child spontaneously speaking.\n\nResults: Across all 72 families (with 12 representative families plotted in the scatterplot), conversational turns averaged 33.4 per hour (SD = 12.1) and toddler vocabulary averaged 268 words (SD = 84). Conversational turns per hour correlated strongly and positively with toddler productive vocabulary, r = +0.89, p < 0.001. In a press briefing, a media writer claimed the study proved that increasing parent talk causes toddlers to double their vocabulary.",
+      "figureIds": [
+        "psy-u3-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-u3-mc01",
+              "prompt": "On the cumulative response graph, which curve displays the classic post-reinforcement pause-and-burst staircase pattern produced by a fixed-ratio (FR) schedule?",
+              "choices": [
+                "Curve 2",
+                "Curve 4",
+                "Curve 1",
+                "Curve 3"
+              ],
+              "key": "A",
+              "rationale": "Fixed-ratio schedules generate rapid bursts of responses followed by brief flat pauses immediately after each reinforcer is earned, producing the step-like pattern of Curve 2.",
+              "distractorNotes": {
+                "B": "Curve 4 exhibits concave upward scallops peaking right before fixed time intervals, typical of a fixed-interval (FI) schedule.",
+                "C": "Curve 1 rises steeply and smoothly without pauses, characteristic of a variable-ratio (VR) schedule.",
+                "D": "Curve 3 rises steadily at a moderate constant slope, characteristic of a variable-interval (VI) schedule."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ],
+              "stimulusId": "psy-u3-s1"
+            },
+            {
+              "id": "psy-u3-mc02",
+              "prompt": "Based on Curve 1 in the cumulative record, approximately how many total responses occurred by Minute 8, and why is this schedule the most resistant to extinction?",
+              "choices": [
+                "36 responses, because moderate steady checking optimizes interval rewards",
+                "60 responses, because learners pause after every tenth response",
+                "40 responses, because reinforcers arrive strictly every 2.5 minutes",
+                "72 responses, because unpredictable reinforcer ratios maintain high steady effort"
+              ],
+              "key": "D",
+              "rationale": "At Minute 8, Curve 1 (variable-ratio) reaches 72 cumulative responses; because learners never know which response will pay off next, VR schedules resist extinction most strongly.",
+              "distractorNotes": {
+                "A": "Describes Curve 3 (variable-interval), which yields a lower overall rate than variable-ratio responding.",
+                "B": "Describes Curve 2 (fixed-ratio), which shows predictable post-reinforcement pauses rather than seamless persistence.",
+                "C": "Describes Curve 4 (fixed-interval), which reaches only 32 responses near Minute 8 and extinguishes quickly when timers stop."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ],
+              "stimulusId": "psy-u3-s1"
+            },
+            {
+              "id": "psy-u3-mc03",
+              "prompt": "A college student ignores her textbook all month, then studies intensely in the final two days before each monthly exam and stops reading immediately after exam day. Which curve best mirrors this scallop pattern?",
+              "choices": [
+                "Curve 4 (Fixed-Interval)",
+                "Curve 3 (Variable-Interval)",
+                "Curve 2 (Fixed-Ratio)",
+                "Curve 1 (Variable-Ratio)"
+              ],
+              "key": "A",
+              "rationale": "Fixed-interval schedules deliver reinforcement for the first response after a predictable elapsed time, producing low activity early in the interval and accelerating just before the deadline (scalloping).",
+              "distractorNotes": {
+                "B": "Variable-interval schedules (such as unannounced pop quizzes) sustain steady moderate study throughout the month.",
+                "C": "Fixed-ratio schedules depend on response count rather than predictable calendar deadlines.",
+                "D": "Variable-ratio schedules produce rapid, relentless responding with virtually no post-reward pause."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ],
+              "stimulusId": "psy-u3-s1"
+            },
+            {
+              "id": "psy-u3-mc04",
+              "prompt": "When a researcher pours water from a short, wide beaker into a tall, narrow cylinder, a 4-year-old insists the tall cylinder now holds more water. According to Piaget, which developmental stage and cognitive limitation explain the child's answer?",
+              "choices": [
+                "Formal operational stage; adolescent personal fable",
+                "Concrete operational stage; difficulty with abstract hypothetical algebra",
+                "Preoperational stage; lack of conservation due to centration",
+                "Sensorimotor stage; absence of object permanence"
+              ],
+              "key": "C",
+              "rationale": "Preoperational children focus (centrate) on a single striking visual dimension—height—and have not yet acquired the principle of conservation.",
+              "distractorNotes": {
+                "A": "Formal operational thinkers reason abstractly and easily conserve volume across shape changes.",
+                "B": "Children in the concrete operational stage (ages 7–11) have already mastered liquid conservation.",
+                "D": "Object permanence is knowing hidden objects still exist and is typically acquired during infancy (sensorimotor stage)."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-u3-mc05",
+              "prompt": "A 6-year-old cannot tie shoelaces independently yet succeeds smoothly when an older sibling breaks the task into small steps and offers verbal hints that fade over time. Which Vygotskian concept describes this assisted learning range?",
+              "choices": [
+                "Assimilation fitting new objects into an existing infant reflex",
+                "Zone of proximal development supported by scaffolding",
+                "Critical-period imprinting locked in within hours of birth",
+                "Maturational unfolding independent of environmental coaching"
+              ],
+              "key": "B",
+              "rationale": "Vygotsky defined the zone of proximal development (ZPD) as tasks a child can accomplish with skilled guidance (scaffolding) before achieving independent mastery.",
+              "distractorNotes": {
+                "A": "Piagetian assimilation describes interpreting new input through current schemas without modeling guided social instruction.",
+                "C": "Imprinting occurs rapidly in precocial animals immediately after hatching, not through guided human skill coaching.",
+                "D": "Maturation refers to biologically programmed growth schedules occurring largely regardless of specific tutoring."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-u3-mc06",
+              "prompt": "During prenatal development, exposure to heavy maternal alcohol consumption during weeks 3 through 8 poses the highest risk of structural facial and central nervous system abnormalities. What term describes environmental agents that cause such prenatal harm?",
+              "choices": [
+                "Myelination factors",
+                "Teratogens",
+                "Rooting reflexes",
+                "Synaptic pruners"
+              ],
+              "key": "B",
+              "rationale": "Teratogens are chemical, viral, or environmental agents (such as alcohol, nicotine, or rubella) that cross the placenta and disrupt embryonic or fetal development.",
+              "distractorNotes": {
+                "A": "Myelination is the healthy developmental insulation of neural axons rather than a harmful prenatal agent.",
+                "C": "Rooting is an adaptive newborn feeding reflex triggered by stroking an infant's cheek.",
+                "D": "Synaptic pruning is a normal maturation process that refines unused neural pathways across childhood and adolescence."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-u3-mc07",
+              "prompt": "During the Strange Situation procedure, a 14-month-old plays happily while her father is present, cries briefly when he leaves, and immediately seeks comfort and calms down upon his return. Which attachment style does she exhibit?",
+              "choices": [
+                "Secure attachment",
+                "Insecure-avoidant attachment",
+                "Disorganized attachment",
+                "Insecure-anxious (ambivalent) attachment"
+              ],
+              "key": "A",
+              "rationale": "Securely attached infants treat the caregiver as a safe base for exploration, show distress upon separation, and are quickly soothed upon reunion.",
+              "distractorNotes": {
+                "B": "Avoidant infants show little distress at departure and ignore or turn away from the caregiver upon return.",
+                "C": "Disorganized attachment involves contradictory, fearful, or dazed behaviors toward the caregiver.",
+                "D": "Anxious-ambivalent infants remain intensely distressed on reunion and simultaneously cling to and resist the caregiver."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-u3-mc08",
+              "prompt": "Parents establish clear bedtime and homework expectations, explain the reasons behind those guidelines, and invite their teenager to negotiate fair weekend curfews. Which parenting style does this represent?",
+              "choices": [
+                "Authoritarian",
+                "Uninvolved (neglectful)",
+                "Permissive",
+                "Authoritative"
+              ],
+              "key": "D",
+              "rationale": "Authoritative parenting combines high warmth and open communication with clear, reasonable expectations, consistently associated with high adolescent competence and self-regulation.",
+              "distractorNotes": {
+                "A": "Authoritarian parents enforce strict rules rigidly with low warmth and little open explanation or negotiation.",
+                "B": "Uninvolved parents are low in both responsiveness and behavioral expectations.",
+                "C": "Permissive parents offer warmth but impose very few consistent rules, demands, or boundaries."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-u3-mc09",
+              "prompt": "A high-school senior explores three possible careers, interviews mentors in each field, and then commits thoughtfully to training as a physical therapist. According to James Marcia's identity statuses, which status has she achieved?",
+              "choices": [
+                "Identity foreclosure",
+                "Identity achievement",
+                "Identity moratorium",
+                "Identity diffusion"
+              ],
+              "key": "B",
+              "rationale": "Identity achievement combines active personal exploration of alternatives with a firm, self-chosen commitment.",
+              "distractorNotes": {
+                "A": "Foreclosure occurs when a youth adopts a parent's or group's path without personal exploration.",
+                "C": "Moratorium describes active ongoing exploration before making a clear commitment.",
+                "D": "Diffusion involves neither active exploration nor firm commitment to an identity path."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-u3-mc10",
+              "prompt": "In the English word 'replayed,' how many distinct morphemes carry grammatical or lexical meaning?",
+              "choices": [
+                "1",
+                "2",
+                "3",
+                "6"
+              ],
+              "key": "C",
+              "rationale": "A morpheme is the smallest unit of meaning: 're-' (again) + 'play' (root verb) + '-ed' (past tense) = 3 morphemes.",
+              "distractorNotes": {
+                "A": "Treats the entire word as an indivisible root, ignoring both the prefix 're-' and the past-tense suffix '-ed'.",
+                "B": "Counts only one affix alongside the root 'play' while overlooking either 're-' or '-ed'.",
+                "D": "Approximates the number of individual speech sounds (phonemes) rather than meaningful morpheme units."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-u3-mc11",
+              "prompt": "A 3-year-old who previously said 'went' correctly begins saying 'I goed to the park' and 'two foots.' What does this developmental shift demonstrate?",
+              "choices": [
+                "Telegraphic speech omitting all function morphemes",
+                "Aphasic loss of previously learned speech muscles",
+                "Overgeneralization of productive grammar rules",
+                "Direct imitation of errors spoken by adult caregivers"
+              ],
+              "key": "C",
+              "rationale": "Overgeneralization (overregularization) occurs when young children apply newly learned regular past-tense or plural rules ('-ed', '-s') to irregular words.",
+              "distractorNotes": {
+                "A": "Telegraphic speech occurs earlier (~age 2) with two-word noun-verb phrases like 'go park' lacking suffixes.",
+                "B": "Overregularization signals healthy grammatical rule discovery rather than neurological impairment.",
+                "D": "Adults rarely say 'goed' or 'foots,' proving children extract and overapply abstract grammatical rules."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-u3-mc12",
+              "prompt": "In a developmental clinic, seven 24-month-old toddlers had productive vocabulary sizes of 140, 180, 210, 210, 260, 310, and 370 words. What is the mean vocabulary size for this sample?",
+              "choices": [
+                "210 words",
+                "225 words",
+                "230 words",
+                "240 words"
+              ],
+              "key": "D",
+              "rationale": "Summing all seven counts yields 140 + 180 + 210 + 210 + 260 + 310 + 370 = 1,680; dividing by 7 gives a mean of 240 words.",
+              "distractorNotes": {
+                "A": "Gives both the median and the mode of the seven counts rather than the arithmetic mean.",
+                "B": "Underestimates the mean by dropping the highest toddler count of 370 words from the average.",
+                "C": "Gives the total range (370 − 140 = 230) instead of dividing the sum of all seven counts by seven."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-u3-mc13",
+              "prompt": "Every time a dog hears the electric can opener whir, its owner opens a can of wet food. After two weeks, the dog runs to the kitchen and drools as soon as the can opener whirs, even before food appears. What is the conditioned stimulus (CS)?",
+              "choices": [
+                "Drooling at the sound of the can opener",
+                "The sound of the electric can opener",
+                "The smell and taste of wet dog food",
+                "Salivating upon tasting the wet food"
+              ],
+              "key": "B",
+              "rationale": "The can opener whir began as a neutral stimulus; through repeated pairing with food (UCS), it became the conditioned stimulus (CS) that elicits drooling (CR).",
+              "distractorNotes": {
+                "A": "Drooling to the whirring sound is the conditioned response (CR), whereas the question asks for the stimulus.",
+                "C": "Food naturally elicits salivation without learning, making it the unconditioned stimulus (UCS).",
+                "D": "Salivating to food is the reflexive unconditioned response (UCR), not a stimulus."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ]
+            },
+            {
+              "id": "psy-u3-mc14",
+              "prompt": "In a maze study, rats allowed to wander an unrewarded maze for ten days immediately navigate to the goal box with almost zero errors as soon as food is introduced on Day 11, matching rats rewarded every day. What learning phenomenon does this demonstrate?",
+              "choices": [
+                "Stimulus discrimination across differing mazes",
+                "Taste aversion caused by biological preparedness",
+                "Latent learning via a cognitive map",
+                "Shaping through successive approximations"
+              ],
+              "key": "C",
+              "rationale": "Tolman's classic finding showed latent learning: organisms build internal cognitive maps during unrewarded exploration and express that learning once an incentive appears.",
+              "distractorNotes": {
+                "A": "Discrimination involves responding selectively to one cue over another rather than unexpressed spatial learning.",
+                "B": "Taste aversion pairs illness with a specific flavor after one trial, unrelated to spatial maze mapping.",
+                "D": "Shaping reinforces gradual intermediate steps on every trial rather than unrewarded exploration."
+              },
+              "topics": [
+                "PSY.3.OBSERVATIONAL_COGNITIVE_LEARNING"
+              ]
+            },
+            {
+              "id": "psy-u3-mc15",
+              "prompt": "After watching an older teammate receive praise from the coach for encouraging struggling rookies, a younger player begins offering supportive tips during scrimmages. Which process best explains the younger player's behavior?",
+              "choices": [
+                "Vicarious reinforcement in observational learning",
+                "Classical higher-order conditioning",
+                "Negative punishment removing a valued privilege",
+                "Spontaneous recovery following behavioral extinction"
+              ],
+              "key": "A",
+              "rationale": "In Bandura's social learning theory, seeing a model rewarded for a behavior produces vicarious reinforcement, increasing the observer's likelihood of imitating that behavior.",
+              "distractorNotes": {
+                "B": "Higher-order conditioning pairs a second neutral cue with an established CS rather than modeling rewarded social behavior.",
+                "C": "Negative punishment decreases a behavior by taking away a desired stimulus, whereas here prosocial behavior increased.",
+                "D": "Spontaneous recovery is the reappearance of an extinguished conditioned response after a rest interval."
+              },
+              "topics": [
+                "PSY.3.OBSERVATIONAL_COGNITIVE_LEARNING"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all parts (a)–(g) of the Article Analysis Question clearly in complete sentences. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-u3-fr1",
+              "type": "AAQ",
+              "stimulusId": "psy-u3-s2",
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION",
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ],
+              "prompt": "Refer to the simulated study summary and scatterplot on home conversational turns and toddler vocabulary to answer parts (a)–(g).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the primary research method used in this study.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the study as a correlational study (and/or naturalistic observation combined with a survey/checklist), noting no independent variable was manipulated."
+                    }
+                  ],
+                  "answer": "This is a correlational study using naturalistic home observation and a parent vocabulary survey, because the researchers measured naturally occurring conversational turns and vocabulary without manipulating either variable.",
+                  "steps": [
+                    "No variable manipulation or random assignment → correlational design using naturalistic observation."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the operational definition of a conversational turn as measured in this study.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that a conversational turn was operationally defined as an adult utterance followed within 5 seconds by a toddler vocalization (or a toddler vocalization followed within 5 seconds by an adult utterance) recorded over a 10-hour weekend day."
+                    }
+                  ],
+                  "answer": "A conversational turn was operationally defined as an adult utterance followed within 5 seconds by a toddler vocalization (or vice versa), counted from 10 hours of home vest-recorder audio.",
+                  "steps": [
+                    "Extract the exact measurable criterion (5-second back-and-forth exchange) from the Methods paragraph."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Interpret both the direction and strength of the reported correlation coefficient (r = +0.89, p < 0.001).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that r = +0.89 indicates a strong positive correlation (families with more conversational turns per hour tended to have toddlers with substantially larger productive vocabularies) AND notes p < 0.001 means this association is statistically significant and unlikely due to chance."
+                    }
+                  ],
+                  "answer": "The value r = +0.89 indicates a very strong positive correlation: toddlers who experienced more back-and-forth conversational turns per hour tended to speak substantially more words at 24 months. Because p < 0.001 (< 0.05), the association is statistically significant.",
+                  "steps": [
+                    "State sign (positive), magnitude (strong, near +1.0), direction in context, and statistical significance."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one APA ethical safeguard used to protect the participating families and children, and explain why it was important here.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names confidentiality/privacy protection (anonymous numeric codes and deleting audio after transcription) OR parental informed consent/IRB review for minors, explaining its importance for protecting vulnerable children and private home audio."
+                    }
+                  ],
+                  "answer": "The researchers protected confidentiality by storing recordings under anonymous numeric codes and deleting audio after transcription (and obtained parental informed consent since toddlers cannot consent legally), safeguarding private family conversations.",
+                  "steps": [
+                    "Link confidentiality (or parental consent for minors) directly to the audio-recording procedure."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one sampling factor that limits the generalizability of these findings to all 24-month-old toddlers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the convenience sample was restricted to 72 English-speaking families from two mostly college-educated suburban clinics, limiting generalization to multilingual, rural, lower-income, or culturally diverse populations."
+                    }
+                  ],
+                  "answer": "Because researchers recruited a convenience sample of 72 English-speaking families from two suburban clinics serving mostly college-educated parents, findings cannot be generalized broadly to multilingual households, different socioeconomic brackets, or other cultural communities.",
+                  "steps": [
+                    "Point to non-random convenience sampling and narrow demographic scope."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain why the media writer's claim that increasing parent talk causes toddlers to double their vocabulary is NOT supported by this study design, naming at least one plausible third variable or directionality issue.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that correlation does not establish causation (no random assignment or manipulation) AND gives a plausible third variable (e.g., family socioeconomic status, parental education, shared genetics/temperament) OR reverse directionality (more talkative toddlers initiate more adult turns)."
+                    }
+                  ],
+                  "answer": "Because this is a correlational study with no experimental manipulation, it cannot prove causation. Reverse directionality is possible—toddlers who naturally vocalize more may elicit more replies from parents—and third variables such as shared genetics, household stress, or parental education could influence both conversation frequency and vocabulary.",
+                  "steps": [
+                    "State correlation ≠ causation and provide a concrete third variable or reverse-directionality explanation."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Apply one Unit 3 learning or developmental concept (such as positive reinforcement, scaffolding, or observational learning) to explain how frequent conversational turns could plausibly foster language growth.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately applies a Unit 3 concept (e.g., Vygotskian scaffolding within the ZPD, operant positive reinforcement of vocal attempts via warm parental attention, or observational modeling of phonemes/morphemes) directly to parent-toddler conversational exchanges."
+                    }
+                  ],
+                  "answer": "Through operant positive reinforcement, warm immediate parental responses reward a toddler's vocal attempts with attention and social engagement, increasing future speaking attempts; simultaneously, caregivers provide Vygotskian scaffolding by modeling slightly richer words and syntax just above the child's current level.",
+                  "steps": [
+                    "Name a Unit 3 mechanism and trace how back-and-forth exchanges drive vocabulary acquisition."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

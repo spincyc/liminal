@@ -1,0 +1,110 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, self-score, and diagnose a full practice exam",
+  "author": "wh-strategy-author",
+  "summary": "Step-by-step protocol for simulating May 2027 195-minute exam conditions, grading MC and Section II honestly without score-conversion guesswork, logging misses by unit and reasoning skill, and turning errors into targeted review.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "sitting-protocol",
+      "title": "Simulating real exam conditions",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Taking a full 195-minute practice exam under realistic stamina conditions builds the mental endurance needed to read 55 stimulus items and write 3 SAQs, a 7-document DBQ, and a broad LEQ back-to-back. Treat Practice Exam A (week 33) as a diagnostic baseline and Practice Exam B (weeks 34–35) as your final dress rehearsal."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Sit uninterrupted with a timer set strictly for 55 minutes (Section I MC), a short break, 40 minutes (Section II Part A SAQs), and 100 minutes (Section II Part B DBQ + LEQ). Keep notes, phones, and calculators completely out of reach.",
+            "On Section I, bubble or write A–D cleanly and answer every item—there is zero guessing penalty.",
+            "On Section II, label every SAQ part clearly as (a), (b), and (c) and enforce a hard 60-minute alarm on the DBQ so the LEQ always gets its full 40 minutes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scoring-and-error-log",
+      "title": "Honest self-scoring and error-log diagnosis",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Score Section I out of 55 raw points and tally misses by Unit (Units 1–9). For Section II, audit each SAQ (out of 3), DBQ (out of 7), and LEQ (out of 6) strictly row-by-row against the answer key's atomic criteria: give yourself a point ONLY if your written essay explicitly contains the required move (for example, do not award the DBQ HIPP point if you merely mentioned an author's name without explaining how their role or audience shaped the document). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Diagnostic error log categories and immediate targeted remediation.",
+          "head": [
+            "Error pattern",
+            "What it looks like",
+            "Immediate fix"
+          ],
+          "rows": [
+            [
+              "Unit content gap",
+              "Missed 3+ MC items in the same unit (e.g., Unit 3 Land Empires or Unit 8 Decolonization).",
+              "Re-work that unit's review guide cold checks and unit test."
+            ],
+            [
+              "Chronology / region blur",
+              "Picked an accurate fact from the wrong century or wrong empire.",
+              "Drill comparative tables across Units 1–9 and Mixed sets 1–4."
+            ],
+            [
+              "SAQ vagueness",
+              "Wrote general statements without naming a concrete empire, treaty, or event.",
+              "Complete the SAQ workshop set practicing strict ACE structure."
+            ],
+            [
+              "DBQ missing HIPP or outside fact",
+              "Summarized documents accurately yet left 2 easy analysis points on the table.",
+              "Outline 3 HIPP sentences and 1 outside fact during the 15m reading period."
+            ],
+            [
+              "LEQ narrow regional scope",
+              "Focused solely on Europe on a broad global prompt.",
+              "Always outline evidence from at least two non-overlapping regions."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Using third-party internet calculators to convert raw practice tallies instead of tracking raw-point gains (practice tallies never give a score conversion).",
+          "fix": "Raw points on practice forms do not equate to College Board scaled scores. Track raw-point gains from Practice Exam A to Practice Exam B by section and rubric row instead."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Practice exam B answer key",
+              "ref": "key:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

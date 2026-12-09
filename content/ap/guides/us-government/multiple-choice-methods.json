@@ -1,0 +1,107 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for AP® U.S. Government",
+  "author": "usgov-strategy-author",
+  "summary": "Tactical methods for all four AP® U.S. Government multiple-choice formats—quantitative data charts, foundational excerpts, institutional visuals, and applied scenarios—plus distractor elimination and error traps.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "four-item-types",
+      "title": "Four recurring multiple-choice item formats",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I combines standalone conceptual questions with short 2-to-3-item stimulus sets. Recognizing which stimulus type you are looking at determines your first ten seconds of work and keeps you from chasing irrelevant details."
+        },
+        {
+          "type": "table",
+          "caption": "Fast approach by multiple-choice stimulus format.",
+          "head": [
+            "Item format",
+            "First 10 seconds",
+            "Classic distractor trap"
+          ],
+          "rows": [
+            [
+              "Quantitative chart or poll table",
+              "Check y-axis units (%, $B, days), sample size, and margin of error (±%)",
+              "Treating a narrow poll lead inside the margin of error as a clear majority"
+            ],
+            [
+              "Foundational text excerpt",
+              "Check author, title, and year before reading the quote",
+              "Mixing up Federalist (pro-ratification/large republic) with Brutus (Anti-Federalist/small republic)"
+            ],
+            [
+              "Institutional diagram or map",
+              "Count votes, thresholds, or district seat totals directly",
+              "Confusing House rules (218, Rules Committee) with Senate rules (60 cloture, 67 override/treaty)"
+            ],
+            [
+              "Applied scenario",
+              "Name the exact actor (Congress, president, agency, state, court) and clause",
+              "Choosing a factually true civics statement that describes the WRONG branch or amendment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elimination",
+      "title": "Elimination habits and common traps",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Separate factual truth from responsiveness to the prompt",
+          "text": "Many AP® U.S. Government distractors state something genuinely true about American politics (for example, 'Senators serve six-year terms') that does NOT answer the specific constitutional question asked.",
+          "conditions": [
+            "Always check whether a choice matches the exact branch, level of government (federal vs. state), and constitutional clause named in the stem.",
+            "Never leave a bubble blank: there is zero guessing penalty, so eliminate two clearly wrong choices and commit cleanly."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Confusing two closely paired amendments or cases—such as Establishment (Engel) vs. Free Exercise (Yoder), or Due Process incorporation (Gideon, McDonald) vs. Equal Protection (Brown, Baker, Shaw).",
+          "fix": "Before scanning choices A–D, silently name the exact clause ('1st Amend. Establishment' or '14th Amend. Equal Protection') so mismatched choices drop out instantly."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing simple differences in percentage points with percent changes, or skipping margin-of-error overlaps.",
+          "fix": "When a poll gives ±3.5%, add and subtract 3.5% from BOTH candidates immediately on scratch paper: if the two intervals overlap, the race is a statistical tie."
+        },
+        {
+          "type": "model",
+          "prompt": "Fast 4-step check on a polling or budget chart MC item:",
+          "text": "1. Read the title, subtitle, and y-axis units. 2. Compute exact subtraction or addition mentally before glancing at numbers in A–D. 3. Check whether any margin-of-error interval crosses 50% or overlaps a rival candidate. 4. Verify the conceptual takeaway matches the exact direction of the bars or trend line."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Mixed set 1 (20 MC, 29 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practise Mixed set 2 (20 MC, 29 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Foundational documents and landmark cases",
+              "ref": "guide:foundational-documents-and-cases"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

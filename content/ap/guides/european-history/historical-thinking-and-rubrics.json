@@ -1,0 +1,176 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "historical-thinking-and-rubrics",
+  "kind": "strategy",
+  "title": "Historical thinking skills, chronological anchors, and May 2027 rubrics",
+  "author": "eh-strategy-author",
+  "summary": "Master reference for AP® European History reasoning processes (Causation, Comparison, Continuity and Change Over Time), the four macro-periods (c. 1450–Present), major thematic lenses, and exact atomic rubrics for SAQ, DBQ, and LEQ.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "eh-historical-thinking-and-rubrics-g1",
+      "alt": "Four-column chronological architecture diagram titled AP European History Four-Period Chronological Architecture mapping Period 1 (c. 1450–1648, Units 1–2: Print & Humanism, Reformation Split, 1648 Westphalia), Period 2 (c. 1648–1815, Units 3–5: Absolutism/Parliament, Enlightenment, 1789–1815 Vienna), Period 3 (c. 1815–1914, Units 6–7: Industrialization, 1848 & Realpolitik, New Imperialism), and Period 4 (c. 1914–Present, Units 8–9: WWI/Totalitarian, WWII & Cold War, 1989 & EU Unity).",
+      "caption": "Four chronological periods uniting the nine assessed AP® European History units."
+    }
+  ],
+  "sections": [
+    {
+      "id": "chronology",
+      "title": "The four macro-periods and decisive turning points",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "eh-historical-thinking-and-rubrics-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Ten indispensable chronological anchor years linking all nine units.",
+          "head": [
+            "Anchor year",
+            "Turning point",
+            "What ended / What began"
+          ],
+          "rows": [
+            [
+              "1453 / c. 1455",
+              "Fall of Constantinople & Gutenberg Press",
+              "Byzantine scholars boosted Italian humanism; movable type launched mass print culture"
+            ],
+            [
+              "1492 / 1494",
+              "Columbus, Granada & Treaty of Tordesillas",
+              "Iberian oceanic empires and Columbian Exchange reshaped global trade and silver flows"
+            ],
+            [
+              "1517",
+              "Luther's Ninety-Five Theses",
+              "Broke Western Christian unity; launched Protestant & Catholic Reformations"
+            ],
+            [
+              "1648",
+              "Peace of Westphalia",
+              "Ended Thirty Years' War; established sovereign territorial states over religious wars"
+            ],
+            [
+              "1688–1689",
+              "Glorious Revolution & English Bill of Rights",
+              "Secured British Parliamentary constitutionalism alongside Lockean contract theory"
+            ],
+            [
+              "1789",
+              "French Revolution & Declaration of Rights",
+              "Dismantled Old Regime estates; launched popular sovereignty, citizenship, and nationalism"
+            ],
+            [
+              "1815",
+              "Congress of Vienna",
+              "Ended Napoleonic Wars; restored conservative legitimacy and Concert of Europe"
+            ],
+            [
+              "1848 / 1871",
+              "Revolutions of 1848 & German Unification",
+              "Failure of liberal 1848 led to Cavour/Bismarck Realpolitik and shifted Europe's balance"
+            ],
+            [
+              "1914 / 1917 / 1919",
+              "WWI, Russian Revolution & Versailles",
+              "Collapsed four empires; birthed Bolshevik USSR and unstable interwar settlement"
+            ],
+            [
+              "1945 / 1989–1992",
+              "WWII Victory, Berlin Wall Fall & Maastricht",
+              "Cold War Iron Curtain & decolonization gave way to post-1989 reunification and EU"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reasoning-and-rubrics",
+      "title": "Historical reasoning processes and exact rubric points",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Three AP® Historical Reasoning Processes tested across MC, SAQ, DBQ, and LEQ.",
+          "head": [
+            "Reasoning process",
+            "Core analytical move",
+            "Signal phrasing to use"
+          ],
+          "rows": [
+            [
+              "Comparison",
+              "Identify explicit similarities AND differences across states, classes, or eras—and explain WHY they diverged",
+              "'Whereas Louis XIV centralized via intendants..., English monarchs after 1689...'"
+            ],
+            [
+              "Causation",
+              "Distinguish long-term structural causes from short-term triggers and weigh relative importance",
+              "'While harvest failure triggered 1789 unrest, structural fiscal privilege was the deeper cause...'"
+            ],
+            [
+              "Continuity & Change Over Time (CCOT)",
+              "Trace concrete shifts across a time span while recognizing enduring traditions or limits",
+              "'Although 1789 transformed legal citizenship, patriarchal family law persisted under Napoleon...'"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Exact May 2027 atomic rubric criteria across all three Section II tasks. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "head": [
+            "Task (Max raw pts)",
+            "Atomic 1-point rubric criteria",
+            "Key threshold to watch"
+          ],
+          "rows": [
+            [
+              "SAQ (3 pts)",
+              "Part (a) [1], Part (b) [1], Part (c) [1]",
+              "Each part scored independently 0 or 1; cite concrete evidence"
+            ],
+            [
+              "DBQ (7 pts)",
+              "Thesis [1], Context [1], Describe >=3 docs [1], Arg Support >=4 docs [1], Outside Evidence [1], HIPP Sourcing >=2 docs [1], Complexity [1]",
+              "Aim for 6–7 docs used & 3–4 sourced for buffer and complexity"
+            ],
+            [
+              "LEQ (6 pts)",
+              "Thesis [1], Context [1], Specific Evidence ID [1], Argumentative Support [1], Historical Reasoning [1], Complexity [1]",
+              "Span multiple regions/periods on the single broad prompt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 review (c. 1450–1648)",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 5 review (French Revolution & Napoleon)",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 9 review (Cold War & EU)",
+              "ref": "guide:review-u9"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

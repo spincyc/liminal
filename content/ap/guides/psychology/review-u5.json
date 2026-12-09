@@ -1,0 +1,234 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Mental and Physical Health",
+  "author": "psy-review-author",
+  "summary": "A retrieval-first review of AP® Psychology Unit 5: General Adaptation Syndrome and coping, positive psychology and resilience, biopsychosocial diagnosis and comorbidity, major disorder categories, and evidence-based psychotherapies and biomedical interventions.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "psy-review-u5-g1",
+      "alt": "Three interlocking circles illustrating the Biopsychosocial Model converging at the center labeled Health and Disorder: Biological (genetics, neurotransmitters), Psychological (appraisal, coping), and Social-Cultural (support, norms).",
+      "caption": "The biopsychosocial framework integrates biological, psychological, and social-cultural influences on mental and physical health."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all four core health, clinical diagnosis, and treatment checks cold before consulting the comparison tables below."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Trace the three stages of Hans Selye's General Adaptation Syndrome (GAS) and distinguish problem-focused coping from emotion-focused coping.",
+          "hint": "Name the emergency shock stage, sustained defense plateau, and chronic breakdown stage, then contrast fixing the stressor vs. soothing distress.",
+          "answer": "GAS stages: 1) Alarm (sympathetic + HPA mobilization), 2) Resistance (sustained elevated physiological coping), 3) Exhaustion (chronic cortisol depletes reserves, suppressing immunity and straining the heart). Problem-focused coping addresses the root stressor directly (creating a budget or study plan); emotion-focused coping regulates emotional distress (mindfulness, social support, cognitive reappraisal) when parts of a stressor cannot be immediately altered.",
+          "steps": [
+            "Connect chronic Stage 3 cortisol to immune lymphocyte suppression."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Explain the diathesis-stress model and define comorbidity in clinical diagnosis.",
+          "hint": "Combine biological predisposition with environmental triggers, then describe two simultaneous disorders.",
+          "answer": "The diathesis-stress model proposes that psychological disorders arise when an underlying biological or genetic vulnerability (diathesis) interacts with triggering environmental or life stressors. Comorbidity is the simultaneous co-occurrence of two or more diagnosable disorders in the same individual (e.g., major depressive disorder alongside generalized anxiety disorder).",
+          "steps": [
+            "Diathesis (vulnerability) × Stress (trigger) → disorder onset."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Distinguish positive symptoms from negative symptoms in schizophrenia, and contrast Bipolar I disorder with Major Depressive Disorder.",
+          "hint": "Positive = added abnormal experiences; Negative = diminished typical functioning; Bipolar I requires mania.",
+          "answer": "In schizophrenia, positive symptoms are added abnormal experiences (hallucinations, delusions, disorganized speech), whereas negative symptoms are reduced normal functions (flat affect, avolition, social withdrawal). Major Depressive Disorder involves unipolar depressive episodes (≥2 weeks), whereas Bipolar I requires at least one distinct manic episode (abnormally elevated/irritable mood, grandiosity, decreased need for sleep, impulsivity).",
+          "steps": [
+            "Avoid thinking 'positive' means 'good'—it means symptoms PRESENT that shouldn't be there."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "Compare Cognitive-Behavioral Therapy (CBT), Exposure and Response Prevention (ERP), humanistic client-centered therapy, and SSRI medication by target mechanism.",
+          "hint": "Match thoughts+actions, facing triggers without rituals, empathic nondirective growth, and synaptic serotonin reuptake.",
+          "answer": "CBT challenges distorted automatic thoughts (cognitive restructuring) and modifies avoidance behaviors. ERP confronts OCD triggers while blocking compulsive rituals so anxiety extinguishes. Humanistic therapy provides genuineness, empathy, and unconditional positive regard to foster self-directed congruence. SSRIs block presynaptic reuptake pumps so serotonin stays active longer in the synaptic cleft.",
+          "steps": [
+            "Distinguish psychological skill therapies from biological receptor/transporter mechanisms."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 5 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply clinical diagnostic criteria, positive psychology, and randomized trial logic."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Explain why a randomized clinical trial comparing an experimental therapy pill against an identical inert sugar pill requires BOTH random assignment AND double-blind administration.",
+          "hint": "Identify what confound each safeguard removes separately.",
+          "answer": "Random assignment balances preexisting severity, age, and motivation across groups so causal comparisons are fair. Double-blind administration keeps both patients and clinicians unaware of pill identity, simultaneously controlling patient placebo expectations and clinician experimenter bias during outcome rating.",
+          "steps": [
+            "Random assignment → equal baseline groups; Double-blind → removes placebo + observer bias."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "Contrast hedonic adaptation, flow, and post-traumatic growth in positive psychology.",
+          "hint": "Pair baseline return after wins, optimal skill-challenge immersion, and constructive meaning after trauma.",
+          "answer": "Hedonic adaptation is returning toward baseline happiness as expectations adjust after positive or negative events. Flow is energized, deeply focused absorption when high skill matches high challenge. Post-traumatic growth refers to positive personal changes—deeper relationships, gratitude, and meaning—forged through struggling with severe adversity.",
+          "steps": [
+            "Keep all three positive-psychology constructs sharp and distinct."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Biopsychosocial disorders and evidence-based treatments",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-review-u5-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Major DSM-5-TR disorder categories and hallmark distinctions.",
+          "head": [
+            "Disorder",
+            "Defining clinical hallmarks",
+            "Common first-line evidence-based care"
+          ],
+          "rows": [
+            [
+              "Generalized Anxiety Disorder (GAD)",
+              "Persistent, diffuse excessive worry ≥6 months with restlessness, tension, sleep disruption",
+              "CBT (restructuring + relaxation), SSRIs"
+            ],
+            [
+              "Panic Disorder",
+              "Recurrent sudden, unexpected surges of intense physical terror peaking in minutes + fear of future attacks",
+              "CBT with interoceptive exposure, SSRIs"
+            ],
+            [
+              "Obsessive-Compulsive Disorder (OCD)",
+              "Intrusive distressing thoughts (obsessions) + repetitive rituals (compulsions) reducing anxiety temporarily",
+              "Exposure & Response Prevention (ERP), SSRIs"
+            ],
+            [
+              "Post-Traumatic Stress Disorder (PTSD)",
+              "Intrusions/nightmares, avoidance, negative mood shifts, and hyperarousal >1 month after trauma",
+              "Trauma-focused CBT / prolonged exposure, SSRIs"
+            ],
+            [
+              "Major Depressive Disorder",
+              "≥2 weeks of depressed mood and/or anhedonia plus sleep, appetite, energy, or concentration shifts",
+              "CBT / Behavioral Activation, SSRIs, combined care (ECT for severe refractory cases)"
+            ],
+            [
+              "Bipolar I Disorder",
+              "At least one full manic episode (elevated/irritable energy, reduced sleep need, impulsivity)",
+              "Mood stabilizers (lithium) + structured psychoeducation/therapy"
+            ],
+            [
+              "Schizophrenia Spectrum",
+              "Positive symptoms (hallucinations, delusions, disorganized speech) + negative symptoms (flat affect, avolition)",
+              "Antipsychotic medication (dopamine modulation) + psychosocial support"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Evaluating therapy effectiveness rigorously",
+          "text": "Meta-analyses across hundreds of randomized trials show that evidence-based psychotherapies outperform no-treatment and placebo controls, with CBT and behavioral exposure especially effective for anxiety disorders and OCD, while combining therapy and medication often yields superior acute relief and lower relapse in severe depression.",
+          "conditions": [
+            "Diagnostic classification must account for cultural norms, distress, dysfunction, and duration to avoid pathologizing normal grief or culturally normative rituals.",
+            "Ethical clinical care upholds confidentiality (except imminent safety risk), informed consent, and cultural humility."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Psychology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Confusing Obsessive-Compulsive Disorder (OCD) with Generalized Anxiety Disorder (GAD) or everyday perfectionism.",
+          "fix": "OCD requires unwanted intrusive obsessions paired with repetitive neutralizing compulsions that cause severe distress or consume substantial daily time—not merely liking a tidy desk or generalized everyday worry."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing Schizophrenia with Dissociative Identity Disorder (DID).",
+          "fix": "Schizophrenia does NOT mean 'split personalities'—it is a psychotic disorder marked by delusions, hallucinations, disorganized thought, and flat affect. DID is a rare dissociative condition involving two or more distinct identity states with autobiographical memory gaps."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why Behavioral Activation and Exposure Therapy break avoidance cycles using operant and classical learning principles.",
+          "text": "Escaping a feared cue initially relieves anxiety, negatively reinforcing future avoidance. Exposure therapy and Behavioral Activation interrupt that negative-reinforcement loop by keeping clients engaged safely in feared or rewarding activities until conditioned distress extinguishes and positive reinforcement resumes."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A client avoids speaking at work meetings after suffering one embarrassing stammer. A therapist guides the client to test the belief 'Everyone will laugh at me' by asking one question at a small meeting and tracking coworkers' actual reactions. Identify the therapy modality and both its cognitive and behavioral elements.",
+          "answer": "Cognitive-Behavioral Therapy (CBT). Cognitive element: identifying and empirically testing a catastrophic automatic thought ('everyone will laugh'). Behavioral element: graded exposure to speaking in a small meeting to disconfirm avoidance and extinguish social anxiety.",
+          "steps": [
+            "Spot both cognitive restructuring of distorted thoughts AND active behavioral exposure testing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

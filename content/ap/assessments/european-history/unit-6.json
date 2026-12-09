@@ -1,0 +1,536 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "unit-6",
+  "kind": "unit-test",
+  "unitId": "u6",
+  "title": "Unit 6 test: Industrialization and Its Effects (c. 1815–1914)",
+  "author": "eh-units-author",
+  "directions": "Unit 6 practice test covering First and Second Industrial Revolutions, urban class and gender transformations, nineteenth-century ideologies, and the Revolutions of 1848: 15 stimulus-based multiple-choice questions (18 minutes) and 2 Short-Answer Questions (27 minutes; 45 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-u6-f1",
+      "alt": "Multi-series line graph titled Expansion of European Railway Networks (1840–1880) in thousands of kilometers: Germany rises from 0.5k to 5.9k, 11.6k, 18.9k, and 33.8k; Great Britain rises from 2.4k to 10.6k, 16.8k, 21.5k, and 28.9k; France climbs from 0.4k to 3.0k, 9.4k, 15.5k, and 23.7k; and Russian Empire expands from 0 to 0.5k, 1.6k, 10.7k, and 22.8k.",
+      "caption": "Illustrative historical data showing kilometers of open railway track in four European powers, 1840–1880."
+    },
+    {
+      "id": "eh-u6-f2",
+      "alt": "Grouped bar chart titled Urbanization Across Four European Regions (1800, 1850, 1890) showing percentage of inhabitants in towns of 10,000+: England and Wales 20%, 41%, 62%; Germany 6%, 11%, 28%; France 9%, 15%, 26%; Russian Empire 4%, 5%, 9%.",
+      "caption": "Estimated urban population share across four European regions in 1800, 1850, and 1890."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-u6-s1",
+      "title": "Visual Data: Expansion of European Railway Networks (1840–1880)",
+      "text": "Note: Illustrative historical transport dataset comparing kilometers of open railway lines across Great Britain, the German states/Empire, France, and the Russian Empire.",
+      "figureIds": [
+        "eh-u6-f1"
+      ]
+    },
+    {
+      "id": "eh-u6-s2",
+      "title": "Liminal Historical Summary: Testimony of Elizabeth Bentley Before the Sadler Committee (1832)",
+      "text": "Context: Former textile mill worker Elizabeth Bentley testifying before a British parliamentary committee, London, 1832.\n\nQuestioned by parliamentary investigators about her childhood labor in a Leeds flax mill, Bentley testified that during busy seasons she worked from five in the morning until nine at night. She recounted that factory overlookers routinely beat children with leather straps whenever they arrived late or grew exhausted at the spinning frames, and that years of breathing carding-room dust and standing continuously had permanently deformed her shoulders and ankles."
+    },
+    {
+      "id": "eh-u6-s3",
+      "title": "Public-Domain Excerpt: Karl Marx and Friedrich Engels, The Communist Manifesto (1848)",
+      "text": "Context: Published in London just weeks before the continental uprisings of 1848, Marx and Engels outlined historical materialism and proletarian revolution.\n\n\"The history of all hitherto existing society is the history of class struggles... Society as a whole is more and more splitting up into two great hostile camps, into two great classes directly facing each other—Bourgeoisie and Proletariat... What the bourgeoisie therefore produces, above all, are its own grave-diggers. Its fall and the victory of the proletariat are equally inevitable.\""
+    },
+    {
+      "id": "eh-u6-s4",
+      "title": "Public-Domain Excerpt: John Stuart Mill, On Liberty (1859)",
+      "text": "Context: John Stuart Mill, British philosopher and political economist, London, 1859.\n\nMill (1859): \"The sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection. That the only purpose for which power can be rightfully exercised over any member of a civilized community, against his will, is to prevent harm to others... If all mankind minus one were of one opinion, mankind would be no more justified in silencing that one person than he would be in silencing mankind.\""
+    },
+    {
+      "id": "eh-u6-s5",
+      "title": "Historical Summary Table: The Revolutions of 1848 Across Major European States",
+      "text": "Note: Liminal illustrative summary comparing causes, coalitions, and outcomes of the 1848 upheavals.\n\n| Region | Core Revolutionary Demands | Key Internal Fault Line | Outcome by 1850 |\n| --- | --- | --- | --- |\n| France | Overthrow Louis-Philippe; universal male suffrage; National Workshops | Middle-class liberals vs. Paris workers ('June Days') | Second Republic elected conservative Louis-Napoleon Bonaparte |\n| Austrian Empire | Constitutional rights; end serfdom; Hungarian & Czech autonomy | Magyar, Slavic, and German ethnic nationalities clashed | Habsburg & Russian armies crushed revolts; serfdom stayed abolished |\n| German States | Frankfurt Parliament sought unified liberal constitutional Germany | Grossdeutsch vs. Kleindeutsch; king refused 'crown from the gutter' | Prussian military dispersed parliament; loose Confederation restored |\n| Great Britain | Chartist People's Charter sought universal male suffrage & secret ballot | Reform Act (1832) & Corn Laws repeal (1846) split middle class from workers | Peaceful mass petition declined; no armed revolution occurred |"
+    },
+    {
+      "id": "eh-u6-s6",
+      "title": "Public-Domain Excerpt: Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population of Great Britain (1842)",
+      "text": "Context: Commissioned to examine rising pauperism and epidemic cholera in British industrial towns, reformer Edwin Chadwick linked urban squalor directly to disease and lost economic productivity.\n\n\"That the various forms of epidemic, endemic, and other disease caused, or aggravated, or propagated chiefly amongst the labouring classes by atmospheric impurities produced by decomposing animal and vegetable substances, by damp and filth, and close and overcrowded dwellings prevail amongst the population in every part of the kingdom... The primary and most important measures are drainage, the removal of all refuse of habitations, streets, and roads, and the improvement of the supplies of water.\""
+    },
+    {
+      "id": "eh-u6-s7",
+      "title": "Visual Data: Urbanization Across Four European Regions (1800, 1850, 1890)",
+      "text": "Note: Illustrative historical estimates showing the share of total population residing in cities of 10,000 or more inhabitants across England & Wales, Germany, France, and Russia.",
+      "figureIds": [
+        "eh-u6-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u6-mc01",
+              "prompt": "Which comparative pattern in nineteenth-century industrialization is clearly demonstrated by the railway expansion chart?",
+              "choices": [
+                "German railway construction remained minimal until after 1880.",
+                "Russia outbuilt Great Britain in railway track as early as 1850.",
+                "Britain led early, while continental states surged after 1850.",
+                "France had fewer kilometers of rail in 1880 than in 1840."
+              ],
+              "key": "C",
+              "rationale": "Britain held a clear early lead in 1840–1860, yet German states (assisted by the Zollverein and state backing) surpassed Britain in total track by 1880, while France and Russia accelerated sharply after 1860.",
+              "distractorNotes": {
+                "A": "German track surged from 5.9k km in 1850 to 18.9k km in 1870 and 33.8k km in 1880—leading all four states.",
+                "B": "In 1850 Russia had only 0.5 thousand km compared with Britain's 10.6 thousand km.",
+                "D": "French rail track expanded dramatically from 0.4k km in 1840 to 23.7k km in 1880."
+              },
+              "topics": [
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "eh-u6-s1"
+            },
+            {
+              "id": "eh-u6-mc02",
+              "prompt": "How did continental European industrialization in Prussia, France, and Russia generally differ from Great Britain's initial industrial takeoff?",
+              "choices": [
+                "Continental states banned corporate investment banks until the twentieth century.",
+                "Continental Europe relied on rural cottages and rejected steam power.",
+                "Continental governments played a larger role funding rails, banks, and tariffs.",
+                "Britain depended mainly on serf labor while Russia relied on free private stock markets."
+              ],
+              "key": "C",
+              "rationale": "As 'latecomers,' continental governments actively promoted catch-up industrialization through the Prussian Zollverein customs union, state-backed railways, universal investment banks (such as France's Credit Mobilier), and protective tariffs.",
+              "distractorNotes": {
+                "A": "Joint-stock industrial investment banks like Credit Mobilier and Deutsche Bank were vital engines of continental growth.",
+                "B": "Continental Europe eagerly adopted British steam engines, railroads, and heavy metallurgical plants during the mid-1800s.",
+                "D": "The reverse was true: Britain had free wage labor and deep capital markets, whereas Russian serfdom lasted until 1861."
+              },
+              "topics": [
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "eh-u6-s1"
+            },
+            {
+              "id": "eh-u6-mc03",
+              "prompt": "Which technological cluster distinguished the Second Industrial Revolution (c. 1870–1914) from the First Industrial Revolution?",
+              "choices": [
+                "Three-field open strip farming and medieval charcoal bellows",
+                "Movable-type hand presses and Mediterranean lateen sailing ships",
+                "Water-powered wooden spinning jennies and rural canal barges",
+                "Bessemer steel, chemical dyes, electricity, and internal combustion"
+              ],
+              "key": "D",
+              "rationale": "While the First Industrial Revolution centered on British textiles, coal, iron, and steam, the Second Industrial Revolution linked laboratory science directly to steel, electrical grids, synthetic chemicals, and petroleum engines—with Germany taking a major lead.",
+              "distractorNotes": {
+                "A": "Three-field farming and charcoal bellows were pre-industrial medieval techniques.",
+                "B": "Movable type and lateen sails were fifteenth-century Renaissance and exploration technologies.",
+                "C": "Water frames, spinning jennies, and canals belonged to the First Industrial Revolution of late eighteenth-century Britain."
+              },
+              "topics": [
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "eh-u6-s1"
+            },
+            {
+              "id": "eh-u6-mc04",
+              "prompt": "Which British legislative landmark resulted directly from parliamentary hearings like the 1832 Sadler Committee testimony?",
+              "choices": [
+                "The Factory Act of 1833 restricting child labor and hiring inspectors",
+                "The Repeal of the Corn Laws abolishing tariffs on imported wheat",
+                "The Combination Acts outlawing mutual-aid workers' associations",
+                "The Reform Act of 1867 granting universal female parliamentary suffrage"
+              ],
+              "key": "A",
+              "rationale": "Shocked by testimony on child abuse and exhaustion, Parliament enacted the Factory Act of 1833 barring children under age nine from textile mills, limiting hours for older youth, and appointing salaried government inspectors.",
+              "distractorNotes": {
+                "B": "Repealing the Corn Laws (1846) lowered bread prices for urban consumers and advanced free trade rather than regulating child mill hours.",
+                "C": "The Combination Acts (1799–1800) suppressed labor unions during the French Wars and had already been repealed in 1824.",
+                "D": "The 1867 Reform Act expanded male urban working-class suffrage; British women did not gain partial suffrage until 1918."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-u6-s2"
+            },
+            {
+              "id": "eh-u6-mc05",
+              "prompt": "How did laws restricting child labor and rising male industrial wages reshape gender expectations inside Victorian middle- and working-class families?",
+              "choices": [
+                "They ended domestic service and textile wage work for poor single women.",
+                "They reinforced Victorian 'separate spheres' casting women as homemakers.",
+                "They placed women into a majority of parliamentary cabinet seats by 1860.",
+                "They required industrial firms to pay identical wages to men and women."
+              ],
+              "key": "B",
+              "rationale": "With children moved toward schooling and Mines/Ten Hours Acts limiting female underground/night shifts, the 'cult of domesticity' idealized women as moral homemakers—even though many working-class women still had to earn income through piecework or domestic service.",
+              "distractorNotes": {
+                "A": "Poor single and widowed women continued working heavily in domestic service, laundry, and garment sweatshops.",
+                "C": "British women remained barred from Parliament until after World War I.",
+                "D": "Industrial employers consistently paid women far lower wages than men throughout the nineteenth century."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-u6-s2"
+            },
+            {
+              "id": "eh-u6-mc06",
+              "prompt": "How did early factory discipline described in Bentley's testimony fundamentally alter everyday timekeeping compared with pre-industrial agrarian life?",
+              "choices": [
+                "Families continued working together at their own pace inside rural cottages.",
+                "Clock-governed shifts replaced seasonal task-oriented labor.",
+                "Factory owners let workers set irregular hours based on local saint days.",
+                "Industrial work shortened the average factory workday to eight hours."
+              ],
+              "key": "B",
+              "rationale": "Mechanized factories demanded synchronized attendance measured by clocks, fines, and overseers, breaking centuries-old rhythms of irregular seasonal labor and traditional holidays ('Saint Monday').",
+              "distractorNotes": {
+                "A": "Factory production physically separated the workplace from the home and broke apart family-paced cottage work.",
+                "C": "Mill owners strictly penalized tardiness and eliminated traditional informal artisan holidays.",
+                "D": "Early nineteenth-century mill shifts routinely stretched twelve to sixteen hours daily, as Bentley's testimony confirms."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-u6-s2"
+            },
+            {
+              "id": "eh-u6-mc07",
+              "prompt": "How did Marx and Engels distinguish their 'scientific socialism' from earlier 'utopian socialists' such as Robert Owen and Charles Fourier?",
+              "choices": [
+                "Marxists predicted proletarian class revolution over voluntary model towns.",
+                "Marxists urged factory owners to build cooperative villages peacefully.",
+                "Marxists defended private industrial ownership alongside lower tariffs.",
+                "Marxists argued that industrial capitalism prevented deep class conflict."
+              ],
+              "key": "A",
+              "rationale": "Dismissing Owen's and Fourier's appeal to philanthropic employers as 'utopian,' Marx argued that economic laws of capitalism would inevitably polarize society and compel the industrial proletariat to seize power.",
+              "distractorNotes": {
+                "B": "Building voluntary cooperative factories and phalansteries was the hallmark of utopian socialists like Owen and Fourier.",
+                "C": "Defending private enterprise and low tariffs characterized classical laissez-faire liberals, not Marxists.",
+                "D": "Marxist historical materialism placed inescapable class struggle at the very center of industrial capitalism."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-u6-s3"
+            },
+            {
+              "id": "eh-u6-mc08",
+              "prompt": "According to the excerpt, why did Marx and Engels claim that the bourgeoisie inevitably produces 'its own grave-diggers'?",
+              "choices": [
+                "Industrial factories shrink urban cities until workers return to feudal villages.",
+                "Concentrated industrial factory workers develop unified class consciousness.",
+                "Rising real wages quickly erased class divisions between owners and laborers.",
+                "Capitalist parliaments voluntarily transfer factory titles to landless peasants."
+              ],
+              "key": "B",
+              "rationale": "Marx argued that industrial capitalism herds millions of propertyless workers together in cities and mills, giving them shared grievances, communications, and collective power to overthrow bourgeois ownership.",
+              "distractorNotes": {
+                "A": "Industrialization dramatically expanded urban working-class centers rather than returning workers to feudal villages.",
+                "C": "Marx predicted worsening crises and alienation under capitalism rather than peaceful wage convergence.",
+                "D": "Marx believed the bourgeois state functioned as an executive committee for property owners rather than surrendering ownership peacefully."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-u6-s3"
+            },
+            {
+              "id": "eh-u6-mc09",
+              "prompt": "Which competing radical nineteenth-century ideology, associated with Mikhail Bakunin, clashed with Marx inside the First International?",
+              "choices": [
+                "Ultramontane conservatism defending hereditary Habsburg emperors",
+                "Manchester free-trade liberalism opposing labor union organizing",
+                "Mercantilism advocating royal bullion stockpiles and guild charters",
+                "Anarchism seeking abolition of capitalism and the state"
+              ],
+              "key": "D",
+              "rationale": "Anarchists like Bakunin rejected Marx's transitional 'dictatorship of the proletariat,' arguing that any centralized state—even a workers' state—would inevitably become a new tyranny.",
+              "distractorNotes": {
+                "A": "Conservatives defending Habsburg autocracy stood outside and fiercely opposed the socialist First International.",
+                "B": "Manchester liberals defended private property and market competition against all socialist wings.",
+                "C": "Mercantilism was an early modern royal trade doctrine rather than a radical nineteenth-century workers' movement."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-u6-s3"
+            },
+            {
+              "id": "eh-u6-mc10",
+              "prompt": "What core political principle is John Stuart Mill articulating in the excerpt from On Liberty (1859)?",
+              "choices": [
+                "Individual liberty needs protection from state and majority alike.",
+                "Majority public opinion may censor any eccentric view to preserve unity.",
+                "Hereditary monarchs should silence minority newspapers during peacetime.",
+                "Propertied factory owners deserved free speech in Parliament."
+              ],
+              "key": "A",
+              "rationale": "Mill formulated the 'harm principle'—arguing that neither governments nor intolerant social majorities may suppress dissenting thought or peaceful conduct unless it directly harms others.",
+              "distractorNotes": {
+                "B": "Mill explicitly warned against the 'tyranny of the majority,' insisting even a lone dissenter must not be silenced.",
+                "C": "Mill championed constitutional liberties and press freedom against authoritarian censorship.",
+                "D": "Mill expanded liberalism beyond wealthy elites, advocating broader education, worker cooperatives, and women's suffrage."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-u6-s4"
+            },
+            {
+              "id": "eh-u6-mc11",
+              "prompt": "How did John Stuart Mill's later liberal writings—including The Subjection of Women (1869)—shift nineteenth-century liberalism?",
+              "choices": [
+                "They demanded violent state expropriation of private factories.",
+                "They championed women's legal equality and social reform beyond laissez-faire.",
+                "They championed strict mercantilist tariffs and hereditary guild restrictions.",
+                "They argued that women's legal subordination was fixed by biological destiny."
+              ],
+              "key": "B",
+              "rationale": "Unlike early classical liberals who prized property qualifications and minimal states, Mill (influenced by Harriet Taylor Mill) championed women's legal/voting equality, public education, and selective state intervention to protect human flourishing.",
+              "distractorNotes": {
+                "A": "Mill supported peaceful parliamentary reform and worker cooperatives rather than violent Marxist expropriation.",
+                "C": "Mill remained a defender of open trade and individual enterprise rather than returning to guild mercantilism.",
+                "D": "In The Subjection of Women, Mill argued forcefully that female subordination was an outdated legal relic, not natural destiny."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-u6-s4"
+            },
+            {
+              "id": "eh-u6-mc12",
+              "prompt": "Which foundational economic claim did early nineteenth-century classical liberals such as David Ricardo ('Iron Law of Wages') share with Thomas Malthus?",
+              "choices": [
+                "State price ceilings on bread reliably stimulate higher farm output.",
+                "Generous public welfare pensions automatically abolish urban poverty.",
+                "Labor unions should negotiate national minimum wages across trades.",
+                "Population growth pushes wages back toward subsistence despite poor relief."
+              ],
+              "key": "D",
+              "rationale": "Malthus warned that population outstrips food supply, while Ricardo concluded that raising wages merely encourages larger families, driving wages back down—arguments used to justify the harsh 1834 British Poor Law workhouses.",
+              "distractorNotes": {
+                "A": "Classical liberals fiercely opposed state price ceilings and supported repealing the Corn Laws for free market pricing.",
+                "B": "Early classical liberals argued the opposite—claiming traditional parish relief encouraged dependency and higher birthrates.",
+                "C": "Early nineteenth-century laissez-faire economists opposed collective wage regulation by unions or the state."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-u6-s4"
+            },
+            {
+              "id": "eh-u6-mc13",
+              "prompt": "Based on the comparative table, what common internal weakness doomed the liberal revolutions of 1848 in France, Austria, and the German states?",
+              "choices": [
+                "Lack of any economic hardship or food shortages prior to 1848",
+                "Complete unity between rural peasants and Parisian socialist radicals",
+                "Military intervention by the British army occupying Paris and Vienna",
+                "Rifts among liberals, urban workers, and rival nationalities"
+              ],
+              "key": "D",
+              "rationale": "Once initial monarchs faltered, bourgeois moderates feared radical worker socialism (as in Paris's bloody June Days) while ethnic groups clashed inside Austria and Germany—allowing conservative royal armies to regroup.",
+              "distractorNotes": {
+                "A": "The 'Hungry Forties'—potato blight, grain failures, and industrial recession—triggered widespread misery directly fueling 1848.",
+                "B": "French peasants and bourgeois property owners actually backed suppressing radical Parisian workers in the June Days.",
+                "C": "Britain stayed out of continental military suppression; conservative Austrian, Prussian, and Russian armies crushed the revolts."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-u6-s5"
+            },
+            {
+              "id": "eh-u6-mc14",
+              "prompt": "Why did Great Britain avoid violent insurrection in 1848 despite mass Chartist demonstrations?",
+              "choices": [
+                "British kings ruled through military martial law abolishing Parliament.",
+                "Britain had virtually no industrial factory workers living in northern cities.",
+                "Gradual reforms—the 1832 Reform Act and 1846 Corn Laws repeal—eased unrest.",
+                "Britain had already granted universal adult male and female suffrage in 1832."
+              ],
+              "key": "C",
+              "rationale": "By enfranchising the industrial middle class in 1832 and repealing grain tariffs in 1846 to lower food costs, Parliament split bourgeois reformers away from working-class Chartist radicals while preserving stability.",
+              "distractorNotes": {
+                "A": "Britain was a constitutional monarchy governed through Parliament rather than royal martial-law absolutism.",
+                "B": "Britain was the most heavily industrialized and urbanized society in Europe in 1848.",
+                "D": "The 1832 Reform Act expanded suffrage only to middle-class property-holding men, leaving most workers and all women disenfranchised."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-u6-s5"
+            },
+            {
+              "id": "eh-u6-mc15",
+              "prompt": "Which durable social transformation survived inside the Austrian Empire even after conservative Habsburg armies crushed the political revolutions of 1848?",
+              "choices": [
+                "Full national independence for Hungary, Bohemia, and northern Italy in 1849",
+                "Establishment of a unicameral democratic republic in Vienna",
+                "The permanent legal abolition of peasant serfdom across Habsburg lands",
+                "Permanent expulsion of the Habsburg dynasty from Central Europe"
+              ],
+              "key": "C",
+              "rationale": "To win peasant neutrality during 1848, the Austrian assembly emancipated serfs and abolished manorial labor dues—a fundamental social shift that conservative rulers did not dare reverse after restoring political order.",
+              "distractorNotes": {
+                "A": "Austrian and Russian forces crushed Hungarian and Italian independence bids in 1849; Hungary won co-equal status only in 1867.",
+                "B": "Emperor Franz Joseph dissolved the parliament and restored neo-absolutist imperial rule during the 1850s.",
+                "D": "The Habsburg dynasty ruled Austria-Hungary until the end of World War I in 1918."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-u6-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions (parts a, b, and c for each). Write concise, historically specific responses using complete sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u6-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES",
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "prompt": "Using Edwin Chadwick's 1842 sanitary report excerpt and your knowledge of nineteenth-century European urban history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the main argument Edwin Chadwick advances in the excerpt regarding urban disease and public policy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Chadwick linked devastating urban epidemics directly to filthy, overcrowded living conditions and contaminated waste/water, urging municipal investments in drainage, refuse removal, and clean water infrastructure."
+                    }
+                  ],
+                  "answer": "Chadwick argued that recurring urban epidemics among industrial workers stemmed directly from overcrowded, waste-filled tenements rather than moral laziness, and urged governments to invest in underground drainage, refuse collection, and clean water pipes.",
+                  "steps": [
+                    "Identify Chadwick's environmental cause (filth, overcrowding, poor waste disposal).",
+                    "Identify his policy prescription (public drainage, sanitation, clean water)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way nineteenth-century scientific discoveries later validated or refined Chadwick's sanitation campaign between 1850 and 1890.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete biomedical breakthrough—such as John Snow mapping the 1854 Broad Street cholera pump proving waterborne transmission, OR Louis Pasteur's and Robert Koch's germ theory replacing 'miasma' (bad-air) theory with specific microbial pathogens, accelerating municipal sewage and water-filtration engineering."
+                    }
+                  ],
+                  "answer": "While Chadwick still assumed 'miasma' (bad air) spread disease, John Snow's 1854 London cholera map proved waterborne transmission and Louis Pasteur's and Robert Koch's germ theory identified specific microbes—scientific breakthroughs that spurred cities across Europe to build modern sewers and filtered water supplies.",
+                  "steps": [
+                    "Cite John Snow (1854 cholera) or Pasteur/Koch (germ theory).",
+                    "Explain how replacing miasma theory intensified municipal water and sewage investment."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE broader urban planning or public-order transformation carried out in another major European city (such as Paris or Vienna) between 1850 and 1880.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains Baron Georges-Eugene Haussmann's reconstruction of Paris under Napoleon III (wide boulevards, underground sewers, aqueducts, parks—improving hygiene/commerce while making revolutionary street barricades harder to build) OR Vienna's Ringstrasse civic redevelopment replacing medieval walls."
+                    }
+                  ],
+                  "answer": "Under Napoleon III, Baron Haussmann rebuilt Paris by replacing cramped medieval alleys with broad tree-lined boulevards, underground sewers, aqueducts, and public parks—simultaneously curbing disease, stimulating commercial traffic, and making revolutionary street barricades far easier for troops to clear.",
+                  "steps": [
+                    "Name Haussmann's Paris (or Vienna's Ringstrasse).",
+                    "Connect physical redesign to BOTH public health/modernity and political/social order.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u6-s6"
+            },
+            {
+              "id": "eh-u6-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES",
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "prompt": "Using the grouped bar chart showing European urbanization rates (1800, 1850, 1890) and your knowledge of nineteenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE major comparative pattern shown in the chart between 1800 and 1890, citing exact percentages from at least two regions.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies sharp east-west and industrial timing gaps—citing exact figures such as England and Wales surging from 20% (1800) to 41% (1850) and 62% (1890), Germany more than quadrupling from 6% to 28% (overtaking France's 26% by 1890), while the Russian Empire remained overwhelmingly rural (rising only from 4% to 9%)."
+                    }
+                  ],
+                  "answer": "Urbanization followed Europe's uneven geographic spread of industrialization: England and Wales jumped from 20% urban in 1800 to 62% by 1890, and Germany surged from 6% to 28% (overtaking France's 26%), whereas the Russian Empire remained overwhelmingly agrarian at just 9% urban in 1890.",
+                  "steps": [
+                    "State the core comparative disparity across Western, Central, and Eastern Europe.",
+                    "Cite exact figures from at least two countries across the timeline."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE economic or institutional factor that explains why Germany's urban share jumped sharply between 1850 (11%) and 1890 (28%).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete German growth driver—such as rapid Ruhr coal/steel industrialization, the Zollverein customs union and dense rail grid, 1871 political unification unifying currency/commercial law, or Second Industrial Revolution chemical and electrical firms drawing rural migrants to cities like Berlin and Essen."
+                    }
+                  ],
+                  "answer": "Between 1850 and 1890, railway integration, Ruhr coal and steel expansion, and 1871 political unification—which created a single currency and commercial market—propelled Germany's Second Industrial Revolution in steel, chemicals, and electrical engineering, pulling millions of rural migrants into industrial cities.",
+                  "steps": [
+                    "Identify a concrete German institutional/industrial driver (Ruhr industry, Zollverein/railways, 1871 unification, Second Industrial firms).",
+                    "Link it causally to rapid urban migration between 1850 and 1890."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE historical reason why Russia's urban population share stayed below 10% even in 1890.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains concrete Russian structural obstacles—such as serfdom persisting until 1861, post-emancipation redemption payments and village commune (mir) land controls restricting peasant mobility, vast agrarian distances, and state-led industrialization under Sergei Witte only accelerating heavily in the 1890s."
+                    }
+                  ],
+                  "answer": "Serfdom persisted in Russia until Tsar Alexander II's 1861 emancipation, and even afterward heavy redemption debts and village commune (mir) authority tied most peasants to rural farming, delaying rapid urban-industrial growth until Sergei Witte's 1890s railway and factory drive.",
+                  "steps": [
+                    "Cite serfdom (until 1861), mir commune restrictions, or late state industrialization under Witte.",
+                    "Explain directly how those institutions kept Russia's workforce overwhelmingly rural through 1890.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u6-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

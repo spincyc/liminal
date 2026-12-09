@@ -1,0 +1,118 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response task verbs, scale of analysis, and rubric craft",
+  "author": "hg-author",
+  "summary": "How to earn full points across all seven subparts (a–g) on AP® Human Geography free-response questions: exact task-verb depth (Identify, Define, Describe, Explain, Compare), scale discipline, and self-scoring honesty.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "task-verbs",
+      "title": "Matching AP® task verbs to exact response length and proof",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Every AP® Human Geography free-response question contains seven atomic subparts (a through g), worth 1 point each. No thesis paragraph, introduction, or conclusion is ever required—and no points are awarded for prose polish alone. The fastest way to lose earned knowledge is under-answering a demanding task verb (giving a one-word Identify when the prompt asked Explain). Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "AP® Human Geography task verbs and exact response targets.",
+          "head": [
+            "Task verb",
+            "What earns the point",
+            "Target length"
+          ],
+          "rows": [
+            [
+              "Identify",
+              "Name the exact term, stage, sector, country, or pattern cleanly without ambiguity.",
+              "1 concise sentence"
+            ],
+            [
+              "Define",
+              "Give the accurate geographic meaning of a concept in your own words (never recycle the word to define itself).",
+              "1–2 precise sentences"
+            ],
+            [
+              "Describe",
+              "Provide observable characteristics, traits, spatial pattern, or quantitative data trend from the stimulus.",
+              "2–3 specific sentences"
+            ],
+            [
+              "Explain",
+              "Give a complete CAUSE-AND-EFFECT chain ('because... therefore...'), linking the concept directly to the spatial outcome.",
+              "3–4 sentences with causal link"
+            ],
+            [
+              "Compare",
+              "Explicitly state BOTH sides (X and Y) with a direct contrasting bridge ('whereas,' 'in contrast to').",
+              "2–4 paired sentences"
+            ],
+            [
+              "Explain the degree / limitation",
+              "State how well a model fits AND give a specific real-world condition or counterexample limiting it.",
+              "3–4 balanced sentences"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The label-and-scale rule for every subpart (a–g)",
+          "text": "Start every subpart on its own line labeled clearly (a), (b), (c), ..., (g). Whenever a prompt specifies a scale of analysis—local, subnational/regional, national, or global—anchor your explanation explicitly at that exact scale.",
+          "conditions": [
+            "Never answer a 'local/metropolitan' prompt solely with a national GDP fact.",
+            "When a prompt asks for ONE reason or ONE policy, write your single strongest, fully explained answer—never dump a vague laundry list."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Explain ONE way redlining created lasting environmental inequality inside North American cities (local scale).",
+          "text": "Because mid-twentieth-century federal lending maps denied home mortgages and private capital to predominantly minority neighborhoods (cause), those redlined districts experienced decades of municipal disinvestment in parks and street trees alongside siting of highways and industrial warehouses (mechanism), leaving them today with sparser tree canopy, higher asphalt coverage, and measurably hotter summer urban heat islands than wealthier suburbs (local outcome)."
+        },
+        {
+          "type": "trap",
+          "text": "Answering a 'Compare' prompt by describing only Entity A and assuming the reader will infer Entity B.",
+          "fix": "Always write an explicit two-sided comparison naming BOTH entities on the same dimension: 'Whereas Country X follows a balanced rank-size distribution (8.4M, 4.2M, 2.8M), Country Y exhibits a primate-city hierarchy whose capital (9.6M) is four times larger than its second city (2.4M).'"
+        }
+      ]
+    },
+    {
+      "id": "fr-checks",
+      "title": "Self-checks on task-verb calibration",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "hg-free-response-writing-c1",
+          "prompt": "A student writes only 'Gentrification raises rents' in response to: 'Explain how opening a light-rail corridor can trigger displacement in a historic inner-ring neighborhood.' Why does this miss an Explain point, and how would you rewrite it to earn full credit?",
+          "hint": "Check for the missing intermediate causal link connecting rail -> land value -> rent vs. legacy wages.",
+          "answer": "The draft asserts an outcome without explaining HOW the rail line causes displacement. Full-credit rewrite: 'Opening a light-rail line sharply lowers commute times to downtown jobs, attracting real-estate developers and wealthier professionals who bid up neighborhood land values and renovate apartments; as rents and property taxes climb far faster than longtime residents' service wages, lower-income tenants are priced out and displaced to outer neighborhoods.'",
+          "steps": [
+            "Start with the trigger (light-rail accessibility).",
+            "Explain the mechanism (developer renovation + affluent demand -> higher rents/taxes).",
+            "Close the loop to displacement of lower-income legacy residents."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop guide: No-Stimulus FR (Q1)",
+              "ref": "guide:fr-no-stimulus"
+            },
+            {
+              "label": "Workshop guide: One-Stimulus FR (Q2)",
+              "ref": "guide:fr-one-stimulus"
+            },
+            {
+              "label": "Workshop guide: Two-Stimuli FR (Q3)",
+              "ref": "guide:fr-two-stimuli"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

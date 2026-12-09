@@ -1,0 +1,205 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Cultural Patterns and Processes",
+  "author": "hg-author",
+  "summary": "Retrieval-first review of AP® Human Geography Unit 3: cultural landscapes, sequent occupance, relocation and expansion diffusion, language families and lingua francas, universalizing vs. ethnic religions, and acculturation/assimilation/syncretism.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 3 recall check cold on paper before revealing the solution. Follow the linked section whenever you miss a definition, formula, or spatial distinction."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Define cultural landscape, sequent occupance, and placelessness, and explain how placelessness weakens sense of place.",
+          "hint": "Compare layered local history against standardized global chain architecture.",
+          "answer": "A cultural landscape is the visible human imprint on the physical environment. Sequent occupance describes successive societies layering distinct cultural imprints on the same site over time. Placelessness occurs when standardized global retail chains and uniform glass architecture erase regional character, making places look interchangeable and weakening unique sense of place.",
+          "steps": [
+            "Cultural landscape = visible human modification.",
+            "Sequent occupance = stacked historic eras.",
+            "Placelessness = global uniformity erasing local distinctiveness."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish relocation diffusion from the three types of expansion diffusion (contagious, hierarchical, stimulus), and define reverse hierarchical diffusion.",
+          "hint": "Ask whether people move physically, or whether an idea spreads outward intact, top-down, bottom-up, or locally adapted.",
+          "answer": "Relocation diffusion moves traits via physically migrating people. Expansion diffusion spreads traits outward while staying strong at the hearth: contagious (rapid person-to-person contact regardless of rank), hierarchical (cascading from large cities/elites downward), reverse hierarchical (rising from small rural/lower-status hearths upward to global hubs), and stimulus (underlying concept spreads while local culture modifies its form).",
+          "steps": [
+            "Relocation = physical migration of people.",
+            "Expansion = contagious (all-contact), hierarchical (top-down), reverse hierarchical (bottom-up), stimulus (modified locally)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "Compare universalizing religions (Christianity, Islam, Buddhism, Sikhism) with ethnic religions (Hinduism, Judaism, Shinto) across hearth attachment and diffusion pathways.",
+          "hint": "Contrast active global proselytizing with ancestral homeland concentration.",
+          "answer": "Universalizing religions claim universal applicability and actively welcome converts globally via missionary expansion and trade diffusion across language families. Ethnic religions are closely tied to ancestral lineages, calendars, and sacred homelands, remaining concentrated near their hearths and spreading globally mainly via relocation diaspora.",
+          "steps": [
+            "Universalizing = seeks global converts -> expansion + relocation diffusion.",
+            "Ethnic = tied to ancestral people/homeland -> concentrated hearth + relocation diaspora."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u3-c4",
+          "see": "traps-and-models",
+          "prompt": "Distinguish acculturation, assimilation, syncretism, and multiculturalism as four distinct outcomes of cultural contact.",
+          "hint": "Track whether heritage traits are kept selectively, lost completely, blended into a brand-new form, or coexisting pluralistically.",
+          "answer": "Acculturation adopts selective host traits while keeping core heritage identity. Assimilation absorbs a minority wholly into the dominant culture until distinct original traits vanish. Syncretism fuses elements from two or more traditions into a distinct new hybrid practice (e.g., Sikhism or Día de los Muertos). Multiculturalism fosters pluralistic coexistence of diverse identities inside one shared civic society.",
+          "steps": [
+            "Acculturation = partial adoption + heritage kept.",
+            "Assimilation = complete absorption.",
+            "Syncretism = creative fusion into new trait.",
+            "Multiculturalism = pluralistic civic coexistence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 3 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply concepts to concrete scenarios and calculations before reading the worked summary below."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u3-c5",
+          "see": "traps-and-models",
+          "prompt": "Identify the geographic hearth of (a) Christianity, Islam, and Judaism, and (b) Hinduism, Buddhism, and Sikhism; then explain why Buddhism's largest populations today reside outside its hearth.",
+          "hint": "Match Southwest Asia vs. South Asia, then apply universalizing diffusion along trade routes.",
+          "answer": "(a) Southwest Asia (Levant and Arabian Peninsula). (b) South Asia (Indus–Ganges/Punjab hearth). Because Buddhism is a universalizing religion, monastic missions, Silk Road traders, and maritime networks diffused it across East and Southeast Asia even as Hinduism stayed dominant in India.",
+          "steps": [
+            "Abrahamic hearth = Southwest Asia; Dharmic hearth = South Asia.",
+            "Buddhism spread outward via universalizing trade/missionary expansion."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u3-c6",
+          "see": "what-to-know",
+          "prompt": "Explain the difference between a lingua franca, a pidgin language, and a creole language.",
+          "hint": "Check whether the language has native speakers and whether its grammar is simplified for trade or fully expanded.",
+          "answer": "A lingua franca is any shared bridge language used for commerce or diplomacy among speakers of different native tongues (e.g., English, Swahili). A pidgin is a simplified hybrid contact code with NO native speakers. When children grow up learning a pidgin as their native first language and expand its grammar fully, it becomes a creole (e.g., Haitian Creole).",
+          "steps": [
+            "Lingua franca = bridge trade/diplomatic tongue.",
+            "Pidgin = simplified trade code, zero native speakers.",
+            "Creole = native first language evolved from pidgin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Major world language families and representative branches.",
+          "head": [
+            "Language family",
+            "Key branches / languages",
+            "Primary geographic distribution"
+          ],
+          "rows": [
+            [
+              "Indo-European",
+              "Germanic (English), Romance (Spanish, French), Slavic (Russian), Indo-Iranian (Hindi, Persian)",
+              "Europe, Americas, South Asia, Iran, Australia"
+            ],
+            [
+              "Sino-Tibetan",
+              "Sinitic (Mandarin, Cantonese), Tibeto-Burman",
+              "China, Taiwan, Myanmar, Himalayas"
+            ],
+            [
+              "Niger-Congo",
+              "Bantu (Swahili, Zulu), Yoruba, Igbo",
+              "Sub-Saharan Africa"
+            ],
+            [
+              "Afro-Asiatic",
+              "Semitic (Arabic, Hebrew), Berber, Cushitic",
+              "North Africa, Southwest Asia, Horn of Africa"
+            ],
+            [
+              "Austronesian",
+              "Malay/Indonesian, Tagalog, Polynesian",
+              "Maritime Southeast Asia, Madagascar, Pacific Islands"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Cultural convergence versus cultural divergence",
+          "text": "Globalization and time-space compression accelerate cultural convergence (shared global music, retail brands, English loanwords), while local preservation laws, digital minority-language media, and geographic or religious barriers drive cultural divergence (maintaining or deepening distinct regional identities)."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Calling a fast-food menu adapted to local cultural tastes 'contagious diffusion' or 'assimilation.'",
+          "fix": "Whenever a global concept spreads while altering its specific form to fit local tastes or religious taboos (such as veggie burgers in India), classify it as STIMULUS DIFFUSION."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain ONE way historical colonialism reshaped toponyms and language landscapes in the Americas.",
+          "text": "European empires established settler cities and mandated imperial languages across colonial courts and schools, replacing or overlaying indigenous place names with European toponyms (such as New York, San Francisco, or Buenos Aires) while elevating Spanish, Portuguese, English, and French as dominant national languages."
+        },
+        {
+          "type": "example",
+          "prompt": "An immigrant household speaks Arabic at home, cooks traditional Levantine dishes, celebrates Eid, and speaks fluent English at work and school. Classify this outcome.",
+          "answer": "Acculturation: the household adopts host workplace/school language selectively while preserving its heritage language, religion, and cuisine.",
+          "steps": [
+            "Check if heritage traits disappeared -> No (rules out full assimilation).",
+            "Selective host adoption + retained heritage = acculturation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Unit 3 test (15 MC + 1 FR)",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Practice No-Stimulus FR writing",
+              "ref": "guide:fr-no-stimulus"
+            },
+            {
+              "label": "Continue to Unit 4 review",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

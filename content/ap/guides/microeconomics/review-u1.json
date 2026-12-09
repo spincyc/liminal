@@ -1,0 +1,190 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Basic Economic Concepts",
+  "author": "mic-review-author",
+  "summary": "Retrieval-first review of Unit 1 for AP® Microeconomics: scarcity, opportunity cost, PPC efficiency and growth, output vs. input comparative advantage and terms of trade, marginal utility per dollar (MU/P), and economic vs. accounting profit. Answer six checks cold before reading the rules, traps, and worked example.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "mic-review-u1-g1",
+      "alt": "Bowed-out PPC_1 with Consumer Goods on the horizontal axis and Capital Goods on the vertical axis, point A (efficient) on PPC_1, point B (inefficient) inside PPC_1, point C (unattainable) outside PPC_1, and dashed outward-shifted PPC_2.",
+      "caption": "Efficiency, unemployment, unattainable mixes, and economic growth on a PPC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check on scratch paper from memory before opening its answer. Mark each item right, partly right, or missed, and jump straight to the linked section for any miss."
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Define scarcity and opportunity cost, and explain why choosing option #1 from three equally priced projects has an opportunity cost equal to option #2 alone—not options #2 and #3 combined.",
+          "hint": "Think about how many alternative projects you could actually have funded with that single budget.",
+          "answer": "Scarcity is the permanent condition where unlimited wants exceed finite resources. Opportunity cost is the value of the single highest-valued foregone alternative (option #2 alone), because the fixed budget could only have funded one alternative, not both #2 and #3.",
+          "steps": [
+            "State finite productive resources vs. unlimited human wants.",
+            "Define opportunity cost strictly as the single next-best alternative sacrificed."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast a straight-line PPC with a bowed-out (concave) PPC in terms of resource adaptability and opportunity cost. Also name two events that shift a PPC outward versus one event that moves an economy from inside the PPC onto the curve.",
+          "hint": "Link curvature to whether resources are perfectly substitutable or specialized across the two goods.",
+          "answer": "A straight-line PPC reflects perfectly adaptable resources and constant opportunity cost; a bowed-out PPC reflects specialized resources and increasing opportunity cost. Outward shifts come from more resources (capital, labor) or better technology; putting unemployed workers back to work moves an interior point onto the existing curve.",
+          "steps": [
+            "Linear = constant OC; concave = increasing OC due to specialized resources.",
+            "Frontier shifts require more/better resources or technology; reducing unemployment moves from inside to the boundary."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u1-c3",
+          "see": "worked-examples",
+          "prompt": "State the exact opportunity-cost formula difference between an OUTPUT comparative advantage table (units produced per day) and an INPUT comparative advantage table (hours required per unit), and state the rule for mutually beneficial terms of trade.",
+          "hint": "Recall OOO (Output: Other goes Over) versus IOU (Input: Other goes Under).",
+          "answer": "Output table: OC(A) = max B ÷ max A (other over). Input table: OC(A) = hours for A ÷ hours for B (other under). Terms of trade benefit both parties when the trade price of 1 A lies strictly between the two countries' opportunity costs of A.",
+          "steps": [
+            "Output problem: sacrifice B / gain A.",
+            "Input problem: hours needed for A divided by hours needed for B tells how many B's you give up.",
+            "Mutually beneficial terms of trade sit strictly inside (low OC, high OC)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u1-c4",
+          "see": "what-to-know",
+          "prompt": "Write both (a) the consumer utility-maximization rule for two goods X and Y under a fixed budget and (b) the equations linking accounting profit, implicit costs, economic profit, and normal profit.",
+          "hint": "Normalize marginal utility by price, and remember what economic profit equals at normal profit.",
+          "answer": "(a) MU_x / P_x = MU_y / P_y while spending the full budget (assuming diminishing marginal utility). (b) Accounting profit = TR − explicit costs; Economic profit = Accounting profit − implicit costs; Normal profit means economic profit = $0.",
+          "steps": [
+            "Equate marginal utility per dollar across all purchased goods and exhaust the budget.",
+            "Subtract both explicit and implicit opportunity costs to obtain economic profit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-checks",
+      "title": "Applied Unit 1 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "mic-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "In 1 day, Country P can make 30 guitars or 60 violins; Country Q can make 20 guitars or 20 violins. (a) Identify absolute and comparative advantage in guitars. (b) Determine whether trading 1 guitar for 1.6 violins benefits both countries.",
+          "hint": "Compute each country's opportunity cost of 1 guitar in terms of violins first.",
+          "answer": "(a) Country P has absolute advantage in guitars (30 > 20); Country Q has comparative advantage in guitars (OC = 1 violin < P's 2 violins). (b) Yes—1.6 violins lies strictly between 1 and 2 violins.",
+          "steps": [
+            "P's OC(1 guitar) = 60/30 = 2 violins; Q's OC(1 guitar) = 20/20 = 1 violin.",
+            "Lower OC (1 < 2) gives Q comparative advantage in guitars.",
+            "Since 1 < 1.6 < 2, Q gets more than 1 violin and P pays less than 2 violins."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u1-c6",
+          "see": "model-wording-and-traps",
+          "prompt": "A photographer leaves a $48,000 salaried job to open a portrait studio earning $110,000 in revenue with $66,000 in explicit rent, gear, and assistant expenses. Calculate accounting profit and economic profit, and state whether the studio earned normal profit.",
+          "hint": "Subtract explicit expenses first, then subtract forgone salary.",
+          "answer": "Accounting profit = $44,000 ($110,000 − $66,000). Economic profit = −$4,000 ($44,000 − $48,000). She did NOT earn normal profit because economic profit is negative.",
+          "steps": [
+            "Accounting profit = $110,000 − $66,000 = $44,000.",
+            "Economic profit = $44,000 − $48,000 = −$4,000 < $0 → below normal profit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mic-review-u1-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Production possibilities, efficiency, and growth",
+          "text": "Points on the PPC are productively efficient; points strictly inside reflect unemployment or misallocated resources; points outside are unattainable without growth or trade. Allocative efficiency occurs at the single frontier point where MB = MC.",
+          "conditions": [
+            "Sector-specific technology or resource changes pivot ONLY that good's intercept.",
+            "Investing more heavily in capital goods today shifts the future PPC farther outward."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Marginal decision rule and consumer equilibrium",
+          "text": "Continue any activity while MB ≥ MC and stop before MB < MC; ignore unrecoverable sunk costs. With a fixed budget, choose the highest MU/P unit sequentially until the budget is spent and MU_x/P_x = MU_y/P_y."
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Comparing raw marginal utilities (MU_x vs. MU_y) instead of marginal utility per dollar (MU_x/P_x vs. MU_y/P_y).",
+          "fix": "Always divide MU by each good's price before comparing—a $10 item giving 40 utils yields only 4 utils/$, losing to a $2 item giving 12 utils (6 utils/$)."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing input tables (hours per unit) with output tables (units per hour).",
+          "fix": "Check column headers first: if numbers measure TIME/INPUTS per unit, lower numbers mean absolute advantage and OC(A) = hours(A) ÷ hours(B)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why two countries with differing opportunity costs can both consume outside their individual PPCs through trade.",
+          "text": "When each country specializes in the good in which it holds the lower opportunity cost (comparative advantage) and trades at terms of trade strictly between the two domestic opportunity costs, each obtains the imported good at a lower opportunity cost than domestic production allows, expanding consumption beyond its own PPC."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Kira spends a $14 budget on smoothies ($4 each) and bagels ($2 each). MU of smoothies = [32, 24, 16]; MU of bagels = [18, 12, 8, 4]. Find Kira's utility-maximizing bundle and total utility.",
+          "answer": "2 smoothies and 3 bagels ($8 + $6 = $14); maximum total utility = 94 utils.",
+          "steps": [
+            "Compute MU/P: Smoothies ($4) → [8, 6, 4]; Bagels ($2) → [9, 6, 4, 2].",
+            "Buy sequentially by highest MU/P: 1st bagel (9, $2), 1st smoothie (8, $6 cum.), 2nd smoothie (6, $10 cum.), 2nd bagel (6, $12 cum.), 3rd bagel (4, $14 cum.).",
+            "Verify full budget spent: 2($4) + 3($2) = $14; compare against 3 smoothies + 1 bagel (72 + 18 = 90 < 94).",
+            "Sum utilities: (32 + 24) + (18 + 12 + 8) = 56 + 38 = 94 utils."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Next: Unit 2 review",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

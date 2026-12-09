@@ -1,0 +1,465 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Party Systems, Rule of Law, and Global Shifts",
+  "author": "cgov-mixed-author",
+  "directions": "This mixed multiple-choice set contains 20 questions spanning all five units and all six core countries in 22 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; practice tallies are not AP® scores.",
+  "figures": [
+    {
+      "id": "cgov-mixed-3-f1",
+      "alt": "Bar chart of a Comparative Practice Dataset showing Effective Number of Legislative Parties (ENPP) in lower chambers across five core countries: Mexico (Mixed) 3.4, Nigeria (SMD) 2.6, UK (SMD) 2.4, Russia (Dominant Party) 1.8, and China (One-Party) 1.0.",
+      "caption": "Comparative Practice Dataset: Effective Number of Legislative Parties (ENPP) across five core countries."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-mixed-3-s1",
+      "title": "Party Fragmentation in Lower Legislative Chambers",
+      "text": "The Effective Number of Legislative Parties (ENPP) weights each party by its seat share so that 1.0 indicates a complete single-party chamber, ~2.0–2.6 indicates two-party dominance with minor regional parties, and values above 3.0 reflect multiparty representation.",
+      "figureIds": [
+        "cgov-mixed-3-f1"
+      ]
+    },
+    {
+      "id": "cgov-mixed-3-s2",
+      "title": "Scholarly Excerpt: Written Federalism and Constitutional Courts",
+      "text": "Written federal constitutions divide authority between national and subnational tiers, yet textual lists of powers rarely settle boundary disputes by themselves. Federal republics therefore rely on an independent constitutional or supreme court to act as an impartial arbiter—striking down national statutes that invade regional jurisdictions or regional laws that violate national rights. Unitary states grounded in legislative supremacy often follow a very different constitutional tradition."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-mixed-3-mc01",
+              "prompt": "Based on the Effective Number of Legislative Parties (ENPP) bar chart, how much higher is Mexico's ENPP (3.4) than Russia's ENPP (1.8)?",
+              "choices": [
+                "1.6",
+                "1.8",
+                "2.4",
+                "3.4"
+              ],
+              "key": "A",
+              "rationale": "Subtracting Russia's ENPP (1.8) from Mexico's ENPP (3.4) gives 3.4 − 1.8 = 1.6.",
+              "distractorNotes": {
+                "B": "Reports Russia's own ENPP score (1.8) instead of subtracting it from Mexico's score (3.4).",
+                "C": "Computes the difference between Mexico (3.4) and China (1.0) rather than comparing Mexico to Russia.",
+                "D": "Reports Mexico's ENPP score alone (3.4) without subtracting Russia's bar of 1.8."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "stimulusId": "cgov-mixed-3-s1"
+            },
+            {
+              "id": "cgov-mixed-3-mc02",
+              "prompt": "Which institutional factor best explains why Mexico (3.4) records a higher effective number of legislative parties than the UK (2.4) and Nigeria (2.6) in the chart?",
+              "choices": [
+                "Mexico bans major catch-all parties from contesting single-member congressional districts.",
+                "Mexico's 200 proportional-representation seats give smaller parties a path into Congress.",
+                "The UK and Nigeria prohibit more than two parties from registering candidates nationwide.",
+                "Mexico appoints half of its Chamber of Deputies directly from unelected hereditary nobility."
+              ],
+              "key": "B",
+              "rationale": "Adding a 200-seat proportional tier enables medium and minor national parties to win seats in Mexico's Chamber of Deputies, raising ENPP above pure-SMD Britain and Nigeria.",
+              "distractorNotes": {
+                "A": "Major parties compete vigorously across all 300 SMD constituencies alongside the 200 PR seats.",
+                "C": "Both the UK and Nigeria allow numerous parties on the ballot; SMD plurality rules compress seat shares.",
+                "D": "All 500 Mexican deputies are directly elected through mixed SMD and regional PR ballots."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ],
+              "stimulusId": "cgov-mixed-3-s1"
+            },
+            {
+              "id": "cgov-mixed-3-mc03",
+              "prompt": "Why does China sit strictly at 1.0 on the Effective Number of Legislative Parties chart while Russia sits at 1.8?",
+              "choices": [
+                "Russia operates a pure Westminster two-party democracy alternating evenly between two coalitions.",
+                "China uses a nationwide pure PR ballot that gave the CCP 100% of open multiparty votes.",
+                "China enforces CCP monopoly; Russia pairs United Russia with minor parties.",
+                "Neither China nor Russia lets a legislature meet in its capital."
+              ],
+              "key": "C",
+              "rationale": "An ENPP of 1.0 reflects China's single-party CCP monopoly, whereas Russia's 1.8 reflects United Russia's overwhelming majority accompanied by small systemic opposition delegations.",
+              "distractorNotes": {
+                "A": "Russia's 1.8 score reflects dominant-party United Russia supermajorities alongside small compliant systemic opposition parties.",
+                "B": "China does not hold competitive multiparty national elections; the CCP holds a constitutional political monopoly.",
+                "D": "China's NPC and Russia's Federal Assembly both convene in Beijing and Moscow respectively."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ],
+              "stimulusId": "cgov-mixed-3-s1"
+            },
+            {
+              "id": "cgov-mixed-3-mc04",
+              "prompt": "According to the passage, why do written federal constitutions almost universally include an independent constitutional court?",
+              "choices": [
+                "To replace elected senates with appointed judicial chambers.",
+                "To draft annual fiscal budgets whenever regional governors disagree on road spending.",
+                "Serving as a neutral referee in center-versus-region legal disputes.",
+                "To dissolve subnational states automatically whenever national economic growth slows."
+              ],
+              "key": "C",
+              "rationale": "Because federalism divides sovereign authority across national and subnational tiers, an independent constitutional referee is needed to settle boundary and rights disputes impartially.",
+              "distractorNotes": {
+                "A": "Federal republics maintain both bicameral legislatures and independent supreme or constitutional courts.",
+                "B": "Legislatures and executives draft budgets; courts adjudicate constitutional boundaries and rights.",
+                "D": "Constitutional courts safeguard federal boundaries rather than dissolving subnational units over growth rates."
+              },
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ],
+              "stimulusId": "cgov-mixed-3-s2"
+            },
+            {
+              "id": "cgov-mixed-3-mc05",
+              "prompt": "Which core country provides an exception to the passage's model of a single written constitution paired with strong constitutional strike-down power?",
+              "choices": [
+                "Nigeria, where courts settle federal disputes across 36 states.",
+                "The UK, where parliamentary sovereignty prevents court strike-downs.",
+                "Mexico, where the Supreme Court adjudicates constitutional controversies and amparo petitions.",
+                "Iran, where the directly elected Majles holds unchecked supremacy over all clerical councils."
+              ],
+              "key": "B",
+              "rationale": "The UK maintains strong rule of law and an independent Supreme Court, yet its uncodified constitution and parliamentary sovereignty prevent judges from striking down primary Acts of Parliament.",
+              "distractorNotes": {
+                "A": "Nigeria fits the federal written-constitution model with constitutional judicial review.",
+                "C": "Mexico operates under a written federal constitution with constitutional judicial review.",
+                "D": "Iran is a unitary theocracy where the unelected Guardian Council—not a sovereign parliament—vets legislation."
+              },
+              "topics": [
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION",
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW"
+              ],
+              "stimulusId": "cgov-mixed-3-s2"
+            },
+            {
+              "id": "cgov-mixed-3-mc06",
+              "prompt": "How does a 'failed' or 'fragile' state differ conceptually from a 'strong' authoritarian state?",
+              "choices": [
+                "Strong autocracies have zero tax collection or policing outside their capital city.",
+                "Fragile states hold strict ideological control over all media, while strong autocracies hold free elections.",
+                "Fragile states always operate unitary constitutions, while strong autocracies are strictly federal.",
+                "Fragile states lack capacity to enforce law or provide services; strong autocracies maintain tight control."
+              ],
+              "key": "D",
+              "rationale": "State strength (capacity to govern territory, collect taxes, and maintain order) is analytically distinct from regime type (democratic versus authoritarian).",
+              "distractorNotes": {
+                "A": "High tax, policing, and infrastructure capacity defines strong states, even under authoritarian rule.",
+                "B": "Tight media control and administrative reach describe strong authoritarian states like China, not fragile states.",
+                "C": "State capacity is distinct from unitary versus federal constitutional design."
+              },
+              "topics": [
+                "CGOV.1.STATES_NATIONS_REGIMES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc07",
+              "prompt": "Which empirical indicator is best suited for comparing average material living standards alongside health and education across countries?",
+              "choices": [
+                "The Human Development Index (HDI)",
+                "The Gini Coefficient",
+                "The Effective Number of Legislative Parties (ENPP)",
+                "The Corruption Perceptions Index (CPI)"
+              ],
+              "key": "A",
+              "rationale": "The UN Human Development Index combines life expectancy at birth, mean/expected years of schooling, and GNI per capita (PPP) into a composite development measure.",
+              "distractorNotes": {
+                "B": "The Gini Coefficient measures income inequality distribution, not average health or educational attainment.",
+                "C": "ENPP measures party-system fragmentation in a legislature rather than social development.",
+                "D": "CPI measures perceived public-sector corruption rather than life expectancy, schooling, and income."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc08",
+              "prompt": "How does the procedure for removing a chief executive mid-term differ between Mexico and the United Kingdom?",
+              "choices": [
+                "Both countries empower unelected religious councils to dismiss sitting chief executives at will.",
+                "Mexico's Chamber of Deputies removes presidents via simple confidence votes; the UK requires Supreme Court conviction.",
+                "Mexico requires constitutional impeachment for high offenses; the UK uses a Commons no-confidence or party vote.",
+                "Neither country possesses any constitutional mechanism to replace an unpopular leader between scheduled terms."
+              ],
+              "key": "C",
+              "rationale": "Parliamentary fusion enables swift political removal in the UK (no-confidence or party caucus revolt), whereas Mexico's fixed-term presidential system requires extraordinary constitutional proceedings.",
+              "distractorNotes": {
+                "A": "Neither Mexico nor the UK has clerical dismissal powers; that belongs to Iran's Assembly of Experts/Supreme Leader.",
+                "B": "Reverses the two countries: the UK uses parliamentary confidence/party votes, while Mexico uses fixed terms and impeachment.",
+                "D": "The UK has flexible parliamentary removal, and Mexico has constitutional impeachment plus a presidential recall referendum provision."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc09",
+              "prompt": "Which institutional feature best describes the relationship between China's CCP Central Committee and the State Council?",
+              "choices": [
+                "CCP apex bodies set national strategy that State Council ministries execute.",
+                "The State Council independently overrides Politburo Standing Committee policies via majority cabinet vote.",
+                "The Central Committee meets only once per decade ceremonially.",
+                "State Council ministries are staffed exclusively by opposition parties to balance CCP power."
+              ],
+              "key": "A",
+              "rationale": "China's dual party-state hierarchy pairs policy supremacy in CCP bodies (Politburo Standing Committee, Central Committee) with administrative execution by the Premier and State Council.",
+              "distractorNotes": {
+                "B": "In China's parallel party-state structure, CCP apex organs outrank formal state ministries.",
+                "C": "The CCP Central Committee elects the Politburo and Standing Committee and convenes plenums to approve major policy shifts.",
+                "D": "Key State Council ministers are senior CCP officials appointed under party nomenklatura control."
+              },
+              "topics": [
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS",
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc10",
+              "prompt": "What key constraint limits the power of Iran's directly elected President compared with presidents in Mexico and Nigeria?",
+              "choices": [
+                "Iran's President serves strictly one single six-month term and cannot appoint cabinet ministers.",
+                "Iran's President lacks military or judicial power under the Supreme Leader.",
+                "Iran's President is chosen indirectly by the Majles.",
+                "Iran's President shares foreign policy equally with thirty-six constitutionally autonomous state governors."
+              ],
+              "key": "B",
+              "rationale": "Unlike Mexico's and Nigeria's unified presidents, Iran's elected President is subordinate to the Supreme Leader on military, security, judicial, and strategic foreign affairs.",
+              "distractorNotes": {
+                "A": "Iran's President serves four-year terms (max two consecutive) and nominates cabinet ministers for Majles approval.",
+                "C": "Voters directly elect Iran's President from Guardian-Council-vetted candidates.",
+                "D": "Iran is a unitary state with centrally appointed provincial governors, not a 36-state federation."
+              },
+              "topics": [
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc11",
+              "prompt": "How does 'consultative authoritarianism' operate in China's governance of local social and environmental grievances?",
+              "choices": [
+                "Independent foreign courts arbitrate all rural land disputes between farmers and provincial officials.",
+                "Residents hold multiparty referenda to replace party chiefs.",
+                "Beijing bans all citizen complaints so ministries receive zero feedback on local pollution.",
+                "Officials invite narrow local feedback to fix flaws without opening ballots."
+              ],
+              "key": "D",
+              "rationale": "Allowing bounded public feedback on draft regulations, pollution, or local misconduct helps CCP leaders gather accurate information and bolster performance legitimacy without conceding political monopoly.",
+              "distractorNotes": {
+                "A": "Dispute resolution remains strictly domestic under party-guided legal and administrative agencies.",
+                "B": "Consultative tools do not grant voters electoral power to replace CCP leadership.",
+                "C": "Beijing actively uses petition bureaus, comment portals, and local polling to detect brewing discontent early."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc12",
+              "prompt": "Which factor best characterizes contemporary Russian nationalism as promoted by state media and education?",
+              "choices": [
+                "Replacing secular state institutions with Twelver Shia clerical guardianship.",
+                "Advocating NATO entry and adopting the Euro in Moscow.",
+                "Promoting full independence for all ethnic republics to form separate sovereign microstates.",
+                "Promoting strong sovereign statehood and skepticism of Western influence."
+              ],
+              "key": "D",
+              "rationale": "State-backed patriotism and traditionalist nationalism serve as major legitimizing narratives in Russia, rallying domestic unity around centralized sovereignty.",
+              "distractorNotes": {
+                "A": "While the Russian Orthodox Church enjoys cultural prominence, Russia is not a Shia theocracy.",
+                "B": "State-promoted Russian nationalism emphasizes civilizational autonomy and opposition to NATO expansion.",
+                "C": "Moscow strongly defends territorial unity and suppresses separatist movements."
+              },
+              "topics": [
+                "CGOV.3.POLITICAL_CULTURE_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc13",
+              "prompt": "Why did Nigeria's #EndSARS movement in 2020 draw widespread attention from comparative political scientists?",
+              "choices": [
+                "Decentralized urban youth mobilized across ethnic and religious lines via social media against police abuses.",
+                "It was organized by a single northern military faction demanding abolition of the Fourth Republic.",
+                "It called for replacing Nigeria's 36-state federal system with British colonial parliamentary rule.",
+                "It operated exclusively inside rural oil fields without using digital communications or urban marches."
+              ],
+              "key": "A",
+              "rationale": "#EndSARS showcased how urban youth and digital activism can temporarily bridge traditional ethnic and religious cleavages around shared governance grievances.",
+              "distractorNotes": {
+                "B": "#EndSARS was a civilian, youth-led grassroots movement demanding policing reform and accountability.",
+                "C": "Protesters targeted domestic police brutality (SARS) and governance accountability rather than colonial restoration.",
+                "D": "Social media coordination and large demonstrations in Lagos, Abuja, and southern/northern cities defined the movement."
+              },
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST",
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc14",
+              "prompt": "How does the presence of cross-cutting cleavages typically affect political party strategies in democratic systems?",
+              "choices": [
+                "Parties permanently divide the country into warring sectarian zones incapable of compromise.",
+                "Parties moderate platforms and forge broad multi-group coalitions.",
+                "Parties stop campaigning on economic issues completely to focus solely on foreign tariffs.",
+                "Parties abolish universal suffrage to limit ballots to one homogeneous social class."
+              ],
+              "key": "B",
+              "rationale": "When citizens share class, regional, or civic ties across different identity groups, parties face electoral incentives to moderate rhetoric and assemble inclusive coalitions.",
+              "distractorNotes": {
+                "A": "Severe sectarian polarization is associated with coinciding (reinforcing) cleavages rather than cross-cutting ones.",
+                "C": "Cross-cutting ties blend economic, regional, and cultural concerns into broader party platforms.",
+                "D": "Democratic parties compete for broad majorities under universal suffrage."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc15",
+              "prompt": "What distinguishes Mexico's Senate electoral formula (128 seats) from Nigeria's Senate electoral formula (109 seats)?",
+              "choices": [
+                "Both Senates consist strictly of centrally appointed cabinet ministers with zero voter elections.",
+                "Mexico appoints senators for life via royal peerage, while Nigeria elects senators via closed PR.",
+                "Nigeria awards 32 national PR seats, while Mexico uses purely indirect appointment by state governors.",
+                "Mexico mixes state seats with 32 national PR seats; Nigeria uses pure SMD."
+              ],
+              "key": "D",
+              "rationale": "Mexico's 128-seat Senate guarantees minority representation via 1 first-minority seat per state plus 32 national PR seats, whereas Nigeria's 109-seat Senate uses pure SMD plurality (3 per state + 1 FCT).",
+              "distractorNotes": {
+                "A": "Both Senates are directly elected federal upper chambers.",
+                "B": "Life peerages belong to the UK House of Lords; both Mexican and Nigerian senators are directly elected.",
+                "C": "Reverses the mechanics: Mexico includes 32 national PR Senate seats, while Nigeria elects 3 SMD senators per state plus 1 for FCT."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc16",
+              "prompt": "How did trade unions' political influence change in the United Kingdom following Margaret Thatcher's 1980s labor reforms?",
+              "choices": [
+                "Restrictions on secondary strikes and union ballots weakened union membership and lowered industrial leverage.",
+                "Thatcher merged all British unions into a single state-corporatist monopoly modeled on China's ACFTU.",
+                "Union membership climbed above ninety percent of private workers after privatizing national coal mines.",
+                "Parliament constitutionally barred the Labour Party from receiving any union support or running MPs."
+              ],
+              "key": "A",
+              "rationale": "Post-1979 neoliberal deregulation, industrial decline, and strike-ballot laws reduced British union clout—contributing to Labour's later 'New Labour' centrist shift.",
+              "distractorNotes": {
+                "B": "British unions remained independent pluralist bodies, though facing stricter strike-ballot laws and shrinking membership.",
+                "C": "Deindustrialization and statutory limits sharply reduced UK union density from its late-1970s peak.",
+                "D": "Trade unions remained legal pluralist actors affiliated historically with the Labour Party."
+              },
+              "topics": [
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS",
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc17",
+              "prompt": "Why do comparative political economists classify Nigeria, Iran, and Russia as vulnerable to the 'resource curse'?",
+              "choices": [
+                "Resource-rich countries always record lower per-capita GDP than every non-resource neighbor.",
+                "Natural resources prevent states from selling exports in international currency markets.",
+                "Abundant hydrocarbon rents can depress economic diversification, fuel corruption, and heighten fiscal volatility.",
+                "International treaties ban oil-rich states from investing export earnings in public schools."
+              ],
+              "key": "C",
+              "rationale": "The resource curse describes the paradox in which oil/gas abundance weakens non-oil sectors (Dutch disease), erodes tax accountability, and exposes budgets to sudden price crashes.",
+              "distractorNotes": {
+                "A": "Resource exporters like Russia achieve relatively high GDP per capita while still experiencing fiscal volatility and weak diversification.",
+                "B": "Hydrocarbons generate huge foreign-currency inflows; the 'curse' stems from governance, exchange-rate, and volatility distortions.",
+                "D": "No treaty blocks education investment; poor governance and patronage often misallocate windfalls."
+              },
+              "topics": [
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc18",
+              "prompt": "How did China's accession to global markets and subsequent domestic wealth growth reshape its approach to social welfare?",
+              "choices": [
+                "China adopted a European parliamentary welfare council elected directly by migrant factory workers.",
+                "Beijing abolished all public healthcare and schooling completely after joining the WTO in 2001.",
+                "Beijing expanded basic rural health insurance and pensions to offset dismantling Mao-era workplace safety nets.",
+                "China funded universal welfare exclusively through crude-oil export royalties."
+              ],
+              "key": "C",
+              "rationale": "As market reforms dismantled lifetime SOE benefits ('the iron rice bowl'), Beijing introduced basic rural/urban medical insurance and pension pools to protect social stability and performance legitimacy.",
+              "distractorNotes": {
+                "A": "Welfare policy remains centrally directed by the CCP and State Council rather than elected worker parliaments.",
+                "B": "After earlier SOE restructuring dismantled the 'iron rice bowl,' China built broad basic rural/urban insurance schemes.",
+                "D": "China is a major net oil importer; its welfare budgets rely on general taxes and social-insurance contributions."
+              },
+              "topics": [
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc19",
+              "prompt": "Which supranational institution played a direct role in shaping British domestic economic and legal regulation from 1973 until January 2020?",
+              "choices": [
+                "The United States–Mexico–Canada Agreement (USMCA)",
+                "The European Union and European Court of Justice",
+                "The Economic Community of West African States (ECOWAS)",
+                "The Organization of the Petroleum Exporting Countries (OPEC)"
+              ],
+              "key": "B",
+              "rationale": "During its 47 years of EC/EU membership, EU single-market directives, free-movement rules, and ECJ rulings exercised direct legal effect inside the UK—a central trigger of the 2016 Brexit vote.",
+              "distractorNotes": {
+                "A": "USMCA governs North American trade among the US, Mexico, and Canada.",
+                "C": "ECOWAS is a West African regional bloc led prominently by Nigeria.",
+                "D": "Iran and Nigeria are OPEC members, whereas the UK is not."
+              },
+              "topics": [
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-3-mc20",
+              "prompt": "How does rapid rural-to-urban migration interact with Mexico's and Nigeria's informal economic sectors?",
+              "choices": [
+                "Rapid urban migration stops all cross-border trade and remittances completely.",
+                "Every newly arriving urban resident automatically receives a tenured federal civil-service salary.",
+                "Informal urban markets eliminate poverty while raising central personal income-tax collection sharply.",
+                "When cities grow faster than formal factory jobs, many migrants work in untaxed informal commerce."
+              ],
+              "key": "D",
+              "rationale": "Large informal sectors absorb millions of urban workers in Mexico and Nigeria, providing survival livelihoods while limiting pension coverage, labor protections, and direct tax collection.",
+              "distractorNotes": {
+                "A": "Urban hubs remain tightly linked to both domestic trade and international remittances.",
+                "B": "Public bureaucracies absorb only a small fraction of urban labor inflows.",
+                "C": "Because informal micro-enterprises operate largely outside payroll registries, they narrow direct tax bases and social-security coverage."
+              },
+              "topics": [
+                "CGOV.5.DEMOGRAPHIC_URBAN_SHIFTS",
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

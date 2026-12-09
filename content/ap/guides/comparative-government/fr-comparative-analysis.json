@@ -1,0 +1,135 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-comparative-analysis",
+  "kind": "fr-archetype",
+  "title": "Comparative Analysis (Q3) workshop guide",
+  "author": "cgov-fr-author",
+  "summary": "Blueprint for Question 3 of Section II (5 points, 20 minutes): pairing two core countries cleanly, writing explicit comparative bridges instead of parallel isolated summaries, and linking institutional differences to governance outcomes.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "What Q3 asks and the 5-point Liminal rubric map",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the May 2027 AP® Comparative Government and Politics Exam (checked 2026-12-09), Question 3 of Section II is Comparative Analysis (5 points, suggested 20 minutes, no calculator). The prompt names a political concept and asks you to compare how it operates in TWO specified core countries (or two core countries you choose)."
+        },
+        {
+          "type": "text",
+          "text": "Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Five atomic 1-point rubric rows practiced in Liminal Comparative Analysis sets.",
+          "head": [
+            "Subpart",
+            "Task",
+            "What earns the 1 point"
+          ],
+          "rows": [
+            [
+              "(a) Define",
+              "Define the shared political concept",
+              "Clear, non-circular political-science definition."
+            ],
+            [
+              "(b) Country 1",
+              "Describe how the concept works in Country 1",
+              "Accurate, country-specific institutional or historical evidence for Country 1."
+            ],
+            [
+              "(c) Country 2",
+              "Describe how the concept works in Country 2",
+              "Accurate, country-specific institutional or historical evidence for Country 2."
+            ],
+            [
+              "(d) Explicit comparison",
+              "Explain one direct similarity or difference",
+              "A single explicit comparative bridge ('Whereas Country 1..., Country 2...' or 'Both Country 1 and Country 2...') comparing both countries on the SAME analytical dimension."
+            ],
+            [
+              "(e) Political implication",
+              "Explain how that similarity/difference affects legitimacy, accountability, or policy",
+              "Causal link showing a concrete governance outcome in one or both named countries."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-and-traps",
+      "title": "Worked comparative bridge and traps",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Model task: Compare how executive term limits operate in Mexico versus China, and explain one political consequence of that difference.",
+          "answer": "Explicit comparison: Whereas Mexico's 1917 Constitution enforces a strict single non-renewable six-year presidential term (sexenio) guaranteeing regular leadership rotation, China's National People's Congress amended its constitution in 2018 to abolish the two-term cap on the PRC presidency—removing a key institutional limit on incumbent tenure. Political consequence: In Mexico, mandatory turnover curbs personalist dictatorship but produces late-term lame-duck pressures; in China, removing term limits allows long-term policy continuity while increasing elite succession uncertainty.",
+          "steps": [
+            "Anchor both countries on the exact same dimension (constitutional term limits).",
+            "Use an explicit contrast connector ('Whereas Mexico..., China...').",
+            "Tie the rule directly to a concrete governance consequence (turnover/lame-duck vs. continuity/succession risk)."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Comparing two completely unrelated traits ('Nigeria has 36 states, whereas the UK uses single-member districts') instead of matching the same dimension.",
+          "fix": "Lock onto ONE dimension per comparison sentence—territorial structure vs. territorial structure, or electoral formula vs. electoral formula—so the contrast is direct and apples-to-apples."
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Quick Comparative Analysis self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "cgov-fr-comparative-analysis-c1",
+          "see": "worked-and-traps",
+          "prompt": "Write a single apples-to-apples comparative sentence contrasting legislative structure in Russia and Iran.",
+          "hint": "Compare bicameral vs. unicameral chambers and note how each relates to executive/clerical authority.",
+          "answer": "Whereas Russia operates a bicameral Federal Assembly combining a 450-seat State Duma and a delegated Federation Council largely aligned with the presidency, Iran operates a unicameral 290-seat Majles whose legislation is vetted and potentially vetoed by the unelected Guardian Council.",
+          "steps": [
+            "Verify both countries appear in one explicit comparative sentence on the same dimension (legislative structure)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-fr-comparative-analysis-c2",
+          "see": "anatomy",
+          "prompt": "Write one explicit similarity sentence linking Nigeria and Russia on fiscal political economy.",
+          "hint": "Focus on hydrocarbon export dependence and governance vulnerability.",
+          "answer": "Both Nigeria and Russia rely heavily on hydrocarbon export rents to fund central government budgets, exposing both states to sharp fiscal shortfalls during global oil-price downturns and fueling elite patronage networks.",
+          "steps": [
+            "Confirm both countries are named explicitly on a shared causal mechanism (oil rents → volatility + patronage)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Start the timed Comparative Analysis workshop (3 COMP, 60 min)",
+              "ref": "test:fr-comparative-analysis"
+            },
+            {
+              "label": "Six core countries comparison guide",
+              "ref": "guide:six-countries-comparison-guide"
+            },
+            {
+              "label": "Argument Essay (Q4) workshop guide",
+              "ref": "guide:fr-argument-essay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

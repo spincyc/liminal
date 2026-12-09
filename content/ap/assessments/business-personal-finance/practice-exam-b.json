@@ -1,0 +1,1836 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B",
+  "author": "bpf-author",
+  "directions": "This second full-length practice exam follows the May 2027 AP® Business with Personal Finance Exam format (Units 1–4 assessed; Unit 5 is optional enrichment and is not tested here) using completely distinct ventures, financial exhibits, and free-response cases from Form A. Section I contains 60 set-based four-choice multiple-choice questions in 70 minutes (60% exam weight). Section II contains 4 free-response questions in 90 minutes (40% exam weight): 1 Business Canvas Validation prompt (10 Liminal raw points, ~25 minutes) and 3 Business and Personal Finance Case Analysis prompts (8 Liminal raw points each, ~21–22 minutes each). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted on both sections; no formula sheet is supplied. Liminal's sample Business Canvas prompts are for practice only and do not replace a student's own course-completed Business Canvas Project. Record raw points only; they are practice tallies and do not convert to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-peb-f1",
+      "alt": "Product life-cycle line graph for Lumina Smart Desk Lamp showing Annual Sales ($k) from $0k to $500k over Years Y1 to Y8 across four stages: Intro (Y1 $50k to Y2 $110k), Growth (Y2 $110k to Y4 $410k), Maturity (peaking at Y5 $460k), and Decline (falling through Y7 $360k to Y8 $250k).",
+      "caption": "Lumina Smart Desk Lamp annual sales trajectory across product life-cycle stages."
+    },
+    {
+      "id": "bpf-peb-f2",
+      "alt": "Monthly break-even coordinate graph for TrailBrew Insulated Thermos with Monthly Units Sold from 0 to 1500 on the horizontal axis and Dollars from $0 to $50k on the vertical axis. A dashed Fixed Cost line sits at $18,000, a dashed Total Cost line rises from (0, $18,000) to (1500, $40,500), and a solid Total Revenue line rises from (0, $0) along slope $35/unit (reaching the $50,000 axis ceiling near 1,429 units), intersecting at the break-even point (900, $31,500).",
+      "caption": "TrailBrew Insulated Thermos monthly revenue and total cost break-even graph."
+    },
+    {
+      "id": "bpf-peb-f3",
+      "alt": "Dual-curve savings growth graph for an $8,000 deposit at 5% annual interest over 0 to 20 years with Account Balance from $0 to $24k on the vertical axis. The solid annual compounding curve climbs through $13.0k at Year 10 to $21,226 at Year 20, while the dashed simple interest line climbs linearly through $12.0k at Year 10 to $16,000 at Year 20.",
+      "caption": "Twenty-year growth of $8,000 at 5% annual compound versus simple interest."
+    },
+    {
+      "id": "bpf-peb-f4",
+      "alt": "Vertical bar chart for FreshBake Granola Line showing hourly output capacity in Boxes per Hour from 0 to 280 across four stages: Mixing at 240, Baking at 140, Cooling at 200, and Sealing at 180.",
+      "caption": "FreshBake Granola packaging line hourly capacity by production stage."
+    },
+    {
+      "id": "bpf-peb-f5",
+      "alt": "Nine-block Business Model Canvas diagram for GreenBin Composting Pickup listing Key Partners (municipal mulch farm, neighborhood HOAs, electric cargo-van lessor), Key Activities (weekly bin swap, sanitizing, hauling), Key Resources (2 electric vans, 900 sealed 5-gal bins, route app), Value Propositions (odor-sealed weekly curbside compost, quarterly finished soil bag), Customer Relationships (automated text alerts, impact report), Channels (farmers-market booth, HOA newsletters, neighbor referrals), Customer Segments (eco-minded suburban homeowners, independent coffee shops), Cost Structure ($8,400/mo fixed; $4/home/mo variable), and Revenue Streams ($24/mo home plan targeting 550 homes; $90/mo commercial cafe bins targeting 20 cafes).",
+      "caption": "Sample Business Model Canvas for GreenBin Neighborhood Composting Pickup (Question 1)."
+    },
+    {
+      "id": "bpf-peb-f6",
+      "alt": "Grouped vertical bar chart for PixelTutor Online Prep comparing CAC and LTV in dollars per student from $0 to $400 across three channels: School Counselors (CAC $40, LTV $240), Search Ads (CAC $90, LTV $360), and Influencer Reels (CAC $140, LTV $280).",
+      "caption": "PixelTutor Online Prep CAC and LTV across marketing channels (Question 2)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-peb-s1",
+      "title": "TrailBrew Insulated Thermos — Monthly Break-Even Chart",
+      "text": "TrailBrew sells double-walled camping thermoses for $35 each with $15 variable manufacturing and fulfillment costs and $18,000 in monthly fixed overhead.",
+      "figureIds": [
+        "bpf-peb-f2"
+      ]
+    },
+    {
+      "id": "bpf-peb-s2",
+      "title": "BrightSpark Tutoring Studio — Entity Choice & Ethics Case",
+      "text": "Two retired math teachers launch BrightSpark Tutoring Studio in a leased storefront where 60 teenagers attend evening workshops each week. They want personal liability shielding against premises injury claims while keeping pass-through tax reporting and retaining 100% private ownership without institutional investors."
+    },
+    {
+      "id": "bpf-peb-s3",
+      "title": "Pawsome Freeze-Dried Dog Treats — Feasibility Market Sizing",
+      "text": "Before investing in freeze-drying machinery, Pawsome gathered municipal dog-license counts and conducted four local dog-park focus groups:\n\n| Market-Sizing Step | Estimate |\n| --- | --- |\n| Licensed dog-owning households in metro area (TAM base) | 60,000 households |\n| Share purchasing specialty natural treats (SAM filter) | 20% |\n| Year 1 target market share among specialty buyers (SOM) | 15% |\n| Projected annual spend per active household | $110 |"
+    },
+    {
+      "id": "bpf-peb-s4",
+      "title": "CleanFleet Mobile Auto-Detailing — Business Canvas Summary",
+      "text": "CleanFleet washes and details corporate delivery vans overnight at clients' parking lots using waterless steam rigs:\n\n| Canvas Block | CleanFleet Design |\n| --- | --- |\n| Value Proposition | Zero daytime vehicle downtime; fleet vans cleaned overnight on-site for $90/van |\n| Key Resources | Two steam-detailing vans, commercial water-reclaim tanks, 3 night technicians |\n| Cost Structure | $7,200/month fixed (van loans, insurance, software); $30/van variable (supplies, labor bonus) |\n| Channels | Direct outreach to regional plumbing, florist, and HVAC fleet managers |"
+    },
+    {
+      "id": "bpf-peb-s5",
+      "title": "Lumina Smart Desk Lamp — Eight-Year Product Life Cycle",
+      "text": "Lumina introduced a circadian-lighting desk lamp eight years ago and tracked annual product revenue from Year 1 through Year 8 across all four product life-cycle stages.",
+      "figureIds": [
+        "bpf-peb-f1"
+      ]
+    },
+    {
+      "id": "bpf-peb-s6",
+      "title": "AeroGlide Pickleball Paddles — Pricing & Channel Economics",
+      "text": "AeroGlide manufactures carbon-fiber pickleball paddles for $36 direct unit cost and compares direct online sales against sports-club pro-shop wholesale:\n\n| Per-Paddle Financial Line | Direct Website | Pro-Shop Wholesale |\n| --- | --- | --- |\n| Price received by AeroGlide | $120 | $72 |\n| Manufacturing COGS | $36 | $36 |\n| Fulfillment, shipping & payment fees | $14 | $4 |"
+    },
+    {
+      "id": "bpf-peb-s7",
+      "title": "MellowMood Sparkling Botanical Water — Retail & Ad Funnel",
+      "text": "MellowMood sells canned botanical beverages aiming to appear in convenience stores, grocery chains, and campus dining halls nationwide. Its recent digital sampling ad spend of $2,500 produced 80,000 impressions, a 2.5% click-through rate, and a 5.0% online trial-pack conversion rate."
+    },
+    {
+      "id": "bpf-peb-s8",
+      "title": "NomadDesk Portable Monitors — Segmentation & Positioning",
+      "text": "NomadDesk builds ultra-thin USB-C secondary screens weighing 1.1 pounds. Sales data show 70% of repeat corporate orders come from traveling management consultants and freelance video editors who work out of airports and hotel rooms more than 12 days per month."
+    },
+    {
+      "id": "bpf-peb-s9",
+      "title": "Elena's $8,000 Savings Horizon (5% Compound vs. Simple)",
+      "text": "Elena sets aside $8,000 in a dedicated home-down-payment fund earning 5.0% annually. The graph compares 20-year balance growth under annual compounding versus simple interest.",
+      "figureIds": [
+        "bpf-peb-f3"
+      ]
+    },
+    {
+      "id": "bpf-peb-s10",
+      "title": "Devon's Monthly Debt Load & Revolving Credit Card",
+      "text": "Devon earns $5,200/month in gross salary and currently pays $1,040/month across all recurring debt obligations (auto loan, student loan, and credit card minimum). One credit card carries a $3,000 unpaid balance at 24.0% APR (2.0% monthly periodic rate) against a $5,000 credit limit."
+    },
+    {
+      "id": "bpf-peb-s11",
+      "title": "Redwood Ceramic Tile Co. — Annual Financial Statements",
+      "text": "Examine Redwood Ceramic Tile Co.'s fiscal year-end income statement and balance sheet:\n\n| Income Statement | Amount ($) | Balance Sheet | Amount ($) |\n| --- | --- | --- | --- |\n| Total Revenue | $500,000 | Cash | $35,000 |\n| Cost of Goods Sold | $275,000 | Accounts Receivable | $50,000 |\n| Operating Expenses (incl. $25,000 depr.) | $145,000 | Inventory | $45,000 |\n| Interest Expense | $15,000 | Kilns & Presses (net) | $220,000 |\n| Income Tax Expense | $15,000 | Accounts Payable | $40,000 |\n| | | Short-Term Bank Note | $25,000 |\n| | | Long-Term Mortgage Loan | $110,000 |"
+    },
+    {
+      "id": "bpf-peb-s12",
+      "title": "Redwood Ceramic Tile Co. — Working-Capital & Ratio Review",
+      "text": "During the fiscal year above, Redwood Ceramic Tile earned $50,000 in Net Income with $25,000 of non-cash depreciation. Over the same year, Accounts Receivable grew by $15,000, Inventory grew by $10,000, and Accounts Payable grew by $5,000."
+    },
+    {
+      "id": "bpf-peb-s13",
+      "title": "SolarCraft Rooftop Kits — Capital Project & Investor Offer",
+      "text": "SolarCraft can buy an $80,000 automated framing jig expected to deliver $108,000 in cumulative net operating cash inflows over four years. Separately, a climate-tech angel syndicate offers $120,000 in cash for a 15% common-equity ownership stake."
+    },
+    {
+      "id": "bpf-peb-s14",
+      "title": "FreshBake Granola Packaging Line — Capacity Chart",
+      "text": "FreshBake produces boxed granola across four sequential stages during an 8-hour production shift: Mixing, Baking, Cooling, and Sealing. Every box passes through all four stages in order.",
+      "figureIds": [
+        "bpf-peb-f4"
+      ]
+    },
+    {
+      "id": "bpf-peb-s15",
+      "title": "TimberLine Patio Furniture — Inventory & Sourcing Summary",
+      "text": "TimberLine uses 18 cedar tabletops per day in assembly. Its current mill requires an 8-day delivery lead time, and management maintains 56 tabletops in safety stock. Last year's COGS was $420,000 on average inventory of $60,000."
+    },
+    {
+      "id": "bpf-peb-s16",
+      "title": "CivicLink Broadband Support — Workforce & Continuity Brief",
+      "text": "CivicLink operates a 50-agent customer-support hub handling residential internet outages. Over the last year, 10 agents quit (costing $3,800 each to hire and onboard replacements). Support calls currently route through one single-carrier fiber trunk line with no backup cellular failover, and managers track only monthly total calls closed without measuring first-call resolution."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 70,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–D) for each of the 60 questions. Any Only a four-function calculator is permitted (scientific and graphing calculators are not allowed).",
+          "items": [
+            {
+              "id": "bpf-peb-mc01",
+              "prompt": "Using the TrailBrew break-even chart ($35 price, $15 variable cost, $18,000 fixed cost), how many thermoses must TrailBrew sell each month to achieve a target operating profit of $7,000?",
+              "choices": [
+                "714 units",
+                "900 units",
+                "1,250 units",
+                "1,667 units"
+              ],
+              "key": "C",
+              "rationale": "Contribution margin = $35 − $15 = $20/unit. Required volume = ($18,000 + $7,000) / $20 = $25,000 / $20 = 1,250 thermoses.",
+              "distractorNotes": {
+                "A": "Divides $25,000 ($18,000 fixed cost + $7,000 profit) by selling price ($35) rather than contribution margin ($20).",
+                "B": "Reports the zero-profit break-even point ($18,000 / $20) without adding the $7,000 profit target.",
+                "D": "Divides $25,000 by variable cost ($15) instead of contribution margin ($20)."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-peb-s1"
+            },
+            {
+              "id": "bpf-peb-mc02",
+              "prompt": "If stainless-steel tariffs raise TrailBrew's variable cost from $15 to $17 per thermos while price ($35) and fixed costs ($18,000) remain unchanged, what is the new monthly break-even quantity?",
+              "choices": [
+                "900 units",
+                "950 units",
+                "1,000 units",
+                "1,059 units"
+              ],
+              "key": "C",
+              "rationale": "New unit contribution margin = $35 − $17 = $18. New break-even quantity = $18,000 / $18 = 1,000 thermoses.",
+              "distractorNotes": {
+                "A": "Assumes break-even volume stays flat despite the $2 squeeze on unit contribution margin.",
+                "B": "Underestimates the impact of reducing contribution margin from $20 to $18 per thermos.",
+                "D": "Divides $18,000 fixed cost by the $17 variable cost instead of the $18 contribution margin."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-peb-s1"
+            },
+            {
+              "id": "bpf-peb-mc03",
+              "prompt": "At a sales volume of 600 thermoses on the TrailBrew break-even chart, what is the company's monthly operating profit or loss?",
+              "choices": [
+                "−$6,000",
+                "−$3,000",
+                "$6,000",
+                "$12,000"
+              ],
+              "key": "A",
+              "rationale": "At 600 units (300 units below break-even), Revenue is $21,000 and Total Cost is $18,000 + $9,000 = $27,000, yielding a −$6,000 monthly operating loss.",
+              "distractorNotes": {
+                "B": "Halves the true shortfall (300 units below break-even × $20 contribution margin = −$6,000).",
+                "C": "Drops the negative sign; 600 units lies to the left of the 900-unit break-even intersection, generating a loss.",
+                "D": "Reports total contribution margin (600 × $20) before subtracting the $18,000 monthly fixed costs."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-peb-s1"
+            },
+            {
+              "id": "bpf-peb-mc04",
+              "prompt": "Which change on TrailBrew's graph would shift the break-even point LEFTWARD (fewer units needed) while leaving the slope of both lines completely unchanged?",
+              "choices": [
+                "Hiring two additional salaried designers that push fixed costs up to $26,000",
+                "Raising the thermos selling price from $35 to $42 per unit",
+                "Switching to a cheaper cap supplier that lowers variable cost from $15 to $12",
+                "Renegotiating lower monthly factory rent so fixed costs drop below $18,000"
+              ],
+              "key": "D",
+              "rationale": "Lowering fixed costs shifts the Total Cost line parallel downward (same slope), intersecting Total Revenue earlier at a lower unit volume.",
+              "distractorNotes": {
+                "A": "Higher fixed costs shift the Total Cost line upward, pushing break-even rightward to more units.",
+                "B": "A higher selling price rotates the Total Revenue line steeper, changing its slope rather than keeping both slopes unchanged.",
+                "C": "Lowering variable cost flattens the slope of the Total Cost line rather than preserving both slopes."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-peb-s1"
+            },
+            {
+              "id": "bpf-peb-mc05",
+              "prompt": "Which legal form best fits BrightSpark Tutoring Studio's goals of protecting both retired teachers' personal homes from studio lawsuits while retaining pass-through taxation and private control?",
+              "choices": [
+                "Sole Proprietorship",
+                "General Partnership",
+                "C-Corporation",
+                "Multi-Member LLC"
+              ],
+              "key": "D",
+              "rationale": "A Multi-Member LLC shields both teachers' personal assets from studio liability claims while preserving simple pass-through taxation.",
+              "distractorNotes": {
+                "A": "A sole proprietorship supports only a single owner and provides no personal asset protection.",
+                "B": "A general partnership leaves both founders personally exposed to unlimited joint and several premises liability.",
+                "C": "A C-Corporation adds corporate double taxation and formal board governance unneeded by a private two-owner studio."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-peb-s2"
+            },
+            {
+              "id": "bpf-peb-mc06",
+              "prompt": "One co-founder suggests secretly referring struggling BrightSpark students to her brother's overpriced test-prep website in exchange for a hidden 25% kickback per signup. Which ethical issue does this proposal create?",
+              "choices": [
+                "Excess capacity utilization during peak evening tutoring sessions in the storefront",
+                "Double corporate taxation on dividend distributions to outside preferred stockholders",
+                "Price skimming across distinct seasonal academic semesters in a competitive market",
+                "An undisclosed conflict of interest breaching parent trust"
+              ],
+              "key": "D",
+              "rationale": "Accepting undisclosed commissions to steer trusting families toward an inferior or overpriced third-party service is a textbook conflict of interest that destroys reputation.",
+              "distractorNotes": {
+                "A": "Secret referral commissions concern stakeholder honesty and fiduciary ethics, not classroom capacity.",
+                "B": "Kickback referrals represent an ethical conflict of interest, not a corporate dividend tax rule.",
+                "C": "Price skimming is a transparent high-initial-price launch tactic, whereas hidden referral kickbacks deceive clients."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-peb-s2"
+            },
+            {
+              "id": "bpf-peb-mc07",
+              "prompt": "What must BrightSpark's founders consistently maintain after forming an LLC so a court does not 'pierce the corporate veil' and expose their personal savings in a lawsuit?",
+              "choices": [
+                "An annual guarantee of positive net profit so state regulators never revoke limited-liability standing",
+                "Public stock listings on a national securities exchange with at least 1,000 outside minority shareholders",
+                "Zero commercial general liability insurance policies because LLC status replaces all insurance coverage",
+                "Separate business bank accounts, accurate books, and strict non-commingling of personal and studio funds"
+              ],
+              "key": "D",
+              "rationale": "Commingling personal expenses inside business bank accounts or ignoring entity formalities can allow courts to disregard LLC limited-liability protection.",
+              "distractorNotes": {
+                "A": "Unprofitable LLCs keep limited liability as long as legal formalities and financial separation are respected.",
+                "B": "Private LLCs do not list public shares; veil protection rests on treating the LLC as a genuinely separate financial entity.",
+                "C": "LLCs still carry commercial liability insurance to protect business assets and cover legal defense costs."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-peb-s2"
+            },
+            {
+              "id": "bpf-peb-mc08",
+              "prompt": "When evaluating whether to launch a scholarship seat program reserving 10% of studio spots at reduced tuition for low-income neighborhood families, which stakeholder view best frames the decision?",
+              "choices": [
+                "Treating community goodwill solely as an illegal distraction banned under state LLC statutes",
+                "Ignoring fixed rent obligations completely because mission-driven ventures never track break-even volume",
+                "Balancing community access and local goodwill alongside sustainable studio contribution margins",
+                "Doubling tuition for every full-pay student overnight without communicating program value"
+              ],
+              "key": "C",
+              "rationale": "Stakeholder management weighs community impact and goodwill alongside financial viability—such as filling otherwise empty off-peak workshop seats with scholarship students.",
+              "distractorNotes": {
+                "A": "LLCs have full legal flexibility to offer community scholarships that strengthen brand equity and community ties.",
+                "B": "Sustainable social responsibility still requires covering fixed rent and teacher pay so the studio stays open.",
+                "D": "Sudden unexplained price doubling risks alienating paying families rather than balancing stakeholder interests."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-peb-s2"
+            },
+            {
+              "id": "bpf-peb-mc09",
+              "prompt": "Using Pawsome's market-sizing table, what is the projected Year 1 Serviceable Obtainable Market (SOM) in annual revenue?",
+              "choices": [
+                "$198,000",
+                "$990,000",
+                "$1,320,000",
+                "$6,600,000"
+              ],
+              "key": "A",
+              "rationale": "SAM = 60,000 × 20% = 12,000 households. SOM = 12,000 × 15% = 1,800 Year 1 households. SOM revenue = 1,800 × $110 = $198,000.",
+              "distractorNotes": {
+                "B": "Applies 15% directly to all 60,000 households ($9,000 × $110) without filtering to the 20% SAM specialty buyers first.",
+                "C": "Computes total SAM revenue (12,000 specialty buyers × $110) without applying the 15% Year 1 capture share.",
+                "D": "Computes full TAM revenue (60,000 dog households × $110) assuming 100% of metro dog owners buy Pawsome treats."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-peb-s3"
+            },
+            {
+              "id": "bpf-peb-mc10",
+              "prompt": "How do Pawsome's two research inputs—municipal dog-license counts and dog-park focus groups—complement each other?",
+              "choices": [
+                "Focus groups replace financial break-even math completely whenever ten dog owners praise sample treats",
+                "License counts supply qualitative primary motivation, while focus groups supply exhaustive census-level counts",
+                "Both inputs are purely secondary archival sources that avoid interacting directly with local pet owners",
+                "License counts give secondary market size; focus groups give primary buyer insight"
+              ],
+              "key": "D",
+              "rationale": "Secondary municipal records anchor market population size objectively, while primary focus groups reveal why owners choose specific ingredients, packaging sizes, and price points.",
+              "distractorNotes": {
+                "A": "Positive focus-group reactions must still be paired with unit-cost and break-even validation.",
+                "B": "Reverses the two roles: government license records are quantitative secondary data, whereas focus groups are qualitative primary research.",
+                "C": "Focus groups run directly by the founders with dog owners constitute firsthand primary market research."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-peb-s3"
+            },
+            {
+              "id": "bpf-peb-mc11",
+              "prompt": "Before buying a $45,000 commercial freeze-dryer, Pawsome sells 100 small-batch bags packed by a local co-manufacturer at two weekend farmers markets to measure repeat orders. What startup validation step is this?",
+              "choices": [
+                "Filing for a public initial equity offering before manufacturing any edible pet snacks",
+                "Executing a permanent nationwide intensive distribution rollout across every supermarket chain",
+                "Running a low-cost MVP pilot to test paid demand and reorders",
+                "Eliminating variable ingredient costs permanently by switching away from commercial co-manufacturers"
+              ],
+              "key": "C",
+              "rationale": "Co-manufacturing a small MVP batch tests genuine paid demand and repeat purchases before locking $45,000 into specialized fixed machinery.",
+              "distractorNotes": {
+                "A": "Local farmers-market validation happens years before any institutional financing or public offering.",
+                "B": "Selling 100 bags at two local markets is a small test pilot, not a nationwide supermarket launch.",
+                "D": "Using a co-manufacturer keeps variable unit costs higher temporarily specifically to avoid $45,000 in upfront fixed equipment risk."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-peb-s3"
+            },
+            {
+              "id": "bpf-peb-mc12",
+              "prompt": "During focus groups, Pawsome discovers that big-box pet stores already sell cheap meat treats, yet owners of dogs with grain and chicken allergies struggle to find verified single-ingredient salmon treats. What strategic insight does this reveal?",
+              "choices": [
+                "Reason to abandon packaging ingredient labels so shoppers buy treats purely on bag color",
+                "Evidence that Pawsome must sell bulk chicken treats 20% cheaper than national big-box chains",
+                "Proof that municipal dog-license counts overestimate metro dog populations by a factor of ten",
+                "An allergy-safe niche offering stronger differentiation than competing on low price"
+              ],
+              "key": "D",
+              "rationale": "Customer discovery uncovers an acute unmet pain point (allergy-safe single-ingredient treats) where a focused startup can differentiate rather than fight big-box giants on price.",
+              "distractorNotes": {
+                "A": "Allergy-conscious pet owners specifically demand transparent, verified single-ingredient labeling.",
+                "B": "Competing on low price against national scale in generic chicken treats ignores the higher-margin allergy-safe gap.",
+                "C": "Discovering an allergy niche illuminates customer needs rather than invalidating municipal dog-license statistics."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-peb-s3"
+            },
+            {
+              "id": "bpf-peb-mc13",
+              "prompt": "Based on CleanFleet's Business Canvas summary ($90/van revenue, $30/van variable cost, $7,200/month fixed cost), how many vans must CleanFleet detail each month to break even?",
+              "choices": [
+                "80 vans",
+                "100 vans",
+                "120 vans",
+                "240 vans"
+              ],
+              "key": "C",
+              "rationale": "Contribution margin = $90 − $30 = $60 per van. Break-even = $7,200 / $60 = 120 van details per month.",
+              "distractorNotes": {
+                "A": "Divides $7,200 fixed costs by the $90 selling price instead of the $60 unit contribution margin.",
+                "B": "Uses an overstated $72 contribution margin instead of $90 − $30 = $60 per van.",
+                "D": "Divides $7,200 fixed costs by the $30 variable cost instead of the $60 unit contribution margin."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-peb-s4"
+            },
+            {
+              "id": "bpf-peb-mc14",
+              "prompt": "Why does CleanFleet's overnight on-site cleaning model align strongly with commercial HVAC and plumbing fleet managers as its Customer Segment?",
+              "choices": [
+                "Overnight service legally exempts CleanFleet from paying night technicians any wages or insurance",
+                "Trade fleet managers never inspect cleanliness and prefer dropping vans off across town during peak noon hours",
+                "Waterless steam rigs work exclusively on residential sports cars parked inside private home garages",
+                "Taking vans out of service during daytime hours costs trade fleets lost billable service calls"
+              ],
+              "key": "D",
+              "rationale": "Commercial service vans generate revenue all day; cleaning them overnight in their own lot preserves billable daytime technician utilization, justifying $90/van.",
+              "distractorNotes": {
+                "A": "Night work still incurs labor bonuses and commercial insurance, which are accounted for in Cost Structure.",
+                "B": "Commercial fleets lose valuable technician billing hours when vans sit at daytime car washes; overnight on-site cleaning removes that pain.",
+                "C": "CleanFleet's commercial rigs are specifically configured for overnight service in business fleet lots."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-peb-s4"
+            },
+            {
+              "id": "bpf-peb-mc15",
+              "prompt": "CleanFleet's Business Canvas omits a key risk: municipal stormwater ordinances restrict parking-lot wash runoff unless reclaim tanks capture 100% of wastewater. Which Canvas blocks must be validated together to address this compliance risk?",
+              "choices": [
+                "Customer Segments only, because municipal runoff ordinances do not affect detailing equipment or workflows",
+                "Key Resources (reclaim tanks), Key Activities (wastewater disposal), and Cost Structure (disposal fees)",
+                "Channels only, because direct fleet sales emails eliminate municipal environmental rules",
+                "Revenue Streams only, because raising van prices automatically secures wastewater discharge permits"
+              ],
+              "key": "B",
+              "rationale": "Environmental compliance cuts across physical Key Resources (reclaim tanks), Key Activities (proper filtration/disposal), and Cost Structure (disposal permits and fees).",
+              "distractorNotes": {
+                "A": "Water-reclaim compliance directly shapes equipment resources, operating procedures, and disposal expenses.",
+                "C": "Sales channels reach fleet managers but do not resolve on-site wastewater capture and disposal compliance.",
+                "D": "Higher prices do not substitute for verified reclaim-tank capture procedures and legal disposal costs."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-peb-s4"
+            },
+            {
+              "id": "bpf-peb-mc16",
+              "prompt": "Based on the Lumina Smart Desk Lamp life-cycle graph, by what percentage did annual sales fall from their Year 5 peak ($460k) to Year 8 ($250k)?",
+              "choices": [
+                "45.7%",
+                "54.3%",
+                "84.0%",
+                "210.0%"
+              ],
+              "key": "A",
+              "rationale": "Percentage decline = ($460k − $250k) / $460k = $210k / $460k = 45.65% ≈ 45.7%.",
+              "distractorNotes": {
+                "B": "Calculates remaining Year 8 share of peak sales ($250k / $460k = 54.3%) rather than the percentage decline.",
+                "C": "Divides the $210k drop by ending Year 8 revenue ($250k) instead of dividing by the Year 5 peak ($460k).",
+                "D": "Confuses the $210k dollar drop with a 210% decline percentage."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-peb-s5"
+            },
+            {
+              "id": "bpf-peb-mc17",
+              "prompt": "Between Year 2 ($110k) and Year 4 ($410k), Lumina's sales nearly quadrupled during the Growth stage. Which marketing focus fits best during those years?",
+              "choices": [
+                "Restricting distribution solely to one prototype showroom while explaining what LEDs are",
+                "Cutting all marketing spend to zero and liquidating remaining lamp stock at salvage prices",
+                "Building brand preference and expanding retail channels as competing smart lamps enter",
+                "Discontinuing product design support because mature sales can never be exceeded after Year 2"
+              ],
+              "key": "C",
+              "rationale": "During Growth, rapid demand attracts rival entrants; firms invest in brand preference, product variations, and broader retail distribution to capture lasting share.",
+              "distractorNotes": {
+                "A": "Basic awareness and prototype-only availability characterize Introduction, not rapid Growth.",
+                "B": "Harvesting and liquidating belong to late Decline, not booming Growth.",
+                "D": "Sales surged from $110k to $460k after Year 2, rewarding active channel expansion and differentiation."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-peb-s5"
+            },
+            {
+              "id": "bpf-peb-mc18",
+              "prompt": "By Year 8 ($250k sales in Decline), generic competitors sell basic smart lamps for half Lumina's price. Which Decline-stage option makes the most financial sense if Lumina does not plan a major redesign?",
+              "choices": [
+                "Sell remaining lamps below variable manufacturing cost indefinitely to maintain Year 5 unit volume",
+                "Triple national television ad spending on the unchanged eight-year-old lamp model to reverse industry decline",
+                "Double factory warehouse leases to stockpile five years of unsold legacy desk lamps",
+                "Harvest profit by trimming ad spend, cutting slow SKUs, and serving loyal buyers"
+              ],
+              "key": "D",
+              "rationale": "A harvesting strategy trims promotional overhead and SKU complexity during Decline to extract positive cash flow from remaining loyal buyers without pouring capital into an aging product.",
+              "distractorNotes": {
+                "A": "Pricing below variable cost loses money on every lamp shipped and accelerates losses.",
+                "B": "Heavy awareness advertising on an outdated declining model usually burns cash faster than incremental margins return.",
+                "C": "Stockpiling declining inventory traps cash and causes steep obsolescence write-downs."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-peb-s5"
+            },
+            {
+              "id": "bpf-peb-mc19",
+              "prompt": "In Year 1, Lumina launched at $185 for tech-forward architects and remote executives before gradually introducing a $115 edition in Year 3. Which pricing strategy does this sequence illustrate?",
+              "choices": [
+                "Price skimming",
+                "Penetration pricing",
+                "Predatory below-cost pricing",
+                "Flat cost-plus commodity pricing"
+              ],
+              "key": "A",
+              "rationale": "Price skimming captures high willingness to pay from early adopters at launch ($185) before stepping price down ($115) to win broader mainstream buyers.",
+              "distractorNotes": {
+                "B": "Penetration pricing starts intentionally low to capture mass volume quickly rather than starting high at $185.",
+                "C": "Launching at a high premium margin is the opposite of pricing below cost to drive out competitors.",
+                "D": "Stepping price down across life-cycle segments reflects demand-based skimming, not a fixed cost-plus formula."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-peb-s5"
+            },
+            {
+              "id": "bpf-peb-mc20",
+              "prompt": "For AeroGlide's direct-to-consumer pickleball paddles ($120 price, $36 manufacturing COGS), what are the gross profit margin on price and the markup percentage on cost?",
+              "choices": [
+                "233.3% gross profit margin and 70.0% markup on cost",
+                "70.0% gross profit margin and 233.3% markup on cost",
+                "30.0% gross profit margin and 70.0% markup on cost",
+                "70.0% gross profit margin and 70.0% markup on cost"
+              ],
+              "key": "B",
+              "rationale": "Gross profit = $120 − $36 = $84. Gross profit margin = $84 / $120 = 70.0%. Markup on cost = $84 / $36 = 2.3333 = 233.3%.",
+              "distractorNotes": {
+                "A": "Swaps gross margin (gross profit / price) with markup (gross profit / cost); gross margin can never exceed 100%.",
+                "C": "Uses COGS ratio ($36 / $120 = 30%) as gross margin and confuses gross margin with markup.",
+                "D": "Treats margin and markup as equal even though their denominators ($120 vs. $36) differ widely."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-peb-s6"
+            },
+            {
+              "id": "bpf-peb-mc21",
+              "prompt": "Using AeroGlide's channel table, how many paddles must AeroGlide sell through Pro-Shop Wholesale to generate the same total contribution dollars as 320 Direct Website paddles?",
+              "choices": [
+                "533 paddles",
+                "700 paddles",
+                "840 paddles",
+                "1,020 paddles"
+              ],
+              "key": "B",
+              "rationale": "Direct contribution = $120 − $36 − $14 = $70 → 320 × $70 = $22,400. Wholesale contribution = $72 − $36 − $4 = $32. Required wholesale paddles = $22,400 / $32 = 700 paddles.",
+              "distractorNotes": {
+                "A": "Uses the selling-price ratio ($120 / $72 × 320) without deducting manufacturing and fulfillment costs.",
+                "C": "Deducts the $14 DTC fulfillment fee from wholesale as well, understating wholesale contribution at $22/paddle.",
+                "D": "Overstates the required wholesale volume by assuming wholesale nets less than $22 per paddle."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-peb-s6"
+            },
+            {
+              "id": "bpf-peb-mc22",
+              "prompt": "Pro-shop club managers agree to display demo AeroGlide paddles at courtside if AeroGlide refrains from running 35%-off flash sales on its own website during tournament season. What business problem does this agreement prevent?",
+              "choices": [
+                "High employee turnover inside AeroGlide's overseas carbon-fiber factory",
+                "Stockout risk caused by holding excessive raw carbon-fiber safety stock",
+                "Double taxation arising from distributing corporate profits to club members",
+                "Channel conflict caused by undercutting physical retail partners on price"
+              ],
+              "key": "D",
+              "rationale": "Consistent retail pricing prevents 'showrooming,' where players demo paddles at pro shops and then buy steeply discounted units directly online.",
+              "distractorNotes": {
+                "A": "Resolving online vs. pro-shop price undercutting protects retail distribution partnerships, not factory HR.",
+                "B": "Price-parity agreements address direct-vs.-wholesale channel friction, not raw-material inventory levels.",
+                "C": "Pricing policy between manufacturers and retail partners has nothing to do with corporate dividend taxation."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS"
+              ],
+              "stimulusId": "bpf-peb-s6"
+            },
+            {
+              "id": "bpf-peb-mc23",
+              "prompt": "If AeroGlide lowers its Direct Website price from $120 to $106 while COGS ($36) and fulfillment ($14) stay unchanged, by what percentage must direct unit sales rise just to keep total direct contribution dollars constant?",
+              "choices": [
+                "11.7%",
+                "20.0%",
+                "25.0%",
+                "40.0%"
+              ],
+              "key": "C",
+              "rationale": "Unit contribution falls from $70 to $56 ($106 − $36 − $14). Keeping total contribution flat requires $70 / $56 = 1.25× volume, a 25.0% increase.",
+              "distractorNotes": {
+                "A": "Assumes the volume lift equals the 11.7% price cut, ignoring that unit contribution dropped 20% ($70 → $56).",
+                "B": "Reports the percentage decline in unit contribution ($14 / $70 = 20%) rather than the required percentage lift ($70 / $56 − 1).",
+                "D": "Overstates required volume by dividing $14 by $36 COGS instead of comparing old ($70) and new ($56) contribution."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-peb-s6"
+            },
+            {
+              "id": "bpf-peb-mc24",
+              "prompt": "Which distribution intensity matches MellowMood's plan to stock its sparkling beverage in convenience stores, supermarkets, and campus dining halls nationwide?",
+              "choices": [
+                "Intensive distribution",
+                "Exclusive distribution",
+                "Selective boutique distribution",
+                "Direct-only factory pickup"
+              ],
+              "key": "A",
+              "rationale": "Low-priced, frequent-purchase convenience goods like sparkling beverages rely on intensive distribution across as many accessible retail outlets as possible.",
+              "distractorNotes": {
+                "B": "Exclusive distribution limits sales to one designated retailer per territory, fitting luxury watches rather than canned drinks.",
+                "C": "Selective distribution targets only a few curated specialty outlets rather than broad convenience and supermarket ubiquity.",
+                "D": "Requiring beverage shoppers to pick up cans at the bottling plant contradicts MellowMood's nationwide retail plan."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS"
+              ],
+              "stimulusId": "bpf-peb-s7"
+            },
+            {
+              "id": "bpf-peb-mc25",
+              "prompt": "Using MellowMood's digital sampling campaign data (80,000 impressions, 2.5% CTR, 5.0% checkout conversion, $2,500 spend), what was MellowMood's Customer Acquisition Cost (CAC)?",
+              "choices": [
+                "$25.00",
+                "$50.00",
+                "$100.00",
+                "$125.00"
+              ],
+              "key": "A",
+              "rationale": "Site visitors = 80,000 × 0.025 = 2,000. Paying customers = 2,000 × 0.05 = 100. CAC = $2,500 / 100 = $25.00.",
+              "distractorNotes": {
+                "B": "Assumes only 50 buyers converted instead of 80,000 × 0.025 × 0.05 = 100 paying customers.",
+                "C": "Assumes only 25 paying buyers converted instead of 100 buyers across the funnel.",
+                "D": "Divides $2,500 by 20 customers, miscalculating the funnel conversion product by a factor of five."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-peb-s7"
+            },
+            {
+              "id": "bpf-peb-mc26",
+              "prompt": "If a single trial 12-pack generates $15 in gross profit, what must happen for MellowMood's $25 digital CAC to be financially sustainable?",
+              "choices": [
+                "MellowMood must raise ad spend until CAC reaches $40 so customers perceive higher beverage quality",
+                "Trial buyers must reorder enough cases so lifetime gross profit exceeds CAC",
+                "MellowMood must rely strictly on one-time trial buyers with zero repeat purchases to earn $10 profit per pack",
+                "MellowMood must classify the $2,500 ad spend as a long-term balance-sheet asset instead of an expense"
+              ],
+              "key": "B",
+              "rationale": "When initial order gross profit ($15) is below CAC ($25), sustainability depends on repeat purchasing (e.g., 5+ cases = $75+ LTV → ≥3:1 LTV:CAC).",
+              "distractorNotes": {
+                "A": "Higher acquisition cost worsens unit economics rather than improving perceived beverage quality.",
+                "C": "If buyers purchase only once ($15 gross profit vs. $25 CAC), MellowMood loses $10 on every acquired customer.",
+                "D": "Advertising is an operating expense and accounting labels cannot fix negative customer unit economics."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-peb-s7"
+            },
+            {
+              "id": "bpf-peb-mc27",
+              "prompt": "Pairing digital coupon codes with free cold-can tasting booths outside college gyms best illustrates which marketing concept?",
+              "choices": [
+                "Cost-plus wholesale markdown pricing across mature industrial machinery",
+                "Exclusive single-channel distribution barring all physical retail display racks",
+                "Integrated marketing communications pairing sampling with trackable offers",
+                "Zero-inventory Just-in-Time manufacturing across regional bottling plants"
+              ],
+              "key": "C",
+              "rationale": "Integrated marketing communications aligns multiple promotional touchpoints (in-person taste trial + measurable digital follow-up offer) around one cohesive message.",
+              "distractorNotes": {
+                "A": "Coordinated tasting booths and coupon codes are promotional mix tactics, not industrial pricing formulas.",
+                "B": "Combining in-person sampling and digital coupons coordinates promotion rather than restricting retail distribution.",
+                "D": "Promotional sampling builds trial demand rather than redesigning plant inventory scheduling."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-peb-s7"
+            },
+            {
+              "id": "bpf-peb-mc28",
+              "prompt": "NomadDesk identifies its core buyers by profession (management consultants, freelance editors) and heavy travel usage (working remotely >12 days/month). Which segmentation bases are combined?",
+              "choices": [
+                "Age-bracket and single-city zip-code segmentation",
+                "Geographic climate and household-size segmentation",
+                "Geographic density and retail-channel intensity",
+                "Demographic and behavioral segmentation"
+              ],
+              "key": "D",
+              "rationale": "Occupation/profession is demographic, whereas working remotely more than 12 days/month is a behavioral usage-rate variable.",
+              "distractorNotes": {
+                "A": "Neither buyer age nor a single residential zip code defines NomadDesk's frequent-traveling professionals.",
+                "B": "Profession and travel-work frequency do not segment customers by regional weather or family headcount.",
+                "C": "Channel intensity is a distribution decision rather than a buyer segmentation attribute."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-peb-s8"
+            },
+            {
+              "id": "bpf-peb-mc29",
+              "prompt": "Why does NomadDesk gain a stronger return from targeting traveling consultants and editors directly rather than marketing broadly to 'anyone who owns a laptop'?",
+              "choices": [
+                "Concentrated targeting lowers wasted ad spend and tailors messaging to buyers with acute portability pain",
+                "Narrow targeting legally forbids desktop monitor companies from advertising online in the same quarter",
+                "Broad undifferentiated ads always cost $0 per impression across digital search and podcast platforms",
+                "Targeting one professional niche automatically removes all hardware manufacturing and warranty costs"
+              ],
+              "key": "A",
+              "rationale": "Focused targeting directs marketing dollars to segments with high willingness to pay for ultra-light portability, improving conversion rates and reducing CAC.",
+              "distractorNotes": {
+                "B": "Targeted marketing sharpens ad efficiency rather than imposing any legal ad restrictions on competitors.",
+                "C": "Broad campaigns waste impressions on low-intent shoppers, driving acquisition cost higher.",
+                "D": "Segmentation optimizes marketing ROI and positioning rather than eliminating product manufacturing costs."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-peb-s8"
+            },
+            {
+              "id": "bpf-peb-mc30",
+              "prompt": "NomadDesk adds a $29 protective magnetic stand and travel sleeve bundled with the monitor at checkout, lifting average gross profit per buyer from $95 to $114 while CAC stays $38. How does this bundle change the LTV-to-CAC ratio for single-purchase buyers?",
+              "choices": [
+                "It lowers LTV:CAC from 3.0:1 to 2.5:1",
+                "It raises LTV:CAC from 2.5:1 to 3.0:1",
+                "It raises LTV:CAC from 2.0:1 to 4.0:1",
+                "It leaves LTV:CAC unchanged at 2.5:1 because accessories never affect unit economics"
+              ],
+              "key": "B",
+              "rationale": "Initial LTV:CAC = $95 / $38 = 2.5:1. With the bundle, LTV:CAC = $114 / $38 = 3.0:1.",
+              "distractorNotes": {
+                "A": "Adding high-margin accessories lifts customer gross profit above unchanged CAC, improving rather than lowering the ratio.",
+                "C": "Miscalculates $95 / $38 (= 2.5) and $114 / $38 (= 3.0) as 2.0 and 4.0.",
+                "D": "Higher gross profit per acquired buyer directly increases LTV relative to the fixed $38 CAC."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-peb-s8"
+            },
+            {
+              "id": "bpf-peb-mc31",
+              "prompt": "According to Elena's $8,000 savings growth graph at 5% annual rate, approximately how much MORE total interest does annual compounding generate than simple interest over 20 years?",
+              "choices": [
+                "$5,226",
+                "$8,000",
+                "$13,226",
+                "$21,226"
+              ],
+              "key": "A",
+              "rationale": "After 20 years, compounding reaches $21,226 and simple interest reaches $16,000; compounding adds $21,226 − $16,000 = $5,226 in extra interest on interest.",
+              "distractorNotes": {
+                "B": "Reports the total simple interest earned over 20 years ($16,000 − $8,000) rather than the extra compounding bonus.",
+                "C": "Reports total compound interest earned ($21,226 − $8,000) without subtracting the $8,000 simple interest.",
+                "D": "States the entire Year 20 compound account balance rather than the gap between compound and simple growth."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-peb-s9"
+            },
+            {
+              "id": "bpf-peb-mc32",
+              "prompt": "If Elena's bank offers 5.00% APR compounded monthly instead of annually, what is the Annual Percentage Yield (APY), rounded to two decimal places? (Reference factors: (1.0125)^4 ≈ 1.05095; (1 + 0.05/12)^12 ≈ 1.05116; (1.05)^2 ≈ 1.10250.)",
+              "choices": [
+                "5.00%",
+                "5.06%",
+                "5.12%",
+                "5.42%"
+              ],
+              "key": "C",
+              "rationale": "APY = (1 + 0.05/12)^12 − 1 ≈ 0.051162 = 5.12%.",
+              "distractorNotes": {
+                "A": "Ignores intra-year monthly compounding by setting APY equal to nominal APR.",
+                "B": "Applies semiannual compounding ((1 + 0.05/2)^2 − 1 = 5.06%) instead of monthly compounding.",
+                "D": "Adds one monthly periodic rate (0.42%) directly onto 5.00% instead of compounding (1 + 0.05/12)^12 − 1."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-peb-s9"
+            },
+            {
+              "id": "bpf-peb-mc33",
+              "prompt": "Under the 50/30/20 personal budgeting guideline, if Elena brings home $4,000/month in net pay, what maximum monthly dollar amounts correspond to Needs (50%), Wants (30%), and Savings/Extra Debt Payoff (20%)?",
+              "choices": [
+                "$2,000 Needs, $800 Wants, and $1,200 Savings",
+                "$2,400 Needs, $1,000 Wants, and $600 Savings",
+                "$2,000 Needs, $1,200 Wants, and $800 Savings",
+                "$1,600 Needs, $1,600 Wants, and $800 Savings"
+              ],
+              "key": "C",
+              "rationale": "50% of $4,000 = $2,000 Needs; 30% of $4,000 = $1,200 Wants; 20% of $4,000 = $800 Savings/extra debt reduction.",
+              "distractorNotes": {
+                "A": "Swaps the 30% Wants allocation ($1,200) and the 20% Savings allocation ($800).",
+                "B": "Applies a 60/25/15 split instead of 50/30/20 on $4,000 net pay.",
+                "D": "Applies a 40/40/20 split instead of 50% ($2,000) Needs and 30% ($1,200) Wants."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-peb-s9"
+            },
+            {
+              "id": "bpf-peb-mc34",
+              "prompt": "Why does starting a monthly saving habit at age 22 instead of age 32 dramatically lower the monthly contribution required to reach the same future goal at age 62?",
+              "choices": [
+                "Starting early eliminates inflation risk permanently across all cash and investment holdings",
+                "Banks legally pay double the advertised APY to savers who open accounts before turning 25",
+                "Simple interest accelerates linearly only during a saver's twenties before halting in their thirties",
+                "Ten extra years of exponential compounding multiply early contributions far more"
+              ],
+              "key": "D",
+              "rationale": "Because compounding grows exponentially with exponent t, adding 10 extra years early lets initial contributions double multiple additional times.",
+              "distractorNotes": {
+                "A": "Starting early builds far more nominal and real wealth via time in market, though inflation still affects purchasing power.",
+                "B": "Interest rates depend on market yields and account type, not a legal double-rate bonus for age 22 savers.",
+                "C": "Compounding (not simple interest) drives exponential growth across all decades when balances remain invested."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-peb-s9"
+            },
+            {
+              "id": "bpf-peb-mc35",
+              "prompt": "Based on Devon's $5,200 gross monthly salary and $1,040 total recurring monthly debt payments, what is Devon's Debt-to-Income (DTI) ratio?",
+              "choices": [
+                "15.0%",
+                "20.0%",
+                "25.0%",
+                "60.0%"
+              ],
+              "key": "B",
+              "rationale": "DTI = Total Monthly Debt Payments / Gross Monthly Income = $1,040 / $5,200 = 0.20, or 20.0%.",
+              "distractorNotes": {
+                "A": "Understates DTI by dividing $780 instead of Devon's full $1,040 monthly debt obligations by $5,200.",
+                "C": "Divides $1,040 by an estimated $4,160 net take-home pay; standard lending DTI divides by gross monthly income ($5,200).",
+                "D": "Computes Devon's credit card utilization ($3,000 / $5,000 = 60%) instead of Debt-to-Income ratio."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-peb-s10"
+            },
+            {
+              "id": "bpf-peb-mc36",
+              "prompt": "On Devon's $3,000 unpaid credit card balance at 24.0% APR (2.0% monthly periodic rate), how much interest accrues in one month if no new charges are added?",
+              "choices": [
+                "$45.00",
+                "$60.00",
+                "$100.00",
+                "$720.00"
+              ],
+              "key": "B",
+              "rationale": "Monthly interest = $3,000 × (0.24 / 12) = $3,000 × 0.02 = $60.00.",
+              "distractorNotes": {
+                "A": "Applies 1.5% per month (18% APR) instead of Devon's 2.0% monthly rate (24% APR).",
+                "C": "Applies 2.0% to the $5,000 total credit limit instead of the $3,000 carried balance.",
+                "D": "Applies the entire annual 24% APR in one month without dividing by 12 billing cycles."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-peb-s10"
+            },
+            {
+              "id": "bpf-peb-mc37",
+              "prompt": "Devon's credit utilization is currently 60% ($3,000 / $5,000). Why does paying only the minimum $75/month on a 24% APR card trap borrowers in prolonged debt?",
+              "choices": [
+                "Most of the $75 payment goes to $60 monthly interest, leaving only $15 to reduce principal",
+                "Credit card issuers forbid borrowers from paying more than the stated minimum payment each month",
+                "Making minimum payments converts revolving credit cards automatically into 0%-APR installment mortgages",
+                "Minimum payments apply 100% toward principal first while waiving all 24% interest charges"
+              ],
+              "key": "A",
+              "rationale": "With $60 in monthly interest, a $75 payment cuts principal by just $15/month, stretching payoff across many years and multiplying total interest paid.",
+              "distractorNotes": {
+                "B": "Borrowers can pay any amount up to the full balance at any time without prepayment penalty.",
+                "C": "Minimum payments keep high 24% APR interest accruing monthly rather than reducing the rate to 0%.",
+                "D": "Card payments cover accrued interest and fees before shrinking remaining principal."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-peb-s10"
+            },
+            {
+              "id": "bpf-peb-mc38",
+              "prompt": "Devon compares a 4-year auto loan at 6.5% APR against a 7-year auto loan at 7.5% APR for the same $20,000 car. Which comparison accurately states the core trade-off?",
+              "choices": [
+                "The 7-year loan reduces both monthly payments and total cumulative interest paid over the loan term",
+                "The 7-year loan lowers the monthly payment but costs far more total interest and risks negative equity",
+                "The 4-year loan keeps the car's resale value below the loan balance longer than the 7-year loan",
+                "Both loans charge identical total interest because the borrowed principal starts at $20,000"
+              ],
+              "key": "B",
+              "rationale": "Longer auto loan terms trade lower monthly cash outflow for substantially higher total interest and prolonged negative equity as the car depreciates.",
+              "distractorNotes": {
+                "A": "Extending repayment across three extra years at a higher APR dramatically increases cumulative interest paid.",
+                "C": "Faster principal paydown on a 4-year loan builds positive equity quickly, whereas 7-year loans stay 'upside down' much longer.",
+                "D": "Total interest rises sharply with both longer loan duration and higher APR."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-peb-s10"
+            },
+            {
+              "id": "bpf-peb-mc39",
+              "prompt": "From Redwood Ceramic Tile Co.'s income statement, what are its Gross Profit Margin and Net Profit Margin?",
+              "choices": [
+                "45.0% gross profit margin and 16.0% net profit margin",
+                "55.0% gross profit margin and 16.0% net profit margin",
+                "45.0% gross profit margin and 10.0% net profit margin",
+                "81.8% gross profit margin and 22.2% net profit margin"
+              ],
+              "key": "C",
+              "rationale": "Gross Profit = $500k − $275k = $225k → GM = 45.0%. Net Income = $225k − $145k − $15k − $15k = $50k → NM = $50k / $500k = 10.0%.",
+              "distractorNotes": {
+                "A": "Stops at operating profit ($80,000) without subtracting $15,000 interest and $15,000 income taxes.",
+                "B": "Uses COGS/Revenue (55%) as gross margin and Operating Income/Revenue ($80k / $500k = 16%) as net margin.",
+                "D": "Divides Gross Profit by COGS and Net Income by Gross Profit rather than dividing both by Total Revenue."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-peb-s11"
+            },
+            {
+              "id": "bpf-peb-mc40",
+              "prompt": "Using Redwood Ceramic Tile Co.'s balance sheet, what is Total Owner's Equity?",
+              "choices": [
+                "$175,000",
+                "$240,000",
+                "$285,000",
+                "$350,000"
+              ],
+              "key": "A",
+              "rationale": "Total Assets = $35k + $50k + $45k + $220k = $350,000. Total Liabilities = $40k + $25k + $110k = $175,000. Owner's Equity = $350k − $175k = $175,000.",
+              "distractorNotes": {
+                "B": "Omits the $65,000 in Current Liabilities when subtracting liabilities from $350,000 Total Assets.",
+                "C": "Subtracts only Current Liabilities ($65,000) and omits the $110,000 Long-Term Mortgage Loan.",
+                "D": "Reports Total Assets without subtracting Redwood's $175,000 in combined liabilities."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-peb-s11"
+            },
+            {
+              "id": "bpf-peb-mc41",
+              "prompt": "What are Redwood Ceramic Tile Co.'s Current Ratio and Net Working Capital?",
+              "choices": [
+                "Current ratio 2.00 and working capital $175,000",
+                "Current ratio 1.31 and working capital $20,000",
+                "Current ratio 3.25 and working capital $90,000",
+                "Current ratio 2.00 and working capital $65,000"
+              ],
+              "key": "D",
+              "rationale": "Current Assets = $35k + $50k + $45k = $130,000. Current Liabilities = $40k + $25k = $65,000. Current Ratio = $130k / $65k = 2.00; Working Capital = $65,000.",
+              "distractorNotes": {
+                "A": "Confuses Total Owner's Equity ($175,000) with Net Working Capital ($130,000 − $65,000 = $65,000).",
+                "B": "Excludes $45,000 Inventory from Current Assets, computing the quick ratio ($85k / $65k = 1.31) instead of Current Ratio.",
+                "C": "Omits the $25,000 Short-Term Bank Note from Current Liabilities."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-peb-s11"
+            },
+            {
+              "id": "bpf-peb-mc42",
+              "prompt": "On December 1, Redwood pays $12,000 cash for a 12-month factory insurance policy covering December through next November. Under accrual accounting, how much insurance expense appears on this year's income statement, and what remains on the December 31 balance sheet?",
+              "choices": [
+                "$1,000 insurance expense this year and $11,000 Prepaid Insurance asset on December 31",
+                "$12,000 insurance expense this year and $0 Prepaid Insurance on December 31",
+                "$0 insurance expense this year and $12,000 Accounts Payable liability on December 31",
+                "$11,000 insurance expense this year and $1,000 Unearned Revenue on December 31"
+              ],
+              "key": "A",
+              "rationale": "Under the accrual matching principle, only 1/12 of the policy ($1,000) is expensed for December; the remaining 11 months ($11,000) sit as a Prepaid Insurance current asset.",
+              "distractorNotes": {
+                "B": "Expensing the entire $12,000 upfront follows cash-basis accounting rather than accrual matching across the 12-month coverage term.",
+                "C": "Because Redwood already paid cash and used one month of coverage in December, $1,000 is expensed and $11,000 is a prepaid asset.",
+                "D": "Reverses used (1 month) versus remaining (11 months) coverage and mislabels a prepaid expense as unearned revenue."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-peb-s11"
+            },
+            {
+              "id": "bpf-peb-mc43",
+              "prompt": "Reconciling Redwood Ceramic Tile's $50,000 Net Income, $25,000 non-cash depreciation, and working-capital changes (AR +$15,000, Inventory +$10,000, AP +$5,000), what was Redwood's Operating Cash Flow?",
+              "choices": [
+                "$30,000",
+                "$55,000",
+                "$75,000",
+                "$95,000"
+              ],
+              "key": "B",
+              "rationale": "OCF = $50,000 + $25,000 − $15,000 − $10,000 + $5,000 = $55,000.",
+              "distractorNotes": {
+                "A": "Forgets to add back the $25,000 non-cash depreciation expense.",
+                "C": "Adds depreciation ($50k + $25k) without deducting the −$20,000 net working-capital cash outflow.",
+                "D": "Adds increases in AR and Inventory instead of subtracting them when computing Operating Cash Flow."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-peb-s12"
+            },
+            {
+              "id": "bpf-peb-mc44",
+              "prompt": "Using Redwood's $50,000 Net Income, $175,000 Total Liabilities, and $175,000 Owner's Equity, what are Redwood's Return on Equity (ROE) and Debt-to-Equity ratio?",
+              "choices": [
+                "ROE of 14.3% and Debt-to-Equity of 1.00",
+                "ROE of 28.6% and Debt-to-Equity of 1.00",
+                "ROE of 28.6% and Debt-to-Equity of 0.50",
+                "ROE of 10.0% and Debt-to-Equity of 0.63"
+              ],
+              "key": "B",
+              "rationale": "ROE = $50,000 / $175,000 = 28.6%. Debt-to-Equity = $175,000 / $175,000 = 1.00.",
+              "distractorNotes": {
+                "A": "Computes Return on Assets ($50k / $350k = 14.3%) rather than Return on Equity ($50k / $175k = 28.6%).",
+                "C": "Divides Total Liabilities by Total Assets ($175k / $350k = 0.50) instead of dividing by Owner's Equity ($175k).",
+                "D": "Confuses Net Profit Margin (10%) with ROE and uses only Long-Term Debt ($110k / $175k) in the debt ratio."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-peb-s12"
+            },
+            {
+              "id": "bpf-peb-mc45",
+              "prompt": "Why is non-cash depreciation ($25,000) added back to Net Income when calculating Operating Cash Flow?",
+              "choices": [
+                "Depreciation is a revenue line accidentally omitted from the top of the income statement",
+                "Equipment vendors refund $25,000 cash to Redwood annually as kilns wear down",
+                "Depreciation lowered accrual Net Income without any cash outflow that year",
+                "Adding back depreciation reduces taxable income so Redwood pays zero corporate income taxes"
+              ],
+              "key": "C",
+              "rationale": "The cash was paid when the kilns were purchased; annual depreciation reduces accounting profit with zero current-year cash outflow, so it is added back in Operating Cash Flow.",
+              "distractorNotes": {
+                "A": "Depreciation is an expense reducing Net Income, not an omitted sales revenue stream.",
+                "B": "Vendors do not send cash refunds; depreciation simply allocates historical cash outlay over useful life.",
+                "D": "Depreciation is already deducted on the income statement; the cash-flow statement simply reconciles paper profit to cash."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-peb-s12"
+            },
+            {
+              "id": "bpf-peb-mc46",
+              "prompt": "What is SolarCraft's cumulative four-year Return on Investment (ROI) on the $80,000 automated framing jig projected to deliver $108,000 in net operating cash inflows?",
+              "choices": [
+                "25.9%",
+                "35.0%",
+                "74.1%",
+                "135.0%"
+              ],
+              "key": "B",
+              "rationale": "ROI = ($108,000 − $80,000) / $80,000 = $28,000 / $80,000 = 35.0%.",
+              "distractorNotes": {
+                "A": "Divides the $28,000 net gain by $108,000 total inflows rather than dividing by the $80,000 investment cost.",
+                "C": "Divides $80,000 cost by $108,000 inflows instead of computing ($108,000 − $80,000) / $80,000.",
+                "D": "Forgets to subtract the $80,000 initial cost from $108,000 before dividing by $80,000."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-peb-s13"
+            },
+            {
+              "id": "bpf-peb-mc47",
+              "prompt": "If SolarCraft accepts the climate-tech syndicate's offer of $120,000 for 15% common equity, what post-money valuation does the deal imply?",
+              "choices": [
+                "$680,000",
+                "$800,000",
+                "$920,000",
+                "$1,800,000"
+              ],
+              "key": "B",
+              "rationale": "Post-money valuation = $120,000 / 0.15 = $800,000 (implying $680,000 pre-money valuation).",
+              "distractorNotes": {
+                "A": "Computes pre-money valuation ($800,000 − $120,000 = $680,000) rather than post-money valuation.",
+                "C": "Adds $120,000 onto $800,000, mistakenly treating $800,000 as pre-money rather than post-money.",
+                "D": "Multiplies $120,000 by 15 instead of dividing $120,000 by 0.15."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-peb-s13"
+            },
+            {
+              "id": "bpf-peb-mc48",
+              "prompt": "Suppose SolarCraft already generates steady multi-year utility installation contracts and qualifies for an $80,000 bank equipment loan at 7.0% APR. Why might the founders prefer the bank loan over giving up 15% permanent equity?",
+              "choices": [
+                "Equity investors charge mandatory 24% monthly compounding interest on every common share issued",
+                "Bank loans carry zero repayment obligation if the framing jig fails to boost operating profits",
+                "Taking a bank loan lowers Debt-to-Equity ratio immediately to zero on the year-end balance sheet",
+                "Predictable cash flows cover 7% interest easily while letting founders keep 100% of future upside"
+              ],
+              "key": "D",
+              "rationale": "When contract cash flows comfortably service affordable 7% tax-deductible debt, borrowing avoids permanently surrendering 15% of a growing venture's equity value.",
+              "distractorNotes": {
+                "A": "Common equity pays no mandatory interest; the cost of equity is permanent ownership dilution.",
+                "B": "Debt always requires contractual repayment regardless of profit performance; steady contracts are what make debt manageable.",
+                "C": "Adding an $80,000 loan increases Liabilities and raises Debt-to-Equity rather than lowering it to zero."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-peb-s13"
+            },
+            {
+              "id": "bpf-peb-mc49",
+              "prompt": "Based on FreshBake's workstation capacity bar chart, what is the maximum number of granola boxes the line can output in one 8-hour shift?",
+              "choices": [
+                "1,120 boxes",
+                "1,440 boxes",
+                "1,520 boxes",
+                "1,920 boxes"
+              ],
+              "key": "A",
+              "rationale": "Baking is the sequential bottleneck at 140 boxes/hour, capping 8-hour shift output at 140 × 8 = 1,120 boxes.",
+              "distractorNotes": {
+                "B": "Uses Sealing capacity (180 × 8) while overlooking the slower Baking bottleneck at 140 boxes/hour.",
+                "C": "Uses the average of the four stations (190 × 8) rather than the constraining bottleneck rate.",
+                "D": "Uses Mixing capacity (240 × 8), which is the fastest station rather than the line constraint."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-peb-s14"
+            },
+            {
+              "id": "bpf-peb-mc50",
+              "prompt": "When FreshBake runs the line steadily at its bottleneck pace (140 boxes/hour), what is the capacity utilization of the Cooling workstation (200 boxes/hour)?",
+              "choices": [
+                "58.3%",
+                "70.0%",
+                "77.8%",
+                "100.0%"
+              ],
+              "key": "B",
+              "rationale": "Cooling Utilization = 140 / 200 = 0.70, or 70.0%.",
+              "distractorNotes": {
+                "A": "Computes Mixing utilization (140 / 240 = 58.3%) rather than Cooling utilization (140 / 200).",
+                "C": "Computes Sealing utilization (140 / 180 = 77.8%) rather than Cooling utilization.",
+                "D": "Only the Baking bottleneck runs at 100% utilization; Cooling has 30% spare capacity."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-peb-s14"
+            },
+            {
+              "id": "bpf-peb-mc51",
+              "prompt": "FreshBake leases a second rotary oven that lifts Baking capacity from 140 to 220 boxes/hour while Mixing (240), Cooling (200), and Sealing (180) remain unchanged. By what percentage does total line output increase?",
+              "choices": [
+                "22.2%",
+                "28.6%",
+                "42.9%",
+                "57.1%"
+              ],
+              "key": "B",
+              "rationale": "New capacities are 240, 220, 200, and 180; Sealing becomes the new bottleneck at 180 boxes/hour. Percentage gain = (180 − 140) / 140 = 40 / 140 = 28.6%.",
+              "distractorNotes": {
+                "A": "Divides the 40-box gain by the new 180-box capacity (40 / 180) instead of the original 140-box baseline.",
+                "C": "Assumes output rises to Cooling's 200 boxes/hour while missing the slower Sealing bottleneck at 180 boxes/hour.",
+                "D": "Assumes total line output jumps all the way to Baking's new 220 boxes/hour rate."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-peb-s14"
+            },
+            {
+              "id": "bpf-peb-mc52",
+              "prompt": "Before adding the second oven, why would running Mixing at its full 240 boxes/hour rate violate lean production principles?",
+              "choices": [
+                "It piles up 100 boxes/hour of perishable unbaked mix ahead of the 140/hour oven bottleneck",
+                "It forces Baking ovens to automatically accelerate from 140 to 240 boxes/hour without extra equipment",
+                "It drops total line throughput below 100 boxes/hour by emptying the Mixing queue completely",
+                "It converts fixed oven depreciation into zero-cost variable labor across all four stages"
+              ],
+              "key": "A",
+              "rationale": "Lean 'pull' pacing synchronizes upstream stations to the bottleneck (140/hour); overproducing at Mixing creates excess WIP inventory and food-spoilage waste.",
+              "distractorNotes": {
+                "B": "Pushing excess raw mix forward creates bottlenecks and spoilage rather than speeding up oven bake cycles.",
+                "C": "Overproducing upstream floods the bottleneck queue rather than starving it.",
+                "D": "Overproduction adds waste and spoilage cost rather than eliminating fixed depreciation."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-peb-s14"
+            },
+            {
+              "id": "bpf-peb-mc53",
+              "prompt": "Based on TimberLine's daily usage of 18 cedar tabletops, 8-day mill lead time, and 56-unit safety stock, what is TimberLine's Reorder Point (ROP)?",
+              "choices": [
+                "120 tabletops",
+                "144 tabletops",
+                "180 tabletops",
+                "200 tabletops"
+              ],
+              "key": "D",
+              "rationale": "ROP = (Daily Demand × Lead Time) + Safety Stock = (18 × 8) + 56 = 144 + 56 = 200 tabletops.",
+              "distractorNotes": {
+                "A": "Understates lead-time demand by using 3.5 days instead of the full 8-day mill lead time.",
+                "B": "Computes 8-day lead-time demand (18 × 8 = 144) without adding the 56-unit safety stock buffer.",
+                "C": "Multiplies 18 tabletops/day by 10 days instead of computing (18 × 8) + 56 = 200."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-peb-s15"
+            },
+            {
+              "id": "bpf-peb-mc54",
+              "prompt": "Using TimberLine's annual COGS ($420,000) and average inventory ($60,000), what is TimberLine's Inventory Turnover Ratio?",
+              "choices": [
+                "7.0 times",
+                "8.0 times",
+                "14.3 times",
+                "18.0 times"
+              ],
+              "key": "A",
+              "rationale": "Inventory Turnover = $420,000 / $60,000 = 7.0 times per year.",
+              "distractorNotes": {
+                "B": "Confuses the 8-day supplier lead time with TimberLine's annual inventory turnover ratio.",
+                "C": "Inverts and scales the ratio ($60k / $420k = 14.3%) instead of dividing COGS by average inventory.",
+                "D": "Confuses daily tabletop demand (18 units/day) with the financial inventory turnover ratio."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-peb-s15"
+            },
+            {
+              "id": "bpf-peb-mc55",
+              "prompt": "If TimberLine negotiates a regional cedar mill that cuts lead time in half (from 8 days to 4 days) while keeping daily demand at 18 and safety stock at 56, how does the Reorder Point change?",
+              "choices": [
+                "ROP stays unchanged at 200 tabletops because lead time is not part of the reorder formula",
+                "ROP doubles from 200 to 400 tabletops because shorter transit requires ordering twice as early",
+                "ROP drops by 72 tabletops (from 200 down to 128), freeing working capital tied up in transit stock",
+                "ROP drops to 0 tabletops because 4-day lead times eliminate all demand during delivery"
+              ],
+              "key": "C",
+              "rationale": "Cutting lead time from 8 to 4 days cuts lead-time demand from 144 to 72, dropping ROP from 200 to 128 tabletops.",
+              "distractorNotes": {
+                "A": "Lead time multiplies daily demand directly inside ROP = (d × L) + SS.",
+                "B": "Shorter supplier lead times let a firm wait longer before ordering, lowering ROP rather than raising it.",
+                "D": "Assembly still consumes 18 × 4 = 72 tabletops during transit plus the 56-unit buffer (128 total)."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-peb-s15"
+            },
+            {
+              "id": "bpf-peb-mc56",
+              "prompt": "TimberLine currently buys 100% of its cedar from one mill near a wildfire corridor. Why might management split 25% of orders to a slightly pricier backup mill?",
+              "choices": [
+                "Wildfire insurance contracts become legally void unless a furniture maker owns two separate lumber forests",
+                "Dual-sourcing guarantees lower average unit timber prices than single-source volume discounts in every quarter",
+                "Splitting orders removes the need to inspect incoming cedar boards for moisture or warping defects",
+                "Keeping an active backup mill prevents shutdown if wildfire hits the primary mill"
+              ],
+              "key": "D",
+              "rationale": "Dual-sourcing pays a manageable insurance-like cost premium to maintain an active backup vendor, avoiding weeks of zero-revenue assembly shutdown during regional disasters.",
+              "distractorNotes": {
+                "A": "Dual-sourcing contracts with an independent supplier rather than requiring forest ownership.",
+                "B": "Dual-sourcing typically adds a modest unit-cost premium in exchange for far stronger disruption resilience.",
+                "C": "Adding a second vendor actually requires consistent quality verification across both suppliers."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.4.PROJECT_RISK_CONTINGENCY"
+              ],
+              "stimulusId": "bpf-peb-s15"
+            },
+            {
+              "id": "bpf-peb-mc57",
+              "prompt": "From CivicLink's support-hub summary (10 annual agent departures out of 50 agents at $3,800 replacement cost each), what were CivicLink's annual turnover rate and total direct replacement cost?",
+              "choices": [
+                "20.0% turnover rate and $38,000 replacement cost",
+                "10.0% turnover rate and $38,000 replacement cost",
+                "20.0% turnover rate and $190,000 replacement cost",
+                "25.0% turnover rate and $38,000 replacement cost"
+              ],
+              "key": "A",
+              "rationale": "Turnover rate = 10 / 50 = 20.0%. Direct replacement cost = 10 × $3,800 = $38,000.",
+              "distractorNotes": {
+                "B": "Confuses 10 departed agents with a 10% rate instead of 10 / 50 = 20.0%.",
+                "C": "Multiplies $3,800 by all 50 active agents instead of the 10 agents who left.",
+                "D": "Divides 10 departures by remaining 40 agents instead of average total headcount (50)."
+              },
+              "topics": [
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR",
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-peb-s16"
+            },
+            {
+              "id": "bpf-peb-mc58",
+              "prompt": "Why does evaluating CivicLink agents solely on 'monthly total calls closed' often backfire operationally?",
+              "choices": [
+                "Counting closed calls violates federal wage laws whenever support centers operate across multiple shifts",
+                "Agents rush customers off the line without fixing root outages, spiking repeat calls and customer cancellations",
+                "Focusing on calls closed always pushes first-call resolution to 100% by keeping callers on hold longer",
+                "Call-volume counts automatically disconnect the support hub's single-carrier fiber trunk line"
+              ],
+              "key": "B",
+              "rationale": "Single-metric volume incentives create gaming—agents hang up quickly to boost closed-ticket totals, forcing frustrated subscribers to call back repeatedly.",
+              "distractorNotes": {
+                "A": "Tracking call volume is legal; the flaw is behavioral misalignment when speed is rewarded without resolution quality.",
+                "C": "Incentivizing rapid call closures typically lowers first-call resolution because complex issues get cut short.",
+                "D": "Incentive design affects agent behavior and repeat-call queues, not physical fiber wiring."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS",
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-peb-s16"
+            },
+            {
+              "id": "bpf-peb-mc59",
+              "prompt": "What business-continuity control directly neutralizes CivicLink's single-carrier fiber outage risk?",
+              "choices": [
+                "Training agents to answer calls twice as fast before storms knock out the single fiber line",
+                "Asking customers to mail paper outage cards whenever the support hub loses phone connectivity",
+                "Adding an independent backup ISP or cellular failover with cloud routing",
+                "Cutting agent headcount from 50 to 25 so fewer phone lines depend on the single fiber trunk"
+              ],
+              "key": "C",
+              "rationale": "Eliminating a single point of failure requires redundant connectivity (secondary carrier/cellular failover) and cloud routing so agents stay online during a local fiber cut.",
+              "distractorNotes": {
+                "A": "Faster call handling does not restore connectivity once the sole fiber trunk is cut.",
+                "B": "Paper mail takes days and fails to restore urgent real-time internet-outage troubleshooting.",
+                "D": "Halving staff worsens hold times while leaving the exact same single-point fiber vulnerability intact."
+              },
+              "topics": [
+                "BPF.4.PROJECT_RISK_CONTINGENCY"
+              ],
+              "stimulusId": "bpf-peb-s16"
+            },
+            {
+              "id": "bpf-peb-mc60",
+              "prompt": "CivicLink adds two new metrics to its weekly operations dashboard: First-Call Resolution (%) and Agent Schedule Adherence (%). How do these pair with quarterly subscriber churn (%)?",
+              "choices": [
+                "Neither metric connects to customer behavior because broadband subscribers ignore repair wait times",
+                "Quarterly subscriber churn is a leading daily input, whereas First-Call Resolution is an audited tax liability",
+                "Both metrics replace the need to review revenue, cash flow, or customer cancellations on quarterly reports",
+                "First-Call Resolution and Schedule Adherence act as leading operational KPIs predicting future lagging churn"
+              ],
+              "key": "D",
+              "rationale": "Tracking weekly resolution quality and staffing coverage warns managers early so they can coach agents before dissatisfied customers cancel in lagging quarterly churn reports.",
+              "distractorNotes": {
+                "A": "Unresolved internet outages and long hold times are leading causes of telecom subscriber defection.",
+                "B": "Reverses leading and lagging roles; resolution quality drives satisfaction before lagging quarterly churn spikes.",
+                "C": "Operational leading KPIs complement—never replace—lagging financial and retention scorecards."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-peb-s16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Business Canvas Validation & Case Analysis (Calculator allowed)",
+          "minutes": 90,
+          "calculator": "four-function",
+          "directions": "Answer all 4 questions (1 Business Canvas Validation prompt worth 10 points and 3 Case Analysis prompts worth 8 points each). Show all financial formulas, intermediate steps, and exhibit-backed justifications.",
+          "items": [
+            {
+              "id": "bpf-peb-fr1",
+              "type": "BCV",
+              "prompt": "Notice: Liminal's sample Business Canvas briefs and Business Canvas Validation practice prompts are for independent exam preparation only and do not replace a student's own course-completed Business Canvas Project or satisfy official AP Course Audit requirements.\n\nExamine the sample Business Model Canvas diagram for GreenBin Neighborhood Composting Pickup, which proposes curbside weekly food-scrap collection using two electric cargo vans and 900 sealed 5-gallon bins. Review the founders' validation data below:\n\n| Validation Exhibit | Finding |\n| --- | --- |\n| Monthly fixed costs (van leases, depot rent, 2 full-time drivers) | $8,400 / month |\n| Residential weekly plan: price & variable cost (washing, liners, tipping) | $24 / home / month; $4.00 / home / month variable |\n| Cafe commercial bin plan: price & variable cost | $90 / cafe / month; $15.00 / cafe / month variable |\n| Year 1 steady-state targets | 550 residential homes + 20 independent coffee shops |\n| Stress-test interview with municipal mulch farm (Key Partner) | Mulch farm may raise tipping fees next spring (lifting variable cost to $7/home and $25/cafe), and current pilot homes are scattered across 14 distant zip codes, causing 2 drivers to hit max route hours at just 420 stops/week |",
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the operational capacity conflict exposed by the validation exhibit between GreenBin's Customer Segments / Channels and its Key Resources (2 vans, 2 drivers) + Key Activities (weekly bin swap).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the route-capacity bottleneck: serving scattered homes across 14 zip codes caps the 2 drivers at 420 weekly stops, far short of the 570 stops required for 550 homes + 20 cafes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links the bottleneck to Channels/Customer Segments: acquiring scattered individual households via farmers markets and broad referrals destroys route density needed for 2 vans to hit target volume without adding another fixed van/driver."
+                    }
+                  ],
+                  "answer": "GreenBin's 2 drivers max out at 420 weekly stops across 14 dispersed zip codes—150 stops short of its 570-stop target (550 homes + 20 cafes). Acquiring scattered individual subscribers through general farmers markets dilutes geographic density, meaning Key Resources (2 vans/drivers) cannot fulfill the Revenue Streams target unless route density rises or fixed fleet costs increase.",
+                  "steps": [
+                    "Compare current route ceiling (420 stops/week) against target stops (550 + 20 = 570 stops/week).",
+                    "Trace the cause to unfocused geographic dispersion across 14 zip codes in Channels/Segments."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate (i) the monthly break-even number of residential homes alone (ignoring cafes) under baseline costs, (ii) projected baseline monthly operating profit at 550 homes plus 20 cafes, and (iii) monthly operating profit or loss under the stress scenario (higher tipping fees raising variable costs to $7/home and $25/cafe, while churn holds residential volume at 400 homes plus 20 cafes). Show all work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes baseline residential contribution margin = $24 − $4 = $20/home and home-only break-even = $8,400 / $20 = 420 homes/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes baseline target profit = (550 × $20) + (20 × $75) − $8,400 = $11,000 + $1,500 − $8,400 = $4,100/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes stress-test result = (400 × $17) + (20 × $65) − $8,400 = $6,800 + $1,300 − $8,400 = −$300/month (a $300 monthly operating loss)."
+                    }
+                  ],
+                  "answer": "(i) Home-only baseline break-even is 420 homes ($8,400 / $20). (ii) Baseline target profit (550 homes + 20 cafes) is $4,100/month. (iii) Under higher tipping fees and 400 homes + 20 cafes, GreenBin swings to a −$300/month operating loss.",
+                  "steps": [
+                    "Baseline home CM = $24 − $4 = $20; cafe CM = $90 − $15 = $75 → Home-only BEQ = $8,400 / $20 = 420 homes.",
+                    "Target profit = (550 × $20) + (20 × $75) − $8,400 = $12,500 − $8,400 = $4,100/month.",
+                    "Stress CM: home $24 − $7 = $17, cafe $90 − $25 = $65 → (400 × $17) + (20 × $65) − $8,400 = $8,100 − $8,400 = −$300/month."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain two strategic vulnerabilities in GreenBin's Business Canvas beyond route capacity: (1) its Key Partners single-supplier exposure to the municipal mulch farm, and (2) its Value Proposition / Cost Structure exposure to delivering quarterly finished soil bags.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the single-partner exposure: relying on one municipal mulch farm gives that partner pricing power over tipping fees (which already erased profitability in the stress test) and risks halting all disposal if the farm reaches capacity."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the soil-bag logistics/cost risk: promising quarterly finished soil bags adds bagging, inventory, and heavy van payload labor that may raise variable costs or eat into driver stop capacity."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects both vulnerabilities clearly to unit margins or operational scalability."
+                    }
+                  ],
+                  "answer": "First, relying solely on one municipal mulch farm creates acute Key Partner concentration: when the farm hikes tipping fees by $3/home and $10/cafe, GreenBin's contribution shrinks enough to push a 400-home route into a loss, and any site closure halts pickups completely. Second, promising quarterly finished soil bags adds extra bagging cost, heavy payload weight (cutting electric van range), and driver delivery time that are not cleanly funded inside the $4/home variable budget.",
+                  "steps": [
+                    "Analyze pricing power and operational disruption risk from single-partner tipping dependence.",
+                    "Analyze hidden variable cost and electric-van range/time impact of hauling quarterly finished soil bags."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose two coordinated Business Canvas revisions (naming exact Canvas blocks) that simultaneously improve route density and protect margins against tipping-fee hikes, stating the expected business impact of each.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a route-density revision naming exact Canvas blocks (e.g., Customer Segments & Channels: restrict pickup zones to 2–3 dense adjacent zip codes or sign bulk HOA/apartment-complex contracts so 2 vans reach 550+ stops easily without extra vehicles; OR Revenue Streams/Key Activities: switch low-density homes to biweekly pickup at $16/mo)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a partner/margin protection revision naming exact Canvas blocks (e.g., Key Partners & Cost Structure: qualify a second regional farm/composter to cap tipping fees via multi-year rate contracts; OR Revenue Streams: expand higher-margin $90/mo commercial cafes/groceries or introduce a $26/mo tier with annual tipping-fee pass-through)."
+                    }
+                  ],
+                  "answer": "Revision 1 (Customer Segments & Channels): Geofence residential subscriptions to 3 contiguous HOA neighborhoods and market bulk HOA group deals so drivers stop every few houses—lifting weekly stop capacity past 570 without buying a third van. Revision 2 (Key Partners & Revenue Streams): Contract a backup agricultural composter to lock multi-year tipping rates and expand B2B commercial cafe/restaurant accounts ($75 baseline CM each, nearly 4× a residential stop's margin) to insulate profits from residential churn.",
+                  "steps": [
+                    "Link geofenced HOA targeting (Segments/Channels) directly to fixing the 420-stop van bottleneck.",
+                    "Link backup composter contracting (Key Partners) and B2B cafe growth (Revenue Streams) directly to margin resilience."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-peb-f5"
+              ]
+            },
+            {
+              "id": "bpf-peb-fr2",
+              "type": "CASE",
+              "prompt": "PixelTutor sells an online standardized-test prep subscription priced at $60/month with a 75% gross profit margin ($45 gross profit per student per month). Review the CAC vs. LTV bar chart across PixelTutor's three acquisition channels (School Counselors: CAC $40, LTV $240; Search Ads: CAC $90, LTV $360; Influencer Reels: CAC $140, LTV $280). Management has $12,600 in new monthly paid-advertising funds to split between Search Ads and Influencer Reels (School Counselors are already at maximum referral capacity).",
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION",
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the LTV-to-CAC ratio for all three channels shown in the chart.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes School Counselors = $240 / $40 = 6.0:1 and Search Ads = $360 / $90 = 4.0:1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Influencer Reels = $280 / $140 = 2.0:1."
+                    }
+                  ],
+                  "answer": "School Counselors: 6.0:1 ($240/$40); Search Ads: 4.0:1 ($360/$90); Influencer Reels: 2.0:1 ($280/$140).",
+                  "steps": [
+                    "School Counselors: $240 / $40 = 6.0:1.",
+                    "Search Ads: $360 / $90 = 4.0:1.",
+                    "Influencer Reels: $280 / $140 = 2.0:1."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using PixelTutor's $45 monthly gross profit per student, compute (i) the CAC payback period in months for Search Ads and Influencer Reels, and (ii) the average number of months a Search Ads student stays subscribed (derived from $360 LTV).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Search Ads payback = $90 / $45 = 2.0 months and Influencer Reels payback = $140 / $45 = 3.11 months."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Search Ads average tenure = $360 / $45 = 8.0 months."
+                    }
+                  ],
+                  "answer": "CAC payback is 2.0 months for Search Ads and 3.11 months for Influencer Reels. Search Ads students stay subscribed for an average of 8.0 months.",
+                  "steps": [
+                    "Monthly gross profit = $60 × 75% = $45/student.",
+                    "Payback: Search = $90 / $45 = 2.0 months; Reels = $140 / $45 ≈ 3.11 months.",
+                    "Average Search tenure = $360 / $45 = 8.0 months."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compare total net lifetime contribution dollars (total LTV minus ad spend) if PixelTutor puts the entire $12,600 budget into Search Ads versus putting the entire $12,600 into Influencer Reels. Show all calculations.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Search Ads: $12,600 / $90 = 140 students → total LTV $50,400 − $12,600 = $37,800 net contribution (or 140 × $270)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Influencer Reels: $12,600 / $140 = 90 students → total LTV $25,200 − $12,600 = $12,600 net contribution (or 90 × $140) — $25,200 less than Search Ads."
+                    }
+                  ],
+                  "answer": "Allocating $12,600 to Search Ads acquires 140 students and generates $37,800 in net lifetime contribution ($50,400 LTV − $12,600 spend). Putting $12,600 into Influencer Reels acquires 90 students and generates only $12,600 in net contribution—$25,200 less.",
+                  "steps": [
+                    "Search Ads: 12,600 / 90 = 140 students × ($360 − $90) = 140 × $270 = $37,800.",
+                    "Influencer Reels: 12,600 / 140 = 90 students × ($280 − $140) = 90 × $140 = $12,600."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend how PixelTutor should allocate the $12,600 paid budget and propose one concrete marketing or product tactic to improve Influencer Reels's 2.0:1 ratio before scaling it further.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends placing the bulk (or all) of the $12,600 into Search Ads (4.0:1 ratio, fast 2-month payback, $37,800 net contribution) while capping Reels at a small test budget."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete lever addressing either CAC (e.g., pay creators performance-based affiliate commissions per signup instead of flat fees, or narrow targeting to parent/junior-year exam-prep creators) OR LTV (e.g., 3-month diagnostic study bundles or milestone coaching that lifts retention past 6.2 months)."
+                    }
+                  ],
+                  "answer": "Direct nearly the entire $12,600 budget into Search Ads (4.0:1 LTV:CAC, 2-month payback, $37,800 net contribution) while limiting Influencer Reels to a disciplined test. To fix Reels's weak 2.0:1 ratio, replace flat sponsorship fees with performance-based affiliate payouts tied to actual paid signups (directly lowering CAC below $90) and add a guided 6-month exam-countdown study roadmap that raises student retention.",
+                  "steps": [
+                    "Justify Search Ads priority using $37,800 vs. $12,600 net contribution and 2.0-month payback.",
+                    "Target either CAC reduction (performance-based creator fees/better landing-page conversion) or LTV growth (longer retention)."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-peb-f6"
+              ]
+            },
+            {
+              "id": "bpf-peb-fr3",
+              "type": "CASE",
+              "prompt": "Naomi owns Riverfront Florist (an LLC) and is reviewing both her personal debt profile and her shop's year-end financials before deciding how to fund a $30,000 floral-cooler upgrade.\n\n| Naomi's Personal Snapshot | Value | Riverfront Florist Annual Statements | Value |\n| --- | --- | --- | --- |\n| Gross monthly personal salary | $5,000 | Annual Revenue | $320,000 |\n| Monthly debt payments (auto $380, student $270, card min $150) | $800 | Cost of Goods Sold (COGS) | $176,000 |\n| Credit card carried balance & APR | $6,000 at 21.0% APR | Operating Expenses (incl. $14,000 depr.) | $98,000 |\n| | | Interest Expense / Income Tax Expense | $6,000 / $8,000 |\n| | | Current Assets / Current Liabilities | $54,000 / $36,000 |\n| | | Total Assets / Total Liabilities | $160,000 / $80,000 |\n| | | Working-Capital Changes (AR / Inv / AP) | +$10,000 / +$6,000 / +$4,000 |",
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Naomi's personal Debt-to-Income (DTI) ratio and the amount of interest accruing in Month 1 on her $6,000 credit card balance at 21.0% APR. Explain why paying only the $150/month minimum is costly.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates personal DTI = $800 / $5,000 = 16.0% and Month 1 card interest = $6,000 × (0.21 / 12) = $6,000 × 0.0175 = $105.00."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that $105 of the $150 minimum pays interest alone, leaving just $45 to shrink principal so the balance lingers for years at high compounding cost."
+                    }
+                  ],
+                  "answer": "Naomi's DTI is 16.0% ($800 / $5,000), and Month 1 credit card interest is $105.00 ($6,000 × 1.75%). Paying only the $150 minimum cuts principal by just $45 in Month 1, causing heavy compounding interest over years.",
+                  "steps": [
+                    "DTI = $800 / $5,000 = 16.0%.",
+                    "Monthly rate = 21.0% / 12 = 1.75% → Month 1 interest = $6,000 × 0.0175 = $105.00; principal paid = $150 − $105 = $45."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "From Riverfront Florist's statements, compute (i) Net Income, (ii) Gross Profit Margin, (iii) Net Profit Margin, and (iv) Owner's Equity.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Gross Profit = $320k − $176k = $144k (45.0% GM) and Net Income = $144k − $98k − $6k − $8k = $32,000 (10.0% NM)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Owner's Equity = $160,000 − $80,000 = $80,000."
+                    }
+                  ],
+                  "answer": "Net Income is $32,000; Gross Profit Margin is 45.0%; Net Profit Margin is 10.0%; Owner's Equity is $80,000.",
+                  "steps": [
+                    "Gross Profit = $320k − $176k = $144k → GM = $144k / $320k = 45.0%.",
+                    "Net Income = $144k − $98k − $6k − $8k = $32k → NM = $32k / $320k = 10.0%.",
+                    "Owner's Equity = $160k − $80k = $80,000."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate Riverfront Florist's (i) Current Ratio, (ii) Return on Equity (ROE), and (iii) Operating Cash Flow using the indirect working-capital reconciliation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Current Ratio = $54,000 / $36,000 = 1.50 and ROE = $32,000 / $80,000 = 40.0%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Operating Cash Flow = $32,000 + $14,000 − $10,000 − $6,000 + $4,000 = $34,000."
+                    }
+                  ],
+                  "answer": "Current Ratio is 1.50, ROE is 40.0%, and Operating Cash Flow is $34,000.",
+                  "steps": [
+                    "Current Ratio = $54k / $36k = 1.50.",
+                    "ROE = $32k / $80k = 40.0%.",
+                    "OCF = $32k NI + $14k Depr − $10k ΔAR − $6k ΔInv + $4k ΔAP = $34,000."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Riverfront Florist can fund its $30,000 floral cooler via a 7% bank equipment loan ($2,100 Year 1 interest) OR by selling 20% common equity to an outside investor. Recommend one financing option using Riverfront's ROE (40%), Debt-to-Equity (1.00), and Operating Cash Flow ($34,000).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends the 7% bank loan backed by quantitative comparison: Debt-to-Equity rises modestly from 1.00 to $110k / $80k = 1.375, $34,000 OCF easily covers $2,100 interest plus loan principal, and borrowing preserves 100% of a very high 40% ROE business."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Addresses the opposing trade-off clearly: selling 20% equity forfeits 20% of $32,000+ annual earnings ($6,400+/year permanently—over triple the loan interest) in exchange for avoiding fixed debt-repayment risk during seasonal floral downturns."
+                    }
+                  ],
+                  "answer": "Recommend the $30,000 7% bank equipment loan. Riverfront Florist generates $34,000 in healthy Operating Cash Flow and an exceptional 40.0% ROE with moderate 1.00 Debt-to-Equity (rising only to 1.375 post-loan). Paying ~$2,100/year in tax-deductible interest plus principal is far cheaper than permanently giving away 20% of equity ($6,400+/year of current Net Income and growing), though Naomi must maintain working-capital discipline for fixed monthly payments.",
+                  "steps": [
+                    "Compare annual cost of debt ($2,100/yr Year 1 interest) against giving up 20% of $32,000 NI ($6,400/yr permanently).",
+                    "Check post-loan D/E ($110k / $80k = 1.375) and OCF coverage ($34,000)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bpf-peb-fr4",
+              "type": "CASE",
+              "prompt": "NorthPort Cold-Storage Logistics ships temperature-controlled grocery pallets across four sequential dock stages during one 8-hour shift and is bidding on a regional supermarket contract requiring 560 pallets per shift.\n\n| Cold-Storage Operations Exhibit | Value |\n| --- | --- |\n| Dock workstation capacities (pallets/hr) | Staging: 90 · Scanning: 75 · Pallet-Wrapping: 55 · Reefer-Loading: 80 |\n| Equipment upgrade option | Leasing an automated stretch-wrapper lifts Pallet-Wrapping from 55 to 85 pallets/hr |\n| Dry-ice pack usage & supplier terms | 80 packs/day; 4-day normal lead time; 100 packs safety stock |\n| Winter storm lead-time spike | Supplier delivery stretches from 4 days to 6 days |\n| Power-outage continuity option | Backup diesel generator lease/upkeep costs $18,000/yr; annual risk of extended grid outage is 12%, causing $220,000 in spoiled cargo loss without backup |",
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY",
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.4.PROJECT_RISK_CONTINGENCY",
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the current bottleneck and 8-hour shift capacity. Then compute the new bottleneck station and 8-hour shift capacity after leasing the automated stretch-wrapper (raising Pallet-Wrapping to 85 pallets/hr), and verify whether NorthPort can meet the 560-pallet/shift contract.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Pallet-Wrapping (55 pallets/hr) as the current bottleneck with shift capacity = 55 × 8 = 440 pallets/shift (120 pallets short)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Scanning (75 pallets/hr) as the new bottleneck after wrapping jumps to 85/hr, lifting shift capacity to 75 × 8 = 600 pallets/shift—sufficient to meet the 560-pallet contract."
+                    }
+                  ],
+                  "answer": "Current bottleneck is Pallet-Wrapping at 55 pallets/hr (440 pallets/shift). After leasing the automated wrapper (85/hr), Scanning becomes the new bottleneck at 75 pallets/hr, lifting shift capacity to 600 pallets/shift—comfortably clearing the 560-pallet target.",
+                  "steps": [
+                    "Current capacity = min(90, 75, 55, 80) × 8 = 55 × 8 = 440 pallets/shift.",
+                    "Post-upgrade capacities: 90, 75, 85, 80 → min is Scanning at 75/hr → 75 × 8 = 600 pallets/shift ≥ 560."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate NorthPort's Reorder Point (ROP) for dry-ice packs during normal 4-day lead times and during 6-day winter storm delays.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates normal ROP = (80 × 4) + 100 = 420 packs."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates winter-delay ROP = (80 × 6) + 100 = 580 packs."
+                    }
+                  ],
+                  "answer": "Normal ROP is 420 dry-ice packs; winter-storm ROP rises to 580 packs.",
+                  "steps": [
+                    "Normal ROP = (80 packs/day × 4 days) + 100 = 320 + 100 = 420 packs.",
+                    "Winter ROP = (80 packs/day × 6 days) + 100 = 480 + 100 = 580 packs."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute the expected annual spoilage loss without a backup generator and recommend whether NorthPort should pay $18,000/year for the backup diesel generator.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes expected annual outage spoilage loss = 0.12 × $220,000 = $26,400/year."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recommends leasing the $18,000/year backup generator because it saves $8,400/year in expected cost ($26,400 − $18,000) while preventing catastrophic single-event food spoilage and supermarket contract termination."
+                    }
+                  ],
+                  "answer": "Recommend leasing the backup generator. Expected annual spoilage loss without backup is 12% × $220,000 = $26,400/year—exceeding the $18,000/year generator lease by $8,400/year—while protecting NorthPort against a catastrophic $220,000 single-event loss and contract breach.",
+                  "steps": [
+                    "Expected outage loss = 0.12 × $220,000 = $26,400/year.",
+                    "Compare $18,000/year mitigation cost < $26,400/year expected loss (net expected savings $8,400/year plus catastrophic downside protection)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Name two operational KPIs (one quality/temperature compliance KPI and one throughput/inventory KPI) NorthPort should review weekly after onboarding the supermarket contract, explaining the specific operational problem each catches.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names a valid temperature/quality compliance KPI (e.g., % of pallets maintaining cold-chain temperature thresholds, spoiled-pallet claims rate, or dock dwell time above 20 minutes) linked to food safety/spoilage prevention."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a valid throughput or inventory KPI (e.g., Scanning station utilization / pallets-per-hour vs. 70/hr target, On-Time Reefer Departure %, or dry-ice days-of-supply buffer) linked to avoiding bottlenecks or stockouts."
+                    }
+                  ],
+                  "answer": "First, track Cold-Chain Temperature Compliance Rate (% of pallets remaining within target temperature from staging to reefer loading) to detect dock delays or cooling leaks before spoilage claims occur. Second, track Scanning Station Throughput & Backlog (pallets scanned per hour vs. the 70-pallet/hour contract pace) because Scanning is the new 75/hour bottleneck with only a 5-pallet/hour margin.",
+                  "steps": [
+                    "Tie one KPI to food-safety / cold-chain spoilage compliance.",
+                    "Tie one KPI to monitoring the new Scanning bottleneck or dry-ice inventory buffer."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

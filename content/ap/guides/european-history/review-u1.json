@@ -1,0 +1,212 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Renaissance and Exploration (c. 1450–1648)",
+  "author": "eh-review-author",
+  "summary": "Retrieval-first review of AP® European History Unit 1: Italian vs. Northern humanism, movable-type printing, New Monarchies, Iberian and Atlantic exploration, the Columbian Exchange, and the Commercial Revolution.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these four cold recall checks from memory before reading the tables and models below. Every missed check points straight to the review section you should study."
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Contrast the main goals of Italian Renaissance humanists (such as Pico della Mirandola and Machiavelli) with those of Northern Christian humanists (such as Erasmus and Thomas More).",
+          "hint": "Pair Italian civic/secular classicism against Northern scriptural and moral church reform.",
+          "answer": "Italian humanists focused primarily on reviving Greco-Roman rhetoric, civic virtue, secular statecraft, and individualized patronage inside wealthy Italian city-states, whereas Northern Christian humanists applied classical philology to the Bible and early Church Fathers to expose clerical corruption and promote moral reform.",
+          "steps": [
+            "State Italian humanism's focus (classical antiquity, civic virtu, secular patronage).",
+            "Contrast directly with Northern Christian humanism (biblical scholarship, moral/church reform)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Name one specific centralizing institution or agreement used by New Monarchs in England, France, and Spain respectively to curb noble or ecclesiastical autonomy.",
+          "hint": "Recall Star Chamber, Concordat of Bologna / taille, and the Spanish Inquisition / Hermandades.",
+          "answer": "In England, Henry VII created the Court of Star Chamber to prosecute rebellious lords without intimidated local juries; in France, Francis I signed the 1516 Concordat of Bologna gaining royal nomination of bishops alongside direct taille taxation; in Spain, Ferdinand and Isabella used the crown-controlled Spanish Inquisition and Hermandades to enforce religious and royal uniformity.",
+          "steps": [
+            "Pair England -> Henry VII's Star Chamber.",
+            "Pair France -> Concordat of Bologna (1516) / royal taille.",
+            "Pair Spain -> Spanish Inquisition / Alhambra Decree (1492)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "Explain two contrasting demographic or ecological effects of the Columbian Exchange on the Americas versus Europe after 1492.",
+          "hint": "Contrast Old World infectious diseases in the Americas with calorie-dense New World crops and bullion in Europe.",
+          "answer": "In the Americas, Eurasian pathogens (especially smallpox and measles) decimated Indigenous populations lacking immunity while European horses and cattle transformed landscapes; in Europe, high-calorie New World crops like the potato and maize improved nutrition while American silver helped fuel sixteenth-century inflation.",
+          "steps": [
+            "Identify the Americas impact (epidemic demographic collapse + Old World livestock).",
+            "Identify the European impact (potato/maize dietary gains + silver Price Revolution)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u1-c4",
+          "see": "traps-and-models",
+          "prompt": "Identify two financial or commercial innovations that shifted Europe's economic center of gravity from northern Italy toward Antwerp and Amsterdam by 1609.",
+          "hint": "Think joint-stock companies and public clearing banks.",
+          "answer": "Permanent joint-stock corporations like the Dutch East India Company (VOC, 1602) mobilized vast merchant investment while sharing oceanic shipwreck risk, and public clearing institutions like the Bank of Amsterdam (1609) stabilized international currency exchange and lowered interest rates.",
+          "steps": [
+            "Name joint-stock capital (VOC 1602) and centralized clearing/exchanges (Antwerp Bourse, Bank of Amsterdam).",
+            "Connect them to Atlantic commercial dominance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 1 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "Why did Bartolome de las Casas's 1542 critique of Spanish encomienda abuses unintentionally fuel Protestant geopolitical propaganda across Northern Europe?",
+          "hint": "Connect Spanish internal moral reform debates to the anti-Spanish 'Black Legend.'",
+          "answer": "Although Las Casas wrote loyally to persuade the Spanish crown to enact the 1542 New Laws protecting Indigenous subjects, English and Dutch rivals translated and circulated his gruesome accounts to construct the 'Black Legend'—portraying Catholic Habsburg Spain as uniquely brutal to justify their own privateering and rival colonial empires.",
+          "steps": [
+            "State Las Casas's original Spanish reform intent.",
+            "Explain how England and the Dutch Republic weaponized his text as the 'Black Legend.'"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u1-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain how sixteenth-century rural social trends diverged sharply between Western Europe (especially England) and Eastern Europe (east of the Elbe River).",
+          "hint": "Contrast Western enclosure and declining serfdom with Eastern 'second serfdom.'",
+          "answer": "In Western Europe, rising urban markets and inflation weakened medieval serfdom while English landlords enclosed common lands for commercial wool and grain, pushing peasants into wage labor; east of the Elbe in Prussia, Poland, and Russia, landlords tightened hereditary serfdom to export grain profitably to Western markets.",
+          "steps": [
+            "Contrast Western Europe (declining serfdom + enclosure/wage labor) with Eastern Europe (tightened serfdom on export estates)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Renaissance humanism, New Monarchies, and early global trade",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Core Unit 1 developments, anchors, and historical significance.",
+          "head": [
+            "Theme / Actor",
+            "Key Anchor(s)",
+            "Historical Significance"
+          ],
+          "rows": [
+            [
+              "Italian Civic Humanism",
+              "Petrarch, Pico della Mirandola, Castiglione, Lorenzo Valla",
+              "Classical philology, individual virtu, secular civic patronage, linear perspective art"
+            ],
+            [
+              "Northern Christian Humanism",
+              "Erasmus (Praise of Folly), Thomas More (Utopia), Jan van Eyck",
+              "Applied humanist textual criticism to scripture and social/clerical reform; oil detail"
+            ],
+            [
+              "Print Revolution",
+              "Johannes Gutenberg (c. 1455), Venice/Antwerp/Paris presses",
+              "Slashed book costs, spread vernacular languages, accelerated humanism and Reformation"
+            ],
+            [
+              "New Monarchies",
+              "Ferdinand & Isabella, Louis XI/Francis I, Henry VII",
+              "Curbed feudal armies via Star Chamber, Concordat of Bologna (1516), direct taxation"
+            ],
+            [
+              "Exploration & Columbian Exchange",
+              "Vasco da Gama (1498), Columbus (1492), Tordesillas (1494)",
+              "Shifted trade to Atlantic; Old World pathogens devastated Americas; potatoes/silver fed Europe"
+            ],
+            [
+              "Commercial Revolution",
+              "Medici Bank, Antwerp Bourse, VOC (1602), Price Revolution",
+              "Double-entry accounting, joint-stock capital, silver inflation, English rural enclosure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 1 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming Italian Renaissance humanists rejected Christianity or promoted secular atheism.",
+          "fix": "Virtually all Italian and Northern humanists (Petrarch, Pico, Michelangelo, Erasmus) remained devout Christians who sought to reconcile classical wisdom with Christian dignity rather than reject religion."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing sixteenth-century 'New Monarchs' with seventeenth-century full 'absolutism.'",
+          "fix": "New Monarchs (c. 1450–1550) laid foundations—royal courts, standing armies, tax collection—yet still negotiated heavily with local estates, nobles, and towns."
+        },
+        {
+          "type": "model",
+          "prompt": "Model analytical sentence linking printing to Renaissance and Reformation shifts:",
+          "text": "By slashing book costs across more than 250 European cities by 1500, Gutenberg's movable-type press transformed humanist philology from an elite manuscript pastime into a continent-wide vernacular print network that soon enabled Protestant pamphlets to outpace censorship."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 1 reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Compare why Spain's massive inflow of American silver during the 1500s failed to build durable domestic industrial prosperity inside Castile.",
+          "answer": "Silver inflows fueled steep domestic Price Revolution inflation that made Spanish wool and crafts uncompetitive against cheaper northern European goods, while Habsburg Philip II spent bullion immediately paying foreign bankers and financing costly religious wars across the Netherlands and Mediterranean—leading to repeated crown bankruptcies.",
+          "steps": [
+            "Connect silver inflows directly to domestic price inflation eroding local manufacturing.",
+            "Add Habsburg military overextension and foreign banking debt (Antwerp/Genoa)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test (15 MC + 2 SAQs)",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Unit 2 review: Age of Reformation",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Mixed set 1 (20 MC)",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

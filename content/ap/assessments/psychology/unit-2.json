@@ -1,0 +1,455 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Cognition",
+  "author": "psy-units-author",
+  "directions": "This Unit 2 practice test contains 15 multiple-choice questions (20 minutes) and 1 Evidence-Based Question (EBQ, 7 points, 45 minutes; 65 minutes total). No calculator is permitted. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-u2-f1",
+      "alt": "Line graph of serial position curve showing percent recalled from 0 to 100% across word positions 1 to 15. Solid immediate recall starts at 88% for word 1, dips to 32% at word 8, and climbs back to 92% at word 15. Dashed 30-second distractor delay starts at 84% for word 1, drops to 30% by word 7, and stays flat near 32% through word 15.",
+      "caption": "Immediate versus 30-second distractor-delayed free recall across a 15-word list."
+    },
+    {
+      "id": "psy-u2-f2",
+      "alt": "Bar chart of 7-day delayed exam accuracy in percent (mean plus or minus 1 SD) across four study methods: Massed Rereading 38 plus or minus 7%, Highlighting Text 42 plus or minus 8%, Spaced Retrieval 74 plus or minus 6%, and Interleaved Testing 78 plus or minus 7%.",
+      "caption": "Simulated Source 1 and Source 2 delayed-test accuracy across four study strategies."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-u2-s1",
+      "title": "Immediate vs. Delayed Free Recall Experiment",
+      "text": "Participants listened to a list of 15 unrelated nouns read at 2 seconds per word. One group recalled words immediately; a second group counted backward by threes for 30 seconds before recalling as many words as possible.",
+      "figureIds": [
+        "psy-u2-f1"
+      ]
+    },
+    {
+      "id": "psy-u2-s2",
+      "title": "Simulated Research Packet: Effective Study Strategies for Long-Term Retention",
+      "text": "Note: The three summaries below are original simulated research summaries created for practice.\n\nSource 1 (Classroom Retrieval Experiment): Researchers randomly assigned 120 high-school biology students to study an unfamiliar 1,200-word ecology passage using one of two methods during four 15-minute sessions spread over two weeks: Massed Rereading/Highlighting (rereading and highlighting key terms four times) or Spaced Retrieval Practice (reading once, then completing closed-book free-recall quizzes on Days 2, 5, and 10 with corrective feedback). Immediately after the final study session, the rereading group rated their confidence higher (mean 8.2/10) than the retrieval group (mean 6.4/10). However, on an unannounced comprehension exam seven days later, the Spaced Retrieval group averaged 74% (SD = 6%), outperforming Massed Rereading (38%, SD = 7%) and Highlighting (42%, SD = 8%), p < 0.001.\n\nSource 2 (Interleaved vs. Blocked Practice Study): In a university cognitive lab, 88 undergraduates learned to classify six visually similar categories of geological rock samples. Half studied all examples of one category together before moving to the next (blocked practice), while half practiced mixed-order self-testing across all six categories (interleaved testing). On a novel transfer exam one week later using never-before-seen specimens, the Interleaved Testing group achieved 78% accuracy (SD = 7%) compared with 51% (SD = 9%) in the blocked condition (p < 0.001).\n\nSource 3 (Metacognitive Survey and Sleep-Consolidation Diary): Researchers surveyed 240 college freshmen about study habits across one semester and tracked weekly sleep diaries alongside cumulative course grades. Students who crammed all studying into the single night before tests slept an average of 4.9 hours before exams and reported relying mainly on passive rereading (71% of crammers). Students who distributed study sessions across 4 or more days averaged 7.4 hours of sleep before exams and showed significantly stronger retention of unit concepts on a cumulative final exam two months later (r = +0.58, p < 0.001).",
+      "figureIds": [
+        "psy-u2-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-u2-mc01",
+              "prompt": "In the serial position graph, what is the difference in percentage points between immediate recall and 30-second delayed recall for Word 15?",
+              "choices": [
+                "32 percentage points",
+                "50 percentage points",
+                "60 percentage points",
+                "92 percentage points"
+              ],
+              "key": "C",
+              "rationale": "At Word 15, immediate recall is 92% and 30-second distractor-delayed recall drops to 32%, a difference of 92 − 32 = 60 percentage points.",
+              "distractorNotes": {
+                "A": "Reports only the delayed recall level for Word 15 rather than subtracting it from immediate recall.",
+                "B": "Underestimates the recency drop by subtracting 42% instead of 32% from the 92% immediate recall peak.",
+                "D": "Reports the immediate recall percentage at Word 15 without subtracting the 32% delayed recall value."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE",
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ],
+              "stimulusId": "psy-u2-s1"
+            },
+            {
+              "id": "psy-u2-mc02",
+              "prompt": "Why does the 30-second backward-counting distractor task eliminate the recency effect while leaving the primacy effect largely intact?",
+              "choices": [
+                "Counting backward destroys long-term memory traces formed for the first three words",
+                "The distractor displaces final words from working memory without erasing earlier long-term memories",
+                "Recency words are stored exclusively in procedural muscle memory that requires silent rehearsal",
+                "Early words remain permanently locked inside echoic sensory memory for 30 seconds"
+              ],
+              "key": "B",
+              "rationale": "Early list items received extra rehearsal and consolidated into long-term memory (primacy), whereas late items resided in fragile working memory (recency) and were displaced by counting backward.",
+              "distractorNotes": {
+                "A": "Words 1–3 stay above 68% in the delayed condition, demonstrating that long-term storage was preserved.",
+                "C": "Word list recall relies on explicit verbal working and episodic memory, not procedural motor skills.",
+                "D": "Echoic sensory memory fades within 3–4 seconds, far too brief to explain recall after a 30-second delay."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE",
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ],
+              "stimulusId": "psy-u2-s1"
+            },
+            {
+              "id": "psy-u2-mc03",
+              "prompt": "Which modification to the list presentation would most strongly increase recall for Words 6 through 10 in the middle of the list?",
+              "choices": [
+                "Increasing presentation speed from 2 seconds per word to 0.5 seconds per word",
+                "Having participants recite the alphabet aloud while hearing Words 6 through 10",
+                "Having participants relate each middle word to a personal life experience",
+                "Asking participants to count the number of uppercase letters in each middle word"
+              ],
+              "key": "C",
+              "rationale": "Linking words to personal experiences harnesses deep semantic processing and the self-reference effect, dramatically strengthening encoding into long-term memory.",
+              "distractorNotes": {
+                "A": "Faster presentation leaves less time for rehearsal and elaboration, lowering middle-list recall.",
+                "B": "Articulatory suppression blocks the phonological loop, interfering with encoding rather than strengthening it.",
+                "D": "Structural visual checking produces shallow encoding and weaker long-term retention than semantic processing."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE"
+              ],
+              "stimulusId": "psy-u2-s1"
+            },
+            {
+              "id": "psy-u2-mc04",
+              "prompt": "A radiologist quickly spots a faint hairline fracture on an ankle X-ray that an untrained viewer completely overlooks. Which perceptual process primarily accounts for the radiologist's advantage?",
+              "choices": [
+                "Binocular retinal disparity from viewing a flat radiograph",
+                "Heightened rod sensitivity in the peripheral retina",
+                "Top-down processing guided by medical schemas",
+                "Bottom-up feature detection operating independently of prior knowledge"
+              ],
+              "key": "C",
+              "rationale": "Top-down processing uses stored expectations, experience, and domain schemas to organize and interpret ambiguous or subtle sensory features.",
+              "distractorNotes": {
+                "A": "Retinal disparity aids 3D depth perception of physical objects, not detecting patterns on a flat 2D image.",
+                "B": "Both viewers receive the same visual input; expertise reflects cognitive interpretation rather than retinal anatomy.",
+                "D": "Bottom-up processing builds strictly from raw sensory features without relying on learned expertise or schemas."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-u2-mc05",
+              "prompt": "While intently counting how many times basketball players in white jerseys pass a ball in a video, half of viewers fail to notice a person in a bright costume walking slowly across center court. Which phenomenon does this demonstrate?",
+              "choices": [
+                "Scene-cut change blindness",
+                "Retinal perceptual constancy",
+                "Subliminal sensory priming",
+                "Inattentional blindness"
+              ],
+              "key": "D",
+              "rationale": "Inattentional blindness happens when focused selective attention on one demanding task prevents conscious awareness of an unexpected but plainly visible stimulus.",
+              "distractorNotes": {
+                "A": "Change blindness occurs when viewers miss a shift between alternating scenes, whereas here an unexpected object moves plainly into view.",
+                "B": "Perceptual constancy stabilizes perceived size, shape, or brightness despite changing retinal images.",
+                "C": "The costumed figure is fully visible above threshold; viewers miss it due to focused selective attention."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-u2-mc06",
+              "prompt": "A landscape painter depicts two parallel railroad tracks gradually converging toward a single point on the horizon so that the flat canvas evokes deep distance. Which monocular depth cue is the artist applying?",
+              "choices": [
+                "Retinal disparity",
+                "Binocular convergence",
+                "Linear perspective",
+                "Motion parallax"
+              ],
+              "key": "C",
+              "rationale": "Linear perspective is a monocular depth cue in which parallel lines appear to converge as distance from the viewer increases.",
+              "distractorNotes": {
+                "A": "Retinal disparity requires two eyes viewing a three-dimensional scene from slightly different horizontal angles.",
+                "B": "Ocular convergence is a binocular depth cue operating on nearby real-world objects, not a flat painting.",
+                "D": "Motion parallax occurs during observer movement rather than inside a stationary painted image."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-u2-mc07",
+              "prompt": "After watching three news stories about shark attacks in one week, a traveler cancels a beach vacation because she estimates shark attacks are far more common than fatal car crashes. Which cognitive shortcut drives her estimate?",
+              "choices": [
+                "Availability heuristic",
+                "Functional fixedness",
+                "Representativeness heuristic",
+                "Algorithmic exhaustive search"
+              ],
+              "key": "A",
+              "rationale": "The availability heuristic estimates the likelihood of an event based on how easily vivid or recent instances can be retrieved from memory.",
+              "distractorNotes": {
+                "B": "Functional fixedness restricts seeing an object beyond its conventional use during physical problem solving.",
+                "C": "The representativeness heuristic judges probability by prototype similarity rather than how easily vivid examples come to mind.",
+                "D": "An algorithm systematically checks every logical possibility rather than relying on vivid recent memories."
+              },
+              "topics": [
+                "PSY.2.PROBLEM_SOLVING_BIASES"
+              ]
+            },
+            {
+              "id": "psy-u2-mc08",
+              "prompt": "Patients choose a medical procedure far more often when told it has a 90% five-year survival rate than when told it carries a 10% five-year mortality rate, even though both statements are mathematically identical. What explains this shift?",
+              "choices": [
+                "Framing effect",
+                "Rigid mental set",
+                "Gambler's fallacy",
+                "Belief perseverance"
+              ],
+              "key": "A",
+              "rationale": "Framing occurs when logically equivalent choices elicit different decisions depending on whether outcomes are phrased as gains (survival) or losses (mortality).",
+              "distractorNotes": {
+                "B": "A mental set involves persisting with a prior problem-solving strategy rather than being swayed by gain-versus-loss wording.",
+                "C": "The gambler's fallacy assumes independent random outcomes must reverse after a run.",
+                "D": "Belief perseverance is clinging to an initial conviction after its evidence is discredited, not responding to wording shifts."
+              },
+              "topics": [
+                "PSY.2.PROBLEM_SOLVING_BIASES"
+              ]
+            },
+            {
+              "id": "psy-u2-mc09",
+              "prompt": "A student trying to hang a poster searches frantically for a hammer and overlooks a heavy hardcover textbook sitting beside the thumbtacks. Which barrier to problem solving is illustrated?",
+              "choices": [
+                "Confirmation bias",
+                "Overconfidence effect",
+                "Divergent thinking",
+                "Functional fixedness"
+              ],
+              "key": "D",
+              "rationale": "Functional fixedness is the cognitive tendency to perceive objects only in terms of their customary function, blocking creative alternative uses.",
+              "distractorNotes": {
+                "A": "Confirmation bias involves seeking evidence that backs an existing hypothesis rather than missing an unconventional tool use.",
+                "B": "Overconfidence reflects excessive certainty in one's judgments rather than failing to repurpose a familiar object.",
+                "C": "Divergent thinking produces novel alternative uses for an object—the opposite of overlooking the textbook as a hammer."
+              },
+              "topics": [
+                "PSY.2.PROBLEM_SOLVING_BIASES"
+              ]
+            },
+            {
+              "id": "psy-u2-mc10",
+              "prompt": "After memorizing a new campus locker combination this semester, a student keeps accidentally dialing last semester's old combination instead. Which memory phenomenon explains this error?",
+              "choices": [
+                "Retroactive interference",
+                "Proactive interference",
+                "Anterograde amnesia",
+                "Source amnesia"
+              ],
+              "key": "B",
+              "rationale": "In proactive interference, older stored information (last semester's combination) disrupts retrieval of newly learned information (the new combination).",
+              "distractorNotes": {
+                "A": "Retroactive interference occurs when newer information disrupts recall of older memories, the reverse of this scenario.",
+                "C": "Anterograde amnesia is a severe neurological inability to consolidate new long-term memories following brain trauma.",
+                "D": "Source amnesia involves remembering a fact while forgetting where or from whom it was learned."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ]
+            },
+            {
+              "id": "psy-u2-mc11",
+              "prompt": "In a memory lab experiment, seven participants recalled the following number of words from a 35-word list: 12, 14, 15, 16, 18, 19, and 32. What is the difference between the mean and the median of this dataset?",
+              "choices": [
+                "2 words",
+                "4 words",
+                "16 words",
+                "20 words"
+              ],
+              "key": "A",
+              "rationale": "The sum is 126, so the mean is 126 / 7 = 18 words. The middle (4th) ordered value is the median = 16 words. The difference is 18 − 16 = 2 words.",
+              "distractorNotes": {
+                "B": "Overstates the skewness shift by miscalculating the mean as 20 instead of 18.",
+                "C": "Reports the median recall value itself rather than subtracting it from the mean of 18 words.",
+                "D": "Computes the total range (32 − 12 = 20) rather than the difference between mean and median."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ]
+            },
+            {
+              "id": "psy-u2-mc12",
+              "prompt": "After witnessing a minor bicycle collision, half of viewers are asked how fast the cyclist was going when he 'smashed' into the curb, while the other half hear 'bumped.' One week later, viewers in the 'smashed' group falsely remember broken headlight glass that never existed. What does this illustrate?",
+              "choices": [
+                "Testing effect strengthening accurate memory traces",
+                "State-dependent retrieval matching mood at encoding",
+                "Flashbulb memory preserving photographic accuracy",
+                "Misinformation effect in reconstructive memory"
+              ],
+              "key": "D",
+              "rationale": "The misinformation effect occurs when misleading post-event information becomes incorporated into a person's reconstructed memory of an earlier event.",
+              "distractorNotes": {
+                "A": "The testing effect improves retention through active retrieval rather than implanting false post-event details.",
+                "B": "State-dependent memory involves matching internal physiological or emotional states between study and testing.",
+                "C": "Even vivid emotional memories are susceptible to distortion; here, leading post-event wording actively altered recall."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ]
+            },
+            {
+              "id": "psy-u2-mc13",
+              "prompt": "On a standardized intelligence test with a normal distribution (mean = 100, standard deviation = 15), approximately what percentage of test-takers obtain a value between 85 and 115?",
+              "choices": [
+                "34%",
+                "68%",
+                "95%",
+                "99.7%"
+              ],
+              "key": "B",
+              "rationale": "Values from 85 to 115 span exactly −1 SD to +1 SD around the mean of 100 (SD = 15), enclosing approximately 68% of a normal distribution.",
+              "distractorNotes": {
+                "A": "Covers only one side of the mean (either 85–100 or 100–115), omitting the other half of the ±1 SD interval.",
+                "C": "Corresponds to two standard deviations around the mean (70 to 130) rather than one standard deviation (85 to 115).",
+                "D": "Corresponds to three standard deviations around the mean (55 to 145) rather than one standard deviation."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ]
+            },
+            {
+              "id": "psy-u2-mc14",
+              "prompt": "A newly written mechanical-aptitude test produces nearly identical outcomes when the same applicants retake it three weeks later (r = +0.91), yet it consists entirely of timed spelling questions rather than mechanical reasoning problems. How should psychometricians classify this test?",
+              "choices": [
+                "High test-retest reliability but low construct validity",
+                "Both high construct validity and high split-half reliability",
+                "High construct validity but low test-retest reliability",
+                "Low standardization but high criterion-related validity"
+              ],
+              "key": "A",
+              "rationale": "Consistency across repeated testing (r = +0.91) indicates strong test-retest reliability, but measuring spelling instead of mechanical aptitude means the instrument lacks construct validity.",
+              "distractorNotes": {
+                "B": "Measuring spelling instead of mechanical reasoning violates construct and content validity even when scores stay consistent.",
+                "C": "Reverses the two psychometric properties: the repeated ratings are highly consistent, yet the content fails to measure mechanical aptitude.",
+                "D": "No standardization flaw is described, and spelling items do not establish valid measurement of mechanical reasoning."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ]
+            },
+            {
+              "id": "psy-u2-mc15",
+              "prompt": "Compared with younger adults, a 72-year-old historian solves unfamiliar timed visual-pattern puzzles slightly more slowly yet excels effortlessly on vocabulary and historical trivia tasks. Which pair of intelligence components explains this contrast?",
+              "choices": [
+                "Flynn effect reversing within a single individual's adult career",
+                "Declining fluid intelligence alongside preserved crystallized intelligence",
+                "Declining crystallized intelligence alongside rising fluid intelligence",
+                "Loss of emotional intelligence combined with heightened savant ability"
+              ],
+              "key": "B",
+              "rationale": "Fluid intelligence (rapid novel reasoning) tends to decline gradually in late adulthood, whereas crystallized intelligence (accumulated vocabulary and factual knowledge) remains stable or increases.",
+              "distractorNotes": {
+                "A": "The Flynn effect describes generational rises in population intelligence averages across decades, not individual aging.",
+                "C": "Reverses the lifespan trajectories: crystallized knowledge remains stable or grows while novel processing speed tends to decline.",
+                "D": "Emotional intelligence governs perceiving and managing emotions, unrelated to vocabulary versus novel abstract pattern speed."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "none",
+          "directions": "Answer parts (a)–(c) of the Evidence-Based Question using specific evidence from at least TWO distinct provided sources and distinct psychological concepts. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-u2-fr1",
+              "type": "EBQ",
+              "stimulusId": "psy-u2-s2",
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE",
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ],
+              "prompt": "Using the three simulated research summaries provided, respond to the following question: Should students prioritize active, distributed self-testing over massed passive rereading when preparing for cumulative exams?",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Propose a specific, defensible claim responding to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a clear, defensible claim stating that students should prioritize active, distributed (spaced/interleaved) self-testing over massed passive rereading for long-term cumulative retention (or a nuanced claim grounded in the sources)."
+                    }
+                  ],
+                  "answer": "Students should prioritize active, distributed self-testing (spaced retrieval and interleaved practice) over massed passive rereading because it produces far stronger durable retention and transfer despite feeling less comfortable during study.",
+                  "steps": [
+                    "State a direct, arguable claim answering the prompt without merely restating the question."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim using specific evidence from ONE of the provided sources, explain how that evidence supports your claim, and apply a psychological concept from Unit 1 or Unit 2 to explain the underlying mechanism.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific quantitative or methodological evidence from one named source (e.g., Source 1: Spaced Retrieval 74% vs. Massed Rereading 38% and Highlighting 42% on the 7-day delayed test, despite lower confidence 6.4 vs. 8.2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the cited evidence supports the claim (demonstrating that active retrieval yields nearly double the delayed retention of passive rereading and exposes illusory fluency)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately applies a distinct psychological concept/theory (e.g., testing effect, effortful retrieval strengthening memory pathways, metacognitive overconfidence/illusion of competence, or levels of processing/deep semantic elaboration) to explain why the evidence occurs."
+                    }
+                  ],
+                  "answer": "In Source 1, students randomly assigned to Spaced Retrieval averaged 74% on the 7-day delayed exam compared with only 38% for Massed Rereading and 42% for Highlighting (p < 0.001), even though rereaders rated their own confidence higher (8.2 vs. 6.4). This directly supports prioritizing self-testing because passive rereading created a false feeling of mastery while failing to retain material a week later. Psychologically, this demonstrates the testing effect and deep effortful processing: actively pulling information from long-term memory strengthens retrieval routes and builds durable retrieval cues, whereas repeated rereading creates fluency-driven overconfidence bias.",
+                  "steps": [
+                    "Cite exact figures and group comparisons from Source 1.",
+                    "Connect the result explicitly to the claim.",
+                    "Explain the mechanism using the testing effect and/or overconfidence bias."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Further support (or qualify) your claim using specific evidence from a SECOND distinct provided source, explain how that evidence supports your claim, and apply a SECOND distinct psychological concept from Unit 1 or Unit 2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific evidence from a second distinct source (e.g., Source 2: Interleaved Testing 78% vs. blocked practice 51% on novel transfer specimens, p < 0.001; OR Source 3: distributed studiers averaged 7.4 hr sleep vs. 4.9 hr for crammers and correlated r = +0.58 with 2-month cumulative retention)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how this second source extends or strengthens the claim (e.g., showing mixed self-testing improves transfer to novel problems, or distributed practice preserves sleep needed for long-term retention)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately applies a SECOND distinct psychological concept not already credited in part (b) (e.g., spacing effect / memory consolidation during sleep / schema discrimination and transfer / avoiding proactive interference)."
+                    }
+                  ],
+                  "answer": "Source 2 extends this claim to novel application: undergraduates who practiced interleaved self-testing classified unfamiliar rock specimens at 78% accuracy one week later compared with 51% for blocked practice (p < 0.001). Mixing categories forced learners to compare subtle diagnostic features rather than relying on repetitive short-term momentum, supporting active mixed practice for cumulative transfer. Psychologically, interleaving builds refined cognitive schemas and discriminative retrieval cues that allow top-down recognition of new examples (alternatively, Source 3 shows distributed studiers slept 7.4 hours versus 4.9 hours for crammers, r = +0.58 with cumulative retention, illustrating both the spacing effect and sleep-dependent memory consolidation in the hippocampus).",
+                  "steps": [
+                    "Cite exact data from Source 2 (or Source 3).",
+                    "Tie the finding back to cumulative exam preparation.",
+                    "Apply a distinct psychological concept such as schema discrimination or sleep-dependent memory consolidation."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

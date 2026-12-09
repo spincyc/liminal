@@ -1,0 +1,120 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "fr-poetry-analysis",
+  "kind": "fr-archetype",
+  "title": "Free-response workshop: Poetry Analysis Essay (Q1)",
+  "author": "elit-fr-author",
+  "summary": "Step-by-step method for writing high-scoring 40-minute Poetry Analysis essays: mapping literal situation and the volta in 8 minutes, crafting a complex tension thesis, weaving line-level craft commentary chronologically, and earning every point on the 6-point rubric.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elit-fr-poetry-analysis-g1",
+      "alt": "Three-stage structural diagram for Q1 Poetry Analysis showing 1. Opening Stanzas (dramatic occasion, initial speaker stance, baseline imagery) arrowing into 2. Pivot or Volta (cue words such as Yet, But, However, Now, Still where syntax, rhyme, or stanza breaks shift attitude) arrowing into 3. Closing Resolution (revised or ironic tone, complicated metaphor, or unresolved paradox).",
+      "caption": "Anchor Q1 body paragraphs to the poem's structural progression across its central turn (volta)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "archetype-blueprint",
+      "title": "What Q1 asks and how to read the poem in 8 minutes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 1 supplies a complete poem (or self-contained excerpt) and asks you to analyze how the poet uses literary elements and techniques to convey a complex attitude, relationship, or meaning. You have roughly 40 minutes inside the 120-minute Section II window with no calculator or external references."
+        },
+        {
+          "type": "figure",
+          "id": "elit-fr-poetry-analysis-g1"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–3 (Literal Read): Read straight through to the punctuation. Jot a 5-word note beside each stanza stating what literally happens.",
+            "Minutes 3–6 (Find the Turn & Tension): Bracket the volta or tonal pivot. Name two contrasting emotional words describing the speaker (for example, 'reverent yet skeptical' or 'defiant yet sorrowful').",
+            "Minutes 6–8 (Select 3–4 Craft Anchors): Underline 6–8 brief, high-impact phrases (diction, metaphor, sound, enjambment, contrast) distributed from start to finish.",
+            "Minutes 8–38 (Draft Chronologically): Write a 2–3 sentence intro ending in your complex thesis, followed by 2–3 body paragraphs tracking the poem's progression through the shift, plus a brief synthesizing conclusion."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "What earns each row of the 6-point Q1 rubric",
+          "text": "Row A (1 pt) requires a defensible interpretation answering the prompt—never merely 'the poet uses imagery and tone.' Row B (0–4 pts) climbs to 3–4 when you embed short phrases from across the whole poem and explain HOW diction, structure, rhythm, and figurative choices generate meaning. Row C (1 pt) rewards illuminating tonal paradoxes, ironic distance, or form-meaning interplay consistently.",
+          "conditions": [
+            "Always distinguish the poem's SPEAKER from the POET ('the speaker insists... while Browning exposes...').",
+            "Never isolate a rhyme scheme or meter unless you connect it directly to emotional control, tension, or surprise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model wording, common traps, and a short worked model",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Transforming generic device-spotting into incisive Q1 craft commentary.",
+          "text": "Generic: 'In stanza 3, Hopkins uses imagery and sound devices when he talks about leaves falling.' Incisive: 'By fusing childlike address (\"Márgarét\") with stark coinage (\"Goldengrove unleaving\"), Hopkins turns autumn foliage into an intimate emblem of mortality—forcing the child's grief over fallen leaves to reveal the deeper \"blight man was born for.\"'"
+        },
+        {
+          "type": "trap",
+          "text": "Translating the poem line-by-line into modern prose ('First the speaker says... Then in line 5 he says...') and calling that analysis.",
+          "fix": "Paraphrase happens on your scratch paper during minutes 0–3, NOT in your essay paragraphs. In your essay, lead with what the poet's choice DOES to tone, tension, or perspective."
+        },
+        {
+          "type": "trap",
+          "text": "Ignoring the final stanza or couplet—where the volta often reverses or complicates everything built earlier.",
+          "fix": "Reserve your final body paragraph explicitly for the poem's turn and closing lines; explain what changes—or remains haunted and unresolved—by the final period."
+        },
+        {
+          "type": "example",
+          "prompt": "Mini-model on Gerard Manley Hopkins's 'Spring and Fall: to a young child' (15 lines: 'Márgarét, áre you gríeving / Over Goldengrove unleaving?... It is the blight man was born for, / It is Margaret you mourn for.'): Draft a Row A thesis and a concise body-paragraph analytical move.",
+          "answer": "Thesis: Moving from tender, whimsical questioning of a child's autumn tears to stark philosophical recognition of universal mortality, Gerard Manley Hopkins uses invented seasonal diction, rhythmic caesuras, and a devastating final-couplet shift in 'Spring and Fall' to reveal that youthful grief over nature's passing quietly anticipates mourning our own impermanence.",
+          "steps": [
+            "Opening Craft Move: Pairing the golden fairytale name 'Goldengrove' with the poignant neologism 'unleaving' (suggesting both shedding leaves and refusing to leave) captures Margaret's innocent wonder at seasonal loss.",
+            "Volta & Sound Move: Mid-poem, the speaker prophesies that an older Margaret will pass 'worlds of wanwood leafmeal' with colder eyes—the heavy compounding ('wanwood leafmeal') draining luminous autumn color into pale decay.",
+            "Closing Complexity Move: The final rhyming couplet ('blight man was born for' / 'Margaret you mourn for') shifts focus softly yet unflinchingly from outer woods inward to the self, uniting gentle adult tenderness with stark existential truth."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+        },
+        {
+          "type": "check",
+          "id": "elit-fr-poetry-analysis-c1",
+          "prompt": "Read this draft Q1 thesis on an elegiac poem about aging beside wild swans: 'In this poem, the speaker watches fifty-nine swans at a lake and uses imagery, rhyme, and contrast to express his feelings.' Why would this draft fail to earn Row A (1 pt), and how would you revise it?",
+          "hint": "Check whether the draft actually states WHAT complex feeling or insight the poetic choices convey.",
+          "answer": "It fails Row A because it merely lists generic tools ('imagery, rhyme, contrast') and vague 'feelings' without making a defensible interpretive claim. Revision: 'Contrasting mirrored October stillness and the swans' unaging vitality against his own nineteen-year aging, the speaker blends reverence for enduring beauty with wistful dread of impending loss.'",
+          "steps": [
+            "Strip placeholder words like 'feelings', 'meaning', or 'uses imagery.'",
+            "Name the exact tension or attitude (here, reverence for timeless beauty colliding with mortal aging)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Q1 Poetry Analysis workshop set",
+              "ref": "test:fr-poetry-analysis"
+            },
+            {
+              "label": "Unit 2 review: Poetry I",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 5 review: Poetry II",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 8 review: Poetry III",
+              "ref": "guide:review-u8"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

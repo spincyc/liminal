@@ -1,0 +1,301 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "fr-evidence-based",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Evidence-Based Question (EBQ)",
+  "author": "psy-fr-author",
+  "directions": "This workshop contains 3 Evidence-Based Questions (EBQ; 7 raw points each, 45 minutes per question, 135 minutes total). Each question supplies 3 original simulated research summaries. No calculator is permitted. Score each response row by row against the 7-point Liminal rubric; totals are practice tallies, not AP® scores. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-fr-evidence-based-f1",
+      "alt": "Bar chart of simulated eyewitness recall accuracy in percent across four conditions: Neutral Question Immediate 82%, Misleading Question Immediate 58%, Neutral Question 1-Week Delay 69%, and Misleading Question 1-Week Delay 39%.",
+      "caption": "Simulated Source 1 and Source 2 summary: eyewitness accuracy by question wording and retention delay."
+    },
+    {
+      "id": "psy-fr-evidence-based-f2",
+      "alt": "Bar chart of simulated adolescent academic persistence scores (0 to 50 scale, mean plus or minus 1 SD) by parenting profile: Authoritative 41 plus or minus 5, Authoritarian 33 plus or minus 6, Permissive 29 plus or minus 7, and Uninvolved 23 plus or minus 6.",
+      "caption": "Simulated Source 1 and Source 3 summary: mean adolescent academic persistence (±1 SD) across parenting profiles."
+    },
+    {
+      "id": "psy-fr-evidence-based-f3",
+      "alt": "Bar chart of simulated 12-week depressive symptom reduction in percent (mean plus or minus 1 SD): Pill Placebo 24 plus or minus 6%, Behavioral Activation 52 plus or minus 7%, SSRI Medication 50 plus or minus 8%, and Combined Treatment 68 plus or minus 6%.",
+      "caption": "Simulated Source 1 and Source 2 clinical trials: 12-week depressive symptom reduction (±1 SD)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-fr-evidence-based-s1",
+      "title": "Simulated Research Packet 1: Eyewitness Memory Accuracy, Interview Wording, and Lineup Design",
+      "text": "Note: The three summaries below are original simulated research summaries created for practice.\n\nSource 1 (Post-Event Interview Wording Experiment): Cognitive researchers showed 160 adults a 90-second video of a staged campus laptop theft in which the thief wore a plain dark green jacket and passed a Yield sign. Half the witnesses immediately answered neutral questions ('Did the person pass a traffic sign?') and half answered a subtly misleading question ('Did the person pass the Stop sign?'). On an immediate memory test, accuracy was 82% for Neutral Question witnesses versus 58% for Misleading Question witnesses (p < 0.001). When a parallel set of witnesses was tested after a 1-week delay, accuracy dropped to 69% under Neutral Questioning and plunged to 39% under Misleading Questioning (p < 0.001).\n\nSource 2 (Double-Blind vs. Single-Blind Photo Lineup Study): Legal psychologists tested 140 mock witnesses on culprit-absent photo lineups (where the true thief was NOT present). When the lineup administrator knew which photo was the police suspect (single-blind), 44% of witnesses falsely identified the innocent suspect and rated their confidence at 8.4/10 after hearing subtle approving nods. When the administrator did NOT know which photo was the suspect and explicitly instructed witnesses that 'the culprit may or may not be present' (double-blind), false identifications fell to 14% (p < 0.001).\n\nSource 3 (Weapon-Focus Eye-Tracking Study): Using infrared eye trackers with 76 volunteers watching a simulated convenience-store confrontation, half viewed a robber holding a visible handgun and half viewed the identical actor holding a folded magazine. Eye-tracking confirmed viewers spent 58% of viewing time fixated on the weapon rather than the actor's face, lowering accurate facial lineup identification from 64% (magazine) down to 36% (weapon, p = 0.004).",
+      "figureIds": [
+        "psy-fr-evidence-based-f1"
+      ]
+    },
+    {
+      "id": "psy-fr-evidence-based-s2",
+      "title": "Simulated Research Packet 2: Parenting Styles, Adolescent Self-Regulation, and Cultural Context",
+      "text": "Note: The three summaries below are original simulated research summaries created for practice.\n\nSource 1 (4-Year Adolescent Persistence Longitudinal Study): Developmental psychologists followed 320 students from Grade 8 through Grade 12, classifying primary household parenting at Grade 8 via standardized teen and parent ratings into Authoritative, Authoritarian, Permissive, and Uninvolved profiles. By Grade 12, mean Academic Persistence scores (0–50 scale) were 41 (SD = 5) for Authoritative, 33 (SD = 6) for Authoritarian, 29 (SD = 7) for Permissive, and 23 (SD = 6) for Uninvolved homes (Authoritative significantly higher than all other groups, p < 0.001).\n\nSource 2 (Autonomy-Supportive Scaffolding Observation): Researchers videotaped 96 parent-adolescent pairs solving challenging budgeting dilemmas. Parents who combined clear standards with open reasoning and autonomy support (asking 'What tradeoffs do you see if you spend that today?') had teens who scored 28% higher on an independent executive self-regulation task six months later than teens whose parents used rigid commands without explanation (p = 0.005).\n\nSource 3 (Cross-Cultural Parenting Meaning Survey): Comparing 260 families across two cultural communities (one individualistic suburban cohort and one tight-knit collectivist immigrant cohort), researchers found that strict household rules correlated with lower adolescent closeness in the individualistic sample (r = −0.41, p < 0.001), whereas in the collectivist community—where teens interpreted strict oversight as dedicated parental care and protection—strictness combined with warmth showed a positive link to persistence (r = +0.34, p = 0.002).",
+      "figureIds": [
+        "psy-fr-evidence-based-f2"
+      ]
+    },
+    {
+      "id": "psy-fr-evidence-based-s3",
+      "title": "Simulated Research Packet 3: Behavioral, Pharmacological, and Combined Depression Treatments",
+      "text": "Note: The three summaries below are original simulated research summaries created for practice.\n\nSource 1 (12-Week Multi-Arm Clinical Trial): Clinical researchers randomly assigned 240 adults with moderate-to-severe Major Depressive Disorder to four 12-week double-blind or blinded-assessor arms: (1) Pill Placebo, (2) Behavioral Activation psychotherapy (rebuilding rewarding daily activities and breaking avoidance), (3) SSRI Medication, or (4) Combined Treatment (Behavioral Activation + SSRI). Mean 12-week symptom reduction from baseline was 24% (SD = 6%) for Pill Placebo, 52% (SD = 7%) for Behavioral Activation, 50% (SD = 8%) for SSRI Medication, and 68% (SD = 6%) for Combined Treatment. Both active standalone arms outperformed Placebo (p < 0.001) and did not differ from each other (p = 0.48), while Combined Treatment significantly outperformed all other arms (p < 0.001).\n\nSource 2 (12-Month Relapse Follow-Up Study): Researchers tracked the remitted responders from Source 1 for one full year after active acute treatment ended. Among patients who had responded to SSRI Medication alone and then discontinued pills, 54% experienced a depressive relapse within 12 months. Among patients who had completed Behavioral Activation alone or Combined Treatment (learning lasting behavioral coping routines), 12-month relapse was only 26% (p < 0.001).\n\nSource 3 (Primary-Care Adherence and Barrier Audit): Reviewing records for 180 community clinic patients prescribed depression care, researchers found that 34% stopped SSRIs early due to sleep or gastrointestinal side effects, while 29% missed weekly therapy appointments due to transportation and childcare barriers; clinics offering flexible telehealth psychotherapy alongside medication follow-up raised 12-week completion to 84%.",
+      "figureIds": [
+        "psy-fr-evidence-based-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 135,
+          "calculator": "none",
+          "directions": "Answer parts (a)–(c) of each Evidence-Based Question using specific evidence from at least TWO distinct provided sources and distinct psychological concepts. Suggested pace: 45 minutes per question. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-fr-evidence-based-fr1",
+              "type": "EBQ",
+              "stimulusId": "psy-fr-evidence-based-s1",
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION",
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ],
+              "prompt": "Using Simulated Research Packet 1, respond to the following question: Can courts rely on uncorroborated eyewitness identifications as accurate recordings of an event, or do cognitive vulnerabilities require strict investigative safeguards?",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Propose a specific, defensible claim responding to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a clear, defensible claim stating that courts should NOT treat eyewitness identifications as infallible recordings because encoding limits and post-event distortion easily corrupt recall, making strict investigative safeguards (neutral questioning, double-blind lineups) essential."
+                    }
+                  ],
+                  "answer": "Courts should not treat uncorroborated eyewitness identifications as exact recordings of events because attentional narrowing at encoding and post-event distortion rapidly degrade accuracy, making strict safeguards such as neutral questioning and double-blind lineups essential.",
+                  "steps": [
+                    "State a direct claim grounded in eyewitness vulnerability and procedural safeguards."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim using specific evidence from ONE of the provided sources, explain how that evidence supports your claim, and apply a psychological concept from Unit 2 to explain the mechanism.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific data from one named source (e.g., Source 1: misleading Stop-sign question dropped accuracy from 82% to 58% immediately and from 69% to 39% after 1 week, p < 0.001; OR Source 3: visible handgun drew 58% of eye fixations and dropped facial identification from 64% to 36%, p = 0.004)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the evidence proves eyewitness memory is vulnerable rather than a verbatim video recording."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a distinct psychological concept accurately (e.g., misinformation effect / reconstructive memory / source misattribution / selective attention & encoding failure) to explain why accuracy dropped."
+                    }
+                  ],
+                  "answer": "In Source 1, simply substituting a misleading question ('Stop sign' instead of neutral 'traffic sign') reduced witness accuracy from 82% to 58% immediately and all the way down to 39% after a one-week delay compared with 69% under neutral questions (p < 0.001). This demonstrates that ordinary verbal phrasing can severely corrupt witness memory, especially as time passes. Psychologically, this reflects the misinformation effect and source amnesia within reconstructive memory: instead of playing back a fixed recording, witnesses unconsciously blend misleading post-event wording into their fading original memory trace and forget the false detail came from the interviewer.",
+                  "steps": [
+                    "Cite Source 1 exact percentages (82%→58%, 69%→39%, p < 0.001).",
+                    "Link explicitly to the unreliability of uncorroborated recall.",
+                    "Apply the misinformation effect and reconstructive memory."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Further support your claim using specific evidence from a SECOND distinct provided source, explain how that evidence reinforces the need for safeguards, and apply a SECOND distinct psychological concept.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific data from a second distinct source (e.g., Source 2: single-blind administrators knowing the suspect yielded 44% false identifications with 8.4/10 inflated confidence vs. 14% under double-blind lineups with explicit 'may or may not be present' instructions, p < 0.001; OR Source 3's weapon-focus eye-tracking results)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how this second source proves either that investigative safeguards slash false identifications or that initial attentional limits impair encoding before questioning even begins."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a SECOND distinct psychological concept not credited in part (b) (e.g., experimenter/expectancy bias and double-blind control, overconfidence bias, or selective attention / encoding failure during high arousal)."
+                    }
+                  ],
+                  "answer": "Source 2 demonstrates why procedural safeguards are indispensable: in culprit-absent lineups, single-blind administrators who knew the suspect produced 44% false identifications accompanied by inflated 8.4/10 witness confidence via subtle approving nods, whereas double-blind lineups with unbiased warnings slashed false identifications to 14% (p < 0.001). Psychologically, single-blind procedures introduce experimenter expectancy bias (subtle behavioral cues steering the witness) and foster post-identification overconfidence bias, whereas double-blind controls prevent cue leakage (alternatively, Source 3 shows selective attention toward a weapon leaves insufficient visual encoding of the perpetrator's face, cutting identification from 64% to 36%).",
+                  "steps": [
+                    "Cite Source 2 exact numbers (44% vs. 14%, confidence 8.4/10).",
+                    "Link directly to the safeguard portion of the claim.",
+                    "Apply experimenter bias / double-blind design and overconfidence bias."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "psy-fr-evidence-based-fr2",
+              "type": "EBQ",
+              "stimulusId": "psy-fr-evidence-based-s2",
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT",
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ],
+              "prompt": "Using Simulated Research Packet 2, respond to the following question: Does combining high warmth with clear expectations consistently foster adolescent academic persistence, and how should cultural context shape how researchers interpret parenting practices?",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Propose a specific, defensible claim responding to both halves of the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a clear, defensible claim stating that authoritative parenting (high warmth plus clear, reasoned expectations) generally produces the strongest adolescent persistence and self-regulation, while cultural context shapes how teens interpret strict parental oversight."
+                    }
+                  ],
+                  "answer": "Combining high warmth with clear, reasoned expectations (authoritative parenting) consistently fosters the highest adolescent persistence and self-regulation, though researchers must evaluate cultural norms because strict rules carry different emotional meanings across collectivist versus individualist communities.",
+                  "steps": [
+                    "Address both the advantage of warmth + structure AND the moderating role of cultural context."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim using specific evidence from ONE of the provided sources, explain how that evidence supports your claim, and apply a psychological concept from Unit 3 or Unit 4.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific data from one named source (e.g., Source 1: Grade 12 persistence averaged 41 for Authoritative vs. 33 Authoritarian, 29 Permissive, and 23 Uninvolved, p < 0.001; OR Source 2: autonomy-supportive budgeting conversations raised teen executive self-regulation 28% six months later vs. rigid commands, p = 0.005)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the evidence proves combining warmth, reasoning, and clear limits outperforms either rigid coldness or lack of boundaries."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a distinct psychological concept accurately (e.g., Baumrind's authoritative parenting style, Vygotskian scaffolding inside the ZPD, or Self-Determination Theory's autonomy and competence support) to explain why teens persist longer."
+                    }
+                  ],
+                  "answer": "In Source 1's four-year longitudinal study of 320 adolescents, Grade 12 academic persistence was highest among teens raised in Authoritative homes (mean 41, SD = 5), significantly surpassing Authoritarian (33), Permissive (29), and Uninvolved (23) profiles (p < 0.001). Similarly, Source 2 found parents who explained tradeoffs during budgeting discussions had teens score 28% higher on independent self-regulation six months later (p = 0.005). Psychologically, authoritative parenting applies Vygotskian scaffolding and supports Self-Determination Theory's needs for autonomy and competence—guiding adolescents to internalize problem-solving standards rather than relying solely on external fear or lacking structure altogether.",
+                  "steps": [
+                    "Cite exact means from Source 1 (41 vs. 33, 29, 23) or Source 2 (28% gain).",
+                    "Link the result directly to adolescent persistence.",
+                    "Apply authoritative parenting + scaffolding or Self-Determination Theory."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Qualify or expand your claim using specific evidence from a SECOND distinct provided source, explain how that evidence shapes interpretation, and apply a SECOND distinct psychological concept.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific data from a second distinct source (specifically Source 3: strict rules correlated negatively with closeness r = −0.41 in the individualistic suburban cohort, yet strictness paired with warmth correlated positively with persistence r = +0.34 in the collectivist cohort, p = 0.002)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how Source 3 qualifies universal parenting labels by showing cultural meaning changes how teens experience strict oversight."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a SECOND distinct psychological concept not credited in part (b) (e.g., Bronfenbrenner's macrosystem cultural values, individualism vs. collectivism, cognitive appraisal of parental warmth, or secure attachment schemas)."
+                    }
+                  ],
+                  "answer": "Source 3 highlights why cultural context matters: whereas strict rules correlated negatively with teen closeness in an individualistic suburban sample (r = −0.41, p < 0.001), in a collectivist immigrant community where teens understood strict guidance as dedicated parental care, warmth-paired strictness correlated positively with academic persistence (r = +0.34, p = 0.002). Psychologically, this illustrates Bronfenbrenner's macrosystem (overarching collectivist versus individualist cultural values) shaping teens' cognitive appraisal: when high expectations are embedded within cultural norms of family interdependence and warmth, strict oversight supports rather than undermines emotional security and effort.",
+                  "steps": [
+                    "Cite Source 3's contrasting correlations (r = −0.41 vs. r = +0.34).",
+                    "Explain how it qualifies narrow Western definitions of strictness.",
+                    "Apply Bronfenbrenner's macrosystem and individualism vs. collectivism."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "psy-fr-evidence-based-fr3",
+              "type": "EBQ",
+              "stimulusId": "psy-fr-evidence-based-s3",
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT",
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS"
+              ],
+              "prompt": "Using Simulated Research Packet 3, respond to the following question: For adults experiencing moderate-to-severe Major Depressive Disorder, should treatment rely on medication alone, psychotherapy alone, or a combined biopsychosocial approach?",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Propose a specific, defensible claim responding to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a clear, defensible claim arguing that a combined biopsychosocial approach (pairing evidence-based psychotherapy like Behavioral Activation with SSRI medication and practical adherence support) provides the strongest acute relief and long-term relapse protection compared with medication alone."
+                    }
+                  ],
+                  "answer": "A combined biopsychosocial approach pairing Behavioral Activation psychotherapy with SSRI medication—supported by flexible access options—produces greater acute symptom reduction and stronger long-term relapse protection for moderate-to-severe depression than relying on medication or placebo alone.",
+                  "steps": [
+                    "Make an explicit claim favoring a combined biopsychosocial strategy with clear justification."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim using specific evidence from ONE of the provided sources, explain how that evidence supports your claim, and apply a psychological concept from Unit 1 or Unit 5.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific data from one named source (e.g., Source 1: Combined Treatment cut symptoms 68% vs. 52% Behavioral Activation, 50% SSRI alone, and 24% Pill Placebo, p < 0.001)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the trial shows both active standalone treatments beat placebo expectancy while combining biological and behavioral interventions yields the largest relief."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a distinct psychological concept accurately (e.g., SSRI synaptic serotonin reuptake inhibition combined with operant positive reinforcement in Behavioral Activation, biopsychosocial model, or placebo control)."
+                    }
+                  ],
+                  "answer": "In Source 1's 12-week randomized trial of 240 adults, Combined Treatment achieved a 68% symptom reduction—significantly exceeding Pill Placebo (24%), SSRI Medication alone (50%), and Behavioral Activation alone (52%), p < 0.001. Both standalone treatments worked well beyond placebo expectations, yet combining them produced an additional 16–18 percentage-point gain. Psychologically, this exemplifies the biopsychosocial model: SSRIs act biologically by blocking presynaptic serotonin reuptake transporters to prolong synaptic serotonin signaling, while Behavioral Activation works behaviorally to break depressive withdrawal and restore contact with operant positive reinforcement in daily life.",
+                  "steps": [
+                    "Cite Source 1 exact percentages (68% vs. 52%, 50%, 24%, p < 0.001).",
+                    "Link explicitly to why combined therapy outperforms single modalities.",
+                    "Apply SSRI synaptic reuptake blockade + Behavioral Activation / biopsychosocial model."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Further support or qualify your claim using specific evidence from a SECOND distinct provided source, explain how that evidence strengthens your claim, and apply a SECOND distinct psychological concept.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific evidence from a second distinct source (e.g., Source 2: 12-month relapse was 54% after stopping SSRIs alone vs. only 26% after Behavioral Activation or Combined Treatment, p < 0.001; OR Source 3: 34% stopped SSRIs due to side effects and 29% missed clinic visits for logistical barriers, whereas telehealth + medication follow-up lifted completion to 84%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the second source demonstrates durable skill maintenance beyond acute symptom drop (or highlights practical adherence barriers in real-world care)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a SECOND distinct psychological concept not credited in part (b) (e.g., durable behavioral/cognitive coping skills and self-efficacy preventing relapse, learned helplessness reversal, or sociocultural/environmental access barriers in biopsychosocial care)."
+                    }
+                  ],
+                  "answer": "Source 2 demonstrates why relying on medication alone carries steep long-term risk: within a year of stopping acute treatment, 54% of SSRI-only responders relapsed compared with just 26% of patients who had received Behavioral Activation or Combined Treatment (p < 0.001). Psychotherapy equips patients with enduring skills that keep working even after medication ends. Psychologically, practicing Behavioral Activation builds lasting problem-focused coping habits and internal self-efficacy that counter learned helplessness and buffer future stress triggers (moreover, Source 3 confirms that addressing sociocultural access barriers like childcare through telehealth boosts treatment completion to 84%).",
+                  "steps": [
+                    "Cite Source 2 relapse rates (54% vs. 26%, p < 0.001) or Source 3 adherence stats (34%, 29% → 84%).",
+                    "Explain how it reinforces combined long-term care.",
+                    "Apply problem-focused coping / self-efficacy / learned helplessness reversal."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

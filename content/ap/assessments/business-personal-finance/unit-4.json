@@ -1,0 +1,500 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Management and Operations",
+  "author": "bpf-author",
+  "directions": "This Unit 4 practice test has two sections: Section I contains 15 four-choice multiple-choice questions (25 minutes), and Section II contains 1 Business and Personal Finance Case Analysis free-response question worth 8 raw points (25 minutes; 50 minutes total). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted on both sections. No external formula sheet is provided. Show all operational and financial calculations clearly on free-response parts. Results are raw points for practice only and are not converted to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-u4-f1",
+      "alt": "Inventory sawtooth line graph for CedarWorks Chair Frames over Days 0 to 30 with Inventory (units) from 0 to 1000 on the vertical axis. Starting at 900 units, inventory drops steadily by 40 units per day, crossing the dashed Reorder Point line at 300 units (Order on Day 15), reaching the shaded safety stock band at 100 units on Day 20, and jumping immediately by 800 units back to 900 units.",
+      "caption": "CedarWorks Chair Frames daily inventory cycle, reorder point, and safety stock."
+    },
+    {
+      "id": "bpf-u4-f2",
+      "alt": "Vertical bar chart for BrightBean Cold-Brew Line showing hourly capacity in Bottles per Hour from 0 to 200 across four sequential workstations: Roasting at 180, Brewing at 120, Filtering at 160, and Bottling at 150.",
+      "caption": "BrightBean Cold-Brew Line hourly throughput capacity by workstation."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-u4-s1",
+      "title": "CedarWorks Furniture — Chair Frame Inventory Cycle",
+      "text": "CedarWorks builds wooden dining chairs using a steady 40 pre-cut oak frames per day. The supplier's delivery lead time is 5 days, management keeps 100 frames of safety stock, and each replenishment shipment brings 800 frames. Last year's Cost of Goods Sold (COGS) was $540,000 on average inventory of $90,000.",
+      "figureIds": [
+        "bpf-u4-f1"
+      ]
+    },
+    {
+      "id": "bpf-u4-s2",
+      "title": "BrightBean Beverage Co. — Cold-Brew Production Line",
+      "text": "BrightBean produces bottled cold-brew coffee through four sequential workstations operating during one 8-hour daily shift. Every bottle must pass through Roasting, Brewing, Filtering, and Bottling in exact order.",
+      "figureIds": [
+        "bpf-u4-f2"
+      ]
+    },
+    {
+      "id": "bpf-u4-s3",
+      "title": "HarborTech Repair Services — Quarterly Operations & HR Dashboard",
+      "text": "HarborTech tracks operational and workforce KPIs across its regional device-repair hubs (average headcount: 30 technicians; replacement hiring and training cost: $4,500 per departed technician):\n\n| KPI Metric | Target | Q1 Actual | Q2 Actual |\n| --- | --- | --- | --- |\n| Orders completed (quarter) | 2,500 | 2,400 | 2,500 |\n| On-time delivery rate | 96.0% | 95.8% | 92.0% |\n| First-pass defect / rework rate | 1.5% or less | 1.4% | 3.2% |\n| Technician annualized departures | 3 or fewer | 2 | 6 |\n| Average order fulfillment time | 2.5 days | 2.4 days | 4.5 days |"
+    },
+    {
+      "id": "bpf-u4-s4",
+      "title": "Crestline Cloud Logistics — Operational Risk & Structure Review",
+      "text": "Crestline operates a regional warehousing business currently organized into strict functional silos (Sales, Warehouse Ops, IT, Finance). After a regional winter storm knocked out its single primary cloud server and blocked one highway bridge for 72 hours, clients requested a formal business-continuity plan and faster cross-functional incident response."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Select the best answer (A–D) for each question. Only a four-function calculator is permitted (scientific and graphing calculators are not allowed).",
+          "items": [
+            {
+              "id": "bpf-u4-mc01",
+              "prompt": "Using CedarWorks's inventory chart (40 frames/day demand, 5-day lead time, 100 frames safety stock), why must CedarWorks trigger a new supplier purchase order when on-hand stock falls to 300 frames?",
+              "choices": [
+                "Holding 300 frames ensures inventory turnover stays permanently below 1.0 across the entire fiscal year",
+                "Suppliers legally refuse to process purchase orders unless the buyer holds at least 300 frames in reserve",
+                "Ordering at 300 frames guarantees zero warehousing holding expenses and eliminates the need for any safety stock",
+                "During the 5-day shipping lead time, operations consume 200 frames, arriving right at the 100-frame safety buffer"
+              ],
+              "key": "D",
+              "rationale": "Reorder Point = (Daily Demand × Lead Time) + Safety Stock = (40 × 5) + 100 = 300 frames, ensuring normal 5-day usage (200 frames) lands cleanly at the 100-frame safety buffer.",
+              "distractorNotes": {
+                "A": "Lower turnover means slower inventory movement and higher holding costs, the opposite of lean inventory management.",
+                "B": "Reorder points derive from demand during lead time plus safety stock, not from legal minimums set by suppliers.",
+                "C": "Holding safety stock and cycle inventory still incurs storage and capital costs; the ROP simply prevents stockouts."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-u4-s1"
+            },
+            {
+              "id": "bpf-u4-mc02",
+              "prompt": "Based on CedarWorks's annual COGS of $540,000 and average inventory value of $90,000, what was its Inventory Turnover Ratio?",
+              "choices": [
+                "4.0 times",
+                "6.0 times",
+                "8.0 times",
+                "16.7%"
+              ],
+              "key": "B",
+              "rationale": "Inventory Turnover = COGS / Average Inventory = $540,000 / $90,000 = 6.0 times per year (about once every 61 days).",
+              "distractorNotes": {
+                "A": "Divides by an overstated inventory figure instead of $540,000 / $90,000 = 6.0 times per year.",
+                "C": "Confuses the 800-frame order quantity divided by 100 safety stock with the financial inventory turnover ratio.",
+                "D": "Inverts the ratio ($90,000 / $540,000 = 16.7%) instead of dividing COGS by average inventory."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-u4-s1"
+            },
+            {
+              "id": "bpf-u4-mc03",
+              "prompt": "If CedarWorks's oak-frame supplier warns that shipping lead time will stretch from 5 days to 7 days while daily usage stays at 40 frames and safety stock stays at 100 frames, what should the new Reorder Point become?",
+              "choices": [
+                "280 frames",
+                "320 frames",
+                "380 frames",
+                "420 frames"
+              ],
+              "key": "C",
+              "rationale": "New Reorder Point = (40 frames/day × 7 days) + 100 safety stock = 280 + 100 = 380 frames.",
+              "distractorNotes": {
+                "A": "Computes 7-day lead-time demand (40 × 7 = 280) while forgetting to add the 100-frame safety stock buffer.",
+                "B": "Adds only 20 frames instead of 2 extra days × 40 frames/day = 80 additional frames.",
+                "D": "Multiplies 7 days by 60 frames/day instead of CedarWorks's actual 40-frame daily demand rate."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-u4-s1"
+            },
+            {
+              "id": "bpf-u4-mc04",
+              "prompt": "CedarWorks considers switching from holding 100 frames of safety stock to pure Just-in-Time (JIT) daily deliveries with zero buffer stock. Which operational trade-off must management weigh?",
+              "choices": [
+                "Higher warehouse storage costs and obsolete stock write-offs versus completely eliminating supplier coordination needs",
+                "Lower storage costs but far higher risk of a late truck halting assembly",
+                "Higher unit variable lumber costs automatically offset by eliminating all fixed woodworking factory leases",
+                "Elimination of product quality inspections because zero-buffer deliveries automatically guarantee zero wood defects"
+              ],
+              "key": "B",
+              "rationale": "Just-in-Time cuts storage, insurance, and working-capital costs, but removing buffer stock leaves the production floor exposed to immediate shutdowns if a supplier truck is delayed.",
+              "distractorNotes": {
+                "A": "JIT lowers storage costs rather than raising them, and it requires tighter—not looser—supplier coordination.",
+                "C": "JIT optimizes inventory levels rather than eliminating factory rent, and its primary risk is supply disruption.",
+                "D": "JIT requires even stricter incoming quality control because any defective batch immediately stops the assembly line."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-u4-s1"
+            },
+            {
+              "id": "bpf-u4-mc05",
+              "prompt": "Based on the BrightBean workstation capacity chart, what is the maximum number of finished cold-brew bottles the entire line can produce during one 8-hour shift?",
+              "choices": [
+                "960 bottles",
+                "1,200 bottles",
+                "1,220 bottles",
+                "1,440 bottles"
+              ],
+              "key": "A",
+              "rationale": "A sequential line's output is capped by its bottleneck (slowest stage): Brewing at 120 bottles/hour. Over an 8-hour shift, maximum output = 120 × 8 = 960 bottles.",
+              "distractorNotes": {
+                "B": "Uses Bottling capacity (150 × 8) while overlooking the slower upstream Brewing bottleneck at 120 bottles/hour.",
+                "C": "Uses the simple average of the four workstation rates (152.5 × 8) rather than the constraining bottleneck rate.",
+                "D": "Uses Roasting capacity (180 × 8), which is the fastest workstation rather than the line constraint."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-u4-s2"
+            },
+            {
+              "id": "bpf-u4-mc06",
+              "prompt": "When BrightBean runs the line at maximum steady-state throughput (120 bottles/hour) without piling up excess work-in-process inventory, what is the capacity utilization of the Roasting workstation?",
+              "choices": [
+                "66.7%",
+                "75.0%",
+                "80.0%",
+                "100.0%"
+              ],
+              "key": "A",
+              "rationale": "Capacity Utilization = Actual Output / Maximum Capacity = 120 / 180 = 0.6667, or 66.7%.",
+              "distractorNotes": {
+                "B": "Computes Filtering utilization (120 / 160 = 75.0%) instead of Roasting utilization (120 / 180).",
+                "C": "Computes Bottling utilization (120 / 150 = 80.0%) instead of Roasting utilization (120 / 180).",
+                "D": "Applies to the Brewing bottleneck itself (120 / 120); running Roasting at 100% would pile up 60 unbrewed batches per hour."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-u4-s2"
+            },
+            {
+              "id": "bpf-u4-mc07",
+              "prompt": "BrightBean buys an additional cold-brew tank that raises Brewing capacity from 120 to 200 bottles/hour, leaving all other stations unchanged. Which workstation becomes the new bottleneck, and by what percentage does total line output increase?",
+              "choices": [
+                "Roasting becomes the new bottleneck at 180 bottles/hour, increasing total line output by 50.0%",
+                "Filtering becomes the new bottleneck at 160 bottles/hour, increasing total line output by 33.3%",
+                "Bottling becomes the new bottleneck at 150 bottles/hour, increasing total line output by 25.0%",
+                "Brewing remains the bottleneck at 200 bottles/hour, increasing total line output by 66.7%"
+              ],
+              "key": "C",
+              "rationale": "With Brewing at 200, capacities are 180, 200, 160, and 150. The lowest is now Bottling (150 bottles/hour). Output increases from 120 to 150, a gain of (150 − 120) / 120 = 25.0%.",
+              "distractorNotes": {
+                "A": "Both Bottling (150) and Filtering (160) sit below Roasting's 180 bottles/hour capacity.",
+                "B": "Bottling (150 bottles/hour) is slower than Filtering (160 bottles/hour) and constrains the line first.",
+                "D": "Once Brewing rises to 200 bottles/hour, it is the fastest station; Bottling caps system output at 150 bottles/hour."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-u4-s2"
+            },
+            {
+              "id": "bpf-u4-mc08",
+              "prompt": "Before adding the second tank, a supervisor proposed buying a faster Roaster (220 bottles/hour) to increase daily bottled output. Why is that expenditure a classic lean-operations error?",
+              "choices": [
+                "Lean operations forbids buying any new production equipment even at a verified system bottleneck",
+                "Faster roasting always degrades coffee bean quality",
+                "Roasting occurs first in sequence, so expanding it automatically speeds up downstream Brewing tanks",
+                "Upgrading a non-bottleneck adds capital cost and WIP without raising finished output"
+              ],
+              "key": "D",
+              "rationale": "Under the Theory of Constraints and lean principles, expanding capacity at a non-bottleneck (Roasting at 180 vs. Brewing at 120) yields zero extra finished output while creating excess WIP inventory.",
+              "distractorNotes": {
+                "A": "Lean management targets investments precisely at bottlenecks and waste removal rather than banning all equipment.",
+                "B": "The core operations mistake is investing in excess non-bottleneck capacity, not an inevitable quality drop.",
+                "C": "Upstream capacity expansion cannot force a slower downstream bottleneck to run faster; it only builds queues."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-u4-s2"
+            },
+            {
+              "id": "bpf-u4-mc09",
+              "prompt": "In Q2, HarborTech completed 2,500 device repairs with a 3.2% first-pass defect/rework rate. How many Q2 repair orders required rework, and what was the direct annual replacement cost of HarborTech's 6 departed technicians?",
+              "choices": [
+                "80 rework orders and $27,000 in technician replacement costs",
+                "32 rework orders and $13,500 in technician replacement costs",
+                "80 rework orders and $135,000 in technician replacement costs",
+                "200 rework orders and $27,000 in technician replacement costs"
+              ],
+              "key": "A",
+              "rationale": "Defective orders = 2,500 × 0.032 = 80 rework orders. Replacement cost = 6 departed technicians × $4,500 = $27,000.",
+              "distractorNotes": {
+                "B": "Misreads 3.2% of 2,500 as 32 orders and prices only 3 target departures instead of all 6 actual departures.",
+                "C": "Multiplies $4,500 by all 30 headcount instead of the 6 technicians who actually departed.",
+                "D": "Uses the 8% late-delivery rate (200 orders) instead of the 3.2% defect/rework rate (80 orders)."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS",
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-u4-s3"
+            },
+            {
+              "id": "bpf-u4-mc10",
+              "prompt": "Looking across all five rows of HarborTech's KPI dashboard from Q1 to Q2, which diagnostic conclusion best links the operational and HR metrics?",
+              "choices": [
+                "Meeting the 2,500-order volume target proves operational health improved in Q2 despite higher rework and late deliveries",
+                "Higher technician turnover overloaded staff, driving rework and late orders",
+                "On-time delivery fell because Q2 orders dropped sharply",
+                "Higher defect rates automatically lower average order fulfillment time because technicians skip testing steps"
+              ],
+              "key": "B",
+              "rationale": "A balanced KPI dashboard reveals cause-and-effect: losing 6 of 30 skilled technicians (20% turnover) forced remaining staff and new hires to rush 2,500 orders, spiking rework to 3.2% and stretching cycle time to 4.5 days.",
+              "distractorNotes": {
+                "A": "Hitting raw volume while defects more than doubled and cycle time jumped to 4.5 days masks severe quality and customer-retention failure.",
+                "C": "Q2 orders actually increased from 2,400 to 2,500 rather than dropping.",
+                "D": "Average fulfillment time worsened from 2.4 to 4.5 days because rework and understaffing clogged repair benches."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS",
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-u4-s3"
+            },
+            {
+              "id": "bpf-u4-mc11",
+              "prompt": "HarborTech currently pays technicians a flat bonus solely for total repairs closed per week, regardless of rework. How should management redesign this incentive to align with its KPI targets?",
+              "choices": [
+                "Eliminate all technician training sessions so newly hired replacements begin billing customer repairs on Day 1",
+                "Double the raw per-repair piece-rate bonus while removing quality audits so tickets close faster",
+                "Tie bonuses to first-pass quality-verified repairs and on-time completion rather than raw repair volume alone",
+                "Replace all individual KPI tracking with an annual company-wide revenue target unrelated to repair quality"
+              ],
+              "key": "C",
+              "rationale": "Incentives drive behavior: rewarding only ticket volume encourages rushed work and defects. Pairing volume with first-pass quality and on-time completion aligns pay with customer satisfaction.",
+              "distractorNotes": {
+                "A": "Cutting onboarding worsens both defect rates and new-hire frustration, fueling further turnover.",
+                "B": "Rewarding raw speed without quality checks encourages rushing and drives rework rates even higher.",
+                "D": "Vague annual revenue goals provide weak day-to-day operational feedback for repair-bench quality and turnaround."
+              },
+              "topics": [
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR",
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-u4-s3"
+            },
+            {
+              "id": "bpf-u4-mc12",
+              "prompt": "Why do managers distinguish between leading KPIs (such as technician onboarding completion and daily bench backlog) and lagging KPIs (such as quarterly customer refund expenses)?",
+              "choices": [
+                "Lagging KPIs measure employee morale exclusively, while leading KPIs measure only supplier invoice prices",
+                "Lagging KPIs are always estimated guesses, whereas leading KPIs are audited on year-end balance sheets",
+                "Leading KPIs replace the need to track net profit or cash flow on quarterly financial statements",
+                "Leading KPIs signal emerging bottlenecks early enough to intervene before lagging financial losses occur"
+              ],
+              "key": "D",
+              "rationale": "Leading indicators detect operational strain in real time (e.g., rising bench backlog or turnover) so managers can correct course before lagging metrics like refunds and lost clients hit earnings.",
+              "distractorNotes": {
+                "A": "Leading and lagging indicators span HR, operations, marketing, and finance rather than dividing strictly by morale vs. invoices.",
+                "B": "Lagging financial metrics are exact historical facts, not guesses; the difference is forward-looking timing versus retrospective outcomes.",
+                "C": "Both leading operational indicators and lagging financial results are needed together on a balanced scorecard."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-u4-s3"
+            },
+            {
+              "id": "bpf-u4-mc13",
+              "prompt": "On an operational risk matrix rating likelihood (1–5) and business impact (1–5), where does a server outage that halts all warehouse order tracking across every client belong, and what response fits best?",
+              "choices": [
+                "High impact needing cloud failover and backup generators",
+                "Low impact requiring simple risk acceptance with no backup procedures because storms happen infrequently",
+                "Pure pricing risk solved solely by a 10% storage fee cut",
+                "Uninsurable compliance risk that can only be solved by switching from an LLC to a sole proprietorship"
+              ],
+              "key": "A",
+              "rationale": "High-impact operational single points of failure demand preventive mitigation and business-continuity backups (multi-region cloud failover, alternate routing protocols) rather than passive acceptance.",
+              "distractorNotes": {
+                "B": "Even moderate-likelihood events with catastrophic operational impact require active continuity controls rather than passive acceptance.",
+                "C": "Cloud server downtime is an operational/IT continuity risk, not a customer-pricing issue.",
+                "D": "Legal business form does not prevent IT outages, and business-interruption insurance plus technical redundancy address the risk."
+              },
+              "topics": [
+                "BPF.4.PROJECT_RISK_CONTINGENCY"
+              ],
+              "stimulusId": "bpf-u4-s4"
+            },
+            {
+              "id": "bpf-u4-mc14",
+              "prompt": "To speed up storm-disruption coordination between Sales, Warehouse Ops, and IT without dismantling specialized departments, Crestline forms a cross-functional continuity team led by an operations coordinator alongside functional managers. Which organizational structure is Crestline adopting for this effort?",
+              "choices": [
+                "A pure flat structure eliminating every manager and formal reporting line across the entire firm",
+                "A matrix structure combining functional expertise with cross-functional project coordination",
+                "A strict geographic monopoly structure dividing the firm into separate independent corporations per bridge",
+                "A traditional rigid functional hierarchy prohibiting Warehouse Ops from speaking directly to IT staff"
+              ],
+              "key": "B",
+              "rationale": "A matrix structure blends functional specialization (Sales, Ops, IT) with cross-functional project or continuity leadership, improving coordination at the cost of managing dual reporting lines.",
+              "distractorNotes": {
+                "A": "Crestline keeps its functional department managers while layering a cross-functional coordinator across them.",
+                "C": "Cross-functional teams within one company do not split the enterprise into separate corporate monopolies.",
+                "D": "Crestline is moving away from rigid silos toward cross-functional collaboration."
+              },
+              "topics": [
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-u4-s4"
+            },
+            {
+              "id": "bpf-u4-mc15",
+              "prompt": "Which component is most essential to include in Crestline's formal Business Continuity Plan (BCP) before next winter?",
+              "choices": [
+                "An internal policy keeping service disruptions confidential until affected clients submit formal refund demands",
+                "A pledge to wait until after a storm closes highways before searching online for backup freight carriers",
+                "Pre-vetted alternate carriers, tested cloud failover, and client alert protocols",
+                "Skipping winter warehouse safety checks to save shipping time"
+              ],
+              "key": "C",
+              "rationale": "An effective Business Continuity Plan defines pre-arranged alternate logistics, tested technical failover with clear recovery targets, and rapid stakeholder communication before disruptions hit.",
+              "distractorNotes": {
+                "A": "Delayed or hidden disruption notices destroy B2B trust; proactive client alert trees are a core BCP element.",
+                "B": "Improvising during a crisis wastes precious hours when alternate carriers are already booked out.",
+                "D": "Skipping safety compliance during severe weather raises worker injury and legal liability risks."
+              },
+              "topics": [
+                "BPF.4.PROJECT_RISK_CONTINGENCY"
+              ],
+              "stimulusId": "bpf-u4-s4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Case Analysis (Calculator allowed)",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Answer all parts of the Case Analysis question clearly using calculations and operational evidence from the exhibit.",
+          "items": [
+            {
+              "id": "bpf-u4-fr1",
+              "type": "CASE",
+              "prompt": "Apex MedPack assembles and ships 20,000 sterile first-aid kits annually to clinics and schools. Management is reviewing its supply chain and assembly line ahead of a new school-district contract that requires raising daily output from current capacity to 440 kits per 8-hour shift.\n\n| Supply-Chain & Operations Exhibit | Value |\n| --- | --- |\n| Current daily demand for bandage pouches | 60 pouches / day |\n| Primary supplier delivery lead time | 7 days |\n| Policy safety stock for bandage pouches | 120 pouches |\n| Single-source supplier cost (100% of 20,000 kits/yr) | $12.00 / kit |\n| Dual-source plan: 75% Primary ($12.00) + 25% Backup ($13.20) | Blended cost across 20,000 kits/yr |\n| Estimated annual risk of primary supplier factory shutdown | 15% probability; $65,000 outage loss if single-sourced |\n| Sequential Assembly Capacities (kits/hour) | Picking: 70 · Labeling: 65 · Packing: 45 · Shipping: 60 |",
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY",
+                "BPF.4.PROJECT_RISK_CONTINGENCY",
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Apex MedPack's Reorder Point (ROP) for bandage pouches and explain why safety stock is included in the formula.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Reorder Point = (60 pouches/day × 7 days) + 120 safety stock = 420 + 120 = 540 pouches."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that safety stock absorbs unexpected demand spikes or supplier transit delays during the 7-day lead time to prevent costly clinic/school stockouts."
+                    }
+                  ],
+                  "answer": "The Reorder Point is 540 pouches. Safety stock (120 pouches) acts as a buffer against sudden demand surges or shipping delays during the 7-day lead time so assembly does not halt.",
+                  "steps": [
+                    "Lead-time demand = 60 pouches/day × 7 days = 420 pouches.",
+                    "ROP = 420 + 120 safety stock = 540 pouches."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compare the annual cost premium of the dual-sourcing plan against the expected annual disruption loss of staying single-sourced, and recommend which sourcing strategy Apex MedPack should choose. Show all calculations.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes dual-source blended unit cost = 0.75($12.00) + 0.25($13.20) = $12.30/kit, yielding an annual premium of $0.30 × 20,000 = $6,000/year (or 5,000 backup kits × $1.20 extra = $6,000)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes expected annual single-source disruption loss = 0.15 × $65,000 = $9,750/year and recommends dual-sourcing because paying $6,000/year saves $3,750/year in expected risk cost while protecting clinic/school supply reliability."
+                    }
+                  ],
+                  "answer": "Recommend dual-sourcing. Dual-sourcing raises average unit cost to $12.30/kit—a $6,000 annual premium across 20,000 kits—which is $3,750 less than the $9,750 expected annual disruption loss (15% × $65,000) under single-sourcing, while safeguarding medical-kit delivery commitments.",
+                  "steps": [
+                    "Dual-source blended cost = (0.75 × $12.00) + (0.25 × $13.20) = $9.00 + $3.30 = $12.30/kit.",
+                    "Annual sourcing premium = ($12.30 − $12.00) × 20,000 = $6,000/year.",
+                    "Expected single-source disruption loss = 0.15 × $65,000 = $9,750/year > $6,000 → dual-sourcing reduces expected total cost by $3,750/year."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify the current bottleneck on the assembly line, compute current maximum output per 8-hour shift, and calculate the new 8-hour shift capacity if Apex adds one packer who raises Packing capacity by 15 kits/hour (to 60 kits/hour). Can Apex meet the 440-kit/shift school contract after adding that packer?",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Packing (45 kits/hour) as the current bottleneck and computes current 8-hour shift capacity = 45 × 8 = 360 kits/shift (80 kits short of 440)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes new line bottleneck = 60 kits/hour (Packing and Shipping tied at 60) → new 8-hour capacity = 60 × 8 = 480 kits/shift, confirming Apex can fulfill the 440-kit/shift contract with 40 kits/shift of headroom."
+                    }
+                  ],
+                  "answer": "Packing is the current bottleneck at 45 kits/hour, limiting output to 360 kits per 8-hour shift (short of 440). Adding one packer lifts Packing to 60 kits/hour (tying Shipping as the new bottleneck), raising shift capacity to 480 kits/shift—enough to meet the 440-kit contract.",
+                  "steps": [
+                    "Current minimum workstation rate = Packing at 45 kits/hr → 45 × 8 = 360 kits/shift.",
+                    "After adding +15 kits/hr to Packing: rates are Picking 70, Labeling 65, Packing 60, Shipping 60 → new bottleneck = 60 kits/hr.",
+                    "New shift capacity = 60 × 8 = 480 kits/shift ≥ 440 target."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose two operational KPIs Apex MedPack should display on a weekly dashboard after onboarding the new school-district contract, explaining what specific failure mode each KPI detects.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a valid first operational KPI (e.g., On-Time-In-Full [OTIF] school delivery rate, Packing/Shipping station utilization, or sterile-seal defect/rework rate) tied to a concrete failure mode."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a second distinct operational KPI (e.g., bandage-pouch stockout / days-of-supply buffer, supplier lead-time variance, or unit packing labor cost) tied to a concrete operational risk."
+                    }
+                  ],
+                  "answer": "First, track Sterile-Seal Defect Rate (% of kits failing quality inspection) to verify that faster packing speeds (60 vs. 45 kits/hour) do not introduce contamination or assembly errors. Second, track Supplier Lead-Time Variance (actual vs. 7-day promised delivery) to detect early transit slippage before safety stock is exhausted.",
+                  "steps": [
+                    "Select one quality/throughput KPI monitoring the newly expanded Packing/Shipping bottleneck.",
+                    "Select one supply-chain/delivery KPI monitoring vendor reliability or On-Time-In-Full contract compliance."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

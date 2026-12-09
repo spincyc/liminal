@@ -1,0 +1,170 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "fr-rhetorical-analysis",
+  "kind": "fr-archetype",
+  "title": "Rhetorical Analysis Essay (Q2): analyzing choices and audience effects",
+  "author": "elang-fr-author",
+  "summary": "How to earn every point on Question 2 (Rhetorical Analysis Essay) of the AP® English Language Exam: decoding the headnote and rhetorical situation in 8 minutes, organizing chronologically by rhetorical moves rather than device lists, tracing choice-to-audience effects in Row B commentary, and self-scoring honestly against the 6-point rubric.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elang-fr-rhetorical-analysis-g1",
+      "alt": "Four-step horizontal analytical chain: 1. Context (exigence and audience expectations) leading to 2. Active Choice (what the writer does plus brief embedded textual quote) leading to 3. Audience Effect (how the choice shifts audience trust, doubt, or feeling) leading to 4. Purpose (advances the writer's core claim or goal), above a dashed self-check box asking: Did you explain WHY this specific choice moves THIS specific audience?",
+      "caption": "Every Rhetorical Analysis paragraph must complete all four links from context and choice through audience effect to purpose."
+    }
+  ],
+  "sections": [
+    {
+      "id": "task-and-rubric",
+      "title": "What Q2 asks and how the 6-point rubric scores it",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 2 of Section II presents a 500-to-800-word nonfiction passage—often a speech, open letter, preface, or essay excerpt—with a short contextual headnote, and asks you to analyze the rhetorical choices the writer makes to achieve a specific purpose or convey a message. Liminal paces Q2 at 40 minutes (8 minutes reading and annotating, 32 minutes drafting) and scores it on six atomic 1-point rubric criteria. Liminal rubrics are for self- or teacher-guided practice only, are not scored by official College Board readers, and give no score conversion."
+        },
+        {
+          "type": "figure",
+          "id": "elang-fr-rhetorical-analysis-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Liminal 6-point self-scoring rubric for Question 2 (Rhetorical Analysis Essay).",
+          "head": [
+            "Rubric row",
+            "Points",
+            "Target standard",
+            "Common shortfall"
+          ],
+          "rows": [
+            [
+              "Row A: Thesis",
+              "1 pt",
+              "Makes a defensible claim analyzing the writer's rhetorical choices (what the writer DOES) to accomplish a specific purpose for the target audience",
+              "Merely agrees/disagrees with the writer or summarizes the topic ('writes an inspiring speech about freedom')"
+            ],
+            [
+              "Row B1–B4: Evidence & Commentary",
+              "4 pts (0–4)",
+              "Embeds specific textual evidence across the passage and explains consistently HOW each rhetorical choice affects the target audience and builds the writer's line of reasoning",
+              "Hunts for isolated terms ('uses ethos, metaphor, syntax'), summarizes paragraph plots, or makes vague audience claims ('makes the reader think')"
+            ],
+            [
+              "Row C: Sophistication",
+              "1 pt",
+              "Sustains rhetorical depth: explains significance of the broader historical/cultural context, analyzes subtle tensions or tonal shifts across the passage, or employs vivid analytical prose",
+              "Mentions historical context only once in a generic intro sentence without tying it to textual choices"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chronological-method",
+      "title": "Why chronological movement beats device-list organization",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Follow the passage's architecture from beginning through pivot to close",
+          "text": "Instead of grouping paragraphs by disconnected literary devices (Paragraph 1: Diction; Paragraph 2: Syntax; Paragraph 3: Metaphor), divide the passage into 2 or 3 sequential movements—Opening Setup, Central Pivot or Complication, and Closing Appeal. This tracks HOW the writer builds psychological momentum across the speech or essay.",
+          "conditions": [
+            "Within each chronological movement, show how diction, imagery, syntax, and appeals work TOGETHER to shift the audience.",
+            "Always name the exact shift in tone, perspective, or register between movements."
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 1–2: Unpack the prompt headnote—who is speaking, when, to whom, and under what constraints or resistance?",
+            "Minutes 3–6: Read the passage once straight through, marking 2 or 3 structural brackets where the writer's move or tone clearly pivots.",
+            "Minutes 7–8: Write a thesis naming 2–3 overarching rhetorical choices (with active verbs) tied directly to the writer's specific message and audience."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-traps-example",
+      "title": "Model wording, traps, and worked example",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Model Rhetorical Analysis body paragraph analyzing Abraham Lincoln's October 1863 Thanksgiving Proclamation.",
+          "text": "Opening his October 1863 proclamation to a war-weary Union populace, Lincoln deliberately frames recent military survival alongside ordinary agricultural bounty before ever requesting solemn devotion. By pairing tangible symbols of civilian resilience—'the plough, the shuttle, or the ship'—against the acknowledged 'waste that has been made in the camp, the siege, and the battle-field,' Lincoln refuses either triumphant boastfulness or despair. That balanced syntax reassures exhausted citizens that national vitality endures even amid staggering casualties. Crucially, Lincoln immediately strips human leaders of credit ('No human counsel hath devised'), adopting a humble civic-spiritual persona that invites fractured Northern audiences to view gratitude not as partisan celebration, but as shared moral duty."
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'This engages the reader and makes the essay flow better' as your audience commentary.",
+          "fix": "Specify WHO the historical audience is and WHAT exact assumption, hesitation, or emotion the choice alters—for example, 'dismantles Northern readers' comforting assumption that plantation singing signaled contentment.'"
+        },
+        {
+          "type": "trap",
+          "text": "Evaluating whether the author is right or wrong ('I strongly agree with Wollstonecraft that women should be educated').",
+          "fix": "Q2 asks HOW the text persuades, not whether you personally agree with its cause. Stay focused on rhetorical mechanics and audience impact from start to finish."
+        },
+        {
+          "type": "example",
+          "prompt": "In 'The Subjective Necessity for Social Settlements' (1912), Jane Addams speaks to educated young Americans who feel cut off from working-class urban life. In paragraph 2 she evokes a traveler gazing 'through the plate-glass window of your hotel' at 'hard working men lifting great burdens' while feeling 'a sudden sense of futility.' Analyze this single rhetorical move in 3 to 4 sentences.",
+          "answer": "Transitioning from abstract democratic theory to direct second-person address ('You may remember'), Addams invites her privileged young listeners to inhabit a familiar moment of urban isolation. The concrete image of the 'plate-glass window' physically embodies class separation—allowing educated observers to watch laboring neighbors without sharing their struggle—while the sudden pang of 'futility' turns comfort into ethical restlessness. By reframing social-settlement work not as condescending charity but as a remedy for the educated class's own emotional impoverishment, Addams aligns her audience's personal longing for fuller humanity with civic solidarity.",
+          "steps": [
+            "Identify the structural shift (from abstract theory to shared second-person scene) and concrete imagery ('plate-glass window').",
+            "Connect the sensory scene directly to the audience's specific psychological state (privileged spectatorship and restlessness).",
+            "Tie that audience shift to Addams's overarching purpose (recruiting educated youth into mutual democratic solidarity)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Workshop self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "elang-fr-rhetorical-analysis-c1",
+          "see": "task-and-rubric",
+          "prompt": "Which of these two Q2 thesis statements earns Row A, and why? Thesis X: 'Frederick Douglass uses diction, imagery, and repetition in his 1845 Narrative to talk about slavery.' Thesis Y: 'In his 1845 Narrative, Frederick Douglass dismantles Northern misconceptions of enslaved people's songs by contrasting their paradoxical sound and meaning, offering candid personal testimony of grief, and closing with an unsparing castaway analogy.'",
+          "hint": "Check whether each thesis states specific rhetorical choices AND connects them to a concrete persuasive purpose.",
+          "answer": "Thesis Y earns Row A because it names three concrete rhetorical moves (contrasting paradox, candid personal testimony, castaway analogy) tied directly to Douglass's specific purpose (dismantling Northern misconceptions). Thesis X merely lists generic nouns ('diction, imagery, repetition') attached to a vague topic ('talk about slavery').",
+          "steps": [
+            "Generic nouns without analytical qualifiers ('uses diction') do not establish a defensible claim about rhetoric.",
+            "Thesis Y also previews a clean chronological line of reasoning through Douglass's passage."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-fr-rhetorical-analysis-c2",
+          "see": "chronological-method",
+          "prompt": "Why does quoting a short 4-to-7-word phrase woven into your own analytical sentence usually outperform copying a four-line block quote on Q2?",
+          "hint": "Compare time spent copying text against time spent analyzing exact word connotations and audience impact.",
+          "answer": "Short embedded quotations pinpoint the exact connotative words or syntactic pivots you are analyzing, save precious minutes under a 40-minute clock, and keep your analytical voice in control rather than padding the page with untranslated text.",
+          "steps": [
+            "Long block quotes tempt writers into paraphrasing the quote instead of dissecting its rhetorical effect.",
+            "Micro-quotations ('plate-glass window', 'shrouded ghosts', 'eaten by formula') force razor-sharp commentary."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Rhetorical Analysis workshop set (2 timed prompts)",
+              "ref": "test:fr-rhetorical-analysis"
+            },
+            {
+              "label": "Rhetorical Analysis workshop answer key & rubrics",
+              "ref": "key:fr-rhetorical-analysis"
+            },
+            {
+              "label": "Unit 1 review: Rhetorical Situation",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 4 review: Style and Conventions",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

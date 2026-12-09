@@ -1,0 +1,454 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Institutions, rights, and participation",
+  "author": "usgov-mixed-author",
+  "directions": "This timed mixed set contains 20 four-choice multiple-choice questions spanning all five AP® U.S. Government and Politics units in 29 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "usgov-mixed-2-f1",
+      "alt": "Bar chart of simulated average midterm primary election turnout across 40 states by primary format: Closed Primary 18%, Semi-Closed Primary 23%, Open Primary 27%, and Top-Two Nonpartisan Primary 32%.",
+      "caption": "Simulated 40-state midterm primary dataset: voter turnout by state primary eligibility rule."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-mixed-2-s1",
+      "title": "Simulated Midterm Primary Turnout by State Primary Rule",
+      "text": "Note: Simulated state-election dataset created for practice. Under federalism, each state legislature determines eligibility rules for party primary elections.",
+      "figureIds": [
+        "usgov-mixed-2-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 29,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-mixed-2-mc01",
+              "prompt": "Based on the primary turnout bar chart, how many percentage points higher is average turnout in top-two nonpartisan primaries than in closed primaries?",
+              "choices": [
+                "5 percentage points",
+                "9 percentage points",
+                "14 percentage points",
+                "18 percentage points"
+              ],
+              "key": "C",
+              "rationale": "Top-two nonpartisan primaries averaged 32% turnout compared with 18% in closed primaries, a difference of 32% − 18% = 14 percentage points.",
+              "distractorNotes": {
+                "A": "Computes the gap between semi-closed (23%) and closed (18%) primaries rather than top-two (32%) minus closed (18%).",
+                "B": "Computes the gap between open (27%) and closed (18%) primaries instead of top-two (32%) minus closed (18%).",
+                "D": "Reports the closed primary turnout level itself rather than the difference between top-two and closed turnout."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ],
+              "stimulusId": "usgov-mixed-2-s1"
+            },
+            {
+              "id": "usgov-mixed-2-mc02",
+              "prompt": "Why do closed primaries consistently display lower voter turnout than open or top-two primaries in the dataset shown above?",
+              "choices": [
+                "Closed primaries run only in presidential years.",
+                "Closed primaries forbid independent voters from casting general-election ballots.",
+                "Closed primaries violate voting rules via literacy exams.",
+                "Closed primaries restrict ballots solely to registered party members."
+              ],
+              "key": "D",
+              "rationale": "Because closed primaries bar unaffiliated and independent voters from choosing a party primary ballot, a sizable share of the electorate is excluded from participating in the nomination stage.",
+              "distractorNotes": {
+                "A": "Closed primary states hold primary elections in both midterm and presidential cycles.",
+                "B": "Independent voters always retain full voting rights in November general elections.",
+                "C": "Party-registration rules for nomination contests are constitutional and unrelated to illegal literacy tests."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ],
+              "stimulusId": "usgov-mixed-2-s1"
+            },
+            {
+              "id": "usgov-mixed-2-mc03",
+              "prompt": "Which compromise at the 1787 Constitutional Convention prevented Congress from taxing state exports while permitting regulation of foreign and interstate trade?",
+              "choices": [
+                "The Commerce and Slave Trade Compromise",
+                "The Great Connecticut Representation Compromise",
+                "The Electoral College Apportionment Compromise",
+                "The Tenth Amendment Bill of Rights Compromise"
+              ],
+              "key": "A",
+              "rationale": "Northern commercial delegates sought federal trade power while Southern export-dependent states feared export tariffs and immediate abolition of the slave trade; the compromise banned export taxes and barred ending the slave trade before 1808.",
+              "distractorNotes": {
+                "B": "The Great Compromise structured House and Senate representation rather than export taxation and trade.",
+                "C": "The Electoral College resolved presidential selection rather than congressional export-tax bans.",
+                "D": "The Tenth Amendment was ratified in 1791 after the Convention to reserve undelegated powers to states."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc04",
+              "prompt": "How does dual federalism ('layer cake') differ from cooperative federalism ('marble cake') in American constitutional history?",
+              "choices": [
+                "Dual federalism abolishes states under national rule.",
+                "Dual federalism separates duties; cooperative federalism blends shared programs.",
+                "Dual federalism relies heavily on categorical grants; cooperative federalism bans all grants.",
+                "Dual federalism uses parliamentary cabinets, not checks."
+              ],
+              "key": "B",
+              "rationale": "Dual federalism kept national and state responsibilities largely distinct, whereas cooperative federalism intertwines federal funding, national standards, and state administration across policies like highways and Medicaid.",
+              "distractorNotes": {
+                "A": "That mischaracterizes both concepts: dual federalism strictly preserves separate state spheres, and cooperative federalism retains states as vital partners.",
+                "C": "Categorical grants and shared funding define cooperative federalism since the New Deal, not nineteenth-century dual federalism.",
+                "D": "Both models operate within the U.S. constitutional separation-of-powers framework."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc05",
+              "prompt": "In Federalist No. 51, why does James Madison recommend dividing the legislature itself into two distinct chambers with different terms and constituencies?",
+              "choices": [
+                "The legislature is strongest in a republic and needs an internal check.",
+                "Bicameralism ensures every bill clears both chambers within twenty-four hours.",
+                "The House was designed to command the navy while the Senate runs local schools.",
+                "Bicameralism eliminates any need for judicial review or presidential vetoes."
+              ],
+              "key": "A",
+              "rationale": "Madison observes in Federalist No. 51 that in republican government, legislative authority necessarily predominates, so dividing Congress into House and Senate prevents legislative tyranny.",
+              "distractorNotes": {
+                "B": "Bicameralism deliberately slows lawmaking to force deliberation and guard against hasty majorities.",
+                "C": "Command of armed forces rests with the president and schools remain state/local responsibilities.",
+                "D": "Madison combines internal bicameral checks WITH external presidential vetoes and judicial independence."
+              },
+              "topics": [
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc06",
+              "prompt": "Which clause in Article I, Section 8 has most frequently been invoked by Congress since the 1930s to regulate workplace wages, airline safety, and interstate pollution?",
+              "choices": [
+                "The Full Faith and Credit Clause",
+                "The Emoluments Limitation Clause",
+                "The Habeas Corpus Suspension Clause",
+                "The Interstate Commerce Clause"
+              ],
+              "key": "D",
+              "rationale": "Congress relies heavily on its enumerated power to regulate commerce among the several states to enact national economic, labor, civil-rights, and environmental statutes—bounded at the outer edge by Lopez (1995).",
+              "distractorNotes": {
+                "A": "Article IV's Full Faith and Credit Clause requires states to honor sister states' public records and court judgments.",
+                "B": "The Emoluments Clauses bar federal officeholders from accepting unauthorized foreign or domestic payments.",
+                "C": "The Suspension Clause limits when Congress may suspend writs of habeas corpus during rebellion or invasion."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc07",
+              "prompt": "Why is a House member typically more responsive to short-term shifts in home-district opinion than a U.S. Senator?",
+              "choices": [
+                "House members can be recalled weekly by governors.",
+                "House rules forbid representatives from serving on specialized standing committees.",
+                "House members run every two years in smaller, tighter districts.",
+                "The Constitution limits House incumbents to one term."
+              ],
+              "key": "C",
+              "rationale": "Short two-year terms and smaller single-member districts tie House members closely to district sentiment, whereas six-year staggered statewide Senate terms allow broader coalition balancing.",
+              "distractorNotes": {
+                "A": "House members are directly elected by district voters and cannot be recalled by state governors.",
+                "B": "Representatives routinely serve on standing committees and build specialized expertise.",
+                "D": "There are no federal constitutional term limits on members of Congress (U.S. Term Limits v. Thornton)."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc08",
+              "prompt": "When a president uses a pocket veto at the close of a congressional session, why cannot Congress immediately override it?",
+              "choices": [
+                "Article I shields pocket vetoes during open sessions.",
+                "Congress adjourned within ten days, preventing return of the bill.",
+                "The Supreme Court must first verify that two-thirds of state governors back the bill.",
+                "Pocket vetoes apply solely to foreign Senate treaties."
+              ],
+              "key": "B",
+              "rationale": "If Congress adjourns within ten days (Sundays excepted) of sending a bill and the president takes no action, the bill dies without being returned, leaving Congress no session in which to attempt a two-thirds override.",
+              "distractorNotes": {
+                "A": "If Congress remains in session for ten days (excluding Sundays) without a signature, the bill becomes law automatically.",
+                "C": "State governors play no role in overriding presidential vetoes.",
+                "D": "Pocket vetoes apply to bills passed by Congress near adjournment, not treaties."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc09",
+              "prompt": "Which Senate action demonstrates an informal check or delay tactic by a single senator opposing an executive-branch nominee or pending bill?",
+              "choices": [
+                "Placing a hold signaling intent to object or filibuster",
+                "Issuing a closed House Rules Committee order",
+                "Filing a 218-signature discharge petition to force an immediate floor roll call",
+                "Using a line-item veto to strike spending clauses"
+              ],
+              "key": "A",
+              "rationale": "Because Senate floor business normally proceeds by unanimous consent, a single senator can notify leadership of a hold—signaling willingness to object or filibuster—to extract concessions or stall action.",
+              "distractorNotes": {
+                "B": "Closed rules belong strictly to the House Rules Committee, not individual U.S. Senators.",
+                "C": "Discharge petitions with 218 signatures are a House procedure, not a Senate delay tool.",
+                "D": "The line-item veto was struck down by the Supreme Court in Clinton v. City of New York (1998) and was an executive, not Senate, proposal."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc10",
+              "prompt": "How does the patronage-based 'spoils system' of the nineteenth century contrast with the federal civil service created after the Pendleton Civil Service Reform Act of 1883?",
+              "choices": [
+                "Every federal worker resigns after each presidential race.",
+                "The civil service lets congressional speakers directly hire all local mail carriers.",
+                "The civil service replaced cabinet agencies with firms.",
+                "The civil service hires staff via merit exams instead of party ties."
+              ],
+              "key": "D",
+              "rationale": "The Pendleton Act established competitive examinations and merit protections for career federal bureaucrats, promoting professional competence and continuity across changing presidents.",
+              "distractorNotes": {
+                "A": "Mass turnover after elections characterized the spoils system; career civil servants retain nonpartisan continuity across administrations.",
+                "B": "Merit-based civil service reform removed routine postal and clerical jobs from partisan political patronage.",
+                "C": "Cabinet departments remained central executive agencies staffed primarily by merit-hired civil servants."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc11",
+              "prompt": "A president nominates an appellate judge known for strict originalism after promising voters to reverse expansive readings of implied federal power. What broader dynamic does this illustrate?",
+              "choices": [
+                "Presidents fire Supreme Court justices when polls dip.",
+                "Appellate nominees take office immediately upon nomination without Senate involvement.",
+                "Presidents shape constitutional law long-term through lifetime appointments.",
+                "Federal judges must legally vote as presidents direct."
+              ],
+              "key": "C",
+              "rationale": "Because Article III judges serve during good behavior (often for decades), presidential nominations and Senate confirmations form the primary political check on the judiciary's long-term ideological direction.",
+              "distractorNotes": {
+                "A": "Article III justices hold life tenure during good behavior and can be removed only through congressional impeachment and conviction.",
+                "B": "All Article III federal judges require confirmation by a majority vote of the Senate.",
+                "D": "Once confirmed, judicial independence frees judges to rule contrary to their appointing president's wishes."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc12",
+              "prompt": "Under the Supreme Court's Free Exercise reasoning in Wisconsin v. Yoder (1972), why did Amish parents prevail against Wisconsin's compulsory high-school attendance statute?",
+              "choices": [
+                "States lack constitutional authority to run high schools.",
+                "State schooling goals did not outweigh the burden on Amish faith.",
+                "The Court held that the Establishment Clause prohibits states from teaching mathematics or history.",
+                "Federal treaties override all state attendance rules."
+              ],
+              "key": "B",
+              "rationale": "Finding that compulsory formal schooling past eighth grade gravely endangered the Amish religious community while Amish vocational training produced self-sufficient citizens, the Court granted a Free Exercise exemption.",
+              "distractorNotes": {
+                "A": "States clearly have compelling interests in public education; Yoder carved a narrow religious exemption for an established faith community.",
+                "C": "Yoder rested on the Free Exercise Clause, not an Establishment Clause ban on secular subjects.",
+                "D": "No international treaty was at issue; the decision interpreted the First and Fourteenth Amendments."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc13",
+              "prompt": "Which distinction accurately contrasts civil liberties from civil rights in U.S. constitutional law?",
+              "choices": [
+                "Liberties restrain government intrusion; rights guard groups from bias.",
+                "Liberties bind states only; rights bind Congress only.",
+                "Civil liberties are created strictly by federal statutes; civil rights exist only in state charters.",
+                "Liberties cover voting only; rights cover contracts."
+              ],
+              "key": "A",
+              "rationale": "Civil liberties (Bill of Rights) shield individual autonomy against government intrusion, whereas civil rights (Fourteenth Amendment Equal Protection and statutes) require government to protect groups against discrimination.",
+              "distractorNotes": {
+                "B": "Through incorporation and the Fourteenth/Fifth Amendments, both liberties and equal-protection rights bind federal and state actors.",
+                "C": "Both are anchored in the U.S. Constitution (Bill of Rights and Fourteenth Amendment) alongside reinforcing federal statutes.",
+                "D": "Civil liberties encompass speech, religion, press, privacy, and trial rights; civil rights cover equality across race, sex, voting, and public life."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS",
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc14",
+              "prompt": "How did the Supreme Court's ruling in Shaw v. Reno (1993) limit state legislatures during decennial redistricting?",
+              "choices": [
+                "States cannot equalize populations in redistricting.",
+                "The Voting Rights Act requires every state to eliminate all single-member House districts.",
+                "Federal courts must defer fully to racial districts.",
+                "Maps drawn mainly by race with odd shapes face strict scrutiny."
+              ],
+              "key": "D",
+              "rationale": "In Shaw v. Reno, the Court ruled that an extraordinarily irregular North Carolina district explicable only as an effort to segregate voters by race triggers strict scrutiny under the Equal Protection Clause.",
+              "distractorNotes": {
+                "A": "Population equality remains constitutionally mandatory under Baker v. Carr.",
+                "B": "Congressional elections continue to use single-member districts across all multi-district states.",
+                "C": "Shaw v. Reno expressly held that racial gerrymandering claims are justiciable and face strict judicial scrutiny."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS",
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc15",
+              "prompt": "Which polling method is most likely to suffer from social desirability bias—where respondents give answers they believe sound socially acceptable rather than their true attitudes?",
+              "choices": [
+                "Anonymous computerized exit questionnaires dropped into sealed ballot boxes",
+                "Automated tallying of verified county voter-turnout registration records",
+                "Live interviews asking sensitive questions on voting or bias",
+                "Random sampling of census tract median household income from tax filings"
+              ],
+              "key": "C",
+              "rationale": "When answering a live interviewer, respondents frequently overreport socially praised behaviors (such as voting) or underreport controversial opinions—a classic measurement error called social desirability bias.",
+              "distractorNotes": {
+                "A": "Private anonymous ballots or self-administered forms reduce social-desirability pressure compared with live interviewers.",
+                "B": "Verified county voter rolls measure actual recorded turnout rather than self-reported survey answers.",
+                "D": "Aggregate income records do not involve interpersonal interviewer pressure."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc16",
+              "prompt": "During an economic slowdown with rising unemployment, which fiscal policy action would a Keynesian economist recommend Congress and the president enact?",
+              "choices": [
+                "Raise federal payroll taxes sharply to shrink household consumer purchases.",
+                "Increase federal infrastructure spending or cut middle-class taxes to boost demand.",
+                "Eliminate unemployment insurance benefits to balance the federal budget mid-recession.",
+                "Instruct the Federal Reserve to double benchmark interest rates on home mortgages."
+              ],
+              "key": "B",
+              "rationale": "Keynesian fiscal policy counters recessions by injecting aggregate demand through higher government spending or targeted tax cuts, accepting temporary deficits to restore employment.",
+              "distractorNotes": {
+                "A": "Tax increases pull money out of consumer pockets and contract demand, worsening a recession under Keynesian theory.",
+                "C": "Keynesians treat unemployment insurance as an automatic stabilizer sustaining demand during downturns.",
+                "D": "Raising interest rates is contractionary monetary policy used against inflation, not a Keynesian fiscal recession remedy."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc17",
+              "prompt": "Why do major American political parties often moderate certain platform planks between primary elections and the November general election?",
+              "choices": [
+                "Primary voters are more ideological; general elections reward moderate appeals.",
+                "Federal law forbids candidates from mentioning party platforms after Labor Day.",
+                "General-election ballots list candidates strictly by random lottery without party labels.",
+                "Only registered party committee chairs are eligible to cast votes in November."
+              ],
+              "key": "A",
+              "rationale": "Because partisan primary voters tend to sit farther from the ideological center than the broader general electorate, nominees frequently pivot toward the median voter in the fall.",
+              "distractorNotes": {
+                "B": "Candidates freely discuss platforms through Election Day; strategic electoral incentives drive moderation.",
+                "C": "Partisan labels appear prominently on almost all federal general-election ballots.",
+                "D": "All eligible registered voters—including moderates and independents—vote in general elections."
+              },
+              "topics": [
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY",
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc18",
+              "prompt": "A voter reads both parties' health-care manifestos and votes for the challenger whose proposed future prescription-drug policy best aligns with her household's expected needs. Which voting model does this illustrate?",
+              "choices": [
+                "Retrospective incumbent-reward voting",
+                "Habitual straight-ticket party voting",
+                "Mandatory compulsory ballot voting",
+                "Prospective (policy-oriented) voting"
+              ],
+              "key": "D",
+              "rationale": "Prospective voting looks forward, evaluating candidates based on their stated issue positions and predictions about how their future policies will affect voters.",
+              "distractorNotes": {
+                "A": "Retrospective voting evaluates past performance rather than weighing competing promises about future policy.",
+                "B": "Party-line voting relies on longstanding partisan identity rather than comparing future platform proposals.",
+                "C": "Compulsory voting describes legal mandates to vote, not how an individual evaluates candidate platforms."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc19",
+              "prompt": "How do Political Action Committees (PACs) connected to labor unions or corporations differ legally from Super PACs?",
+              "choices": [
+                "PACs spend unlimited secret cash; Super PACs cap at $5,000.",
+                "Traditional PACs are barred from lobbying Congress; Super PACs sit on House committees.",
+                "PACs face capped direct donations; Super PACs spend unlimited sums independently.",
+                "Traditional PACs work in state courts; Super PACs run ballots."
+              ],
+              "key": "C",
+              "rationale": "Under FECA and post-Citizens United rules, traditional PACs face hard-money limits ($5,000 per candidate per election) and can give directly to campaigns, whereas Super PACs raise and spend unlimited funds solely on independent expenditures without coordinating with candidates.",
+              "distractorNotes": {
+                "A": "That reverses the legal rules: traditional PACs face the $5,000 per-candidate-per-election cap, while Super PACs face no spending cap if independent.",
+                "B": "Neither PACs nor Super PACs sit on congressional committees, and affiliated groups routinely lobby Congress.",
+                "D": "Both traditional PACs and Super PACs participate heavily in federal election financing."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-mixed-2-mc20",
+              "prompt": "Why do political scientists warn that declining local newspaper staffs and consolidation of media ownership into a few large conglomerates can weaken democratic accountability?",
+              "choices": [
+                "Local papers once held formal vetoes over state budgets.",
+                "Fewer local reporters reduce watchdog checks on city and state leaders.",
+                "Media consolidation automatically eliminates partisan commentary on cable networks.",
+                "Print declines end First Amendment protection for blogs."
+              ],
+              "key": "B",
+              "rationale": "Local journalists cover city councils, school boards, and statehouses; shrinking local newsrooms create 'news deserts' with weaker watchdog scrutiny and lower civic engagement.",
+              "distractorNotes": {
+                "A": "Newspapers have never possessed formal legislative vetoes; their power lies in informing voters and public oversight.",
+                "C": "Conglomerate consolidation coincided with increased partisan cable programming rather than eliminating it.",
+                "D": "First Amendment press protections apply equally to digital and print journalism regardless of circulation."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

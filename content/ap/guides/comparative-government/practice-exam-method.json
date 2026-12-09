@@ -1,0 +1,109 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a full practice exam",
+  "author": "cgov-strategy-author",
+  "summary": "Evidence-based protocol for completing Practice exams A and B under May 2027 timing: simulating real conditions, self-scoring raw points honestly, redoing misses cold, and routing errors to specific guides and sets.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "sitting",
+      "title": "Before and during the 150-minute sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Taking a full 150-minute practice exam works best when you treat it as a diagnostic instrument rather than a verdict. Complete Practice exam A early in your review window to map weak units and country gaps, then wait until two to three weeks before exam day to sit Practice exam B."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Set strict May 2027 blocks: 60 minutes for Section I (55 MC), a short 10-minute break, then 90 minutes for Section II (15m CON, 20m QA, 20m COMP, 35m ARG) with no calculator and no notes.",
+            "Mark light confidence tags beside uncertain MC numbers ('?' for a two-way split, 'X' for a guess) so you can inspect lucky guesses afterward.",
+            "Before opening the answer key, predict your raw MC total out of 55 and raw FR total out of 19—calibrating judgment helps expose blind spots."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Cold rework and action-oriented error logging",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Checking an answer key passively produces almost no lasting retention. Before reading any explanation, mark which items you missed, close the key, and rework missed MC questions and weak FR subparts cold from memory. Then classify each error and take its paired corrective action."
+        },
+        {
+          "type": "text",
+          "text": "Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Error-cause routing matrix for AP® Comparative Government practice logs.",
+          "head": [
+            "Error cause",
+            "Diagnostic clue",
+            "Immediate next task"
+          ],
+          "rows": [
+            [
+              "Country mix-up",
+              "Assigned a real institution to the wrong core country (e.g., mixed up Mexico and Nigeria rules)",
+              "Rebuild the six-country matrix from memory using the Six Countries Comparison Guide."
+            ],
+            [
+              "Concept fuzziness",
+              "Missed a definition or confused federalism vs. devolution, pluralism vs. corporatism",
+              "Complete the cold recall checks in the corresponding Unit Review (u1–u5) before reading summaries."
+            ],
+            [
+              "Data/math slip",
+              "Misread chart units, confused percentage points with percent change, or missed a negative difference",
+              "Complete the Quantitative Analysis (Q2) workshop guide and timed 3-question QA set."
+            ],
+            [
+              "Missing FR structure",
+              "Wrote parallel summaries on Q3 instead of explicit comparisons, or skipped counterargument on Q4",
+              "Drill the Comparative Analysis (Q3) or Argument Essay (Q4) workshop and score strictly row by row."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Treating raw practice points (out of 55 MC and 19 FR) as an informal grade or exam rating instead of a unit-by-unit diagnostic.",
+          "fix": "Track raw points by section and by unit only (e.g., Unit 2: 11/15, FR Q3: 3/5). Raw unit breakdowns show exactly where one hour of review yields the biggest gain; Liminal never converts practice tallies to AP® scores."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Score Practice exam A",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Read the exam format and pacing guide",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

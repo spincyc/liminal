@@ -1,0 +1,486 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Securing Networks",
+  "author": "cybersecurity-author",
+  "directions": "This practice test has two sections. Section I has 15 multiple-choice questions worth 1 point each (20 minutes); Section II has 1 Device Security Analysis free-response question worth 12 points (50 minutes). No calculator is allowed. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-u3-f1",
+      "alt": "Network diagram connecting the Internet to Edge Firewall FW-1, a DMZ subnet 203.0.113.0/26 with a Web/DNS server, and Internal Firewall FW-2 protecting three internal VLANs for Staff, Finance, and IoT.",
+      "caption": "Dual-firewall DMZ and internal VLAN architecture."
+    },
+    {
+      "id": "cyb-u3-f2",
+      "alt": "Flowchart showing an incoming packet compared sequentially against Rule 1, then Rules 2 through N, stopping immediately upon the first match or falling through to Implicit Deny All.",
+      "caption": "Ordered first-match firewall evaluation."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-u3-s1",
+      "title": "Edge Firewall Ordered ACL Table",
+      "text": "The firewall evaluates rules top-to-bottom on first match.\n```text\nRule  Action  Proto  Source            Destination        Dst Port\n1     ALLOW   TCP    10.20.10.0/24     203.0.113.10/32    443\n2     DENY    TCP    10.20.30.0/24     10.20.20.0/24      ANY\n3     ALLOW   TCP    ANY               203.0.113.10/32    443\n4     DENY    TCP    198.51.100.25/32  203.0.113.10/32    443\n5     DENY    ANY    ANY               ANY                ANY\n```"
+    },
+    {
+      "id": "cyb-u3-s2",
+      "title": "Unit 3 Device Security Packet: Perimeter Gateway FW-EDGE",
+      "text": "Device: `fw-edge-01` protecting DMZ web server `203.0.113.20` and internal database `10.20.20.5`.\n\nNetwork Security Policy Excerpt:\n- Section 3.2: Administrative SSH (TCP 22) to DMZ hosts is permitted only from the internal Admin VPN subnet `10.20.99.0/28`.\n- Section 3.5: Public users may access DMZ web services over HTTPS (TCP 443) only; legacy cleartext HTTP (TCP 80) and Telnet (TCP 23) are prohibited.\n\nActive Firewall Rule Table (Top-Down First Match):\n```\nRule  Action  Proto  Source          Destination       Dst Port\n1     ALLOW   TCP    ANY             203.0.113.20/32   443\n2     ALLOW   TCP    ANY             203.0.113.20/32   22\n3     DENY    TCP    192.0.2.0/24    203.0.113.20/32   22\n4     ALLOW   TCP    10.20.10.0/24   10.20.20.5/32     5432\n5     DENY    ANY    ANY             ANY               ANY\n```\n\nTraffic & IDS Alert Excerpt:\n```\n04:01:12 UTC  FW_ALLOW  rule=2  src=192.0.2.77    dst=203.0.113.20  dport=22\n04:01:48 UTC  IDS_HIGH  src=192.0.2.77  dst=203.0.113.20  type=SSH_BRUTE_FORCE count=65\n04:04:10 UTC  DNS_LOG   src=203.0.113.20  query=exfil-batch.bad-example.test  type=TXT\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-u3-mc01",
+              "prompt": "In the Dual-Firewall DMZ and Internal VLAN Topology diagram, how many usable host IPv4 addresses are available in the DMZ subnet `203.0.113.0/26`?",
+              "choices": [
+                "62",
+                "64",
+                "126",
+                "254"
+              ],
+              "key": "A",
+              "rationale": "A /26 subnet leaves 6 host bits (64 addresses); subtracting the network and broadcast addresses yields 62 usable host addresses.",
+              "distractorNotes": {
+                "B": "64 is the total number of addresses in a /26 block (2^6) before subtracting the network and broadcast addresses.",
+                "C": "126 usable hosts corresponds to a /25 subnet (2^7 − 2), which is twice the size of a /26 block.",
+                "D": "254 usable hosts corresponds to a /24 subnet (2^8 − 2), which leaves 8 host bits instead of 6."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ],
+              "figureIds": [
+                "cyb-u3-f1"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc02",
+              "prompt": "An administrator configures a secure web and remote-shell setup to replace cleartext HTTP and Telnet. Which pair of default TCP ports corresponds to HTTPS and SSH?",
+              "choices": [
+                "TCP 443 (HTTPS) and TCP 21 (SSH).",
+                "TCP 80 (HTTPS) and TCP 23 (SSH).",
+                "TCP 53 (HTTPS) and TCP 25 (SSH).",
+                "TCP 443 (HTTPS) and TCP 22 (SSH)."
+              ],
+              "key": "D",
+              "rationale": "HTTPS encrypts web traffic over TCP 443 and SSH encrypts remote administration over TCP 22, replacing cleartext TCP 80 and 23.",
+              "distractorNotes": {
+                "A": "TCP 21 is cleartext FTP control, whereas encrypted SSH administration uses TCP port 22.",
+                "B": "TCP 80 and TCP 23 are the legacy cleartext HTTP and Telnet ports being replaced, not HTTPS and SSH.",
+                "C": "TCP/UDP 53 is DNS and TCP 25 is SMTP email transfer, neither of which maps to HTTPS or SSH."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc03",
+              "prompt": "In the Dual-Firewall DMZ and Internal VLAN Topology diagram, why are internet-facing web and DNS servers placed in the DMZ rather than directly on VLAN 20 (Finance)?",
+              "choices": [
+                "To isolate public servers behind an inner firewall.",
+                "To skip private IP addressing for staff.",
+                "To let external browsers query finance records.",
+                "To eliminate the need for TLS encryption on public web portals."
+              ],
+              "key": "A",
+              "rationale": "A DMZ isolates externally exposed hosts so a compromised public server cannot directly reach sensitive internal VLANs.",
+              "distractorNotes": {
+                "B": "Internal staff workstations still use RFC 1918 private addresses regardless of whether public hosts live in a DMZ.",
+                "C": "Placing servers in a DMZ blocks external browsers from directly reaching internal finance data rather than enabling it.",
+                "D": "Public DMZ web portals still require TLS encryption to protect traffic Confidentiality and Integrity in transit."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "figureIds": [
+                "cyb-u3-f1"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc04",
+              "prompt": "Using the Edge Firewall Ordered ACL Table and the First-Match Flowchart, how does the firewall handle a TCP packet from `198.51.100.25` to `203.0.113.10` on destination port 443?",
+              "choices": [
+                "Denied by Rule 4 (specific IP block).",
+                "Allowed by Rule 3 before Rule 4 runs.",
+                "Allowed by Rule 1 via port 443.",
+                "Denied by Rule 5 because the source is an external host address."
+              ],
+              "key": "B",
+              "rationale": "First-match firewalls stop at the first matching entry; placing a broad allow before a specific deny shadows the deny rule.",
+              "distractorNotes": {
+                "A": "Rule 4 is never reached because earlier Rule 3 already matched TCP traffic from ANY to 203.0.113.10:443.",
+                "C": "Rule 1 only matches source subnet 10.20.10.0/24, so external source 198.51.100.25 does not match Rule 1.",
+                "D": "Evaluation stops at Rule 3 before ever reaching the catch-all Rule 5 deny statement."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-u3-s1",
+              "figureIds": [
+                "cyb-u3-f2"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc05",
+              "prompt": "In the Edge Firewall Ordered ACL Table, what happens to a TCP packet from `10.20.10.5` to `203.0.113.10` on destination port 22?",
+              "choices": [
+                "Denied by Rule 2 for DMZ targets.",
+                "Allowed by Rule 1 via subnet match.",
+                "Denied by Rule 5 since port 22 is unmatched.",
+                "Allowed by Rule 3 because `ANY` covers all internal subnet traffic."
+              ],
+              "key": "C",
+              "rationale": "Rules 1 through 4 do not match destination port 22 from `10.20.10.0/24`, so evaluation falls through to the explicit catch-all deny.",
+              "distractorNotes": {
+                "A": "Rule 2 applies only to traffic from source 10.20.30.0/24 to destination 10.20.20.0/24, not 10.20.10.5 to the DMZ.",
+                "B": "Rule 1 matches source 10.20.10.0/24 only on destination port 443, so a port 22 packet does not match it.",
+                "D": "Rule 3 matches ANY source only when destination port is 443, leaving port 22 unmatched until Rule 5."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-u3-s1"
+            },
+            {
+              "id": "cyb-u3-mc06",
+              "prompt": "Which change repairs the shadowed rule defect in the Edge Firewall Ordered ACL Table so `198.51.100.25` is blocked while other external HTTPS traffic still reaches `203.0.113.10`?",
+              "choices": [
+                "Swap Rule 1 and Rule 2 while leaving Rule 3 positioned above Rule 4.",
+                "Delete Rule 5 to drop unmatched traffic.",
+                "Change Rule 3 port from 443 to ANY.",
+                "Move Rule 4 above Rule 3 so the block evaluates first."
+              ],
+              "key": "D",
+              "rationale": "Placing specific deny rules ahead of broader allow rules prevents shadowing under top-down first-match ACL processing.",
+              "distractorNotes": {
+                "A": "Swapping Rules 1 and 2 leaves Rule 3 above Rule 4, so Rule 3 continues shadowing the 198.51.100.25 block.",
+                "B": "Deleting catch-all Rule 5 does not fix the shadowing between Rules 3 and 4 and removes explicit default-deny logging.",
+                "C": "Changing Rule 3 port to ANY would worsen exposure by allowing all ports globally while still shadowing Rule 4."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-u3-s1"
+            },
+            {
+              "id": "cyb-u3-mc07",
+              "prompt": "A campus upgrades its corporate wireless network from WPA2-Personal (shared passphrase) to WPA3-Enterprise. What major security improvement does Enterprise mode provide?",
+              "choices": [
+                "Per-user credentials verified via RADIUS instead of one shared key.",
+                "Hiding the wireless SSID beacon.",
+                "Disabling wireless encryption on guest subnets.",
+                "Relying on static MAC address filters in place of user authentication."
+              ],
+              "key": "A",
+              "rationale": "Enterprise wireless authenticates each user individually via an authentication server, preventing a single departed user from knowing a shared key.",
+              "distractorNotes": {
+                "B": "Hiding an SSID beacon is weak obscurity easily read from probe frames and is not what Enterprise mode adds.",
+                "C": "WPA3-Enterprise strengthens encryption and per-user authentication rather than turning encryption off.",
+                "D": "Static MAC filtering is trivially spoofed and is unrelated to 802.1X/RADIUS per-user authentication."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc08",
+              "prompt": "Why do organizations require remote staff on public coffee-shop Wi-Fi to connect through a corporate VPN before accessing internal dashboards?",
+              "choices": [
+                "It blocks local routers from issuing DHCP.",
+                "It encrypts traffic across untrusted links and checks policy.",
+                "It removes malware already on the laptop.",
+                "It replaces the need for multi-factor authentication on internal apps."
+              ],
+              "key": "B",
+              "rationale": "A VPN builds an authenticated, encrypted tunnel over untrusted links, protecting data in transit from local eavesdropping or tampering.",
+              "distractorNotes": {
+                "A": "A laptop still receives its local IP via the coffee shop's DHCP server before establishing the VPN tunnel.",
+                "C": "A VPN encrypts network traffic in transit and cannot scan for or remove existing endpoint malware.",
+                "D": "VPN encryption secures the transport path but does not replace MFA verifying user identity on internal applications."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc09",
+              "prompt": "A network analyst configures a sensor that inspects mirrored switch traffic, raises alerts on anomalous port scans, and never blocks packets inline. Which security device is deployed?",
+              "choices": [
+                "Stateful edge packet-filtering firewall.",
+                "Inline Intrusion Prevention System (NIPS).",
+                "Passive Network Intrusion Detection System (NIDS).",
+                "Reverse web proxy terminating inbound external TLS connections."
+              ],
+              "key": "C",
+              "rationale": "A passive IDS observes copied traffic to generate detective alerts without sitting inline to drop or modify packets.",
+              "distractorNotes": {
+                "A": "A stateful edge firewall sits inline to actively permit or drop packets rather than passively watching mirrored traffic.",
+                "B": "An inline NIPS sits directly in the traffic path and actively drops or resets malicious flows rather than alerting only.",
+                "D": "A reverse web proxy terminates and forwards client TLS sessions inline instead of passively mirroring switch frames."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc10",
+              "prompt": "A firewall log shows 1,400 consecutive TCP SYN packets in four seconds from `198.51.100.88` targeting sequential ports `20` through `1419` on `203.0.113.10`, each answered with a RST or drop. What activity does this pattern indicate?",
+              "choices": [
+                "Automated encrypted database backup synchronization to cloud storage.",
+                "Routine HTTPS file upload.",
+                "Scheduled DNS zone transfer.",
+                "Automated port scanning for listening services."
+              ],
+              "key": "D",
+              "rationale": "Rapid sequential connection attempts across hundreds of destination ports from one source characterize service-discovery reconnaissance.",
+              "distractorNotes": {
+                "A": "Database backups connect over specific configured storage ports rather than firing SYNs across 1,400 sequential ports.",
+                "B": "An HTTPS file upload establishes a single TCP session on port 443 rather than probing ports 20 through 1419.",
+                "C": "A DNS zone transfer uses TCP port 53 between designated DNS servers, not rapid sweeps across hundreds of ports."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc11",
+              "prompt": "An attacker sends forged Address Resolution Protocol (ARP) replies on a local LAN claiming the gateway's IP belongs to the attacker's MAC address. Which mitigation directly prevents this attack on managed switches?",
+              "choices": [
+                "Dynamic ARP Inspection (DAI) with DHCP snooping.",
+                "Longer guest Wi-Fi passphrases.",
+                "Blocking outbound DNS port 53.",
+                "Enabling cleartext HTTP redirects across internal corporate portals."
+              ],
+              "key": "A",
+              "rationale": "Dynamic ARP Inspection validates ARP packets against trusted DHCP bindings, blocking spoofed LAN address-resolution traffic.",
+              "distractorNotes": {
+                "B": "Wi-Fi passphrases authenticate wireless association and cannot stop forged Layer 2 ARP frames on a wired LAN.",
+                "C": "Blocking outbound DNS port 53 disrupts name resolution without inspecting or validating local ARP replies.",
+                "D": "Plaintext HTTP redirects degrade transport confidentiality and offer zero defense against ARP cache poisoning."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc12",
+              "prompt": "A public retail portal slows to a crawl as thousands of distributed bots open half-complete TCP handshakes without sending final ACK packets. Which defense best mitigates this SYN flood?",
+              "choices": [
+                "Disabling HTTPS server certificates.",
+                "SYN cookies and upstream rate-limiting.",
+                "Adding extra local admin accounts.",
+                "Disabling perimeter firewall logging to conserve server disk space."
+              ],
+              "key": "B",
+              "rationale": "SYN cookies avoid allocating full session state until handshake completion, protecting server memory against SYN-flood exhaustion.",
+              "distractorNotes": {
+                "A": "Disabling HTTPS certificates breaks web trust and does nothing to stop TCP-layer half-open SYN exhaustion.",
+                "C": "Adding local admin accounts widens endpoint privilege risk and has no effect on inbound network SYN queues.",
+                "D": "Turning off firewall logs blinds incident visibility without freeing TCP half-open connection tables on the server."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc13",
+              "prompt": "What security benefit does DNSSEC provide when a client resolves `bank.example.net`?",
+              "choices": [
+                "Automatic filtering of malformed SQL queries inside web login forms.",
+                "End-to-end encryption hiding queried hostnames from local observers.",
+                "Cryptographic verification of DNS response authenticity and integrity.",
+                "Replacement of TLS leaf certificates during encrypted HTTPS sessions."
+              ],
+              "key": "C",
+              "rationale": "DNSSEC digitally signs DNS records to guarantee origin authenticity and integrity, though it does not encrypt query confidentiality.",
+              "distractorNotes": {
+                "A": "SQL injection filtering occurs at the web application or WAF layer, not inside DNSSEC record validation.",
+                "B": "DNSSEC signs DNS responses in plaintext; encrypting queries against local eavesdroppers requires DoH or DoT.",
+                "D": "DNSSEC authenticates DNS resolution records and does not replace server TLS leaf certificates for HTTPS sessions."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc14",
+              "prompt": "During a TLS handshake, why does a browser reject a valid, unexpired certificate issued for `shop.example.org` when the user navigated to `pay.example.net`?",
+              "choices": [
+                "Certificate authorities only sign numeric IPv4 addresses, not hostnames.",
+                "TLS certificates bind only one port.",
+                "Symmetric ciphers reject `.net` domains.",
+                "The requested hostname mismatches the certificate's SAN."
+              ],
+              "key": "D",
+              "rationale": "Hostname verification ensures the presenting server's identity matches the requested domain, preventing valid certificates from being reused in impersonation.",
+              "distractorNotes": {
+                "A": "Certificate authorities routinely sign domain hostnames in Subject Alternative Name (SAN) fields.",
+                "B": "TLS certificates bind domain identities rather than restricting HTTPS strictly to a single TCP port number.",
+                "C": "Symmetric bulk ciphers encrypt payloads identically regardless of whether a domain ends in .org or .net."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            },
+            {
+              "id": "cyb-u3-mc15",
+              "prompt": "An organization deploys DNS over HTTPS (DoH) on managed laptops while roaming on public networks. Which specific threat does DoH address that plain UDP port 53 DNS leaves exposed?",
+              "choices": [
+                "Unauthorized physical removal of solid-state storage from laptops.",
+                "Local eavesdropping and tampering with plaintext DNS queries.",
+                "Local privilege escalation through overly permissive script permissions.",
+                "Exhaustion of web server CPU by volumetric ICMP echo floods."
+              ],
+              "key": "B",
+              "rationale": "Encrypting DNS queries inside HTTPS prevents local network observers from reading or silently altering domain-resolution traffic.",
+              "distractorNotes": {
+                "A": "Physical drive theft is mitigated by full-disk encryption and physical locks, not encrypted DNS lookups.",
+                "C": "Local script privilege escalation requires least-privilege file permissions on the host rather than DoH.",
+                "D": "Volumetric ICMP echo floods exhaust bandwidth or CPU at the network layer and are unaffected by DoH."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 50,
+          "calculator": "none",
+          "directions": "Use the Unit 3 Device Security Packet to answer parts (a)–(d). Cite specific rule numbers, timestamps, and policy requirements.",
+          "items": [
+            {
+              "id": "cyb-u3-fr1",
+              "prompt": "Review the Unit 3 Device Security Packet for `fw-edge-01` and complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION",
+                "CYB.3.TRAFFIC_LOGS_INTRUSION",
+                "CYB.3.NETWORK_ATTACKS_MITIGATION",
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ],
+              "stimulusId": "cyb-u3-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using first-match ACL evaluation, explain why traffic from `192.0.2.77` to `203.0.113.20` on port 22 was permitted at `04:01:12 UTC` despite Rule 3.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces top-down first-match evaluation showing that 192.0.2.77 -> 203.0.113.20:22 skips Rule 1 (443) and matches Rule 2 (ALLOW TCP ANY -> 203.0.113.20/32:22)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies rule shadowing, explaining why Rule 3 (DENY 192.0.2.0/24 on port 22) is never reached."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Notes the violation of Policy Section 3.2, which restricts administrative SSH exclusively to 10.20.99.0/28."
+                    }
+                  ],
+                  "answer": "fw-edge-01 evaluates ACL entries strictly top-down and stops on the first matching rule. At 04:01:12 UTC, an inbound TCP packet from 192.0.2.77 to DMZ server 203.0.113.20 on port 22 failed to match Rule 1 (which covers port 443) and immediately matched Rule 2 (ALLOW TCP ANY -> 203.0.113.20/32 port 22), generating FW_ALLOW rule=2. Because Rule 2 uses source ANY above Rule 3 (DENY TCP 192.0.2.0/24 -> 203.0.113.20/32 port 22), Rule 2 shadows Rule 3 so the subnet deny is never evaluated—also violating Policy Section 3.2, which restricts SSH solely to Admin VPN subnet 10.20.99.0/28.",
+                  "steps": [
+                    "Top-down first-match firewalls stop at the earliest matching rule, so an overly broad allow rule placed above a specific deny shadows the deny entry. Evaluating rule order reveals how unintended external exposure persists."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Correlate the `04:01:48 UTC` IDS alert and `04:04:10 UTC` DNS log entry to describe the two-stage suspicious network activity involving `203.0.113.20`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Stage 1 at 04:01:48 UTC as an SSH brute-force attack (count=65) from 192.0.2.77 targeting exposed port 22 on 203.0.113.20."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Stage 2 at 04:04:10 UTC as an anomalous outbound DNS TXT query (exfil-batch.bad-example.test) from 203.0.113.20 indicating probable DNS tunneling, C2, or exfiltration."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correlates both timestamps to explain why the sequence signals likely successful compromise rather than isolated background scan noise."
+                    }
+                  ],
+                  "answer": "Correlating the two log entries reveals a plausible two-stage compromise of DMZ web server 203.0.113.20. In Stage 1 (04:01:48 UTC), IDS_HIGH detected an SSH brute-force attack (65 rapid login attempts) from 192.0.2.77 against 203.0.113.20—enabled by Rule 2 exposing port 22. In Stage 2 (04:04:10 UTC), just over two minutes later, 203.0.113.20 initiated an anomalous outbound DNS TXT lookup for exfil-batch.bad-example.test, a hallmark of DNS tunneling, command-and-control beaconing, or covert data staging/exfiltration. Pairing the inbound brute-force alert with the subsequent suspicious outbound DNS query differentiates an active post-compromise breach from routine internet scanning noise.",
+                  "steps": [
+                    "Correlating sequential inbound authentication alerts with anomalous outbound DNS TXT queries links initial remote access attempts to potential post-compromise data staging or tunneling. Cross-log timeline analysis distinguishes isolated noise from active compromise."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Propose revised firewall rules for `fw-edge-01` that enforce Policy Section 3.2 and restrict egress DNS traffic from the DMZ.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Replaces Rule 2 (ALLOW ANY on TCP 22) with ALLOW TCP 10.20.99.0/28 -> 203.0.113.20/32:22 to enforce Policy Section 3.2 and removes shadowed Rule 3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Adds egress DNS controls allowing UDP/TCP 53 from DMZ host 203.0.113.20 only to a trusted internal DNS resolver while blocking direct external DNS."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Preserves legitimate Rule 1 (HTTPS 443), Rule 4 (10.20.10.0/24 -> 10.20.20.5:5432), and proper ordering above the trailing default-deny rule."
+                    }
+                  ],
+                  "answer": "To enforce Policy Section 3.2 and eliminate rule shadowing on fw-edge-01, replace Rule 2 with an explicit narrow allow: Rule 2 ALLOW TCP 10.20.99.0/28 -> 203.0.113.20/32 port 22, and remove the now-redundant Rule 3 while keeping Rule 1 (HTTPS 443 to 203.0.113.20), Rule 4 (internal 10.20.10.0/24 to DB 10.20.20.5 port 5432), and the final Rule 5 DENY ANY ANY ANY ANY. For DMZ egress DNS, add explicit outbound rules allowing UDP/TCP 53 from 203.0.113.20/32 strictly to a designated internal DNS resolver (with domain filtering/logging) followed by an explicit DENY for all direct external DNS and unnecessary outbound DMZ ports.",
+                  "steps": [
+                    "Enforcing least-privilege network rules limits administrative SSH strictly to the designated VPN subnet and restricts outbound DMZ DNS queries to trusted internal resolvers. Removing broad allow entries eliminates both shadowing and open egress channels."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend two additional network-layer controls (beyond ACL edits) to protect `203.0.113.20` and internal database `10.20.20.5` from lateral movement and transit interception.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends a concrete segmentation/isolation control (such as an inner DMZ firewall or VLAN microsegmentation preventing 203.0.113.20 from initiating connections to 10.20.20.5)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recommends a concrete transit-encryption or active-detection/prevention control (such as TLS 1.2/1.3 + VPN encryption against interception, or inline NIPS/SSH rate-limiting and DNS filtering)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the two controls protect against lateral movement toward 10.20.20.5 and interception of traffic in transit."
+                    }
+                  ],
+                  "answer": "Two additional network-layer controls beyond ACL edits strengthen protection for 203.0.113.20 and internal database 10.20.20.5: (1) Strict DMZ-to-internal segmentation via a dual-firewall or inner segmentation boundary ensuring DMZ host 203.0.113.20 cannot initiate direct database connections (port 5432) or lateral traffic into the internal database VLAN hosting 10.20.20.5. (2) Encrypted transport and active intrusion prevention: enforce TLS 1.2/1.3 with HSTS on public HTTPS traffic and encrypted VPN/SSH key tunnels for administration to stop transit interception, paired with an inline NIPS or DNS filtering/rate-limiting service to automatically drop SSH brute-force floods and malicious TXT-tunnel domains.",
+                  "steps": [
+                    "Defense in depth adds strict DMZ-to-internal segmentation, encrypted management tunnels or TLS, and active rate-limiting or intrusion prevention. Layering segmentation with encrypted transport contains DMZ breaches away from internal databases."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

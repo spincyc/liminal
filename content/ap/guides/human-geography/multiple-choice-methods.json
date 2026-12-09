@@ -1,0 +1,120 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Solving five-choice human geography multiple-choice questions",
+  "author": "hg-author",
+  "summary": "High-accuracy strategies for 60 five-choice (A–E) AP® Human Geography questions in 60 minutes: scale-of-analysis scanning, stimulus-first triage, eliminating classic vocabulary swaps, and mental arithmetic checks.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "five-choice-triage",
+      "title": "Four-step triage for five-choice stems and stimuli",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Five-choice (A–E) Human Geography questions rarely test bare dictionary definitions alone. Most stems embed a geographic scenario, map, population pyramid, or table and build distractors from predictable concept reversals—such as swapping arithmetic with physiological density, confusing packing with cracking, or picking a valid fact at the wrong scale of analysis."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the stimulus title, legend, units, and scale BEFORE reading choices A–E. On pyramids, check the bottom 0–9 cohort width and age-60+ apex first; on maps, note whether boundaries are global, national, regional, or local.",
+            "Underline scale words ('local,' 'subnational,' 'global') and time/stage qualifiers ('Stage 2,' 'bulk-gaining,' 'ethnic religion') in the stem.",
+            "Predict the exact geographic term or causal direction in your head before scanning A–E so a plausible-sounding distractor cannot hijack your thinking.",
+            "Eliminate options that reverse the mechanism or answer the wrong scale; on numeric items, verify exact units (e.g., NIR divides CBR − CDR by 10, not 100; 1 km = 100,000 cm)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Frequent five-choice AP® Human Geography trap pairs and fast disambiguators.",
+          "head": [
+            "Trap pair",
+            "Classic distractor error",
+            "Fast disambiguator"
+          ],
+          "rows": [
+            [
+              "Map scale vs. Scale of analysis",
+              "Calling a world map 'large-scale' because it covers a big area",
+              "1:10,000 (big fraction) = large scale = zoomed-in local detail; scale of analysis = unit data are grouped by"
+            ],
+            [
+              "Physiological vs. Agricultural density",
+              "Using farmers/arable for physiological or total pop/total land",
+              "Physiological = Total Pop / Arable Land (carrying pressure); Agricultural = Farmers / Arable Land (mechanization)"
+            ],
+            [
+              "NIR vs. CBR − CDR",
+              "Forgetting to divide per-1,000 difference by 10 before Rule of 70",
+              "CBR 38 − CDR 10 = 28 per 1,000 = 2.8% NIR → 70 / 2.8 = 25 years"
+            ],
+            [
+              "Packing vs. Cracking",
+              "Swapping concentrated landslides with diluted minorities",
+              "Packing = bunch opposition into few 90%+ seats; Cracking = slice opposition thinly into losing minorities"
+            ],
+            [
+              "Bulk-reducing vs. Bulk-gaining",
+              "Putting copper smelters at markets or bottlers at syrup mines",
+              "Loses heavy weight (ore → ingots) = near Raw Material; Gains ubiquitous weight (syrup + water) = near Market"
+            ],
+            [
+              "HDI vs. GII direction",
+              "Thinking a higher GII score means better gender equality",
+              "HDI: higher (toward 1.0) is BETTER; GII: lower (toward 0.0) is BETTER"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-checks",
+      "title": "Self-checks on rapid five-choice discrimination",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "hg-multiple-choice-methods-c1",
+          "prompt": "A stimulus table reports Country J has CBR = 35 and CDR = 15 (per 1,000), and asks for doubling time under the Rule of 70. Before looking at choices, compute the exact doubling time and name the arithmetic mistake that produces the trap distractor '3.5 years.'",
+          "hint": "Convert per-1,000 rates into a percentage first by dividing by 10.",
+          "answer": "NIR = (35 − 15) / 10 = 2.0%, so doubling time = 70 / 2.0 = 35 years. Dividing 70 directly by 20 (the per-1,000 gap without dividing by 10) yields the classic trap answer 3.5 years.",
+          "steps": [
+            "Compute CBR − CDR = 35 − 15 = 20 per 1,000.",
+            "Divide by 10 to convert to percent: NIR = 2.0%.",
+            "Apply Rule of 70: 70 / 2.0 = 35 years."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-multiple-choice-methods-c2",
+          "prompt": "A five-choice stem describes a fast-food brand replacing pork sausage with spiced lamb flatbreads when expanding into Southwest Asia. Name the exact diffusion type and distinguish it cleanly from contagious and relocation diffusion.",
+          "hint": "Focus on whether the underlying concept spreads intact or gets modified to fit local cultural taboos.",
+          "answer": "Stimulus diffusion: the underlying fast-food business model spreads while specific ingredients are modified to fit Islamic dietary taboos (halal/no pork). Contagious diffusion spreads a trait broadly unchanged; relocation diffusion requires physical migration of people carrying the trait.",
+          "steps": [
+            "Spot local adaptation of a global idea to overcome a cultural barrier -> stimulus diffusion.",
+            "Eliminate relocation (no mass migrant community moving) and pure contagious (trait was modified)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Drill 20 interleaved items in Mixed set 1 (20 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Drill urban and trade items in Mixed set 2 (20 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Study geographic models and formulas",
+              "ref": "guide:geographic-models-and-formulas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

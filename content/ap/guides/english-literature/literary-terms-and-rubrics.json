@@ -1,0 +1,147 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "literary-terms-and-rubrics",
+  "kind": "strategy",
+  "title": "Core literary terms and the 6-point essay rubrics",
+  "author": "elit-strategy-author",
+  "summary": "High-leverage literary vocabulary grouped by analytical function (character, narrative perspective, poetic structure, figurative language, irony/tone) paired with an exact breakdown of every row in the 6-point AP® English Literature rubric.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elit-literary-terms-and-rubrics-g1",
+      "alt": "Breakdown chart of the 6-point AP English Literature analytic rubric showing Row A Thesis (0 to 1 point), a four-step ascending ladder for Row B Evidence and Commentary (1 point general summary, 2 points specific details with uneven commentary, 3 points clear line of reasoning, 4 points uniformly cohesive craft-to-meaning analysis), and Row C Sophistication (0 to 1 point).",
+      "caption": "How the 6 raw points break down across Row A (Thesis), Row B (Evidence & Commentary), and Row C (Sophistication)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "rubric-ladder",
+      "title": "Mastering the 6-point analytic rubric",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "All three AP® English Literature essays are scored on a 0–6 scale made of three independent rows: Row A Thesis (0–1), Row B Evidence and Commentary (0–4), and Row C Sophistication (0–1). Understanding the exact threshold separating each Row B step—especially the jump from 2 to 3 and from 3 to 4—is the fastest lever for improving essay quality."
+        },
+        {
+          "type": "figure",
+          "id": "elit-literary-terms-and-rubrics-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Liminal self-scoring guide to the 6-point AP® English Literature rubric (for self- or teacher-guided practice only; not official College Board scoring).",
+          "head": [
+            "Rubric Row",
+            "Points",
+            "What Earns Full Credit",
+            "What Typically Costs the Point"
+          ],
+          "rows": [
+            [
+              "Row A: Thesis",
+              "0–1",
+              "Presents a defensible interpretation of the text(s) responding directly to the prompt—naming complexity or tension rather than merely listing devices.",
+              "Restating the prompt, summarizing plot without an arguable claim, or writing 'uses imagery and diction to show meaning.'"
+            ],
+            [
+              "Row B: Evidence & Commentary",
+              "0–4",
+              "1 pt: general summary; 2 pts: specific textual details with uneven/partial commentary; 3 pts: consistent explanation linking concrete evidence to a clear line of reasoning; 4 pts: uniformly cohesive, incisive craft-to-meaning analysis throughout.",
+              "Dropping quotes without unpacking words, organizing by plot recap, or jumping between disconnected observations."
+            ],
+            [
+              "Row C: Sophistication",
+              "0–1",
+              "Demonstrated consistently across the essay by illuminating complex tensions/ambiguities, situating interpretation in wider social/philosophical context, examining alternative readings, or writing with crisp, vivid stylistic command.",
+              "Tacking one lofty cliché onto the final sentence without sustaining nuance across the essay."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high-leverage-terms",
+      "title": "High-leverage literary terms that actually earn commentary points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Never memorize rare rhetorical labels just to name-drop them. AP® readers reward accurate explanation of function—even in plain English—far more than misapplied Latin jargon. Master the core craft vocabulary below and always pair every term with its specific interpretive effect."
+        },
+        {
+          "type": "table",
+          "caption": "Essential literary craft vocabulary across prose, drama, and poetry.",
+          "head": [
+            "Domain",
+            "Key Terms",
+            "Analytical Question to Ask"
+          ],
+          "rows": [
+            [
+              "Character & Contrast",
+              "Foil, epiphany, static vs. dynamic character, dramatic irony, hubris",
+              "How does a secondary character's choice expose blind spots or competing values in the protagonist?"
+            ],
+            [
+              "Narration & Voice",
+              "First-person retrospective, third-person limited, free indirect discourse, omniscient intrusive, unreliable narrator, frame narrative",
+              "How closely does the narrator align with the character—and where does ironic distance let readers see more than the character admits?"
+            ],
+            [
+              "Poetic Form & Rhythm",
+              "Petrarchan/Shakespearean sonnet, volta, blank verse, open form, enjambment, caesura, anaphora, meter",
+              "Where does line break, rhyme closure, or stanza pivot mirror emotional tension or sudden realization?"
+            ],
+            [
+              "Figurative Craft",
+              "Conceit / extended metaphor, personification, apostrophe, juxtaposition, allusion, symbol vs. motif",
+              "What exact associations does the figurative comparison transfer onto the literal subject—and how does it shift over the text?"
+            ],
+            [
+              "Tone & Complexity",
+              "Ambivalence, verbal irony, situational irony, paradox, understatement, mock-heroic satire",
+              "What two seemingly opposite attitudes coexist inside the speaker or narrator at once?"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Labeling any contrast 'irony' or calling every repeated word 'symbolism.'",
+          "fix": "Reserve 'irony' for a meaningful gap between expectation and reality (situational), surface statement and subtext (verbal), or audience knowledge and character blindness (dramatic). A symbol stands concretely for a broader abstract meaning that deepens across the text."
+        },
+        {
+          "type": "check",
+          "id": "elit-literary-terms-and-rubrics-c1",
+          "prompt": "Distinguish free indirect discourse from standard first-person narration, and explain why recognizing free indirect discourse matters on Q2 Prose Fiction Analysis.",
+          "hint": "Look at pronoun ('she/he' vs. 'I') alongside whose vocabulary and emotional inflections color the sentences.",
+          "answer": "First-person narration uses 'I' directly from the character's voice. Free indirect discourse stays in third person ('she', 'he') while absorbing the character's private idioms, exclamations, and biases without quotation marks—creating subtle ironic distance where readers feel both empathy and critical awareness.",
+          "steps": [
+            "Spot telltale markers: third-person pronouns paired with subjective exclamations ('Home!', 'Was that wise?', 'Everyone was so fond of Maria').",
+            "Analyze how that blend lets the author expose self-deception gently without lecturing."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Unit 5 review: Poetry II forms & conceits",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 8 review: Poetry III shifts & irony",
+              "ref": "guide:review-u8"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

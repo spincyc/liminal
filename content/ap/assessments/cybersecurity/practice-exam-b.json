@@ -1,0 +1,1412 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B: full-length May 2027 format",
+  "author": "cybersecurity-author",
+  "directions": "This second original Liminal full-length practice exam follows the May 2027 AP® Cybersecurity format with fresh scenarios: Section I has 60 multiple-choice questions (80 minutes, 70% weight) and Section II has 1 Device Security Analysis free-response question worth 12 practice points (50 minutes, 30% weight). No calculator is permitted. Record raw points by section and unit; Liminal does not convert practice tallies into AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-peb-f1",
+      "alt": "Zone diagram of Harbor Clinic moving from Public Zone (Waiting Room, Guest Wi-Fi 192.168.50.0/24) to Restricted Staff Zone (Badge Door, Clinical VLAN 20 10.40.10.0/24, WPA3-Enterprise) to High-Security Vault (Mantrap, Records VLAN 30 10.40.20.0/26, UPS, HVAC, CCTV).",
+      "caption": "Harbor Clinic physical and logical security zones."
+    },
+    {
+      "id": "cyb-peb-f2",
+      "alt": "Grouped bar chart titled Total Cryptographic Keys Required for n Hosts with y-axis 0 to 50 comparing Symmetric n(n-1)/2 and Asymmetric 2n across n=4 (6 vs 8), n=6 (15 vs 12), n=8 (28 vs 16), and n=10 (45 vs 20).",
+      "caption": "Key count growth for pairwise symmetric versus asymmetric cryptography."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-peb-s1",
+      "title": "Harbor Clinic Facility & Network Zones",
+      "text": "Harbor Clinic divides its building into three physical and logical zones shown below: a Public Zone with Guest Wi-Fi (`192.168.50.0/24`), a Restricted Staff Zone with Clinical VLAN 20 (`10.40.10.0/24`), and a High-Security Vault housing Records VLAN 30 (`10.40.20.0/26`). The clinic estimates an SLE of $50,000 and an ARO of 0.3 per year for an EHR server hardware failure.",
+      "figureIds": [
+        "cyb-peb-f1"
+      ]
+    },
+    {
+      "id": "cyb-peb-s2",
+      "title": "Harbor Clinic Internal Firewall ACL",
+      "text": "The internal segmentation firewall evaluates rules top-down on first match.\n```text\nRule  Action  Proto  Source            Destination       Dst Port\n1     DENY    ANY    192.168.50.0/24   10.40.0.0/16      ANY\n2     ALLOW   TCP    10.40.10.0/24     10.40.20.15/32    443\n3     DENY    TCP    10.40.10.0/24     10.40.20.15/32    22\n4     ALLOW   TCP    10.40.10.5/32     10.40.20.15/32    22\n5     DENY    ANY    ANY               ANY               ANY\n```"
+    },
+    {
+      "id": "cyb-peb-s3",
+      "title": "Clinic File Server Permissions & Badge Log",
+      "text": "```text\nPermissions  Owner     Group     Path\n-rw-rw----   ehr_svc   billing   /srv/ehr/claims.csv\n-rwxr-xr-x   root      root      /usr/bin/check-sync\n-rw-r-----   ehr_svc   auditors  /var/log/ehr-access.log\n-rwxrwxrwx   root      staff     /srv/ehr/export-job.sh\n\n19:40:12 UTC  DOOR_VAULT  BADGE_OK    emp=r_diaz   dir=IN\n19:40:27 UTC  DOOR_VAULT  HELD_OPEN   duration=22s alert=TAILGATE_RISK\n```"
+    },
+    {
+      "id": "cyb-peb-s4",
+      "title": "Cryptographic Key Scaling Comparison",
+      "text": "A hospital network planner compares total keys required for pairwise symmetric encryption versus asymmetric public-key cryptography across growing numbers of host systems.",
+      "figureIds": [
+        "cyb-peb-f2"
+      ]
+    },
+    {
+      "id": "cyb-peb-s5",
+      "title": "Device Security Analysis Packet: Clinical Server `harbor-ehr-01`",
+      "text": "Device: `harbor-ehr-01` (`10.40.20.30`, Records VLAN 30 server hosting patient intake web forms and local chart archives).\n\nHarbor Clinic Security Policy Excerpt:\n- Section 2.2: Remote Desktop (TCP 3389) to Records VLAN servers is prohibited from Guest Wi-Fi (`192.168.50.0/24`) and allowed only from Admin jump host `10.40.10.5` with MFA.\n- Section 4.1: Patient record files must restrict read/write strictly to the EHR service owner (`600`), and scheduled maintenance scripts must never be writable by non-owners.\n- Section 5.3: Web intake forms must encode rendered text to prevent script execution and retain encrypted offline backups separately from live servers.\n\nActive Segmentation Firewall ACL (Top-Down First Match):\n```\nRule  Action  Proto  Source            Destination       Dst Port\n1     ALLOW   TCP    10.40.10.0/24     10.40.20.30/32    443\n2     ALLOW   TCP    ANY               10.40.20.30/32    3389\n3     DENY    TCP    192.168.50.0/24   10.40.20.30/32    3389\n4     DENY    ANY    ANY               ANY               ANY\n```\n\nHost Permissions, Users, and Backup Summary:\n```\n-rw-r--r--  ehr_svc  staff    /srv/ehr/patient-intake.db\n-rwxrwxrwx  root     staff    /opt/ehr/nightly-clean.sh\nAccount     Role     MFA      Notes\ntemp_nurse  Admin    Disabled Temporary contractor account active 90 days past end date\nBackups     Stored on writable SMB share mapped directly to harbor-ehr-01\n```\n\nCorrelated Network, Auth, and Web Log Excerpt:\n```\n21:05:10 UTC  FW_ALLOW   rule=2  src=192.168.50.44  dst=10.40.20.30  dport=3389\n21:06:02 UTC  RDP_OK     user=temp_nurse  src=192.168.50.44  mfa=NONE\n21:07:18 UTC  FILE_READ  user=temp_nurse  path=/srv/ehr/patient-intake.db\n21:09:40 UTC  WEB_WARN   route=/intake/notes  event=UNENCODED_SCRIPT_RENDERED\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Answer all 60 questions. Choose the best answer for each question; there is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-peb-mc01",
+              "prompt": "Using the Harbor Clinic Facility & Network Zones summary, what is the Annualized Loss Expectancy (ALE) for an EHR server hardware failure?",
+              "choices": [
+                "$15,000",
+                "$20,000",
+                "$35,000",
+                "$50,000"
+              ],
+              "key": "A",
+              "rationale": "ALE multiplies SLE ($50,000) by ARO (0.3) to yield $15,000 expected yearly risk.",
+              "distractorNotes": {
+                "B": "$20,000 corresponds to ARO = 0.4 ($50,000 × 0.4) rather than the stated 0.3 annual occurrence rate.",
+                "C": "$35,000 corresponds to ARO = 0.7 ($50,000 × 0.7) or subtracting $15,000 from $50,000 instead of taking SLE × ARO.",
+                "D": "$50,000 is the unscaled single-incident SLE assuming ARO = 1.0 rather than multiplying by 0.3."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ],
+              "stimulusId": "cyb-peb-s1"
+            },
+            {
+              "id": "cyb-peb-mc02",
+              "prompt": "An attacker secretly reads unencrypted payroll spreadsheets from a misconfigured shared folder without altering or deleting any files. Which property of the CIA triad is directly breached?",
+              "choices": [
+                "Resilience, because battery backups failed during utility maintenance.",
+                "Availability, because payroll servers stopped responding to queries.",
+                "Integrity, because employee salary numbers were modified silently.",
+                "Confidentiality, because restricted payroll records were disclosed."
+              ],
+              "key": "D",
+              "rationale": "Unauthorized viewing of restricted data without modification or downtime violates confidentiality.",
+              "distractorNotes": {
+                "A": "Resilience and battery backup failures relate to physical availability, not silent reading of a shared payroll folder.",
+                "B": "Payroll servers stayed responsive and online throughout the exposure, so availability was not disrupted.",
+                "C": "No salary figures were altered or deleted during the incident, leaving data integrity intact."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc03",
+              "prompt": "A small bakery determines that replacing an aging display tablet costs less than buying a specialized endpoint sensor and documents its decision to absorb minor repair losses. Which risk strategy is chosen?",
+              "choices": [
+                "Risk acceptance.",
+                "Risk transference via insurance.",
+                "Risk avoidance by closing retail sales.",
+                "Risk elimination through dual hardware."
+              ],
+              "key": "A",
+              "rationale": "Consciously choosing to absorb low-impact residual loss when controls cost more than the risk defines risk acceptance.",
+              "distractorNotes": {
+                "B": "Risk transference shifts financial loss to an external insurer or contractor rather than absorbing minor repair bills internally.",
+                "C": "Risk avoidance stops the activity completely rather than continuing retail sales with the existing display tablet.",
+                "D": "Installing dual redundant hardware would mitigate outage risk rather than documenting a decision to absorb repair costs."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc04",
+              "prompt": "A state-backed espionage team targets aerospace defense contractors using custom stealth implants over several months to exfiltrate design blueprints. Which threat-actor category fits best?",
+              "choices": [
+                "Opportunistic novice running public scripts.",
+                "Advanced Persistent Threat (nation-state).",
+                "Accidental insider deleting a shared folder.",
+                "Local hacktivist defacing a public event calendar."
+              ],
+              "key": "B",
+              "rationale": "Well-resourced, covert, long-term espionage aligned with state objectives characterizes an Advanced Persistent Threat.",
+              "distractorNotes": {
+                "A": "Opportunistic novices run generic public exploit scripts rather than writing custom stealth implants for multi-month espionage.",
+                "C": "An accidental insider commits an unintentional mistake rather than executing sustained covert blueprint theft.",
+                "D": "Hacktivists seek public ideological visibility via defacements rather than quiet long-term aerospace espionage."
+              },
+              "topics": [
+                "CYB.1.THREAT_ACTORS_SURFACES"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc05",
+              "prompt": "Why does removing legacy browser plugins, closing unused firewall ports, and retiring stale demo sites lower breach likelihood?",
+              "choices": [
+                "It enforces biometric checks on server cabinets.",
+                "It lengthens symmetric encryption block sizes.",
+                "It shrinks the exposed attack surface.",
+                "It transfers compliance fines to third-party auditors."
+              ],
+              "key": "C",
+              "rationale": "Eliminating unneeded software components and entry points directly reduces the reachable attack surface.",
+              "distractorNotes": {
+                "A": "Removing software plugins and unused firewall ports hardens logical interfaces rather than adding biometric locks to cabinets.",
+                "B": "Disabling legacy plugins and ports removes entry points rather than altering symmetric cipher block sizes.",
+                "D": "Hardening systems lowers breach likelihood internally instead of shifting regulatory compliance fines to external auditors."
+              },
+              "topics": [
+                "CYB.1.THREAT_ACTORS_SURFACES"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc06",
+              "prompt": "An attacker sends targeted text messages posing as a delivery carrier to clinic staff, linking to a fake single-sign-on login page. Which social engineering method is used?",
+              "choices": [
+                "Shoulder surfing near a public reception printer.",
+                "Physical dumpster diving behind offices.",
+                "Tailgating through an interlocked mantrap.",
+                "Smishing targeting mobile staff."
+              ],
+              "key": "D",
+              "rationale": "Phishing delivered via SMS text messages to harvest credentials is classified as smishing.",
+              "distractorNotes": {
+                "A": "Shoulder surfing observes passwords over someone's shoulder in person rather than sending deceptive mobile text links.",
+                "B": "Dumpster diving retrieves discarded physical paperwork rather than texting fake delivery alerts to staff phones.",
+                "C": "Tailgating follows an employee through a physical security door rather than harvesting single-sign-on logins via SMS."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc07",
+              "prompt": "A fraudster compromises a trade-association news blog frequented by hospital IT staff so visiting the blog prompts a deceptive software update. What attack pattern is this?",
+              "choices": [
+                "Watering-hole attack.",
+                "Cold-call voice vishing.",
+                "USB parking-lot baiting.",
+                "Dumpster diving for printed memos."
+              ],
+              "key": "A",
+              "rationale": "A watering-hole attack compromises a site trusted by a specific target group rather than contacting individuals directly.",
+              "distractorNotes": {
+                "B": "Vishing manipulates victims over voice phone calls rather than booby-trapping an industry website they regularly visit.",
+                "C": "USB parking-lot baiting drops physical flash drives to spark curiosity rather than compromising a trusted news blog.",
+                "D": "Dumpster diving searches physical trash for confidential memos rather than infecting a web site's software update prompt."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc08",
+              "prompt": "Increasing a hexadecimal verification token from 3 hex digits (16^3) to 4 hex digits (16^4) multiplies the total possible token combinations by what factor?",
+              "choices": [
+                "4",
+                "8",
+                "16",
+                "64"
+              ],
+              "key": "C",
+              "rationale": "Each hexadecimal position adds 16 independent symbols, multiplying total combinations by 16.",
+              "distractorNotes": {
+                "A": "4 is the new total token length rather than the multiplicative increase from adding one base-16 digit.",
+                "B": "8 understates hexadecimal growth; each hex digit has 16 possible values (0–9, A–F), multiplying combinations by 16.",
+                "D": "64 equals 16 × 4 rather than 16^(4 − 3) = 16; adding a single hex position multiplies combinations by 16."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc09",
+              "prompt": "In a file system using Discretionary Access Control (DAC), who typically decides which other users may read or edit a newly created document?",
+              "choices": [
+                "Only a mandatory kernel clearance table.",
+                "The file's owner.",
+                "The external internet service provider.",
+                "An automated perimeter firewall appliance."
+              ],
+              "key": "B",
+              "rationale": "DAC permits resource owners to set and change access permissions on objects they own.",
+              "distractorNotes": {
+                "A": "Kernel-enforced mandatory clearance tables define Mandatory Access Control (MAC), where owners cannot set permissions.",
+                "C": "An external ISP routes internet packets and has no role in deciding local file-system permissions.",
+                "D": "A perimeter firewall filters network traffic between zones rather than assigning document access rights on a file system."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc10",
+              "prompt": "Why must offboarding procedures immediately revoke badges, VPN profiles, and cloud accounts on a contractor's final day?",
+              "choices": [
+                "Revoking accounts automatically encrypts older emails.",
+                "Active contractor logins slow down corporate Wi-Fi.",
+                "Orphaned accounts preserve unauthorized access paths.",
+                "Leaving old badges active triggers fire alarms."
+              ],
+              "key": "C",
+              "rationale": "Prompt deprovisioning eliminates stale credentials that former personnel or attackers could later abuse.",
+              "distractorNotes": {
+                "A": "Disabling departing accounts cuts off login access and does not retroactively encrypt older email messages.",
+                "B": "Dormant contractor accounts sit idle in the directory and do not degrade corporate wireless throughput.",
+                "D": "Active physical badges remain usable for unauthorized building entry rather than triggering facility fire alarms."
+              },
+              "topics": [
+                "CYB.1.ETHICS_LAWS_GOVERNANCE",
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc11",
+              "prompt": "Referring to the Harbor Clinic Facility & Network Zones diagram, how do the clinic's physical barriers align with its network security design?",
+              "choices": [
+                "The mantrap prevents guest Wi-Fi routers from assigning IPs.",
+                "Public waiting areas connect directly to the Records Vault VLAN.",
+                "Badge-locked staff doors remove the need for WPA3 encryption.",
+                "Higher physical access controls mirror stricter VLAN isolation."
+              ],
+              "key": "D",
+              "rationale": "Aligning physical zone progression with logical VLAN segmentation reinforces defense in depth across both domains.",
+              "distractorNotes": {
+                "A": "A doorway mantrap enforces physical entry control to the vault and has no effect on Guest Wi-Fi DHCP assignment.",
+                "B": "The diagram separates Public Zone Guest Wi-Fi from the High-Security Vault through intermediate Staff barriers and VLANs.",
+                "C": "Badge-locked doors protect physical spaces while WPA3-Enterprise remains necessary to protect wireless traffic in transit."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ],
+              "stimulusId": "cyb-peb-s1"
+            },
+            {
+              "id": "cyb-peb-mc12",
+              "prompt": "Why do organizations require two staff members to be present simultaneously when entering a cryptographic key vault (dual custody / two-person rule)?",
+              "choices": [
+                "No single individual can tamper with hardware unobserved.",
+                "Two staff members double HVAC airflow inside the vault.",
+                "Dual custody replaces electronic badge logging completely.",
+                "It allows visitors to enter without signing the visitor log."
+              ],
+              "key": "A",
+              "rationale": "Two-person integrity prevents a single insider from covertly stealing keys or modifying critical equipment.",
+              "distractorNotes": {
+                "B": "Having two personnel inside a key vault enforces human oversight rather than altering HVAC ventilation capacity.",
+                "C": "Dual custody works alongside electronic badge and biometric logging to record both individuals' presence.",
+                "D": "Two-person vault entry tightens access accountability and never waives visitor sign-in or escort requirements."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc13",
+              "prompt": "A clinic backup closet draws 800 W continuously and connects to a UPS rated for 4,800 Wh of usable energy. For how many hours can the UPS keep the closet online during an outage?",
+              "choices": [
+                "2 hours",
+                "3 hours",
+                "4 hours",
+                "6 hours"
+              ],
+              "key": "D",
+              "rationale": "Dividing usable energy (4,800 Wh) by continuous power draw (800 W) gives 6 hours of backup runtime.",
+              "distractorNotes": {
+                "A": "2 hours at 800 W uses only 1,600 Wh; dividing 4,800 Wh by 800 W yields 6 hours.",
+                "B": "3 hours at 800 W consumes 2,400 Wh, only half of the UPS's 4,800 Wh usable capacity.",
+                "C": "4 hours at 800 W consumes 3,200 Wh, leaving 1,600 Wh of battery energy unused."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc14",
+              "prompt": "During prolonged utility outages lasting more than a few hours, why do critical data centers pair short-term UPS batteries with an on-site standby generator?",
+              "choices": [
+                "Generators filter packets while UPS cools racks.",
+                "UPS covers switchover until the generator runs.",
+                "UPS batteries automatically refill diesel fuel tanks during storms.",
+                "Standby generators eliminate the need for clean-agent fire controls."
+              ],
+              "key": "B",
+              "rationale": "A UPS provides seamless instantaneous power without interruption while a generator supplies long-duration continuity.",
+              "distractorNotes": {
+                "A": "Generators supply electrical power and UPS units supply battery backup; neither filters network packets nor cools racks directly.",
+                "C": "UPS batteries bridge power electrically for minutes and have no mechanical connection to diesel fuel tanks.",
+                "D": "Standby generators sustain electrical availability during blackouts and never substitute for clean-agent fire suppression."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc15",
+              "prompt": "A lab replaces aging magnetic backup tapes that hold confidential clinical trial data. Which sanitization process uses a strong magnetic field to erase magnetic media permanently before disposal?",
+              "choices": [
+                "Disk defragmentation.",
+                "Quick file deletion.",
+                "Degaussing.",
+                "BIOS clock resetting."
+              ],
+              "key": "C",
+              "rationale": "Degaussing applies an intense magnetic field to randomize magnetic storage domains on tapes and spinning hard drives.",
+              "distractorNotes": {
+                "A": "Disk defragmentation rearranges file fragments on spinning drives for read performance without erasing confidential data.",
+                "B": "Quick file deletion removes directory pointers only, leaving magnetic tape or disk blocks intact for recovery.",
+                "D": "Resetting a BIOS clock alters system time settings without touching data recorded on magnetic backup tapes."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc16",
+              "prompt": "Why should privacy screen filters and automatic short idle screen locks be enforced on front-desk reception monitors?",
+              "choices": [
+                "They automatically purge temporary files on reboot.",
+                "They encrypt Ethernet frames traveling to the core switch.",
+                "They block phishing attachments from reaching clinic email.",
+                "They prevent shoulder surfing and opportunistic walk-up viewing."
+              ],
+              "key": "D",
+              "rationale": "Privacy filters restrict off-angle visibility and idle locks prevent unattended console access in public areas.",
+              "distractorNotes": {
+                "A": "Privacy screen filters and idle locks protect visual and console access without purging temporary OS files on reboot.",
+                "B": "Screen privacy accessories shield monitor viewing angles rather than encrypting Layer 2 Ethernet frames.",
+                "C": "Display filters and idle screen locks operate at the physical console and cannot filter incoming phishing emails."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS",
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc17",
+              "prompt": "In the Clinic File Server Permissions & Badge Log, how many seconds elapsed between employee `r_diaz`'s badge entry and the `HELD_OPEN` alert?",
+              "choices": [
+                "12 seconds",
+                "15 seconds",
+                "22 seconds",
+                "27 seconds"
+              ],
+              "key": "B",
+              "rationale": "Subtracting 19:40:12 from 19:40:27 gives 15 seconds before the held-open door threshold alerted.",
+              "distractorNotes": {
+                "A": "12 is the seconds value of the initial BADGE_OK timestamp (19:40:12) rather than the elapsed interval.",
+                "C": "22 seconds is the duration logged inside the HELD_OPEN event rather than the difference between 19:40:12 and 19:40:27.",
+                "D": "27 is the seconds value of the HELD_OPEN timestamp (19:40:27) before subtracting the 19:40:12 badge scan."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ],
+              "stimulusId": "cyb-peb-s3"
+            },
+            {
+              "id": "cyb-peb-mc18",
+              "prompt": "Why is correlating electronic badge logs with motion-triggered video surveillance stronger than reviewing badge logs alone?",
+              "choices": [
+                "Video verifies whether anyone tailgated behind a swipe.",
+                "Cameras lock doors whenever firewalls drop traffic.",
+                "Surveillance footage replaces cryptographic hashing of forensic drives.",
+                "Video feeds prevent HVAC compressors from overheating overnight."
+              ],
+              "key": "A",
+              "rationale": "Badge logs record credential presentations, whereas camera footage verifies actual physical occupancy and tailgating.",
+              "distractorNotes": {
+                "B": "Surveillance cameras provide detective visual verification rather than actuating door locks from firewall drop events.",
+                "C": "Video monitoring records physical entry and never replaces SHA-256 integrity hashing of forensic disk clones.",
+                "D": "CCTV footage documents room access and cannot monitor or prevent mechanical HVAC compressor overheating."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc19",
+              "prompt": "Using the Harbor Clinic Facility & Network Zones diagram, how many usable host IPv4 addresses are available on Guest Wi-Fi (`192.168.50.0/24`)?",
+              "choices": [
+                "62",
+                "126",
+                "254",
+                "256"
+              ],
+              "key": "C",
+              "rationale": "A /24 subnet provides 256 addresses; removing network and broadcast addresses leaves 254 usable host addresses.",
+              "distractorNotes": {
+                "A": "62 usable hosts belongs to a /26 subnet (such as Records VLAN 30's 10.40.20.0/26), not Guest Wi-Fi's /24.",
+                "B": "126 usable hosts belongs to a /25 subnet (2^7 − 2), which has half the address space of a /24 subnet.",
+                "D": "256 is the total IP address count of a /24 block (2^8) before subtracting the network and broadcast addresses."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ],
+              "stimulusId": "cyb-peb-s1"
+            },
+            {
+              "id": "cyb-peb-mc20",
+              "prompt": "How many usable host IPv4 addresses are available in a `/28` point-to-point administrative management subnet?",
+              "choices": [
+                "14",
+                "16",
+                "30",
+                "62"
+              ],
+              "key": "A",
+              "rationale": "A /28 prefix leaves 4 host bits (16 total addresses); subtracting 2 reserved addresses yields 14 usable hosts.",
+              "distractorNotes": {
+                "B": "16 is the total IP count in a /28 block (2^4) before subtracting the reserved network and broadcast addresses.",
+                "C": "30 usable hosts belongs to a /27 subnet (2^5 − 2), which leaves 5 host bits instead of 4.",
+                "D": "62 usable hosts belongs to a /26 subnet (2^6 − 2), four times larger than a /28 management block."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc21",
+              "prompt": "Using the Harbor Clinic Internal Firewall ACL, how does the firewall handle an SSH packet (TCP 22) sent from admin workstation `10.40.10.5` to `10.40.20.15`?",
+              "choices": [
+                "Allowed by Rule 4 because `10.40.10.5` is listed specifically.",
+                "Denied by Rule 3 because Rule 3 shadows Rule 4.",
+                "Allowed by Rule 2 because the source lies in `10.40.10.0/24`.",
+                "Denied by Rule 1 because all `10.40` traffic is blocked."
+              ],
+              "key": "B",
+              "rationale": "Because Rule 3 denies TCP 22 from the whole `10.40.10.0/24` subnet before Rule 4 runs, `10.40.10.5` is blocked.",
+              "distractorNotes": {
+                "A": "Evaluation stops at Rule 3 (DENY TCP 10.40.10.0/24 -> 10.40.20.15/32:22) before ever reaching host Rule 4.",
+                "C": "Rule 2 matches destination port 443 only, so an SSH packet targeting TCP port 22 does not match Rule 2.",
+                "D": "Rule 1 blocks only source subnet 192.168.50.0/24 (Guest Wi-Fi) toward 10.40.0.0/16, not source 10.40.10.5."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-peb-s2"
+            },
+            {
+              "id": "cyb-peb-mc22",
+              "prompt": "In the Harbor Clinic Internal Firewall ACL, which single edit allows SSH from `10.40.10.5` to `10.40.20.15` while continuing to block SSH from every other host in `10.40.10.0/24`?",
+              "choices": [
+                "Change Rule 2 port to ANY.",
+                "Delete Rule 1 at the top.",
+                "Move Rule 4 above Rule 3.",
+                "Remove Rule 5 from the table."
+              ],
+              "key": "C",
+              "rationale": "Placing the specific host allow rule ahead of the broader subnet deny rule lets `10.40.10.5` match first.",
+              "distractorNotes": {
+                "A": "Changing Rule 2 port to ANY would permit SSH (and every other port) from all hosts in 10.40.10.0/24, breaking least privilege.",
+                "B": "Deleting Rule 1 opens Guest Wi-Fi (192.168.50.0/24) toward internal subnets without fixing Rule 3 shadowing Rule 4.",
+                "D": "Removing catch-all Rule 5 does nothing to fix Rule 3 blocking 10.40.10.5 before Rule 4 is evaluated."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-peb-s2"
+            },
+            {
+              "id": "cyb-peb-mc23",
+              "prompt": "In the Harbor Clinic Internal Firewall ACL, what happens to an HTTPS packet (TCP 443) sent from a guest tablet at `192.168.50.19` to clinical workstation `10.40.10.8`?",
+              "choices": [
+                "Denied only when it reaches Rule 5 at the bottom.",
+                "Allowed by Rule 2 because TCP 443 is permitted.",
+                "Allowed by Rule 4 because it is internal traffic.",
+                "Denied immediately by Rule 1."
+              ],
+              "key": "D",
+              "rationale": "Rule 1 blocks all protocols from `192.168.50.0/24` toward `10.40.0.0/16` on first match.",
+              "distractorNotes": {
+                "A": "First-match evaluation drops the packet immediately at Rule 1 rather than falling all the way to Rule 5.",
+                "B": "Rule 2 applies only to source 10.40.10.0/24 targeting 10.40.20.15/32 and is never reached after Rule 1 matches.",
+                "C": "Rule 4 allows SSH from 10.40.10.5/32 only and is never evaluated because Guest Wi-Fi traffic hits Rule 1 first."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-peb-s2"
+            },
+            {
+              "id": "cyb-peb-mc24",
+              "prompt": "Why should organizations migrate remote administration from Telnet (TCP 23) and plain FTP (TCP 21) to SSH (TCP 22) and SFTP?",
+              "choices": [
+                "SSH and SFTP encrypt credentials and payloads in transit.",
+                "Telnet and FTP skip private RFC 1918 subnets.",
+                "SSH removes the need to apply operating-system security patches.",
+                "SFTP automatically scans uploaded files for software logic bugs."
+              ],
+              "key": "A",
+              "rationale": "Cleartext legacy protocols expose passwords and commands to passive sniffing, whereas SSH/SFTP encrypt sessions.",
+              "distractorNotes": {
+                "B": "Telnet and FTP operate over private RFC 1918 subnets just like public networks; their flaw is sending data in cleartext.",
+                "C": "Using encrypted SSH protects credentials in transit but never removes the need to patch OS or OpenSSH flaws.",
+                "D": "SFTP encrypts file transfers over SSH rather than scanning uploaded files for software logic defects."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc25",
+              "prompt": "Why is configuring MAC address filtering alone insufficient to secure a corporate wireless network?",
+              "choices": [
+                "Wireless routers cannot store more than two MAC entries.",
+                "Attackers can sniff allowed MAC addresses and spoof them easily.",
+                "MAC filtering encrypts traffic only on UDP port 53.",
+                "Managed laptops cannot transmit Ethernet MAC frames over Wi-Fi."
+              ],
+              "key": "B",
+              "rationale": "MAC addresses travel unencrypted in wireless headers and are trivially spoofed in software.",
+              "distractorNotes": {
+                "A": "Enterprise access points easily store large MAC lists; the security weakness is that MAC addresses are unencrypted and spoofable.",
+                "C": "MAC filtering checks Layer 2 hardware addresses for association and provides no encryption on DNS or any other port.",
+                "D": "Wi-Fi frames carry standard 48-bit MAC headers natively, which is precisely how sniffers observe and clone allowed addresses."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc26",
+              "prompt": "What primary benefit does deploying a jump host (bastion server) with MFA provide for administrative access to sensitive database VLANs?",
+              "choices": [
+                "Disabling TLS certificates between application tiers to lower latency.",
+                "Keeping database ports open to the internet.",
+                "Centralizing MFA, logging, and tightly scoped access paths.",
+                "Eliminating file-permission enforcement on the database operating system."
+              ],
+              "key": "C",
+              "rationale": "A hardened bastion funnels privileged access through one monitored, MFA-enforced chokepoint rather than exposing internal hosts broadly.",
+              "distractorNotes": {
+                "A": "A bastion host centralizes administrative access without disabling TLS encryption between application and database tiers.",
+                "B": "Deploying a jump host lets administrators keep database ports closed to the internet rather than exposing them publicly.",
+                "D": "Operating-system file permissions on database servers remain essential under defense in depth alongside a bastion host."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY",
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc27",
+              "prompt": "How does an inline Network Intrusion Prevention System (NIPS) differ functionally from a passive Network Intrusion Detection System (NIDS)?",
+              "choices": [
+                "A NIDS decrypts offline hard drives after system retirement.",
+                "A NIDS blocks packets directly without generating log alerts.",
+                "A NIPS runs solely on disconnected forensic analysis laptops.",
+                "A NIPS sits inline and can drop malicious traffic actively."
+              ],
+              "key": "D",
+              "rationale": "Inline IPS sensors can actively block or reset offending traffic flows, whereas passive IDS sensors only inspect copies and alert.",
+              "distractorNotes": {
+                "A": "A NIDS monitors live mirrored network traffic rather than decrypting retired offline hard drives.",
+                "B": "A passive NIDS generates alerts without dropping packets inline; active blocking is what defines an inline NIPS.",
+                "C": "An inline NIPS sits directly inside the live network forwarding path rather than running offline on a forensic laptop."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc28",
+              "prompt": "A network analyst inspecting DNS logs notices a single internal workstation issuing 600 unique, unusually long random-looking subdomain queries per minute to an unfamiliar domain. What risk does this pattern suggest?",
+              "choices": [
+                "Covert DNS tunneling for command or data exfiltration.",
+                "Routine news homepage lookup.",
+                "Normal NTP clock synchronization against campus time servers.",
+                "Scheduled clean-agent fire-panel health heartbeats."
+              ],
+              "key": "A",
+              "rationale": "High-volume, high-entropy subdomain lookups often encode command channels or exfiltrated data inside DNS requests.",
+              "distractorNotes": {
+                "B": "Loading a news homepage issues a modest set of normal domain lookups rather than 600 random high-entropy subdomains per minute.",
+                "C": "NTP synchronization contacts configured campus time servers periodically over UDP 123 without rapid random DNS queries.",
+                "D": "Fire-panel heartbeats communicate with internal facility monitoring systems rather than querying random external subdomains."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc29",
+              "prompt": "Why does placing sensitive traffic on switched Ethernet with VLAN segmentation reduce passive sniffing compared with an old shared hub?",
+              "choices": [
+                "Switches encrypt every Ethernet frame.",
+                "Switches send unicast frames only to target ports in a VLAN.",
+                "Shared hubs block all ARP traffic between connected hosts.",
+                "VLANs eliminate the need for HTTPS on public web portals."
+              ],
+              "key": "B",
+              "rationale": "Layer-2 switches isolate unicast frames per port and separate broadcast domains across VLANs, limiting casual eavesdropping.",
+              "distractorNotes": {
+                "A": "Standard Ethernet switching forwards frames selectively based on MAC tables without encrypting frame payloads.",
+                "C": "Shared hubs repeat all frames including ARP broadcasts to every connected port rather than blocking ARP.",
+                "D": "Switched VLANs isolate local broadcast domains while HTTPS/TLS remains vital to protect data across networks and endpoints."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc30",
+              "prompt": "An attacker on an open airport network intercepts a user's unencrypted connection, acting as a hidden relay between the user and a remote site to read and modify traffic. Which attack is occurring?",
+              "choices": [
+                "Stored database SQL injection.",
+                "Offline magnetic tape degaussing.",
+                "On-path (Man-in-the-Middle) interception.",
+                "Scheduled backup snapshot pruning."
+              ],
+              "key": "C",
+              "rationale": "Positioning between two communicating endpoints to inspect or alter traffic defines an on-path (MitM) attack.",
+              "distractorNotes": {
+                "A": "SQL injection targets backend database queries through web inputs rather than relaying airport Wi-Fi traffic.",
+                "B": "Magnetic tape degaussing is a physical media-sanitization technique rather than an active network interception attack.",
+                "D": "Backup snapshot pruning is a routine storage retention task rather than intercepting and altering live user connections."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc31",
+              "prompt": "How does enabling Port Security (limiting MAC addresses per switch port) defend a campus office against unauthorized hardware plug-ins?",
+              "choices": [
+                "It blocks phishing emails from reaching office mail servers.",
+                "It encrypts Wi-Fi frames with WPA3 keys.",
+                "It patches operating-system kernel flaws on connected laptops.",
+                "It restricts switch ports when unknown MAC addresses attach."
+              ],
+              "key": "D",
+              "rationale": "Switch port security binds expected MAC counts or addresses to physical jacks, blocking rogue switches or unauthorized devices.",
+              "distractorNotes": {
+                "A": "Switch Port Security enforces Layer 2 MAC limits on physical jacks and does not inspect or filter phishing emails.",
+                "B": "Port Security operates on wired Ethernet switch ports rather than managing wireless WPA3 encryption keys.",
+                "C": "Limiting MAC addresses on switch ports blocks rogue hardware plug-ins rather than patching OS kernels."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc32",
+              "prompt": "What happens if an organization allows its public web portal's TLS leaf certificate to expire without timely renewal?",
+              "choices": [
+                "Browsers show trust warnings and block seamless HTTPS.",
+                "The web server switches users to SSH 22.",
+                "The underlying SQL database immediately deletes customer tables.",
+                "Local firewalls disable all outbound DNS queries across the LAN."
+              ],
+              "key": "A",
+              "rationale": "Clients validate certificate validity periods during the TLS handshake and warn or refuse connections once expiry passes.",
+              "distractorNotes": {
+                "B": "Web servers do not redirect HTTPS visitors to SSH port 22 when a TLS certificate expires.",
+                "C": "An expired leaf certificate breaks TLS trust validation in browsers without touching or deleting backend SQL tables.",
+                "D": "Certificate expiration on a web server affects HTTPS clients rather than disabling outbound LAN DNS on local firewalls."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc33",
+              "prompt": "Why do modern web deployments disable legacy SSL 3.0 and TLS 1.0/1.1 in favor of TLS 1.2 and TLS 1.3?",
+              "choices": [
+                "TLS 1.3 requires no digital certificates from any authority.",
+                "Older versions have broken ciphers and downgrade weaknesses.",
+                "Legacy SSL protocols cannot operate over TCP port 443.",
+                "Newer TLS versions eliminate server-side input validation."
+              ],
+              "key": "B",
+              "rationale": "Deprecated transport protocols carry known cryptographic weaknesses and lack modern authenticated encryption and forward secrecy.",
+              "distractorNotes": {
+                "A": "TLS 1.3 still relies on X.509 certificates signed by trusted Certificate Authorities to authenticate servers.",
+                "C": "Legacy SSL 3.0 and TLS 1.0/1.1 all operated over TCP port 443; they were retired because of cryptographic flaws.",
+                "D": "Transport encryption via TLS 1.2/1.3 protects traffic in transit and never eliminates server-side input validation."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc34",
+              "prompt": "In the Clinic File Server Permissions & Badge Log, what numeric `chmod` mode matches `/srv/ehr/claims.csv` (`-rw-rw----`)?",
+              "choices": [
+                "600",
+                "640",
+                "660",
+                "664"
+              ],
+              "key": "C",
+              "rationale": "Owner `rw-` (6), group `rw-` (6), and others `---` (0) correspond directly to octal 660.",
+              "distractorNotes": {
+                "A": "600 translates to -rw-------, omitting the group read-and-write permissions granted to billing.",
+                "B": "640 translates to -rw-r-----, giving the billing group read-only access instead of read-and-write (rw-).",
+                "D": "664 translates to -rw-rw-r--, granting read access to others even though the final triplet is ---."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ],
+              "stimulusId": "cyb-peb-s3"
+            },
+            {
+              "id": "cyb-peb-mc35",
+              "prompt": "Based on the Clinic File Server Permissions & Badge Log, which file represents the most severe local privilege-escalation weakness?",
+              "choices": [
+                "`/usr/bin/check-sync`, writable strictly by `root`.",
+                "`/var/log/ehr-access.log`, readable only by `ehr_svc` and `auditors`.",
+                "`/srv/ehr/export-job.sh`, owned by `root` yet writable by every user.",
+                "`/srv/ehr/claims.csv`, denying all access to non-group users."
+              ],
+              "key": "C",
+              "rationale": "A root-owned executable script set to `777` lets any local account inject unauthorized commands if executed with root rights.",
+              "distractorNotes": {
+                "A": "/usr/bin/check-sync is mode 755 (-rwxr-xr-x) writable only by root, so standard users cannot tamper with its code.",
+                "B": "/var/log/ehr-access.log is mode 640 (-rw-r-----), properly scoped to ehr_svc writes and auditors reads only.",
+                "D": "/srv/ehr/claims.csv is mode 660 (-rw-rw----), denying all access outside ehr_svc and the billing group."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ],
+              "stimulusId": "cyb-peb-s3"
+            },
+            {
+              "id": "cyb-peb-mc36",
+              "prompt": "Why should administrators enable host-based firewalls on individual laptops even when the office already has a perimeter firewall?",
+              "choices": [
+                "Enabling host firewalls removes the need for OS security patching.",
+                "Perimeter firewalls cannot filter TCP ports below 1024.",
+                "Host firewalls automatically sanitize retired SSD storage drives.",
+                "Laptops roam onto untrusted networks and face lateral LAN threats."
+              ],
+              "key": "D",
+              "rationale": "Host firewalls enforce defense in depth when devices leave the office perimeter or encounter compromised peers on the same subnet.",
+              "distractorNotes": {
+                "A": "Host firewalls filter network packets and never replace applying operating-system security patches to vulnerable software.",
+                "B": "Perimeter firewalls routinely filter well-known ports below 1024; host firewalls add protection off-network and east-west.",
+                "C": "A host firewall enforces runtime packet rules and plays no role in sanitizing retired SSD drives."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc37",
+              "prompt": "Why is running an end-of-life operating system that no longer receives vendor security updates a major organizational risk?",
+              "choices": [
+                "Newly discovered vulnerabilities remain permanently unpatched.",
+                "End-of-life systems automatically delete local user documents.",
+                "End-of-life operating systems automatically disable all local TLS encryption.",
+                "Older operating systems disable hardware MAC addresses."
+              ],
+              "key": "A",
+              "rationale": "Without security patches, publicly disclosed flaws stay exploitable indefinitely, requiring upgrades or strict isolation.",
+              "distractorNotes": {
+                "B": "End-of-life operating systems continue booting and reading files normally; the danger is unpatched security flaws.",
+                "C": "Existing TLS libraries keep functioning after end-of-life; the risk is that newly found flaws in the OS and crypto libraries go unpatched.",
+                "D": "Hardware network-interface MAC addresses remain functional regardless of whether an operating system receives patches."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc38",
+              "prompt": "An IT team enables full-disk encryption backed by a hardware Trusted Platform Module (TPM) on every field laptop. Which threat does this primarily mitigate?",
+              "choices": [
+                "Real-time phishing emails sent to active employee inboxes.",
+                "Offline data reading if a powered-off laptop is stolen.",
+                "Distributed denial-of-service traffic hitting public web portals.",
+                "SQL injection flaws inside external cloud web APIs."
+              ],
+              "key": "B",
+              "rationale": "TPM-backed full-disk encryption protects stored data at rest so physical theft of the device or drive does not expose files.",
+              "distractorNotes": {
+                "A": "Full-disk encryption protects stored data while powered off and does not filter live phishing emails on unlocked laptops.",
+                "C": "DDoS floods overwhelm public web portals at the network layer and are unrelated to laptop TPM disk encryption.",
+                "D": "SQL injection is an application-layer query flaw on web APIs unaffected by endpoint full-disk encryption."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc39",
+              "prompt": "What security risk arises from 'privilege creep' as an employee transfers across three departments over four years without periodic access reviews?",
+              "choices": [
+                "System clocks drift out of sync with NTP time servers.",
+                "The user loses access to current email.",
+                "Accounts retain unneeded permissions from past roles.",
+                "Backup snapshots grow smaller due to missing group memberships."
+              ],
+              "key": "C",
+              "rationale": "Retaining legacy permissions from prior roles violates least privilege and expands impact if the account is compromised.",
+              "distractorNotes": {
+                "A": "Accumulated role permissions affect identity governance and authorization rather than causing NTP clock drift.",
+                "B": "Privilege creep causes accounts to accumulate excessive old permissions rather than stripping away current email access.",
+                "D": "Extra group memberships widen an account's access footprint and have no effect on shrinking backup snapshot size."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc40",
+              "prompt": "Why does deploying a dedicated Password Manager with unique random passwords reduce the blast radius of an external website breach?",
+              "choices": [
+                "Password vaults automatically patch operating-system kernel bugs.",
+                "Password managers prevent websites from hashing user credentials.",
+                "Unique passwords eliminate the need for TLS encryption in browsers.",
+                "A leaked password from one site cannot unlock any other account."
+              ],
+              "key": "D",
+              "rationale": "Eliminating password reuse defeats credential stuffing across unrelated corporate and personal accounts.",
+              "distractorNotes": {
+                "A": "Password managers generate and store unique credentials rather than patching operating-system kernel vulnerabilities.",
+                "B": "Websites still hash submitted passwords server-side regardless of whether the user stores them in a password manager.",
+                "C": "Unique credentials reduce reuse risk while TLS encryption remains essential to protect passwords in transit."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc41",
+              "prompt": "An endpoint log records a web browser spawning a command shell that immediately attempts to read system credential files. What does this unusual parent-child process chain indicate?",
+              "choices": [
+                "Likely endpoint exploitation or malicious code execution.",
+                "Normal browser bookmark synchronization after startup.",
+                "Routine automatic printer driver calibration.",
+                "Expected UPS battery self-test status reporting."
+              ],
+              "key": "A",
+              "rationale": "Unexpected process ancestry—such as a browser launching shells targeting credential stores—is a high-confidence endpoint anomaly.",
+              "distractorNotes": {
+                "B": "Bookmark sync runs inside the browser's own process over HTTPS without spawning command shells to read credential files.",
+                "C": "Printer driver calibration runs through print spooler services rather than a web browser launching a command shell.",
+                "D": "UPS battery self-tests are handled by power-management daemons, never by a browser reading system credentials."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc42",
+              "prompt": "How does a keylogger primarily threaten an enterprise workstation?",
+              "choices": [
+                "Flooding external routers with malformed ICMP echoes.",
+                "Silently recording typed credentials and sensitive text.",
+                "Overheating server racks by disabling HVAC thermostats.",
+                "Physically shredding magnetic backup tapes on schedule."
+              ],
+              "key": "B",
+              "rationale": "Keyloggers capture user input stealthily, exposing passwords, messages, and confidential information.",
+              "distractorNotes": {
+                "A": "Flooding routers with ICMP echoes is a volumetric network denial-of-service attack, not endpoint keystroke capture.",
+                "C": "Keyloggers monitor user input covertly in software or hardware rather than altering facility HVAC thermostats.",
+                "D": "Shredding magnetic backup tapes is a physical media-disposal process unrelated to capturing typed credentials."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc43",
+              "prompt": "Why should endpoint logs be forwarded continuously to a hardened, centralized log collector rather than kept solely on local workstation disks?",
+              "choices": [
+                "Forwarding logs disables malware execution automatically.",
+                "Central collectors skip disk encryption.",
+                "Attackers cannot easily wipe centralized copies.",
+                "Remote log servers eliminate the need for endpoint patching."
+              ],
+              "key": "C",
+              "rationale": "Off-host log shipping preserves tamper-resistant evidence even if a compromised endpoint's local logs are cleared.",
+              "distractorNotes": {
+                "A": "Centralized log forwarding preserves detective evidence off-host without directly blocking malware execution on endpoints.",
+                "B": "Log collectors protect audit trails centrally and never remove the need for disk encryption on endpoints or servers.",
+                "D": "Shipping logs off-host aids detection and forensics but does not substitute for timely endpoint software patching."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE",
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc44",
+              "prompt": "A warehouse deploys 50 smart cameras that shipped with identical factory administrator passwords and open telnet ports. What are the two most urgent hardening actions before connecting them?",
+              "choices": [
+                "Expose camera admin panels directly to the internet for mobile viewing.",
+                "Connect cameras to finance VLANs directly.",
+                "Turn off camera firmware updates permanently to avoid reboots.",
+                "Change defaults, close telnet, and isolate on an IoT VLAN."
+              ],
+              "key": "D",
+              "rationale": "Eliminating factory credentials, closing legacy ports, and segmenting IoT hardware prevent rapid automated botnet takeover.",
+              "distractorNotes": {
+                "A": "Exposing camera admin panels with factory passwords directly to the internet guarantees immediate automated compromise.",
+                "B": "Placing unhardened cameras on the finance VLAN lets an attacker pivot directly from a compromised camera to accounting hosts.",
+                "C": "Permanently disabling firmware updates leaves known embedded vulnerabilities unpatched indefinitely."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc45",
+              "prompt": "Why do mobile security baselines prohibit 'jailbroken' or 'rooted' smartphones from accessing corporate email and VPNs?",
+              "choices": [
+                "Bypassed OS sandboxing and integrity checks weaken app isolation.",
+                "Rooted devices cannot connect to WPA3 wireless access points.",
+                "Jailbreaking disables the phone's cellular radio antenna.",
+                "Unmodified phones never require screen lock passcodes."
+              ],
+              "key": "A",
+              "rationale": "Rooting or jailbreaking removes platform security boundaries, allowing untrusted apps to access protected enterprise data.",
+              "distractorNotes": {
+                "B": "Rooted or jailbroken phones can still associate with WPA3 Wi-Fi networks; the risk is broken OS security isolation.",
+                "C": "Jailbreaking alters software privilege controls rather than disabling the handset's cellular radio hardware.",
+                "D": "Unmodified managed phones still require strong screen-lock passcodes and encryption under mobile security baselines."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc46",
+              "prompt": "During incident eradication on a compromised workstation, why is rebuilding from a trusted clean OS image generally safer than deleting only one suspicious executable?",
+              "choices": [
+                "Reimaging takes less network bandwidth.",
+                "Hidden persistence may survive partial manual cleanup.",
+                "Deleting one file automatically rotates all cloud API secrets.",
+                "Clean images skip the need to verify backups before restoration."
+              ],
+              "key": "B",
+              "rationale": "Rebuilding from known-good media removes concealed persistence mechanisms that partial file removal can miss.",
+              "distractorNotes": {
+                "A": "Downloading and applying a full golden OS image uses more bandwidth than deleting one file, but guarantees clean eradication.",
+                "C": "Deleting a local executable does not rotate cloud API secrets; exposed credentials must be revoked and reissued explicitly.",
+                "D": "Even after rebuilding from a clean OS image, responders must still verify backup integrity before restoring user data."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc47",
+              "prompt": "Why must forensic responders work on a verified copy of a seized disk image rather than directly on the original drive?",
+              "choices": [
+                "Copying a drive automatically decrypts protected user vaults.",
+                "Original drives fail in forensic tools.",
+                "To keep original media unaltered for admissibility.",
+                "Working on copies avoids computing cryptographic SHA-256 hashes."
+              ],
+              "key": "C",
+              "rationale": "Analyzing a write-blocked clone keeps original storage pristine while hash comparisons confirm bit-exact fidelity.",
+              "distractorNotes": {
+                "A": "Bit-for-bit forensic cloning copies encrypted volumes as-is without automatically decrypting protected vaults.",
+                "B": "Forensic software can read original drives directly, yet examiners avoid doing so to prevent accidental writes or alteration.",
+                "D": "Cloning actually requires computing and matching SHA-256 hashes on both original and copied images to prove fidelity."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc48",
+              "prompt": "Referring to the Cryptographic Key Scaling Comparison chart, how many more keys does pairwise symmetric keying require than asymmetric keying when `n = 10` hosts communicate?",
+              "choices": [
+                "10",
+                "20",
+                "25",
+                "45"
+              ],
+              "key": "C",
+              "rationale": "At n = 10, pairwise symmetric requires 45 keys and asymmetric requires 20 keys, a difference of 25 keys.",
+              "distractorNotes": {
+                "A": "10 is the number of hosts n rather than the difference between 45 symmetric keys and 20 asymmetric keys.",
+                "B": "20 is the total number of asymmetric keys (2n) at n = 10 rather than the difference 45 − 20 = 25.",
+                "D": "45 is the total number of pairwise symmetric keys n(n − 1)/2 at n = 10 before subtracting the 20 asymmetric keys."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ],
+              "stimulusId": "cyb-peb-s4"
+            },
+            {
+              "id": "cyb-peb-mc49",
+              "prompt": "Based on the Cryptographic Key Scaling Comparison chart, at which displayed host count does pairwise symmetric keying require FEWER total keys than asymmetric keying?",
+              "choices": [
+                "4",
+                "6",
+                "8",
+                "10"
+              ],
+              "key": "A",
+              "rationale": "At n = 4, symmetric requires 6 keys versus 8 for asymmetric; at n = 6 and above, quadratic symmetric growth surpasses linear asymmetric growth.",
+              "distractorNotes": {
+                "B": "At n = 6, pairwise symmetric requires 15 keys, which already exceeds the 12 keys needed for asymmetric keying.",
+                "C": "At n = 8, symmetric requires 28 keys versus 16 for asymmetric, so symmetric already requires more keys.",
+                "D": "At n = 10, symmetric requires 45 keys versus 20 for asymmetric, the widest surplus shown on the chart."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ],
+              "stimulusId": "cyb-peb-s4"
+            },
+            {
+              "id": "cyb-peb-mc50",
+              "prompt": "If Alice wants to send a confidential document to Bob using asymmetric public-key encryption so only Bob can read it, which key must Alice use to encrypt the message?",
+              "choices": [
+                "Alice's public key.",
+                "Alice's private key.",
+                "Bob's private key.",
+                "Bob's public key."
+              ],
+              "key": "D",
+              "rationale": "Encrypting with the recipient's public key ensures only the holder of the matching private key (Bob) can decrypt it.",
+              "distractorNotes": {
+                "A": "Encrypting with Alice's public key means only Alice could decrypt it with her own private key, leaving Bob unable to read it.",
+                "B": "Encrypting with Alice's private key creates a signature anyone with Alice's public key can verify, providing no confidentiality.",
+                "C": "Alice never possesses Bob's private key—Bob keeps his private key strictly secret to decrypt incoming messages."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc51",
+              "prompt": "Why is cryptographic hashing (such as SHA-256) fundamentally different from symmetric encryption (such as AES-256)?",
+              "choices": [
+                "Hashing is one-way; encryption reverses with a key.",
+                "Symmetric encryption produces fixed-size digests that cannot be decrypted.",
+                "Hashing requires exchanging a shared secret key before verifying files.",
+                "AES-256 fails past 256-byte files."
+              ],
+              "key": "A",
+              "rationale": "Hash functions map arbitrary data one-way to fixed digests, whereas encryption transforms plaintext reversibly for legitimate keyholders.",
+              "distractorNotes": {
+                "B": "This reverses the two primitives: cryptographic hashes produce irreversible fixed-size digests, whereas AES-256 decrypts ciphertext.",
+                "C": "Unkeyed cryptographic hashes like SHA-256 verify file integrity publicly without exchanging any shared secret key.",
+                "D": "AES-256 encrypts files of arbitrary size using 128-bit blocks and a 256-bit key, not a 256-byte file limit."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc52",
+              "prompt": "What role does a trusted Certificate Authority (CA) perform in a Public Key Infrastructure (PKI)?",
+              "choices": [
+                "Storing copies of every user's plaintext website login password.",
+                "Validating identity and signing server public-key certificates.",
+                "Encrypting internal local-area Ethernet frames on campus switches.",
+                "Replacing database backups during hardware ransomware recovery."
+              ],
+              "key": "B",
+              "rationale": "CAs bind verified identities to public keys via signed certificates, enabling browsers to trust unknown servers safely.",
+              "distractorNotes": {
+                "A": "Certificate Authorities never collect or store users' plaintext website login passwords.",
+                "C": "CAs issue signed X.509 identity certificates rather than encrypting Layer 2 Ethernet frames on campus switches.",
+                "D": "Public Key Infrastructure authenticates identities and keys rather than serving as a database backup platform."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc53",
+              "prompt": "A search page reflects a query parameter from the URL directly into an error banner without HTML encoding, allowing crafted links to execute script in a visitor's browser. Which vulnerability is this?",
+              "choices": [
+                "Physical port tampering.",
+                "Symmetric key exhaustion.",
+                "Reflected Cross-Site Scripting (XSS).",
+                "Recursive DNS cache timing."
+              ],
+              "key": "C",
+              "rationale": "Echoing unencoded request input immediately into an HTTP response enables reflected XSS execution in the victim's session.",
+              "distractorNotes": {
+                "A": "Physical port tampering involves unauthorized hardware access to cables or jacks rather than unencoded URL parameters.",
+                "B": "Symmetric key exhaustion refers to cryptographic key limits rather than reflecting unencoded script tags in HTML banners.",
+                "D": "DNS cache timing probes resolver latency rather than injecting browser-executed JavaScript via search error banners."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc54",
+              "prompt": "Why is configuring a Content Security Policy (CSP) header a valuable defense-in-depth control for modern web applications?",
+              "choices": [
+                "It replaces server-side authentication on administrative APIs.",
+                "It encrypts SQL database files on the backend storage array.",
+                "It prevents users from reusing passwords on external sites.",
+                "It restricts which script origins browsers may load or execute."
+              ],
+              "key": "D",
+              "rationale": "CSP instructs browsers to block untrusted inline or external scripts, limiting the impact if an XSS flaw occurs.",
+              "distractorNotes": {
+                "A": "CSP enforces browser-side content loading rules and never replaces server-side authentication on administrative APIs.",
+                "B": "CSP is an HTTP response header guiding browser script execution rather than encrypting backend SQL storage arrays.",
+                "C": "CSP mitigates client-side script injection and cannot prevent users from reusing passwords across external websites."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES",
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc55",
+              "prompt": "Why should web applications return generic error messages (such as 'Invalid credentials') to users while writing detailed stack traces only to internal server logs?",
+              "choices": [
+                "Verbose errors leak paths, tables, and server versions.",
+                "Generic messages automatically block volumetric denial-of-service floods.",
+                "Internal server logs cannot store more than twenty characters per event.",
+                "Stack traces prevent browsers from negotiating TLS 1.3 cipher suites."
+              ],
+              "key": "A",
+              "rationale": "Suppressing verbose error disclosures deprives attackers of reconnaissance clues while preserving diagnostic details for defenders.",
+              "distractorNotes": {
+                "B": "Returning generic error messages stops reconnaissance leakage rather than absorbing volumetric denial-of-service floods.",
+                "C": "Internal server log collectors easily store full multi-line stack traces and structured audit entries for engineers.",
+                "D": "Error-page formatting occurs at the HTTP application layer after TLS 1.3 cipher negotiation has already completed."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc56",
+              "prompt": "A development team introduces automated dependency scanning (Software Composition Analysis) into its build pipeline. What recurring application threat does this practice directly detect?",
+              "choices": [
+                "Unlocked server cabinet doors in physical branch offices.",
+                "Known vulnerabilities in third-party open-source libraries.",
+                "Weak Wi-Fi passphrases on guest lobby access points.",
+                "Missing battery capacity in building UPS units."
+              ],
+              "key": "B",
+              "rationale": "Dependency scanning inventories third-party packages against vulnerability advisories so outdated libraries are patched early.",
+              "distractorNotes": {
+                "A": "Software Composition Analysis inspects code dependency manifests rather than auditing physical cabinet locks in branch offices.",
+                "C": "Dependency scanning evaluates third-party software packages rather than testing Wi-Fi passphrases on guest access points.",
+                "D": "Build-pipeline library scanners detect vulnerable code packages rather than measuring UPS battery capacity."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc57",
+              "prompt": "How do Recovery Point Objective (RPO) and Recovery Time Objective (RTO) guide backup and continuity planning?",
+              "choices": [
+                "RPO counts symmetric keys; RTO counts asymmetric certificates.",
+                "RPO sets password length; RTO sets firewall rule ordering.",
+                "RPO measures network latency; RTO measures cooling airflow.",
+                "RPO caps acceptable data-loss age; RTO caps acceptable downtime."
+              ],
+              "key": "D",
+              "rationale": "RPO determines required backup frequency (maximum tolerable data age), while RTO sets the target speed for restoring service.",
+              "distractorNotes": {
+                "A": "RPO and RTO are continuity time objectives rather than counts of symmetric keys or asymmetric certificates.",
+                "B": "Password length and firewall ACL ordering are preventive security controls rather than disaster-recovery timing metrics.",
+                "C": "Network latency and cooling airflow measure operational performance and HVAC health rather than backup age or outage limits."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc58",
+              "prompt": "Why does encrypting sensitive archives at rest require managing decryption keys separately from the encrypted storage bucket?",
+              "choices": [
+                "Encryption algorithms fail to run if keys reside in the same region.",
+                "Keys beside ciphertext let any bucket leak decrypt data.",
+                "Separate key management compresses backup archives automatically.",
+                "Cloud buckets reject AES-encrypted files."
+              ],
+              "key": "B",
+              "rationale": "Segregating key management (KMS/HSM) from ciphertext ensures unauthorized storage reads alone cannot reveal plaintext.",
+              "distractorNotes": {
+                "A": "Modern encryption runs regardless of key region; separating keys from ciphertext is a security boundary, not an algorithm limit.",
+                "C": "Segregating key storage in a KMS or HSM protects confidentiality rather than compressing archive file sizes.",
+                "D": "Cloud object buckets store AES-encrypted files natively and widely support KMS-backed server-side and client-side encryption."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS",
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc59",
+              "prompt": "A retail company tokenizes customer payment card numbers so its analytics database stores random surrogate tokens rather than primary account numbers. What compliance and security benefit does tokenization provide?",
+              "choices": [
+                "Storing tokens eliminates the need for database access logging.",
+                "Tokens can be reversed mathematically by any analyst without access controls.",
+                "Tokenization replaces HTTPS encryption on customer checkout forms.",
+                "Sensitive card numbers stay isolated, shrinking breach impact and audit scope."
+              ],
+              "key": "D",
+              "rationale": "Substituting non-sensitive tokens keeps regulated payment data out of downstream systems, reducing both exposure and compliance scope.",
+              "distractorNotes": {
+                "A": "Access logging remains mandatory for auditing analytics databases even when primary account numbers are replaced by tokens.",
+                "B": "Surrogate tokens have no mathematical link to the card number and can be detokenized only through a strictly controlled vault.",
+                "C": "Tokenization protects stored data at rest and downstream systems while HTTPS/TLS remains required on checkout forms."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE",
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ]
+            },
+            {
+              "id": "cyb-peb-mc60",
+              "prompt": "Why should cloud administrators disable routine daily use of the cloud root account and enforce hardware MFA on it?",
+              "choices": [
+                "Cloud providers delete root accounts if used fewer than once per week.",
+                "Root holds unrestricted billing and IAM control.",
+                "Standard IAM roles cannot create virtual machines or storage buckets.",
+                "Disabling root MFA speeds up automated continuous-integration builds."
+              ],
+              "key": "B",
+              "rationale": "Compromising a cloud root identity gives total tenant takeover; locking it down with MFA and using scoped IAM roles limits risk.",
+              "distractorNotes": {
+                "A": "Cloud providers never delete a tenant's root account for inactivity; keeping root locked away is standard best practice.",
+                "C": "Scoped IAM roles routinely create and manage virtual machines and storage buckets without ever needing the root login.",
+                "D": "Disabling MFA on the root account severely weakens cloud governance and has no benefit for CI build performance."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 50,
+          "calculator": "none",
+          "directions": "Review the Device Security Analysis Packet for `harbor-ehr-01` and respond clearly to parts (a)–(d), citing specific log lines, rules, and policy requirements.",
+          "items": [
+            {
+              "id": "cyb-peb-fr1",
+              "prompt": "Review the Device Security Analysis Packet for Harbor Clinic server `harbor-ehr-01` and answer parts (a) through (d). Cite specific firewall rules, file permissions, accounts, timestamps, and policy sections.",
+              "type": "DSA",
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION",
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE",
+                "CYB.5.WEB_INPUT_VULNERABILITIES",
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ],
+              "stimulusId": "cyb-peb-s5",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using top-down first-match ACL evaluation, explain why RDP traffic from guest host `192.168.50.44` reached `harbor-ehr-01` at `21:05:10 UTC` despite Rule 3, and cite the policy section violated.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces top-down first-match ACL processing at 21:05:10 UTC showing Rule 2 (ALLOW TCP ANY -> 10.40.20.30/32:3389) matched 192.168.50.44 first."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains rule shadowing, noting that Rule 2 prevented Rule 3 (DENY 192.168.50.0/24 on port 3389) from being reached."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites Policy Section 2.2, identifying that RDP is forbidden from Guest Wi-Fi (192.168.50.0/24) and permitted only from Admin jump host 10.40.10.5 with MFA."
+                    }
+                  ],
+                  "answer": "Under top-down first-match ACL evaluation, the 21:05:10 UTC RDP packet from guest host 192.168.50.44 to harbor-ehr-01 (10.40.20.30) on TCP port 3389 did not match Rule 1 (port 443) and immediately matched Rule 2 (ALLOW TCP ANY -> 10.40.20.30/32 port 3389), producing FW_ALLOW rule=2. Because Rule 2 permits source ANY above Rule 3 (DENY TCP 192.168.50.0/24 -> 10.40.20.30/32 port 3389), Rule 2 shadows Rule 3 so the Guest Wi-Fi block is never evaluated. This directly violates Policy Section 2.2, which prohibits RDP from Guest Wi-Fi (192.168.50.0/24) and permits TCP 3389 exclusively from Admin jump host 10.40.10.5 with MFA.",
+                  "steps": [
+                    "When a broad allow rule for remote desktop appears above a guest-subnet deny rule, first-match processing allows guest traffic and shadows the intended restriction. Scoping remote management strictly to the designated admin host enforces network segmentation."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Correlate the account table, file permissions, and `21:06:02`–`21:07:18 UTC` log entries to identify three distinct identity or host-hardening failures on `harbor-ehr-01`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Failure 1 (identity/MFA): identifies stale contractor account temp_nurse active 90 days past end date with Admin role and MFA disabled, enabling 21:06:02 UTC RDP_OK (mfa=NONE)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Failure 2 (data permissions): identifies /srv/ehr/patient-intake.db set to world-readable -rw-r--r-- (644) instead of Policy Section 4.1's required 600, exposing patient data at 21:07:18 UTC."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Failure 3 (script permissions): identifies root-owned /opt/ehr/nightly-clean.sh set to world-writable -rwxrwxrwx (777), violating Policy Section 4.1 and creating a privilege-escalation vector."
+                    }
+                  ],
+                  "answer": "Three distinct identity and host-hardening failures appear across the table and 21:06:02–21:07:18 UTC logs: (1) Account deprovisioning and MFA failure: temporary contractor account temp_nurse remained active 90 days past the contractor's end date with Admin privileges and MFA disabled, directly allowing the 21:06:02 UTC RDP login (mfa=NONE) from Guest Wi-Fi in violation of Policy Section 2.2 and least privilege. (2) Patient-record file-permission flaw: /srv/ehr/patient-intake.db has mode 644 (-rw-r--r--) instead of owner-only 600 restricted to ehr_svc (violating Policy Section 4.1), exposing confidential patient records to the 21:07:18 UTC FILE_READ by temp_nurse. (3) World-writable root script: /opt/ehr/nightly-clean.sh is owned by root with mode 777 (-rwxrwxrwx), violating Policy Section 4.1's ban on non-owner write access to scheduled maintenance scripts and enabling local privilege escalation.",
+                  "steps": [
+                    "Failing to deprovision a former contractor account without MFA, leaving patient databases world-readable, and keeping a root-owned script world-writable combine identity governance and least-privilege breakdowns. Each weakness widens unauthorized access and escalation risk."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain both the application-layer vulnerability signaled by the `21:09:40 UTC` web warning and the ransomware recovery weakness in the current backup configuration, referencing Policy Section 5.3.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the 21:09:40 UTC WEB_WARN (UNENCODED_SCRIPT_RENDERED on /intake/notes) as Cross-Site Scripting (XSS) and explains its browser-execution risk under Policy Section 5.3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains why storing backups on a writable SMB share mapped to harbor-ehr-01 fails under ransomware (host compromise encrypts or deletes backups alongside live records)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites Policy Section 5.3's dual mandate for context-aware output encoding on web forms and separate, encrypted offline backups."
+                    }
+                  ],
+                  "answer": "The 21:09:40 UTC warning (route=/intake/notes, event=UNENCODED_SCRIPT_RENDERED) signals Cross-Site Scripting (XSS): because the intake form renders untrusted text without output encoding, attacker-supplied scripts can execute in clinicians' browsers to hijack active sessions or tamper with patient charts, violating Policy Section 5.3. Meanwhile, storing backups on a writable SMB share mapped directly to harbor-ehr-01 creates severe ransomware risk: malware or an attacker using temp_nurse's Admin session can encrypt or delete both live patient records and every backup file simultaneously, directly violating Policy Section 5.3's requirement to maintain encrypted offline backups separately from live servers.",
+                  "steps": [
+                    "Rendering unencoded intake text exposes users to cross-site scripting, while keeping backups on a live writable share allows ransomware or attackers to encrypt backups alongside live records. Output encoding and isolated offline encrypted backups close both gaps."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend a complete prioritized remediation and hardening plan spanning firewall rules, identity/account cleanup, file permissions, web output encoding, and backup resilience.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Containment, identity, and firewall fixes: isolates host/preserves forensics, revokes temp_nurse and enforces offboarding + MFA, and restricts Rule 2 RDP solely to Admin jump host 10.40.10.5/32 per Policy 2.2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Host permission and web fixes: sets patient-intake.db to 600 and nightly-clean.sh to 700/750 (Policy 4.1), and implements context-aware output encoding plus CSP on /intake/notes (Policy 5.3)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Backup resilience and recovery: removes the writable SMB share mapping, deploys encrypted immutable offline 3-2-1 backups with separate credentials, rebuilds cleanly, and verifies restores."
+                    }
+                  ],
+                  "answer": "A prioritized remediation and hardening plan covers five coordinated areas: (1) Immediate containment and identity cleanup: isolate harbor-ehr-01, preserve forensic evidence (RAM and hashed logs), disable and deprovision temp_nurse immediately, enforce automated contractor offboarding, and mandate MFA on all administrative accounts. (2) Firewall rules: replace Rule 2 with ALLOW TCP 10.40.10.5/32 -> 10.40.20.30/32 port 3389 (keeping Rule 1 HTTPS from 10.40.10.0/24, removing shadowed Rule 3, and relying on Rule 4 default deny—or placing an explicit Guest Wi-Fi deny above any allow) per Policy Section 2.2. (3) Host file permissions: rebuild cleanly and tighten /srv/ehr/patient-intake.db to 600 (ehr_svc) and /opt/ehr/nightly-clean.sh to 700 or 750 (root:root) per Policy Section 4.1. (4) Web application defense: apply strict context-aware HTML output encoding and a Content Security Policy (CSP) on /intake/notes per Policy Section 5.3. (5) Backup resilience: unmount the writable SMB backup mapping and implement encrypted, immutable 3-2-1 backups with an offline/off-site vault under separate credentials plus periodic restore testing.",
+                  "steps": [
+                    "Layered remediation blocks guest-to-vault access while restricting RDP to the MFA-backed admin host, disables stale accounts, sets least-privilege file modes (`600` on patient data and non-world-writable scripts), enforces HTML output encoding, and deploys 3-2-1 encrypted immutable backups."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

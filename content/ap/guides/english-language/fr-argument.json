@@ -1,0 +1,191 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "fr-argument",
+  "kind": "fr-archetype",
+  "title": "Argument Essay (Q3): concrete evidence and nuanced qualification",
+  "author": "elang-fr-author",
+  "summary": "How to earn every point on Question 3 (Argument Essay) of the AP® English Language Exam: narrowing a broad concept into a defensible qualified thesis in 6 minutes, replacing vague hypotheticals with concrete historical, civic, scientific, or literary evidence, staging an honest concession-rebuttal, and self-scoring against the 6-point rubric.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elang-fr-argument-g1",
+      "alt": "Structural diagram of a nuanced AP English Language Argument Essay showing a Defensible Qualified Position at top branching into three parallel pillars: Concrete Evidence 1 (specific historical, civic, or scientific case), Concrete Evidence 2 (contrasting domain such as literature, economics, or lived observation), and Counterargument (strongest objection, concession of limits, and principled rebuttal), all converging on a bottom bar labeled Commentary Ties Every Example to Broader Implications.",
+      "caption": "Strong Q3 essays pair contrasting concrete domains with a fair concession-rebuttal under one unified line of reasoning."
+    }
+  ],
+  "sections": [
+    {
+      "id": "task-and-rubric",
+      "title": "What Q3 asks and how the 6-point rubric scores it",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 3 closes Section II by presenting a brief observation, quotation, or cultural tension and asking you to argue your own position using appropriate evidence from your reading, experience, or observations. Liminal paces Q3 at 40 minutes (6 minutes planning, 34 minutes drafting) and scores it on six atomic 1-point rubric criteria. Liminal rubrics are for self- or teacher-guided practice only, are not scored by official College Board readers, and give no score conversion."
+        },
+        {
+          "type": "figure",
+          "id": "elang-fr-argument-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Liminal 6-point self-scoring rubric for Question 3 (Argument Essay).",
+          "head": [
+            "Rubric row",
+            "Points",
+            "Target standard",
+            "Common shortfall"
+          ],
+          "rows": [
+            [
+              "Row A: Thesis",
+              "1 pt",
+              "Takes a defensible, specific—ideally qualified—position on the prompt's central concept that previews a line of reasoning",
+              "Agrees vaguely ('friction is sometimes good and sometimes bad') or restates the prompt without committing to a claim"
+            ],
+            [
+              "Row B1–B4: Evidence & Commentary",
+              "4 pts (0–4)",
+              "Develops specific, concrete evidence from distinct domains and explains consistently HOW each case proves and qualifies the thesis",
+              "Relies on vague hypotheticals ('Imagine a student who...'), sweeping clichés ('In today's fast-paced world...'), or unanalyzed name-dropping"
+            ],
+            [
+              "Row C: Sophistication",
+              "1 pt",
+              "Weaves nuance throughout: establishes boundary conditions, grapples fairly with the strongest counterargument, situates the claim in broader ethical/civic stakes, or writes with memorable rhetorical craft",
+              "Treats opponents as foolish or drops a single hollow cliché in the final paragraph"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-strategy",
+      "title": "Brainstorming specific, contrasting evidence in 6 minutes",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Specificity beats prestige—and two rich cases beat five name-drops",
+          "text": "You do not need obscure trivia to earn 4 of 4 in Row B. A well-analyzed historical milestone, a concrete scientific discovery, a civic policy debate, a literary work, or a vividly detailed personal/community experience can earn full credit—provided you unpack its exact details and causal link to your claim.",
+          "conditions": [
+            "Avoid generic hypotheticals ('Suppose a doctor forgets...') whenever a real historical, scientific, or observable case exists.",
+            "Choose two cases from DIFFERENT domains (for example, one from public health or technology and one from civic history or the arts) to demonstrate that your principle holds broadly."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Quick evidence-generation grid for the 6-minute Q3 planning window.",
+          "head": [
+            "Domain",
+            "Questions to surface concrete examples fast",
+            "What makes the example sharp"
+          ],
+          "rows": [
+            [
+              "History & civics",
+              "Which reform movement, constitutional debate, or public institution tested this tension?",
+              "Exact era, actors, obstacle faced, and concrete outcome"
+            ],
+            [
+              "Science & technology",
+              "Which discovery, engineering failure, or design trade-off illustrates this principle?",
+              "Specific mechanism (for example, penicillin discovery, GPS navigation, open-source software)"
+            ],
+            [
+              "Arts, literature & craft",
+              "Which book, artist, architectural movement, or local craft embodies this conflict?",
+              "Concrete textual or creative choice rather than vague plot summary"
+            ],
+            [
+              "Community & lived experience",
+              "What specific local initiative, workplace practice, or school policy have you observed firsthand?",
+              "Grounded sensory and causal specifics—not sweeping statements about 'all teenagers'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-traps-example",
+      "title": "Model wording, traps, and worked example",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Model Q3 Argument body paragraph defending productive skepticism while setting clear boundary conditions.",
+          "text": "Constructive skepticism strengthens democratic institutions precisely when it targets verifiable evidence rather than dismissing shared standards of proof altogether. In 1854, when London's medical establishment clung to the miasma theory that cholera traveled through foul air, physician John Snow refused to accept institutional consensus without testing it on the ground. By mapping household deaths block by block around the Broad Street water pump, Snow challenged reigning authority through transparent, replicable evidence—forcing public-health agencies to adopt modern sanitation. Snow's skepticism succeeded not because he cultivated cynicism toward science or civic order, but because he demanded stricter fidelity to observable reality. When doubt operates within shared evidentiary rules, it corrects institutional blind spots; only when skepticism hardens into blanket distrust of all verification does it corrode public life."
+        },
+        {
+          "type": "trap",
+          "text": "Opening an Argument essay with 'Throughout history, humans have always debated...' followed by two paragraphs of abstract philosophizing with zero concrete cases.",
+          "fix": "Establish the prompt's tension in two brisk sentences, state a clear qualified thesis, and launch directly into your first specific case by paragraph 2."
+        },
+        {
+          "type": "trap",
+          "text": "Picking three examples that all repeat the exact same point in slightly different outfits.",
+          "fix": "Give each body paragraph a DISTINCT logical job: Paragraph 2 proves your primary mechanism; Paragraph 3 extends it to a contrasting domain; Paragraph 4 tests its limits through a real counterexample and qualification."
+        },
+        {
+          "type": "example",
+          "prompt": "Prompt: Argue your position on the value of friction or deliberate inconvenience in an age of instant convenience. Draft a qualified Row A thesis and outline a 3-body-paragraph line of reasoning.",
+          "answer": "Thesis: Although removing needless bureaucratic or physical friction expands accessibility and rescues vital time, eliminating productive cognitive and social friction altogether weakens deep comprehension, durable skill, and neighborhood reciprocity. Plan: Body 1 (Cognitive Friction — handwritten note synthesis and retrieval practice vs. one-click automated summaries, explaining why effortful retrieval consolidates memory); Body 2 (Civic & Social Friction — waiting in shared public queues, town-hall deliberation, or walking to local shops vs. frictionless algorithmic isolation); Body 3 (Concession & Boundary Condition — distinguish accessibility barriers like wheelchair ramps or emergency dispatch, which MUST be frictionless, from formative struggle in learning and community).",
+          "steps": [
+            "Draw a sharp conceptual boundary right in the thesis: destructive/exclusionary friction vs. formative/cognitive friction.",
+            "Pair a learning/science domain (Body 1) with a civic/community domain (Body 2), then protect the claim from easy counterexamples (accessibility/emergency care) in Body 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Workshop self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "elang-fr-argument-c1",
+          "see": "evidence-strategy",
+          "prompt": "A student defending the value of amateur curiosity writes: 'Many amateurs throughout history have discovered awesome things that experts missed because experts get stuck in a box.' Why will this paragraph struggle to earn above 2 of 4 in Row B, and what single concrete case upgrades it?",
+          "hint": "Look for unnamed generalizations versus a verifiable historical or scientific outsider.",
+          "answer": "The sentence offers only a sweeping, unverifiable cliché ('many amateurs', 'awesome things') with zero concrete mechanism. Replacing it with a specific case—such as self-taught fossil collector Mary Anning uncovering Jurassic marine reptiles at Lyme Regis that reshaped early paleontology, or amateur astronomer Thomas Bopp co-discovering Comet Hale-Bopp—supplies concrete evidence that commentary can analyze for WHY fresh perspective complements specialist training.",
+          "steps": [
+            "Replace 'many people' with one named individual, era, and concrete contribution.",
+            "Follow with 2–3 sentences explaining HOW outsider curiosity interacted with formal specialists rather than merely celebrating amateurs blindly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-fr-argument-c2",
+          "see": "models-traps-example",
+          "prompt": "How does setting a clear boundary condition (explaining when your claim DOES apply and when an exception governs) simultaneously strengthen Row B commentary and open the path to Row C Sophistication?",
+          "hint": "Think about what happens when a writer anticipates the strongest counterexample instead of pretending exceptions do not exist.",
+          "answer": "Boundary conditions prove you understand the real-world complexity of the concept—distinguishing, for example, disabling barriers that should be removed from productive effort that builds skill—which sharpens causal commentary (Row B) and demonstrates nuanced, complex thinking throughout the essay (Row C).",
+          "steps": [
+            "A well-drawn boundary strengthens your main claim rather than contradicting it.",
+            "Returning to that boundary in your conclusion ties the entire essay together with intellectual authority."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Argument Essay workshop set (2 timed prompts)",
+              "ref": "test:fr-argument"
+            },
+            {
+              "label": "Argument Essay workshop answer key & rubrics",
+              "ref": "key:fr-argument"
+            },
+            {
+              "label": "Unit 2 review: Claims and Evidence",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 3 review: Reasoning and Organization",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

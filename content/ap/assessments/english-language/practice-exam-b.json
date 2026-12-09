@@ -1,0 +1,1187 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B",
+  "author": "elang-exam-b-author",
+  "directions": "This full-length AP® English Language and Composition practice exam (Form B) follows the May 2027 format: Section I contains 45 multiple-choice questions across 5 completely fresh sets (24 Reading questions and 21 Writing questions) in 60 minutes (45% of exam weight), and Section II contains 3 fresh essays (Synthesis, Rhetorical Analysis, Argument) in 135 minutes including a 15-minute reading period (55% of exam weight; 195 minutes total). No calculator or external reference sheet is allowed. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "figures": [
+    {
+      "id": "elang-peb-f1",
+      "alt": "Vertical bar chart titled Out-of-Warranty Repair Success Rate by Product Category based on a simulated survey of 2,400 independent and owner repair attempts: Major Appliances 64%, Farm Machinery 58%, Laptop Computers 41%, Smartphones 29%, and Wireless Earbuds 7%, with footer noting the remaining share was replaced or discarded.",
+      "caption": "Source F (Question 1): Simulated out-of-warranty repair success rates across five consumer and agricultural hardware categories."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "elang-peb-s1",
+      "title": "Passage 1 (Reading): Bertrand Russell, The Problems of Philosophy (1912), Chapter XV: 'The Value of Philosophy'",
+      "text": "Context: In the concluding chapter of his 1912 introductory book, British philosopher Bertrand Russell addresses pragmatic twentieth-century readers inclined to measure all education strictly by material utility.\n\nHaving now come to the end of our brief and very incomplete review of the problems of philosophy, it will be well to consider, in conclusion, what is the value of philosophy and why it ought to be studied. It is the more necessary to consider this question, in view of the fact that many men, under the influence of science or of practical affairs, are inclined to doubt whether philosophy is anything better than innocent but useless trifling, hair-splitting distinctions, and controversies on matters concerning which knowledge is impossible.\n\nThis view of philosophy appears to result, partly from a wrong conception of the ends of life, partly from a wrong conception of the kind of goods which philosophy strives to achieve. Physical science, through the medium of inventions, is useful to innumerable people who are wholly ignorant of it; thus the study of physical science is to be recommended, not only, or primarily, because of the effect on the student, but rather because of the effect on mankind in general. This utility does not belong to philosophy. If the study of philosophy has any value at all for others than students of philosophy, it must be only indirectly, through its effects upon the lives of those who study it. It is in these effects, therefore, if anywhere, that the value of philosophy must be primarily sought.\n\nBut further, if we are not to fail in our endeavour to determine the value of philosophy, we must first free our minds from the prejudices of what are wrongly called \"practical\" men. The \"practical\" man, as this word is often used, is one who recognises only material needs, who realises that men must have food for the body, but is oblivious of the necessity of providing food for the mind. If all men were well off, if poverty and disease had been reduced to their lowest possible point, there would still remain much to be done to produce a valuable society; and even in the existing world the goods of the mind are at least as important as the goods of the body. It is exclusively among the goods of the mind that the value of philosophy is to be found; and only those who are not indifferent to these goods can be persuaded that the study of philosophy is not a waste of time.\n\nThe value of philosophy is, in fact, to be sought largely in its very uncertainty. The man who has no tincture of philosophy goes through life imprisoned in the prejudices derived from common sense, from the habitual beliefs of his age or his nation, and from convictions which have grown up in his mind without the co-operation or consent of his deliberate reason. To such a man the world tends to become definite, finite, obvious; common objects rouse no questions, and unfamiliar possibilities are contemptuously rejected. As soon as we begin to philosophise, on the contrary, we find, as we saw in our opening chapters, that even the most everyday things lead to problems to which only very incomplete answers can be given. Philosophy, though unable to tell us with certainty what is the true answer to the doubts which it raises, is able to suggest many possibilities which enlarge our thoughts and free them from the tyranny of custom. Thus, while diminishing our feeling of certainty as to what things are, it greatly increases our knowledge as to what they may be; it removes the somewhat arrogant dogmatism of those who have never travelled into the region of liberating doubt, and it keeps alive our sense of wonder by showing familiar things in an unfamiliar aspect."
+    },
+    {
+      "id": "elang-peb-s2",
+      "title": "Passage 2 (Reading): 'Translating the Untranslatable' (Original Liminal Essay)",
+      "text": "Context: The following original analytical essay explores why literary translation remains an interpretive art rather than mere mechanical word replacement.\n\nEvery reader who opens a classic Russian novel or Japanese haiku in English performs an act of quiet trust, rarely pausing to notice the invisible collaborator standing between author and page. Popular myth pictures translation as a straightforward dictionary swap: locate the foreign noun, match its English equivalent, and keep the punctuation neat. Yet practicing literary translators insist that literal word-for-word fidelity is often the surest way to betray a work's living voice.\n\nLanguages do not merely attach different sound labels to identical universal concepts; they carve emotional nuance, social hierarchy, and rhythmic expectation along distinct cultural seams. An Arabic poem's formal courtly register or a Spanish colloquialism carrying sly regional irony loses its charge completely if rendered into flat textbook prose. Translators face continuous interpretive trade-offs—deciding whether to preserve a sentence's sinuous original syntax at the risk of sounding stiff in English, or to reshape cadence so target readers feel the same sudden humor, dread, or intimacy the source audience felt.\n\nRapid advances in neural machine translation have led some publishers to predict that automated pipelines will soon render human literary translators obsolete, trimming costs while bringing neglected international fiction to global markets overnight. That optimism overlooks a fundamental distinction between informational utility and artistic resonance. Automated systems excel at rendering weather bulletins, shipping manifests, and clinical instructions where clear denotation is everything. When confronting deliberate ambiguity, tonal understatement, or historical wordplay, however, statistical software inevitably flattens odd brilliance into the most statistically probable average phrase—erasing precisely the idiosyncrasies that make literature worth reading.\n\nRecognizing translation as creative interpretation does not grant translators license to rewrite an author's argument arbitrarily. Ethical translation moves within disciplined fidelity: researching historical idioms, honoring tonal shifts, and leaving subtle cultural textures intact rather than domesticating every foreign custom into familiar suburban English. Far from being a passive photocopy, a great translation is a resonant performance—more like a skilled cellist interpreting a Bach suite than a scanner duplicating a receipt."
+    },
+    {
+      "id": "elang-peb-s3",
+      "title": "Passage 3 (Writing): Draft Engineering Article on Floating Stormwater Wetlands (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of an environmental engineering article examining constructed floating wetlands in urban stormwater ponds.\n\n[1] Most suburban retention ponds look like quiet neighborhood ornaments, yet beneath their murky green surfaces lie heavy loads of lawn fertilizer, road-salt runoff, and motor oil washed off surrounding asphalt. [2] When excess nitrogen and phosphorus accumulate during warm summer weeks, stagnant basins erupt into toxic algal blooms that suffocate fish and emit foul odors across adjacent subdivisions. [3] Ecological engineers have begun anchoring buoyant mats woven from recycled fibers—planted densely with native sedges, irises, and rushes—directly across polluted stormwater ponds. [4] Unlike shoreline plantings that drown whenever storm water levels surge four feet overnight, floating wetlands rise and fall seamlessly with changing water depth. [5] Beneath each floating mat, curtains of submerged plant roots dangle deep into the water column, creating immense surface area for beneficial biofilms of microbes that strip dissolved nitrates and bind heavy metals. [6] In 1986, a regional pottery collective in Oregon revived traditional wood-fired stoneware glazes. [7] Skeptical municipal public-works directors initially questioned whether buoyant vegetation mats could withstand winter freeze-thaw cycles and heavy spring debris. [8] Multi-year field trials across Midwest retention ponds showed that UV-stabilized coir and polymer matrices anchored with stainless cables endured five severe winters while cutting dissolved phosphorus concentrations by 35% to 48%. [9] Floating islands require seasonal inspection to clear tangled plastic litter and trim invasive cattails—modest upkeep compared with periodic mechanical dredging of polluted pond sediment. [10] By recruiting native roots and invisible microbes right inside existing drainage basins, floating wetlands transform neglected concrete runoff pits into living urban filtration engines."
+    },
+    {
+      "id": "elang-peb-s4",
+      "title": "Passage 4 (Writing): Draft Essay on Historic Apothecary Gardens and Ethnobotany (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of an essay examining how historic medicinal apothecary gardens aid contemporary ethnobotany research.\n\n[1] Enclosed behind brick walls inside centuries-old European universities and colonial civic squares, formal apothecary gardens once served as living pharmacies for physicians before synthetic chemistry existed. [2] Rows of foxglove, willow bark, feverfew, and yarrow were arranged systematically by ailment so medical apprentices could identify active leaves, roots, and seed pods accurately by sight and scent. [3] As twentieth-century laboratories isolated single active molecules and mass-produced standardized pills, many civic planners dismissed historic physic gardens as quaint botanical museums. [4] Recently, however, ethnobotanists and pharmacologists have returned to these living collections and their accompanying handwritten ledger books with renewed scientific urgency. [5] Modern mass spectrometry reveals that heirloom medicinal cultivars often synthesize complex secondary plant compounds that commercial greenhouse hybrids bred solely for rapid growth have quietly lost. [6] Studying historical harvest logs alongside living specimens also shows how earlier herbalists timed picking by season and elevation to avoid toxic alkaloid peaks. [7] Skeptics rightly caution that romanticizing pre-modern remedies can endanger patients if untested herbal teas replace evidence-based clinical medicine. [8] Responsible ethnobotanical researchers reject unverified folk claims outright; instead, they treat historic botanical archives as structured chemical libraries guiding rigorous laboratory screening and controlled clinical trials. [9] In addition, open neighborhood physic gardens educate school classes about biodiversity and how everyday medicines—from aspirin derived from willow salicin to cardiac glycosides from foxglove—trace back to wild ecosystems. [10] Preserving historic apothecary gardens therefore links archival memory directly to future biomedical discovery."
+    },
+    {
+      "id": "elang-peb-s5",
+      "title": "Passage 5 (Writing): Draft Critique of Museum Audio Guides and Slow Looking (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of a cultural critique comparing museum audio guides with unguided slow looking.\n\n[1] Step inside almost any major art gallery on a busy Saturday afternoon, and you will observe rows of visitors wearing identical plastic headsets, staring earnestly at tiny wall numbers while listening to hushed biographical narration. [2] Museum audio guides genuinely widen public access: for first-time visitors intimidated by Renaissance iconography or modern abstraction, clear commentary supplies helpful historical grounding in minutes. [3] Yet curators and visual-arts educators increasingly worry that continuous narrated scripts train museumgoers to treat paintings as illustrated lectures rather than visual experiences. [4] Observational gallery studies show that visitors spend an average of less than thirty seconds looking directly at an artwork before glancing down at wall labels or tapping the next audio track. [5] Listening passively to an authoritative voice explaining what a canvas 'means' often crowds out the viewer's own slow noticing—the jarring brush stroke in a shadow, the uneasy tilt of a portrait's gaze, or the quiet dialogue between neighboring frames. [6] Walking through a gallery without headphones, awkward pauses and unanswered questions immediately confront museum visitors. [7] Rather than viewing that initial uncertainty as failure, art educators emphasize that lingering patiently with visual puzzles builds genuine interpretive confidence. [8] Some major museums have begun testing hybrid 'slow-looking' audio prompts that stay silent for ninety full seconds, inviting listeners to scan edges, light sources, and posture before offering brief historical context. [9] Critics who insist museums must discard audio devices completely overlook visitors with low vision who rely on rich audio description to experience visual collections independently. [10] Thoughtful gallery design need not silence human commentary—it simply requires remembering that looking should lead listening, not trail behind it."
+    },
+    {
+      "id": "elang-peb-s6",
+      "title": "Synthesis Packet (Question 1): Right-to-Repair Legislation for Consumer Electronics and Farm Equipment (Original Practice Sources A–F)",
+      "text": "Note: Sources A through F are original simulated practice documents authored by Liminal for exam preparation.\n\nSource A (Independent Repair Guild Legislative Testimony, 2025): Across North America, independent electronics repair shops face deliberate software roadblocks known as 'parts pairing.' Even when a trained technician installs an authentic replacement screen or battery harvested from an identical smartphone, proprietary firmware disables facial recognition or battery-health indicators unless a manufacturer-controlled server validates the serial number. Requiring open access to diagnostic software, schematics, and replacement components would preserve thousands of local repair businesses and lower household repair bills by an estimated 35%.\n\nSource B (Consumer Technology Security Council Policy Brief, 2025): Unrestricted distribution of firmware tools and diagnostic source code creates serious cybersecurity and physical safety vulnerabilities. High-density lithium-ion smartphone batteries punctured by untrained repairers pose documented thermal-runaway fire hazards, and opening encrypted hardware modules risks exposing user biometric keys and proprietary trade secrets. Manufacturers argue that manufacturer-run service networks ensure quality control, safe battery disposal, and warranty accountability.\n\nSource C (Midwest Agricultural Cooperative Newsletter, 2024): During a narrow ten-day autumn harvest window before frost, a sensor fault locked a $420,000 combine harvester in field limp-mode. Although the farmer owned a $180 replacement sensor in the barn, dealer-exclusive software authorization required waiting four days for a dealership service truck to drive sixty miles and enter a reset code—costing $14,000 in weather-damaged grain. Farmers emphasize that they do not want to modify emissions controls; they simply need timely diagnostic access to fix machinery they already own.\n\nSource D (Circular Economy Research Group Report, 2025): Manufacturing a single flagship smartphone generates roughly 70 kilograms of carbon dioxide emissions—nearly 80% of the device's lifetime climate footprint—before the buyer ever switches it on. Extending the average usable life of consumer laptops and phones by just two years through routine battery and port replacements would eliminate millions of tons of hazardous electronic waste annually and curb mining demand for cobalt and rare-earth elements.\n\nSource E (Industrial Design Forum Commentary, 2024): Consumer buying behavior reveals an unspoken tension in the repair debate. Shoppers routinely reject bulkier modular smartphones with user-removable screw backs in favor of ultra-thin, water-resistant sealed glass enclosures that survive drops into sinks. Engineers caution that rigid statutory design mandates could stifle miniaturization and dust-proofing unless right-to-repair laws focus on parts and diagnostic access rather than dictating physical casing geometry.\n\nSource F (Independent Hardware Longevity Survey — Visual Chart, 2025): Examine the vertical bar chart below showing simulated out-of-warranty repair success rates (%) across five product categories from 2,400 independent and owner repair attempts.",
+      "figureIds": [
+        "elang-peb-f1"
+      ]
+    },
+    {
+      "id": "elang-peb-s7",
+      "title": "Rhetorical Analysis Passage (Question 2): Mary Wollstonecraft, A Vindication of the Rights of Woman (1792), Introduction",
+      "text": "Context: Writing in 1792 during the Enlightenment debates sparked by the French Revolution, British philosopher Mary Wollstonecraft addresses educated male and female readers to challenge prevailing manuals and social norms governing women's education.\n\nAFTER considering the historic page, and viewing the living world with anxious solicitude, the most melancholy emotions of sorrowful indignation have depressed my spirits, and I have sighed when obliged to confess, that either nature has made a great difference between man and man, or that the civilization which has hitherto taken place in the world has been very partial. I have turned over various books written on the subject of education, and patiently observed the conduct of parents and the management of schools; but what has been the result?—a profound conviction that the neglected education of my fellow-creatures is the grand source of the misery I deplore; and that women, in particular, are rendered weak and wretched by a variety of concurring causes, originating from one hasty conclusion. The conduct and manners of women, in fact, evidently prove that their minds are not in a healthy state; for, like the flowers which are planted in too rich a soil, strength and usefulness are sacrificed to beauty; and the flaunting leaves, after having pleased a fastidious eye, fade, disregarded on the stalk, long before the season when they ought to have arrived at maturity.—One cause of this barren blooming I attribute to a false system of education, gathered from the books written on this subject by men who, considering females rather as women than human creatures, have been more anxious to make them alluring mistresses than rational wives; and the understanding of the sex has been so bubbled by this specious homage, that the civilized women of the present century, with a few exceptions, are only anxious to inspire love, when they ought to cherish a nobler ambition, and by their abilities and virtues exact respect.\n\nIn a treatise, therefore, on female rights and manners, the works which have been particularly written for their improvement must not be overlooked; especially when it is asserted, in direct terms, that the minds of women are enfeebled by false refinement; that the books of instruction, written by men of genius, have had the same tendency as more frivolous productions; and that, in the true style of Mahometanism, they are only considered as females, and not as a part of the human species, when improvable reason is allowed to be the dignified distinction which raises men above the brute creation, and puts a natural sceptre in a feeble hand.\n\nYet, because I am a woman, I would not lead my readers to suppose that I mean violently to agitate the contested question respecting the equality or inferiority of the sex; but as the subject lies in my way, and I cannot pass it over without subjecting the main tendency of my reasoning to misconstruction, I shall stop a moment to deliver, in a few words, my opinion.—In the government of the physical world it is observable that the female, in general, is inferior to the male. The male pursues, the female yields—this is the law of nature; and it does not appear to be suspended or abrogated in favour of woman. This physical superiority cannot be denied—and it is a noble prerogative! But not content with this natural pre-eminence, men endeavour to sink us still lower, merely to render us alluring objects for a moment; and women, intoxicated by the adoration which men, under the influence of their senses, pay them, do not seek to obtain a durable interest in their hearts, or to become the friends of the fellow creatures who find amusement in their society.\n\nI am aware of an obvious inference:—from every quarter have I heard exclamations against masculine women; but where are they to be found? If by this appellation men mean to inveigh against their ardour in hunting, shooting, and gaming, I shall most cordially join in the cry; but if it be against the imitation of manly virtues, or, more properly speaking, the attainment of those talents and virtues, the exercise of which ennobles the human character, and which raise females in the scale of animal being, when they are comprehensively termed mankind;—all those who view them with a philosophical eye must, I should think, wish with me, that they may every day grow more and more masculine."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer all 45 multiple-choice questions across Passages 1–5 (Sets 1–2 Reading; Sets 3–5 Writing). Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "elang-peb-mc01",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "In paragraph 1 of Passage 1, Russell explains that asking about the value of philosophy is especially urgent because",
+              "choices": [
+                "public readers believed philosophy solved practical manufacturing bottlenecks instantly",
+                "British universities had eliminated introductory logic seminars altogether",
+                "physical scientists routinely denied that philosophical texts existed in print",
+                "pragmatic readers shaped by science often dismiss philosophy as idle trifling"
+              ],
+              "key": "D",
+              "rationale": "Russell identifies his exact exigence: readers steeped in applied science and practical affairs doubt whether philosophy offers anything beyond 'hair-splitting distinctions.'",
+              "distractorNotes": {
+                "B": "University curriculum cancellations are never mentioned in paragraph 1.",
+                "C": "Skeptics doubt philosophy's utility, not the physical existence of philosophical books.",
+                "A": "Readers suspect philosophy lacks practical utility rather than solving industrial bottlenecks."
+              }
+            },
+            {
+              "id": "elang-peb-mc02",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "In paragraph 2, why does Russell contrast physical science with philosophy?",
+              "choices": [
+                "To argue that inventions from physics harm ordinary citizens' daily comfort",
+                "To prove inductively that scientists lack interest in moral questions",
+                "To clarify that philosophy benefits society indirectly through its students' minds",
+                "To demonstrate that philosophy produces patented industrial machines faster than physics"
+              ],
+              "key": "C",
+              "rationale": "Contrasting science's direct material utility via inventions against philosophy's inward effect on those who study it isolates the exact category of value Russell defends.",
+              "distractorNotes": {
+                "A": "Russell acknowledges science is 'useful to innumerable people' without condemning inventions.",
+                "B": "He never claims scientists lack moral curiosity.",
+                "D": "He explicitly concedes that direct invention-based utility 'does not belong to philosophy.'"
+              }
+            },
+            {
+              "id": "elang-peb-mc03",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In paragraph 3, why does Russell place quotation marks around '\"practical\"' when referring to '\"practical\" men'?",
+              "choices": [
+                "To quote verbatim text from a parliamentary finance panel",
+                "To question equating practicality solely with material appetite",
+                "To praise factory managers for feeding urban industrial workforces efficiently",
+                "To imply that philosophers should ignore poverty and physical disease entirely"
+              ],
+              "key": "B",
+              "rationale": "Preceded by 'wrongly called,' the scare quotes expose how narrowing 'practical' strictly to bodily needs overlooks essential 'food for the mind.'",
+              "distractorNotes": {
+                "A": "No parliamentary committee is quoted anywhere in Passage 1.",
+                "C": "Russell critiques the blind spot of purely materialist 'practical' men rather than praising them.",
+                "D": "He acknowledges people 'must have food for the body' and imagines reducing poverty and disease first."
+              }
+            },
+            {
+              "id": "elang-peb-mc04",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "In paragraph 3, the hypothetical sentence 'If all men were well off, if poverty and disease had been reduced to their lowest possible point, there would still remain much to be done to produce a valuable society' functions primarily to",
+              "choices": [
+                "deny medicine contributes meaningfully to civic progress",
+                "argue that eradicating poverty requires studying ancient metaphysical treatises first",
+                "concede material comfort matters while proving it falls short of flourishing",
+                "predict that twentieth-century science will abolish all human illness within decades"
+              ],
+              "key": "C",
+              "rationale": "Granting bodily well-being fully via a thought experiment isolates 'goods of the mind' cleanly as an irreducible requirement of a worthy society.",
+              "distractorNotes": {
+                "B": "Russell never claims metaphysics cures material poverty directly.",
+                "A": "He treats reducing disease and poverty as genuine goods rather than denying medicine's worth.",
+                "D": "The 'If...' clause is a conceptual test, not an empirical forecast about curing all illness."
+              }
+            },
+            {
+              "id": "elang-peb-mc05",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS"
+              ],
+              "prompt": "Which surprising central paradox anchors Russell's defense in paragraph 4?",
+              "choices": [
+                "Philosophy earns respect only once every uncertain question converts into physics.",
+                "Philosophy's deepest worth lies precisely in its uncertainty rather than final answers.",
+                "Common-sense prejudices provide steadier civic guidance than deliberate philosophical questioning.",
+                "Certainty grows stronger whenever thinkers reject unfamiliar possibilities outright."
+              ],
+              "key": "B",
+              "rationale": "Russell opens paragraph 4 boldly: 'The value of philosophy is, in fact, to be sought largely in its very uncertainty,' turning critics' chief complaint into philosophy's highest gift.",
+              "distractorNotes": {
+                "A": "Russell explicitly celebrates philosophy's inability to offer definite final answers as freeing the mind.",
+                "C": "He characterizes unexamined common sense as a prison of habitual prejudices.",
+                "D": "He criticizes dogmatic certainty for shrinking wonder and rejecting unfamiliar possibilities."
+              }
+            },
+            {
+              "id": "elang-peb-mc06",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "In paragraph 4, Russell writes that a person lacking philosophy 'goes through life imprisoned in the prejudices derived from common sense' and calls inquiry 'the region of liberating doubt.' This paired imagery casts philosophy as",
+              "choices": [
+                "an intellectual jailbreak freeing imagination from unexamined custom",
+                "a strict legal courtroom enforcing uniform ethical verdicts across nations",
+                "a remote geographical wilderness dangerous for untrained everyday travelers",
+                "an academic sanctuary shielding scholars from political controversy"
+              ],
+              "key": "A",
+              "rationale": "Contrasting 'imprisoned in the prejudices' and 'tyranny of custom' against 'liberating doubt' portrays philosophical questioning as mental emancipation.",
+              "distractorNotes": {
+                "B": "Russell contrasts philosophy with rigid verdicts, praising open possibility over courtroom finality.",
+                "C": "'Region of liberating doubt' is an expansive, freeing metaphor—not a perilous wilderness warning.",
+                "D": "Philosophy enlarges awareness of everyday things rather than hiding scholars away."
+              }
+            },
+            {
+              "id": "elang-peb-mc07",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "In the final sentence of Passage 1, how does the balanced antithesis 'while diminishing our feeling of certainty as to what things are, it greatly increases our knowledge as to what they may be' reinforce Russell's argument?",
+              "choices": [
+                "It launches a sharp sarcastic jibe at laboratory scientists.",
+                "It concedes that philosophy weakens scientific literacy across everyday classrooms.",
+                "It proves that knowing 'what things are' matters far more than imagining alternatives.",
+                "It shows losing dogmatic certainty expands awareness of open possibility."
+              ],
+              "key": "D",
+              "rationale": "Mirroring 'diminishing... what things are' against 'greatly increases... what they may be' reframes intellectual humility as active cognitive expansion.",
+              "distractorNotes": {
+                "B": "Russell never suggests philosophy harms scientific literacy.",
+                "C": "The parallel structure elevates 'what they may be' as a vital expansion beyond narrow certainty.",
+                "A": "Russell maintains calm, generous poise throughout rather than mocking scientists."
+              }
+            },
+            {
+              "id": "elang-peb-mc08",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.1.WRITER_CONTEXT_PERSONA"
+              ],
+              "prompt": "Throughout Passage 1, Russell cultivates credibility with pragmatic readers primarily by",
+              "choices": [
+                "promising philosophy raises annual commercial salaries",
+                "attacking industrial engineers angrily for neglecting ancient Greek metaphysics",
+                "filling every paragraph with dense Latin terminology to prove scholarly rank",
+                "using calm logic that credits science before defending mental goods"
+              ],
+              "key": "D",
+              "rationale": "Fairly crediting physical science's wide benefits ([2]) and material necessities ([3]) in plain, measured prose earns skeptical listeners' goodwill.",
+              "distractorNotes": {
+                "B": "Russell speaks respectfully of physical science and never attacks engineers.",
+                "C": "His diction stays strikingly clear and accessible ('food for the body... food for the mind'), free of Latin jargon.",
+                "A": "He explicitly denies that philosophy offers direct material utility."
+              }
+            },
+            {
+              "id": "elang-peb-mc09",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "In paragraph 4, how does 'As soon as we begin to philosophise, on the contrary,' organize the middle of the paragraph?",
+              "choices": [
+                "It pivots sharply from the closed mind to the open, wondering mind.",
+                "It pivots back to praising practical inventions.",
+                "It signals a chronological flashback to Russell's opening chapter on optics.",
+                "It introduces an exception proving common sense solves most daily puzzles."
+              ],
+              "key": "A",
+              "rationale": "'On the contrary' forms the exact hinge splitting the unphilosophical mind ('definite, finite, obvious') from philosophical wonder ('enlarge our thoughts').",
+              "distractorNotes": {
+                "B": "Inventions appeared in paragraph 2, not paragraph 4.",
+                "C": "While he mentions 'our opening chapters' briefly, the main move is a sharp conceptual contrast.",
+                "D": "Paragraph 4 shows everyday objects raise deep, incomplete questions rather than validating unexamined common sense."
+              }
+            },
+            {
+              "id": "elang-peb-mc10",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "At the end of paragraph 3, why does Russell conclude that 'only those who are not indifferent to these goods can be persuaded that the study of philosophy is not a waste of time'?",
+              "choices": [
+                "To accuse laborers of lacking natural curiosity",
+                "To admit that very few human beings possess the intellect needed to read his book",
+                "To show candidly that his defense rests on valuing intellectual life",
+                "To suggest that mandatory philosophy courses should be abolished in public colleges"
+              ],
+              "key": "C",
+              "rationale": "Naming the shared premise plainly ('goods of the mind') shows candid logical rigor—if a listener cares strictly about material goods, no philosophical proof can reach them.",
+              "distractorNotes": {
+                "B": "Russell draws a distinction of values ('not indifferent'), not innate intelligence.",
+                "A": "He critiques narrow utilitarian dogma ('practical men'), not working laborers.",
+                "D": "No college curriculum policy is discussed in Passage 1."
+              }
+            },
+            {
+              "id": "elang-peb-mc11",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "By ending Passage 1 on keeping 'alive our sense of wonder by showing familiar things in an unfamiliar aspect,' Russell closes his defense by",
+              "choices": [
+                "conceding that philosophy cannot examine ordinary objects without laboratory instruments",
+                "widening philosophy from an academic field into a way of seeing daily life",
+                "recapping chapters 1 through 14 in strict numerical order",
+                "proving that philosophical doubt eliminates all practical habits of daily citizenship"
+              ],
+              "key": "B",
+              "rationale": "Linking 'sense of wonder' back to 'familiar things' transforms philosophy from abstract textbook hair-splitting into a vital daily lens accessible to anyone.",
+              "distractorNotes": {
+                "A": "Paragraph 4 emphasizes that 'even the most everyday things' awaken wonder without laboratory instruments.",
+                "C": "No chapter-by-chapter recap occurs at the end of Passage 1.",
+                "D": "Russell targets 'arrogant dogmatism,' not abandoning practical citizenship."
+              }
+            },
+            {
+              "id": "elang-peb-mc12",
+              "stimulusId": "elang-peb-s1",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "How does Russell characterize 'the habitual beliefs of his age or his nation' in paragraph 4?",
+              "choices": [
+                "As harmless customs unrelated to adult judgment",
+                "As timeless civic virtues that philosophical questioning recklessly destroys",
+                "As empirical discoveries verified through physical scientific experimentation",
+                "As inherited habits that confine thought unless tested by reason"
+              ],
+              "key": "D",
+              "rationale": "Grouping them beside prejudices grown 'without the co-operation or consent of his deliberate reason,' Russell depicts unexamined cultural habits as narrow walls philosophy helps dissolve.",
+              "distractorNotes": {
+                "B": "Russell treats questioning inherited beliefs as liberating, not reckless destruction.",
+                "C": "He explicitly distinguishes unexamined habitual beliefs from scientific or deliberate inquiry.",
+                "A": "He portrays these assumptions as shaping adult life rigidly ('definite, finite, obvious'), not harmless childhood quirks."
+              }
+            },
+            {
+              "id": "elang-peb-mc13",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.1.STRATEGIC_INTRODUCTIONS"
+              ],
+              "prompt": "In paragraph 1 of Passage 2, why does the writer contrast readers' 'quiet trust' and the 'dictionary swap' myth with practicing translators' warning about literal fidelity?",
+              "choices": [
+                "To complain that publishers rarely print translators' biographical notes on book jackets",
+                "To argue that readers should stop reading Russian novels and Japanese haiku in English",
+                "To prove that bilingual dictionaries contain frequent factual errors across major languages",
+                "To overturn a naive popular assumption and frame the core paradox of literary translation"
+              ],
+              "key": "D",
+              "rationale": "Exposing the gap between the casual 'dictionary swap' image and the paradox that literalism 'betrays a work's living voice' launches the essay's inquiry sharply.",
+              "distractorNotes": {
+                "B": "The essay celebrates great translations as 'resonant performances,' not urging readers to avoid them.",
+                "C": "The critique targets mechanical word-for-word substitution, not typos inside dictionaries.",
+                "A": "Book-jacket bios are never discussed in paragraph 1."
+              }
+            },
+            {
+              "id": "elang-peb-mc14",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "In paragraph 2, the sentence 'Languages do not merely attach different sound labels to identical universal concepts; they carve emotional nuance, social hierarchy, and rhythmic expectation along distinct cultural seams' serves primarily to",
+              "choices": [
+                "prove that human beings speaking different languages cannot understand each other's basic feelings",
+                "establish the linguistic principle explaining why word-for-word substitution fails artistically",
+                "argue that Arabic courtly poetry translates more smoothly than colloquial Spanish prose",
+                "summarize recent historical changes in English punctuation and grammar rules"
+              ],
+              "key": "B",
+              "rationale": "Explaining HOW languages divide nuance, hierarchy, and rhythm differently supplies the conceptual rationale connecting paragraph 1's claim to paragraph 2's concrete trade-offs.",
+              "distractorNotes": {
+                "A": "Paragraph 4 affirms skilled translators convey tone and resonance effectively across languages.",
+                "C": "Both Arabic poetry and Spanish colloquialisms are cited as parallel examples of untranslatable surface charge, not ranked.",
+                "D": "Historical English grammar changes are never discussed in paragraph 2."
+              }
+            },
+            {
+              "id": "elang-peb-mc15",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "In paragraph 3, why does the writer acknowledge that automated systems 'excel at rendering weather bulletins, shipping manifests, and clinical instructions'?",
+              "choices": [
+                "To argue that weather agencies and hospitals should replace automated software with literary poets",
+                "To grant where machine tools work before exposing their literary limits",
+                "To prove publishers abandoned automated pipelines entirely",
+                "To show that clinical instructions depend heavily on subtle historical irony and wordplay"
+              ],
+              "key": "B",
+              "rationale": "Distinguishing denotative informational utility (where software thrives) from artistic resonance (where averaging flattens brilliance) builds fair, surgical credibility.",
+              "distractorNotes": {
+                "A": "The writer explicitly says software excels at weather bulletins and clinical instructions.",
+                "C": "Paragraph 3 notes some publishers predict automated pipelines will expand, not that they abandoned them.",
+                "D": "Clinical instructions are cited precisely because 'clear denotation is everything' there—unlike ironic literature."
+              }
+            },
+            {
+              "id": "elang-peb-mc16",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Which additional example would best strengthen paragraph 3's critique of statistical machine translation?",
+              "choices": [
+                "Software turning an author's wry double entendre into a flat cliché",
+                "A financial chart tracking smartphone app downloads across international airport terminals",
+                "An engineer writing manifests in three European tongues",
+                "A list of twelve bestselling mystery novels published originally in English during 2024"
+              ],
+              "key": "A",
+              "rationale": "Showing neural software concretely flattening deliberate double entendre into a 'probable average phrase' directly proves paragraph 3's mechanism.",
+              "distractorNotes": {
+                "B": "Airport app downloads reflect traveler utility, not literary ambiguity.",
+                "C": "Shipping manifests are already conceded as a strength of automated translation.",
+                "D": "English-language mystery bestsellers provide zero evidence regarding literary translation."
+              }
+            },
+            {
+              "id": "elang-peb-mc17",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "How does the opening sentence of paragraph 4 ('Recognizing translation as creative interpretation does not grant translators license to rewrite an author's argument arbitrarily') connect to paragraph 3?",
+              "choices": [
+                "It retracts paragraph 3 by claiming neural software preserves authorial voice more faithfully.",
+                "It curbs overreaction to creative freedom by setting ethical bounds.",
+                "It pivots to copyright lawsuits over scanned paper receipts.",
+                "It summarizes why literary translators prefer domesticating foreign customs into suburban English."
+              ],
+              "key": "B",
+              "rationale": "Having defended creative judgment against mechanical software ([3]), paragraph 4 anticipates the opposite fear—arbitrary distortion—and defines 'disciplined fidelity.'",
+              "distractorNotes": {
+                "A": "Paragraph 4 deepens the defense of human artistic skill rather than siding with neural software.",
+                "C": "Receipts appear strictly as a brief closing metaphor, not a copyright lawsuit.",
+                "D": "Paragraph 4 explicitly argues AGAINST domesticating every foreign custom into suburban English."
+              }
+            },
+            {
+              "id": "elang-peb-mc18",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "In the final sentence of Passage 2, comparing a great translation to 'a skilled cellist interpreting a Bach suite' rather than 'a scanner duplicating a receipt' reinforces the essay's thesis by",
+              "choices": [
+                "contrasting disciplined artistry within a score against flat copying",
+                "arguing translated novels belong beside live chamber music",
+                "suggesting that classical musicians earn higher royalties than contemporary book translators",
+                "conceding that a translator's personal emotions matter more than the original author's text"
+              ],
+              "key": "A",
+              "rationale": "A cellist honors Bach's exact notes ('disciplined fidelity') while making interpretive phrasing choices—crystallizing the exact balance between fidelity and artistry.",
+              "distractorNotes": {
+                "B": "The cellist analogy illustrates interpretive craft, not literal musical accompaniment.",
+                "C": "Royalties and income comparisons never appear in Passage 2.",
+                "D": "Just as a cellist respects Bach's score, paragraph 4 rejects arbitrary rewriting of the author."
+              }
+            },
+            {
+              "id": "elang-peb-mc19",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "Which sequence best maps the writer's methods of development across the four paragraphs of Passage 2?",
+              "choices": [
+                "Defining dictionary history, attacking neural-network engineers, endorsing free adaptation, and summarizing global sales",
+                "Narrating a translator's memoir, listing statistical coding algorithms, advocating copyright laws, and quoting famous musicians",
+                "Refuting a common myth, analyzing linguistic trade-offs, contrasting human craft with machine limits, and defining ethical fidelity via analogy",
+                "Comparing Russian and Japanese grammar, praising literal translations, rejecting audio books, and reviewing modern publishing contracts"
+              ],
+              "key": "C",
+              "rationale": "Each paragraph advances one distinct move: myth vs. paradox ([1]) → cultural seams & trade-offs ([2]) → informational vs. artistic machine limits ([3]) → disciplined fidelity & cellist analogy ([4]).",
+              "distractorNotes": {
+                "B": "Neither personal memoirs nor coding tutorials appear in the passage.",
+                "A": "Paragraph 4 explicitly rejects free arbitrary rewriting, and engineers are never attacked.",
+                "D": "Passage 2 criticizes literal word-for-word translation and never mentions audiobooks."
+              }
+            },
+            {
+              "id": "elang-peb-mc20",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In paragraph 4, the phrase 'domesticating every foreign custom into familiar suburban English' uses connotative diction primarily to",
+              "choices": [
+                "prove that urban slang sounds livelier than formal British literary diction",
+                "praise translators who adapt classic European fiction for modern suburban book clubs",
+                "argue that residential architecture terms cannot be translated across languages",
+                "critique overly smooth translations that erase a work's cultural distinctiveness"
+              ],
+              "key": "D",
+              "rationale": "'Domesticating' (taming something wild or distinct) paired with 'familiar suburban English' conveys flat blandness that strips away 'subtle cultural textures.'",
+              "distractorNotes": {
+                "B": "The writer urges leaving cultural textures intact 'rather than domesticating' them.",
+                "C": "Architecture terminology is never the subject of paragraph 4.",
+                "A": "Urban slang and British diction are never compared in the passage."
+              }
+            },
+            {
+              "id": "elang-peb-mc21",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS"
+              ],
+              "prompt": "Which statement best captures the controlling thesis of Passage 2?",
+              "choices": [
+                "Translators should prioritize exact literal word-for-word equivalence so every cultural idiom remains completely unchanged.",
+                "Because neural machine translation cuts publishing expenses rapidly, human translators will soon focus strictly on shipping manifests.",
+                "Literary translation is a disciplined interpretive art whose cultural and tonal judgments statistical software cannot replicate.",
+                "Publishers who market international novels in English mislead readers by hiding the existence of human collaborators."
+              ],
+              "key": "C",
+              "rationale": "This thesis captures the entire arc cleanly: interpretive artistry ([1]–[2]), limits of statistical software ([3]), and disciplined fidelity ([4]).",
+              "distractorNotes": {
+                "B": "Paragraph 3 says software excels at shipping manifests while human translators remain vital for literature—the reverse.",
+                "A": "Paragraph 1 explicitly warns that literal word-for-word fidelity 'is often the surest way to betray a work's living voice.'",
+                "D": "Paragraph 1 notes readers rarely pause to notice translators, not that publishers commit deliberate fraud."
+              }
+            },
+            {
+              "id": "elang-peb-mc22",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "What immediate contemporary exigence prompts the argument in Passage 2?",
+              "choices": [
+                "Disputes among classical musicians over how to perform Johann Sebastian Bach",
+                "Declining enrollment in high-school Russian and Japanese language electives",
+                "New tariffs raising costs on imported hardcover novels",
+                "Predictions that neural software will replace human literary translators"
+              ],
+              "key": "D",
+              "rationale": "Paragraph 3 makes the timely pressure explicit: rapid neural-translation advances have prompted publishers to predict human literary translators will become obsolete.",
+              "distractorNotes": {
+                "B": "High-school foreign-language enrollments are never discussed.",
+                "C": "Hardcover import tariffs are absent from the essay.",
+                "A": "Bach appears solely as a closing analogy in the final sentence."
+              }
+            },
+            {
+              "id": "elang-peb-mc23",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "Why does paragraph 4's shift to 'Ethical translation moves within disciplined fidelity' strengthen the essay's overall credibility?",
+              "choices": [
+                "It introduces an entirely separate topic regarding printing-press receipt scanners.",
+                "It concedes that statistical software handles historical idioms better than human scholars do.",
+                "It drops cadence so translators focus strictly on footnotes.",
+                "It resolves literalism versus free rewriting into a balanced standard."
+              ],
+              "key": "D",
+              "rationale": "Showing that rejecting word-for-word literalism does NOT mean endorsing anything-goes distortion frames human translation as principled, accountable artistry.",
+              "distractorNotes": {
+                "B": "Paragraph 3 explicitly argued software flattens historical wordplay and ambiguity.",
+                "C": "Footnotes are never mentioned, and tonal cadence stays central.",
+                "A": "'Scanner duplicating a receipt' is an analogy summarizing mechanical copying, not a separate topic."
+              }
+            },
+            {
+              "id": "elang-peb-mc24",
+              "stimulusId": "elang-peb-s2",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In paragraph 3, calling the quirks erased by neural translation 'precisely the idiosyncrasies that make literature worth reading' reveals a writer who values literature primarily for its",
+              "choices": [
+                "uniform sentence patterns that conform cleanly to statistical averages",
+                "efficient delivery of straightforward factual bulletins and instructions",
+                "distinctive voice, ambiguity, and unexpected linguistic craft",
+                "low commercial production costs across international publishing markets"
+              ],
+              "key": "C",
+              "rationale": "Praising 'odd brilliance,' 'deliberate ambiguity,' 'tonal understatement,' and 'idiosyncrasies' places singular stylistic artistry at the heart of literary value.",
+              "distractorNotes": {
+                "B": "Straightforward informational efficiency is explicitly contrasted WITH literature.",
+                "A": "Conforming to statistical averages is the exact flattening flaw the writer critiques.",
+                "D": "Cost-trimming belongs to publishers' machine-pipeline optimism, not the writer's literary standard."
+              }
+            },
+            {
+              "id": "elang-peb-mc25",
+              "stimulusId": "elang-peb-s3",
+              "topics": [
+                "ELANG.1.STRATEGIC_INTRODUCTIONS"
+              ],
+              "prompt": "In Passage 3, how do sentences [1] and [2] establish exigence for readers who live near suburban retention ponds?",
+              "choices": [
+                "By criticizing homeowners directly for planting decorative irises beside backyard streams",
+                "By citing state road-salt fines for municipal snowplows",
+                "By detailing how engineers calculate concrete spillway volumes during major hurricanes",
+                "By contrasting calm ponds with hidden runoff pollution and blooms"
+              ],
+              "key": "D",
+              "rationale": "Exposing what lurks beneath 'quiet neighborhood ornaments'—fertilizer, road salt, oil, and suffocating foul blooms—turns an overlooked suburban feature into an urgent ecological problem.",
+              "distractorNotes": {
+                "B": "No snowplow statutes or fines appear in sentences [1] and [2].",
+                "C": "Concrete spillway volume formulas are absent from the draft.",
+                "A": "Native irises are praised in sentence [3] as beneficial wetland plants, not criticized."
+              }
+            },
+            {
+              "id": "elang-peb-mc26",
+              "stimulusId": "elang-peb-s3",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Should the writer keep or delete sentence [6] ('In 1986, a regional pottery collective in Oregon revived traditional wood-fired stoneware glazes')?",
+              "choices": [
+                "Keep it, because stoneware glazes illustrate how minerals bond inside submerged clay sediment.",
+                "Delete it, because pottery history interrupts the draft's focus on stormwater wetlands.",
+                "Keep it, because citing Oregon widens the geographic scope beyond Midwest field trials.",
+                "Delete it, because wood-fired kilns produce more carbon emissions than polymer fiber mats."
+              ],
+              "key": "B",
+              "rationale": "Sentence [6] drops completely unrelated Oregon ceramic history right between submerged root filtration ([5]) and public-works skepticism ([7]).",
+              "distractorNotes": {
+                "A": "Pottery glazes have zero connection to microbial nitrate stripping in stormwater ponds.",
+                "C": "Irrelevant trivia from another state damages paragraph focus rather than adding helpful scope.",
+                "D": "Kiln emissions are beside the point—the sentence simply breaks thematic relevance."
+              }
+            },
+            {
+              "id": "elang-peb-mc27",
+              "stimulusId": "elang-peb-s3",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "Why does the writer include sentence [4] ('Unlike shoreline plantings that drown whenever storm water levels surge four feet overnight, floating wetlands rise and fall seamlessly with changing water depth')?",
+              "choices": [
+                "To show why buoyant mats outperform fixed shoreline bank plants",
+                "To concede that native sedges and rushes cannot survive inside ordinary suburban drainage ponds",
+                "To warn city managers that retention ponds should never hold more than four feet of rainwater",
+                "To shift focus away from water quality toward preventing residential basement flooding"
+              ],
+              "key": "A",
+              "rationale": "Contrasting fixed shoreline plants (drowned by rapid surges) against depth-tracking floating mats clarifies WHY buoyant design solves a real stormwater-engineering constraint.",
+              "distractorNotes": {
+                "B": "Sentence [3] and [4] show native sedges and rushes thrive when mounted on buoyant mats.",
+                "C": "Four-foot storm surges are cited as a normal retention-pond reality, not a regulatory cap.",
+                "D": "Sentence [5] returns immediately to water-quality filtration, not basement flooding."
+              }
+            },
+            {
+              "id": "elang-peb-mc28",
+              "stimulusId": "elang-peb-s3",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "How do sentences [7] and [8] work together to persuade cautious municipal public-works directors?",
+              "choices": [
+                "They concede polymer mats fail in freezing climates and suit warm southern towns exclusively.",
+                "They dismiss freeze-thaw concerns as exaggerated while insisting mats need zero maintenance.",
+                "They prove floating wetlands eliminate 100% of lawn fertilizer runoff within one season.",
+                "They voice real winter durability worries and answer them with five-year Midwest trial data."
+              ],
+              "key": "D",
+              "rationale": "Addressing freeze-thaw and debris skepticism directly ([7]) with five-winter survival and 35% to 48% phosphorus reduction ([8]) speaks straight to engineering proof standards.",
+              "distractorNotes": {
+                "B": "Sentence [9] openly acknowledges seasonal inspection and cattail trimming are required.",
+                "C": "Sentence [8] reports a measured 35% to 48% reduction in dissolved phosphorus, not 100% removal.",
+                "A": "Midwest trials explicitly proved durability through 'five severe winters.'"
+              }
+            },
+            {
+              "id": "elang-peb-mc29",
+              "stimulusId": "elang-peb-s3",
+              "topics": [
+                "ELANG.4.RHETORICAL_PUNCTUATION_MODIFIERS"
+              ],
+              "prompt": "In sentence [9], what rhetorical effect does the em-dash before 'modest upkeep compared with periodic mechanical dredging of polluted pond sediment' create?",
+              "choices": [
+                "It pivots from admitting upkeep to showing its modest cost vs. dredging.",
+                "It separates a grammatically incomplete fragment from a formal glossary definition.",
+                "It softens the draft's tone by adding a playful aside about tangled plastic litter.",
+                "It signals that clearing invasive cattails costs significantly more than mechanical dredging."
+              ],
+              "key": "A",
+              "rationale": "Following the frank admission of seasonal inspection and trimming, the em-dash delivers an emphatic comparative frame proving upkeep stays minor next to full dredging.",
+              "distractorNotes": {
+                "B": "The first half of sentence [9] is already a complete independent clause.",
+                "C": "The comparison is practical municipal cost-framing, not playful humor.",
+                "D": "The dash highlights 'modest upkeep' relative to dredging—the exact opposite of costing more."
+              }
+            },
+            {
+              "id": "elang-peb-mc30",
+              "stimulusId": "elang-peb-s3",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "Where would the following sentence fit most cohesively inside Passage 3? 'In addition to purifying water, the shaded underside of floating roots cools overheated summer ponds and shelters juvenile sunfish and frogs.'",
+              "choices": [
+                "After sentence [10], weakening the essay's synthetic closing sentence",
+                "Before sentence [1], introducing juvenile frogs before mentioning retention ponds",
+                "Immediately after sentence [7], interrupting the link between winter worries and Midwest trial results",
+                "Immediately after sentence [5], extending the ecological benefits of submerged root curtains"
+              ],
+              "key": "D",
+              "rationale": "Sentence [5] describes submerged root curtains stripping nitrates and heavy metals; 'In addition to purifying water' bridges cleanly from [5] to habitat cooling and wildlife shelter.",
+              "distractorNotes": {
+                "B": "Opening with 'In addition to purifying water' has zero antecedent before sentence [1].",
+                "C": "Splitting sentence [7]'s durability objection from sentence [8]'s durability proof breaks logical flow.",
+                "A": "Tacking an extra detail after sentence [10] blunts the punchy closing metaphor ('living urban filtration engines')."
+              }
+            },
+            {
+              "id": "elang-peb-mc31",
+              "stimulusId": "elang-peb-s3",
+              "topics": [
+                "ELANG.1.RHETORICAL_REVISIONS"
+              ],
+              "prompt": "If the writer adapts Passage 3 into a short flyer for suburban homeowners' associations, which addition best fits the new audience's priorities?",
+              "choices": [
+                "Expanding sentence [8] with detailed metallurgical grades for marine stainless-steel anchor cables",
+                "Inserting differential equations modeling microbial nitrate-reduction kinetics across root surfaces",
+                "Noting blooming irises cut pond odors while lifting neighborhood curb appeal",
+                "Removing sentence [9] so homeowners never learn that seasonal litter checks are needed"
+              ],
+              "key": "C",
+              "rationale": "Suburban HOA residents care immediately about foul algal odors, visual aesthetics, and neighborhood value—linking native blossoms directly to cleaner water aligns with their values.",
+              "distractorNotes": {
+                "B": "Differential kinetic equations overwhelm lay HOA readers rather than persuading them.",
+                "A": "Steel metallurgy specs belong in contractor bids, not a neighborhood HOA flyer.",
+                "D": "Hiding modest seasonal upkeep undermines trust once residents manage the pond."
+              }
+            },
+            {
+              "id": "elang-peb-mc32",
+              "stimulusId": "elang-peb-s4",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "In Passage 4, what structural turn does 'Recently, however,' at the start of sentence [4] mark?",
+              "choices": [
+                "A concession that handwritten botanical ledger books contain mostly unreadable Latin errors",
+                "A causal link showing synthetic pill production directly expanded colonial garden acreage",
+                "A pivot from twentieth-century dismissal to renewed scientific interest",
+                "A chronological flashback comparing ancient Roman medicine with European universities"
+              ],
+              "key": "C",
+              "rationale": "Sentence [3] recounts planners dismissing historic gardens as 'quaint botanical museums'; 'Recently, however,' flips directly into ethnobotanists' modern return.",
+              "distractorNotes": {
+                "B": "Twentieth-century pill production caused planners to dismiss—not expand—physic gardens.",
+                "A": "Handwritten ledgers are valued as rich scientific evidence in sentences [4] and [6].",
+                "D": "Ancient Roman medicine is never mentioned in Passage 4."
+              }
+            },
+            {
+              "id": "elang-peb-mc33",
+              "stimulusId": "elang-peb-s4",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Why does the writer cite 'modern mass spectrometry' and 'heirloom medicinal cultivars' in sentence [5]?",
+              "choices": [
+                "To prove that commercial greenhouse growers intentionally poison urban garden soil",
+                "To back the scientific revival with concrete analytical tools and biochemical differences",
+                "To argue that handwritten historical ledgers are no longer necessary inside labs",
+                "To contrast European medical schools favorably against American agricultural colleges"
+              ],
+              "key": "B",
+              "rationale": "Naming mass spectrometry and lost secondary compounds shows skeptical modern readers that returning to old gardens rests on cutting-edge chemistry, not nostalgia.",
+              "distractorNotes": {
+                "A": "Greenhouse hybrids lost secondary compounds as a side effect of breeding for fast growth, not intentional poisoning.",
+                "C": "Sentence [6] explicitly relies on 'historical harvest logs alongside living specimens.'",
+                "D": "No rivalry between European and American colleges is ever raised."
+              }
+            },
+            {
+              "id": "elang-peb-mc34",
+              "stimulusId": "elang-peb-s4",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "How does sentence [8] answer the medical-safety skepticism raised in sentence [7]?",
+              "choices": [
+                "By conceding that historic apothecary gardens belong strictly in art history departments",
+                "By insisting that traditional herbal teas cure chronic illnesses more safely than standardized pills",
+                "By rejecting folk cures while using gardens for clinical screening",
+                "By arguing that laboratory screening slows down patient access to beneficial wild plants"
+              ],
+              "key": "C",
+              "rationale": "Drawing a bright line—rejecting unverified folk cures while using archives as structured chemical libraries for clinical trials—satisfies medical skeptics cleanly.",
+              "distractorNotes": {
+                "B": "Sentence [8] states explicitly that researchers 'reject unverified folk claims outright.'",
+                "A": "The draft frames gardens as active biomedical and educational assets, not art-history relics.",
+                "D": "Sentence [8] defends rigorous clinical screening rather than criticizing its speed."
+              }
+            },
+            {
+              "id": "elang-peb-mc35",
+              "stimulusId": "elang-peb-s4",
+              "topics": [
+                "ELANG.4.RHETORICAL_PUNCTUATION_MODIFIERS"
+              ],
+              "prompt": "In sentence [9], why does the writer place paired em-dashes around 'from aspirin derived from willow salicin to cardiac glycosides from foxglove'?",
+              "choices": [
+                "To spotlight household drugs linking biodiversity to everyday medicine",
+                "To separate two independent clauses that lacked a coordinating conjunction",
+                "To signal that aspirin and cardiac drugs are no longer prescribed by modern doctors",
+                "To insert an unrelated warning about toxic alkaloid peaks in winter gardens"
+              ],
+              "key": "A",
+              "rationale": "Spotlighting household drugs like aspirin and foxglove heart medicine inside em-dashes makes the connection between wild plants and modern medicine concrete for general readers.",
+              "distractorNotes": {
+                "B": "The enclosed phrase is an illustrative appositive modifier, not an independent clause.",
+                "C": "Both examples illustrate famous, foundational real-world medicines tracing back to plants.",
+                "D": "Toxic alkaloid peaks were discussed in sentence [6], not sentence [9]."
+              }
+            },
+            {
+              "id": "elang-peb-mc36",
+              "stimulusId": "elang-peb-s4",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In sentence [3], noting that planners dismissed physic gardens as 'quaint botanical museums' uses connotative wording to highlight",
+              "choices": [
+                "the financial burden of heating brick-walled university courtyards in winter",
+                "the writer's own view that apothecary gardens belong exclusively behind museum glass",
+                "how modernizers underestimated living plant collections as relics",
+                "that medical students preferred studying synthetic chemistry inside historic museum galleries"
+              ],
+              "key": "C",
+              "rationale": "'Quaint' and 'museums' capture the condescending dismissal that sentences [4]–[6] proceed to overturn by proving these gardens remain vibrant scientific resources.",
+              "distractorNotes": {
+                "B": "That dismissal belongs to twentieth-century planners, whom the writer directly refutes in sentences [4]–[10].",
+                "A": "Courtyard heating costs are never mentioned in Passage 4.",
+                "D": "Synthetic chemistry took place in laboratories, not museum galleries."
+              }
+            },
+            {
+              "id": "elang-peb-mc37",
+              "stimulusId": "elang-peb-s4",
+              "topics": [
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "How does sentence [10] ('Preserving historic apothecary gardens therefore links archival memory directly to future biomedical discovery') serve the essay's conclusion?",
+              "choices": [
+                "It bridges past botanical heritage and forward-looking science into one cohesive takeaway.",
+                "It introduces an abrupt policy proposal banning synthetic greenhouse plant breeding.",
+                "It repeats the list of foxglove, willow, feverfew, and yarrow verbatim from sentence [2].",
+                "It retreats from sentence [8] by prioritizing historic memory over clinical medical safety."
+              ],
+              "key": "A",
+              "rationale": "Uniting 'archival memory' with 'future biomedical discovery' resolves the draft's central old-versus-new tension crisply without flat repetition.",
+              "distractorNotes": {
+                "B": "No ban on commercial greenhouse breeding is proposed anywhere.",
+                "C": "None of the four plant names from sentence [2] are repeated in sentence [10].",
+                "D": "Biomedical discovery reinforces rather than retreats from sentence [8]'s clinical rigor."
+              }
+            },
+            {
+              "id": "elang-peb-mc38",
+              "stimulusId": "elang-peb-s4",
+              "topics": [
+                "ELANG.1.WRITER_CONTEXT_PERSONA"
+              ],
+              "prompt": "Why does the writer describe how 'earlier herbalists timed picking by season and elevation to avoid toxic alkaloid peaks' in sentence [6]?",
+              "choices": [
+                "To prove that elevation never affects chemical concentrations in flowering plants",
+                "To encourage home gardeners to harvest toxic foxglove leaves on steep mountain slopes",
+                "To portray earlier herbalists as careful observers, not amateurs",
+                "To argue that handwritten colonial ledgers outperform mass spectrometry in accuracy"
+              ],
+              "key": "C",
+              "rationale": "Highlighting seasonal and elevation timing to avoid toxicity grants historic herbalists earned empirical respect while pairing their logs with modern chemistry.",
+              "distractorNotes": {
+                "B": "Sentence [7]–[8] explicitly warn against untested home remedies.",
+                "A": "Sentence [6] proves elevation and season DO change alkaloid concentrations sharply.",
+                "D": "Sentence [6] pairs logs 'alongside living specimens' and modern instruments rather than pitting one over the other."
+              }
+            },
+            {
+              "id": "elang-peb-mc39",
+              "stimulusId": "elang-peb-s5",
+              "topics": [
+                "ELANG.4.GRAMMAR_MECHANICS_REVISION"
+              ],
+              "prompt": "Sentence [6] of Passage 5 contains a dangling modifier ('Walking through a gallery without headphones, awkward pauses and unanswered questions immediately confront museum visitors'). Which revision corrects it cleanly?",
+              "choices": [
+                "Walking through a gallery without headphones, awkward pauses confront visitors who lack audio scripts.",
+                "Walking through a gallery without headphones, museum visitors immediately encounter awkward pauses and unanswered questions.",
+                "Awkward pauses and unanswered questions, walking through a gallery without headphones, confront museum visitors immediately.",
+                "Without headphones, a gallery walking past museum visitors immediately creates awkward pauses and unanswered questions."
+              ],
+              "key": "B",
+              "rationale": "Placing 'museum visitors' immediately after the participial modifier makes the visitors—not 'awkward pauses'—the people walking through the gallery.",
+              "distractorNotes": {
+                "A": "Still implies 'awkward pauses' are walking through the gallery.",
+                "C": "Continues to attach 'walking through a gallery' illogically to 'Awkward pauses and unanswered questions.'",
+                "D": "Absurdly depicts 'a gallery' walking past visitors."
+              }
+            },
+            {
+              "id": "elang-peb-mc40",
+              "stimulusId": "elang-peb-s5",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In sentence [3], contrasting 'illustrated lectures' with 'visual experiences' sharpens the writer's critique primarily by",
+              "choices": [
+                "suggesting narrated scripts demote paintings into passive classroom backdrops",
+                "praising university art-history lectures for replacing crowded weekend museums",
+                "arguing that modern paintings contain no meaningful historical background",
+                "introducing humorous slang mocking museum security guards and tour docents"
+              ],
+              "key": "A",
+              "rationale": "'Illustrated lectures' evokes passive textbook subordination—reducing vivid visual art into mere slides accompanying an audio monologue.",
+              "distractorNotes": {
+                "B": "The contrast critiques passive lecture-style viewing rather than praising lectures over museums.",
+                "C": "Sentence [2] and [8] explicitly value brief historical context after looking.",
+                "D": "The phrase is crisp analytical critique, not humorous slang targeting staff."
+              }
+            },
+            {
+              "id": "elang-peb-mc41",
+              "stimulusId": "elang-peb-s5",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Why is sentence [9] ('Critics who insist museums must discard audio devices completely overlook visitors with low vision...') essential right before the conclusion?",
+              "choices": [
+                "It contradicts sentence [3] by urging museums to force every visitor to wear plastic headsets.",
+                "It sets an accessibility boundary preventing an exclusionary ban.",
+                "It introduces an unrelated statistical audit of museum ticket prices for senior citizens.",
+                "It concedes that unguided slow looking offers zero value to first-time gallery guests."
+              ],
+              "key": "B",
+              "rationale": "Defending audio description for visitors with low vision protects accessibility and sets up sentence [10]'s balanced synthesis ('need not silence human commentary').",
+              "distractorNotes": {
+                "A": "Supporting optional access for low-vision visitors does not advocate forcing headsets on everyone.",
+                "C": "Senior ticket prices are never mentioned in Passage 5.",
+                "D": "Sentence [7] and [8] strongly defend patient slow looking for all visitors."
+              }
+            },
+            {
+              "id": "elang-peb-mc42",
+              "stimulusId": "elang-peb-s5",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "In sentence [5], why does the writer list 'the jarring brush stroke in a shadow, the uneasy tilt of a portrait's gaze, or the quiet dialogue between neighboring frames'?",
+              "choices": [
+                "To prove that museum curators hang unrelated canvases beside each other accidentally",
+                "To argue that portrait painters used brighter shadow pigments than landscape artists",
+                "To ground 'slow noticing' in specific details viewers find alone",
+                "To replace sentence [4]'s observational thirty-second timing data with fictional scenes"
+              ],
+              "key": "C",
+              "rationale": "Three tactile visual details show readers concretely what rich discoveries vanish when an authoritative voice tells viewers what a canvas 'means' upfront.",
+              "distractorNotes": {
+                "B": "No comparison of shadow pigments between portraits and landscapes is being made.",
+                "A": "'Quiet dialogue between neighboring frames' reflects deliberate curatorial pairing, not accidents.",
+                "D": "Sentence [5] builds on rather than replacing sentence [4]'s thirty-second gallery study."
+              }
+            },
+            {
+              "id": "elang-peb-mc43",
+              "stimulusId": "elang-peb-s5",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "What role does sentence [8] ('Some major museums have begun testing hybrid \"slow-looking\" audio prompts that stay silent for ninety full seconds...') play in the draft's line of reasoning?",
+              "choices": [
+                "It offers a constructive real-world synthesis uniting independent looking with helpful context.",
+                "It argues that ninety seconds is far too long for busy Saturday crowds to stand still.",
+                "It demonstrates that museums have replaced human curators with automated audio chatbots.",
+                "It repeats the exact thirty-second statistic already introduced in sentence [4]."
+              ],
+              "key": "A",
+              "rationale": "Hybrid prompts—ninety silent seconds of guided observation followed by brief context—reconcile sentence [2]'s accessibility with sentence [5]'s slow looking.",
+              "distractorNotes": {
+                "B": "The draft frames the ninety-second silence positively as a promising reform.",
+                "C": "Audio chatbots are never mentioned in Passage 5.",
+                "D": "Ninety seconds of deliberate silence directly contrasts with the hurried thirty-second average in sentence [4]."
+              }
+            },
+            {
+              "id": "elang-peb-mc44",
+              "stimulusId": "elang-peb-s5",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "In sentence [10], how does the closing antithesis ('remembering that looking should lead listening, not trail behind it') give the essay a strong finish?",
+              "choices": [
+                "Its crisp parallel verb contrast distills the essay's balanced standard into a memorable maxim.",
+                "Its complex subordinate clauses delay the main claim until an unexpected technical footnote.",
+                "Its informal conversational tone breaks abruptly from the measured register of sentences [1]–[9].",
+                "Its passive construction hides who is responsible for improving museum gallery design."
+              ],
+              "key": "A",
+              "rationale": "Contrasting 'lead' against 'trail behind' around 'looking' and 'listening' leaves readers with a terse, active principle uniting accessibility and visual curiosity.",
+              "distractorNotes": {
+                "B": "No technical footnote appears, and the closing clause is brisk and direct.",
+                "C": "The closing maintains the exact thoughtful cultural-criticism register established throughout.",
+                "D": "'Looking should lead listening' uses crisp active verbs, not passive voice."
+              }
+            },
+            {
+              "id": "elang-peb-mc45",
+              "stimulusId": "elang-peb-s5",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "Which phrase in sentence [1] best reveals the writer's subtle skepticism toward conventional audio-guide habits before the thesis even appears?",
+              "choices": [
+                "'inside almost any major art gallery'",
+                "'staring earnestly at tiny wall numbers'",
+                "'on a busy Saturday afternoon'",
+                "'observe rows of visitors'"
+              ],
+              "key": "B",
+              "rationale": "Depicting visitors fixing earnest gaze on 'tiny wall numbers'—instead of the towering art itself—quietly dramatizes how headsets hijack visual attention.",
+              "distractorNotes": {
+                "A": "This neutral locational phrase merely establishes the setting.",
+                "C": "Naming a typical weekend afternoon sets an ordinary scene without evaluative bite.",
+                "D": "Merely noting rows of visitors is descriptive until paired with staring at tiny wall numbers."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Synthesis, Rhetorical Analysis, and Argument Essays",
+          "minutes": 135,
+          "calculator": "none",
+          "directions": "Section II lasts 135 minutes total (including a 15-minute reading period). Suggested pacing: 55 minutes for Question 1 (Synthesis, including 15m reading), 40 minutes for Question 2 (Rhetorical Analysis), and 40 minutes for Question 3 (Argument). Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+          "items": [
+            {
+              "id": "elang-peb-fr1",
+              "type": "SYN",
+              "stimulusId": "elang-peb-s6",
+              "topics": [
+                "ELANG.2.SYNTHESIS_SOURCE_INTEGRATION",
+                "ELANG.2.DEFENSIBLE_THESIS",
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Question 1 (Synthesis — suggested time: 55 minutes, including 15-minute reading period). State and national lawmakers are debating 'right-to-repair' legislation that would require manufacturers of consumer electronics and agricultural machinery to make diagnostic software, repair manuals, and replacement parts available to owners and independent repair shops. Carefully read Sources A through F in the Synthesis Packet above, including the bar chart in Source F.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Synthesize material from at least three of the sources and develop your position on what stance lawmakers should take regarding right-to-repair legislation. Make your own argument central, using the sources to support, test, and qualify your line of reasoning.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Presents a defensible, specific stance on right-to-repair legislation (for example, enacting targeted mandates for open parts, manuals, and diagnostic tools—ending parts pairing—while incorporating battery-safety/cybersecurity safeguards and avoiding rigid casing-shape mandates)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Draws relevant evidence from at least two sources on repair barriers, environmental waste, security, agriculture, or design."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Source Threshold & Specifics (2 of 4): Accurately cites specific details from at least three distinct sources (A–F), including concrete numbers or chart rates."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Line-of-Reasoning Commentary (3 of 4): Explains consistently HOW integrated evidence supports and qualifies claims within a unified argument rather than summarizing sources one by one."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Sustained Source Conversation (4 of 4): Synthesizes sources in direct dialogue—such as linking Source A's parts pairing to Source F's steep drop from 64% (appliances) to 29% (smartphones) and 7% (earbuds), pairing Source C's $14,000 harvest loss with Source D's 70 kg embodied carbon, and reconciling Sources B and E."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains nuanced policy complexity throughout—separating diagnostic/parts access from casing-geometry micromanagement (Source E) and emissions/security tampering (Sources B and C), or demonstrating commanding prose."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Lawmakers should enact targeted right-to-repair statutes requiring manufacturers to provide independent shops and owners fair access to replacement parts, manuals, and non-proprietary diagnostic resets—banning software 'parts pairing'—while pairing those rules with battery-safety certification and leaving physical enclosure innovation flexible rather than dictating casing geometry.\n\nModel Line of Reasoning Outline:\n1. Exposing Manufactured Obsolescence Across Categories (Sources A, D, and F): Put Source F's bar chart in conversation with Sources A and D—out-of-warranty repair success plunges from 64% on major appliances and 58% on farm machinery down to 29% on smartphones and just 7% on wireless earbuds (Source F). Pair Source A to show software 'parts pairing' blocks even authentic component swaps, driving steep economic bills and premature replacement of phones carrying 70 kg of embodied CO2 (~80% of lifetime footprint in Source D).\n2. Protecting Livelihoods Without Sacrificing Safety or Security (Sources B and C): Engage Source B's genuine concerns about lithium-ion battery fires, biometric keys, and trade secrets fairly. Contrast those risks against Source C's harvest crisis—a farmer losing $14,000 in grain waiting four days for a dealer truck to reset a $180 sensor while explicitly disclaiming any desire to alter emissions controls. Show that audited, read-and-reset diagnostic portals and voluntary battery-handling standards resolve Source B's safety risks without preserving dealer monopolies.\n3. Focusing Law on Access Rather Than Hardware Micromanagement (Source E): Incorporate Source E's insight that consumers value slim, water-resistant enclosures. Conclude that smart right-to-repair law targets artificial software locks and parts monopolies (Sources A, C, F) rather than mandating chunky removable backs, achieving ecological longevity and consumer freedom simultaneously.",
+                  "steps": [
+                    "Check Row A: Does your thesis take a clear, defensible legislative position rather than stating that right-to-repair has pros and cons?",
+                    "Check Quantitative Synthesis: Did you use exact repair-rate contrasts from Source F (64% appliances vs. 29% phones / 7% earbuds) in conversation with written sources?",
+                    "Check Nuance: Did you engage safety/cybersecurity (Source B) or industrial design trade-offs (Source E) constructively without abandoning your stance?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elang-peb-fr2",
+              "type": "RA",
+              "stimulusId": "elang-peb-s7",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE",
+                "ELANG.4.FIGURATIVE_COMPARISONS",
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Question 2 (Rhetorical Analysis — suggested time: 40 minutes). Read the excerpt above from the Introduction to Mary Wollstonecraft's A Vindication of the Rights of Woman (1792), in which Wollstonecraft diagnoses the social causes of women's perceived weakness and confronts anticipated objections from eighteenth-century readers.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay that analyzes the rhetorical choices Mary Wollstonecraft makes to challenge prevailing norms of female education and win a serious hearing from skeptical eighteenth-century readers.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Presents a defensible claim analyzing specific rhetorical choices Wollstonecraft makes (for example, extended botanical metaphor, strategic concession of physical strength, ironic reclamation of 'masculine', reasoned ethos) to indict superficial female education."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Cites general themes of Wollstonecraft's introduction with minimal analysis or mostly summary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Textual Evidence (2 of 4): Integrates concrete moments across multiple paragraphs (such as 'flowers... planted in too rich a soil', 'alluring mistresses than rational wives', 'noble prerogative!', or reclaiming 'masculine') with uneven commentary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Choice-to-Audience Commentary (3 of 4): Explains clearly HOW Wollstonecraft's rhetorical choices anticipate and disarm resistant 1792 readers' prejudices without sacrificing intellectual firmness."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Analysis (4 of 4): Traces Wollstonecraft's deliberate arc seamlessly from sorrowful empirical diagnosis through careful concession to ironic redefinition, sustaining sharp analytical depth in every paragraph."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Illuminates subtle rhetorical tensions—such as how Wollstonecraft's dry exclamation ('and it is a noble prerogative!') undercuts male vanity even while conceding physical strength, or how she weaponizes Enlightenment 'improvable reason' against male educators' own values."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Addressing an eighteenth-century public primed to dismiss women's advocacy as shrill or unnatural, Mary Wollstonecraft indicts ornamental female education by casting herself as a sorrowful empirical observer, deploying an extended botanical metaphor of stunted hothouse flowers, pairing a pointedly ironic concession of male physical strength with shared Enlightenment appeals to reason, and boldly reclaiming the insult 'masculine' as a badge of human virtue.\n\nModel Chronological Analysis Outline:\n1. Empirical Ethos and Extended Botanical Metaphor (Paragraphs 1–2): Wollstonecraft opens not with personal anger, but with patient inquiry ('considering the historic page... patiently observed'), framing her 'sorrowful indignation' as the reluctant verdict of evidence. Her vivid simile—comparing women to 'flowers which are planted in too rich a soil,' where 'strength and usefulness are sacrificed to beauty' until 'flaunting leaves... fade, disregarded on the stalk'—dismantles the myth of innate female inferiority by proving artificial pampering causes 'barren blooming.' Invoking Enlightenment 'improvable reason' as the defining trait elevating humans 'above the brute creation' traps male readers inside their own philosophical principles.\n2. Strategic Concession Layered with Dry Irony (Paragraph 3): Anticipating hostility ('Yet, because I am a woman... violently to agitate'), she defuses resistance by conceding average physical strength differences—only to puncture male complacency with sly exclamation ('and it is a noble prerogative!') and show how men abuse that advantage to reduce women into fleeting 'alluring objects' rather than durable 'friends.'\n3. Anticipating and Inverting the 'Masculine Women' Slur (Paragraph 4): Preempting critics' favorite taunt ('exclamations against masculine women'), Wollstonecraft splits the term cleanly: she happily condemns blood-sports ('hunting, shooting, and gaming') while reclaiming 'manly virtues' as universal human talents. Turning the insult completely around—wishing women 'may every day grow more and more masculine'—recruits every 'philosophical eye' onto her side.",
+                  "steps": [
+                    "Check Row A: Did you identify specific rhetorical choices (botanical metaphor, Enlightenment appeal to reason, ironic concession, redefinition of 'masculine') linked directly to Wollstonecraft's 1792 audience?",
+                    "Check Tone & Irony: Did you examine the sharp irony inside 'and it is a noble prerogative!' and her playful inversion of 'masculine' in paragraph 4?",
+                    "Check Progression: Did you explain how moving from sober observation to concession to redefinition systematically disarms skeptical male readers?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elang-peb-fr3",
+              "type": "ARG",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS",
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION",
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Question 3 (Argument — suggested time: 40 minutes). Contemporary science, journalism, governance, and the arts increasingly reward deep professional specialization and formal credentials. Yet major breakthroughs, civic reforms, and creative movements have frequently been sparked by outsiders, generalists, and passionate amateurs working across traditional boundaries.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay that argues your position on the value of amateur curiosity or generalist inquiry in an increasingly specialized society. Support your position with specific, concrete evidence from your reading, historical or contemporary knowledge, or personal observation.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Establishes a defensible, specific—ideally qualified—claim evaluating the role of amateur or generalist inquiry alongside specialized expertise rather than stating neutrally that both amateurs and specialists are helpful."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Connects broadly to expertise, curiosity, or specialization with sparse or generic reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Evidence (2 of 4): Introduces concrete named cases from science, arts, history, technology, or civic life rather than generic hypotheticals, with partial commentary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Consistent Commentary (3 of 4): Explains clearly HOW concrete cases substantiate the thesis within a coherent progression of claims."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Nuanced Evidence & Counterargument (4 of 4): Pairs contrasting domains cleanly AND addresses the strongest counter-boundary (high-stakes fields like neurosurgery, aviation, or structural engineering requiring rigorous credentialed mastery) without contradicting the thesis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains genuine intellectual nuance throughout—explaining structurally WHY outsiders spot cross-disciplinary blind spots while distinguishing disciplined amateur collaboration from reckless anti-expertise, or employing vivid rhetorical craft."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Although formal credentialed specialization remains indispensable in high-stakes technical arenas where error costs lives, passionate amateur curiosity and cross-disciplinary generalist inquiry are vital corrective engines that spot blind spots, bridge siloed fields, and sustain democratic vitality.\n\nModel Line of Reasoning Outline:\n1. Outsiders Challenging Entrenched Paradigms (Science / Natural History): Examine self-taught nineteenth-century fossil hunter Mary Anning excavating Jurassic ichthyosaurs and plesiosaurs along Lyme Regis cliffs—reshaping paleontology despite exclusion from the Geological Society—or modern citizen-science networks (like volunteer comet discoverers and bird-banding monitors) providing continuous wide-field observation professional institutions cannot staff alone. Explain causally WHY distance from narrow career incentives lets amateurs ask unconventional questions.\n2. Cross-Boundary Synthesis in Arts & Civic Design (Urbanism / Innovation): Cite Jane Jacobs—an architectural journalist lacking formal urban-planning credentials—whose ground-level observation in The Death and Life of Great American Cities (1961) dismantled destructive top-down highway demolitions championed by credentialed planners like Robert Moses. Her generalist eye noticed how sidewalks, corner shops, and mixed uses sustain neighborhood safety in ways abstract zoning charts missed.\n3. Concession & Essential Boundary — Where Credentials Are Non-Negotiable (Medicine / Engineering): Honestly grant that no sane society invites well-meaning amateurs to pilot commercial jets, perform heart surgery, or substitute internet rumor for peer-reviewed epidemiology. Reconcile the tension cleanly: amateur curiosity should not replace specialized rigor—it should partner with and question specialization so narrow expertise never hardens into tunnel vision.",
+                  "steps": [
+                    "Check Row A: Does your thesis assert an arguable, qualified claim about amateurism/generalism rather than blandly agreeing both sides matter?",
+                    "Check Specific Evidence: Did you analyze concrete named cases (such as Mary Anning, Jane Jacobs, citizen astronomers, or open-source contributors) with clear causal commentary?",
+                    "Check Boundary Condition: Did you distinguish constructive amateur inquiry from dangerous anti-expertise in life-critical domains?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

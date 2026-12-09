@@ -1,0 +1,454 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Social Psychology and Personality",
+  "author": "psy-units-author",
+  "directions": "This Unit 4 practice test contains 15 multiple-choice questions (20 minutes) and 1 Evidence-Based Question (EBQ, 7 points, 45 minutes; 65 minutes total). No calculator is permitted. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-u4-f1",
+      "alt": "Line graph showing Yerkes-Dodson inverted-U curves of task performance (0 to 100) against physiological arousal index (0 to 10). The solid Complex/Novel Task curve peaks at arousal 3.5 with performance 92 and drops steeply at high arousal. The dashed Simple/Well-Learned Task curve peaks further right at arousal 7.0 with performance 95.",
+      "caption": "Task performance across physiological arousal levels for complex versus well-learned tasks."
+    },
+    {
+      "id": "psy-u4-f2",
+      "alt": "Bar chart of simulated bystander helping rates within 60 seconds across four conditions: Alone (Control) 82%, 2-Person Group 56%, 4-Person Group 31%, and 4-Person Plus Named Role 74%.",
+      "caption": "Simulated Source 1 and Source 3 findings: percentage of participants helping within 60 seconds."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-u4-s1",
+      "title": "Arousal and Performance Across Task Complexity",
+      "text": "Researchers measured physiological arousal (composite heart-rate and skin-conductance index, 0–10) and task accuracy (0–100) while volunteers performed either a complex novel logic task or a simple overlearned motor task.",
+      "figureIds": [
+        "psy-u4-f1"
+      ]
+    },
+    {
+      "id": "psy-u4-s2",
+      "title": "Simulated Research Packet: Group Size, Ambiguity, and Prosocial Intervention",
+      "text": "Note: The three summaries below are original simulated research summaries created for practice.\n\nSource 1 (Campus Hallway Field Experiment): Social psychologists staged a non-dangerous incident in a university hallway where a confederate dropped a heavy stack of labeled lab notebooks and winced while clutching a sprained wrist. Across 160 randomly timed trials, researchers recorded whether a passing participant stopped to help within 60 seconds depending on bystander presence: when participants were Alone (n = 40), 82% helped; when 1 passive confederate sat nearby looking at a phone (2-Person Group, n = 40), 56% helped; when 3 passive confederates sat nearby looking calm (4-Person Group, n = 40), only 31% helped (p < 0.001). All participants were debriefed immediately afterward.\n\nSource 2 (Ambiguity vs. Clear Emergency Audio Study): In a laboratory study, 90 adults completed a survey alone or in groups of three while hearing an audio recording from an adjacent room. Half heard an ambiguous thud followed by silence; half heard a clear shout ('I fell off the chair—please get the nurse!'). In the ambiguous condition, 72% of solo participants checked the room compared with 28% of 3-person group participants. In the explicit shout condition, however, helping jumped to 88% in solo rooms and 81% in 3-person groups (group-size gap nonsignificant, p = 0.42).\n\nSource 3 (Direct Role-Assignment Intervention): Extending Source 1's 4-person hallway setup with 40 new participants, the confederate made direct eye contact with one specific bystander and said, 'You in the blue jacket—could you please pick up those folders?' Under this 4-Person + Named Role condition, helping surged from 31% to 74% (p < 0.001), nearly matching the Alone baseline (82%).",
+      "figureIds": [
+        "psy-u4-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-u4-mc01",
+              "prompt": "According to the arousal-performance graph, by how many index points does optimal arousal for the simple/well-learned task exceed optimal arousal for the complex/novel task?",
+              "choices": [
+                "2.0 points",
+                "3.0 points",
+                "3.5 points",
+                "7.0 points"
+              ],
+              "key": "C",
+              "rationale": "The complex/novel task peaks at an arousal index of 3.5, whereas the simple/well-learned task peaks at 7.0; the difference is 7.0 − 3.5 = 3.5 arousal points.",
+              "distractorNotes": {
+                "A": "Underestimates the horizontal shift between the complex-task peak (3.5) and the simple-task peak (7.0).",
+                "B": "Reports the vertical difference between the peak performance values (95 − 92) rather than the horizontal arousal difference.",
+                "D": "Reads the peak arousal index of the simple task alone without subtracting the 3.5 peak of the complex task."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ],
+              "stimulusId": "psy-u4-s1"
+            },
+            {
+              "id": "psy-u4-mc02",
+              "prompt": "A seasoned marathon runner runs her fastest 10-kilometer split in front of a cheering stadium crowd, while a novice chess player makes elementary blunders when an audience watches him play. How does the graph explain both outcomes together?",
+              "choices": [
+                "Optimal arousal is identical across tasks regardless of mastery level",
+                "Moderate arousal lowers performance for both simple and complex tasks equally",
+                "Audiences automatically induce social loafing in every individual performer",
+                "High arousal aids simple tasks while hurting complex ones"
+              ],
+              "key": "D",
+              "rationale": "Social facilitation raises physiological arousal: per the Yerkes-Dodson law, higher arousal enhances dominant, well-practiced responses (marathon running) while degrading unfamiliar, complex skills (novice chess).",
+              "distractorNotes": {
+                "A": "The graph explicitly plots two distinct optimal peaks (3.5 for complex vs. 7.0 for well-learned tasks).",
+                "B": "Moderate arousal (3.5–5.0) yields near-peak performance on complex tasks and strong rising output on simple tasks.",
+                "C": "Social loafing occurs when individual effort is pooled anonymously in a group, not during solo public performance."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES",
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ],
+              "stimulusId": "psy-u4-s1"
+            },
+            {
+              "id": "psy-u4-mc03",
+              "prompt": "Which theoretical framework best explains why participants performing at Arousal Index 1.0 underperform on both tasks despite feeling completely calm and unstressed?",
+              "choices": [
+                "Drive-reduction homeostasis of hunger",
+                "James-Lange peripheral feedback alone",
+                "Optimal arousal theory",
+                "Maslow's self-actualization pinnacle"
+              ],
+              "key": "C",
+              "rationale": "Optimal arousal theory (Yerkes-Dodson) proposes that organisms perform best at a moderate task-appropriate level of arousal; too little arousal causes sluggishness and boredom, lowering performance.",
+              "distractorNotes": {
+                "A": "Drive-reduction focuses on eliminating biological deficits like hunger or thirst rather than curvilinear alertness levels.",
+                "B": "James-Lange describes how physiological arousal generates subjective emotion rather than predicting inverted-U task efficiency.",
+                "D": "Maslow's hierarchy orders developmental and safety needs rather than explaining why under-arousal impairs immediate task focus."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ],
+              "stimulusId": "psy-u4-s1"
+            },
+            {
+              "id": "psy-u4-mc04",
+              "prompt": "When a coworker arrives late to a morning briefing, Priya assumes the coworker is careless and disorganized. When Priya herself arrives late the next week, she blames unusual traffic construction. Which pair of biases does Priya display?",
+              "choices": [
+                "Just-world phenomenon and stereotype threat",
+                "Fundamental attribution error and actor-observer bias",
+                "In-group bias and out-group homogeneity effect",
+                "Door-in-the-face technique and normative compliance"
+              ],
+              "key": "B",
+              "rationale": "Overestimating dispositional traits in another person (fundamental attribution error) while citing situational causes for one's own behavior exemplifies the actor-observer bias.",
+              "distractorNotes": {
+                "A": "Just-world blames victims for misfortune, and stereotype threat disrupts test performance under group-label salience.",
+                "C": "These intergroup biases involve evaluating group members versus outsiders rather than attributing one's own vs. another's lateness.",
+                "D": "These are persuasion and compliance strategies rather than causal attribution patterns."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-u4-mc05",
+              "prompt": "In a neighborhood conservation campaign, 15 of 60 residents agree to install a large solar-energy yard sign when asked directly. Among 60 other residents who first agreed to display a small window sticker a week earlier, 45 agree to install the large yard sign. By how many percentage points did the two-step request raise compliance?",
+              "choices": [
+                "25 percentage points",
+                "30 percentage points",
+                "50 percentage points",
+                "75 percentage points"
+              ],
+              "key": "C",
+              "rationale": "Direct compliance is 15/60 = 25% and foot-in-the-door compliance is 45/60 = 75%, an increase of 75% − 25% = 50 percentage points.",
+              "distractorNotes": {
+                "A": "Reports the baseline direct-request compliance rate (15/60 = 25%) rather than the increase over baseline.",
+                "B": "Subtracts the raw headcounts (45 − 15 = 30 residents) instead of converting both groups to percentages first.",
+                "D": "Reports the foot-in-the-door compliance rate (45/60 = 75%) without subtracting the 25% control rate."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-u4-mc06",
+              "prompt": "A shopper researching laptops compares independent battery benchmarks, processor speeds, and warranty terms before purchasing, whereas another shopper buys a laptop purely because a famous musician held it in a commercial. Which routes of persuasion are illustrated?",
+              "choices": [
+                "Central route for the benchmark comparison; peripheral route for the celebrity commercial",
+                "Cognitive dissonance for the benchmark buyer; deindividuation for the celebrity buyer",
+                "Informational conformity for the benchmark buyer; obedience for the celebrity buyer",
+                "Peripheral route for the benchmark comparison; central route for the celebrity commercial"
+              ],
+              "key": "A",
+              "rationale": "Under the Elaboration Likelihood Model, careful evaluation of data and product arguments uses the central route, whereas relying on celebrity attractiveness or prestige uses the peripheral route.",
+              "distractorNotes": {
+                "B": "Cognitive dissonance arises from conflicting attitudes and behaviors, and deindividuation occurs in anonymous crowds.",
+                "C": "Obedience requires an explicit directive from a perceived authority figure rather than a commercial appearance.",
+                "D": "Reverses the two pathways of the Elaboration Likelihood Model: systematic evidence scrutiny is central, while superficial cues are peripheral."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-u4-mc07",
+              "prompt": "A tightly knit product-design committee led by a forceful director discourages outside critiques and quickly approves a flawed smartphone battery design without discussing safety doubts that several members privately hold. Which group process occurred?",
+              "choices": [
+                "Crowd deindividuation",
+                "Social loafing",
+                "Superordinate cooperation",
+                "Groupthink consensus"
+              ],
+              "key": "D",
+              "rationale": "Groupthink develops when a cohesive group under directive leadership values unanimity and harmony over realistic appraisal of alternative plans and risks.",
+              "distractorNotes": {
+                "A": "Deindividuation is loss of self-restraint in anonymous, aroused crowds rather than consensus-seeking in a formal executive committee.",
+                "B": "Social loafing refers to exerting less individual effort on a collective task rather than suppressing dissent to preserve consensus.",
+                "C": "Superordinate goals unite rival groups constructively rather than silencing critical evaluation."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-u4-mc08",
+              "prompt": "After a 45-minute discussion among ten community members who all initially leaned mildly toward banning leaf blowers, every member leaves supporting an immediate, permanent citywide ban with far stronger conviction. Which phenomenon explains this shift?",
+              "choices": [
+                "Bystander diffusion",
+                "Group polarization",
+                "Normative obedience",
+                "Mere exposure effect"
+              ],
+              "key": "B",
+              "rationale": "Group polarization occurs when discussion among like-minded people reinforces and amplifies the group's prevailing initial inclination toward a more extreme position.",
+              "distractorNotes": {
+                "A": "Diffusion of responsibility reduces emergency helping in groups rather than intensifying preexisting attitudes.",
+                "C": "No authority figure issued commands; the shift emerged through peer discussion among like-minded citizens.",
+                "D": "Mere exposure increases liking through repeated neutral contact rather than strengthening a group's shared directional stance."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-u4-mc09",
+              "prompt": "In an ethics review of classic obedience research where volunteers believed they were administering painful electric shocks to a screaming learner, which APA ethical guideline was most severely compromised during the experiment itself?",
+              "choices": [
+                "Failure to publish participant names alongside their voltage ratings",
+                "Failure to measure any operationalized dependent variable",
+                "Protection from psychological harm and uncoerced right to withdraw",
+                "Use of random sampling from a national census registry"
+              ],
+              "key": "C",
+              "rationale": "Pressuring visibly sweating, trembling volunteers with verbal prods ('You have no other choice; you must go on') compromised both protection from severe psychological distress and the uncoerced right to withdraw.",
+              "distractorNotes": {
+                "A": "Publishing participant names would violate confidentiality; protecting anonymity is an ethical safeguard, not a violation.",
+                "B": "Obedience studies clearly operationalized voltage level delivered; the ethical controversy centered on participant distress and pressure.",
+                "D": "Classic obedience trials used local newspaper convenience volunteers rather than national random sampling, which is a generalizability issue, not an ethics breach."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-u4-mc10",
+              "prompt": "Two rival summer-camp cabins stop trading insults and form genuine friendships only after camp counselors stage a broken water-supply pipe that requires both cabins to coordinate labor together to restore drinking water. Which principle reduced intergroup hostility?",
+              "choices": [
+                "Superordinate goals needing shared group effort",
+                "Passive mere proximity during separate cafeteria meals",
+                "Out-group homogeneity training lectures",
+                "Scapegoat displacement of camp frustration"
+              ],
+              "key": "A",
+              "rationale": "Shared superordinate goals that neither group can achieve alone reduce intergroup prejudice by turning competing groups into interdependent teammates (as demonstrated in Sherif's Robbers Cave study).",
+              "distractorNotes": {
+                "B": "Simple casual contact without shared cooperative goals often leaves intergroup hostility intact or worsens it.",
+                "C": "Out-group homogeneity is the bias of seeing rival groups as all alike, not a cooperative reconciliation strategy.",
+                "D": "Scapegoating intensifies prejudice by blaming an out-group for frustrations rather than resolving conflict."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-u4-mc11",
+              "prompt": "A commuter who insists she holds zero racial or gender bias nonetheless responds significantly faster on a computerized reaction-time test when pairing female names with 'family' than with 'engineering.' What does this tool aim to measure?",
+              "choices": [
+                "Reciprocity norm",
+                "Implicit attitudes",
+                "Altruistic kin bias",
+                "Explicit prejudice"
+              ],
+              "key": "B",
+              "rationale": "Implicit Association Tests assess automatic, rapid mental associations (implicit biases/attitudes) that can operate outside conscious awareness or diverge from explicit self-reports.",
+              "distractorNotes": {
+                "A": "The reciprocity norm governs returning favors rather than automatic associative reaction times.",
+                "C": "Kin selection is an evolutionary explanation for helping biological relatives rather than automatic semantic associations.",
+                "D": "Explicit attitudes are consciously held beliefs measured on direct questionnaires, whereas the commuter reports zero bias."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-u4-mc12",
+              "prompt": "A bakery hands out free mini-croissants at the doorway; customers who accept a sample buy full-priced loaves at twice the rate of customers who enter when no samples are offered. Which social norm best accounts for this increase?",
+              "choices": [
+                "Reciprocity norm",
+                "Pluralistic ignorance",
+                "Just-world belief",
+                "Social responsibility norm"
+              ],
+              "key": "A",
+              "rationale": "The reciprocity norm creates a social expectation that we should return favors or concessions offered to us, increasing compliance after receiving a small unsolicited gift.",
+              "distractorNotes": {
+                "B": "Pluralistic ignorance describes bystanders misreading others' calm faces as meaning an emergency is not serious.",
+                "C": "The just-world phenomenon assumes people generally get what they deserve, unrelated to returning unsolicited gifts.",
+                "D": "The social responsibility norm motivates helping vulnerable people who cannot repay the helper."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-u4-mc13",
+              "prompt": "On a Big Five (OCEAN) personality inventory, an architect scores in the 92nd percentile for curiosity, imagination, and enthusiasm for unconventional design styles, while scoring in the 25th percentile for punctuality and methodical organization. Which pair of trait placements describes her?",
+              "choices": [
+                "High openness to experience and low conscientiousness",
+                "High conscientiousness and low neuroticism",
+                "High agreeableness and low extraversion",
+                "High neuroticism and low openness to experience"
+              ],
+              "key": "A",
+              "rationale": "Imagination, curiosity, and preference for variety define high openness to experience, whereas low punctuality and organization correspond to low conscientiousness.",
+              "distractorNotes": {
+                "B": "Conscientiousness reflects organization and punctuality, which are explicitly low (25th percentile) in this profile.",
+                "C": "Agreeableness measures warmth and cooperation, and extraversion measures sociability—neither is described here.",
+                "D": "Curiosity and imaginative creativity indicate high openness rather than low openness or emotional instability."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            },
+            {
+              "id": "psy-u4-mc14",
+              "prompt": "According to Albert Bandura's social-cognitive perspective, a teenager who believes she can improve at robotics joins the after-school engineering club, receives encouraging coaching from mentors, and builds even stronger confidence for future competitions. Which concept describes this three-way mutual feedback loop?",
+              "choices": [
+                "Unconditional positive regard",
+                "Reciprocal determinism",
+                "Projective inkblot interpretation",
+                "Psychodynamic reaction formation"
+              ],
+              "key": "B",
+              "rationale": "Reciprocal determinism describes the continuous mutual interaction among personal cognitive factors (self-efficacy), behaviors (joining the club), and environmental feedback (mentor support).",
+              "distractorNotes": {
+                "A": "Unconditional positive regard is Carl Rogers's humanistic concept of total acceptance without judgment, not a three-way cognitive-behavioral loop.",
+                "C": "Projective tests attempt to uncover unconscious themes from ambiguous stimuli rather than modeling behavior-environment interaction.",
+                "D": "Reaction formation is a Freudian defense mechanism replacing an unacceptable impulse with its opposite."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            },
+            {
+              "id": "psy-u4-mc15",
+              "prompt": "A student believes that missing two exam questions was purely bad luck because 'instructors always write trick tests that nobody can prepare for.' Which personality construct characterizes this belief?",
+              "choices": [
+                "Internal locus of control",
+                "High self-monitoring adaptability",
+                "Self-actualization congruence",
+                "External locus of control"
+              ],
+              "key": "D",
+              "rationale": "Julian Rotter defined external locus of control as the perception that chance, fate, or outside forces—rather than personal effort—determine one's outcomes.",
+              "distractorNotes": {
+                "A": "Internal locus of control attributes outcomes to one's own effort, preparation, and decisions rather than luck or external forces.",
+                "B": "Self-monitoring refers to adjusting one's social presentation to fit situational cues rather than causal control beliefs.",
+                "C": "Carl Rogers's congruence refers to alignment between ideal self and real self, not attributing outcomes to luck."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "none",
+          "directions": "Answer parts (a)–(c) of the Evidence-Based Question using specific evidence from at least TWO distinct provided sources and distinct psychological concepts. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-u4-fr1",
+              "type": "EBQ",
+              "stimulusId": "psy-u4-s2",
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR",
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ],
+              "prompt": "Using the three simulated research summaries provided, respond to the following question: Does the presence of other bystanders inevitably prevent people from helping someone in need, or can specific situational cues overcome group inaction?",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Propose a specific, defensible claim responding to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a clear, defensible claim stating that although larger passive groups substantially reduce helping, group inaction is not inevitable and can be largely overcome through explicit emergency cues or direct individual accountability."
+                    }
+                  ],
+                  "answer": "Although the presence of passive bystanders sharply lowers helping rates, group inaction is not inevitable: removing ambiguity about the need for help and assigning direct individual responsibility restore helping nearly to solo levels.",
+                  "steps": [
+                    "Formulate a specific, nuanced claim addressing both bystander suppression and situational remedies."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim using specific evidence from ONE of the provided sources, explain how that evidence supports your claim, and apply a psychological concept from Unit 4 (or earlier) to explain the mechanism.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific quantitative data from one named source (e.g., Source 1: helping fell from 82% alone to 56% with 2 people and 31% in a 4-person passive group, p < 0.001; OR Source 2: ambiguous thud 72% solo vs. 28% group, while explicit shout raised group helping to 81%, p = 0.42)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the cited finding establishes either the baseline inhibitory effect of passive crowds or how reducing ambiguity reverses it."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a distinct psychological concept accurately (e.g., pluralistic ignorance, informational social influence, or bystander effect / diffusion of responsibility) to explain why passive peers suppress helping or why clarity breaks the silence."
+                    }
+                  ],
+                  "answer": "Source 2 demonstrates that ambiguity drives much of group inaction: after an ambiguous thud, only 28% of participants in 3-person groups checked the adjacent room compared with 72% of solo participants; yet when the audio included a clear verbal call for a nurse, 3-person group helping rose to 81%, eliminating any statistically significant gap with solo participants (88%, p = 0.42). This supports the claim that clear cues overcome bystander passivity. Psychologically, ambiguous situations trigger pluralistic ignorance and informational social influence—each bystander looks at other calm faces and misinterprets the stillness as proof that nothing is wrong—whereas an unmistakable verbal plea eliminates situational ambiguity.",
+                  "steps": [
+                    "Cite exact percentages from Source 2 (or Source 1).",
+                    "Link the numbers directly to the claim.",
+                    "Apply pluralistic ignorance (or informational social influence) accurately."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Further support (or qualify) your claim using specific evidence from a SECOND distinct provided source, explain how that evidence supports your claim, and apply a SECOND distinct psychological concept.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific evidence from a second distinct source (e.g., Source 3: directly addressing one bystander in a 4-person group raised helping from 31% to 74%, p < 0.001, near the 82% solo rate; OR Source 1's stepwise drop from 82% → 56% → 31%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how this second source reinforces or qualifies the claim (showing that singling out one helper overcomes the drop created by larger group size)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies a SECOND distinct psychological concept not credited in part (b) (e.g., diffusion of responsibility, social responsibility norm, or deindividuation / personal accountability) explaining the mechanism."
+                    }
+                  ],
+                  "answer": "Source 3 further supports the claim by showing that directly singling out one bystander in the 4-person hallway setting ('You in the blue jacket—could you please pick up those folders?') more than doubled helping from 31% to 74% (p < 0.001), nearly matching the 82% solo baseline from Source 1. This proves that larger group size does not doom helping when personal obligation is clear. Psychologically, direct role assignment eliminates diffusion of responsibility—the tendency for individuals in a group to assume someone else will act—and activates the social responsibility norm by making one person explicitly accountable.",
+                  "steps": [
+                    "Cite exact figures from Source 3 (31% → 74% vs. 82%).",
+                    "Explain how it complements the first source.",
+                    "Apply diffusion of responsibility and/or the social responsibility norm."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

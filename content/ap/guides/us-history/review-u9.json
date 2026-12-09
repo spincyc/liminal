@@ -1,0 +1,207 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u9",
+  "kind": "unit-review",
+  "unitId": "u9",
+  "title": "Unit 9 review: Period 9: 1980–Present",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 9 (1980–Present): Reaganomics and conservative coalitions, end of the Cold War, 1990s globalization and centrist politics, September 11 and post-2001 Middle East wars, 2008 Great Recession, digital transformation, and demographic/climate debates.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 9 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u9-c1",
+          "see": "what-to-know",
+          "prompt": "Identify the three core pillars of 'Reaganomics' (1981–1989) and explain one major policy success AND one major fiscal limitation of Reagan's economic record.",
+          "hint": "Supply-side tax cuts (ERTA 1981), deregulation, and domestic spending curbs vs. tripled national debt from defense buildup.",
+          "answer": "Pillars: deep supply-side marginal tax cuts (Economic Recovery Tax Act 1981, Tax Reform Act 1986), deregulation of banking/energy/communications, and curbs on discretionary domestic programs. Success: paired with Volcker's tight Fed policy, inflation fell sharply and sustained 1980s growth resumed. Limitation: sharp tax cuts alongside a historic peacetime defense buildup and intact Social Security/Medicare tripled the national debt by 1989.",
+          "steps": [
+            "List all three domestic fiscal pillars.",
+            "Weigh economic recovery against record peacetime deficits."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u9-c2",
+          "see": "what-to-know",
+          "prompt": "Explain how both U.S. policy and internal Soviet crises interacted to end the Cold War peacefully between 1985 and 1991.",
+          "hint": "Reagan's arms buildup + INF Treaty diplomacy paired with Soviet economic stagnation, Afghan quagmire, glasnost/perestroika, and 1989 Eastern European revolutions.",
+          "answer": "Reagan paired military modernization (including SDI) and anti-communist pressure with personal summit diplomacy (1987 INF Treaty eliminating intermediate-range nuclear missiles). Internally, severe Soviet economic stagnation, the costly Afghanistan war, Mikhail Gorbachev's glasnost/perestroika reforms, and his refusal to crush 1989 democratic revolutions (fall of the Berlin Wall) led to the USSR's peaceful dissolution in December 1991.",
+          "steps": [
+            "Include U.S. military/diplomatic factors.",
+            "Include internal Soviet economic and political reforms."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u9-c3",
+          "see": "traps-and-models",
+          "prompt": "Contrast U.S. foreign policy during the 1990–1991 Persian Gulf War with post-September 11 national-security policy in Afghanistan and Iraq (2001–2003).",
+          "hint": "UN-backed limited liberation of Kuwait vs. War on Terror, PATRIOT Act, preemptive 'Bush Doctrine,' and Iraq regime change.",
+          "answer": "In 1990–1991, George H. W. Bush built a broad UN-backed coalition to expel Iraq from Kuwait without marching on Baghdad. Following the September 11, 2001 al Qaeda attacks, George W. Bush launched the global War on Terror—invading Taliban-ruled Afghanistan, passing the USA PATRIOT Act and creating Homeland Security, and applying preemptive regime change in the 2003 Iraq War without UN Security Council approval.",
+          "steps": [
+            "Contrast 1991 limited multilateralism with 2003 preemptive regime change.",
+            "Note post-9/11 domestic security-vs.-civil-liberties debates."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u9-c4",
+          "see": "what-to-know",
+          "prompt": "Explain how economic globalization (NAFTA, WTO) and the digital revolution reshaped U.S. employment, regional prosperity, and politics between 1980 and the 2020s.",
+          "hint": "Manufacturing share dropping from ~25% to ~9%, service/tech surge, Rust Belt decline, widening wage gap by college education.",
+          "answer": "Personal computers, the commercial internet, NAFTA (1994), and China's WTO entry (2001) expanded productivity, consumer affordability, and high-skill service, healthcare, and tech jobs—yet hollowing-out of unionized Rust Belt factories, stagnant non-college real wages, and the 2008 Great Recession widened income inequality and fueled sharp partisan and populist realignments.",
+          "steps": [
+            "Identify gains in services/tech/consumer affordability.",
+            "Balance against manufacturing loss, wage polarization, and 2008 shock."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 9 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u9-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how 1990s centrist policies under President Bill Clinton—such as NAFTA (1993) and Welfare Reform (1996)—demonstrated the enduring influence of the 1980 conservative turn.",
+          "hint": "Connect 'era of big government is over,' balanced budgets, and Republican 1994 Congressional takeover.",
+          "answer": "After Republicans won Congress in 1994 ('Contract with America'), Clinton pivoted to the political center—signing NAFTA, the 1996 Welfare Reform Act (adding work rules and time limits), financial deregulation (1999 Gramm-Leach-Bliley), and balanced-budget deals while defending core Medicare and education outlays—showing that Reagan's market-oriented framework constrained both parties.",
+          "steps": [
+            "Cite two concrete centrist Clinton statutes.",
+            "Link explicitly back to 1980s conservative realignment."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u9-c6",
+          "see": "traps-and-models",
+          "prompt": "Identify two major demographic or environmental policy debates shaping twenty-first-century U.S. politics since 1980.",
+          "hint": "Post-1965 Latin American/Asian immigration, aging Baby Boomers straining Medicare/Social Security, and fossil-fuel production vs. climate policy.",
+          "answer": "Rapid growth in Latin American and Asian immigration spurred continuing clashes over border security, legal pathways (1986 IRCA, DACA), and Sun Belt electoral shifts; aging Baby Boomers raised long-term Social Security and healthcare funding debates (2010 Affordable Care Act); and energy security clashed with climate treaties (Kyoto, Paris Agreement) and renewable transition.",
+          "steps": [
+            "Explain two concrete contemporary debates with specific laws or trends."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 9: 1980–Present)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 9 (1980–Present) political, diplomatic, economic, and technological milestones.",
+          "head": [
+            "Milestone",
+            "Date",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Reagan Election, ERTA Tax Cuts & Deregulation",
+              "1980–1986",
+              "New Right coalition launched supply-side fiscal policy and defense buildup"
+            ],
+            [
+              "INF Treaty, Fall of Berlin Wall & Soviet Collapse",
+              "1987–1991",
+              "Ended Cold War peacefully; U.S. led multilateral 1991 Persian Gulf War coalition"
+            ],
+            [
+              "ADA, NAFTA, Welfare Reform & Dot-Com Surpluses",
+              "1990–2000",
+              "Disability rights; global free trade; internet boom; brief federal budget surpluses"
+            ],
+            [
+              "9/11 Attacks, PATRIOT Act, Afghanistan & Iraq Wars",
+              "2001–2003",
+              "Shifted strategy to global counterterrorism, preemptive war, and surveillance debates"
+            ],
+            [
+              "Great Recession (2008) & Affordable Care Act (2010)",
+              "2008–2010",
+              "Subprime crash sparked TARP/Dodd-Frank, major healthcare expansion, and Tea Party/Occupy"
+            ],
+            [
+              "Obergefell, Deindustrialization & Great-Power Rivalry",
+              "2010s–2020s",
+              "Marriage equality; digital polarization; Rust Belt populism; China/Russia competition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 9 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming Ronald Reagan dismantled Social Security and Medicare completely during the 1980s.",
+          "fix": "Despite Reagan's anti-big-government rhetoric and discretionary domestic cuts, major New Deal and Great Society entitlements—Social Security and Medicare—proved politically untouchable and continued growing."
+        },
+        {
+          "type": "trap",
+          "text": "Saying NAFTA was passed solely by Republicans without Democratic presidential support.",
+          "fix": "Negotiated under George H. W. Bush, NAFTA was championed and signed into law by Democratic President Bill Clinton in 1993 with decisive Republican congressional votes over strong objections from industrial labor unions."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 9 synthesis sentence connecting the 1980s conservative turn to later bipartisan politics:",
+          "text": "Even when Democrats returned to the White House in the 1990s, Bill Clinton's embrace of free trade (NAFTA), balanced budgets, and welfare reform demonstrated how decisively Reagan's 1980 conservative realignment had shifted the center of American economic policy."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 9 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Compare post-9/11 domestic security debates (USA PATRIOT Act, detention policies) with one earlier wartime civil-liberties controversy in U.S. history.",
+          "answer": "Like the 1917–1918 World War I Espionage and Sedition Acts (upheld under 'clear and present danger' in Schenck) and World War II Japanese American internment (Executive Order 9066), post-9/11 policies such as the USA PATRIOT Act's expanded surveillance and Guantánamo detentions revived the recurring constitutional tension between executive wartime security authority and Fourth/Fifth Amendment due process—prompting Supreme Court habeas corpus checks in Hamdi (2004) and Boumediene (2008).",
+          "steps": [
+            "Pair post-9/11 security tools with an exact earlier wartime precedent (1798, 1861, 1917, or 1942).",
+            "Highlight both continuity (executive security expansion) and judicial/public limits."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 9 course plan",
+              "ref": "unit:u9"
+            },
+            {
+              "label": "Take Unit 9 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-9"
+            },
+            {
+              "label": "Take Practice exam B (195 min)",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

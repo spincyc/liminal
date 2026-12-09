@@ -1,0 +1,444 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Foundational texts, checks, and elections",
+  "author": "usgov-mixed-author",
+  "directions": "This timed mixed set contains 20 four-choice multiple-choice questions spanning all five AP® U.S. Government and Politics units in 29 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "usgov-mixed-3-s1",
+      "title": "Public-Domain Excerpt: Brutus No. 1 (October 18, 1787)",
+      "text": "\"It appears from these articles that there is no need of any intervention of the state governments, between the Congress and the people, to execute any one power vested in the general government, and that the constitution and laws of every state are nullified and declared void, so far as they are or shall be inconsistent with this constitution, or the laws made in pursuance of it, or with treaties made under the authority of the United States.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 29,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-mixed-3-mc01",
+              "prompt": "In the Brutus No. 1 excerpt, which two clauses of the proposed Constitution does the author warn will swallow up state governments?",
+              "choices": [
+                "The Necessary and Proper Clause and the Supremacy Clause",
+                "The Full Faith and Credit Clause and Commerce Clause",
+                "The Privileges and Immunities Clause and Extradition Clause",
+                "The Third Amendment and Tenth Amendment"
+              ],
+              "key": "A",
+              "rationale": "Brutus argued that combining Congress's power to make all laws 'necessary and proper' with the declaration that federal laws are 'the supreme law of the land' would destroy state sovereignty.",
+              "distractorNotes": {
+                "B": "Brutus specifically singled out the Necessary and Proper Clause alongside the Supremacy Clause as creating boundless federal reach.",
+                "C": "Article IV interstate comity clauses were not the target of Brutus's warning about unlimited federal legislation.",
+                "D": "The Bill of Rights did not yet exist in 1787 when Brutus No. 1 was published."
+              },
+              "topics": [
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST",
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ],
+              "stimulusId": "usgov-mixed-3-s1"
+            },
+            {
+              "id": "usgov-mixed-3-mc02",
+              "prompt": "Which later landmark Supreme Court ruling came closest to validating Brutus's prediction that implied federal powers would prevail over conflicting state actions?",
+              "choices": [
+                "United States v. Lopez (1995)",
+                "Wisconsin v. Yoder (1972)",
+                "Tinker v. Des Moines (1969)",
+                "McCulloch v. Maryland (1819)"
+              ],
+              "key": "D",
+              "rationale": "In McCulloch v. Maryland, Chief Justice Marshall read the Necessary and Proper Clause broadly to uphold a national bank and applied the Supremacy Clause to invalidate Maryland's tax.",
+              "distractorNotes": {
+                "A": "Lopez actually curtailed congressional Commerce Clause power to protect state authority, countering Brutus's worst fear.",
+                "B": "Yoder involved individual religious liberty under the Free Exercise Clause rather than congressional implied fiscal powers.",
+                "C": "Tinker addressed student symbolic free speech in public schools rather than federal implied powers over state taxes."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES",
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST"
+              ],
+              "stimulusId": "usgov-mixed-3-s1"
+            },
+            {
+              "id": "usgov-mixed-3-mc03",
+              "prompt": "Which feature of the U.S. Constitution most clearly illustrates checks and balances in the formal process of removing a sitting federal officer for high crimes and misdemeanors?",
+              "choices": [
+                "The Supreme Court indicts officers and governors vote to convict.",
+                "The House votes to impeach while the Senate conducts the trial.",
+                "The House both impeaches and convicts officers by simple majority vote.",
+                "The Cabinet petitions the Vice President to convene a removal jury."
+              ],
+              "key": "B",
+              "rationale": "Article I divides impeachment across both chambers: the House holds the sole power of impeachment (indictment by majority), and the Senate holds the sole power to try and convict by two-thirds vote.",
+              "distractorNotes": {
+                "A": "Neither the Supreme Court nor state governors impeach or convict federal officeholders.",
+                "C": "Conviction requires a two-thirds supermajority vote in the Senate, not a simple House majority.",
+                "D": "Cabinet removal involves presidential disability under the 25th Amendment, not impeachment for high crimes."
+              },
+              "topics": [
+                "USGOV.1.SEPARATION_CHECKS_BALANCES",
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc04",
+              "prompt": "What advantage do state governors typically cite when lobbying Congress to replace narrow categorical grants with broader block grants?",
+              "choices": [
+                "Block grants require states to match every federal dollar ten to one.",
+                "Block grants transfer constitutional treaty-making authority to state legislatures.",
+                "Block grants give states wider flexibility to tailor funds to local needs.",
+                "Block grants automatically abolish all state-level environmental safety statutes."
+              ],
+              "key": "C",
+              "rationale": "Block grants consolidate funding for broad policy areas like community development or welfare, letting states set local spending priorities with fewer federal strings than categorical grants.",
+              "distractorNotes": {
+                "A": "Matching requirements are common in categorical grants, not a ten-to-one rule favoring block grants.",
+                "B": "Foreign treaties remain an exclusive federal authority regardless of domestic grant format.",
+                "D": "Block grants shift spending discretion to states without repealing existing state statutes."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc05",
+              "prompt": "If all 435 U.S. Representatives are present and voting, what minimum number of House votes is required to override a presidential veto?",
+              "choices": [
+                "218 votes",
+                "261 votes",
+                "290 votes",
+                "327 votes"
+              ],
+              "key": "C",
+              "rationale": "Article I requires a two-thirds vote of both chambers to override a presidential veto; two-thirds of 435 representatives equals exactly 290 votes.",
+              "distractorNotes": {
+                "A": "218 is a simple majority in the 435-member House, enough to pass a bill initially but not to override a veto.",
+                "B": "261 equals three-fifths (60%) of 435, confusing Senate cloture with the constitutional two-thirds veto-override rule.",
+                "D": "327 represents three-fourths (75%) of 435, confusing state amendment ratification with a two-thirds override."
+              },
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET",
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc06",
+              "prompt": "A House member from a rural district votes in favor of a major urban subway bill after an urban lawmaker promises to support a rural farm-subsidy bill later that week. Which legislative practice is taking place?",
+              "choices": [
+                "Cloture (ending Senate debate)",
+                "Gerrymandering (redrawing district lines)",
+                "Filibustering (talking a bill to death)",
+                "Logrolling (reciprocal vote trading)"
+              ],
+              "key": "D",
+              "rationale": "Logrolling occurs when legislators agree to support one another's priority bills or local projects to assemble winning floor coalitions.",
+              "distractorNotes": {
+                "A": "Cloture is a 60-vote Senate motion to terminate a filibuster rather than reciprocal vote trading.",
+                "B": "Gerrymandering manipulates geographic election maps rather than trading votes on pending bills.",
+                "C": "A filibuster delays or blocks Senate floor votes rather than trading supportive votes between lawmakers."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc07",
+              "prompt": "Why does the Senate generally require bipartisan compromise on major domestic legislation more often than the House of Representatives?",
+              "choices": [
+                "Senate filibuster rules let a 41-senator minority block most bills absent 60 cloture votes.",
+                "The Constitution requires a two-thirds Senate vote for every ordinary tax or spending statute.",
+                "The House Speaker appoints every Senate committee chair at the start of each Congress.",
+                "Senators are legally barred from joining national political parties during their six-year terms."
+              ],
+              "key": "A",
+              "rationale": "Because Senate debate is unlimited unless 60 senators invoke cloture (outside special budget-reconciliation bills), a cohesive minority party can stall partisan measures.",
+              "distractorNotes": {
+                "B": "Ordinary statutes require only a constitutional simple majority; the 60-vote hurdle comes from Senate Rule XXII cloture.",
+                "C": "The Senate selects its own majority leadership and committee chairs independently of the House Speaker.",
+                "D": "Almost all U.S. Senators caucus actively with the Democratic or Republican party."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc08",
+              "prompt": "When a president signs a major defense bill while attaching a written statement asserting that one reporting requirement infringes on Commander-in-Chief powers, what tool is the president using?",
+              "choices": [
+                "A constitutional pocket veto",
+                "A presidential signing statement",
+                "A writ of judicial mandamus",
+                "A House discharge petition"
+              ],
+              "key": "B",
+              "rationale": "Presidents issue signing statements upon signing legislation to place on record how the executive branch intends to interpret or enforce disputed statutory clauses.",
+              "distractorNotes": {
+                "A": "A pocket veto kills a bill at congressional adjournment without signing it into law.",
+                "C": "A writ of mandamus is a court order compelling a public officer to perform a nondiscretionary legal duty.",
+                "D": "A discharge petition is a House tool pulling bills from committees onto the floor."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc09",
+              "prompt": "How do loose 'issue networks' differ from traditional 'iron triangles' in contemporary federal policymaking?",
+              "choices": [
+                "Issue networks involve fluid coalitions of experts, media, activists, and agencies.",
+                "Issue networks are closed three-way monopolies permanently banning public input.",
+                "Issue networks are established strictly by Article III Supreme Court panels.",
+                "Issue networks operate only inside state municipal zoning committees."
+              ],
+              "key": "A",
+              "rationale": "Modern policy arenas often feature broad, fluid issue networks—including experts, competing interest groups, media, and staffers—rather than insulated three-actor iron triangles.",
+              "distractorNotes": {
+                "B": "Closed three-way stability defines iron triangles; issue networks are open, shifting, and frequently contentious.",
+                "C": "Issue networks form organically across Congress, agencies, media, think tanks, and advocacy groups rather than by court order.",
+                "D": "Issue networks are especially prominent in complex national federal policy areas such as healthcare and telecommunications."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc10",
+              "prompt": "A city requires demonstrators planning a 500-person downtown march to apply for a traffic permit ten days in advance regardless of their political message. Why will federal courts generally uphold this ordinance?",
+              "choices": [
+                "The First Amendment does not protect outdoor political marches on public streets.",
+                "Municipal ordinances are immune from Fourteenth Amendment selective incorporation.",
+                "City mayors hold absolute prior-restraint authority over all civic parades.",
+                "It is a content-neutral time, place, and manner rule serving public safety."
+              ],
+              "key": "D",
+              "rationale": "Government may impose reasonable, content-neutral time, place, and manner regulations narrowly tailored to traffic safety so long as officials do not discriminate by political message.",
+              "distractorNotes": {
+                "A": "Public streets and parks are traditional public forums where peaceful assembly enjoys strong First Amendment protection.",
+                "B": "Municipal and state governments are fully bound by incorporated First Amendment rights.",
+                "C": "Permitting rules must rely on objective neutral criteria, never arbitrary prior restraint based on viewpoint."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc11",
+              "prompt": "Why is the Eighth Amendment relevant to ongoing constitutional debates over criminal sentencing and pretrial detention in state courts?",
+              "choices": [
+                "It guarantees appointed trial attorneys for indigent felony defendants.",
+                "It prohibits warrantless searches of digital smartphone messages by police.",
+                "It bars excessive bail, excessive fines, and cruel and unusual punishments.",
+                "It protects newspapers against pre-publication government censorship orders."
+              ],
+              "key": "C",
+              "rationale": "Incorporated against states via the Fourteenth Amendment, the Eighth Amendment prohibits excessive bail, excessive fines, and cruel and unusual punishments.",
+              "distractorNotes": {
+                "A": "The right to counsel for indigent defendants comes from the Sixth Amendment (Gideon v. Wainwright).",
+                "B": "Protection against unreasonable searches and seizures comes from the Fourth Amendment.",
+                "D": "Press freedom against prior restraint comes from the First Amendment (New York Times Co. v. United States)."
+              },
+              "topics": [
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS",
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc12",
+              "prompt": "In federal equal-protection litigation, why do laws classifying citizens by race face 'strict scrutiny'—the toughest judicial standard?",
+              "choices": [
+                "Courts defer automatically to any state law mentioning demographic groups.",
+                "Race is a suspect classification requiring a compelling interest and narrow tailoring.",
+                "The Fourteenth Amendment forbids states from ever setting minimum driving ages.",
+                "Strict scrutiny allows states to pass discriminatory laws whenever voters agree."
+              ],
+              "key": "B",
+              "rationale": "Because racial classifications carry a grave history of invidious discrimination, courts presume them unconstitutional unless the government proves narrow tailoring to a compelling state interest.",
+              "distractorNotes": {
+                "A": "Automatic deference reflects minimal rational-basis review, the exact opposite of strict scrutiny.",
+                "C": "Age classifications face deferential rational-basis review, which easily upholds minimum driving ages.",
+                "D": "Strict scrutiny invalidates discriminatory classifications even when backed by a popular majority unless narrowly tailored to a compelling goal."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc13",
+              "prompt": "Young adults who move away from their parents' hometown to attend college and enter urban professions often shift their political attitudes over time. Which concept best describes how changing adult stages reshape political priorities?",
+              "choices": [
+                "Lifecycle effects",
+                "Gerrymandering effects",
+                "Bandwagon poll effects",
+                "Push-poll framing effects"
+              ],
+              "key": "A",
+              "rationale": "Lifecycle effects describe how shifting responsibilities across adulthood—education, career entry, homeownership, parenthood, and retirement—gradually adjust policy priorities.",
+              "distractorNotes": {
+                "B": "Gerrymandering redraws electoral boundaries rather than changing individual voters' attitudes across life stages.",
+                "C": "Bandwagon effects occur when voters rally behind a candidate perceived to be leading in pre-election polls.",
+                "D": "Push polls are partisan persuasion calls disguised as surveys rather than long-term adult socialization shifts."
+              },
+              "topics": [
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc14",
+              "prompt": "A caller dials registered voters claiming to conduct a survey, then asks: 'Would you still vote for Candidate K if you knew she supported tripling local utility fees?' What tactic is actually being used?",
+              "choices": [
+                "A scientific benchmark poll calibrating baseline candidate awareness",
+                "An Election Day exit poll sampling voters leaving precincts",
+                "A stratified census count mandated by Article I every decade",
+                "A push poll designed to sway opinions rather than measure them"
+              ],
+              "key": "D",
+              "rationale": "Push polls disguise negative campaign persuasion as public-opinion research by embedding damaging allegations inside leading questions.",
+              "distractorNotes": {
+                "A": "Benchmark polls use neutral wording to measure honest baseline views rather than implanting negative attacks.",
+                "B": "Exit polls interview citizens after they have already cast their ballots.",
+                "C": "The U.S. Census counts population neutrally and never asks partisan attack questions about candidates."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc15",
+              "prompt": "How do the goals of fiscal policy and monetary policy align when policymakers confront a deep nationwide recession?",
+              "choices": [
+                "Both aim to slow hiring—Congress via higher taxes and the Fed via selling bonds.",
+                "Fiscal policy is set strictly by the Supreme Court while monetary policy is run by governors.",
+                "Both expand activity via Congress's budget and the Fed's lower rates.",
+                "Both require amending Article I before any interest rate or budget bill can change."
+              ],
+              "key": "C",
+              "rationale": "During recessions, expansionary fiscal policy (higher spending/lower taxes) and expansionary monetary policy (lower interest rates/buying bonds) both seek to stimulate borrowing, demand, and employment.",
+              "distractorNotes": {
+                "A": "Raising taxes and selling Treasury bonds are contractionary measures used to cool inflation, not fight a recession.",
+                "B": "Fiscal policy belongs to Congress and the president; monetary policy belongs to the Federal Reserve.",
+                "D": "Ordinary legislation sets fiscal policy and Federal Open Market Committee votes adjust monetary policy without amendments."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc16",
+              "prompt": "Why is voter turnout in U.S. midterm congressional elections consistently 15 to 25 percentage points lower than in presidential elections?",
+              "choices": [
+                "Citizens under age thirty are constitutionally barred from voting in midterm years.",
+                "Midterm races attract less media attention and fewer casual voters.",
+                "States eliminate mail-in and early voting booths during non-presidential cycles.",
+                "Only registered U.S. Senators are listed on midterm ballots, excluding House seats."
+              ],
+              "key": "B",
+              "rationale": "Presidential contests generate massive national news coverage, debates, and turnout drives, whereas lower-salience midterm elections draw a smaller, older, more partisan electorate.",
+              "distractorNotes": {
+                "A": "The Twenty-Sixth Amendment protects voting for all citizens 18 and older in every election.",
+                "C": "State early and mail-in voting laws operate in midterm elections as well as presidential elections.",
+                "D": "Every single one of the 435 U.S. House seats is contested in every midterm election."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc17",
+              "prompt": "What happens when a citizen votes for a Republican candidate for U.S. Senate and a Democratic candidate for U.S. House of Representatives on the same November ballot?",
+              "choices": [
+                "Split-ticket voting",
+                "Straight-ticket voting",
+                "Retrospective abstention",
+                "Closed caucus balloting"
+              ],
+              "key": "A",
+              "rationale": "Split-ticket voting occurs when a voter divides choices among different parties across offices on the same ballot—often contributing to divided government.",
+              "distractorNotes": {
+                "B": "Straight-ticket voting selects candidates from the exact same political party for every office on the ballot.",
+                "C": "Abstention means choosing not to cast a ballot at all rather than dividing votes between parties.",
+                "D": "A caucus is a party nomination meeting held before the general election, not splitting November votes."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS",
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc18",
+              "prompt": "Why do national political parties occasionally adopt core policy ideas originally championed by a prominent third party, such as Populist or Green proposals?",
+              "choices": [
+                "Because federal election law forces major parties to merge with minor parties",
+                "Because third parties hold constitutional vetoes inside the Electoral College",
+                "Because Supreme Court rulings ban major parties from writing original platforms",
+                "To absorb the third party's voters and broaden their own winning coalition"
+              ],
+              "key": "D",
+              "rationale": "When a third party highlights a resonant issue and draws away key voters, a major party often incorporates a version of that policy to win back those voters—one reason third parties rarely endure as permanent rivals.",
+              "distractorNotes": {
+                "A": "No statute requires major parties to adopt minor-party planks; electoral self-interest drives co-optation.",
+                "B": "Third parties hold no special Electoral College veto and rarely win electoral votes.",
+                "C": "Major parties are completely free to draft their own platforms under First Amendment association rights."
+              },
+              "topics": [
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc19",
+              "prompt": "How do well-funded trade associations sometimes gain greater access to congressional committee staff than broad, loosely organized consumer groups?",
+              "choices": [
+                "Federal statutes grant business associations formal floor votes in the House.",
+                "Consumer groups are legally prohibited from testifying at Senate hearings.",
+                "Concentrated financial resources fund full-time lobbyists, research, and PAC contributions.",
+                "Trade associations face zero federal registration or spending disclosure rules."
+              ],
+              "key": "C",
+              "rationale": "Because concentrated industry groups face smaller free-rider barriers and deeper budgets, they maintain specialized lobbying staffs and PACs that build frequent contact with lawmakers—an inequality highlighted by elite critics of pluralism.",
+              "distractorNotes": {
+                "A": "Only elected members of Congress hold floor voting authority; lobbyists cannot vote on bills.",
+                "B": "Public-interest and consumer organizations regularly testify at congressional hearings.",
+                "D": "The Lobbying Disclosure Act requires lobbyists to register and report expenditures publicly."
+              },
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-mixed-3-mc20",
+              "prompt": "Why do presidential candidates often buy targeted digital video ads on social-media platforms alongside traditional local television commercials?",
+              "choices": [
+                "Federal law bans political campaigns from buying television ads after October 1.",
+                "Digital platforms enable microtargeting specific demographic and swing-precinct voter groups.",
+                "Social-media algorithms require every user to watch equal time for all parties.",
+                "Online campaign donations are exempt from all Federal Election Commission reporting."
+              ],
+              "key": "B",
+              "rationale": "Digital microtargeting lets campaigns tailor distinct policy messages and turnout appeals to narrow geographic, age, and issue segments at lower cost per viewer than broad broadcast buys.",
+              "distractorNotes": {
+                "A": "Broadcast television ads remain legal and heavily used right up through Election Day.",
+                "C": "Digital platforms are private firms not bound by the repealed FCC Fairness Doctrine.",
+                "D": "Campaigns must report online contributions to the FEC under federal campaign-finance disclosure rules."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS",
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

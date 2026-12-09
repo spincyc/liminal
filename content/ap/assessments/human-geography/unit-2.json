@@ -1,0 +1,549 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Population and Migration Patterns and Processes",
+  "author": "hg-author",
+  "directions": "This Unit 2 practice test contains 15 five-choice multiple-choice questions (20 minutes) and 1 seven-point Two-Stimuli free-response question (25 minutes), totaling 45 minutes. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-u2-f1",
+      "alt": "Horizontal population pyramid for Country K in 2025 with ten-year age cohorts from 0–9 at the base to 70+ at the apex. The base is very wide with 0–9 males at 14.0% and females at 13.5%, tapering sharply upward to 70+ males at 1.0% and females at 1.2%. Subtitle lists total population 40 million, CBR 38, and CDR 10 per 1,000.",
+      "caption": "Simulated 2025 age-sex distribution for Country K."
+    },
+    {
+      "id": "hg-u2-f2",
+      "alt": "Line chart of vital rates in Country N from 1950 to 2025. Solid Crude Birth Rate declines from 42 per 1,000 in 1950 to 38 in 1975, 24 in 2000, and 14 in 2025. Dashed Crude Death Rate falls from 28 per 1,000 in 1950 to 14 in 1975, 8 in 2000, and remains at 8 in 2025.",
+      "caption": "Stimulus 1: Historical birth and death rates in Country N, 1950–2025."
+    },
+    {
+      "id": "hg-u2-f3",
+      "alt": "Horizontal population pyramid for Country N in 2025 showing a narrowing 0–9 base (6.0% male, 5.8% female), a broad bulge across working-age cohorts 20–49, and smaller 60+ cohorts. Subtitle reports median age 33 years and TFR 2.0.",
+      "caption": "Stimulus 2: 2025 age-sex structure of Country N."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-u2-s1",
+      "title": "Land and Agricultural Population Data for Country B",
+      "text": "Country B has a total population of 24,000,000 people, a total land area of 600,000 km², arable farmland covering 60,000 km² (10% of total area), and 1,800,000 agricultural workers (farmers)."
+    },
+    {
+      "id": "hg-u2-s2",
+      "title": "Demographic Profile of Country K (2025)",
+      "text": "Refer to the 2025 population pyramid and vital rates for Country K below.",
+      "figureIds": [
+        "hg-u2-f1"
+      ]
+    },
+    {
+      "id": "hg-u2-s3",
+      "title": "Paired Demographic Transition Stimuli for Country N",
+      "text": "Stimulus 1 tracks Country N's Crude Birth Rate (CBR) and Crude Death Rate (CDR) from 1950 to 2025. Stimulus 2 presents Country N's age-sex structure in 2025 as fertility reached replacement level.",
+      "figureIds": [
+        "hg-u2-f2",
+        "hg-u2-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-u2-mc01",
+              "prompt": "Using the data for Country B above, what is Country B's physiological population density?",
+              "choices": [
+                "30 people per km² of arable land",
+                "40 people per km² of arable land",
+                "100 people per km² of arable land",
+                "400 people per km² of arable land",
+                "800 people per km² of arable land"
+              ],
+              "key": "D",
+              "rationale": "Physiological density equals total population divided by arable land area: 24,000,000 / 60,000 km² = 400 people per km² of arable land.",
+              "distractorNotes": {
+                "A": "Computes agricultural density (1,800,000 farmers / 60,000 km² arable = 30) instead of physiological density.",
+                "B": "Computes arithmetic density (24,000,000 / 600,000 km² total land = 40) instead of dividing by arable land.",
+                "C": "Divides total land area by arable land percentage without incorporating Country B's total population.",
+                "E": "Doubles the physiological density by dividing 24,000,000 by 30,000 km² instead of the full 60,000 km² of arable land."
+              },
+              "topics": [
+                "HG.2.POPULATION_DISTRIBUTION_DENSITY"
+              ],
+              "stimulusId": "hg-u2-s1"
+            },
+            {
+              "id": "hg-u2-mc02",
+              "prompt": "Country B's physiological density is ten times higher than its arithmetic density, while its agricultural density is 30 farmers per km² of arable land. What does this combination indicate about Country B?",
+              "choices": [
+                "Nearly all of Country B's land surface consists of productive alluvial cropland and pastures.",
+                "Scarcity of fertile farmland places heavy carrying pressure on arable soils despite low total density.",
+                "Country B relies entirely on highly mechanized industrial farms employing fewer than one farmer per km².",
+                "Country B's total population is evenly distributed across deserts, mountains, and coastal plains.",
+                "Country B faces negligible food-security risk because total national territory is physically vast."
+              ],
+              "key": "B",
+              "rationale": "A physiological density (400/km²) far exceeding arithmetic density (40/km²) shows that only a small share of territory is arable (10%), concentrating food-production pressure on limited cropland.",
+              "distractorNotes": {
+                "A": "Because physiological density is ten times arithmetic density, only 10% of Country B's land is arable.",
+                "C": "An agricultural density of 30 farmers per km² indicates substantial manual labor rather than ultra-low-labor mechanization.",
+                "D": "A wide gap between arithmetic and physiological density signals strong clustering onto limited habitable farmland.",
+                "E": "Vast non-arable territory does not feed residents; high physiological density signals pressure on limited arable land."
+              },
+              "topics": [
+                "HG.2.POPULATION_DISTRIBUTION_DENSITY"
+              ],
+              "stimulusId": "hg-u2-s1"
+            },
+            {
+              "id": "hg-u2-mc03",
+              "prompt": "Using the vital rates reported for Country K (CBR = 38, CDR = 10 per 1,000) and the Rule of 70, approximately how many years will Country K's population take to double if its natural increase rate stays constant and net migration is zero?",
+              "choices": [
+                "25 years",
+                "28 years",
+                "35 years",
+                "50 years",
+                "70 years"
+              ],
+              "key": "A",
+              "rationale": "Natural increase rate NIR = (CBR − CDR) / 10 = (38 − 10) / 10 = 2.8%. By the Rule of 70, doubling time = 70 / 2.8 = 25 years.",
+              "distractorNotes": {
+                "B": "Reports 28 by confusing the CBR − CDR difference (28 per 1,000) with the doubling time in years.",
+                "C": "Uses an NIR of 2.0% (70 / 2.0 = 35) rather than the actual NIR of (38 − 10) / 10 = 2.8%.",
+                "D": "Uses an NIR of 1.4% (70 / 1.4 = 50), which understates Country K's natural growth rate by half.",
+                "E": "Divides 70 by 1.0% instead of computing Country K's true natural increase rate of 2.8%."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-u2-s2"
+            },
+            {
+              "id": "hg-u2-mc04",
+              "prompt": "Based on Country K's 2025 population pyramid and vital rates, which Demographic Transition Model stage and municipal planning priority best apply to Country K over the next fifteen years?",
+              "choices": [
+                "Stage 5, requiring immediate pension restructuring and expanded geriatric nursing facilities.",
+                "Stage 4, requiring pronatalist tax incentives to reverse below-replacement fertility rates.",
+                "Stage 1, where famines keep death rates matching birth rates.",
+                "Stage 3, where rapid fertility collapse has already narrowed the 0–9 cohort below ages 20–29.",
+                "Stage 2, demanding expanded primary schools, pediatric clinics, and youth jobs."
+              ],
+              "key": "E",
+              "rationale": "High CBR (38), low CDR (10), and a broad triangular pyramid with 50% under age 20 define Stage 2, creating urgent demand for classrooms, maternal/child healthcare, and youth employment.",
+              "distractorNotes": {
+                "A": "Only 6.0% of Country K's population is 60+, the opposite of an aging Stage 5 country.",
+                "B": "With CBR = 38 and half the population under age 20, fertility is far above replacement level.",
+                "C": "Country K's CDR has already fallen sharply to 10 per 1,000, placing it in Stage 2 rather than Stage 1.",
+                "D": "The 0–9 cohort (27.5%) is much wider than ages 20–29 (17.0%), classic expansive Stage 2 growth."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-u2-s2"
+            },
+            {
+              "id": "hg-u2-mc05",
+              "prompt": "Which shift in leading causes of mortality characterizes a country transitioning from Stage 2 to Stage 4 of the Epidemiologic Transition Model?",
+              "choices": [
+                "Chronic heart and cancer deaths fall while pandemics dominate.",
+                "Total crude death rates climb above 40 as clean water expands.",
+                "Infectious diseases decline while chronic degenerative illnesses become leading causes.",
+                "Maternal and infant mortality rise as vaccination expands.",
+                "Average life expectancy falls below 45 under modern diets."
+              ],
+              "key": "C",
+              "rationale": "In Omran's Epidemiologic Transition, sanitation, vaccination, and medical advances reduce infectious epidemics in Stages 2–3, leaving chronic degenerative diseases (heart disease, cancer) dominant in Stage 4.",
+              "distractorNotes": {
+                "A": "This reverses the model: infectious outbreaks dominate Stages 1–2, whereas chronic illnesses dominate Stages 3–4.",
+                "B": "Clean water and sanitation slash infant mortality and push crude death rates sharply downward, not upward.",
+                "D": "Vaccination and prenatal medicine dramatically lower infant and maternal mortality during Stages 2 and 3.",
+                "E": "Improved food supply, sanitation, and antibiotics push life expectancy sharply upward across Stages 2–4."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ]
+            },
+            {
+              "id": "hg-u2-mc06",
+              "prompt": "In Country H, 24 percent of residents are ages 0–14, 60 percent are ages 15–64, and 16 percent are ages 65 and older. What is Country H's total dependency ratio (dependents per 100 working-age residents, rounded to one decimal)?",
+              "choices": [
+                "40.0",
+                "56.7",
+                "66.7",
+                "75.0",
+                "150.0"
+              ],
+              "key": "C",
+              "rationale": "Total dependency ratio = [(% ages 0–14 + % ages 65+) / % ages 15–64] × 100 = [(24 + 16) / 60] × 100 = (40 / 60) × 100 ≈ 66.7.",
+              "distractorNotes": {
+                "A": "Sums the dependent shares (24% + 16% = 40%) without dividing by the 60% working-age population.",
+                "B": "Uses an arithmetic error in the numerator or denominator rather than dividing 40 by 60.",
+                "D": "Divides 45 by 60 instead of correctly summing the 24% youth and 16% elderly shares (40%).",
+                "E": "Inverts the dependency ratio (60 / 40 × 100 = 150) instead of placing dependents in the numerator."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES"
+              ]
+            },
+            {
+              "id": "hg-u2-mc07",
+              "prompt": "Which government policy bundle is most explicitly pronatalist in a low-fertility Stage 4 or Stage 5 country?",
+              "choices": [
+                "Subsidized childcare, paid parental leave, and progressive per-child tax credits.",
+                "Financial fines on second births paired with state quotas restricting urban maternity permits.",
+                "Compulsory secondary schooling delays designed specifically to curb rural teenage childbearing.",
+                "Mandatory retirement cuts shrinking the active labor pool.",
+                "Export tariffs on infant formula paired with higher sales taxes on family housing units."
+              ],
+              "key": "A",
+              "rationale": "Pronatalist policies lower the financial and career opportunity costs of childbearing through subsidized daycare, paid parental leave, and child allowances.",
+              "distractorNotes": {
+                "B": "Fines and birth quotas are classic antinatalist tools aimed at reducing fertility rather than raising it.",
+                "C": "Expanding female schooling tends to delay marriage and reduce total fertility rate rather than raise births.",
+                "D": "Lowering retirement ages worsens elderly dependency ratios rather than incentivizing families to have children.",
+                "E": "Raising the financial cost of raising children discourages births instead of encouraging higher fertility."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES"
+              ]
+            },
+            {
+              "id": "hg-u2-mc08",
+              "prompt": "Thomas Malthus argued in 1798 that human population growth would inevitably outpace food production. Which historical development best explains why Neo-Malthusian critics note that global famine did NOT occur on the timeline Malthus predicted?",
+              "choices": [
+                "World population stopped growing after European emigration bans.",
+                "Developing nations reached Stage 5 zero growth by 1910.",
+                "Human societies replaced cereal grains with marine algae.",
+                "Tectonic uplift doubled continental rain-fed wheat plains.",
+                "Mechanization, synthetic fertilizers, and hybrid seeds boosted food output exponentially."
+              ],
+              "key": "E",
+              "rationale": "Malthus underestimated technological innovation: the Second Agricultural Revolution and Green Revolution boosted yields exponentially alongside declining fertility in urbanizing societies.",
+              "distractorNotes": {
+                "A": "World population grew dramatically from roughly 1 billion in 1800 to over 8 billion today.",
+                "B": "Rapid Stage 2 population growth occurred across Asia, Africa, and Latin America throughout the twentieth century.",
+                "C": "Cereal grains (wheat, rice, maize) remain the caloric core of the global food supply.",
+                "D": "Continental land area did not double; yield increases per hectare—not new continents—expanded food output."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ]
+            },
+            {
+              "id": "hg-u2-mc09",
+              "prompt": "Which migration scenario aligns most closely with Ernst Ravenstein's nineteenth-century laws of migration?",
+              "choices": [
+                "An elderly retired couple crosses an ocean to settle in an isolated mountain farming hamlet.",
+                "A young adult relocates a short distance from a rural village to a nearby industrial city for wages.",
+                "Entire multigenerational farming villages migrate directly to the farthest foreign continent in one leap.",
+                "Urban factory engineers migrate permanently back to small rural hamlets in larger numbers than rural outflows.",
+                "Economic migrants choose destinations randomly without regard to nearby employment opportunities."
+              ],
+              "key": "B",
+              "rationale": "Ravenstein's patterns emphasize that most migrants move short distances, are driven primarily by economic opportunity, flow from rural to urban areas, and skew toward young adults.",
+              "distractorNotes": {
+                "A": "Ravenstein observed that most migrants are young working-age adults moving short distances toward urban hubs.",
+                "C": "Ravenstein noted that long-distance moves are less common than short-distance moves and often proceed in steps.",
+                "D": "While counterstreams exist, the dominant flow under Ravenstein's laws runs from rural areas toward urban centers.",
+                "E": "Ravenstein identified economic opportunity as the primary motivation shaping structured rural-to-urban migration streams."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ]
+            },
+            {
+              "id": "hg-u2-mc10",
+              "prompt": "A skilled software technician leaves her rural province planning to reach a distant coastal megacity, but midway along the rail corridor she takes a well-paying engineering job in a mid-sized regional city and settles there permanently. What concept does this mid-sized city represent?",
+              "choices": [
+                "An intervening obstacle such as an impassable mountain range or denied border visa.",
+                "Forced displacement resulting from ethnic persecution or armed civil conflict.",
+                "Transhumance involving seasonal pastoral movement between highland and lowland grazing pastures.",
+                "An intervening opportunity that fulfills the migrant's economic goal closer to home.",
+                "Brain drain depleting domestic universities of international research funding."
+              ],
+              "key": "D",
+              "rationale": "An intervening opportunity is an advantageous feature encountered en route (such as a closer job) that satisfies a migrant's objective before reaching the originally planned destination.",
+              "distractorNotes": {
+                "A": "Obstacles block or hinder movement negatively, whereas an attractive job along the route is an intervening opportunity.",
+                "B": "Choosing a better-paying engineering job voluntarily is economic migration, not forced displacement.",
+                "C": "Transhumance is cyclical seasonal livestock movement, not permanent urban employment relocation.",
+                "E": "Internal relocation to a regional city within the same country illustrates intervening opportunity rather than international brain drain."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ]
+            },
+            {
+              "id": "hg-u2-mc11",
+              "prompt": "How does an internally displaced person (IDP) differ legally and geographically from a refugee under international humanitarian definitions?",
+              "choices": [
+                "An IDP migrates strictly for higher wages, whereas a refugee moves for university study.",
+                "An IDP crosses at least two international borders, whereas a refugee crosses only one.",
+                "An IDP flees violence or disaster but remains within the borders of their home country.",
+                "An IDP automatically receives host-state citizenship upon arriving at a foreign airport.",
+                "An IDP returns home every harvest season under bilateral guest-worker visa contracts."
+              ],
+              "key": "C",
+              "rationale": "Both refugees and IDPs are forced migrants fleeing conflict or persecution, but refugees cross an international border while IDPs remain displaced inside their own country.",
+              "distractorNotes": {
+                "A": "Both IDPs and refugees flee danger, conflict, or persecution rather than moving voluntarily for wages or study.",
+                "B": "Crossing an international border qualifies a displaced person to seek refugee status; IDPs do not cross international borders.",
+                "D": "IDPs remain inside their country of citizenship and do not seek asylum in a foreign host state.",
+                "E": "Seasonal contract labor describes voluntary circular migration rather than involuntary displacement."
+              },
+              "topics": [
+                "HG.2.REFUGEES_FORCED_VOLUNTARY_MIGRATION"
+              ]
+            },
+            {
+              "id": "hg-u2-mc12",
+              "prompt": "Which sequence accurately illustrates chain migration between a sending region and a receiving metropolis?",
+              "choices": [
+                "Pioneer immigrants build ethnic enclaves helping kin find housing and jobs.",
+                "National governments deport undocumented workers in coordinated flights to border transit camps.",
+                "Pastoral herders rotate cattle herds annually between valley winter camps and alpine summer meadows.",
+                "Rural farmers move first to a small market town, then to a provincial city, and finally to the capital.",
+                "Multinational corporations relocate electronics factories offshore to lower-wage export zones."
+              ],
+              "key": "A",
+              "rationale": "Chain migration occurs when migrants follow social, family, or village ties to destinations where earlier migrants reduce adjustment risks by sharing housing, jobs, and cultural support.",
+              "distractorNotes": {
+                "B": "Forced repatriation by state authorities is involuntary removal rather than kin-driven chain migration.",
+                "C": "Seasonal livestock migration between elevation zones is transhumance, not chain migration.",
+                "D": "Moving progressively up the urban hierarchy in stages describes step migration rather than kin-linked chain migration.",
+                "E": "Capital and factory relocation is industrial offshoring rather than social-network human migration."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS",
+                "HG.2.REFUGEES_FORCED_VOLUNTARY_MIGRATION"
+              ]
+            },
+            {
+              "id": "hg-u2-mc13",
+              "prompt": "When thousands of physicians, nurses, and civil engineers trained at public universities in a lower-income nation permanently emigrate to high-income countries, what paired economic effects most commonly result for the sending country?",
+              "choices": [
+                "Immediate surpluses of rural hospital physicians paired with steep declines in foreign currency inflows.",
+                "Complete elimination of rural-to-urban migration paired with negative agricultural density.",
+                "Rapid expansion of domestic industrial patents alongside zero reliance on diaspora transfers.",
+                "Higher domestic total fertility rates driven directly by returning retired university professors.",
+                "Shortages of skilled domestic professionals alongside substantial inward household remittances."
+              ],
+              "key": "E",
+              "rationale": "Brain drain depletes a sending country's skilled human capital (doctors, engineers) while often generating major remittance inflows sent back by diaspora earners to support families.",
+              "distractorNotes": {
+                "A": "Emigration of trained doctors shrinks domestic healthcare capacity while typically raising remittance inflows.",
+                "B": "Skilled emigration does not halt domestic urbanization, and population density cannot be negative.",
+                "C": "Losing trained engineers weakens local R&D capacity while increasing family dependence on remittances.",
+                "D": "Out-migration of young professionals tends to lower rather than raise domestic birth rates."
+              },
+              "topics": [
+                "HG.2.REFUGEES_FORCED_VOLUNTARY_MIGRATION"
+              ]
+            },
+            {
+              "id": "hg-u2-mc14",
+              "prompt": "Why do global population distribution maps show more than two-thirds of humanity concentrated in four clusters—East Asia, South Asia, Southeast Asia, and Europe—while vast interiors remain sparsely settled?",
+              "choices": [
+                "International treaties prohibit human settlement above 20 degrees north latitude worldwide.",
+                "Temperate climates, fertile river valleys, and coastal lowlands favor agriculture and trade.",
+                "All four regions lie exclusively within arid rain-shadow deserts with minimal annual precipitation.",
+                "Uniform permafrost across river deltas simplifies high-rise urban foundation construction.",
+                "Dense settlement clusters occur exclusively inside high-altitude alpine mountain ranges above 4,000 meters."
+              ],
+              "key": "B",
+              "rationale": "The global ecumene clusters where physical geography—moderate climates, alluvial river valleys, reliable water, and low elevation—supports dense food production and maritime connectivity.",
+              "distractorNotes": {
+                "A": "No such treaty exists; Europe and East Asia themselves lie largely north of 20 degrees north latitude.",
+                "C": "Drylands are among the least populated areas; the four major clusters feature ample freshwater and fertile soils.",
+                "D": "Permafrost characterizes sparsely settled polar regions (non-ecumene), not densely settled Asian or European valleys.",
+                "E": "High alpine peaks limit farming and oxygen availability; most major clusters occupy low-lying plains and coasts."
+              },
+              "topics": [
+                "HG.2.POPULATION_DISTRIBUTION_DENSITY"
+              ]
+            },
+            {
+              "id": "hg-u2-mc15",
+              "prompt": "In Zelinsky's Migration Transition Model, which dominant migration flow typically accompanies a country in Stage 2 of the Demographic Transition?",
+              "choices": [
+                "Predominantly urban-to-suburban commuting paired with heavy inflows of foreign guest workers.",
+                "Seasonal hunter-gatherer mobility with negligible permanent rural-to-urban relocation.",
+                "Net counterurbanization as wealthy retirees leave megacities for coastal vacation villages.",
+                "High international emigration to Stage 3–4 countries alongside rapid rural-to-urban movement.",
+                "Complete cessation of internal migration as rural farms absorb all natural population increase."
+              ],
+              "key": "D",
+              "rationale": "Zelinsky linked Stage 2's rapid population growth and rural land pressure to strong rural-to-urban migration internally and high international emigration toward wealthier destinations.",
+              "distractorNotes": {
+                "A": "Suburbanization and net international immigration characterize Stage 4 and Stage 5 societies, not Stage 2.",
+                "B": "Daily or seasonal mobility in search of food characterizes Stage 1 rather than industrializing Stage 2.",
+                "C": "Amenity-driven counterurbanization is a post-industrial Stage 4–5 pattern rather than a Stage 2 surge.",
+                "E": "Rapid Stage 2 natural growth outpaces rural farm jobs, driving massive rural-to-urban and overseas migration."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all seven parts (a–g) of the free-response question clearly using exact AP® Human Geography terminology and scale-of-analysis precision. Total: 7 raw points.",
+          "items": [
+            {
+              "id": "hg-u2-fr1",
+              "type": "FR2S",
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION",
+                "HG.2.POPULATION_PYRAMIDS_POLICIES",
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ],
+              "prompt": "Refer to Stimulus 1 (Vital Rates in Country N, 1950–2025) and Stimulus 2 (Population Pyramid of Country N, 2025) above.",
+              "stimulusId": "hg-u2-s3",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Country N's Natural Increase Rate (NIR, in percent) in 1975 AND in 2025 using Stimulus 1. Show your work.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly computes 1975 NIR = (38 − 14) / 10 = 2.4% AND 2025 NIR = (14 − 8) / 10 = 0.6%."
+                    }
+                  ],
+                  "answer": "In 1975, NIR = (38 − 14) / 10 = 2.4%. In 2025, NIR = (14 − 8) / 10 = 0.6%.",
+                  "steps": [
+                    "Formula: NIR (%) = (CBR − CDR) / 10.",
+                    "1975: (38 − 14) / 10 = 24 / 10 = 2.4%.",
+                    "2025: (14 − 8) / 10 = 6 / 10 = 0.6%."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the Demographic Transition Model stage Country N occupied in 1975 and the stage it is entering in 2025 based on both stimuli.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Stage 2 in 1975 (high CBR 38, rapidly fallen CDR 14) and late Stage 3 / entering Stage 4 in 2025 (low CBR 14, low CDR 8, TFR 2.0, narrowing pyramid base)."
+                    }
+                  ],
+                  "answer": "In 1975, Country N was in Stage 2 (high birth rate of 38 with a sharply reduced death rate of 14). By 2025, Country N has reached late Stage 3 / early Stage 4 (low CBR of 14, low CDR of 8, replacement-level TFR of 2.0, and a narrowing youth base).",
+                  "steps": [
+                    "1975 gap between CBR (38) and CDR (14) = classic Stage 2 rapid expansion.",
+                    "2025 convergence of CBR (14) and CDR (8) with TFR = 2.0 = transition into Stage 4."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE socioeconomic factor that caused Country N's Crude Death Rate to drop sharply between 1950 and 1975.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid Stage 2 mortality-reduction mechanism such as clean drinking water, municipal sanitation, antibiotics/vaccines, or improved food distribution reducing infant and infectious deaths."
+                    }
+                  ],
+                  "answer": "Investments in clean municipal water, sewage sanitation, and widespread childhood vaccination campaigns sharply reduced waterborne and infectious diseases, dramatically cutting infant mortality and dropping CDR from 28 to 14 per 1,000.",
+                  "steps": [
+                    "Name a specific public-health or agricultural improvement.",
+                    "Link it causally to lower infant and infectious-disease deaths."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain TWO social or economic changes that caused Country N's Crude Birth Rate to decline from 38 in 1975 to 14 in 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two distinct fertility-reducing mechanisms (e.g., expanded female secondary/tertiary education and workforce participation, rural-to-urban migration raising child-rearing costs, wider access to contraception, lower infant mortality reducing need for extra births)."
+                    }
+                  ],
+                  "answer": "First, expanded female access to secondary education and formal-sector employment delayed marriage and increased the opportunity cost of raising large families. Second, urbanization shifted households away from agricultural child labor toward high-cost city housing, while wider access to family planning allowed couples to choose smaller families.",
+                  "steps": [
+                    "Factor 1: Female education and formal employment delaying marriage and lowering desired family size.",
+                    "Factor 2: Urbanization raising child-rearing costs and/or expanded contraception access."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Using Stimulus 2, explain why Country N's population continues to grow in 2025 (NIR = 0.6%) even though its Total Fertility Rate has already fallen to 2.0.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains demographic momentum: the large 20–39 reproductive-age bulge born during Country N's earlier high-fertility decades produces more annual births than deaths from its smaller 60+ elderly cohorts."
+                    }
+                  ],
+                  "answer": "Country N is experiencing population (demographic) momentum: Stimulus 2 shows a huge bulge of residents ages 20–39 born during the high-fertility 1985–2005 cohorts. Even with each woman averaging only 2.0 children, the sheer number of adults in childbearing years yields more total births (14/1,000) than deaths occurring in the much smaller elderly cohorts (8/1,000).",
+                  "steps": [
+                    "Identify the large 20–39 reproductive-age bulge in Stimulus 2.",
+                    "Connect that cohort bulge to population momentum (CBR > CDR despite TFR = 2.0)."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Describe ONE economic advantage Country N experiences in 2025 from the large working-age bulge (ages 20–59 = 61.5%) visible in Stimulus 2.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes the demographic dividend: a low dependency ratio with a large share of productive taxpayers and workers boosting savings, GDP growth, and public tax revenue relative to youth and elderly support costs."
+                    }
+                  ],
+                  "answer": "Country N enjoys a demographic dividend: with 61.5% of residents in prime working ages (20–59) and relatively low youth and elderly shares, a broad tax-paying workforce can drive rapid manufacturing/service output and capital investment without heavy dependency burdens.",
+                  "steps": [
+                    "Cite the 61.5% working-age share in Stimulus 2.",
+                    "Link low dependency ratio to higher productivity, savings, and tax revenue."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Predict ONE long-term demographic challenge Country N will face by 2055 as the 2025 working-age bulge moves into retirement, and identify ONE policy response.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts an aging population / rising elderly dependency ratio / shrinking labor force / pension and healthcare fiscal strain by 2055 AND identifies a matching policy (e.g., raising retirement age, pronatalist childcare subsidies, or recruiting skilled working-age immigrants)."
+                    }
+                  ],
+                  "answer": "By 2055, the large 30–49 cohort will reach ages 60–79 while smaller 0–19 cohorts form a narrower tax base, driving up the elderly dependency ratio and straining pension and healthcare budgets. Policymakers can respond by raising the retirement age, offering pronatalist childcare subsidies, or encouraging skilled working-age immigration.",
+                  "steps": [
+                    "Advance the 2025 30–49 bulge forward 30 years to ages 60–79.",
+                    "State the fiscal/labor challenge and name one concrete policy response."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-scotus-comparison",
+  "kind": "fr-set",
+  "title": "Free-response workshop: SCOTUS Comparison (Q3)",
+  "author": "usgov-fr-author",
+  "directions": "This single-type workshop contains 3 SCOTUS Comparison questions (4 raw points each, 20 minutes per question; 60 minutes total). No calculator is permitted. Each question pairs a real, non-required U.S. Supreme Court decision with one required landmark case; identify the exact constitutional clause, explain the required case's holding and reasoning explicitly, compare it directly to the non-required case, and trace an institutional response. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer all three SCOTUS Comparison questions clearly by labeled subpart (a)–(c). Suggested pace: 20 minutes per question. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-fr-scotus-comparison-fr1",
+              "type": "SCOTUS",
+              "topics": [
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS",
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS"
+              ],
+              "prompt": "Under a century-old New York licensing law, residents seeking an unrestricted license to carry a concealed handgun outside the home for self-defense had to convince a state licensing officer that they faced a 'proper cause'—a special need for self-protection distinguishable from the general public. Two law-abiding residents whose applications were denied sued, arguing the subjective state standard infringed their constitutional right to bear arms. In New York State Rifle & Pistol Association v. Bruen (2022), the Supreme Court ruled 6–3 that New York's discretionary 'proper cause' requirement was unconstitutional, holding that the constitutional right to carry a handgun for self-defense extends publicly outside the home and that modern firearm regulations must be consistent with the nation's historical tradition of firearm regulation.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the constitutional provision(s) common to both New York State Rifle & Pistol Association v. Bruen (2022) and McDonald v. Chicago (2010).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the Second Amendment right to keep and bear arms selectively incorporated against state and local governments via the Fourteenth Amendment Due Process Clause."
+                    }
+                  ],
+                  "answer": "Both New York State Rifle & Pistol Association v. Bruen (2022) and McDonald v. Chicago (2010) rest on the Second Amendment right to keep and bear arms, applied to states and cities through the Fourteenth Amendment Due Process Clause.",
+                  "steps": [
+                    "Name the Second Amendment and Fourteenth Amendment Due Process Clause (selective incorporation)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the constitutional holding and reasoning in McDonald v. Chicago (2010) laid the foundation for a similar outcome in New York State Rifle & Pistol Association v. Bruen (2022).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes McDonald v. Chicago (2010): building on Heller (2008), the Supreme Court held that the Second Amendment protects an individual right to keep and bear arms for self-defense and selectively incorporated that right against states and cities via the Fourteenth Amendment Due Process Clause, invalidating Chicago's handgun ban."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly links McDonald to Bruen (2022): because McDonald established that the Second Amendment individual self-defense right binds state governments fully under the Fourteenth Amendment, New York could not condition public carry on proving an extraordinary personal threat, leading the Court to strike down New York's law just as it struck down Chicago's."
+                    }
+                  ],
+                  "answer": "In McDonald v. Chicago (2010), the Supreme Court ruled that the Second Amendment individual right to keep and bear arms for self-defense is fundamental and applies to state and local governments via the Fourteenth Amendment Due Process Clause, striking down Chicago's handgun ban. Relying directly on McDonald's selective incorporation of individual self-defense against state regulations, the Court in Bruen (2022) extended that protection outside the home and struck down New York's subjective 'proper cause' restriction as an unconstitutional barrier to ordinary law-abiding citizens exercising their Second Amendment rights.",
+                  "steps": [
+                    "State McDonald's exact holding (Second Amendment individual self-defense right selectively incorporated via 14th Amendment).",
+                    "Connect McDonald's state-binding precedent directly to striking down New York's licensing barrier in Bruen."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one way a state legislature may still regulate firearms after Bruen without violating the Court's holding.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid regulatory pathway noted in Bruen/McDonald—such as enacting objective 'shall-issue' carry permits requiring background checks, fingerprinting, and firearms safety training (without subjective proper-cause discretion), or restricting firearms in historically recognized 'sensitive places' such as courthouses, schools, and legislative buildings."
+                    }
+                  ],
+                  "answer": "A state legislature may replace subjective 'may-issue' rules with objective 'shall-issue' permitting systems requiring background checks and firearm safety courses, or enforce firearm restrictions inside historically recognized sensitive places such as courthouses, legislative chambers, and polling sites.",
+                  "steps": [
+                    "Identify objective 'shall-issue' permitting standards or sensitive-place restrictions consistent with Bruen."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-fr-scotus-comparison-fr2",
+              "type": "SCOTUS",
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS",
+                "USGOV.3.SOCIAL_MOVEMENTS_LITIGATION"
+              ],
+              "prompt": "In 1958, Mildred Jeter, a Black woman, and Richard Loving, a white man, married legally in Washington, D.C., and returned home to Virginia, where they were arrested and sentenced to prison under Virginia's Racial Integrity Act prohibiting interracial marriage. Virginia defended the law by arguing that because the statute punished white and Black spouses identically, it applied equally to both races and did not violate the Constitution. In Loving v. Virginia (1967), the Supreme Court unanimously struck down Virginia's ban and similar statutes in fifteen other states, ruling that racial classifications designed to maintain racial separation violate constitutional equality even when penalties apply symmetrically to both races.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the constitutional clause common to both Loving v. Virginia (1967) and Brown v. Board of Education (1954).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the Fourteenth Amendment Equal Protection Clause (students may also note Loving additionally cited the Fourteenth Amendment Due Process Clause for the fundamental right to marry, with Equal Protection being the shared clause)."
+                    }
+                  ],
+                  "answer": "Both Loving v. Virginia (1967) and Brown v. Board of Education (1954) rest on the Fourteenth Amendment Equal Protection Clause.",
+                  "steps": [
+                    "Name the Fourteenth Amendment Equal Protection Clause shared by both cases."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the constitutional reasoning in Brown v. Board of Education (1954) led to a similar unanimous holding in Loving v. Virginia (1967).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Brown v. Board of Education (1954): the unanimous Court struck down state-mandated racial segregation in public schools, rejecting Plessy's 'separate but equal' doctrine because legally separating citizens by race is inherently unequal under the Equal Protection Clause."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly connects Brown's anti-classification reasoning to Loving (1967): just as Brown rejected the defense that segregated schools treated races 'equally' when nominally separate, Loving rejected Virginia's 'equal application' defense, applying strict scrutiny to strike down racial marriage bans rooted in invidious racial discrimination."
+                    }
+                  ],
+                  "answer": "In Brown v. Board of Education (1954), the unanimous Supreme Court overturned 'separate but equal' in public education, holding that state-enforced racial segregation inherently denies equal protection even if facilities appear formally parallel. Applying that same Equal Protection principle in Loving v. Virginia (1967), the unanimous Court rejected Virginia's claim that symmetrical punishments made racial bans equal; racial classifications restricting marriage served only invidious racial discrimination and failed strict scrutiny just as racial school segregation failed in Brown.",
+                  "steps": [
+                    "State Brown's holding and rejection of 'separate but equal' under Equal Protection.",
+                    "Connect Brown's reasoning explicitly to Loving's rejection of Virginia's 'equal application' defense under strict scrutiny."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how an interest group or civil-rights movement could build on judicial precedents like Brown and Loving to challenge another discriminatory state statute.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid civil-rights litigation or advocacy strategy—such as sponsoring targeted test cases in federal district court invoking Equal Protection strict scrutiny, filing amicus curiae briefs citing Brown and Loving as controlling stare decisis, or lobbying Congress to pass reinforcing federal civil-rights statutes."
+                    }
+                  ],
+                  "answer": "A civil-rights organization could sponsor a federal test-case lawsuit and submit amicus curiae briefs citing Brown and Loving as binding stare decisis to persuade federal courts to apply strict scrutiny and strike down discriminatory state classifications, while simultaneously lobbying Congress for statutory enforcement.",
+                  "steps": [
+                    "Identify test-case litigation / amicus curiae briefs citing Equal Protection stare decisis or parallel congressional lobbying."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-fr-scotus-comparison-fr3",
+              "type": "SCOTUS",
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ],
+              "prompt": "Under the Federal Election Campaign Act as amended by the Bipartisan Campaign Reform Act (BCRA), individual donors faced two separate federal caps: a 'base limit' capping how much a person could give to any single candidate per election, plus an 'aggregate limit' capping the total dollar amount an individual could donate across ALL federal candidates and party committees combined during a two-year election cycle. Donor Shaun McCutcheon argued that after obeying every per-candidate base limit, capping how many candidates he could support infringed his political participation rights. In McCutcheon v. Federal Election Commission (2014), the Supreme Court struck down the aggregate contribution caps in a 5–4 ruling while leaving per-candidate base limits intact, reasoning that only preventing direct quid pro quo corruption—not reducing overall donor influence—justifies restricting political spending.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the constitutional provision common to both McCutcheon v. FEC (2014) and Citizens United v. FEC (2010).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the First Amendment Free Speech Clause (political speech/expression)."
+                    }
+                  ],
+                  "answer": "Both McCutcheon v. FEC (2014) and Citizens United v. FEC (2010) interpret the First Amendment Free Speech Clause governing political expression in elections.",
+                  "steps": [
+                    "Name the First Amendment Free Speech Clause."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the constitutional reasoning in Citizens United v. FEC (2010) led to a similar holding in McCutcheon v. FEC (2014).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Citizens United v. FEC (2010): the Court struck down BCRA's ban on independent political expenditures by corporations and unions, ruling that political spending is protected First Amendment speech and that only preventing direct quid pro quo corruption (not equalizing speech or curbing general influence) justifies limits."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly links Citizens United to McCutcheon (2014): applying the same First Amendment protection of campaign spending and narrow quid-pro-quo corruption standard, the McCutcheon majority ruled that aggregate limits burdened political participation without uniquely stopping direct bribery (already addressed by base limits), striking down aggregate caps just as Citizens United struck down independent-spending bans."
+                    }
+                  ],
+                  "answer": "In Citizens United v. FEC (2010), the Supreme Court held that spending money on political advocacy is protected First Amendment speech and invalidated BCRA's ban on corporate and union independent expenditures because general political influence—as opposed to direct quid pro quo bribery—cannot justify silencing political expression. Applying that exact First Amendment framework in McCutcheon v. FEC (2014), the Court struck down overall biennial aggregate donation limits, reasoning that per-candidate base limits already guard against quid pro quo corruption so capping how many candidates a citizen may support unconstitutionally burdens political speech.",
+                  "steps": [
+                    "State Citizens United's First Amendment speech holding and narrow quid-pro-quo corruption principle.",
+                    "Connect that exact constitutional reasoning directly to invalidating aggregate caps in McCutcheon."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one way Congress or campaign-finance reformers could respond to McCutcheon v. FEC and Citizens United v. FEC without violating the First Amendment.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a constitutionally viable reform—such as enacting stricter public donor-disclosure laws (which Citizens United upheld 8–1 as enhancing voter transparency), expanding voluntary small-donor public matching-fund programs, or proposing a constitutional amendment under Article V specifically granting Congress power to cap campaign expenditures."
+                    }
+                  ],
+                  "answer": "Congress could pass stronger real-time donor-disclosure statutes (which the Supreme Court explicitly upheld in Citizens United to promote voter transparency), expand voluntary public matching-fund programs for small donors, or propose an Article V constitutional amendment enabling broader spending caps.",
+                  "steps": [
+                    "Identify a First Amendment-compliant response (disclosure laws, voluntary small-donor public matching, or an Article V constitutional amendment)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

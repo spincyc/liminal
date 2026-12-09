@@ -1,0 +1,155 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "key-graphs-and-formulas",
+  "kind": "strategy",
+  "title": "Key microeconomic graphs and formulas to recall cold",
+  "author": "mic-guides-author",
+  "summary": "Because no formula sheet is provided on the AP® Microeconomics Exam, this reference consolidates every essential equation, marginal rule, elasticity formula, and four cornerstone diagrams (tax wedge, side-by-side perfect competition, single-price monopoly, and negative externality) for active recall.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "mic-key-graphs-and-formulas-g1",
+      "alt": "Per-unit $8 tax graph with Demand P = 50 − Q, Supply P = 10 + Q, shifted S + tax = 18 + Q, pre-tax equilibrium (20, $30), post-tax Q_t = 16 with P_b = $34 and P_s = $26, shaded Tax Rev rectangle ($128) and shaded DWL triangle ($16).",
+      "caption": "Per-unit tax wedge, incidence, tax revenue, and deadweight loss"
+    },
+    {
+      "id": "mic-key-graphs-and-formulas-g2",
+      "alt": "Side-by-side competitive market and firm in long-run equilibrium. Left panel shows market D and S intersecting at (50, $20). Right panel shows firm horizontal D = MR at $20 tangent to minimum ATC at q = 6 where rising MC cuts ATC, with dashed AVC below.",
+      "caption": "Side-by-side perfect competition in long-run equilibrium (P = MC = min ATC)"
+    },
+    {
+      "id": "mic-key-graphs-and-formulas-g3",
+      "alt": "Single-price monopoly diagram showing D = 80 − Q, dashed MR = 80 − 2Q, rising MC = 20 + Q, U-shaped ATC, Q_m = 20 with P_m = $60 and ATC = $40, socially optimal (30, $50), shaded Profit box ($400), and shaded DWL triangle ($100).",
+      "caption": "Single-price monopoly: profit maximization (MR = MC), markup (P > MC), and DWL"
+    },
+    {
+      "id": "mic-key-graphs-and-formulas-g4",
+      "alt": "Negative production externality graph with MPB = MSB = 70 − Q, MPC = 10 + Q, dashed MSC = 30 + Q, unregulated (30, $40), social optimum (20, $50), MSC(30) = $60, and shaded DWL triangle pointing left toward Q_s = 20.",
+      "caption": "Negative production externality (MSC > MPC) and deadweight-loss arrowhead"
+    }
+  ],
+  "sections": [
+    {
+      "id": "core-formulas",
+      "title": "Essential equations and decision rules",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Memorize these relationships by practicing them cold—not merely reading them. Every calculation on Section I and Section II builds directly on the table below."
+        },
+        {
+          "type": "table",
+          "caption": "Master formula and optimization table for AP® Microeconomics",
+          "head": [
+            "Topic",
+            "Formula / Condition",
+            "Critical rule to remember"
+          ],
+          "rows": [
+            [
+              "Opportunity cost",
+              "Output: other/target; Input: target/other",
+              "Lower opportunity cost = comparative advantage; ToT lies strictly between the two OCs."
+            ],
+            [
+              "Consumer optimum",
+              "MU_x / P_x = MU_y / P_y (spend full budget)",
+              "Shift spending toward the higher MU/P good until ratios equalize."
+            ],
+            [
+              "Economic profit",
+              "TR − Explicit Costs − Implicit Costs",
+              "Zero economic profit = normal profit (positive accounting profit)."
+            ],
+            [
+              "Midpoint elasticity",
+              "[(Q_2 − Q_1)/((Q_1+Q_2)/2)] ÷ [(P_2 − P_1)/((P_1+P_2)/2)]",
+              "PED uses |E_d|; XED > 0 substitutes, < 0 complements; YED > 0 normal, < 0 inferior."
+            ],
+            [
+              "Welfare areas",
+              "Triangle = 0.5 × base × height; Rectangle = base × height",
+              "Tax Rev / Tariff Rev / Profit = rectangles; CS / PS / DWL = triangles (under linear curves)."
+            ],
+            [
+              "Short-run costs",
+              "TC = FC + VC; ATC = AFC + AVC; MC = ΔTC/ΔQ",
+              "Rising MC cuts AVC and ATC at their exact minimums; ATC − AVC = AFC = FC/Q."
+            ],
+            [
+              "Profit max & shutdown",
+              "Produce where MR = MC; shut down if P < min AVC",
+              "Long-run exit if P < min ATC; Competitive LR eq: P = MR = MC = min ATC."
+            ],
+            [
+              "Factor hiring",
+              "Hire where MRP = MRC (MRP = MP × MR)",
+              "Least-cost inputs: MP_L/P_L = MP_K/P_K; Profit-max inputs: MRP_L/P_L = MRP_K/P_K = 1."
+            ],
+            [
+              "Externality & Gini",
+              "Social optimum: MSB = MSC; Gini = A / (A + B)",
+              "Pigouvian tax = MEC (negative); Pigouvian subsidy = MEB (positive)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "four-anchor-graphs",
+      "title": "Four cornerstone diagrams to draw from memory",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mic-key-graphs-and-formulas-g1"
+        },
+        {
+          "type": "figure",
+          "id": "mic-key-graphs-and-formulas-g2"
+        },
+        {
+          "type": "figure",
+          "id": "mic-key-graphs-and-formulas-g3"
+        },
+        {
+          "type": "figure",
+          "id": "mic-key-graphs-and-formulas-g4"
+        },
+        {
+          "type": "check",
+          "id": "mic-key-graphs-and-formulas-c1",
+          "prompt": "Without peeking at the table above, state: (a) the exact difference between the least-cost input rule and the profit-maximizing multi-input rule, and (b) the exact condition distinguishing short-run shutdown from long-run exit.",
+          "hint": "Think about whether you compare physical MP per dollar or revenue MRP per dollar, and whether fixed cost is avoidable in the short run.",
+          "answer": "(a) Least-cost requires MP_L/P_L = MP_K/P_K (minimizing cost for a fixed output); profit-maximizing requires MRP_L/P_L = MRP_K/P_K = 1 (so each input's marginal revenue equals its price). (b) Short-run shutdown occurs when P < min AVC; long-run exit occurs when P < min ATC.",
+          "steps": [
+            "Least-cost uses physical MP/P ratios; profit maximization sets MRP/P = 1 for every input.",
+            "Fixed cost is sunk in the short run (check P < min AVC) and avoidable in the long run (check P < min ATC)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 review (elasticity & welfare)",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 3 review (cost curves & competition)",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 4 review (monopoly & oligopoly)",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 6 review (externalities & Gini)",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

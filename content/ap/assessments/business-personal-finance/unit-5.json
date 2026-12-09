@@ -1,0 +1,499 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Strategic Decision-Making and Wealth Building",
+  "author": "bpf-author",
+  "directions": "This Unit 5 classroom test has two sections: Section I contains 15 four-choice multiple-choice questions (25 minutes), and Section II contains 1 Business and Personal Finance Case Analysis free-response question worth 8 raw points (25 minutes; 50 minutes total). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted on both sections. No external formula sheet is provided. Results are raw points for practice only and are not converted to an AP® score. Note: Unit 5 is an optional classroom enrichment unit and is not assessed on the AP® Business with Personal Finance Exam.",
+  "figures": [
+    {
+      "id": "bpf-u5-f1",
+      "alt": "Dual-curve 30-year retirement portfolio comparison starting with $10,000 plus $3,000 per year at 7% gross annual return, with Portfolio ($) from $0 to $400k on the vertical axis. The solid 0.05% index-fee curve (6.95% net) climbs through $102.5k at Year 15 to $355,908 at Year 30, while the dashed 1.25% active-fee curve (5.75% net) climbs through $91.6k at Year 15 to $280,501 at Year 30.",
+      "caption": "Thirty-year retirement portfolio growth comparing a 0.05% index fund against a 1.25% actively managed fund."
+    },
+    {
+      "id": "bpf-u5-f2",
+      "alt": "Vertical bar chart showing federal income tax paid inside each progressive bracket for $60,000 of taxable income, with Tax Paid in Bracket ($) from $0 to $5,000 on the vertical axis: 10% bracket ($0–$12k) at $1,200; 12% bracket ($12k–$48k) at $4,320; and 22% bracket ($48k–$60k) at $2,640.",
+      "caption": "Progressive federal income tax paid by bracket on $60,000 of taxable income."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-u5-s1",
+      "title": "30-Year Retirement Fee Comparison — Index vs. Actively Managed Fund",
+      "text": "Marcus is 25 years old, earns $60,000/year, and invests a $10,000 starting lump sum plus $3,000 at the end of every year for 30 years. His employer's 401(k) matches 100% of his contributions up to 4% of salary. The graph compares a low-cost broad index fund (0.05% annual expense ratio, 6.95% net return) against an actively managed mutual fund (1.25% expense ratio, 5.75% net return), assuming identical 7.00% gross returns.",
+      "figureIds": [
+        "bpf-u5-f1"
+      ]
+    },
+    {
+      "id": "bpf-u5-s2",
+      "title": "Progressive Marginal Tax Brackets & Health Insurance Policy",
+      "text": "A single taxpayer has $60,000 in taxable income under the simplified federal progressive bracket schedule shown in the chart (10% on $0–$12,000; 12% on $12,001–$48,000; 22% on $48,001–$100,000). Separately, the taxpayer holds a health-insurance plan with a $1,500 annual deductible, 20% coinsurance after the deductible, and a $4,000 annual out-of-pocket maximum.",
+      "figureIds": [
+        "bpf-u5-f2"
+      ]
+    },
+    {
+      "id": "bpf-u5-s3",
+      "title": "Household Personal Balance Sheet (Net Worth Snapshot)",
+      "text": "Taylor compiled a personal balance sheet to track long-term wealth building at age 32:\n\n| Personal Assets | Market Value | Personal Liabilities | Balance Owed |\n| --- | --- | --- | --- |\n| High-Yield Savings (Emergency Fund) | $14,000 | Home Mortgage | $195,000 |\n| Roth IRA & 401(k) Index Funds | $48,000 | Federal Student Loans | $25,000 |\n| Primary Residence | $260,000 | Auto Loan | $10,000 |\n| Vehicle | $18,000 | | |"
+    },
+    {
+      "id": "bpf-u5-s4",
+      "title": "Veridian Home Acoustics — Competitive Moat & Scaling Strategy",
+      "text": "Veridian manufactures patented recycled-felt acoustic wall panels for home studios. Competitors recently copied its visual tile patterns at 15% lower prices, squeezing single-panel retail margins. Management is evaluating whether to (1) franchise local installer territories, (2) launch an exclusive trade-contractor subscription program tied to custom room-acoustics software, or (3) sell the firm to a building-materials conglomerate."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Select the best answer (A–D) for each question. Only a four-function calculator is permitted (scientific and graphing calculators are not allowed).",
+          "items": [
+            {
+              "id": "bpf-u5-mc01",
+              "prompt": "According to the 30-year portfolio graph, approximately how much total retirement wealth does the extra 1.20 percentage-point annual fee cost Marcus over 30 years ($355,908 vs. $280,501)?",
+              "choices": [
+                "$10,851",
+                "$36,000",
+                "$75,407",
+                "$100,000"
+              ],
+              "key": "C",
+              "rationale": "At 6.95% net return, the index portfolio grows to $355,908; at 5.75% net return, the high-fee fund reaches $280,501. The 1.20% annual fee gap compounds into $75,407 of lost wealth.",
+              "distractorNotes": {
+                "A": "Reports the fee gap at Year 15 ($102,495 − $91,644) rather than the full 30-year compounding gap.",
+                "B": "Underestimates fee drag by ignoring compounded returns lost on the fees deducted each year over 30 years.",
+                "D": "Equals Marcus's total out-of-pocket contributions ($10,000 + 30 × $3,000) rather than the fee-drag difference."
+              },
+              "topics": [
+                "BPF.5.INVESTING_DIVERSIFICATION_RETIREMENT"
+              ],
+              "stimulusId": "bpf-u5-s1"
+            },
+            {
+              "id": "bpf-u5-mc02",
+              "prompt": "If Marcus contributes 5% of his $60,000 salary into his employer's 401(k) (which matches 100% up to 4% of salary), what is the total combined annual contribution entering his 401(k)?",
+              "choices": [
+                "$2,400",
+                "$3,000",
+                "$4,800",
+                "$5,400"
+              ],
+              "key": "D",
+              "rationale": "Marcus contributes 5% × $60,000 = $3,000. His employer matches up to 4% × $60,000 = $2,400. Combined annual 401(k) contributions = $3,000 + $2,400 = $5,400.",
+              "distractorNotes": {
+                "A": "Counts only the employer's 4% matching contribution and omits Marcus's own $3,000 payroll deferral.",
+                "B": "Counts only Marcus's 5% employee contribution and omits the $2,400 employer match.",
+                "C": "Assumes Marcus contributed only 4% ($2,400) alongside the 4% employer match ($2,400) instead of 5%."
+              },
+              "topics": [
+                "BPF.5.INVESTING_DIVERSIFICATION_RETIREMENT"
+              ],
+              "stimulusId": "bpf-u5-s1"
+            },
+            {
+              "id": "bpf-u5-mc03",
+              "prompt": "Why does holding a broad stock-market index fund alongside investment-grade bonds reduce unsystematic (company-specific) portfolio risk compared with owning stock in just two employers?",
+              "choices": [
+                "Spreading capital across hundreds of firms limits single-company failure risk",
+                "Index funds carry FDIC insurance guaranteeing zero negative years",
+                "Diversification eliminates systematic market-wide downturns completely while locking in guaranteed 12% returns",
+                "Bonds always earn higher long-run returns than stocks over 30-year horizons with zero interest-rate sensitivity"
+              ],
+              "key": "A",
+              "rationale": "Broad diversification spreads capital across hundreds of firms and uncorrelated asset classes, minimizing idiosyncratic single-company failure risk while retaining long-run market growth.",
+              "distractorNotes": {
+                "B": "FDIC insurance covers bank deposits, not stock or bond market index funds, which still fluctuate with market risk.",
+                "C": "Diversification reduces company-specific risk but cannot eliminate systematic market-wide recessions or guarantee fixed equity returns.",
+                "D": "Historically equities outperform bonds over 30-year horizons, and bond prices still fluctuate when interest rates change."
+              },
+              "topics": [
+                "BPF.5.INVESTING_DIVERSIFICATION_RETIREMENT"
+              ],
+              "stimulusId": "bpf-u5-s1"
+            },
+            {
+              "id": "bpf-u5-mc04",
+              "prompt": "Because Marcus is 25 and currently in a lower early-career income tax bracket than he expects in retirement, which tax advantage makes a Roth IRA especially appealing alongside his matched 401(k)?",
+              "choices": [
+                "Contributions deduct directly from current taxable income today and remain permanently tax-free upon withdrawal",
+                "After-tax contributions grow and withdraw tax-free in retirement",
+                "Roth IRAs automatically guarantee higher annual dividend yields than identical index funds held inside a 401(k)",
+                "Roth IRAs mandate 10% employer payroll matching by law"
+              ],
+              "key": "B",
+              "rationale": "Paying taxes now at a lower early-career bracket inside a Roth IRA lets decades of compound investment gains come out tax-free in retirement.",
+              "distractorNotes": {
+                "A": "Traditional accounts deduct today and tax withdrawals later; Roth accounts tax contributions today and exempt qualified withdrawals.",
+                "C": "An identical index fund earns the exact same pre-tax investment return regardless of account wrapper; the advantage is tax treatment.",
+                "D": "IRAs are individual accounts opened independently by savers and do not carry statutory employer matching."
+              },
+              "topics": [
+                "BPF.5.INVESTING_DIVERSIFICATION_RETIREMENT",
+                "BPF.5.TAXES_INSURANCE_PROTECTION"
+              ],
+              "stimulusId": "bpf-u5-s1"
+            },
+            {
+              "id": "bpf-u5-mc05",
+              "prompt": "Using the progressive tax bracket chart for $60,000 of taxable income (total federal tax $8,160), what are this taxpayer's marginal tax rate and effective (average) federal income tax rate?",
+              "choices": [
+                "22.0% marginal rate and 22.0% effective rate",
+                "13.6% marginal rate and 22.0% effective rate",
+                "22.0% marginal rate and 13.6% effective rate",
+                "12.0% marginal rate and 14.7% effective rate"
+              ],
+              "key": "C",
+              "rationale": "The last dollar of $60,000 sits in the 22% bracket (marginal rate = 22.0%). Total tax = $1,200 + $4,320 + $2,640 = $8,160, so effective rate = $8,160 / $60,000 = 13.6%.",
+              "distractorNotes": {
+                "A": "Incorrectly applies the top 22% bracket rate to every dollar of the $60,000 income rather than only the slice above $48,000.",
+                "B": "Reverses marginal (rate on the last dollar earned, 22%) and effective (total tax divided by total taxable income, 13.6%).",
+                "D": "Uses the middle bracket rate as marginal and takes a simple unweighted average of 10%, 12%, and 22%."
+              },
+              "topics": [
+                "BPF.5.TAXES_INSURANCE_PROTECTION"
+              ],
+              "stimulusId": "bpf-u5-s2"
+            },
+            {
+              "id": "bpf-u5-mc06",
+              "prompt": "A coworker tells this taxpayer to refuse a $5,000 raise (which lifts taxable income from $60,000 to $65,000) because 'entering a higher tax rate makes you take home less money.' Ignoring payroll/state taxes, how much extra after-tax take-home pay does the $5,000 raise actually add?",
+              "choices": [
+                "$1,100",
+                "$2,800",
+                "$3,400",
+                "$3,900"
+              ],
+              "key": "D",
+              "rationale": "Under progressive brackets, only the incremental $5,000 is taxed at the 22% marginal rate ($1,100 tax), leaving $5,000 − $1,100 = $3,900 more in take-home pay; higher brackets never reduce prior dollars.",
+              "distractorNotes": {
+                "A": "Calculates the federal income tax owed on the $5,000 raise ($5,000 × 22%) rather than the take-home pay retained.",
+                "B": "Applies a mistaken 44% double-tax assumption to the raise instead of the single 22% marginal bracket.",
+                "C": "Deducts an extra 10% base-bracket charge on top of the 22% marginal rate ($5,000 × 32% = $1,600)."
+              },
+              "topics": [
+                "BPF.5.TAXES_INSURANCE_PROTECTION"
+              ],
+              "stimulusId": "bpf-u5-s2"
+            },
+            {
+              "id": "bpf-u5-mc07",
+              "prompt": "During the year, this taxpayer incurs an $8,500 covered outpatient surgery bill under the health plan ($1,500 deductible, 20% coinsurance thereafter, $4,000 out-of-pocket maximum) with no prior medical claims that year. How much does the taxpayer pay out of pocket for this surgery?",
+              "choices": [
+                "$2,900",
+                "$3,200",
+                "$4,000",
+                "$5,600"
+              ],
+              "key": "A",
+              "rationale": "The patient pays the $1,500 deductible first, leaving $8,500 − $1,500 = $7,000. Coinsurance is 20% × $7,000 = $1,400. Total patient share = $1,500 + $1,400 = $2,900 (below the $4,000 OOP max).",
+              "distractorNotes": {
+                "B": "Applies 20% coinsurance to the full $8,500 bill ($1,700) on top of the $1,500 deductible without subtracting the deductible first.",
+                "C": "Applies the $4,000 out-of-pocket maximum even though actual cost-sharing ($2,900) stays below the cap.",
+                "D": "Reverses coinsurance, charging the patient 80% of the post-deductible balance instead of the insurer's 80% share."
+              },
+              "topics": [
+                "BPF.5.TAXES_INSURANCE_PROTECTION"
+              ],
+              "stimulusId": "bpf-u5-s2"
+            },
+            {
+              "id": "bpf-u5-mc08",
+              "prompt": "What core financial risk-management purpose does insurance serve in a household's wealth-building plan?",
+              "choices": [
+                "Transferring catastrophic financial losses for predictable premiums",
+                "Eliminating the need for a liquid emergency fund because policies reimburse every minor routine car repair immediately",
+                "Maximizing annual investment returns by shifting all retirement savings into high-commission whole-life policies",
+                "Eliminating all payroll FICA withholding on W-2 wages"
+              ],
+              "key": "A",
+              "rationale": "Insurance transfers severe, potentially bankrupting risks (major medical events, disability, home fires, auto liability) for a manageable premium so a single crisis cannot derail long-term wealth.",
+              "distractorNotes": {
+                "B": "Deductibles, exclusions, and small routine shocks are still self-insured via an emergency fund rather than insurance claims.",
+                "C": "Insurance is primarily a risk-transfer shield, whereas low-cost diversified retirement accounts drive long-term compounding.",
+                "D": "Standard personal insurance policies do not exempt W-2 wages from Social Security and Medicare payroll taxes."
+              },
+              "topics": [
+                "BPF.5.TAXES_INSURANCE_PROTECTION",
+                "BPF.5.LONG_TERM_WEALTH_PLANNING"
+              ],
+              "stimulusId": "bpf-u5-s2"
+            },
+            {
+              "id": "bpf-u5-mc09",
+              "prompt": "Based on Taylor's personal balance sheet, what is Taylor's total Net Worth?",
+              "choices": [
+                "$62,000",
+                "$110,000",
+                "$230,000",
+                "$340,000"
+              ],
+              "key": "B",
+              "rationale": "Total Assets = $14k + $48k + $260k + $18k = $340,000. Total Liabilities = $195k + $25k + $10k = $230,000. Net Worth = $340,000 − $230,000 = $110,000.",
+              "distractorNotes": {
+                "A": "Counts only liquid cash and retirement accounts ($14,000 + $48,000) while ignoring home equity, vehicle, and debts.",
+                "C": "Reports Total Liabilities ($195,000 + $25,000 + $10,000) rather than Assets minus Liabilities.",
+                "D": "Reports Total Assets without subtracting Taylor's $230,000 in mortgage, student, and auto liabilities."
+              },
+              "topics": [
+                "BPF.5.LONG_TERM_WEALTH_PLANNING"
+              ],
+              "stimulusId": "bpf-u5-s3"
+            },
+            {
+              "id": "bpf-u5-mc10",
+              "prompt": "If Taylor uses $4,000 from high-yield savings to make a lump-sum principal payment on the $10,000 auto loan, how does Taylor's Net Worth immediately change?",
+              "choices": [
+                "Net worth drops by $4,000 to $106,000 because liquid cash savings fell by $4,000",
+                "Net worth stays unchanged at $110,000 because both Assets and Liabilities decrease by $4,000",
+                "Net worth jumps by $4,000 to $114,000 because eliminating debt increases total asset values immediately",
+                "Net worth rises by $8,000 because both savings and auto-loan reductions add positively to equity"
+              ],
+              "key": "B",
+              "rationale": "Assets fall by $4,000 ($340k → $336k) and Liabilities fall by $4,000 ($230k → $226k), leaving Net Worth = $336k − $226k = $110,000 immediately (while saving future interest expense).",
+              "distractorNotes": {
+                "A": "Although cash drops $4,000, the auto loan liability drops by the exact same $4,000, leaving net worth unchanged.",
+                "C": "Paying debt with existing cash swaps one balance-sheet reduction for another; net worth grows over time via saved future interest.",
+                "D": "Reducing an asset subtracts $4,000 while reducing a liability adds $4,000, netting to zero immediate change."
+              },
+              "topics": [
+                "BPF.5.LONG_TERM_WEALTH_PLANNING",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-u5-s3"
+            },
+            {
+              "id": "bpf-u5-mc11",
+              "prompt": "Taylor notices that $260,000 of the $340,000 asset base is tied up in one illiquid house and plans to keep investing monthly surpluses into broad Roth IRA and 401(k) index funds. How does that strategy strengthen Taylor's long-term wealth plan?",
+              "choices": [
+                "It eliminates mortgage interest payments automatically once retirement investments exceed $50,000",
+                "It forces Taylor to sell the home immediately because owning a primary residence lowers long-term net worth",
+                "It builds liquid, diversified financial assets that compound independently of local single-property real estate risk",
+                "It converts depreciating vehicles into appreciating financial securities for tax-free capital gains"
+              ],
+              "key": "C",
+              "rationale": "Growing diversified liquid retirement holdings reduces over-concentration in a single illiquid property while adding tax-advantaged compounding.",
+              "distractorNotes": {
+                "A": "Growing retirement balances do not alter a separate mortgage contract's interest rate or payment schedule.",
+                "B": "Homeownership can build steady equity; adding index funds balances concentration rather than requiring a home sale.",
+                "D": "Investing surpluses into index funds does not change how a personal automobile depreciates in market value."
+              },
+              "topics": [
+                "BPF.5.LONG_TERM_WEALTH_PLANNING",
+                "BPF.5.INVESTING_DIVERSIFICATION_RETIREMENT"
+              ],
+              "stimulusId": "bpf-u5-s3"
+            },
+            {
+              "id": "bpf-u5-mc12",
+              "prompt": "When integrating career planning with personal wealth building, why is investing in high-demand technical or management skills often treated as building 'human capital'?",
+              "choices": [
+                "Career advancement removes any need to carry health, disability, or auto liability insurance protection",
+                "Human capital appears as a tradable marketable security on a bank's collateral balance sheet",
+                "Acquiring career skills exempts an employee from paying marginal income taxes on all future salary raises",
+                "Higher durable earning power expands lifetime cash surpluses available to save, invest, and compound over decades"
+              ],
+              "key": "D",
+              "rationale": "Human capital—the present value of future earning capacity—is a young adult's largest economic asset; raising career earnings widens the saving surplus that fuels financial wealth.",
+              "distractorNotes": {
+                "A": "Higher earners actually have more future income at stake, making disability and liability coverage even more vital.",
+                "B": "Skills cannot be sold like securities or pledged directly as liquid collateral, though they drive future income.",
+                "C": "Higher earnings remain subject to progressive income and payroll taxation."
+              },
+              "topics": [
+                "BPF.5.LONG_TERM_WEALTH_PLANNING"
+              ],
+              "stimulusId": "bpf-u5-s3"
+            },
+            {
+              "id": "bpf-u5-mc13",
+              "prompt": "Competitors easily copied Veridian's panel aesthetics at 15% lower prices. Why does Option 2 (a trade-contractor subscription bundled with proprietary room-acoustics design software) build a stronger sustainable competitive moat than cutting panel prices by 15%?",
+              "choices": [
+                "Hardware plus recurring design software builds switching costs rivals struggle to copy",
+                "Cutting panel prices by 15% always increases gross profit dollars even when fixed factory overhead stays constant",
+                "Software subscriptions eliminate all product development expenses and guarantee zero rival innovation forever",
+                "Bundling software legally forbids building-materials stores from stocking any competing acoustic insulation panels"
+              ],
+              "key": "A",
+              "rationale": "A durable moat pairs differentiated product performance with ecosystem switching costs (acoustic modeling software + contractor workflow lock-in), defending margins against low-price copycats.",
+              "distractorNotes": {
+                "B": "Cutting price without lowering unit costs compresses contribution margin and invites a destructive price war.",
+                "C": "Software requires ongoing maintenance and never eliminates all competition, yet it raises switching barriers substantially.",
+                "D": "Bundling creates workflow stickiness for contractors, not a legal monopoly barring rivals from retail shelves."
+              },
+              "topics": [
+                "BPF.5.COMPETITIVE_STRATEGY_SCALING"
+              ],
+              "stimulusId": "bpf-u5-s4"
+            },
+            {
+              "id": "bpf-u5-mc14",
+              "prompt": "What primary scaling trade-off differentiates Option 1 (franchising local installation territories) from opening company-owned installation branches across ten states?",
+              "choices": [
+                "Franchising requires Veridian to finance 100% of every local showroom lease while giving franchisees zero operating guidelines",
+                "Franchisees fund expansion capital while the franchisor shares profit and direct control",
+                "Company branches eliminate payroll by treating managers as vendors",
+                "Franchising prevents Veridian from protecting its brand trademark or collecting ongoing royalty percentages"
+              ],
+              "key": "B",
+              "rationale": "Franchising enables capital-light geographic expansion funded by franchisees, at the cost of sharing unit margins and enforcing brand quality across independent operators.",
+              "distractorNotes": {
+                "A": "Franchisees supply local capital and must follow brand standards; company-owned branches require Veridian's own capital.",
+                "C": "Company-owned branches add full local payroll and fixed overhead onto Veridian's books.",
+                "D": "Franchise agreements explicitly license brand trademarks in exchange for upfront fees and ongoing royalties."
+              },
+              "topics": [
+                "BPF.5.COMPETITIVE_STRATEGY_SCALING"
+              ],
+              "stimulusId": "bpf-u5-s4"
+            },
+            {
+              "id": "bpf-u5-mc15",
+              "prompt": "If Veridian's founders eventually evaluate Option 3 (selling the firm to a building-materials conglomerate), which strategic step taken two years beforehand most directly boosts the company's acquisition valuation?",
+              "choices": [
+                "Eliminating audited financial statements so the acquirer relies solely on verbal sales projections from founders",
+                "Paying out 100% of company cash as founder bonuses while deferring all patent renewals and equipment upkeep",
+                "Documenting processes, cutting founder dependency, and growing recurring revenue",
+                "Concentrating 85% of total annual sales inside a single handshake customer account without a written contract"
+              ],
+              "key": "C",
+              "rationale": "Acquirers pay higher multiples for transferable, predictable cash flows—backed by recurring contracts, protected IP, clean financials, and operations that run smoothly without the founders.",
+              "distractorNotes": {
+                "A": "Acquirers demand clean, verifiable financial statements during due diligence; poor records cause heavy valuation discounts.",
+                "B": "Draining cash and letting patents or machinery lapse lowers buyer confidence and cuts the purchase price.",
+                "D": "Extreme single-customer concentration creates massive post-sale churn risk and sharply reduces acquisition multiples."
+              },
+              "topics": [
+                "BPF.5.COMPETITIVE_STRATEGY_SCALING",
+                "BPF.5.LONG_TERM_WEALTH_PLANNING"
+              ],
+              "stimulusId": "bpf-u5-s4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Case Analysis (Calculator allowed)",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Answer all parts of the Case Analysis question clearly, showing all tax, net-worth, and strategic calculations.",
+          "items": [
+            {
+              "id": "bpf-u5-fr1",
+              "type": "CASE",
+              "prompt": "Elena (age 31) operates two income lines under her LLC: custom software consulting ($90,000/year, capped by her personal billable hours) and a growing subscription scheduling app for music teachers ($180,000 Annual Recurring Revenue [ARR], growing 40%/year with an 85% gross margin). After business expenses and deductions, Elena has $72,000 in federal taxable income this year.\n\n| Elena's Financial & Tax Exhibit | Value |\n| --- | --- |\n| Progressive Federal Tax Schedule (simplified) | 10% on $0–$12,000; 12% on $12,001–$48,000; 22% on $48,001–$100,000 |\n| Personal Assets | Cash $18,000; Roth IRA $52,000; Taxable Index Fund $40,000; Business Equipment $15,000 |\n| Personal & Business Liabilities | Student Loans $20,000; Business Credit Line $5,000 |\n| Strategic Offer on the Table | An educational-software buyer offered $720,000 (4× ARR) to acquire the scheduling app |",
+              "topics": [
+                "BPF.5.TAXES_INSURANCE_PROTECTION",
+                "BPF.5.LONG_TERM_WEALTH_PLANNING",
+                "BPF.5.INVESTING_DIVERSIFICATION_RETIREMENT",
+                "BPF.5.COMPETITIVE_STRATEGY_SCALING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Compute Elena's (i) total federal income tax on $72,000 of taxable income using the progressive bracket schedule, (ii) effective federal tax rate, and (iii) current-year federal tax savings if she contributes $6,000 to a tax-deductible traditional solo retirement account (reducing taxable income from $72,000 to $66,000).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates total federal tax = 0.10($12,000) + 0.12($36,000) + 0.22($24,000) = $1,200 + $4,320 + $5,280 = $10,800 and effective tax rate = $10,800 / $72,000 = 15.0%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates current-year tax savings from the $6,000 pre-tax contribution at the 22% marginal bracket: $6,000 × 0.22 = $1,320."
+                    }
+                  ],
+                  "answer": "Total federal tax is $10,800 (15.0% effective rate). Contributing $6,000 pre-tax lowers taxable income inside the 22% marginal bracket, saving $1,320 in current-year federal income tax.",
+                  "steps": [
+                    "Bracket 1: $12,000 × 10% = $1,200; Bracket 2: ($48,000 − $12,000) × 12% = $4,320; Bracket 3: ($72,000 − $48,000) × 22% = $5,280.",
+                    "Total tax = $10,800; Effective rate = $10,800 / $72,000 = 15.0%.",
+                    "Marginal savings on $6,000 deduction (entirely within the 22% bracket above $48,000) = $6,000 × 0.22 = $1,320."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate Elena's current Net Worth from the exhibit (excluding the unaccepted app acquisition offer), and explain one key personal-risk insurance policy she should review before scaling or relying solely on self-employment income.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Total Assets = $18,000 + $52,000 + $40,000 + $15,000 = $125,000, Total Liabilities = $20,000 + $5,000 = $25,000, and Net Worth = $100,000."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a pertinent insurance protection (e.g., individual disability insurance to replace self-employed income if unable to work, major medical/health coverage, or business professional-liability / E&O & cyber coverage) and explains the catastrophic loss it transfers."
+                    }
+                  ],
+                  "answer": "Elena's current Net Worth is $100,000 ($125,000 assets minus $25,000 liabilities). Because she is self-employed without employer benefits, she should prioritize individual long-term disability insurance (alongside health and professional-liability/cyber coverage) to protect her income stream if illness or injury stops her from working.",
+                  "steps": [
+                    "Assets = $18k + $52k + $40k + $15k = $125,000; Liabilities = $20k + $5k = $25,000 → Net Worth = $100,000.",
+                    "Explain how disability insurance (or health/E&O liability insurance) shields personal net worth from catastrophic income loss or client lawsuits."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Contrast the scalability of Elena's consulting practice against her scheduling app, explaining why the buyer values the app at $720,000 (4× ARR).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that consulting revenue ($90,000) scales linearly with Elena's capped personal hours and cannot easily transfer without her labor."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the scheduling app generates predictable recurring subscription revenue ($180,000 ARR), high 85% gross margin, 40% annual growth, and software leverage that transfers cleanly to an acquirer—justifying a 4× ARR valuation."
+                    }
+                  ],
+                  "answer": "Consulting is constrained by Elena's personal billable hours and depends heavily on her direct labor, limiting both growth and transferability. In contrast, the scheduling app combines repeatable subscription revenue ($180,000 ARR), rapid 40% annual growth, and an 85% gross margin where adding new music teachers incurs minimal extra cost—making it highly scalable and valuable to an acquirer at 4× ARR.",
+                  "steps": [
+                    "Contrast linear hour-capped consulting against near-zero-marginal-cost SaaS scaling.",
+                    "Connect recurring ARR, 40% growth, and 85% gross margin to transferability and the $720,000 multiple."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Evaluate Elena's strategic choice between (1) accepting the $720,000 acquisition offer and investing the after-tax proceeds into a diversified portfolio, versus (2) keeping and scaling the app by winding down consulting. Recommend one path and justify your choice with both risk-diversification and long-term wealth trade-offs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Takes a clear position (sell and diversify OR retain and scale) supported by concrete financial facts (e.g., $720,000 immediately multiplies her $100,000 net worth and eliminates concentrated single-app risk; OR keeping a 40%-growing 85%-margin SaaS app could double ARR in ~2 years to ~$353k and lift future valuation substantially)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly addresses the opposing trade-off (for selling: forfeiting future 40% compounding upside and paying capital-gains taxes on the sale; for keeping: concentration risk if a large rival copies the app, plus giving up $90k of steady consulting cash flow)."
+                    }
+                  ],
+                  "answer": "Either path is defensible when grounded in trade-offs. For a balanced risk-adjusted wealth strategy, accepting the $720,000 offer (less capital-gains tax) transforms Elena's $100,000 net worth overnight and converts a single concentrated software asset into a diversified, low-fee index portfolio while letting her keep or pivot her career—though she gives up substantial upside if the app keeps compounding at 40%/year. Conversely, winding down consulting to focus full-time on scaling the app could lift ARR past $350,000 within two years at 85% gross margin, potentially doubling exit value, at the cost of higher near-term concentration and competitive risk.",
+                  "steps": [
+                    "Quantify the wealth impact of selling ($720k gross vs. $100k current net worth, allowing immediate diversification) vs. scaling (40% annual growth compounds ARR to ~$353k in 2 years).",
+                    "Weigh tax/upside trade-offs of selling against concentration/competition risk of holding."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

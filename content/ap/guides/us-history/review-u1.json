@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Period 1: 1491–1607",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 1 (1491–1607): regional pre-contact Indigenous adaptations, European oceanic motives, ecological and demographic effects of the Columbian Exchange, encomienda, the casta system, and the Valladolid Debate.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 1 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Name one defining ecological adaptation and settlement type for each of four pre-contact North American Indigenous regions: Southwest, Great Plains, Northeast Woodlands, and Pacific Northwest.",
+          "hint": "Pair irrigated adobe pueblos, mobile bison camps, Three Sisters longhouses, and coastal plank-house towns.",
+          "answer": "Southwest (Pueblo): arid irrigated maize farming and permanent adobe pueblos. Great Plains/Basin: semi-arid mobile bison hunting and gathering (later transformed by Spanish horses). Northeast Woodlands (Haudenosaunee/Algonquian): Three Sisters agriculture (maize, beans, squash) and semi-permanent longhouse villages. Pacific Northwest (Chinook): abundant marine salmon/whaling supporting permanent cedar plank-house towns.",
+          "steps": [
+            "Link each region's climate directly to its primary foodway.",
+            "Connect food surplus stability to settlement permanence."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Trace two major biological or material transfers in EACH direction of the Columbian Exchange (Americas to Afro-Eurasia and Afro-Eurasia to Americas) and explain their demographic consequences.",
+          "hint": "Compare potatoes/maize/silver going east against smallpox/horses/sugar going west.",
+          "answer": "Americas -> Afro-Eurasia: calorie-dense crops (potatoes, maize, cassava) boosted European and African population growth, while American silver (Potosí/Zacatecas) fueled merchant capitalism and inflation. Afro-Eurasia -> Americas: Old World pathogens (smallpox, measles) caused catastrophic Indigenous demographic collapse, while horses transformed Great Plains life and sugar/livestock reshaped landscapes.",
+          "steps": [
+            "Identify two eastbound items and their Afro-Eurasian impact.",
+            "Identify two westbound items and their American impact."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u1-c3",
+          "see": "traps-and-models",
+          "prompt": "Define the Spanish encomienda system and explain why declining Indigenous populations and Crown reforms accelerated transatlantic African enslavement.",
+          "hint": "Connect coerced Indigenous tribute/mining labor to epidemic mortality and the asiento slave-trade system.",
+          "answer": "Encomienda granted Spanish colonists rights to Indigenous labor and tribute in exchange for nominal Catholic instruction. As Old World epidemics devastated Indigenous communities and critics like Las Casas prompted partial Crown limits (New Laws of 1542), Spanish Caribbean sugar planters and mainland mines increasingly imported enslaved Africans across the Atlantic.",
+          "steps": [
+            "Define encomienda clearly.",
+            "Trace the labor shift from Indigenous tribute toward enslaved African labor."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u1-c4",
+          "see": "what-to-know",
+          "prompt": "Summarize the central philosophical disagreement between Bartolomé de las Casas and Juan Ginés de Sepúlveda during the 1550–1551 Valladolid Debate.",
+          "hint": "Contrast defense of Indigenous humanity and peaceful conversion against Aristotelian 'natural subordination.'",
+          "answer": "Bartolomé de las Casas argued that Indigenous peoples were fully rational human beings who should be converted solely through peaceful persuasion and protected from encomienda brutality. Juan Ginés de Sepúlveda invoked Aristotelian natural hierarchy to argue Indigenous societies were uncivilized subordinates whom Spain could rightfully subdue by force.",
+          "steps": [
+            "State Las Casas's humanitarian position.",
+            "Contrast directly with Sepúlveda's imperial justification."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 1 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how Spanish colonial demographics—specifically low early migration of Spanish women—produced a distinctive social hierarchy called the sistema de castas.",
+          "hint": "Connect male-skewed migration to intermarriage and ranked ancestry tiers.",
+          "answer": "Because early Spanish colonizers were overwhelmingly male soldiers, priests, and administrators, frequent unions with Indigenous and African women created mixed-ancestry populations (mestizos, mulattos). Imperial elites codified legal status, taxes, and officeholding along ancestry ranks placing peninsulares above criollos, mestizos, Indigenous people, and enslaved Africans.",
+          "steps": [
+            "Connect Spanish gender imbalance to intermixture.",
+            "Explain how the casta hierarchy preserved European elite privilege."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u1-c6",
+          "see": "traps-and-models",
+          "prompt": "Identify two technological or institutional developments in late-fifteenth-century Europe that enabled Spain and Portugal to bypass Ottoman-controlled Asian trade routes.",
+          "hint": "Think maritime navigation tools (caravel/astrolabe) and consolidating monarchies / joint-stock capital.",
+          "answer": "Caravels with triangular lateen sails, magnetic compasses, and astrolabes enabled open-ocean navigation, while newly consolidated Iberian monarchies (Ferdinand and Isabella finishing the 1492 Reconquista) and emerging commercial banking financed expensive Atlantic voyages.",
+          "steps": [
+            "Name maritime technologies.",
+            "Pair with political consolidation or financial backing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 1: 1491–1607)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 1 (1491–1607) high-yield chronological anchors and core themes.",
+          "head": [
+            "Milestone / Concept",
+            "Date / Era",
+            "Historical Significance"
+          ],
+          "rows": [
+            [
+              "Maize Diffusion",
+              "Pre-1492",
+              "Supported sedentary Pueblo towns, Mississippian Cahokia, and Woodlands longhouses"
+            ],
+            [
+              "Columbus & Treaty of Tordesillas",
+              "1492–1494",
+              "Opened sustained transatlantic exchange; Pope/Iberian empires divided overseas claims"
+            ],
+            [
+              "Encomienda & Requerimiento",
+              "1500s–1513",
+              "Extracted coerced Indigenous tribute/mining labor under Crown legal pretexts"
+            ],
+            [
+              "Conquest of Aztecs & Incas",
+              "1519–1533",
+              "Smallpox, steel, and Indigenous allies (Tlaxcalans) built vast Spanish silver empire"
+            ],
+            [
+              "New Laws & Valladolid Debate",
+              "1542–1551",
+              "Las Casas vs. Sepúlveda contested Indigenous rights; African slavery expanded"
+            ],
+            [
+              "St. Augustine & Roanoke",
+              "1565 / 1585",
+              "Spain held permanent North American forts while early English colonies failed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 1 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Describing pre-contact Indigenous Americans as uniformly nomadic hunter-gatherers living in tipis.",
+          "fix": "Always differentiate by environment: tipis and mounted bison hunting belonged mainly to post-horse Great Plains bands, while Pueblo, Mississippian, Woodlands, and Pacific Northwest peoples built permanent or semi-permanent towns."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming Bartolomé de las Casas halted African slavery in the Spanish Americas.",
+          "fix": "Las Casas defended Indigenous humanity powerfully—and early on even suggested substituting African labor before later regretting and condemning African slavery as well—yet Spanish Caribbean slavery expanded rapidly throughout the 1500s."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 1 contextualization sentence linking the Columbian Exchange to global capitalism:",
+          "text": "As Potosí silver flooded European banking networks and American potatoes expanded Afro-Eurasian populations, the Columbian Exchange accelerated Europe's shift from feudal landholding toward state-backed mercantilism and joint-stock overseas colonization."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 1 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Compare how ecological contact reshaped BOTH Afro-Eurasia and the Americas between 1492 and 1607.",
+          "answer": "Ecological contact produced sharply asymmetrical demographic outcomes: calorie-dense American crops (potatoes, maize, cassava) spurred rapid population growth across Europe and Africa, whereas Afro-Eurasian crowd diseases (smallpox, measles) caused up to 80–90% mortality in many Indigenous American regions, even as introduced horses and livestock transformed Great Plains and Southwestern ecologies.",
+          "steps": [
+            "Establish the asymmetry directly (Afro-Eurasian demographic growth vs. Indigenous American collapse).",
+            "Support both halves with specific crops, pathogens, and animals."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Proceed to Unit 2 review",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

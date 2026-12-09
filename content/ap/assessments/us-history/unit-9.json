@@ -1,0 +1,528 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "unit-9",
+  "kind": "unit-test",
+  "unitId": "u9",
+  "title": "Unit 9 test: Period 9: 1980–Present",
+  "author": "ush-units-author",
+  "directions": "This Unit 9 practice test covers Period 9: 1980–Present with 15 stimulus-based multiple-choice questions (19 minutes) and 2 Short-Answer Questions (26 minutes; 45 minutes total). No calculator is permitted. Record raw points by section only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-u9-f1",
+      "alt": "Grouped bar chart of U.S. nonfarm employment share by major sector in 1970 versus 2010 from Bureau of Labor Statistics data: Manufacturing drops from 25% to 9%; Trade and Transport shifts from 21% to 19%; Government shifts from 18% to 17%; Private Services and Information rises from 36% to 55%.",
+      "caption": "Shift in U.S. nonfarm payroll employment share by major sector, 1970 vs. 2010 (Bureau of Labor Statistics)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-u9-s1",
+      "title": "Primary Source: President Ronald Reagan, First Inaugural Address (January 20, 1981)",
+      "text": "Context: Sworn in amid double-digit inflation and recession after defeating Jimmy Carter, Ronald Reagan articulated the guiding philosophy of late-twentieth-century conservatism.\n\n\"In this present crisis, government is not the solution to our problem; government is the problem. From time to time we've been tempted to believe that society has become too complex to be managed by self-rule, that government by an elite group is superior to government for, by, and of the people... It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.\""
+    },
+    {
+      "id": "ush-u9-s2",
+      "title": "Primary Source: President Ronald Reagan, Remarks at the Brandenburg Gate, West Berlin (June 12, 1987)",
+      "text": "Context: Speaking beside the Berlin Wall during Soviet leader Mikhail Gorbachev's reform initiatives (glasnost and perestroika), President Reagan paired anticommunist resolve with arms-reduction diplomacy.\n\n\"We hear much from Moscow about a new policy of reform and openness. Some political prisoners have been released. Certain foreign news broadcasts are no longer being jammed. Some economic enterprises have been permitted to operate with greater freedom from state control. Are these the beginnings of profound changes in the Soviet state?... General Secretary Gorbachev, if you seek peace, if you seek prosperity for the Soviet Union and Eastern Europe, if you seek liberalization: Come here to this gate! Mr. Gorbachev, open this gate! Mr. Gorbachev, tear down this wall!\""
+    },
+    {
+      "id": "ush-u9-s3",
+      "title": "Primary Source: President Bill Clinton, Remarks on Signing NAFTA Implementation Legislation (December 8, 1993)",
+      "text": "Context: Joining bipartisan free-trade backers despite opposition from major industrial labor unions, President Clinton signed the North American Free Trade Agreement linking the U.S., Canada, and Mexico.\n\n\"Nothing we do today is more important than to make sure our people are prepared to compete and win in the global economy... NAFTA means jobs—American jobs, and good-paying American jobs. If I didn't believe that, I wouldn't support this agreement... We cannot stop global change. We cannot repeal the international economic competition that is everywhere. We can only decide whether we will embrace it and shape it, or run from it.\""
+    },
+    {
+      "id": "ush-u9-s4",
+      "title": "Primary Source: President George W. Bush, Address to a Joint Session of Congress (September 20, 2001)",
+      "text": "Context: Nine days after the September 11 terrorist attacks on New York, the Pentagon, and Pennsylvania, President George W. Bush defined a new global U.S. national-security framework.\n\n\"Our war on terror begins with al Qaeda, but it does not end there. It will not end until every terrorist group of global reach has been found, stopped and defeated... Every nation, in every region, now has a decision to make. Either you are with us, or you are with the terrorists. From this day forward, any nation that continues to harbor or support terrorism will be regarded by the United States as a hostile regime.\""
+    },
+    {
+      "id": "ush-u9-s5",
+      "title": "U.S. Nonfarm Employment Share by Major Sector (1970 vs. 2010)",
+      "text": "Examine the grouped bar chart tracking the structural transformation of American employment between 1970 and 2010.",
+      "figureIds": [
+        "ush-u9-f1"
+      ]
+    },
+    {
+      "id": "ush-u9-s6",
+      "title": "Primary Source: President George H. W. Bush, Address to Congress on the Persian Gulf Crisis (September 11, 1990)",
+      "text": "Context: Responding to Iraq's August 1990 invasion of oil-rich Kuwait as the Cold War drew to a close, President George H. W. Bush rallied a broad international coalition backed by the United Nations.\n\n\"We stand today at a unique and extraordinary moment. The crisis in the Persian Gulf, as grave as it is, also offers a rare opportunity to move toward an historic period of cooperation. Out of these troubled times, our fifth objective—a new world order—can emerge: a new era—freer from the threat of terror, stronger in the pursuit of justice, and more secure in the quest for peace... Today that new world is struggling to be born, a world quite different from the one we've known.\""
+    },
+    {
+      "id": "ush-u9-s7",
+      "title": "Liminal Practice Secondary Sources: Globalization and Digital Change Since 1980",
+      "text": "Note: Original Liminal practice secondary interpretations illustrating contrasting evaluations of post-1980 economic and technological change.\n\nInterpretation A: \"Since 1980, personal computers, the internet, and global supply chains unleashed remarkable gains in productivity, medical innovation, and consumer choice. Lower prices on everyday goods, instant global communication, and rapid growth in finance, healthcare, and software industries created tens of millions of high-skill jobs and kept the United States at the forefront of global innovation.\"\n\nInterpretation B: \"Beneath impressive headline GDP growth, globalization and automation hollowed out unionized manufacturing across the industrial Midwest, stagnated inflation-adjusted wages for non-college workers, and sharply widened income and wealth inequality—leaving former factory towns struggling with shrinking tax bases and deepening political polarization.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 19,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-u9-mc01",
+              "stimulusId": "ush-u9-s1",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "Which fiscal policies directly embodied the philosophy President Reagan announced in his 1981 Inaugural Address?",
+              "choices": [
+                "Abolishing the Social Security and Medicare systems outright during his first term",
+                "Supply-side marginal tax cuts, industry deregulation, and social spending curbs",
+                "Creating permanent federal wage-and-price controls across consumer retail sectors",
+                "Raising top marginal income tax rates to 70% to expand Great Society urban grants"
+              ],
+              "key": "B",
+              "rationale": "Reaganomics combined supply-side tax cuts (ERTA 1981, Tax Reform Act 1986), deregulation of banking/energy/communications, and conservative judicial appointments—while high defense spending simultaneously swelled federal deficits.",
+              "distractorNotes": {
+                "A": "Despite curbing discretionary social spending, Social Security and Medicare proved politically resilient and survived intact.",
+                "C": "President Nixon briefly used wage-and-price controls in 1971; Reagan firmly rejected price controls in favor of deregulation.",
+                "D": "Reagan's Economic Recovery Tax Act of 1981 slashed top marginal income tax rates steeply from 70% down toward 50% and later 28%."
+              }
+            },
+            {
+              "id": "ush-u9-mc02",
+              "stimulusId": "ush-u9-s1",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "What significant fiscal paradox emerged during the Reagan presidency despite his pledge to shrink the federal government?",
+              "choices": [
+                "Military spending fell to its lowest share of GDP since 1920 as the Cold War ended early.",
+                "Social Security and Medicare were privatized and dropped from the federal budget.",
+                "Deep tax cuts paired with a major defense buildup tripled the national debt by 1989.",
+                "Federal budget surpluses eliminated the entire national debt before Reagan left office."
+              ],
+              "key": "C",
+              "rationale": "While inflation fell sharply under Federal Reserve Chair Paul Volcker and economic growth resumed after 1982, deep tax cuts paired with soaring Pentagon outlays and intact entitlements drove record peacetime deficits.",
+              "distractorNotes": {
+                "A": "Reagan championed the largest peacetime military expansion in U.S. history, including the Strategic Defense Initiative.",
+                "B": "Core entitlement programs continued growing alongside aging demographics.",
+                "D": "Substantial budget surpluses emerged briefly in 1998–2001 under President Clinton, not during the 1980s."
+              }
+            },
+            {
+              "id": "ush-u9-mc03",
+              "stimulusId": "ush-u9-s1",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "How did President Bill Clinton's 1990s 'New Democrat' domestic agenda reflect the enduring political shift launched in 1980?",
+              "choices": [
+                "He repealed the Civil Rights Act of 1964 to win back Southern conservative lawmakers.",
+                "He paired welfare reform and balanced budgets with moderate liberal social policies.",
+                "He nationalized major commercial banks and restored 90% top marginal tax rates.",
+                "He dismantled federal public education and eliminated Medicare to match conservative demands."
+              ],
+              "key": "B",
+              "rationale": "Declaring 'the era of big government is over,' Clinton worked with a Republican Congress after 1994 to enact the 1996 Welfare Reform Act (PRWORA) and balance the federal budget while preserving core safety-net programs.",
+              "distractorNotes": {
+                "A": "Clinton maintained strong Democratic civil-rights support while adopting fiscally moderate crime and welfare laws.",
+                "C": "Clinton pursued moderate centrist fiscal policies—raising top rates modestly in 1993 while signing financial deregulation in 1999.",
+                "D": "Clinton defended Medicare, Medicaid, and education funding fiercely during budget standoffs with Speaker Newt Gingrich."
+              }
+            },
+            {
+              "id": "ush-u9-mc04",
+              "stimulusId": "ush-u9-s2",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Which combination of factors most directly led to the peaceful end of the Cold War between 1987 and 1991?",
+              "choices": [
+                "A joint NATO ground invasion that captured Moscow and dismantled the Red Army by force",
+                "China's military annexation of Siberia forcing the USSR to surrender to Washington",
+                "Soviet stagnation, Gorbachev's reforms, Eastern European protests, and U.S. talks",
+                "President Reagan's refusal to meet personally with Soviet leaders or sign any arms treaties"
+              ],
+              "key": "C",
+              "rationale": "Reagan's military pressure combined with diplomatic engagement (1987 INF Treaty), while severe Soviet economic dysfunction, the Afghan war quagmire, Gorbachev's refusal to crush 1989 Eastern European protests, and nationalist movements ended the USSR.",
+              "distractorNotes": {
+                "A": "The Cold War ended without a U.S.-Soviet shooting war; Eastern European regimes fell largely through civic revolutions in 1989.",
+                "B": "The Soviet Union dissolved internally into fifteen independent republics in December 1991.",
+                "D": "Reagan held four personal summits with Gorbachev and signed the landmark 1987 INF Treaty eliminating intermediate-range nuclear missiles."
+              }
+            },
+            {
+              "id": "ush-u9-mc05",
+              "stimulusId": "ush-u9-s2",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Which controversial 1980s foreign-policy scandal revealed tensions between Congress and the Reagan administration over anti-communist interventions?",
+              "choices": [
+                "The U-2 reconnaissance plane shootdown sabotaging the 1960 Paris Summit",
+                "The Bay of Pigs invasion attempting to topple Fidel Castro in Cuba",
+                "The Gulf of Tonkin incident expanding bombing raids over North Vietnam",
+                "The Iran-Contra affair funding Nicaraguan rebels despite a congressional ban"
+              ],
+              "key": "D",
+              "rationale": "National Security Council aides secretly sold arms to Iran to seek hostage releases and illegally diverted proceeds to anti-Sandinista Contras in Nicaragua despite the Boland Amendment.",
+              "distractorNotes": {
+                "A": "The U-2 incident occurred in May 1960 during the final year of Eisenhower's presidency.",
+                "B": "The Bay of Pigs invasion occurred in April 1961 under President John F. Kennedy.",
+                "C": "The Gulf of Tonkin incident occurred in August 1964 under President Lyndon Johnson."
+              }
+            },
+            {
+              "id": "ush-u9-mc06",
+              "stimulusId": "ush-u9-s2",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "After the Soviet Union dissolved in 1991, how did U.S. military and diplomatic commitments shift during the 1990s?",
+              "choices": [
+                "The federal government cut diplomatic ties with China and India to focus on Europe.",
+                "Washington ceased diplomatic involvement in the Middle East once Soviet influence waned.",
+                "The United States dissolved NATO after 1991 and closed its overseas military bases.",
+                "The U.S. led multilateral peacekeeping and coalition actions from Kuwait to the Balkans."
+              ],
+              "key": "D",
+              "rationale": "Without a rival superpower, Washington pivoted toward UN/NATO coalition operations (Persian Gulf War, Somalia, Bosnia, Kosovo) alongside global trade integration.",
+              "distractorNotes": {
+                "A": "The 1990s saw deeper trade integration with Asia, culminating in China's entry into the World Trade Organization in 2001.",
+                "B": "Persian Gulf security, Israeli-Palestinian peace talks (Oslo Accords), and Iraq containment remained major U.S. priorities.",
+                "C": "Rather than dissolving NATO, the United States supported NATO's expansion into former Eastern Bloc states."
+              }
+            },
+            {
+              "id": "ush-u9-mc07",
+              "stimulusId": "ush-u9-s3",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH",
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Why did major American industrial labor unions strongly oppose NAFTA despite President Clinton's optimism in the 1993 speech?",
+              "choices": [
+                "They feared firms would relocate factory jobs to lower-wage plants across the border.",
+                "They objected that NAFTA required American factories to adopt mandatory socialist ownership.",
+                "They argued NAFTA raised U.S. import tariffs too high on European consumer electronics.",
+                "They feared NAFTA would stop U.S. farms from exporting Midwestern corn to Mexico."
+              ],
+              "key": "A",
+              "rationale": "Labor advocates and critics like Ross Perot warned that removing tariff barriers with a lower-wage neighbor would accelerate factory offshoring and depress U.S. blue-collar wages.",
+              "distractorNotes": {
+                "B": "Critics viewed NAFTA as a corporate free-market agreement weak on labor and environmental protections, not socialism.",
+                "C": "NAFTA eliminated tariffs among the U.S., Canada, and Mexico rather than raising tariffs on European electronics.",
+                "D": "Midwestern agribusiness generally backed NAFTA because removing tariffs boosted U.S. grain exports."
+              }
+            },
+            {
+              "id": "ush-u9-mc08",
+              "stimulusId": "ush-u9-s3",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Which technological transformation during the 1980s and 1990s amplified global trade integration like NAFTA?",
+              "choices": [
+                "Commercial television broadcasting and the Interstate Highway System",
+                "Personal computers, fiber-optic networks, and the commercial World Wide Web",
+                "Commercial AM radio networks and Model T assembly-line automobiles",
+                "Transcontinental steam locomotives and Morse-code telegraph lines"
+              ],
+              "key": "B",
+              "rationale": "Microprocessors, digitized logistics, satellite links, and the 1990s internet revolution enabled instant global capital transfers, offshored supply chains, and e-commerce.",
+              "distractorNotes": {
+                "A": "Network TV and interstate highways drove postwar suburbanization in the 1950s–1960s.",
+                "C": "Radio broadcasts and Model T mass production transformed the 1920s during Period 7.",
+                "D": "Railroads and telegraphs transformed nineteenth-century Period 4–6 commerce, over a century earlier."
+              }
+            },
+            {
+              "id": "ush-u9-mc09",
+              "stimulusId": "ush-u9-s3",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS",
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Which severe economic shock in 2008 triggered renewed partisan debates over financial deregulation and federal economic intervention?",
+              "choices": [
+                "The subprime mortgage and global banking collapse launching the Great Recession",
+                "The 1929 Wall Street crash leading to the Smoot-Hawley Tariff",
+                "The 1973 OPEC Arab oil embargo creating nationwide gasoline rationing lines",
+                "The Panic of 1893 prompting Coxey's Army to march on Washington"
+              ],
+              "key": "A",
+              "rationale": "Collapsing mortgage-backed securities sparked the worst financial crisis since the 1930s, prompting TARP bank bailouts (2008), the 2009 stimulus act, Dodd-Frank financial oversight, and sharp populist pushback from both right (Tea Party) and left (Occupy).",
+              "distractorNotes": {
+                "B": "The 1929 crash launched the Great Depression in Period 7, nearly eighty years earlier.",
+                "C": "The first OPEC oil embargo took place thirty-five years earlier during Period 8.",
+                "D": "The Panic of 1893 belonged to the Gilded Age of Period 6."
+              }
+            },
+            {
+              "id": "ush-u9-mc10",
+              "stimulusId": "ush-u9-s4",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Which immediate military and domestic actions followed President George W. Bush's September 20, 2001 address?",
+              "choices": [
+                "Ratification of the Kyoto Protocol climate treaty as the centerpiece of counterterrorism",
+                "Immediate U.S. withdrawal from NATO and repeal of federal airport security screening",
+                "Reinstatement of the military draft to deploy two million ground troops into Europe",
+                "The invasion of Afghanistan, the USA PATRIOT Act, and the Homeland Security Department"
+              ],
+              "key": "D",
+              "rationale": "Within weeks of 9/11, U.S. and coalition forces toppled Afghanistan's Taliban regime harboring al Qaeda, while Congress expanded federal surveillance and counterterrorism coordination via the PATRIOT Act and the Department of Homeland Security.",
+              "distractorNotes": {
+                "A": "The Bush administration declined to submit the Kyoto Protocol for Senate ratification.",
+                "B": "NATO invoked Article 5 collective defense for the first time, and Congress federalized airport screening via the TSA.",
+                "C": "The United States fought post-9/11 conflicts entirely with an all-volunteer military force focused on Central Asia and the Middle East."
+              }
+            },
+            {
+              "id": "ush-u9-mc11",
+              "stimulusId": "ush-u9-s4",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "How did the 2003 invasion of Iraq broaden and complicate the post-9/11 'War on Terror'?",
+              "choices": [
+                "Inspectors discovered vast operational nuclear arsenals built jointly with al Qaeda in Baghdad.",
+                "It ended within six weeks with unanimous backing from France, Germany, and the UN Security Council.",
+                "Preemptive regime change led to a protracted insurgency and sharp divisions among allies.",
+                "It eliminated global terrorism and ended U.S. military deployments in the Middle East."
+              ],
+              "key": "C",
+              "rationale": "Built on the Bush Doctrine of preemptive war and flawed WMD intelligence, the 2003 Iraq invasion toppled Saddam Hussein swiftly yet devolved into a protracted, polarizing occupation.",
+              "distractorNotes": {
+                "A": "Post-invasion investigations confirmed Iraq possessed no active weapons of mass destruction stockpiles or operational tie to 9/11.",
+                "B": "Key allies like France and Germany opposed the invasion without UN authorization, and counterinsurgency fighting dragged on for years.",
+                "D": "Instability in Iraq fueled sectarian conflict and later the rise of ISIS, extending U.S. regional involvement for over a decade."
+              }
+            },
+            {
+              "id": "ush-u9-mc12",
+              "stimulusId": "ush-u9-s4",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "What enduring constitutional debate did policies such as the USA PATRIOT Act, warrantless wiretapping, and Guantánamo Bay detentions revive after 2001?",
+              "choices": [
+                "Whether national-security powers could override Fourth and Fifth Amendment liberties",
+                "Whether states retained the Tenth Amendment authority to coin independent silver currency",
+                "Whether Congress could outlaw political parties that opposed military budgets",
+                "Whether the Eighteenth Amendment allowed federal agents to inspect imported liquor"
+              ],
+              "key": "A",
+              "rationale": "Echoing earlier wartime tensions (1798 Alien & Sedition Acts, Civil War habeas corpus, WWI Espionage Act, WWII internment), post-9/11 security tools triggered sustained debate and Supreme Court habeas rulings (Hamdi, Boumediene).",
+              "distractorNotes": {
+                "B": "State coinage was barred by Article I in 1787 and was unrelated to post-9/11 counterterrorism.",
+                "C": "No law banned opposition political parties; constitutional challenges centered on surveillance privacy and habeas corpus due process.",
+                "D": "Prohibition was repealed by the Twenty-First Amendment in 1933."
+              }
+            },
+            {
+              "id": "ush-u9-mc13",
+              "stimulusId": "ush-u9-s5",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Based on the 1970 vs. 2010 employment chart, what major structural shift occurred in the American labor market over those four decades?",
+              "choices": [
+                "Government employment doubled to become the largest single sector of U.S. payrolls.",
+                "Manufacturing expanded steadily to employ more than one-third of all American workers.",
+                "Private services shrank as automation forced workers back into heavy steel mills.",
+                "Manufacturing shrank sharply while private services grew past half of jobs."
+              ],
+              "key": "D",
+              "rationale": "Automation, foreign industrial competition, and corporate offshoring sharply reduced manufacturing's share (25% to 9%) while expanding service, healthcare, finance, and information employment (36% to 55%).",
+              "distractorNotes": {
+                "A": "Government employment actually edged slightly downward from 18% in 1970 to 17% in 2010.",
+                "B": "Manufacturing's share fell by nearly two-thirds, from 25% of nonfarm jobs in 1970 to 9% in 2010.",
+                "C": "Private services and information expanded dramatically from 36% to 55% of nonfarm employment."
+              }
+            },
+            {
+              "id": "ush-u9-mc14",
+              "stimulusId": "ush-u9-s5",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Which social and economic trend closely paralleled the decline of manufacturing employment shown in the chart?",
+              "choices": [
+                "Complete elimination of income inequality between high school and college graduates",
+                "Tripling of industrial union membership across midwestern automobile and steel cities",
+                "Falling private-sector union membership and widening wage gaps by education level",
+                "Rapid population reversal from Sun Belt states back to northeastern industrial cities"
+              ],
+              "key": "C",
+              "rationale": "Deindustrialization weakened traditional industrial unions in the 'Rust Belt' while rewarding technical and college credentials in expanding service and digital industries, widening income inequality.",
+              "distractorNotes": {
+                "A": "The earnings premium for college and graduate degrees widened markedly as routine blue-collar factory jobs disappeared.",
+                "B": "Private-sector union density fell steadily from the 1970s onward alongside factory closures and Sun Belt shifts.",
+                "D": "Population and congressional seats continued shifting steadily from the Northeast/Midwest toward the South and West."
+              }
+            },
+            {
+              "id": "ush-u9-mc15",
+              "stimulusId": "ush-u9-s5",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Alongside economic restructuring, which major demographic and environmental debates shaped U.S. politics from 1980 into the twenty-first century?",
+              "choices": [
+                "Closing the western homestead frontier and ending transcontinental railroad land grants",
+                "Post-1965 immigration diversity, an aging Baby Boom workforce, and climate debates",
+                "Whether to admit rural western territories as free states or slave states",
+                "Replacing electric power grids with coal-fired canal barges across the Midwest"
+              ],
+              "key": "B",
+              "rationale": "Growing Latin American and Asian immigration, rising healthcare/Social Security pressures as Baby Boomers aged, and partisan divides over energy independence and climate change defined Period 9 domestic politics.",
+              "distractorNotes": {
+                "A": "Those frontier issues belonged to the late nineteenth century (Period 6).",
+                "C": "Territorial slavery disputes ended with the Civil War and Thirteenth Amendment in 1865.",
+                "D": "Contemporary energy debates center on oil dependence, natural gas fracking, renewables, and carbon emissions."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely by labeled parts (a), (b), and (c). Suggested pace: 13 minutes per SAQ. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-u9-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-u9-s6",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Use the September 1990 excerpt from President George H. W. Bush's address to Congress to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe the international turning point that enabled President George H. W. Bush to envision a 'new world order' of multilateral cooperation in September 1990.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the waning/end of the Cold War—specifically Soviet leader Mikhail Gorbachev's cooperation with the U.S. (and collapse of Eastern Bloc regimes in 1989), which prevented a Soviet UN Security Council veto and allowed a broad UN-backed international coalition to oppose Iraq's invasion of Kuwait."
+                    }
+                  ],
+                  "answer": "With the Cold War rapidly winding down after the 1989 fall of the Berlin Wall, Moscow cooperated diplomatically with Washington at the United Nations rather than vetoing Western action, allowing the United States to assemble a broad multilateral coalition—including Arab states—to expel Iraq from Kuwait.",
+                  "steps": [
+                    "Anchor to the 1989–1990 end of the Cold War.",
+                    "Connect Soviet non-obstruction directly to UN coalition building."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain ONE continuity between U.S. Middle East involvement during the 1990–1991 Persian Gulf War and U.S. Middle East involvement after 2001.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete continuity—such as heavy strategic focus on protecting Persian Gulf oil/energy security, ongoing military confrontation with Iraq/Saddam Hussein (no-fly zones, sanctions, then 2003 invasion), maintaining permanent U.S. military bases in the Gulf region, or reliance on regional alliances amid Middle East instability."
+                    }
+                  ],
+                  "answer": "A central continuity was sustained U.S. military engagement in the Persian Gulf to protect vital energy transit routes and contain Iraq—evolving from Operation Desert Storm (1991) and decade-long sanctions/no-fly zones into the full-scale 2003 invasion toppling Saddam Hussein.",
+                  "steps": [
+                    "Identify a specific strategic or geographic continuity (oil/Gulf security, Iraq confrontation, regional bases).",
+                    "Link 1990–1991 explicitly to post-2001 actions."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain ONE major change between the multilateral approach of the 1990–1991 Gulf War and U.S. foreign policy during the 2003 Iraq War.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete change—such as shifting from a limited UN-backed mission strictly liberating Kuwait (leaving Saddam Hussein in power) in 1991 to the unilateral/preemptive 'Bush Doctrine' seeking full regime change and nation-building in Iraq in 2003 without UN Security Council approval and over objections from major NATO allies like France and Germany."
+                    }
+                  ],
+                  "answer": "Whereas the 1991 Persian Gulf War operated under explicit United Nations authorization with the limited goal of liberating Kuwait, the 2003 Iraq War applied the preemptive 'Bush Doctrine' to pursue full regime change without UN Security Council backing and despite opposition from key NATO allies such as France and Germany.",
+                  "steps": [
+                    "Contrast 1991 limited UN-backed liberation with 2003 preemptive regime change.",
+                    "Note the shift in international coalition consensus.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-u9-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-u9-s7",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH",
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "Use the two Liminal practice secondary interpretations of post-1980 economic and technological change to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe one major difference between Interpretation A and Interpretation B regarding the effects of globalization and digital technology since 1980.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Contrasts Interpretation A (highlighting broad productivity, innovation, cheaper goods, and high-skill job creation in tech/services) against Interpretation B (highlighting Rust Belt deindustrialization, declining union manufacturing, stagnant non-college wages, and widening inequality)."
+                    }
+                  ],
+                  "answer": "Interpretation A emphasizes how digital innovation and global trade boosted productivity, consumer affordability, and high-skill service employment, whereas Interpretation B contends those same forces eroded unionized manufacturing, depressed non-college wages, and deepened regional and economic inequality.",
+                  "steps": [
+                    "Summarize Interpretation A's upbeat innovation/growth view.",
+                    "Contrast directly with Interpretation B's deindustrialization/inequality critique."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how ONE specific technological or economic development since 1980 not explicitly named in the excerpts supports Interpretation A.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete supporting example not named in the excerpt—such as the 1990s dot-com tech boom creating federal budget surpluses and low unemployment, smartphone/mobile computing expansion after 2007, biotech/genomics breakthroughs, or e-commerce/remote-work networks expanding small-business reach."
+                    }
+                  ],
+                  "answer": "The 1990s commercial internet and software boom supports Interpretation A by helping fuel one of the longest peacetime economic expansions in U.S. history, driving unemployment down near four percent and contributing to federal budget surpluses between 1998 and 2001.",
+                  "steps": [
+                    "Select a concrete post-1980 innovation/boom not explicitly named.",
+                    "Link it directly to productivity or high-skill job growth."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how ONE specific economic or political development since 1980 not explicitly named in the excerpts supports Interpretation B.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete supporting example not named in the excerpt—such as NAFTA (1994) or China's 2001 WTO entry accelerating factory closures in Rust Belt states (Ohio, Michigan, Pennsylvania), the 2008 Great Recession foreclosures hitting working-class households, declining private-sector union density, or rising populist anti-trade politics in the 2010s."
+                    }
+                  ],
+                  "answer": "Following NAFTA (1994) and China's entry into the World Trade Organization (2001), millions of U.S. manufacturing jobs disappeared across Rust Belt states like Ohio and Michigan, supporting Interpretation B by fueling local economic distress and populist backlash against free-trade policies.",
+                  "steps": [
+                    "Select a concrete post-1980 economic/political development not explicitly named.",
+                    "Connect it directly to factory loss, wage stagnation, or polarization.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

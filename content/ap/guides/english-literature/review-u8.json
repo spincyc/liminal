@@ -1,0 +1,169 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 review: Poetry III",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 8: structural shifts, juxtaposition, and pivotal voltas; paradox, verbal irony, and productive ambiguity; layered or contradictory speaker attitudes; and writing cohesive 40-minute Q1 poetry essays. Answer all five checks cold first.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "elit-review-u8-g1",
+      "alt": "Diagram for Unit 8 Poetry III showing Surface Literal Claim on the left linked by a bidirectional Tension arrow to Subtext and Craft Evidence on the right (ironic diction, stark juxtaposition, overstatement, self-betrayal), both arrowing down into Complex Tonal Interpretation pairing two nuanced adjectives while preserving productive ambiguity.",
+      "caption": "Detect complex poetic tone by measuring the friction between surface statements and craft subtext."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold retrieval checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all five checks cold before opening the solutions. Missed checks route straight to the corresponding section below."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u8-c1",
+          "see": "core-concepts",
+          "prompt": "How does a dramatic monologue (such as Robert Browning's 'My Last Duchess') generate dramatic irony between the speaker and the reader?",
+          "hint": "Compare what the speaker believes he is proving about himself against what his own words inadvertently expose.",
+          "answer": "In a dramatic monologue, a single character addresses a silent listener at a critical moment and unwittingly reveals troubling traits the poet expects readers to judge. While the Duke boasts of courtly taste and noble pride, his curt confession ('I gave commands; / Then all smiles stopped together') exposes ruthless possessiveness.",
+          "steps": [
+            "Identify the silent listener and the speaker's immediate agenda (for example, negotiating a new bride's dowry).",
+            "Pinpoint exact slips—euphemisms, parenthetical boasts, false modesty—where the speaker betrays his true character."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u8-c2",
+          "see": "core-concepts",
+          "prompt": "Define literary 'paradox' and explain how Hardy's line 'The smile on your mouth was the deadest thing / Alive enough to have strength to die' achieves precision impossible in plain prose.",
+          "hint": "Focus on the seeming contradiction between 'deadest' and 'Alive enough'—and what truth lies inside it.",
+          "answer": "A paradox is a seemingly self-contradictory statement that reveals a deeper psychological or philosophical truth. Calling a smile simultaneously 'the deadest thing' and barely 'Alive enough to have strength to die' captures love already emotionally expired yet flickering one last agonizing second before turning to bitter ashes.",
+          "steps": [
+            "Identify both contradictory poles inside the phrase ('deadest' vs. 'Alive enough').",
+            "Articulate the exact emotional reality that makes both halves true at once."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u8-c3",
+          "see": "traps-and-models",
+          "prompt": "Why do AP® Poetry III prompts almost always reward pairing TWO contrasting tonal adjectives (such as 'urbane yet menacing' or 'bitterly outraged yet tenderly reverent')?",
+          "hint": "Think about how complex poems shift across a volta or hold competing emotions simultaneously.",
+          "answer": "Dense lyric poetry rarely sustains one flat emotion from line 1 to line 14. Pairing two precise, contrasting adjectives immediately signals Row A/C complexity—capturing either two emotions colliding at once (ironic understatement) or an evolution across the volta (from battlefield rage to hushed domestic grief).",
+          "steps": [
+            "Test whether your thesis names only ONE mood ('sad', 'angry', 'happy').",
+            "Ask: 'Yes, angry—AND what else?' or 'Sad at first—HOW does that stance shift by the final lines?'"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u8-c4",
+          "see": "worked-examples",
+          "prompt": "Read this original practice couplet closing a 12-line poem praising a conqueror's marble arches: 'We carved his victories in spotless stone— / And built our homes from rubble near his throne.' Explain how juxtaposition and irony operate across these two lines.",
+          "hint": "Compare 'spotless stone' monumental glory against 'rubble' domestic survival.",
+          "answer": "Juxtaposing 'spotless stone' victories against ordinary citizens building homes from 'rubble' beneath his throne exposes bitter verbal and situational irony: the conqueror's gleaming permanence is built literally atop the ruin of the people forced to commemorate him.",
+          "steps": [
+            "Spot the exact contrasting nouns ('spotless stone' vs. 'rubble') and pronouns ('his victories' vs. 'our homes').",
+            "Explain how the dash pivot undercuts apparent praise into quiet indictment."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u8-c5",
+          "see": "core-concepts",
+          "prompt": "How can a circular structural return—reappearing images from stanza 1 inside the final stanza—alter meaning rather than merely repeating it?",
+          "hint": "Compare Hardy's 'white, as though chidden of God' in line 2 with 'the God-curst sun' in line 15, or Yeats's opening and closing still water.",
+          "answer": "When opening imagery returns at the close, everything learned across the middle stanzas transforms its weight. In Hardy's 'Neutral Tones,' tentative simile ('as though chidden') hardens into stark conviction ('God-curst sun'), showing how years of disillusionment calcify one wintry afternoon into permanent worldview.",
+          "steps": [
+            "Compare the opening and closing lines word for word.",
+            "Highlight subtle shifts in verb tense, punctuation, or adjectives—they reveal what changed inside the speaker."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 8 rules: Shifts, paradox, irony, and unified Q1 essays",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "elit-review-u8-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Unify local craft with whole-poem architecture",
+          "text": "On Unit 8 poetry and Q1 essays, never treat diction, sound, form, and tone as separate boxes. Show how local acoustic shifts (harsh rattling consonants yielding to hushed sibilance in Owen's 'Anthem for Doomed Youth') directly drive the sonnet's volta from savage irony to sacred private mourning.",
+          "conditions": [
+            "Always look for understated or ironic adjectives ('curious thing', 'mockeries', 'docile and omnipotent') that compress huge tension into two words.",
+            "Notice punctuation shifts in refrains (period vs. exclamation point) or closing questions that refuse neat closure."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 8 traps and model Q1 synthesis",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Mistaking an ironic speaker's polite surface tone for genuine warmth (for example, praising Browning's Duke for politely inviting the envoy to sit and admire fine art).",
+          "fix": "Measure polite phrases against chilling subtext—the Duke's courtesy masks absolute control ('none puts by / The curtain... but I') and ends on Neptune 'Taming a sea-horse.'"
+        },
+        {
+          "type": "model",
+          "prompt": "Synthesizing sonnet form, sound, and complex tone in a Q1 body transition.",
+          "text": "Having indicted industrial slaughter through harsh plosive acoustics ('stuttering rifles' rapid rattle') and ironic church metaphors in the octave, Owen pivots cleanly at line 9's volta into hushed domestic imagery—softening both rhythm and diction so private grief ('the tenderness of patient minds') replaces hollow public ceremony as the dead soldiers' true anthem."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Q1 irony-and-volta synthesis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Synthesize how Countee Cullen's 'Yet Do I Marvel' unites classical allusion, Shakespearean form, verbal irony, and final-line paradox into one cohesive Q1 line of reasoning.",
+          "answer": "Twelve lines of deferential theological argument build unbearable formal pressure that detonates in line 13–14's understated irony and self-enacting paradox.",
+          "steps": [
+            "Opening Craft (Lines 1–8): Affirming divine goodness while smuggling in 'stoop to quibble', 'tortured Tantalus', and 'brute caprice' embeds quiet unease inside smooth piety.",
+            "Formal Compression (Lines 9–12): Elevated Latinate diction ('Inscrutable', 'catechism') elevates distance right before the couplet.",
+            "Volta & Paradox (Lines 13–14): Calling his predicament merely 'this curious thing' before delivering ten stark monosyllables ('To make a poet black, and bid him sing!') achieves both searing indictment and—through the poem's own musical mastery—defiant artistic triumph."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 course plan",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Take Unit 8 test",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Poetry Analysis (Q1) workshop set",
+              "ref": "test:fr-poetry-analysis"
+            },
+            {
+              "label": "Practise Mixed set 4",
+              "ref": "test:mixed-4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Classical Drama & Modern Poetry",
+  "author": "elit-mixed-author",
+  "directions": "This timed mixed multiple-choice set contains 18 questions across one classical drama excerpt and one blank-verse poem (20 minutes total, spanning Units 2, 3, 5, 6, 8, and 9). No calculator is allowed. Score raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elit-mixed-2-s1",
+      "title": "Passage 1: Sophocles, Oedipus, King of Thebes (trans. Gilbert Murray, 1917)",
+      "text": "Context: With plague devastating Thebes, King Oedipus summons the blind prophet Tiresias to name the killer of former King Laius.\n\nOedipus.\nTiresias, thou whose mind divineth well\nAll Truth, the spoken and the unspeakable,\nThe things of heaven and them that walk the earth;\nOur city ... thou canst see, for all thy dearth\nOf outward eyes, what clouds are over her.\nIn which, O gracious Lord, no minister\nOf help, no champion, can we find at all\nSave thee. For Phoebus—thou hast heard withal\nHis message—to our envoy hath decreed\nOne only way of help in this great need:\nTo find and smite with death or banishing,\nHim who smote Laïus, our ancient King.\nOh, grudge us nothing! Question every cry\nOf birds, and all roads else of prophecy\nThou knowest. Save our city: save thine own\nGreatness: save me; save all that yet doth groan\nUnder the dead man's wrong! Lo, in thy hand\nWe lay us. And, methinks, no work so grand\nHath man yet compassed, as, with all he can\nOf chance or power, to help his fellow man.\n\nTiresias (to himself).\nAh me!\nA fearful thing is knowledge, when to know\nHelpeth no end. I knew this long ago,\nBut crushed it dead. Else had I never come.\n\nOedipus.\nWhat means this? Comest thou so deep in gloom?\n\nTiresias.\nLet me go back! Thy work shall weigh on thee\nThe less, if thou consent, and mine on me.\n\nOedipus.\nProphet, this is not lawful; nay, nor kind\nTo Thebes, who feeds thee, thus to veil thy mind.\n\nTiresias.\n'Tis that I like not thy mind, nor the way\nIt goeth. Therefore, lest I also stray....\n[He moves to go off. Oedipus bars his road.\n\nOedipus.\nThou shalt not, knowing, turn and leave us! See,\nWe all implore thee, all, on bended knee.\n\nTiresias.\nAll without light!—And never light shall shine\nOn this dark evil that is mine ... and thine.\n\nOedipus.\nWhat wilt thou? Know and speak not? In my need\nBe false to me, and let thy city bleed?\n\nTiresias.\nI will not wound myself nor thee. Why seek\nTo trap and question me? I will not speak.\n\nOedipus.\nThou devil!\n[Movement of Leader to check him.\nNay; the wrath of any stone\nWould rise at him. It lies with thee to have done\nAnd speak. Is there no melting in thine eyes!\n\nTiresias.\nNaught lies with me! With thee, with thee there lies,\nI warrant, what thou ne'er hast seen nor guessed.\n\nOedipus (to Leader, who tries to calm him.)\nHow can I hear such talk?—he maketh jest\nOf the land's woe—and keep mine anger dumb?\n\nTiresias.\nHowe'er I hold it back, 'twill come, 'twill come.\n\nOedipus.\nThe more shouldst thou declare it to thy King.\n\nTiresias.\nI speak no more. For thee, if passioning\nDoth comfort thee, on, passion to thy fill!\n[He moves to go."
+    },
+    {
+      "id": "elit-mixed-2-s2",
+      "title": "Poem 1: Robert Frost, 'Mending Wall' (1914)",
+      "text": "Context: Read the following blank-verse poem carefully before answering the questions.\n\n[1] Something there is that doesn't love a wall,\nThat sends the frozen-ground-swell under it,\nAnd spills the upper boulders in the sun;\nAnd makes gaps even two can pass abreast.\n[5] The work of hunters is another thing:\nI have come after them and made repair\nWhere they have left not one stone on a stone,\nBut they would have the rabbit out of hiding,\nTo please the yelping dogs. The gaps I mean.\n[10] No one has seen them made or heard them made,\nBut at spring mending-time we find them there.\nI let my neighbour know beyond the hill;\nAnd on a day we meet to walk the line\nAnd set the wall between us once again.\n[15] We keep the wall between us as we go.\nTo each the boulders that have fallen to each.\nAnd some are loaves and some so nearly balls\nWe have to use a spell to make them balance:\n\"Stay where you are until our backs are turned!\"\n[20] We wear our fingers rough with handling them.\nOh, just another kind of out-door game,\nOne on a side. It comes to little more:\nThere where it is we do not need the wall:\nHe is all pine and I am apple orchard.\n[25] My apple trees will never get across\nAnd eat the cones under his pines, I tell him.\nHe only says, \"Good fences make good neighbours.\"\nSpring is the mischief in me, and I wonder\nIf I could put a notion in his head:\n[30] \"Why do they make good neighbours? Isn't it\nWhere there are cows? But here there are no cows.\nBefore I built a wall I'd ask to know\nWhat I was walling in or walling out,\nAnd to whom I was like to give offence.\n[35] Something there is that doesn't love a wall,\nThat wants it down.\" I could say \"Elves\" to him,\nBut it's not elves exactly, and I'd rather\nHe said it for himself. I see him there\nBringing a stone grasped firmly by the top\n[40] In each hand, like an old-stone savage armed.\nHe moves in darkness as it seems to me,\nNot of woods only and the shade of trees.\nHe will not go behind his father's saying,\nAnd he likes having thought of it so well\n[45] He says again, \"Good fences make good neighbours.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Read each literary selection carefully and choose the best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elit-mixed-2-mc01",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.3.CHARACTER_DEVELOPMENT_MOTIVES"
+              ],
+              "prompt": "In his opening appeal to Tiresias (Passage 1), Oedipus's repeated imperatives—'Save our city: save thine own / Greatness: save me'—reveal a ruler motivated simultaneously by",
+              "choices": [
+                "earnest civic duty and proud attachment to his own royal stature",
+                "cynical indifference to Thebes paired with fear of losing foreign trade",
+                "secret suspicion that Tiresias personally murdered King Laïus",
+                "humble willingness to surrender the crown before the plague ends"
+              ],
+              "key": "A",
+              "rationale": "Framing service to 'his fellow man' as the grandest work while intertwining the city's rescue with 'save me' shows genuine protective zeal fused with fierce royal ego.",
+              "distractorNotes": {
+                "B": "Oedipus implores Tiresias passionately on 'bended knee' to relieve the groaning city, not for trade profits.",
+                "C": "At the opening Oedipus praises Tiresias reverently as 'gracious Lord' and sole champion; anger flares only when Tiresias refuses to speak.",
+                "D": "Oedipus commands Tiresias to declare truth 'to thy King,' showing no intention of abdicating."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc02",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.6.SYMBOL_MOTIF_PATTERNS"
+              ],
+              "prompt": "When Oedipus praises Tiresias for perceiving Thebes's plight 'for all thy dearth / Of outward eyes,' and Tiresias later cries 'All without light!', how does the sight-and-blindness motif operate?",
+              "choices": [
+                "It establishes that literal eyesight guarantees reliable moral wisdom.",
+                "It inverts literal sight and inner blindness to foreshadow ruin.",
+                "It complains about the gloomy winter weather darkening Theban temples.",
+                "It suggests Tiresias lost his prophetic gift when he grew too old to see."
+              ],
+              "key": "B",
+              "rationale": "The physically blind prophet sees the devastating truth clearly, whereas sharp-eyed Oedipus stands wholly 'without light' regarding the 'dark evil' inside himself.",
+              "distractorNotes": {
+                "A": "The scene proves the exact reverse: sighted Oedipus misses what blind Tiresias already knows.",
+                "C": "'Clouds' and 'without light' function metaphorically for plague and moral ignorance, not literal weather.",
+                "D": "Tiresias explicitly states 'I knew this long ago' and warns ''twill come, 'twill come,' confirming intact prophecy."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc03",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.9.SUSPENSE_TRAGIC_COMIC_ARCS"
+              ],
+              "prompt": "Tiresias's anguished aside—'A fearful thing is knowledge, when to know / Helpeth no end'—heightens tragic dramatic irony primarily because",
+              "choices": [
+                "Oedipus mistakenly believes Tiresias is reciting an old riddle for amusement",
+                "the audience realizes the plague was caused by a natural drought instead",
+                "Oedipus demands the exact truth that will shatter his own life once spoken",
+                "Tiresias secretly plans to flee Thebes before revealing Laïus's killer"
+              ],
+              "key": "C",
+              "rationale": "Oedipus treats knowledge as salvation ('Save our city... save me'), while the audience and Tiresias grasp that uncovering the killer will destroy Oedipus himself.",
+              "distractorNotes": {
+                "A": "Oedipus reads Tiresias's gloom as willful betrayal ('Be false to me'), never as lighthearted amusement.",
+                "B": "Phoebus explicitly decreed that avenging Laïus's murder is the sole cure for the plague.",
+                "D": "Tiresias asks to leave purely to spare Oedipus ('I will not wound myself nor thee'), not out of sneaky evasion."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc04",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.3.DRAMATIC_CONFLICT_PLOT"
+              ],
+              "prompt": "How does Oedipus's demeanor shift across his rapid exchange with Tiresias in Passage 1?",
+              "choices": [
+                "From nervous silence to playful teasing once Tiresias agrees to speak",
+                "From bitter hostility at the start to grateful apology by the final line",
+                "From weary resignation to calm acceptance of Tiresias's warning",
+                "From reverent supplication on bended knee to explosive royal wrath"
+              ],
+              "key": "D",
+              "rationale": "Beginning with honorifics ('gracious Lord', 'on bended knee'), Oedipus escalates swiftly to barring Tiresias's exit, shouting 'Thou devil!', and demanding obedience 'to thy King.'",
+              "distractorNotes": {
+                "A": "Tiresias refuses to speak ('I speak no more'), and Oedipus grows furious rather than playful.",
+                "B": "The arc moves in the opposite direction: reverence first, blazing wrath last.",
+                "C": "Oedipus rejects calm patience, declaring 'the wrath of any stone / Would rise at him.'"
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc05",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.9.MINOR_CHARACTERS_RESOLUTION"
+              ],
+              "prompt": "What structural role do the brief stage directions involving the Chorus Leader ('[Movement of Leader to check him]') play during the escalating quarrel?",
+              "choices": [
+                "They mark communal alarm as Oedipus's temper crosses sacred bounds.",
+                "They reveal that the Leader secretly sides with Oedipus against Apollo.",
+                "They interrupt the confrontation long enough for Tiresias to confess.",
+                "They provide physical slapstick humor to lighten the plague crisis."
+              ],
+              "key": "A",
+              "rationale": "Seeing the Leader step forward to restrain Oedipus when he curses the blind prophet ('Thou devil!') visually signals that the king's wrath is outrunning civic and pious restraint.",
+              "distractorNotes": {
+                "B": "The Leader tries to calm and check Oedipus rather than backing his attack on Apollo's prophet.",
+                "C": "Tiresias still withholds the explicit name and turns to depart ('I speak no more').",
+                "D": "Restraining an enraged king during a lethal plague creates taut tragic tension, not slapstick."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc06",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.6.FOILS_CHARACTER_COMPLEXITY"
+              ],
+              "prompt": "How does Tiresias serve as a structural foil to Oedipus throughout Passage 1?",
+              "choices": [
+                "Tiresias craves public applause while Oedipus shuns royal attention.",
+                "Tiresias's reluctant, fatalistic restraint exposes Oedipus's impulsive pride.",
+                "Tiresias cares nothing for Thebes while Oedipus patiently weighs all counsel.",
+                "Tiresias begs to lead the army while Oedipus insists on religious silence."
+              ],
+              "key": "B",
+              "rationale": "Tiresias resists speaking precisely to avoid inflicting ruin ('I will not wound myself nor thee'), throwing Oedipus's volatile, commanding impatience into stark relief.",
+              "distractorNotes": {
+                "A": "Tiresias wishes he had never come and begs to return home quietly.",
+                "C": "Oedipus grows impatient and enraged, whereas Tiresias acts out of dread for the pain awaiting both men.",
+                "D": "No military command is sought; Tiresias is an aged blind seer trying to guard terrible knowledge."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc07",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.9.MULTIPLE_PERSPECTIVES_VOICES"
+              ],
+              "prompt": "When Tiresias retorts, 'Naught lies with me! With thee, with thee there lies, / I warrant, what thou ne'er hast seen nor guessed,' why does Oedipus completely misinterpret the remark?",
+              "choices": [
+                "Oedipus assumes Tiresias is accusing the Chorus Leader of hiding treasure.",
+                "Oedipus cannot hear clearly because street crowds are shouting outside.",
+                "Oedipus hears insolent mockery of Thebes rather than accusation.",
+                "Oedipus thinks Tiresias is praising his earlier defeat of the Sphinx."
+              ],
+              "key": "C",
+              "rationale": "Blinded by outraged authority, Oedipus immediately turns to the Leader crying 'he maketh jest / Of the land's woe,' totally missing Tiresias's pointed warning about what lies within Oedipus himself.",
+              "distractorNotes": {
+                "A": "No hidden treasure or accusation against the Leader enters the dialogue.",
+                "B": "Oedipus hears every syllable ('How can I hear such talk?') and twists it into insult.",
+                "D": "Neither speaker mentions the Sphinx in this passage; Oedipus responds in furious indignation."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc08",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.3.SETTING_SOCIAL_CONTEXT"
+              ],
+              "prompt": "Oedipus's rebuke—'Prophet, this is not lawful; nay, nor kind / To Thebes, who feeds thee, thus to veil thy mind'—reflects a civic worldview assuming that",
+              "choices": [
+                "prophets hold zero standing compared with foreign merchant envoys",
+                "citizens owe absolute obedience to military force above Apollo's oracles",
+                "religious mysteries should never be discussed inside public palaces",
+                "private knowledge must yield to public duty during crisis"
+              ],
+              "key": "D",
+              "rationale": "Invoking Thebes as the community 'who feeds thee,' Oedipus argues that withholding vital truth violates civic duty—a noble principle that tragically accelerates his own undoing.",
+              "distractorNotes": {
+                "A": "Oedipus opened by revering Tiresias above every other minister of help.",
+                "B": "Oedipus explicitly acts on Apollo's ('Phoebus') own decree to cure the plague.",
+                "C": "Oedipus actively demands that Tiresias announce the oracle's truth publicly before the city."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc09",
+              "stimulusId": "elit-mixed-2-s1",
+              "topics": [
+                "ELIT.9.SUSPENSE_TRAGIC_COMIC_ARCS"
+              ],
+              "prompt": "Tiresias's quiet warning—'Howe'er I hold it back, 'twill come, 'twill come'—contributes to the play's tragic architecture by asserting that",
+              "choices": [
+                "fate unfolds inevitably despite human silence or command",
+                "Oedipus can still escape disaster if he immediately banishes Tiresias",
+                "the Chorus Leader holds secret power to overturn Apollo's prophecy",
+                "the plague will vanish naturally before the king discovers the killer"
+              ],
+              "key": "A",
+              "rationale": "Repeating ''twill come, 'twill come' seals the sense of tragic necessity: truth and ruin press forward beyond any individual's will to hide or hurry them.",
+              "distractorNotes": {
+                "B": "Tiresias warns that even his silence cannot halt what is coming.",
+                "C": "The Leader merely attempts to moderate Oedipus's anger and possesses no power over fate.",
+                "D": "Nothing hints at an easy natural recovery; the prophecy promises inescapable revelation."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc10",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION"
+              ],
+              "prompt": "In lines 1–15 of Poem 1, what quiet irony complicates the speaker's playful skepticism toward the stone wall?",
+              "choices": [
+                "He angrily refuses to walk along the boundary line in springtime.",
+                "He initiates the spring repair despite questioning the stone wall.",
+                "He secretly pays hunters to tear down boulders behind his neighbor's back.",
+                "He plans to sell his apple orchard and plant pine trees along the hill."
+              ],
+              "key": "B",
+              "rationale": "Even after declaring 'Something there is that doesn't love a wall,' line 12 reveals 'I let my neighbour know beyond the hill'—showing the speaker actively sustains the very ritual he teases.",
+              "distractorNotes": {
+                "A": "He willingly meets his neighbor on a spring day and wears his fingers rough setting stones back up.",
+                "C": "Lines 5–9 specifically note he repairs gaps left by hunters himself rather than hiring them.",
+                "D": "He contrasts his apple orchard playfully against his neighbor's pines with no plan to sell."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc11",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In lines 17–21 of Poem 1, describing the boulders as 'loaves' and 'balls,' joking about using 'a spell to make them balance,' and calling the task 'just another kind of out-door game' conveys a tone of",
+              "choices": [
+                "bitter territorial hostility threatening imminent violence between neighbors",
+                "solemn religious reverence for ancestral New England farmland boundaries",
+                "whimsical, conversational amusement softening hard physical labor",
+                "weary exhaustion urging neighbors to hire paid stone masons"
+              ],
+              "key": "C",
+              "rationale": "Domestic metaphors ('loaves'), playful incantation ('Stay where you are until our backs are turned!'), and 'out-door game' give the speaker a wry, imaginative lightness.",
+              "distractorNotes": {
+                "A": "The speaker treats the work as an almost sporting neighborly pastime ('One on a side'), not violent hostility.",
+                "B": "It is the neighbor who clings solemnly to 'his father's saying,' while the speaker playfully questions it.",
+                "D": "Despite rough fingers, the speaker frames the ritual with buoyant 'Spring... mischief.'"
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc12",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.5.SOUND_RHYTHM_SYNTAX"
+              ],
+              "prompt": "Why does Frost write Poem 1 in unrhymed iambic pentameter (blank verse) shaped as a single continuous block without stanza breaks?",
+              "choices": [
+                "To mirror strict legal statutes divided into numbered boundary clauses",
+                "To create a rapid, rhyming folk song sung aloud by apple harvesters",
+                "To signal abrupt emotional breakdowns interrupting the speaker's memory",
+                "To mirror spoken thought while visually echoing a solid wall"
+              ],
+              "key": "D",
+              "rationale": "Conversational blank verse lets the speaker's playful musings flow like speech, while the unbroken 45-line wall of text visually reinforces the enduring barrier between the two men.",
+              "distractorNotes": {
+                "A": "The poem avoids numbered clauses or legal diction in favor of colloquial farm speech.",
+                "B": "Blank verse is unrhymed, not a rhyming folk song.",
+                "C": "The monologue flows smoothly from seasonal observation to ironic reflection without chaotic breakdowns."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc13",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "How does the speaker's view of his neighbor darken in lines 38–42 ('Bringing a stone grasped firmly by the top / In each hand, like an old-stone savage armed. / He moves in darkness...')?",
+              "choices": [
+                "Playful teasing gives way to an uneasy image of primitive, unexamined habit.",
+                "The neighbor suddenly threatens the speaker with heavy boulders in anger.",
+                "The speaker admits he cannot see clearly because night has fallen early.",
+                "The speaker praises his neighbor's ancestral wisdom for defending the woods."
+              ],
+              "key": "A",
+              "rationale": "Shifting from 'out-door game' and 'Elves' to 'old-stone savage armed' moving in moral 'darkness' ('Not of woods only') turns light mischief into sober unease at inherited closed-mindedness.",
+              "distractorNotes": {
+                "B": "The neighbor merely carries stones to mend the wall; 'savage armed' is the speaker's figurative impression.",
+                "C": "Line 42 explicitly clarifies 'Not of woods only and the shade of trees,' making 'darkness' figurative.",
+                "D": "Saying 'He will not go behind his father's saying' critiques rigid conformity rather than praising wisdom."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc14",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.2.SIMILE_METAPHOR_FIGURATION"
+              ],
+              "prompt": "In lines 24–26 ('He is all pine and I am apple orchard. / My apple trees will never get across / And eat the cones under his pines'), the speaker's playful personification is meant to show that",
+              "choices": [
+                "apple orchards grow far more profitably than pine timber in New England",
+                "the stone barrier serves no practical need between their two properties",
+                "the neighbor secretly worries wild deer will ruin his valuable pine cones",
+                "fruit trees require heavy granite walls to survive winter ground-swells"
+              ],
+              "key": "B",
+              "rationale": "Absurdly imagining apple trees wandering over to eat pine cones—and later noting 'here there are no cows'—exposes the wall's practical pointlessness.",
+              "distractorNotes": {
+                "A": "No financial comparison between apples and pine lumber appears in the poem.",
+                "C": "Deer are never mentioned; the neighbor cites only his inherited proverb.",
+                "D": "Frosty ground-swell actively topples the wall rather than requiring it for tree survival."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc15",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY"
+              ],
+              "prompt": "Notice that in lines 30–36 the speaker never actually speaks his bold questions aloud—he only says 'I wonder / If I could put a notion in his head' and 'I could say \"Elves\"... I'd rather / He said it for himself.' What does this restraint reveal?",
+              "choices": [
+                "The speaker fears his neighbor will report him to town land inspectors.",
+                "The speaker forgot his witty objection before reaching the stone hill.",
+                "The speaker keeps verbal boundaries while doubting stone walls.",
+                "The speaker secretly agrees that good fences always guarantee friendship."
+              ],
+              "key": "C",
+              "rationale": "Keeping his playful interrogation internal—and wishing the neighbor would discover insight himself—creates rich irony: the skeptic maintains his own polite psychological wall even as he doubts stone ones.",
+              "distractorNotes": {
+                "A": "No town inspectors or legal penalties are hinted anywhere in the monologue.",
+                "B": "He formulates the entire 'walling in or walling out' inquiry crisply inside his mind.",
+                "D": "He explicitly questions why fences make good neighbors when there are no cows and casts the neighbor as moving in 'darkness.'"
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc16",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.5.EXTENDED_METAPHOR_CONCEIT"
+              ],
+              "prompt": "In lines 32–34 ('Before I built a wall I'd ask to know / What I was walling in or walling out, / And to whom I was like to give offence'), the wall expands symbolically beyond farm stones into",
+              "choices": [
+                "an engineering blueprint for constructing stronger New England barns",
+                "a literal historical monument commemorating colonial soldiers",
+                "a warning about seasonal hunters damaging rural pasture gates",
+                "any arbitrary boundary built without asking who it excludes"
+              ],
+              "key": "D",
+              "rationale": "Asking what is walled 'in' or 'out' and whom it might 'offence' turns the granite line into a quiet emblem for arbitrary human borders, traditions, and psychological defenses.",
+              "distractorNotes": {
+                "A": "The speaker asks ethical and relational questions ('to whom I was like to give offence'), not architectural ones.",
+                "B": "No colonial soldiers or war monuments appear in the poem.",
+                "C": "He already dismissed hunters' gaps as 'another thing' back in line 5."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc17",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "Why is ending the poem on the neighbor's repeated proverb—'He says again, \"Good fences make good neighbours.\"'—more resonant than ending on the speaker's own voice?",
+              "choices": [
+                "It leaves the clash between questioning intellect and stubborn custom unresolved.",
+                "It proves the speaker finally abandoned skepticism and adopted the proverb.",
+                "It confirms the neighbor successfully convinced the speaker to plant pine trees.",
+                "It signals that the two men decided never to mend the wall again."
+              ],
+              "key": "A",
+              "rationale": "Granting the neighbor's complacent cliché the final word underscores the durable weight of unexamined tradition—preserving productive tension instead of neat victory.",
+              "distractorNotes": {
+                "B": "Lines 41–44 mock how the neighbor 'likes having thought of it so well' without ever going 'behind his father's saying.'",
+                "C": "Neither man plans to alter his trees.",
+                "D": "The proverb reaffirms that the neighbor will insist on mending the wall every spring."
+              }
+            },
+            {
+              "id": "elit-mixed-2-mc18",
+              "stimulusId": "elit-mixed-2-s2",
+              "topics": [
+                "ELIT.2.POETIC_STRUCTURE_CONTRASTS"
+              ],
+              "prompt": "What does repeating the opening line ('Something there is that doesn't love a wall') at line 35 accomplish structurally?",
+              "choices": [
+                "It proves that mischievous woodland elves literally topple boulders at night.",
+                "It elevates natural frost-heaves into a broader principle questioning barriers.",
+                "It corrects an earlier claim that frozen ground leaves stone fences intact.",
+                "It marks the exact moment the neighbor agrees to dismantle the fence."
+              ],
+              "key": "B",
+              "rationale": "In line 1, the phrase points to winter frost-swell; returning in line 35 right after 'walling in or walling out,' it broadens nature's resistance into a deeper human and philosophical impulse against needless walls.",
+              "distractorNotes": {
+                "A": "Line 37 explicitly qualifies 'But it's not elves exactly.'",
+                "C": "Line 2 already credited 'the frozen-ground-swell' with spilling upper boulders.",
+                "D": "The neighbor never agrees to dismantle anything; he repeats his fence proverb at line 45."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

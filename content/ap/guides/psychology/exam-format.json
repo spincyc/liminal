@@ -1,0 +1,181 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® Psychology Exam runs and how to pace it",
+  "author": "psy-strategy-author",
+  "summary": "May 2027 redesigned five-unit AP® Psychology structure, 75 four-choice multiple-choice questions, Article Analysis (AAQ) and Evidence-Based (EBQ) free-response timing, no-calculator policy, raw-points conventions, and realistic pacing checkpoints.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The redesigned exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Under the redesigned five-unit framework effective through May 2027, the AP® Psychology Exam runs 2 hours 40 minutes (160 minutes total) and assesses five equally balanced content units—Biological Bases of Behavior, Cognition, Development and Learning, Social Psychology and Personality, and Mental and Physical Health—with scientific research methods, statistics, and APA ethical guidelines integrated throughout every unit."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Psychology Exam format. Source: College Board AP® Psychology exam overview pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Share of exam weight"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "75 four-choice (A–D) discrete and stimulus-based items",
+              "90",
+              "None",
+              "66.7%"
+            ],
+            [
+              "Section II: Free response",
+              "2 total: 1 Article Analysis Question (AAQ, ~25 min) and 1 Evidence-Based Question (EBQ, ~45 min)",
+              "70",
+              "None",
+              "33.3%"
+            ],
+            [
+              "Whole exam",
+              "75 multiple choice, 2 free response",
+              "160 (2 hr 40 min)",
+              "No calculator on either section",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published unit weighting ranges and Liminal practice-exam item allocation (75 MC total).",
+          "head": [
+            "Unit",
+            "Title",
+            "Published MC weight",
+            "Liminal practice exam count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Biological Bases of Behavior",
+              "15–25%",
+              "15 of 75 (20.0%)"
+            ],
+            [
+              "Unit 2",
+              "Cognition",
+              "15–25%",
+              "15 of 75 (20.0%)"
+            ],
+            [
+              "Unit 3",
+              "Development and Learning",
+              "15–25%",
+              "15 of 75 (20.0%)"
+            ],
+            [
+              "Unit 4",
+              "Social Psychology and Personality",
+              "15–25%",
+              "15 of 75 (20.0%)"
+            ],
+            [
+              "Unit 5",
+              "Mental and Physical Health",
+              "15–25%",
+              "15 of 75 (20.0%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Digital delivery: the actual examination is administered fully digitally in College Board's Bluebook app. Liminal practice examinations are formatted for clean print or screen practice.",
+            "No calculator and no formula sheet: statistical reasoning (mean, median, mode, range, normal-curve empirical percentages, standard deviation concepts, correlation r, and p < 0.05) is evaluated conceptually and with simple mental arithmetic.",
+            "Raw points only: Liminal scores Section I out of 75 raw points and Section II out of 14 raw points (7 points for the AAQ + 7 points for the EBQ). These are practice tallies and never convert to 1–5 AP® scores.",
+            "Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and where pacing breaks down",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Working clock checkpoints for a 160-minute practice sitting.",
+          "head": [
+            "Part",
+            "Target pace",
+            "Midpoint check",
+            "Finish line"
+          ],
+          "rows": [
+            [
+              "Section I (75 MC, 90 min)",
+              "1.2 min per item (~15 items every 18 min)",
+              "Item 38 by 45 min",
+              "Item 75 by 85 min (5 min flag review)"
+            ],
+            [
+              "Section II Q1: AAQ (7 pts, 25 min)",
+              "5 min close reading + 20 min concise responses",
+              "Parts (a)–(d) done by 15 min",
+              "Move on strictly at 25 min"
+            ],
+            [
+              "Section II Q2: EBQ (7 pts, 45 min)",
+              "10 min reading 3 sources & outlining + 32 min writing + 3 min check",
+              "Claim + Source 1 paragraph done by 28 min",
+              "Finish Source 2 + proofread by 45 min"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 38 minutes polishing the AAQ and leaving only 32 minutes to read three full research summaries and write an Evidence-Based Question.",
+          "fix": "Respect the 25-minute hard cap on the AAQ. Each AAQ rubric row earns credit in two clear, direct sentences—brevity with exact variables, numbers, and concept links protects your 45-minute EBQ reading window."
+        },
+        {
+          "type": "trap",
+          "text": "Rushing through Section I at 40 seconds per item and finishing 35 minutes early with avoidable misreadings of 'not,' 'except,' or reversed axes.",
+          "fix": "Aim for deliberate 65–75 second reads on vignette stems. Unused Section I minutes cannot roll over into Section II, so spend your time checking stimuli and distractor contrasts."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to take and log a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Research methods, statistics, and APA ethics guide",
+              "ref": "guide:research-methods-and-ethics"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Multiple-choice strategy guide",
+              "ref": "guide:multiple-choice-methods"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

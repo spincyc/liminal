@@ -1,0 +1,160 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "fr-synthesis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Synthesis Essay (Q1)",
+  "author": "elang-fr-author",
+  "directions": "This Synthesis workshop contains 2 complete six-source essay prompts (110 minutes total; 55 minutes each, including 15 minutes of reading and source clustering plus 40 minutes of writing). No calculator or outside reference is permitted. Synthesize at least three distinct sources per essay—putting sources in conversation rather than summarizing them sequentially. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "figures": [
+    {
+      "id": "elang-fr-synthesis-f1",
+      "alt": "Vertical bar chart titled Four-Day School Week: Category Savings vs. Total Budget Impact showing simulated 5-year annual cost reductions across 40 public districts: Bus Fuel and Fleet Maintenance 14.2%, Substitute Staffing 11.4%, Building Utilities 8.6%, and Total District Budget 1.8%, with a footer noting that salaries (~78% of total budget) remain fixed.",
+      "caption": "Source F (Question 1): Simulated 5-year review of annual budget savings in 40 districts adopting four-day schedules."
+    },
+    {
+      "id": "elang-fr-synthesis-f2",
+      "alt": "Line graph titled Mean July Afternoon Surface Temperature by Neighborhood Tree Canopy across 60 simulated metropolitan census tracts: 5% canopy at 104°F, 15% canopy at 99°F, 25% canopy at 94°F, 35% canopy at 90°F, and 45% canopy at 87°F, with a callout highlighting a −10°F cooling gain between 5% and 25% canopy.",
+      "caption": "Source F (Question 2): Simulated July afternoon surface temperature across neighborhood tree-canopy levels."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "elang-fr-synthesis-s1",
+      "title": "Synthesis Packet 1: Four-Day Instructional Weeks in Public School Districts (Original Practice Sources A–F)",
+      "text": "Note: Sources A through F are original simulated practice documents authored by Liminal for exam preparation.\n\nSource A (Rural Superintendent Alliance Policy Brief, 2025): Across forty-two geographically dispersed districts surveyed since 2020, shifting from five 7-hour days to four 8.5-hour days cut teacher vacancy rates by nearly a third. Rural superintendents report that a predictable three-day weekend attracts experienced educators away from higher-paying suburban systems and allows buses serving 60-mile routes to idle one weekday each week. When districts cannot raise local property taxes, schedule flexibility becomes the most realistic tool for retaining qualified faculty.\n\nSource B (Educational Policy Analytics Working Paper, 2025): Longitudinal comparisons of elementary and middle-school cohorts over four years reveal modest but statistically consistent declines in mathematics and reading growth among third- through sixth-graders in four-day districts, especially when total annual instructional hours dip even slightly. Younger students exhibit measurable attention fatigue during the final ninety minutes of an 8.5-hour instructional block. Researchers caution that high-school schedules absorb longer periods far better than early-elementary classrooms.\n\nSource C (Working Families Childcare Coalition Survey, 2024): In a regional survey of 1,800 households with children under age twelve, 61% of hourly shift workers reported paying between $140 and $260 per month in added off-day childcare costs or cutting paid work hours after their district eliminated Fridays. Families with flexible salaried jobs adapted readily, whereas single-parent retail, healthcare, and hospitality workers bore an uncompensated financial penalty.\n\nSource D (Regional Student Nutrition and Welfare Report, 2025): Public schools serve as the primary reliable food and supervision network for low-income children. Districts that closed buildings completely on Mondays or Fridays recorded a 19% drop in weekly subsidized meal participation unless they funded community drop-in centers—which themselves eroded much of the anticipated operational savings. Coaches and counselors also noted steeper isolation among students lacking home internet or safe neighborhood recreation.\n\nSource E (Oak Valley High School Student and Faculty Focus Group Transcript, 2024): Student panelist: 'Having Fridays off let me schedule dental appointments without missing AP calculus, work an eight-hour shift at the hardware store, and finish lab reports before Sunday night.' Science department chair: 'Our teachers use two Fridays a month for paid collaborative curriculum review and grading; burnout dropped dramatically, and Monday attendance actually rose by four percentage points.'\n\nSource F (Municipal Education Finance Review — Visual Chart, 2025): Examine the bar chart below reporting five-year median annual savings by budget category versus total district operating budget across forty simulated districts adopting four-day schedules.",
+      "figureIds": [
+        "elang-fr-synthesis-f1"
+      ]
+    },
+    {
+      "id": "elang-fr-synthesis-s2",
+      "title": "Synthesis Packet 2: Urban Tree Canopies vs. Dense Infill Housing (Original Practice Sources A–F)",
+      "text": "Note: Sources A through F are original simulated practice documents authored by Liminal for exam preparation.\n\nSource A (Urban Climatology Bulletin, 2025): Paved parking surfaces and dark roofs trap solar heat well past midnight, raising summertime mortality risk for elderly and asthmatic residents during multi-day heat waves. Mature street trees cool surrounding blocks through both direct shade and evapotranspiration while intercepting up to 35% of heavy storm runoff before it overwhelms aging combined sewers. Because cooling concentrates within a few hundred feet of canopy cover, regional parks on the urban fringe cannot substitute for neighborhood-level shade.\n\nSource B (Metropolitan Housing Affordability Institute Brief, 2025): Over the past decade, median apartment rents in growing mid-sized cities rose twice as fast as household wages largely because zoning rules restricted multifamily infill housing. When environmental review rules block four-story apartment buildings on underused urban lots to preserve isolated mature trees, new households are pushed twenty miles outward into car-dependent subdivisions that clear hundreds of acres of intact forest and double per-capita commuting emissions.\n\nSource C (Neighborhood Health and Equity Initiative Commentary, 2024): Historical land-use maps show a stark shade gap: formerly industrial and lower-income residential neighborhoods average 11% tree canopy compared with 38% in affluent hillside districts. Pediatric asthma hospitalizations and emergency heat-illness visits mirror that canopy gap closely. Advocates argue that cities cannot treat urban forestry as a decorative amenity while low-income blocks endure surface temperatures fifteen degrees hotter than wealthier zip codes.\n\nSource D (City Zoning and Land-Use Commission Design Report, 2025): Treating dense housing and urban greenery as a binary choice reflects outdated lot templates. Cities that eliminate mandatory surface parking minimums can convert asphalt lots into mid-rise housing while dedicating 20% of the reclaimed ground plane to courtyard soil volumes, bioswales, and native street canopies. Paired with adaptive reuse of vacant commercial strips, infill growth can increase both housing units and total permeable green cover simultaneously.\n\nSource E (Municipal Forestry Maintenance Memorandum, 2024): Planting ceremonial saplings without dedicated upkeep wastes public funds: nearly 32% of street trees planted without three-year irrigation contracts die before reaching shade-bearing maturity. Mature trees in narrow concrete cut-outs also require recurring pruning and root-barrier maintenance to prevent buckled sidewalks and power-line outages, costing cities roughly $65 to $110 per tree annually across a forty-year lifespan.\n\nSource F (Metropolitan Thermal Mapping Project — Visual Chart, 2025): Examine the line graph below comparing neighborhood tree-canopy cover (%) against mean July afternoon surface temperature (°F) across sixty simulated metropolitan census tracts.",
+      "figureIds": [
+        "elang-fr-synthesis-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Synthesis Essays",
+          "minutes": 110,
+          "calculator": "none",
+          "directions": "Spend approximately 15 minutes reading and planning followed by 40 minutes drafting each Synthesis essay (55 minutes per prompt). Cite at least three distinct sources cleanly (for example, Source A, Source F) in each response.",
+          "items": [
+            {
+              "id": "elang-fr-synthesis-fr1",
+              "type": "SYN",
+              "stimulusId": "elang-fr-synthesis-s1",
+              "topics": [
+                "ELANG.2.SYNTHESIS_SOURCE_INTEGRATION",
+                "ELANG.2.DEFENSIBLE_THESIS",
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Rising staffing shortages and tight municipal budgets have prompted a growing number of public school districts to replace the traditional five-day instructional week with a four-day schedule featuring longer daily hours. Carefully read Sources A through F in Synthesis Packet 1 above, including the visual chart in Source F.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Synthesize material from at least three of the sources and develop your position on whether—and under what conditions—public school districts should adopt a four-day instructional week. Your argument should be central; the sources should support and complicate your line of reasoning rather than replacing it.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Presents a defensible, specific position on adopting four-day instructional weeks (for example, opposing blanket adoption due to childcare/meal equity or recommending grade-differentiated/supported rural adoption) rather than merely listing pros and cons."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Incorporates relevant material from at least two provided sources connected to the four-day schedule debate."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Source Threshold & Specifics (2 of 4): Accurately cites specific details from at least three distinct sources (A–F), including concrete stakeholder evidence or accurate chart figures."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Line-of-Reasoning Commentary (3 of 4): Consistently explains HOW the selected evidence supports or qualifies claims within a clear line of reasoning rather than merely summarizing one source per paragraph."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Sustained Source Conversation (4 of 4): Integrates sources in active conversation throughout—such as contrasting Source A's bus-fuel claims against Source F's 1.8% total-budget savings, or weighing Source E's high-school benefits against Source B's elementary fatigue and Sources C–D's equity burdens."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains complexity across the essay—for instance, exposing the fiscal denominator illusion in Source F, distinguishing rural high-school flexibility from elementary childcare/nutrition infrastructure, or employing persuasive, varied prose."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Although four-day school weeks can help geographically isolated districts retain faculty and give high-school students valuable scheduling autonomy, public districts should reject blanket four-day schedules because their overall budget savings are negligible while imposing severe childcare, nutritional, and early-elementary learning burdens on working-class families.\n\nModel Line of Reasoning Outline:\n1. Dismantling the Fiscal Illusion (Sources A and F): Concede Source A's recruitment benefits for remote rural districts with 60-mile bus routes, yet expose the fiscal myth using Source F—while bus fuel drops 14.2% and utilities fall 8.6%, fixed teacher salaries (~78% of budgets) cap total operating savings at just 1.8%. Thus cost-cutting alone cannot justify restructuring family life.\n2. Disproportionate Family and Nutrition Burdens (Sources C and D): Show how that tiny 1.8% district savings shifts steep uncompensated costs onto hourly families (61% facing $140–$260 monthly childcare expenses or lost wages in Source C) and slashes subsidized meal access by 19% unless districts pay for fifth-day care centers that wipe out savings altogether (Source D).\n3. Grade-Level Nuance and Productive Qualification (Sources B and E): Contrast high-school autonomy and collaborative planning gains (Source E) with elementary attention fatigue and math/reading dips during 8.5-hour days (Source B). Conclude that if remote districts adopt alternative calendars to curb vacancies (Source A), they must limit them to secondary grades or pair them with funded fifth-day meal and enrichment hubs.",
+                  "steps": [
+                    "Check Row A: Does your thesis take an arguable stance on adopting four-day weeks (with clear conditions if qualified)?",
+                    "Check Source Count & Accuracy: Did you cite at least 3 distinct sources cleanly and distinguish Source F's category savings (14.2% fuel) from its 1.8% total-budget figure?",
+                    "Check Synthesis vs. Summary: Do at least two body paragraphs combine two or more sources inside the same claim?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elang-fr-synthesis-fr2",
+              "type": "SYN",
+              "stimulusId": "elang-fr-synthesis-s2",
+              "topics": [
+                "ELANG.2.SYNTHESIS_SOURCE_INTEGRATION",
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING",
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Rapidly growing metropolitan areas face mounting tension between expanding urban tree canopies to combat extreme summer heat and constructing denser infill housing to curb soaring rents. Carefully read Sources A through F in Synthesis Packet 2 above, including the thermal graph in Source F.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Synthesize material from at least three of the sources and develop your position on how municipal planners should balance urban tree canopies and dense infill housing. Make your own argument central, using the sources to substantiate, test, and qualify your reasoning.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Advances a defensible, specific thesis proposing how cities should prioritize or integrate urban canopies and infill housing rather than merely stating that both are important."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Draws relevant evidence from at least two sources addressing housing density, urban heat, equity, zoning, or maintenance."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Source Threshold & Specifics (2 of 4): Accurately integrates specific evidence from at least three distinct sources (A–F), citing concrete figures or policy mechanisms."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Line-of-Reasoning Commentary (3 of 4): Consistently explains how evidence builds a unified argument rather than summarizing individual sources in sequence."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Sustained Source Conversation (4 of 4): Synthesizes sources in dialogue throughout—such as pairing Source F's steep −10°F cooling gain from 5% to 25% canopy with Source C's 11%-vs.-38% equity gap, while reconciling Source B's regional sprawl warning via Source D's parking-lot redevelopment and Source E's maintenance funding."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains nuanced complexity—reframing the false binary between trees and density through land-use reform, weighing diminishing marginal cooling returns (Source F) alongside long-term upkeep (Source E), or crafting incisive prose."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Rather than pitting urban shade against affordable apartments, city planners should accelerate dense infill housing on reclaimed surface parking lots and vacant commercial strips while funding dedicated tree-canopy expansion and multi-year upkeep specifically in low-canopy, heat-vulnerable neighborhoods.\n\nModel Line of Reasoning Outline:\n1. Rejecting the False Binary (Sources B and D): Show via Source B that blocking urban mid-rise apartments to protect isolated lots accelerates suburban sprawl, destroying far larger regional forests and doubling commuting emissions. Pair Source D directly with Source B to prove that eliminating parking minimums frees asphalt acreage for BOTH multifamily housing and permeable courtyard canopies.\n2. Targeting Canopy Where Marginal Cooling and Equity Peak (Sources A, C, and F): Use Source F's curve quantitatively—raising canopy from 5% to 25% slashes July surface temperatures by 10°F (104°F to 94°F), whereas moving from 35% to 45% yields only a 3°F drop. Connect that diminishing-return curve directly to Source C (low-income blocks average 11% canopy vs. 38% in affluent hills) and Source A (cooling stays hyper-local) to argue for targeted equity planting.\n3. Funding Survival, Not Ceremonial Saplings (Source E): Qualify canopy expansion with Source E's operational warning—32% of unwatered street trees die early and mature trees need $65–$110 annual maintenance. Conclude that sustainable urban climate policy pairs dense transit-accessible infill with funded, maintained green corridors where heat risk is severest.",
+                  "steps": [
+                    "Check Row A: Does your thesis move beyond 'cities need both trees and homes' to a concrete balancing principle?",
+                    "Check Visual Reading: Did you extract the nonlinear cooling return from Source F (steepest drop between 5% and 25% canopy) and connect it to Source C's equity gap?",
+                    "Check Trade-Offs: Did you address both regional sprawl (Source B) and ongoing maintenance costs (Source E)?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

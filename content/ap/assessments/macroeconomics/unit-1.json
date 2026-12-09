@@ -1,0 +1,595 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Basic Economic Concepts",
+  "author": "mac-author",
+  "directions": "This original practice unit test reports raw points only. A four-function calculator is allowed throughout both sections, and no formula sheet is provided. On free-response questions, label every axis, curve, equilibrium, and shift clearly and show all calculation steps.",
+  "figures": [
+    {
+      "id": "mac-u1-f1",
+      "alt": "Bowed-out production possibilities curve for Veridia with Solar Panels (thousands) on the horizontal axis from 0 to 100 and Electric Buses (hundreds) on the vertical axis from 0 to 100. The curve runs from (0, 80) through points A at (0, 80), B at (40, 69), and C at (64, 48) to (80, 0). Point D sits inside the curve at (40, 30), and point E sits outside the curve at (75, 72)."
+    },
+    {
+      "id": "mac-u1-f2",
+      "alt": "Competitive market graph for grid-scale batteries with Quantity (thousands of units) from 0 to 100 on the horizontal axis and Price ($ per kWh) from 0 to 100 on the vertical axis. Downward-sloping demand D_1 runs from (10, 90) to (90, 10) and upward-sloping supply S_1 runs from (10, 10) to (90, 90), intersecting at equilibrium E (50, 50). A horizontal dashed line at $30 is labeled P_c = $30, crossing S_1 at quantity 30 and D_1 at quantity 70."
+    },
+    {
+      "id": "mac-u1-f3",
+      "alt": "Completed PPC graph for Solaria showing Industrial Robots on the horizontal axis and Grain on the vertical axis. Bowed-out curve PPC_1 runs from (0, 80) to (80, 0) with point X on PPC_1 and point U inside PPC_1. Dashed curve PPC_2 keeps the vertical intercept at 80 and pivots outward along the horizontal axis to 110 with an arrow from PPC_1 to PPC_2."
+    },
+    {
+      "id": "mac-u1-f4",
+      "alt": "Completed supply and demand graph for roasted coffee beans showing D_1 shifting right to dashed D_2 and S_1 shifting left to dashed S_2. Initial equilibrium (Q_1, P_1) moves to new equilibrium (Q_2, P_2) at a clearly higher price P_2 and nearly unchanged quantity Q_2."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "mac-u1-s1",
+      "title": "Daily Production Possibilities for Northia and Southia",
+      "text": "Questions 5 and 6 refer to the table below, which gives the maximum daily production of drones or wind turbines for two economies with constant opportunity costs.\n\n| Country | Drones (units) | Wind Turbines (units) |\n| --- | --- | --- |\n| Northia | 40 | 20 |\n| Southia | 30 | 10 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mac-u1-mc01",
+              "prompt": "Elena can either work a 6-hour weekend shift paying $18 per hour or attend a Saturday coding seminar with a $120 registration fee. Both options require her to pay $25 for lunch, which she would buy either way. What is Elena's total opportunity cost of attending the coding seminar?",
+              "choices": [
+                "$108",
+                "$120",
+                "$145",
+                "$228",
+                "$253"
+              ],
+              "key": "D",
+              "rationale": "Total opportunity cost equals explicit costs unique to the choice plus implicit forgone earnings: $120 + (6 × $18) = $120 + $108 = $228. Because Elena spends $25 on lunch under either option, lunch is not a differential cost.",
+              "distractorNotes": {
+                "A": "Counts only the forgone wages (6 hours × $18) and ignores the $120 explicit seminar registration fee.",
+                "B": "Counts only the explicit registration fee and omits the $108 in forgone wages from the missed shift.",
+                "C": "Adds the registration fee and the unavoidable $25 lunch expense while omitting forgone wages.",
+                "E": "Incorrectly includes the $25 lunch expense, which is incurred under both alternatives and therefore is not an opportunity cost of the seminar."
+              },
+              "topics": [
+                "MAC.1.SCARCITY_OPPORTUNITY_COST"
+              ]
+            },
+            {
+              "id": "mac-u1-mc02",
+              "prompt": "Why does scarcity exist in every society regardless of its wealth or technological advancement?",
+              "choices": [
+                "Governments consistently restrict industrial production below full employment to stabilize consumer price levels.",
+                "Human wants for goods and services exceed the limited productive resources available to satisfy them.",
+                "Most economies rely exclusively on command allocation rather than market prices to distribute scarce capital goods.",
+                "Consumers routinely fail to save enough disposable income to fund long-run replacement of depreciating factories.",
+                "Shortages occur whenever equilibrium prices rise above average household incomes in competitive retail markets."
+              ],
+              "key": "B",
+              "rationale": "Scarcity is the fundamental economic condition arising because human wants are virtually unlimited whereas land, labor, capital, and entrepreneurship are finite.",
+              "distractorNotes": {
+                "A": "Scarcity arises from finite resources relative to unlimited wants, not from deliberate policy restrictions on output.",
+                "C": "Market, command, and mixed economies all confront scarcity because resources are finite under every system.",
+                "D": "Insufficient saving can slow capital growth, yet even high-saving economies face scarcity of time, land, and labor.",
+                "E": "Confuses a temporary market shortage at a below-equilibrium price with the universal economic condition of scarcity."
+              },
+              "topics": [
+                "MAC.1.SCARCITY_OPPORTUNITY_COST"
+              ]
+            },
+            {
+              "id": "mac-u1-mc03",
+              "prompt": "Refer to Veridia's production possibilities curve above. Which statement accurately describes points D and E relative to the frontier?",
+              "choices": [
+                "Point D is unattainable without foreign trade, whereas point E reflects productive efficiency at full employment.",
+                "Point E can be reached immediately if Veridia's central bank lowers nominal interest rates to stimulate short-run spending.",
+                "Both point D and point E represent productively efficient allocations that differ only in society's preference for capital.",
+                "Moving from point D to point B requires Veridia to sacrifice electric buses in order to produce additional solar panels.",
+                "Point D indicates unemployed or inefficiently used resources, while point E is unattainable with current resources and technology."
+              ],
+              "key": "E",
+              "rationale": "Point D lies inside the PPC, showing idle or misallocated resources (attainable but inefficient). Point E lies beyond the PPC and cannot be produced with existing inputs and technology.",
+              "distractorNotes": {
+                "A": "Reverses interior and exterior points: interior points are attainable but inefficient, while exterior points are unattainable.",
+                "B": "Higher aggregate demand can move an economy from an interior point toward the frontier, but cannot achieve a point outside current productive capacity.",
+                "C": "Only points directly on the curve (A, B, and C) achieve productive efficiency; neither D nor E lies on the PPC.",
+                "D": "Because point D lies strictly inside the PPC, moving outward to point B increases both electric buses and solar panels with zero sacrifice."
+              },
+              "topics": [
+                "MAC.1.PPC_PRODUCTION_FRONTIERS"
+              ],
+              "figureIds": [
+                "mac-u1-f1"
+              ]
+            },
+            {
+              "id": "mac-u1-mc04",
+              "prompt": "Veridia's production possibilities curve is bowed outward (concave to the origin). What economic principle explains this bowed-out shape?",
+              "choices": [
+                "Every unit of labor and machinery is equally productive in manufacturing electric buses and assembling solar panels.",
+                "Total factor productivity rises automatically whenever an economy concentrates all resources in a single manufacturing sector.",
+                "Resources are specialized, so shifting inputs from electric buses to solar panels incurs increasing opportunity costs.",
+                "Consumer demand for electric buses declines at an accelerating rate whenever households purchase more solar panels.",
+                "Economies of scale guarantee that each additional thousand solar panels requires giving up fewer electric buses than before."
+              ],
+              "key": "C",
+              "rationale": "A concave (bowed-out) PPC reflects the law of increasing opportunity cost: because inputs are not equally well suited to producing both goods, expanding one good requires pulling progressively less-adapted resources away from the other.",
+              "distractorNotes": {
+                "A": "Perfectly adaptable resources generate constant opportunity cost and a straight-line PPC, not a bowed-out curve.",
+                "B": "Complete specialization along a fixed PPC forces less-suited resources into that sector, raising rather than lowering marginal sacrifice.",
+                "D": "The PPC reflects production capabilities and resource suitability, not consumer demand preferences.",
+                "E": "Giving up fewer buses per extra solar panel would reflect decreasing opportunity cost (a convex curve bowed inward)."
+              },
+              "topics": [
+                "MAC.1.PPC_PRODUCTION_FRONTIERS"
+              ],
+              "figureIds": [
+                "mac-u1-f1"
+              ]
+            },
+            {
+              "id": "mac-u1-mc05",
+              "prompt": "Based on the daily production table for Northia and Southia, which country holds the comparative advantage in wind turbines, and what is its opportunity cost of producing 1 wind turbine?",
+              "choices": [
+                "Northia, at an opportunity cost of 2 drones per wind turbine",
+                "Southia, at an opportunity cost of 3 drones per wind turbine",
+                "Southia, at an opportunity cost of 1/3 drone per wind turbine",
+                "Northia, at an opportunity cost of 0.5 drone per wind turbine",
+                "Neither country, because Northia has an absolute advantage in producing both drones and wind turbines"
+              ],
+              "key": "A",
+              "rationale": "In Northia, 1 wind turbine costs 40/20 = 2 drones. In Southia, 1 wind turbine costs 30/10 = 3 drones. Because 2 < 3, Northia has the lower opportunity cost and therefore the comparative advantage in wind turbines.",
+              "distractorNotes": {
+                "B": "Correctly computes Southia's cost (30/10 = 3 drones), but 3 exceeds Northia's cost of 2, so Northia has the comparative advantage.",
+                "C": "Inverts Southia's ratio (10/30 = 1/3 turbine per drone) and misassigns comparative advantage in turbines.",
+                "D": "Inverts the ratio: 20/40 = 0.5 is Northia's opportunity cost of 1 drone (in turbines), not of 1 turbine.",
+                "E": "Absolute advantage in both goods does not eliminate comparative advantage; opportunity-cost ratios still differ (2 vs. 3)."
+              },
+              "topics": [
+                "MAC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ],
+              "stimulusId": "mac-u1-s1"
+            },
+            {
+              "id": "mac-u1-mc06",
+              "prompt": "If Northia and Southia each specialize completely according to comparative advantage, which terms of trade would benefit BOTH countries?",
+              "choices": [
+                "1 wind turbine exchanged for 2.5 drones",
+                "1 wind turbine exchanged for 2.0 drones",
+                "1 wind turbine exchanged for 3.5 drones",
+                "1 drone exchanged for 0.6 wind turbine",
+                "1 wind turbine exchanged for 1.5 drones"
+              ],
+              "key": "A",
+              "rationale": "Mutually beneficial terms of trade for 1 wind turbine must lie strictly between Northia's opportunity cost (2 drones) and Southia's opportunity cost (3 drones). Only 2.5 drones per wind turbine satisfies 2 < 2.5 < 3.",
+              "distractorNotes": {
+                "B": "At 2.0 drones per turbine, Northia merely breaks even relative to domestic production and gains nothing from trade.",
+                "C": "At 3.5 drones per turbine, Southia pays more than its domestic cost of 3 drones per turbine and would refuse to import turbines.",
+                "D": "This implies 1 turbine trades for 1/0.6 ≈ 1.67 drones, which falls below Northia's minimum acceptable price of 2 drones.",
+                "E": "At 1.5 drones per turbine, Northia receives less than its own opportunity cost of 2 drones and would refuse to export turbines."
+              },
+              "topics": [
+                "MAC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ],
+              "stimulusId": "mac-u1-s1"
+            },
+            {
+              "id": "mac-u1-mc07",
+              "prompt": "The table below shows the labor hours required to produce 1 unit of each good in Kestrelia and Maris.\n\n| Country | Hours per Tablet | Hours per Scanner |\n| --- | --- | --- |\n| Kestrelia | 4 | 12 |\n| Maris | 6 | 12 |\n\nWhich statement about absolute and comparative advantage is correct?",
+              "choices": [
+                "Maris has a comparative advantage in tablets because its opportunity cost is 0.5 scanner versus 1/3 scanner in Kestrelia.",
+                "Kestrelia has an absolute advantage in both goods and therefore holds a comparative advantage in scanners as well.",
+                "Maris has an absolute advantage in tablets because it allocates more labor hours per unit than Kestrelia does.",
+                "Kestrelia has an absolute advantage in tablets and a comparative advantage in tablets, while Maris has a comparative advantage in scanners.",
+                "No mutually beneficial trade is possible because both economies need exactly 12 hours to assemble one scanner."
+              ],
+              "key": "D",
+              "rationale": "In an input problem, OC(good) = hours for good / hours for alternative. Kestrelia: 1 tablet = 4/12 = 1/3 scanner, 1 scanner = 12/4 = 3 tablets. Maris: 1 tablet = 6/12 = 1/2 scanner, 1 scanner = 12/6 = 2 tablets. Kestrelia uses fewer hours for tablets (4 < 6) and has lower OC in tablets (1/3 < 1/2); Maris has lower OC in scanners (2 < 3).",
+              "distractorNotes": {
+                "A": "Comparative advantage belongs to the lower opportunity cost; 1/3 < 0.5, so Kestrelia holds the comparative advantage in tablets.",
+                "B": "Both countries take 12 hours per scanner (tied in absolute terms), and Kestrelia's cost of a scanner (3 tablets) exceeds Maris's (2 tablets).",
+                "C": "In an input table, fewer labor hours per unit — not more — indicates absolute advantage.",
+                "E": "Equal input requirements in one good still leave different opportunity-cost ratios (3 vs. 2 tablets per scanner), enabling gains from trade."
+              },
+              "topics": [
+                "MAC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ]
+            },
+            {
+              "id": "mac-u1-mc08",
+              "prompt": "An economy currently chooses a point on its bowed-out production possibilities curve that devotes a much larger share of resources to new factory equipment and engineering education than to immediate consumer recreation. Compared with choosing a consumer-heavy point on the same curve, what is the primary long-run consequence?",
+              "choices": [
+                "The economy will immediately jump outside its current production possibilities curve during the present year.",
+                "Current unemployment will rise above the natural rate because fewer consumer goods are being manufactured.",
+                "The economy's production possibilities curve will shift outward faster over future decades.",
+                "The opportunity cost of producing consumer goods will permanently fall to zero as factories expand.",
+                "The slope of the production possibilities curve will flatten into a horizontal line at full employment."
+              ],
+              "key": "C",
+              "rationale": "Devoting more current production to physical capital (factory equipment) and human capital (education) expands future productive resources, shifting the PPC farther outward over time.",
+              "distractorNotes": {
+                "A": "Accumulating capital and human capital shifts productive capacity outward over time, not instantaneously in the current period.",
+                "B": "Any point on the PPC already employs all available resources fully; choosing capital over consumption changes output composition, not employment.",
+                "D": "Even after outward growth, finite resources mean producing more of one good on the new PPC still entails positive opportunity cost.",
+                "E": "Capital accumulation expands capacity outward rather than eliminating resource specialization or creating a horizontal frontier."
+              },
+              "topics": [
+                "MAC.1.PPC_PRODUCTION_FRONTIERS"
+              ]
+            },
+            {
+              "id": "mac-u1-mc09",
+              "prompt": "Suppose municipal commuter rail passes and downtown parking permits are substitutes, while electric scooters and helmet locks are complements. If the price of commuter rail passes rises sharply, what happens in the market for downtown parking permits?",
+              "choices": [
+                "Quantity demanded of downtown parking permits increases along a fixed demand curve while equilibrium price falls.",
+                "Demand for downtown parking permits shifts right, raising both equilibrium price and equilibrium quantity.",
+                "Supply of downtown parking permits shifts right, lowering equilibrium price and increasing equilibrium quantity.",
+                "Demand for downtown parking permits shifts left, reducing both equilibrium price and equilibrium quantity.",
+                "Equilibrium price of downtown parking permits rises while equilibrium quantity falls due to higher commuter costs."
+              ],
+              "key": "B",
+              "rationale": "When the price of a substitute (rail passes) rises, commuters switch toward driving, shifting the demand curve for downtown parking permits rightward and increasing both equilibrium price and quantity.",
+              "distractorNotes": {
+                "A": "A change in the price of a related good shifts the entire demand curve rather than causing a movement along a fixed demand curve.",
+                "C": "Higher rail pass prices affect commuters' demand for substitute parking, not the physical supply cost of parking lots.",
+                "D": "A leftward demand shift would occur if rail passes and parking permits were complements rather than substitutes.",
+                "E": "A rightward shift of demand along an upward-sloping supply curve raises both equilibrium price and equilibrium quantity."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mac-u1-mc10",
+              "prompt": "Which change would cause a movement downward along a fixed demand curve for bottled sparkling water rather than a shift of the demand curve itself?",
+              "choices": [
+                "A popular nutrition study praising sparkling water as a healthier substitute for sweetened soda",
+                "A 15% increase in average household incomes across the region, assuming sparkling water is a normal good",
+                "A steep reduction in the retail price of flavored iced tea, a close substitute for sparkling water",
+                "Widespread expectations among shoppers that sparkling water prices will double next month",
+                "A drop in aluminum can costs that expands market supply and lowers the retail price of sparkling water"
+              ],
+              "key": "E",
+              "rationale": "Only a change in the good's own price — here triggered by a rightward shift in supply from cheaper aluminum cans — causes a movement along a fixed demand curve (an increase in quantity demanded).",
+              "distractorNotes": {
+                "A": "A change in consumer tastes and preferences shifts the entire demand curve for sparkling water to the right.",
+                "B": "Higher consumer income shifts the demand curve for a normal good rightward rather than moving along a fixed curve.",
+                "C": "A price change in a substitute good shifts the demand curve for sparkling water leftward.",
+                "D": "Expected higher future prices increase current demand, shifting the entire demand curve rightward today."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mac-u1-mc11",
+              "prompt": "In the competitive market for oat milk, two events occur simultaneously: (1) a severe drought sharply raises the price of raw oats, and (2) consumer preference for plant-based beverages grows substantially. What are the unambiguous and indeterminate effects on the equilibrium price and quantity of oat milk?",
+              "choices": [
+                "Equilibrium price definitely increases, while the change in equilibrium quantity is indeterminate.",
+                "Equilibrium price definitely decreases, while equilibrium quantity definitely increases.",
+                "Both equilibrium price and equilibrium quantity definitely increase regardless of shift magnitudes.",
+                "Equilibrium quantity definitely decreases, while the change in equilibrium price is indeterminate.",
+                "Equilibrium quantity definitely increases, while the change in equilibrium price is indeterminate."
+              ],
+              "key": "A",
+              "rationale": "Higher input costs shift supply left (P ↑, Q ↓), and stronger tastes shift demand right (P ↑, Q ↑). Both shifts push equilibrium price up, while their opposing effects on quantity leave the net change in quantity indeterminate.",
+              "distractorNotes": {
+                "B": "Both leftward supply and rightward demand push equilibrium price upward, never downward.",
+                "C": "Quantity rises only if the demand shift outweighs the supply contraction; otherwise quantity falls or stays unchanged.",
+                "D": "Both shifts push price higher unambiguously, while their opposing impacts on quantity make quantity indeterminate.",
+                "E": "Rightward demand raises quantity while leftward supply lowers quantity, so quantity — not price — is indeterminate."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mac-u1-mc12",
+              "prompt": "Refer to the market graph for grid-scale batteries above. If regulators impose a binding price ceiling of $30 per kWh, what disequilibrium results in the market?",
+              "choices": [
+                "A shortage of 20 thousand units",
+                "A surplus of 20 thousand units",
+                "A shortage of 70 thousand units",
+                "A surplus of 40 thousand units",
+                "A shortage of 40 thousand units"
+              ],
+              "key": "E",
+              "rationale": "At the binding ceiling of $30 per kWh, the demand curve gives Q_d = 70 thousand units and the supply curve gives Q_s = 30 thousand units. Because Q_d > Q_s, there is a shortage of 70 − 30 = 40 thousand units.",
+              "distractorNotes": {
+                "A": "Measures only the gap between equilibrium quantity (50) and quantity supplied (30), forgetting that quantity demanded rises to 70.",
+                "B": "A price ceiling set below the $50 equilibrium creates excess demand (a shortage), not excess supply (a surplus).",
+                "C": "Reports total quantity demanded at $30 (70 thousand) without subtracting the 30 thousand units still supplied by firms.",
+                "D": "Correctly finds the 40-thousand-unit gap between 70 and 30, but mislabels excess demand below equilibrium as a surplus."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ],
+              "figureIds": [
+                "mac-u1-f2"
+              ]
+            },
+            {
+              "id": "mac-u1-mc13",
+              "prompt": "Suppose a market initially clears at $40 per unit. If a persistent surplus emerges at a regulated price of $52 per unit, which statement best describes the policy and market pressure?",
+              "choices": [
+                "A binding price ceiling at $52 holds price above equilibrium and causes buyers to queue for scarce output.",
+                "A binding price floor at $52 keeps price above equilibrium, creating downward pressure that the floor prevents from clearing.",
+                "A non-binding price floor at $52 leaves quantity supplied equal to quantity demanded at the $40 market price.",
+                "A binding price floor at $52 shifts the supply curve leftward until the entire surplus disappears automatically.",
+                "A binding price ceiling at $52 forces firms to expand production beyond quantity demanded to stabilize revenue."
+              ],
+              "key": "B",
+              "rationale": "A minimum legal price (price floor) set above equilibrium ($52 > $40) is binding, causing Q_s > Q_d (a surplus) and blocking price from falling back toward $40.",
+              "distractorNotes": {
+                "A": "A ceiling caps price from above; at $52 above the $40 equilibrium, a price ceiling would be non-binding and cause no surplus.",
+                "C": "A price floor set above the $40 equilibrium is binding, forcing transactions to remain at $52 where Q_s > Q_d.",
+                "D": "A price floor causes a movement upward along the supply curve and downward along demand, leaving a persistent surplus.",
+                "E": "Price ceilings prevent prices from rising; when set above equilibrium ($52 > $40), a ceiling has no effect on the market."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mac-u1-mc14",
+              "prompt": "How does a market economy primarily coordinate what goods to produce and who receives them without a central planning board?",
+              "choices": [
+                "Government agencies assign output quotas to each factory based on annual household consumption surveys.",
+                "Trade associations freeze retail prices at historical costs so households can plan purchases with zero uncertainty.",
+                "All productive capital is owned collectively by citizens so profit motives cannot distort allocation decisions.",
+                "Flexible prices act as signals and incentives guiding decentralized households and firms toward mutually beneficial trades.",
+                "Consumers receive identical vouchers for every good, guaranteeing equal consumption regardless of labor earnings."
+              ],
+              "key": "D",
+              "rationale": "In a market system, decentralized decisions by buyers and sellers interact through flexible prices that communicate relative scarcity and align private incentives.",
+              "distractorNotes": {
+                "A": "Output quotas set by a central agency define a command economy rather than a market economy.",
+                "B": "Frozen prices disable the adjustment mechanism that eliminates shortages and surpluses in market economies.",
+                "C": "Market economies rely on private property rights and profit incentives rather than collective ownership of capital.",
+                "E": "Market distribution depends on purchasing power and willingness to pay rather than uniform government rationing."
+              },
+              "topics": [
+                "MAC.1.SCARCITY_OPPORTUNITY_COST"
+              ]
+            },
+            {
+              "id": "mac-u1-mc15",
+              "prompt": "A nation experiences a widespread emigration of skilled engineers and machinists alongside the destruction of coastal port infrastructure during a hurricane. How does this event appear on the nation's production possibilities curve?",
+              "choices": [
+                "The economy moves from a point on the production possibilities curve to a point inside the unchanged curve.",
+                "The economy moves upward along its existing production possibilities curve toward more capital goods.",
+                "The entire production possibilities curve shifts inward toward the origin.",
+                "The production possibilities curve becomes a straight line because fewer specialized workers remain in the workforce.",
+                "The production possibilities curve pivots outward along the capital-goods axis while keeping the consumer-goods intercept fixed."
+              ],
+              "key": "C",
+              "rationale": "Emigration of skilled labor and destruction of port infrastructure reduce the economy's stock of productive resources, shifting the entire PPC inward.",
+              "distractorNotes": {
+                "A": "Moving inside a fixed curve represents temporary unemployment of intact resources, whereas permanent resource loss shrinks the frontier itself.",
+                "B": "Movement along a curve reallocates intact resources between goods rather than reflecting a loss of total productive capacity.",
+                "D": "A loss of resources shifts the curve inward; it does not make all remaining land and capital perfectly interchangeable.",
+                "E": "Losing skilled labor and ports reduces productive capacity rather than expanding it."
+              },
+              "topics": [
+                "MAC.1.PPC_PRODUCTION_FRONTIERS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 42,
+          "calculator": "four-function",
+          "directions": "Answer Question 1 (Long, 10 points) and Question 2 (Short, 5 points). Label all graphs completely and show work for calculations.",
+          "items": [
+            {
+              "id": "mac-u1-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.1.COMPARATIVE_ADVANTAGE_TRADE",
+                "MAC.1.PPC_PRODUCTION_FRONTIERS",
+                "MAC.1.SCARCITY_OPPORTUNITY_COST"
+              ],
+              "prompt": "Two countries, Solaria and Nordland, produce industrial robots and grain. The table below shows the maximum daily output each country can produce if it devotes all of its resources to a single good, assuming constant opportunity costs in the trade comparison.\n\n| Country | Industrial Robots (units) | Grain (million tons) |\n| --- | --- | --- |\n| Solaria | 120 | 60 |\n| Nordland | 80 | 80 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify which country has the absolute advantage in producing industrial robots, and explain how the table shows this.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Solaria and explains that Solaria can produce more industrial robots (120 units) than Nordland (80 units) using the same daily resource base."
+                    }
+                  ],
+                  "answer": "Solaria has the absolute advantage in industrial robots because it can produce 120 robots per day compared with Nordland's 80 robots per day.",
+                  "steps": [
+                    "Compare maximum daily robot outputs directly: 120 > 80, so Solaria holds the absolute advantage."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate each country's opportunity cost of producing 1 million tons of grain (in units of industrial robots). Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Solaria's opportunity cost of 1 million tons of grain as 120 / 60 = 2 industrial robots."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Nordland's opportunity cost of 1 million tons of grain as 80 / 80 = 1 industrial robot."
+                    }
+                  ],
+                  "answer": "Solaria: 2 industrial robots per million tons of grain. Nordland: 1 industrial robot per million tons of grain.",
+                  "steps": [
+                    "For an output table, OC(grain) = maximum robots / maximum grain.",
+                    "Solaria: 120 / 60 = 2 robots per million tons of grain.",
+                    "Nordland: 80 / 80 = 1 robot per million tons of grain."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify which country has the comparative advantage in producing grain and which country has the comparative advantage in producing industrial robots. Explain your reasoning using opportunity costs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Nordland as having comparative advantage in grain because its opportunity cost (1 robot) is lower than Solaria's (2 robots)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Solaria as having comparative advantage in industrial robots because its opportunity cost (60/120 = 0.5 million tons of grain) is lower than Nordland's (80/80 = 1 million ton of grain)."
+                    }
+                  ],
+                  "answer": "Nordland has the comparative advantage in grain (OC = 1 robot < 2 robots), and Solaria has the comparative advantage in industrial robots (OC = 0.5 million tons of grain < 1 million ton of grain).",
+                  "steps": [
+                    "Compare grain opportunity costs: 1 < 2 → Nordland specializes in grain.",
+                    "Compare robot opportunity costs: Solaria gives up 60/120 = 0.5 million tons of grain vs. Nordland's 80/80 = 1 million ton → Solaria specializes in robots."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose Solaria and Nordland agree to trade 10 million tons of grain for 15 industrial robots. Determine whether this trade is mutually beneficial, and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the trade is mutually beneficial and computes the implied exchange ratio of 1.5 robots per million tons of grain."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that 1.5 robots per million tons of grain lies strictly between Nordland's opportunity cost (1 robot, so Nordland gains as exporter) and Solaria's opportunity cost (2 robots, so Solaria pays less than domestic cost)."
+                    }
+                  ],
+                  "answer": "Yes, the trade is mutually beneficial. The terms of trade are 15 / 10 = 1.5 industrial robots per million tons of grain, which lies strictly between Nordland's domestic cost (1 robot) and Solaria's domestic cost (2 robots). Nordland earns 1.5 robots per million tons instead of 1, and Solaria pays 1.5 robots instead of giving up 2 domestically.",
+                  "steps": [
+                    "Compute terms of trade: 15 robots / 10 million tons = 1.5 robots per million tons of grain.",
+                    "Check bounds: 1 < 1.5 < 2, so both exporter (Nordland) and importer (Solaria) consume beyond their own PPC."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Now assume Solaria instead operates with increasing opportunity costs (a bowed-out PPC) producing robots on the horizontal axis and grain on the vertical axis. Draw a correctly labeled graph of Solaria's initial PPC labeled PPC_1, plot point X showing productive efficiency and point U showing cyclical unemployment, and then show the effect of a breakthrough in robotic assembly software that improves productivity ONLY in industrial robots, labeling the new curve PPC_2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled bowed-out PPC_1 with Industrial Robots on the horizontal axis and Grain on the vertical axis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots point X directly on PPC_1 and point U strictly inside PPC_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Pivots the curve outward along the Industrial Robots axis only (keeping the Grain vertical intercept unchanged) and labels the new curve PPC_2."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-u1-f3): bowed-out PPC_1 with X on PPC_1, U inside PPC_1, and PPC_2 pivoting outward solely along the horizontal Industrial Robots axis while anchoring at the same vertical Grain intercept.",
+                  "steps": [
+                    "Label axes: Industrial Robots (horizontal) and Grain (vertical); draw concave curve PPC_1.",
+                    "Place X on PPC_1 (full, efficient employment) and U inside PPC_1 (unemployed resources).",
+                    "Because the software breakthrough raises productivity exclusively in robotics, keep the grain intercept fixed and extend the horizontal robot intercept outward to draw PPC_2."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u1-f3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-u1-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ],
+              "prompt": "The competitive market for roasted coffee beans is initially in equilibrium at price P_1 and quantity Q_1. During the same season, two independent events occur: (1) widespread frost destroys a substantial share of raw coffee bean crops in major growing regions, and (2) the retail price of tea, a close substitute for coffee, increases significantly.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled supply and demand graph for the roasted coffee bean market showing the initial equilibrium (P_1, Q_1) and the simultaneous shifts caused by both events, labeling the new curves S_2 and D_2 and the new equilibrium price P_2.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled market graph (Price on vertical axis, Quantity on horizontal axis) with downward-sloping D_1, upward-sloping S_1, and initial equilibrium (P_1, Q_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts supply leftward from S_1 to S_2 and demand rightward from D_1 to D_2, clearly showing equilibrium price rising from P_1 to P_2."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-u1-f4): S_1 shifts left to S_2 due to frost reducing raw bean supply, and D_1 shifts right to D_2 due to higher prices for substitute tea, pushing equilibrium price unambiguously up from P_1 to P_2.",
+                  "steps": [
+                    "Draw initial downward D_1 and upward S_1 intersecting at (Q_1, P_1).",
+                    "Shift supply left to S_2 (higher input cost / crop destruction) and demand right to D_2 (higher price of substitute tea)."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u1-f4"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the definite effect on equilibrium price and explain why the net effect on equilibrium quantity is indeterminate without knowing the relative sizes of the shifts.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that equilibrium price definitely increases because both a leftward shift in supply and a rightward shift in demand push price upward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that equilibrium quantity is indeterminate because leftward supply decreases quantity while rightward demand increases quantity, so the net change depends on which shift is larger."
+                    }
+                  ],
+                  "answer": "Equilibrium price definitely increases because both shifts push price higher. Equilibrium quantity is indeterminate because the supply decrease lowers quantity whereas the demand increase raises quantity; without knowing which curve shifted farther, quantity could rise, fall, or stay unchanged.",
+                  "steps": [
+                    "Supply left → P ↑, Q ↓; Demand right → P ↑, Q ↑.",
+                    "Combine directional arrows: P ↑ unambiguously; Q is indeterminate."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose that after these events, the government imposes a price ceiling at the original equilibrium price P_1. Identify the resulting market condition (shortage or surplus) and explain why it occurs.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a shortage and explains that because P_1 is now below the new equilibrium price P_2, quantity demanded on D_2 exceeds quantity supplied on S_2."
+                    }
+                  ],
+                  "answer": "A shortage results because P_1 lies below the new market-clearing price P_2, making the ceiling binding so that quantity demanded along D_2 exceeds quantity supplied along S_2.",
+                  "steps": [
+                    "Compare the ceiling P_1 against the new equilibrium P_2: since P_1 < P_2, Q_d > Q_s, creating a persistent shortage."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

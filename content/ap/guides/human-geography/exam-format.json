@@ -1,0 +1,200 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "hg-author",
+  "summary": "May 2027 fully digital AP® Human Geography Exam structure, five-choice A–E pacing for 60 multiple-choice questions in 60 minutes, three seven-point free-response questions in 75 minutes, no-calculator rules, and unit weightings.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The May 2027 exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The May 2027 AP® Human Geography Exam runs 2 hours 15 minutes (135 minutes total) across seven units. Section I tests 60 five-choice (A–E) multiple-choice questions in 60 minutes (50% of exam weight), and Section II tests 3 seven-point free-response questions in 75 minutes (50% of exam weight): Question 1 with no stimulus, Question 2 with one stimulus, and Question 3 with two stimuli."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Human Geography Exam structure. Source: College Board's AP® Human Geography exam pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Exam weight"
+          ],
+          "rows": [
+            [
+              "Section I, multiple choice",
+              "60 five-choice (A–E) questions",
+              "60",
+              "No calculator",
+              "50%"
+            ],
+            [
+              "Section II, free response",
+              "3 questions (FRNS, FR1S, FR2S; 7 pts each)",
+              "75",
+              "No calculator",
+              "50%"
+            ],
+            [
+              "Whole exam",
+              "60 multiple choice, 3 free response",
+              "135 (2 hr 15 min)",
+              "None on either section",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery is fully digital in Bluebook for both Section I multiple choice and Section II typed free-response answers. Liminal practice examinations are printable so you can annotate maps, pyramids, and tables cleanly on paper.",
+            "No calculator is allowed on either section. All density, Natural Increase Rate, Rule of 70 doubling time, dependency ratio, rank-size, and Weber arithmetic use clean numbers designed for mental math or quick margin work.",
+            "No external formula sheet or reference map packet is provided. You must recall geographic models, UNCLOS nautical-mile limits, and demographic formulas from memory; all maps, charts, and tables needed for stimulus questions appear inside the prompt.",
+            "Liminal practice exams award 1 raw point per multiple-choice item (60 raw points) and 7 raw points per free-response question (21 raw FR points). Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Seven-unit AP® Human Geography weighting and Liminal practice-exam Section I counts. Source: College Board's AP® Human Geography course overview, checked 2026-12-09.",
+          "head": [
+            "Unit",
+            "Topic scope",
+            "Exam MC weight",
+            "Practice-exam MC count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Thinking Geographically",
+              "8–10%",
+              "6 of 60"
+            ],
+            [
+              "Unit 2",
+              "Population and Migration Patterns and Processes",
+              "12–17%",
+              "9 of 60"
+            ],
+            [
+              "Unit 3",
+              "Cultural Patterns and Processes",
+              "12–17%",
+              "9 of 60"
+            ],
+            [
+              "Unit 4",
+              "Political Patterns and Processes",
+              "12–17%",
+              "9 of 60"
+            ],
+            [
+              "Unit 5",
+              "Agriculture and Rural Land-Use Patterns and Processes",
+              "12–17%",
+              "9 of 60"
+            ],
+            [
+              "Unit 6",
+              "Cities and Urban Land-Use Patterns and Processes",
+              "12–17%",
+              "9 of 60"
+            ],
+            [
+              "Unit 7",
+              "Industrial and Economic Development Patterns and Processes",
+              "12–17%",
+              "9 of 60"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-exam-format-c1",
+          "prompt": "Verify each exam-policy statement as true or false and correct any false claim: (a) AP® Human Geography uses five multiple-choice options (A–E) with 60 questions in 60 minutes. (b) A basic four-function calculator is allowed during Section II. (c) Section II has three 7-point questions: No Stimulus, One Stimulus, and Two Stimuli. (d) Units 2 through 7 each carry an equal 12–17% multiple-choice weight.",
+          "hint": "Check calculator permissions, choice count, FR stimulus progression, and the unit-weight table.",
+          "answer": "(a) True. (b) False: no calculator of any kind is allowed on either section. (c) True. (d) True: Unit 1 carries 8–10%, while Units 2–7 each carry 12–17%.",
+          "steps": [
+            "(a) 60 five-choice (A–E) MC items in 60 minutes = 1 minute per question.",
+            "(b) Calculators are prohibited throughout the exam.",
+            "(c) Section II comprises 1 FRNS, 1 FR1S, and 1 FR2S (21 total FR points in 75 min).",
+            "(d) Every content unit from 2 to 7 carries 12–17% weight (9 items each on Liminal forms)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing Section I and Section II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "At 60 five-choice questions in 60 minutes, Section I averages exactly 60 seconds per item—and roughly 30–40% of those items involve reading a map, population pyramid, chart, or data table. In Section II, 75 minutes for three 7-part questions yields exactly 25 minutes per question (about 3 minutes per subpart plus 4 minutes to read stimuli and verify task verbs)."
+        },
+        {
+          "type": "table",
+          "caption": "Recommended timing checkpoints for Section I and Section II.",
+          "head": [
+            "Section / Task",
+            "Average pace",
+            "Checkpoints"
+          ],
+          "rows": [
+            [
+              "Section I: 60 MC (60 min)",
+              "1 min per item",
+              "Q20 done by minute 18; Q40 done by minute 37; first pass done by minute 54; 6 min for flagged stems"
+            ],
+            [
+              "Section II: Q1 (No Stimulus)",
+              "25 min (7 parts a–g)",
+              "Spend 3 min outlining A–G keywords, 20 min writing concise labeled responses, 2 min checking task verbs"
+            ],
+            [
+              "Section II: Q2 (One Stimulus)",
+              "25 min (7 parts a–g)",
+              "Spend 4 min dissecting axes, scale, units, and patterns in the stimulus before writing A–G"
+            ],
+            [
+              "Section II: Q3 (Two Stimuli)",
+              "25 min (7 parts a–g)",
+              "Start no later than minute 50; cross-reference BOTH stimuli explicitly where prompts synthesize data"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing long essay introductions on Question 1 and leaving Question 3's final subparts (e–g) blank.",
+          "fix": "AP® Human Geography FRs award points strictly per labeled subpart (a–g) with zero introduction or conclusion points. Label every subpart clearly and enforce a hard 25-minute checkpoint per question."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Five-choice multiple-choice methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response writing and task-verb rules",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Core geographic models and formulas",
+              "ref": "guide:geographic-models-and-formulas"
+            },
+            {
+              "label": "Take Practice exam A under full timing",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

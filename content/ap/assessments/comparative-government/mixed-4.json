@@ -1,0 +1,465 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Accountability, Trade Openness, and Synthesis",
+  "author": "cgov-mixed-author",
+  "directions": "This mixed multiple-choice set contains 20 questions spanning all five units and all six core countries in 22 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; practice tallies are not AP® scores.",
+  "figures": [
+    {
+      "id": "cgov-mixed-4-f1",
+      "alt": "Multi-line chart of a Comparative Practice Dataset plotting Merchandise Trade Openness (Imports plus Exports as % of GDP) from 1995 to 2024 across four countries: Mexico rises 48%, 52%, 68%, 72%; UK moves 42%, 40%, 38%, 36%; China rises 36% to 62% then declines to 36% and 34%; Nigeria moves 38%, 44%, 22%, 24%.",
+      "caption": "Comparative Practice Dataset: Merchandise trade openness (% of GDP, 1995–2024) across four core countries."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-mixed-4-s1",
+      "title": "Merchandise Trade Integration across Four Core Countries (1995–2024)",
+      "text": "Merchandise trade openness equals the sum of goods exports and imports divided by GDP, reflecting how heavily an economy relies on cross-border goods trade relative to domestic production.",
+      "figureIds": [
+        "cgov-mixed-4-f1"
+      ]
+    },
+    {
+      "id": "cgov-mixed-4-s2",
+      "title": "Scholarly Excerpt: Horizontal and Vertical Democratic Accountability",
+      "text": "Democratic restraint rests on two mutually reinforcing dimensions. Vertical accountability flows from citizens upward through free competitive elections, independent journalism, and peaceful protest. Horizontal accountability operates sideways across peer state institutions—independent courts, empowered legislatures, nonpartisan electoral institutes, and audit offices—ensuring that executive leaders remain bound by law between election days."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-mixed-4-mc01",
+              "prompt": "Based on the trade-openness line chart, by how many percentage points of GDP did China's merchandise trade ratio drop from its 2005 peak (62%) to 2024 (34%)?",
+              "choices": [
+                "14 percentage points",
+                "20 percentage points",
+                "28 percentage points",
+                "36 percentage points"
+              ],
+              "key": "C",
+              "rationale": "China's merchandise trade ratio peaked at 62% of GDP in 2005 and stood at 34% in 2024, a drop of 62 − 34 = 28 percentage points.",
+              "distractorNotes": {
+                "A": "Computes Nigeria's overall drop from 1995 to 2024 (38% − 24% = 14) rather than China's 2005–2024 change.",
+                "B": "Computes Nigeria's 2005–2024 drop (44% − 24% = 20) instead of China's values.",
+                "D": "Reports China's 1995 or 2015 value (36%) rather than subtracting 34% from 62%."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "stimulusId": "cgov-mixed-4-s1"
+            },
+            {
+              "id": "cgov-mixed-4-mc02",
+              "prompt": "What economic shift best explains why China's trade-to-GDP ratio fell from 62% in 2005 to 34% in 2024 even while total Chinese exports stayed huge?",
+              "choices": [
+                "China's domestic consumption and service economy outgrew external trade.",
+                "China exited the WTO in 2006 and closed coastal ports.",
+                "Foreign countries banned all imports of Chinese electronics, solar panels, and machinery.",
+                "China transitioned entirely to crude-oil exports after discovering giant reserves in Shanghai."
+              ],
+              "key": "A",
+              "rationale": "As China's vast domestic service, housing, and consumer sectors expanded rapidly after 2005, GDP grew faster than merchandise trade—lowering the trade/GDP ratio without shrinking export volume.",
+              "distractorNotes": {
+                "B": "China remained a WTO member and the world's top goods exporter while rebalancing toward domestic GDP growth.",
+                "C": "China continued exporting trillions of dollars in goods while its massive domestic economy expanded the GDP denominator.",
+                "D": "China remains a manufacturing giant and major net importer of crude petroleum."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ],
+              "stimulusId": "cgov-mixed-4-s1"
+            },
+            {
+              "id": "cgov-mixed-4-mc03",
+              "prompt": "Comparing Mexico (rising from 48% to 72%) and Nigeria (falling from 44% in 2005 to 24% in 2024) in the chart highlights which comparative lesson?",
+              "choices": [
+                "Nigeria's trade decline proves it abandoned oil production to join the European Union single market.",
+                "Federal constitutions always prevent countries from raising merchandise trade above fifty percent of GDP.",
+                "Integrated manufacturing trade sustains higher openness than volatile single-commodity oil exports.",
+                "Mexico's rising trade share came exclusively from nationalizing foreign border assembly factories."
+              ],
+              "key": "C",
+              "rationale": "Mexico's deep North American supply-chain integration steadily lifted trade openness to 72% of GDP, whereas Nigeria's hydrocarbon-dependent trade shrank sharply after 2005 oil-boom highs.",
+              "distractorNotes": {
+                "A": "Nigeria's drop reflects oil-price volatility, pipeline theft/output dips, and domestic service growth—not EU entry.",
+                "B": "Federal Mexico climbed to 72% of GDP through North American manufacturing integration.",
+                "D": "Private and foreign-invested factories trading under NAFTA/USMCA propelled Mexico's rising trade share."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ],
+              "stimulusId": "cgov-mixed-4-s1"
+            },
+            {
+              "id": "cgov-mixed-4-mc04",
+              "prompt": "According to the passage, what distinguishes horizontal accountability from vertical accountability?",
+              "choices": [
+                "Vertical bans competitive parties; horizontal ends parliaments.",
+                "Horizontal accountability comes strictly from foreign sanctions; vertical accountability comes from monarchs.",
+                "Horizontal checks come from peer branches; vertical checks come from voters.",
+                "Horizontal accountability operates solely inside unitary single-party states without courts."
+              ],
+              "key": "C",
+              "rationale": "Horizontal accountability checks executive power through co-equal state institutions (legislatures, courts, independent commissions), whereas vertical accountability operates through citizens voting and mobilizing.",
+              "distractorNotes": {
+                "A": "Vertical accountability relies specifically on competitive elections and civic mobilization.",
+                "B": "Both are domestic democratic mechanisms: peer branches/agencies (horizontal) versus elections/citizens (vertical).",
+                "D": "Horizontal checks require autonomous legislatures, independent courts, and independent audit/electoral agencies."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM",
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW"
+              ],
+              "stimulusId": "cgov-mixed-4-s2"
+            },
+            {
+              "id": "cgov-mixed-4-mc05",
+              "prompt": "Which institutional development best illustrates the erosion of horizontal accountability discussed in the passage?",
+              "choices": [
+                "Expanding parliamentary select-committee budgets so lawmakers can question cabinet ministers.",
+                "Subordinating courts, audits, and electoral boards to executive power.",
+                "Holding scheduled ballots where rival parties alternate office.",
+                "Establishing independent judicial appointment commissions insulated from partisan executive firing."
+              ],
+              "key": "B",
+              "rationale": "Weakening independent courts, legislative oversight, and autonomous electoral agencies strips away peer institutional checks even if ballots still occur.",
+              "distractorNotes": {
+                "A": "Strengthening legislative oversight bolsters—rather than erodes—horizontal accountability.",
+                "C": "Peaceful partisan alternation strengthens vertical democratic accountability.",
+                "D": "Merit commissions strengthen judicial independence and horizontal checks."
+              },
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW",
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY"
+              ],
+              "stimulusId": "cgov-mixed-4-s2"
+            },
+            {
+              "id": "cgov-mixed-4-mc06",
+              "prompt": "Which comparative pair correctly matches a unitary state with asymmetric devolution and a federal state with asymmetric federal subjects?",
+              "choices": [
+                "United Kingdom (unitary with devolution) and Russia (asymmetric federalism)",
+                "China (asymmetric federalism) and Mexico (unitary with devolution)",
+                "Iran (unitary with devolution) and Nigeria (unitary with devolution)",
+                "Nigeria (asymmetric unitary state) and China (federal parliamentary monarchy)"
+              ],
+              "key": "A",
+              "rationale": "The UK delegates differing devolved powers to Scotland, Wales, and Northern Ireland inside a unitary state, while Russia's Constitution defines distinct federal statuses (republics, oblasts, krais, federal cities).",
+              "distractorNotes": {
+                "B": "China is formally unitary, while Mexico is a symmetric federal republic of 31 states plus CDMX.",
+                "C": "Iran is centralized unitary without devolved regional parliaments, and Nigeria is a 36-state federal republic.",
+                "D": "Nigeria is federal and China is a unitary single-party republic."
+              },
+              "topics": [
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc07",
+              "prompt": "Why does the concept of 'path dependence' help explain enduring institutional differences across the six core countries?",
+              "choices": [
+                "Early choices lock in institutions and interests that make reversals costly.",
+                "Every state automatically adopts identical parliamentary rules once average income passes $20,000.",
+                "Constitutions are rewritten from scratch every five years.",
+                "Geographic rainfall alone dictates whether a state uses single-member districts or proportional lists."
+              ],
+              "key": "A",
+              "rationale": "Critical junctures—such as Britain's 1688 parliamentary settlement, Mexico's 1917 Revolution, or Iran's 1979 Revolution—lock in institutional pathways that shape politics for generations.",
+              "distractorNotes": {
+                "B": "Path dependence explains why historical trajectories diverge persistently rather than converging automatically.",
+                "C": "Path dependence highlights institutional stickiness and historical continuity across decades.",
+                "D": "Path dependence emphasizes historical political settlements and institutional legacies, not rainfall."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY",
+                "CGOV.1.STATES_NATIONS_REGIMES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc08",
+              "prompt": "In the Islamic Republic of Iran, why is the relationship between the Majles and the Guardian Council described as structurally asymmetric?",
+              "choices": [
+                "The Majles overrides Guardian Council vetoes automatically by simple majority vote without arbitration.",
+                "The Majles directly appoints all twelve Guardian Council members and can dissolve the Supreme Leader's office.",
+                "The Guardian Council is purely ceremonial without veto power.",
+                "The Guardian Council vets Majles candidates and can veto Majles statutes."
+              ],
+              "key": "D",
+              "rationale": "By controlling both candidate eligibility beforehand and statutory review afterward, the unelected Guardian Council exercises decisive leverage over the elected Majles.",
+              "distractorNotes": {
+                "A": "Persistent deadlocks go to the Supreme-Leader-appointed Expediency Council, not automatic Majles override.",
+                "B": "The Supreme Leader appoints six clerical jurists directly, and the Judiciary Chief nominates the other six for Majles vote.",
+                "C": "The Guardian Council exercises decisive candidate-vetting and legislative-veto powers."
+              },
+              "topics": [
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc09",
+              "prompt": "How does the role of Nigeria's President as Commander-in-Chief interact with federalism and national policing?",
+              "choices": [
+                "The British monarch retains formal operational command over Nigerian naval and police units.",
+                "Each of Nigeria's 36 governors commands a state army.",
+                "Nigeria's President has zero command over federal military officers without unanimous governor consent.",
+                "Armed forces and the Nigeria Police Force remain federally centralized."
+              ],
+              "key": "D",
+              "rationale": "Despite Nigeria's 36-state federal architecture, centralized control of the military and federal police fuels ongoing national debates over creating state-level police forces to tackle insecurity.",
+              "distractorNotes": {
+                "A": "Nigeria has been a sovereign federal republic since 1963 with domestic civilian command.",
+                "B": "National defense and core policing powers remain centralized at the federal level in Abuja.",
+                "C": "The President serves constitutionally as federal Commander-in-Chief under the Fourth Republic."
+              },
+              "topics": [
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc10",
+              "prompt": "What structural feature separates Mexico's and Nigeria's presidential cabinets from the United Kingdom's parliamentary cabinet?",
+              "choices": [
+                "Presidential cabinets can remain in office only if they win weekly House of Commons confidence votes.",
+                "Presidential ministers serve outside Congress at the president's discretion.",
+                "UK Cabinet ministers cannot sit in either House of Parliament.",
+                "Mexican and Nigerian presidents are barred from dismissing cabinet ministers before six years elapse."
+              ],
+              "key": "B",
+              "rationale": "Separation of powers bars cabinet secretaries from sitting concurrently as legislators in Mexico and Nigeria, whereas parliamentary fusion draws British ministers directly from Parliament.",
+              "distractorNotes": {
+                "A": "Weekly parliamentary accountability and confidence survival characterize the UK parliamentary cabinet.",
+                "C": "By convention, UK Cabinet ministers must sit in either the House of Commons or House of Lords.",
+                "D": "Presidents can dismiss and reshuffle cabinet secretaries freely during their terms."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc11",
+              "prompt": "How do democratic and authoritarian regimes typically differ in treating peaceful political opposition?",
+              "choices": [
+                "Neither democracies nor authoritarian states allow citizens to petition local agencies about services.",
+                "Democracies ban opposition leaders from speaking on public television during election years.",
+                "Authoritarian regimes grant opposition parties constitutional control over domestic intelligence agencies.",
+                "Democracies institutionalize a 'loyal opposition' as a legitimate alternative; autocracies frame rivals as threats."
+              ],
+              "key": "D",
+              "rationale": "Recognizing a legitimate 'loyal opposition' (exemplified by His Majesty's Most Loyal Opposition in Westminster) anchors peaceful democratic turnover, whereas autocracies often cast independent rivals as foreign agents or traitors.",
+              "distractorNotes": {
+                "A": "Even authoritarian regimes like China maintain local petition mechanisms while blocking rival national parties.",
+                "B": "Democratic broadcasting norms and free press protect opposition speech and campaign access.",
+                "C": "Authoritarian leaders keep security and intelligence ministries tightly under ruling-elite command."
+              },
+              "topics": [
+                "CGOV.3.POLITICAL_CULTURE_IDEOLOGY",
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc12",
+              "prompt": "Which social cleavage in Russia has historically tested Moscow's asymmetric federalism and security apparatus most intensely?",
+              "choices": [
+                "Land grievances among indigenous Maya communities in southern Chiapas.",
+                "Linguistic demands by Welsh-speaking coastal assemblies for devolution from Westminster.",
+                "Ethnic and religious distinctiveness in North Caucasus republics such as Chechnya.",
+                "Oil-derivation disputes among Niger Delta states inside a thirty-six-state federation."
+              ],
+              "key": "C",
+              "rationale": "Following two brutal Chechen wars, Moscow combined heavy security control, substantial federal subsidies, and loyal regional leadership to contain separatism in the North Caucasus.",
+              "distractorNotes": {
+                "A": "The Chiapas Zapatista cleavage belongs to Mexico.",
+                "B": "Welsh devolution belongs to the United Kingdom.",
+                "D": "Niger Delta derivation disputes belong to Nigeria."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc13",
+              "prompt": "How does the concept of 'civil society' exclude both profit-seeking private firms and formal state agencies?",
+              "choices": [
+                "Civil society consists exclusively of multinational banks trading sovereign government bonds.",
+                "Civil society includes solely central cabinet ministries and state-owned petroleum monopolies.",
+                "Civil society comprises voluntary, non-governmental associations acting independently of state coercion and profit motives.",
+                "Civil society refers only to armed military branches stationed along international borders."
+              ],
+              "key": "C",
+              "rationale": "Civil society occupies the voluntary space between household, market, and state—encompassing charities, religious groups, NGOs, civic clubs, and independent advocacy associations.",
+              "distractorNotes": {
+                "A": "For-profit commercial firms belong to the private market sector rather than civic civil society.",
+                "B": "State ministries and SOEs are part of the state apparatus, not voluntary civil society.",
+                "D": "Military forces are state coercive institutions completely distinct from voluntary civil society."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc14",
+              "prompt": "Why do women's rights protests in Iran and anti-femicide demonstrations in Mexico highlight different relationships between protest and state institutions?",
+              "choices": [
+                "Mexico bans all public demonstrations by women's organizations under martial law.",
+                "Mexican activists lobby courts openly; Iranian protesters face clerical rules.",
+                "Iran's Guardian Council regularly sponsors mass rallies calling to repeal mandatory social codes.",
+                "Neither country has experienced visible gender-rights mobilization in the twenty-first century."
+              ],
+              "key": "B",
+              "rationale": "Mexican feminist movements operate within democratic space to demand stronger law enforcement and judicial accountability, whereas Iranian women's protests directly confront state-enforced clerical restrictions.",
+              "distractorNotes": {
+                "A": "Large marches occur openly in Mexico City and across Mexican states under democratic assembly rights.",
+                "C": "Iran's clerical authorities and security forces have strongly enforced mandatory social rules and cracked down on protests.",
+                "D": "Both Mexico and Iran have seen major, highly visible twenty-first-century women's rights movements."
+              },
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST",
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc15",
+              "prompt": "In a comparative legislative election using a 4% national PR threshold, five parties win 42%, 28%, 16%, 11%, and 3% of the national vote. Which party receives zero PR seats?",
+              "choices": [
+                "None of the parties, because thresholds never exclude registered parties",
+                "Both the party winning 11% and the party winning 3% of the vote",
+                "All four parties trailing the 42% first-place party",
+                "Only the party winning 3% of the vote"
+              ],
+              "key": "D",
+              "rationale": "Only the 3% party falls below the 4% legal threshold; the four parties above 4% share the proportional seats according to their qualifying vote totals.",
+              "distractorNotes": {
+                "A": "Minimum legal vote thresholds specifically exclude parties below the cutoff from proportional seat allocation.",
+                "B": "11% comfortably clears the 4% threshold and earns proportional seats.",
+                "C": "Awarding all seats to the plurality winner occurs in a single-member district, not a 4%-threshold PR tier."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc16",
+              "prompt": "How did the rise of Morena in Mexico illustrate party-system realignment inside a young multiparty democracy?",
+              "choices": [
+                "Morena banned PRI and PAN legally through a military decree suspending Congress.",
+                "Anti-corruption anger lifted a populist movement past PRI and PAN.",
+                "Morena gained power strictly through indirect appointments by the Mexican Supreme Court.",
+                "Morena formed as a regional Scottish separatist alliance demanding exit from USMCA."
+              ],
+              "key": "B",
+              "rationale": "Morena capitalized on widespread anti-corruption sentiment and social-welfare appeals to win back-to-back presidential landslides (2018, 2024), sharply weakening the older PRI-PAN-PRD triad.",
+              "distractorNotes": {
+                "A": "Morena won resounding electoral victories in 2018 and 2024 while PRI, PAN, and Movimiento Ciudadano remained legal opposition parties.",
+                "C": "Morena won direct national presidential and congressional majorities via popular ballots.",
+                "D": "Morena is a nationwide Mexican party that maintained USMCA trade integration alongside domestic social programs."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc17",
+              "prompt": "Why do regional nationalist parties like the Scottish National Party (SNP) win substantial Commons seats under UK SMD rules even with small UK-wide vote shares?",
+              "choices": [
+                "Concentrating their votes inside Scottish constituencies lets them finish first locally.",
+                "UK electoral law awards automatic proportional bonus seats to every Scottish party.",
+                "Voters across England cast secondary proportional ballots for Scottish regional parties.",
+                "The House of Lords redistributes Conservative and Labour seats to SNP MPs after each ballot."
+              ],
+              "key": "A",
+              "rationale": "Under first-past-the-post SMD, geographic concentration wins seats: a party polling 3–4% UK-wide can sweep dozens of constituencies if its voters cluster inside one nation like Scotland.",
+              "distractorNotes": {
+                "B": "Westminster House of Commons elections use pure SMD plurality without a proportional bonus tier.",
+                "C": "SNP candidates run exclusively in Scottish constituencies under single-vote SMD ballots.",
+                "D": "The House of Lords has zero role in allocating elected Commons seats."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc18",
+              "prompt": "How do labor strikes in China typically unfold given the state-corporatist monopoly of the All-China Federation of Trade Unions (ACFTU)?",
+              "choices": [
+                "Workers stage localized wildcat protests over unpaid wages that officials settle locally while blocking independent unions.",
+                "Independent nationwide labor federations negotiate multi-industry contracts openly in the NPC.",
+                "The ACFTU routinely calls general political strikes demanding competitive multiparty elections.",
+                "Zero workplace wage disputes have occurred inside Chinese factories since 1978."
+              ],
+              "key": "A",
+              "rationale": "Because the ACFTU answers to CCP stability mandates rather than autonomous worker organizing, labor grievances erupt as localized wildcat actions that authorities resolve piecemeal while policing cross-factory organizers.",
+              "distractorNotes": {
+                "B": "Independent national labor federations outside the ACFTU remain prohibited.",
+                "C": "The ACFTU operates under CCP leadership to mediate workplace stability rather than challenge party rule.",
+                "D": "Localized wage, factory-closure, and overtime protests occur frequently across industrial provinces."
+              },
+              "topics": [
+                "CGOV.4.PLURALISM_CORPORATISM",
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc19",
+              "prompt": "How does economic austerity in the United Kingdom (such as post-2010 spending restraints) illustrate social-welfare politics in a mixed-market democracy?",
+              "choices": [
+                "Austerity required Britain to nationalize all private supermarkets and abolish stock markets.",
+                "Governments weigh deficit restraint against funding NHS and local services.",
+                "Voters had no electoral avenue to contest austerity budgets because Parliament was suspended.",
+                "Austerity was enforced by OPEC crude-oil quotas rather than domestic fiscal debates."
+              ],
+              "key": "B",
+              "rationale": "Post-2008 UK fiscal policy reflected classic democratic welfare-state trade-offs between deficit reduction, tax rates, local council budgets, and NHS capacity.",
+              "distractorNotes": {
+                "A": "Austerity focused on trimming public-sector deficit spending rather than nationalizing private commerce.",
+                "C": "Public spending, taxation, and NHS funding remained central electoral battlegrounds across UK general elections.",
+                "D": "The UK is not an OPEC member; post-2008 deficit debates were domestic fiscal-policy choices."
+              },
+              "topics": [
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY",
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ]
+            },
+            {
+              "id": "cgov-mixed-4-mc20",
+              "prompt": "Why do international sanctions against Iran and Russia often generate complex political effects rather than swift regime collapse?",
+              "choices": [
+                "Sanctions apply solely to tourist visas and never restrict banking or energy exports.",
+                "Sanctions expand domestic foreign direct investment and lower consumer inflation overnight.",
+                "Sanctions automatically dissolve domestic security forces within six months of enactment.",
+                "Sanctions inflict severe economic pain while elites reroute trade, deepen state control, and rally nationalist blame."
+              ],
+              "key": "D",
+              "rationale": "Sanctions raise real economic and technological costs—yet sanctioned regimes frequently survive through alternative trade partners, state-controlled rationing/patronage, and nationalist framing.",
+              "distractorNotes": {
+                "A": "Modern multilateral sanctions target central-bank reserves, SWIFT banking access, technology imports, and energy trade.",
+                "B": "Sanctions restrict capital access and imports, raising inflation and deterring Western FDI.",
+                "C": "Authoritarian regimes typically prioritize funding security apparatuses even under steep economic pressure."
+              },
+              "topics": [
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® World History: Modern Exam runs and how to pace it",
+  "author": "wh-strategy-author",
+  "summary": "Complete May 2027 nine-unit AP® World History: Modern exam format: 55 stimulus-based MC (55 min, 40%), 3 required SAQs (40 min, 20%), 1 seven-document DBQ (60 min, 25%), and 1 broad mandatory LEQ (40 min, 15%), with realistic clock checkpoints.",
+  "minutes": 20,
+  "figures": [
+    {
+      "id": "wh-exam-format-g1",
+      "alt": "Horizontal proportional bar breakdown of the May 2027 AP World History: Modern Exam totaling 195 minutes: Section I Multiple Choice (55 questions, 55 minutes, 40% weight), Section II Part A Short Answer (3 required SAQs, 40 minutes, 20% weight), Section II Part B DBQ (7 documents, 60 minutes, 25% weight), and Section II Part B LEQ (1 broad prompt, 40 minutes, 15% weight).",
+      "caption": "May 2027 AP® World History: Modern timing and weight structure (195 minutes total)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "title": "May 2027 exam structure and unit weightings",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "For May 2027, the AP® World History: Modern Exam runs 3 hours and 15 minutes (195 minutes) across nine thematic-chronological units spanning c. 1200 CE to the present. Section I tests all nine units through 55 four-choice (A–D) stimulus-based multiple-choice questions. Section II splits into two timed parts: Part A requires all three Short-Answer Questions (secondary text, primary text, and non-text visual source), and Part B combines one 7-document DBQ with one single broad mandatory LEQ spanning multiple regions and periods without multi-prompt choice."
+        },
+        {
+          "type": "figure",
+          "id": "wh-exam-format-g1"
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® World History: Modern Exam structure. Source: College Board AP® World History: Modern exam overview pages, checked 2026-12-09.",
+          "head": [
+            "Section / Part",
+            "Tasks",
+            "Minutes",
+            "Calculator",
+            "Exam weight"
+          ],
+          "rows": [
+            [
+              "Section I, Part A",
+              "55 stimulus-based four-choice (A–D) MC items",
+              "55",
+              "None",
+              "40%"
+            ],
+            [
+              "Section II, Part A",
+              "3 required SAQs (secondary text, primary text, visual source; 3 pts each)",
+              "40",
+              "None",
+              "20%"
+            ],
+            [
+              "Section II, Part B (Q4)",
+              "1 Document-Based Question (7 documents, 7 pts; includes 15m reading)",
+              "60",
+              "None",
+              "25%"
+            ],
+            [
+              "Section II, Part B (Q5)",
+              "1 broad mandatory Long Essay Question (no choice, 6 pts)",
+              "40",
+              "None",
+              "15%"
+            ],
+            [
+              "Full exam",
+              "55 MC + 3 SAQ + 1 DBQ + 1 LEQ",
+              "195 (3h 15m)",
+              "None",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Nine assessed units, chronological spans, published MC weights, and Liminal practice-exam counts (55 MC total).",
+          "head": [
+            "Unit",
+            "Title & Chronology",
+            "Published weight",
+            "Liminal exam count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "The Global Tapestry (c. 1200–1450)",
+              "8–10%",
+              "5 of 55 (9.1%)"
+            ],
+            [
+              "Unit 2",
+              "Networks of Exchange (c. 1200–1450)",
+              "8–10%",
+              "5 of 55 (9.1%)"
+            ],
+            [
+              "Unit 3",
+              "Land-Based Empires (c. 1450–1750)",
+              "12–15%",
+              "7 of 55 (12.7%)"
+            ],
+            [
+              "Unit 4",
+              "Transoceanic Interconnections (c. 1450–1750)",
+              "12–15%",
+              "8 of 55 (14.5%)"
+            ],
+            [
+              "Unit 5",
+              "Revolutions (c. 1750–1900)",
+              "12–15%",
+              "8 of 55 (14.5%)"
+            ],
+            [
+              "Unit 6",
+              "Consequences of Industrialization (c. 1750–1900)",
+              "12–15%",
+              "7 of 55 (12.7%)"
+            ],
+            [
+              "Unit 7",
+              "Global Conflict (c. 1900–Present)",
+              "8–10%",
+              "5 of 55 (9.1%)"
+            ],
+            [
+              "Unit 8",
+              "Cold War and Decolonization (c. 1900–Present)",
+              "8–10%",
+              "5 of 55 (9.1%)"
+            ],
+            [
+              "Unit 9",
+              "Globalization (c. 1900–Present)",
+              "8–10%",
+              "5 of 55 (9.1%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Notice the middle-unit bulge: Units 3 through 6 (1450–1900) together make up 30 of the 55 multiple-choice questions (~55%), while Units 1–2 and Units 7–9 cover the remaining ~45%.",
+            "Digital Bluebook format: College Board administers the exam digitally in Bluebook. Liminal booklets support disciplined timed sitting on paper or screen with zero calculator or external reference sheet.",
+            "Raw points only: Liminal tracks Section I out of 55 raw points and Section II out of 22 raw points (9 SAQ + 7 DBQ + 6 LEQ). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Working clock checkpoints and common timing traps",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Realistic pacing checkpoints for a full 195-minute timed sitting.",
+          "head": [
+            "Component",
+            "Target rhythm",
+            "Midpoint check",
+            "Hard stop"
+          ],
+          "rows": [
+            [
+              "Section I MC (55 Q, 55m)",
+              "1.0 min per question (~3–4 min per 3-Q stimulus set)",
+              "Item 28 by 27 min",
+              "Item 55 by 52 min (3m check)"
+            ],
+            [
+              "Section II-A SAQs (3 Q, 40m)",
+              "~13 min per SAQ (read 3m, write a/b/c 9m, check 1m)",
+              "SAQ 2 done by 26 min",
+              "Finish SAQ 3 by 40 min"
+            ],
+            [
+              "Section II-B DBQ (7 pts, 60m)",
+              "15m read/group/HIPP + 40m write + 5m rubric check",
+              "Body para 1 done by 35 min",
+              "Move to LEQ strictly at 60 min"
+            ],
+            [
+              "Section II-B LEQ (6 pts, 40m)",
+              "6m outline + 30m write + 4m check",
+              "Thesis + Context + Para 1 by 20m",
+              "Finish by 100 min total"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 75 minutes perfecting the DBQ in Section II Part B and leaving only 25 minutes to outline and write the broad LEQ.",
+          "fix": "Treat 60 minutes on the DBQ as an iron boundary. Earning a solid 4–5 raw points on the LEQ is vastly easier in 40 minutes than chasing one elusive seventh point on the DBQ."
+        },
+        {
+          "type": "trap",
+          "text": "Writing half-page mini-essays for every SAQ part (a), (b), and (c) and running out of time before reaching SAQ 3.",
+          "fix": "Cap each SAQ sub-part at 2–4 sharp sentences using ACE (Answer clearly, Cite specific evidence, Explain the historical link) so all 9 sub-parts stay complete inside 40 minutes."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice methods for stimulus sets",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Historical thinking skills and rubric anatomy",
+              "ref": "guide:historical-thinking-and-rubrics"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

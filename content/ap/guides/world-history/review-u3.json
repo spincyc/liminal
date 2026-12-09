@@ -1,0 +1,209 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Land-Based Empires (c. 1450–1750)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 3: Ottoman, Safavid, Mughal, Qing, Russian, and French imperial consolidation, gunpowder militaries, revenue bureaucracies, monumental legitimacy, Protestant/Catholic Reformations, and imperial vulnerabilities.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 3 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Identify the distinct military recruitment corps AND tax collection institution used by the Ottoman Empire versus the Mughal Empire.",
+          "hint": "Pair devshirme/Janissaries/iltizam with mansabdars/zamindars.",
+          "answer": "Ottoman sultans recruited Christian Balkan boys via the devshirme into the Janissary infantry and used iltizam tax farming for revenue, whereas Mughal emperors ranked noble commanders as mansabdars and collected agrarian land taxes via local zamindars.",
+          "steps": [
+            "Keep empire-specific institutional names cleanly paired without swapping across regions."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Explain how Safavid Persia's adoption of Twelver Shi'a Islam intensified geopolitical conflict with the neighboring Ottoman Empire.",
+          "hint": "Think Shah Ismail (1501), forced Shi'a conversion, and the Battle of Chaldiran (1514).",
+          "answer": "Shah Ismail declared Twelver Shi'a Islam mandatory across Persia to forge distinct imperial loyalty against the Sunni Ottoman Caliphate, sparking sectarian border wars—including the 1514 Battle of Chaldiran won by Ottoman cannons and Janissaries.",
+          "steps": [
+            "Connect sectarian religious policy directly to interstate military rivalry."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "How did Qing Manchu rulers reconcile being an ethnic minority with governing hundreds of millions of Han Chinese subjects after 1644?",
+          "hint": "Pair strict Manchu loyalty mandates with traditional Confucian court statecraft.",
+          "answer": "Qing emperors maintained separate Manchu Eight Banners military forces and mandated the braided queue hairstyle as a loyalty symbol while retaining the Confucian civil service examination system, funding Confucian encyclopedias, and commissioning imperial sage-ruler portraits.",
+          "steps": [
+            "Show both coercive ethnic dominance and pragmatic cultural accommodation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u3-c4",
+          "see": "traps-and-models",
+          "prompt": "Summarize the core theological dispute of the Protestant Reformation, the Catholic Counter-Reformation's response, and the political significance of the 1648 Peace of Westphalia.",
+          "hint": "Recall Luther (1517), Council of Trent/Jesuits, and state sovereignty after the Thirty Years' War.",
+          "answer": "Martin Luther challenged papal indulgences and preached salvation by faith and vernacular Scripture alone (accelerated by Gutenberg's printing press); the Catholic Council of Trent reformed abuses, affirmed sacraments, and launched global Jesuit missions; and the 1648 Peace of Westphalia ended the Thirty Years' War by affirming territorial state sovereignty over religion.",
+          "steps": [
+            "Link theology -> print diffusion -> Catholic renewal -> territorial state sovereignty."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 3 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "Compare how Louis XIV of France, Tokugawa shoguns in Japan, and Peter the Great of Russia all curbed independent hereditary aristocrats between 1600 and 1725.",
+          "hint": "Think Versailles court etiquette, sankin-kotai in Edo, and the Russian Table of Ranks.",
+          "answer": "All three tied aristocratic prestige to central obedience: Louis XIV drew French nobles into costly rituals at Versailles while deploying royal intendants; Tokugawa shoguns required daimyo alternate attendance (sankin-kotai) in Edo; and Peter the Great subordinated Russian boyars to state military/civil service via the Table of Ranks.",
+          "steps": [
+            "Name the exact noble-taming mechanism for all three realms."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u3-c6",
+          "see": "traps-and-models",
+          "prompt": "Contrast Mughal Emperor Akbar's religious policy with Emperor Aurangzeb's policy, explaining how the shift affected imperial stability.",
+          "hint": "Think jizya abolition and Rajput alliances versus jizya reinstatement and Deccan wars.",
+          "answer": "Akbar abolished the jizya tax, invited multi-faith debates at Fatehpur Sikri, and integrated Hindu Rajputs to unify a Hindu-majority empire; Aurangzeb reinstated the jizya, curtailed Hindu patronage, and waged costly Deccan wars, provoking fierce Maratha and Sikh revolts that fractured Mughal power.",
+          "steps": [
+            "Connect Akbar's pluralism to stability and Aurangzeb's orthodoxy + overexpansion to fragmentation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Comparative land-based empires (c. 1450–1750)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Gunpowder armies, tax institutions, and ideological legitimacy across six land empires.",
+          "head": [
+            "Empire",
+            "Military pillar",
+            "Fiscal / Tax system",
+            "Legitimacy & Monuments"
+          ],
+          "rows": [
+            [
+              "Ottoman",
+              "Janissaries (devshirme), bronze siege cannons (1453)",
+              "Iltizam tax farming, jizya on non-Muslims",
+              "Sunni Caliphate, Suleymaniye Mosque, millet system"
+            ],
+            [
+              "Safavid",
+              "Qizilbash cavalry, later ghulam slave musketeers",
+              "State silk monopoly (New Julfa Armenians)",
+              "Twelver Shi'a state identity, Isfahan squares"
+            ],
+            [
+              "Mughal",
+              "Field artillery (Panipat 1526), mansabdars",
+              "Zamindar agrarian land taxes",
+              "Taj Mahal, miniatures, Akbar pluralism vs. Aurangzeb"
+            ],
+            [
+              "Qing China",
+              "Eight Banners, Green Standard Army",
+              "Silver land-head tax (Single Whip continuation)",
+              "Confucian exams, imperial portraits, queue mandate"
+            ],
+            [
+              "Russia",
+              "Modernized army/navy, Cossack frontier expansion",
+              "State poll tax, legally tightened serfdom (1649)",
+              "Orthodox Church under state, Saint Petersburg, Table of Ranks"
+            ],
+            [
+              "France",
+              "Standing royal army under Bourbon kings",
+              "Royal intendants collecting taille, mercantilism",
+              "Divine right of kings, Palace of Versailles"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 3 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Conflating Sikhism with Islam or treating it as a European Reformation sect.",
+          "fix": "Sikhism emerged independently in Punjab (South Asia) under Guru Nanak, synthesizing devotion to one God with egalitarian rejection of caste hierarchies, and later defending itself militarily against Mughal persecution."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming land-based empires were backward or poor compared with Western Europe in 1700.",
+          "fix": "Around 1700, Qing China and Mughal India vastly exceeded European kingdoms in population and global manufacturing output; imperial vulnerabilities stemmed from overextension, succession disputes, and autonomous tax farmers rather than poverty."
+        },
+        {
+          "type": "model",
+          "prompt": "Model evaluation sentence for Unit 3 tax-farming vulnerability:",
+          "text": "Although delegating revenue collection to Ottoman iltizam tax farmers and Mughal zamindars delivered quick upfront silver for imperial wars, it steadily eroded central authority as provincial elites skimmed surpluses and built autonomous regional power bases."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 3 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain one similarity and one difference between how the Ottoman Empire and Qing China governed ethnically and religiously diverse populations between 1500 and 1750.",
+          "answer": "Both pragmatically retained existing local administrative traditions while preserving dynastic dominance—the Ottomans allowing autonomous Christian and Jewish millet courts and the Qing preserving Confucian civil exams for Han Chinese. However, Qing rulers enforced visible cultural conformity through the mandatory Manchu queue hairstyle and restricted banner-Han intermarriage, whereas the Ottoman devshirme explicitly recruited Balkan Christian youths to convert and rise to top imperial posts.",
+          "steps": [
+            "State a clear structural similarity (pragmatic accommodation preserving central rule).",
+            "State a clear institutional difference (queue/ethnic separation vs. devshirme conversion/millet autonomy)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Continue to Unit 4 review",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

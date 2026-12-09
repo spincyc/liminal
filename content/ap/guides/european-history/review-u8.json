@@ -1,0 +1,211 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 review: 20th-Century Global Conflicts (c. 1914–Present)",
+  "author": "eh-review-author",
+  "summary": "Retrieval-first review of AP® European History Unit 8: WWI total war and 1917 Russian Revolutions, Treaty of Versailles and Weimar crisis, Great Depression, Fascist Italy, Nazi Germany, Stalinist USSR, appeasement, WWII turning points, the Holocaust, and Nuremberg/1945 reckoning.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these four cold recall checks from memory before reading the tables and models below. Every missed check points straight to the review section you should study."
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u8-c1",
+          "see": "what-to-know",
+          "prompt": "Explain why Russia's Provisional Government collapsed between March and November 1917, enabling Lenin's Bolsheviks to seize power.",
+          "hint": "Connect continuing WWI offensives and delayed land reform to 'Peace, Land, and Bread.'",
+          "answer": "Refusing to exit World War I out of loyalty to Western Allies and postponing land redistribution until an elected assembly, Alexander Kerensky's Provisional Government lost control of exhausted troops and starving cities—allowing Lenin's Bolsheviks ('Peace, Land, and Bread'; 'All Power to the Soviets') to seize Petrograd in October 1917.",
+          "steps": [
+            "Name the Provisional Government's two fatal decisions (continuing WWI + delaying land reform).",
+            "Connect them directly to Bolshevik appeals inside workers' and soldiers' soviets."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u8-c2",
+          "see": "what-to-know",
+          "prompt": "Compare the core economic structure and primary ideological foundation of Stalin's Soviet Union with Hitler's Nazi Germany.",
+          "hint": "State-owned Five-Year Plans/classless Marxism-Leninism vs. private industrial cartels directed toward racial Lebensraum.",
+          "answer": "While both regimes deployed single-party dictatorships, mass propaganda, and secret police terror (NKVD vs. Gestapo/SS), Stalin abolished private enterprise through Five-Year Plans and forced collectivization in the name of classless Marxism-Leninism, whereas Hitler retained private capitalist property harnessed to rearmament in the service of biological racial hierarchy and Lebensraum.",
+          "steps": [
+            "State shared totalitarian methods briefly.",
+            "Contrast economic ownership (state command vs. regulated private property) AND ideological axis (class vs. biological race)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u8-c3",
+          "see": "what-to-know",
+          "prompt": "Trace the escalating stages of Nazi antisemitism from 1933 to 1945 culminating in the 'Final Solution.'",
+          "hint": "Nuremberg Laws (1935) -> Kristallnacht (1938) -> wartime ghettos/Einsatzgruppen (1939–41) -> Wannsee/death camps (1942–45).",
+          "answer": "Nazi persecution escalated from boycotts and legal disenfranchisement (1935 Nuremberg Laws stripping citizenship) to coordinated violent terror (November 1938 Kristallnacht), then exploded during wartime conquest of Poland and the USSR into walled ghettos, mobile Einsatzgruppen mass shootings, and industrialized extermination camps (Auschwitz-Birkenau, Treblinka) coordinated after the 1942 Wannsee Conference.",
+          "steps": [
+            "Sequence legal exclusion (1935) -> open terror/pogrom (1938) -> wartime mass murder/extermination camps (1941–1945)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u8-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain why the 1929 Wall Street Crash devastated Weimar Germany far more severely than it did the Soviet Union.",
+          "hint": "Connect Weimar's Dawes Plan reliance on short-term U.S. loans against Soviet command-economy insulation under the First Five-Year Plan.",
+          "answer": "Weimar Germany's 1924–1928 recovery depended precariously on rolling short-term U.S. Dawes Plan credits; when American banks recalled funds after October 1929, German industrial output plunged to 59% of its 1929 level and unemployment passed six million—whereas Stalin's centrally planned USSR was largely insulated from Western credit markets and expanded heavy industry rapidly (at immense human cost).",
+          "steps": [
+            "Link Weimar's collapse directly to Dawes Plan U.S. loan withdrawals.",
+            "Contrast with Soviet command-economy insulation during the First Five-Year Plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 8 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-review-u8-c5",
+          "see": "worked-examples",
+          "prompt": "Explain BOTH the strategic logic behind British-French appeasement at Munich (1938) AND why the Nazi-Soviet Non-Aggression Pact (August 1939) fatally shattered Western deterrence.",
+          "hint": "WWI trauma/rearmament lag at Munich; Stalin's distrust of the West + secret Polish partition freeing Hitler from a two-front war.",
+          "answer": "Haunted by World War I casualties and unprepared militarily in 1938, Britain and France conceded Czechoslovakia's Sudetenland at Munich hoping to avert war or buy rearmament time—yet excluding the USSR from Munich convinced Stalin the West wanted Hitler to strike east, prompting him to sign the August 1939 Nazi-Soviet Pact partitioning Poland and freeing Hitler to invade without a two-front war.",
+          "steps": [
+            "State Munich's rationale (WWI trauma + military/air rearmament gap).",
+            "Explain how excluding Stalin fed directly into the August 1939 Molotov-Ribbentrop Pact."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u8-c6",
+          "see": "traps-and-models",
+          "prompt": "How did the 1945–1946 Nuremberg Trials establish a new precedent in international law that broke with traditional state sovereignty?",
+          "hint": "Recall Crimes Against Humanity and rejection of the 'following superior orders' defense.",
+          "answer": "By prosecuting surviving Nazi leaders for Crimes Against Peace, War Crimes, and Crimes Against Humanity—and explicitly rejecting 'obeying superior orders' as absolute immunity—Nuremberg established individual criminal accountability under international law and directly paved the way for the 1948 UN Genocide Convention and Universal Declaration of Human Rights.",
+          "steps": [
+            "Name the new legal category (Crimes Against Humanity) and rejection of 'superior orders.'",
+            "Connect directly to the 1948 UN human-rights framework."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Total war, revolution, totalitarianism, WWII, and postwar justice",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Decisive crises and regimes reshaping Europe from 1914 to 1945.",
+          "head": [
+            "Era / Regime",
+            "Key Landmarks",
+            "Core Cause / Consequence"
+          ],
+          "rows": [
+            [
+              "World War I (1914–18)",
+              "Sarajevo, Schlieffen Plan, trenches, Somme/Verdun, total war, U.S. entry",
+              "Collapsed German, Austro-Hungarian, Russian, and Ottoman empires; shattered prewar faith"
+            ],
+            [
+              "Russian Rev. & NEP (1917–24)",
+              "Feb. Provisional Gov., Lenin's April Theses, Oct. coup, Brest-Litovsk, NEP",
+              "Bolsheviks founded USSR; War Communism crisis forced temporary market NEP (1921)"
+            ],
+            [
+              "Versailles & Weimar (1919–33)",
+              "Article 231, reparations, 1923 Ruhr/hyperinflation, Dawes Plan, 1929 Crash",
+              "League lacked U.S./army; 1929 Depression collapsed Weimar moderation into Nazi rise"
+            ],
+            [
+              "Stalinism vs. Fascism/Nazism",
+              "Five-Year Plans/Holodomor/Purges vs. Mussolini corporatism vs. Hitler racial state",
+              "All single-party police states; Stalin ended private capital while fascists kept property for race/nation"
+            ],
+            [
+              "Appeasement & WWII (1936–45)",
+              "Rhineland, Spanish Civil War, Munich (1938), Nazi-Soviet Pact, Stalingrad, D-Day",
+              "Axis conquests peaked 1941–42; Red Army Stalingrad + Allied Overlord forced 1945 surrender"
+            ],
+            [
+              "Holocaust & 1945 Reckoning",
+              "Nuremberg Laws, Kristallnacht, Wannsee/Auschwitz; Yalta, Nuremberg Trials",
+              "Murdered 6M Jews + millions more; Nuremberg set personal legal liability; 12M+ displaced"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 8 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that Adolf Hitler seized power through a violent armed coup or won over 50% of votes in a free German election.",
+          "fix": "Hitler's 1923 Beer Hall Putsch failed; Nazis peaked at 37.3% (July 1932) and slipped to 33.1% (Nov. 1932)—conservative elites (Hindenburg and Papen) legally appointed him Chancellor in January 1933, after which he dismantled democracy via the Reichstag Fire Decree and Enabling Act."
+        },
+        {
+          "type": "trap",
+          "text": "Treating World War II's European defeat of Nazi Germany as solely a Western Allied victory after D-Day (June 1944).",
+          "fix": "Roughly three-quarters of German military casualties occurred on the Eastern Front, where the Red Army's victory at Stalingrad (1942–1943) and Kursk (1943) broke the Wehrmacht before Normandy opened the vital second front."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence contrasting WWI and WWII peace settlements:",
+          "text": "Whereas the punitive 1919 Treaty of Versailles left a bitter German republic intact and excluded the United States from the League of Nations, the post-1945 settlement enforced unconditional surrender, prosecuted Nazi leaders at Nuremberg, and anchored Western Europe through American Marshall Plan aid and NATO."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 8 reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why 1919 ethnic self-determination in Central and Eastern Europe failed to prevent interwar border conflicts.",
+          "answer": "Because ethnic populations were deeply intermingled across the collapsed Habsburg, German, and Russian empires, new borders left roughly 30 million ethnic minorities inside rival nation-states—notably three million Sudeten Germans in Czechoslovakia and German/Ukrainian minorities in Poland—giving revisionist dictators ready-made pretexts for aggression in 1938–1939.",
+          "steps": [
+            "Identify the demographic reality of mixed Central/Eastern European settlement.",
+            "Cite concrete minority flashpoints (Sudetenland in Czechoslovakia, Polish Corridor) exploited by Hitler."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 course plan",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Take Unit 8 test (15 MC + 2 SAQs)",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Practice exam B (includes Weimar election visual SAQ)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Unit 9 review: Cold War & Contemporary Europe",
+              "ref": "guide:review-u9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

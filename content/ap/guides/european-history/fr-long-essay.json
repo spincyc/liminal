@@ -1,0 +1,111 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "fr-long-essay",
+  "kind": "fr-archetype",
+  "title": "Long Essay Question (LEQ): structuring the May 2027 broad prompt",
+  "author": "eh-fr-author",
+  "summary": "How to earn 6 of 6 points on the single mandatory broad-scope May 2027 AP® European History LEQ in 40 minutes: choosing high-yield multi-period evidence, matching paragraph design to Causation, Comparison, or CCOT, and building complexity naturally.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "eh-fr-long-essay-g1",
+      "alt": "Three-column structural guide titled Six-Point Broad LEQ: Matching Paragraph Structure to Reasoning Skill comparing Causation (Primary Cause, Secondary Cause, Relative Weight), Comparison (Key Similarity, Key Difference, Why They Diverged), and CCOT (Major Shifts, Persistent Continuity, Extent of Turning Point) above a footer listing all six atomic points.",
+      "caption": "Paragraph architectures for Causation, Comparison, and CCOT broad-scope LEQs."
+    }
+  ],
+  "sections": [
+    {
+      "id": "broad-prompt-architecture",
+      "title": "Why the May 2027 single broad LEQ rewards thematic mastery",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Under the May 2027 AP® European History format, Section II Part B gives one mandatory broad-scope Long Essay Question (40 suggested minutes, 15% of exam weight)—eliminating the old three-prompt choice. Because the prompt intentionally spans wide chronological spans (such as 1450–1815, 1648–1914, or 1815–1995), YOU choose which specific European regions, rulers, treaties, and movements best prove your thesis. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "figure",
+          "id": "eh-fr-long-essay-g1"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 1–6 (Outline): Identify the exact reasoning skill (Causation, Comparison, or CCOT), pick 3 distinct historical anchor zones across the prompt's date span (for instance, early turning point + high-tide transformation + regional/gender continuity), and list 6–8 proper-noun facts (dates, laws, thinkers, treaties).",
+            "Minutes 7–13 (Intro): Write 3–4 concrete contextualization sentences bridging right into your 'Although X, Y because A and B' thesis.",
+            "Minutes 14–36 (3 Body Paragraphs): Open each paragraph with a crisp analytical topic sentence (never a timeline fact!), deploy 2–3 named pieces of evidence, and explicitly explain HOW each proves your thesis.",
+            "Minutes 37–40 (Close & Audit): Restate your weighted judgment in a concise conclusion and mentally verify all 6 rubric rows."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Evidence density, complexity, and common LEQ traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Model complexity paragraph qualifying Western European democratization (1648–1914) with Eastern and gender limits:",
+          "text": "Yet the transition from royal subject to rights-bearing citizen remained sharply bounded by both geography and gender on the eve of 1914. East of the Elbe, Romanov tsars preserved autocratic power even after Alexander II's 1861 serf emancipation, stripping the post-1905 Duma of legislative supremacy through the Fundamental Laws; even in unified Germany, the chancellor answered to the Kaiser rather than the elected Reichstag. Across Western and Central Europe alike, expanding male suffrage and welfare states left women excluded from national parliamentary ballots in every major power despite militant suffrage campaigns led by Emmeline Pankhurst—proving that modern citizenship coexisted with entrenched hierarchies."
+        },
+        {
+          "type": "trap",
+          "text": "Writing a chronological summary covering only one narrow decade inside a 250-year prompt (e.g., writing solely about 1789–1794 for a 1648–1914 prompt).",
+          "fix": "On a broad LEQ, anchor evidence across at least two distinct eras and at least two European states or regions so your reasoning genuinely evaluates the prompt's full scope."
+        },
+        {
+          "type": "trap",
+          "text": "Listing generic textbook phrases ('new laws', 'industrial growth', 'Enlightenment writers') instead of named historical specifics.",
+          "fix": "Replace every generic noun with a proper noun + brief mechanism: 'Britain's 1833 Factory Act hiring state mill inspectors', 'John Locke's Two Treatises (1689)', or 'Bismarck's 1880s sickness and old-age insurance laws.'"
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Workshop self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-fr-long-essay-c1",
+          "see": "broad-prompt-architecture",
+          "prompt": "On a broad LEQ asking 'Evaluate the extent to which changes in warfare and military technology reshaped European state-building and society between 1450 and 1945,' draft a 3-body-paragraph outline spanning at least three eras.",
+          "hint": "Pair early modern gunpowder fiscal-military states (1450–1789), mass conscription and rail mobilization (1792–1914), and industrialized total war (1914–1945) with a qualifying nuance on limits.",
+          "answer": "Body 1 (1450–1789 Gunpowder & Fiscal-Military States): Show how artillery, pike-and-shot infantry, and star fortresses forced New Monarchs and absolutists (Louis XIV, Prussia's Great Elector) to build permanent standing armies, centralized tax bureaucracies, and national banks (Bank of England, 1694). Body 2 (1792–1914 Citizen Armies & Industrialized Mobility): Trace France's 1793 levee en masse and Prussia's railway-and-telegraph mobilization (1866–1871) transforming warfare from dynastic contests into national struggles tied to mass literacy and conscription. Body 3 (1914–1945 Total War & Social Transformation): Demonstrate how WWI and WWII mobilized civilian factories, food rationing, and women's industrial labor—accelerating female suffrage and postwar welfare states—while qualifying that states still relied on peacetime diplomacy and domestic politics to sustain legitimacy.",
+          "steps": [
+            "Ensure all three major time bands (1450–1789, 1792–1914, 1914–1945) carry named proper nouns and mechanisms.",
+            "Address BOTH state-building and social effects while adding a qualifying nuance to unlock Complexity."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-fr-long-essay-c2",
+          "see": "models-and-traps",
+          "prompt": "Explain the difference between earning the first Evidence point (1 pt) and the second Evidence point (Argumentative Support, 1 pt) on the 6-point LEQ rubric.",
+          "hint": "Compare merely mentioning accurate facts versus actively tying them to a causal or comparative claim.",
+          "answer": "The first evidence point rewards identifying specific historical examples relevant to the prompt's topic; the second evidence point requires actively using those specific facts to substantiate an analytical argument supporting your thesis (showing HOW and WHY each example proves your claim).",
+          "steps": [
+            "Check every body paragraph for an explicit 'this demonstrates that...' or 'consequently...' commentary sentence after every named fact."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Broad LEQ workshop set (2 timed essays, 80 min)",
+              "ref": "test:fr-long-essay"
+            },
+            {
+              "label": "Broad LEQ workshop answer key & rubrics",
+              "ref": "key:fr-long-essay"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

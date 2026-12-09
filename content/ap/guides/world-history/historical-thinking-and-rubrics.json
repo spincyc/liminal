@@ -1,0 +1,162 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "historical-thinking-and-rubrics",
+  "kind": "strategy",
+  "title": "Historical thinking skills, HIPP sourcing, and rubrics",
+  "author": "wh-strategy-author",
+  "summary": "Complete reference to the three historical reasoning processes (Comparison, Causation, CCOT), HIPP document sourcing, thematic lenses (PIECES/SPICE-T), and exact atomic scoring rows for SAQ (3 pts), DBQ (7 pts), and LEQ (6 pts).",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "wh-historical-thinking-and-rubrics-g1",
+      "alt": "Two-panel framework diagram pairing the Three Historical Reasoning Processes (Comparison, Causation, Continuity and Change Over Time) with HIPP Document Sourcing (Historical Situation, Intended Audience, Purpose, Point of View) for earning DBQ and LEQ analysis points.",
+      "caption": "Historical reasoning processes and HIPP document sourcing framework."
+    }
+  ],
+  "sections": [
+    {
+      "id": "reasoning-and-hipp",
+      "title": "Three historical reasoning processes and HIPP sourcing",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "AP® World History: Modern rewards historical thinking rather than memorizing isolated king lists. Every prompt asks you to reason across time and regions using three core processes—Comparison, Causation, or Continuity and Change Over Time (CCOT)—and to interrogate primary sources critically through HIPP."
+        },
+        {
+          "type": "figure",
+          "id": "wh-historical-thinking-and-rubrics-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Six global themes (SPICE-T / PIECES) for rapidly brainstorming LEQ and DBQ evidence.",
+          "head": [
+            "Theme",
+            "Core questions to ask",
+            "High-frequency global anchors"
+          ],
+          "rows": [
+            [
+              "Governance (Political)",
+              "How do states centralize, collect taxes, wage war, and justify rule?",
+              "Civil exams, devshirme, Versailles, nationalism, UN"
+            ],
+            [
+              "Economic Systems",
+              "How are goods produced, traded, financed, and worked?",
+              "Silk Roads, joint-stock VOC, silver, industrialization, WTO"
+            ],
+            [
+              "Social Interactions",
+              "How are class, gender, race, and labor hierarchies built or contested?",
+              "Casta system, slavery, indenture, middle class, feminism"
+            ],
+            [
+              "Cultural Developments",
+              "How do faiths, sciences, and ideologies diffuse and syncretize?",
+              "Neo-Confucianism, Sufism, Reformation, Enlightenment, media"
+            ],
+            [
+              "Human-Environment",
+              "How do crops, diseases, migration, and energy reshape landscapes?",
+              "Champa rice, Black Death, Columbian Exchange, coal, climate"
+            ],
+            [
+              "Technology & Innovation",
+              "What tools alter transport, warfare, agriculture, and communication?",
+              "Compass, caravel, gunpowder, steam engine, container ship"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubrics-summary",
+      "title": "Exact atomic rubric points: SAQ (3), DBQ (7), and LEQ (6)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Side-by-side breakdown of May 2027 Section II scoring criteria.",
+          "head": [
+            "Criterion",
+            "SAQ (3 pts)",
+            "DBQ (7 pts)",
+            "LEQ (6 pts)"
+          ],
+          "rows": [
+            [
+              "Thesis / Claim",
+              "Direct sub-part answer (a/b/c)",
+              "1 pt — Defensible claim + line of reasoning",
+              "1 pt — Defensible claim + line of reasoning"
+            ],
+            [
+              "Contextualization",
+              "Not separately required",
+              "1 pt — Broader concrete historical context",
+              "1 pt — Broader concrete historical context"
+            ],
+            [
+              "Evidence (Base)",
+              "1 pt per sub-part (a, b, c) with specific evidence + explanation",
+              "1 pt — Describe >= 3 documents accurately",
+              "1 pt — Cite >= 2 specific historical examples"
+            ],
+            [
+              "Evidence (Support)",
+              "Integrated inside each ACE answer",
+              "1 pt — Support argument using >= 4 documents",
+              "1 pt — Use evidence actively to prove claim"
+            ],
+            [
+              "Outside Evidence",
+              "Required whenever prompt asks beyond excerpt",
+              "1 pt — Specific relevant fact outside all 7 docs",
+              "All evidence comes from your own memory"
+            ],
+            [
+              "Analysis / Sourcing",
+              "Historical link in every part",
+              "1 pt — HIPP sourcing explained for >= 2 docs",
+              "1 pt — Structured Comparison, Causation, or CCOT"
+            ],
+            [
+              "Complexity",
+              "Not separately scored",
+              "1 pt — Nuanced evaluation / corroboration / multi-angle",
+              "1 pt — Nuanced qualification / cross-regional synthesis"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Practice DBQ workshop set",
+              "ref": "test:fr-document-based"
+            },
+            {
+              "label": "Practice LEQ workshop set",
+              "ref": "test:fr-long-essay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "fr-log-and-attack-detection",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Log and Attack Detection (DSA)",
+  "author": "cybersecurity-author",
+  "directions": "This free-response workshop practises Device Security Analysis (DSA) tasks focused on correlating multi-source logs, firewall ACLs, and attack timelines. Complete both 12-point questions at 50 minutes each (100 minutes total), no calculator permitted. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-fr-log-and-attack-detection-f1",
+      "alt": "Horizontal timeline from 02:10 UTC to 02:25 UTC marking five correlated events: Port Scan from 198.51.100.44 at 02:10, 42 SSH Auth Failures at 02:14, Login Success for svc_backup at 02:17, File Read of /srv/payroll at 02:21, and Outbound Burst on TCP 8443 at 02:25.",
+      "caption": "Correlated host and network alert timeline for Question 1."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-fr-log-and-attack-detection-s1",
+      "title": "Workshop Packet 1: Payroll Backup Host `srv-pay-01`",
+      "text": "Device: `srv-pay-01` (`198.51.100.12`, exposed on edge DMZ due to a recent migration error).\n\nPolicy Excerpt:\n- Section 2.1: SSH (TCP 22) must be restricted to the internal Admin VPN subnet `10.70.99.0/28` with MFA and key-based login.\n- Section 3.4: Payroll files must be readable only by `payroll_svc` (`600`), and service accounts must disable interactive SSH login.\n\nActive Edge ACL (Top-Down First Match):\n```\nRule  Action  Proto  Source             Destination        Dst Port\n1     ALLOW   TCP    ANY                198.51.100.12/32   443\n2     ALLOW   TCP    ANY                198.51.100.12/32   22\n3     DENY    TCP    198.51.100.44/32   198.51.100.12/32   22\n4     DENY    ANY    ANY                ANY                ANY\n```\n\nHost Permissions & Account Summary:\n```\n-rw-r--r--  payroll_svc  staff  /srv/payroll/q4-salaries.csv\nAccount     Shell        MFA       Password Policy\nsvc_backup  /bin/bash    Disabled  Static 6-char legacy password\n```\n\nUse the Correlated Host and Network Alert Timeline diagram alongside the artifacts above.",
+      "figureIds": [
+        "cyb-fr-log-and-attack-detection-f1"
+      ]
+    },
+    {
+      "id": "cyb-fr-log-and-attack-detection-s2",
+      "title": "Workshop Packet 2: Campus Research Portal `web-lab-03`",
+      "text": "Device: `web-lab-03` (`203.0.113.40`, DMZ web portal backed by internal SQL server `10.90.20.8`).\n\nPolicy Excerpt:\n- Section 4.2: Web endpoints must use parameterized SQL queries, enforce ownership checks on record IDs, and route DNS exclusively through internal resolver `10.90.1.2`.\n- Section 4.5: All failed login bursts above 20 attempts per minute must trigger automated rate-limiting.\n\nWeb, Auth, and DNS Log Excerpt:\n```\n16:04:01 UTC  AUTH_FAIL  count=180/min  src=192.0.2.63  pattern=1_pwd_across_180_users\n16:06:15 UTC  HTTP_200   GET /api/grant?doc=901  auth_user=researcher_14 (owner=researcher_88)\n16:07:22 UTC  SQL_ERR    route=/api/search  detail=UNEXPECTED_SYNTAX_IN_CONCAT_QUERY\n16:09:40 UTC  DNS_OUT    src=203.0.113.40  dst=198.51.100.77:53  queries=420/min  len=high\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 100,
+          "calculator": "none",
+          "directions": "Complete both Device Security Analysis questions (50 minutes each). Cite exact timestamps, rule numbers, file modes, and policy sections.",
+          "items": [
+            {
+              "id": "cyb-fr-log-and-attack-detection-fr1",
+              "prompt": "Analyze Workshop Packet 1 (`srv-pay-01`) and the Correlated Host and Network Alert Timeline to complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION",
+                "CYB.3.FIREWALLS_SEGMENTATION",
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE",
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ],
+              "stimulusId": "cyb-fr-log-and-attack-detection-s1",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why traffic from `198.51.100.44` reached SSH on `srv-pay-01` despite Rule 3, citing first-match ACL evaluation and Policy Section 2.1.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces top-down first-match evaluation showing that Rule 2 (ALLOW TCP ANY -> 198.51.100.12/32:22) matches 198.51.100.44 first and halts rule lookup."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies rule shadowing, explaining why Rule 3 (DENY 198.51.100.44/32 on port 22) is never reached."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites Policy Section 2.1, noting that allowing ANY source on TCP 22 violates the restriction to Admin VPN subnet 10.70.99.0/28 with keys and MFA."
+                    }
+                  ],
+                  "answer": "Because the edge firewall evaluates rules strictly top-down on first match, inbound SSH packets from 198.51.100.44 to 198.51.100.12 on TCP port 22 skip Rule 1 (port 443 mismatch) and immediately match Rule 2 (ALLOW TCP ANY -> 198.51.100.12/32 port 22). Evaluation stops at Rule 2, completely shadowing Rule 3 (DENY TCP 198.51.100.44/32 -> 198.51.100.12/32 port 22) so the host-specific deny never executes. Rule 2 also directly violates Policy Section 2.1, which restricts SSH on TCP 22 solely to the internal Admin VPN subnet 10.70.99.0/28 with key-based login and MFA.",
+                  "steps": [
+                    "A broad allow rule placed before a specific host deny shadows the deny under top-down first-match evaluation, leaving management services exposed externally. Restricting SSH exclusively to the designated VPN subnet enforces least-privilege perimeter boundaries."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Reconstruct the 15-minute intrusion chain from `02:10` to `02:25 UTC`, linking each timeline stage to the misconfigured account and file permissions on `srv-pay-01`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Links the 02:10 UTC port scan from 198.51.100.44 and 02:14 UTC burst of 42 SSH auth failures to reconnaissance and credential brute-forcing against exposed port 22."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links the 02:17 UTC svc_backup login to its interactive /bin/bash shell, disabled MFA, and weak 6-character static password (violating Policy Section 3.4)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links the 02:21 UTC read of /srv/payroll/q4-salaries.csv to its world-readable -rw-r--r-- (644) permissions (vs. required 600) and ties the 02:25 UTC TCP 8443 outbound burst to probable payroll exfiltration."
+                    }
+                  ],
+                  "answer": "At 02:10 UTC, external host 198.51.100.44 performed a port scan discovering exposed TCP 22 on srv-pay-01 (198.51.100.12), followed at 02:14 UTC by 42 SSH authentication failures consistent with a password brute-force attack. At 02:17 UTC, the attacker achieved a successful login as svc_backup because that service account violated Policy Section 3.4 by having an interactive /bin/bash shell, disabled MFA, and a weak static 6-character legacy password. At 02:21 UTC, the compromised svc_backup session read /srv/payroll/q4-salaries.csv, which was possible because the file's permissions were -rw-r--r-- (644, world-readable) instead of owner-only 600 for payroll_svc (violating Policy Section 3.4). Finally, the 02:25 UTC outbound burst on non-standard TCP port 8443 indicates likely exfiltration of the stolen payroll data, confirming a confidentiality breach.",
+                  "steps": [
+                    "Correlating reconnaissance, credential guessing against a weak password-only service login, unauthorized reads of world-readable payroll files, and an anomalous outbound burst traces a complete intrusion lifecycle. Timeline synthesis confirms confidentiality loss."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Specify immediate containment and forensic-preservation steps responders should execute upon detecting the `02:25 UTC` outbound transfer.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Specifies immediate network containment (isolating srv-pay-01 or blocking egress TCP 8443 and external SSH) without cutting power so exfiltration stops immediately."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies revoking active sessions and compromised credentials for svc_backup (and checking for unauthorized keys or accounts)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies forensic preservation in volatility order: capturing RAM/active sockets first, collecting logs, and creating SHA-256-hashed write-blocked disk images with chain of custody prior to wiping."
+                    }
+                  ],
+                  "answer": "Upon detecting the 02:25 UTC outbound transfer, responders should first isolate srv-pay-01 from the network (quarantining its network interface or blocking outbound TCP 8443 and external SSH at the firewall) without pulling power, halting active exfiltration while keeping volatile state intact. Next, immediately revoke active sessions and credentials for svc_backup (and audit any SSH keys or sibling accounts for lateral compromise). Before wiping or rebuilding, capture forensic evidence following the order of volatility: acquire live RAM, running processes, and open socket tables first, export centralized firewall and host logs, and take write-blocked disk clones verified with SHA-256 hashes and documented chain of custody.",
+                  "steps": [
+                    "Containment isolates the compromised server and revokes active sessions and credentials to halt ongoing exfiltration. Preserving volatile memory, centralized logs, and hashed disk copies maintains forensic integrity prior to wiping."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend four concrete hardening changes spanning ACLs, account configuration, file permissions, and outbound egress filtering to prevent recurrence.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes the exact ACL fix restricting TCP 22 solely to Admin VPN 10.70.99.0/28 (removing broad Rule 2 / shadowed Rule 3) AND disables interactive login on svc_backup while enforcing key-based SSH with MFA."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies tightening /srv/payroll/q4-salaries.csv permissions from 644 (-rw-r--r--) to 600 (-rw-------) owned by payroll_svc per Policy Section 3.4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies implementing default-deny outbound egress filtering to block unexpected transfers such as TCP 8443."
+                    }
+                  ],
+                  "answer": "Four layered hardening fixes prevent recurrence: (1) Edge ACLs: replace Rule 2's ALLOW ANY with ALLOW TCP 10.70.99.0/28 -> 198.51.100.12/32 port 22 (removing shadowed Rule 3 and relying on Rule 4 default deny) so SSH is reachable only via the Admin VPN per Policy 2.1. (2) Account configuration: set svc_backup's shell to /usr/sbin/nologin, eliminate static 6-character legacy passwords, and enforce SSH key-based authentication plus MFA for all administrative logins per Policies 2.1 and 3.4. (3) File permissions: tighten /srv/payroll/q4-salaries.csv from 644 to 600 owned by payroll_svc (and verify parent directory access) per Policy 3.4. (4) Outbound egress filtering: deploy default-deny outbound firewall rules blocking unexpected ports such as TCP 8443 and permitting only documented destinations, alongside clean reimaging and centralized alerting.",
+                  "steps": [
+                    "Layered hardening scopes SSH to the MFA-backed Admin VPN, disables interactive login on service accounts, sets least-privilege file modes (`600`), and applies default-deny egress filtering to block unexpected high-port transfers."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cyb-fr-log-and-attack-detection-fr2",
+              "prompt": "Analyze Workshop Packet 2 (`web-lab-03`) and complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION",
+                "CYB.5.WEB_INPUT_VULNERABILITIES",
+                "CYB.5.SECURE_CODING_SDLC",
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ],
+              "stimulusId": "cyb-fr-log-and-attack-detection-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the authentication attack pattern shown at `16:04:01 UTC`, explain why it evades simple per-account lockout rules, and cite Policy Section 4.5.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the 16:04:01 UTC event from 192.0.2.63 as password spraying."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains why password spraying evades simple per-account lockout rules (each account sees only one failed attempt, staying below per-account lockout thresholds)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites Policy Section 4.5, noting that 180 failures/min breaches the 20 attempts/min automated rate-limiting requirement."
+                    }
+                  ],
+                  "answer": "The 16:04:01 UTC log entry (180 failed logins per minute from 192.0.2.63 using pattern=1_pwd_across_180_users) depicts a password spraying attack. Unlike targeted brute-forcing against one username, password spraying tries a single common password across many distinct accounts, so each individual account records only one failure and never trips a typical per-account lockout threshold (such as 5 failed attempts). Because 180 attempts per minute vastly exceeds the 20 attempts/min ceiling in Policy Section 4.5, the event proves that automated source-IP or global authentication rate-limiting is missing or misconfigured.",
+                  "steps": [
+                    "Password spraying tries one common credential across many accounts, staying below individual-account lockout thresholds. Rate-limiting by source IP/behavior alongside phishing-resistant MFA mitigates low-and-slow credential abuse."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Distinguish the two distinct application-layer vulnerabilities evidenced at `16:06:15 UTC` and `16:07:22 UTC`, explaining how each violates Policy Section 4.2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the 16:06:15 UTC log (researcher_14 retrieving researcher_88's doc=901 with HTTP 200) as broken access control / IDOR, violating Policy Section 4.2's ownership-check rule."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the 16:07:22 UTC log (UNEXPECTED_SYNTAX_IN_CONCAT_QUERY on /api/search) as SQL injection from string-concatenated queries, violating Policy Section 4.2's parameterized-query rule."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Clearly distinguishes the two vulnerability mechanisms (missing server-side authorization vs. mixing untrusted input with executable SQL syntax)."
+                    }
+                  ],
+                  "answer": "At 16:06:15 UTC, GET /api/grant?doc=901 returned HTTP 200 to authenticated user researcher_14 even though the document belongs to researcher_88. This demonstrates broken object-level access control (Insecure Direct Object Reference / IDOR), directly violating Policy Section 4.2's requirement to enforce ownership checks on record IDs. At 16:07:22 UTC, /api/search logged SQL_ERR with detail UNEXPECTED_SYNTAX_IN_CONCAT_QUERY, evidencing SQL injection caused by interpolating untrusted user input directly into a string-concatenated database statement—violating Policy Section 4.2's requirement to use parameterized SQL queries. The first flaw is a server-side authorization failure on object access, whereas the second is an input-handling flaw allowing untrusted data to alter SQL code structure.",
+                  "steps": [
+                    "Serving another researcher's record reflects broken object-level authorization, while syntax errors inside concatenated queries reveal SQL injection exposure. Parameterized statements and per-request server ownership checks close both flaws."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain what the `16:09:40 UTC` outbound DNS log anomaly suggests and how it violates the network requirement in Policy Section 4.2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the 16:09:40 UTC burst of 420/min high-length DNS queries to 198.51.100.77:53 as probable DNS tunneling, covert exfiltration, or command-and-control traffic."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the Policy Section 4.2 violation: web-lab-03 sent DNS traffic directly to external host 198.51.100.77 instead of exclusively using internal resolver 10.90.1.2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the operational risk: bypassing 10.90.1.2 evades internal DNS inspection/filtering and lets attackers smuggle data out past HTTP/HTTPS controls."
+                    }
+                  ],
+                  "answer": "At 16:09:40 UTC, web-lab-03 (203.0.113.40) sent 420 unusually long DNS queries per minute directly to external server 198.51.100.77 on port 53. High-frequency, oversized DNS queries to an external resolver strongly indicate DNS tunneling—encoding stolen research data inside DNS hostnames or maintaining a covert command-and-control channel after compromising the web host. This directly violates Policy Section 4.2, which mandates routing all DNS lookups exclusively through internal resolver 10.90.1.2, and bypasses internal DNS logging and filtering controls.",
+                  "steps": [
+                    "High-frequency, long queries sent directly to an external resolver indicate potential DNS tunneling or covert exfiltration bypassing internal DNS controls. Enforcing internal-only DNS egress restores visibility and blocks rogue channels."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose a coordinated remediation plan covering application code fixes, authentication throttling, egress firewall controls, and continuous security testing.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Specifies application fixes: parameterized SQL queries for /api/search and server-side ownership validation for /api/grant (plus suppressing raw SQL error disclosure)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies authentication controls: enforcing source-IP/global rate-limiting per Policy Section 4.5 (<=20 attempts/min), blocking 192.0.2.63, and requiring MFA."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies egress firewall enforcement restricting DNS exclusively to internal resolver 10.90.1.2 AND continuous SDLC testing (SAST/DAST/regression gates)."
+                    }
+                  ],
+                  "answer": "A coordinated remediation plan addresses all four layers: (1) Application code fixes: replace string-concatenated SQL on /api/search (and all routes) with parameterized queries using bound parameters, enforce server-side object-ownership checks on /api/grant so users can fetch only records they own (returning HTTP 403 otherwise), and disable verbose SQL error messages. (2) Authentication throttling: enforce automated rate-limiting capped at 20 failed logins/min per source IP/behavioral profile per Policy 4.5, block 192.0.2.63, and mandate phishing-resistant MFA across portal accounts. (3) Egress firewall controls: isolate and investigate web-lab-03 for compromise, then enforce outbound firewall rules permitting UDP/TCP 53 from 203.0.113.40 exclusively to internal resolver 10.90.1.2 while denying direct external DNS such as 198.51.100.77:53. (4) Continuous security testing: add automated SAST, DAST, and access-control unit/regression tests into the CI/CD pipeline so SQLi and IDOR defects cannot ship again.",
+                  "steps": [
+                    "Effective defense pairs parameterized queries and object-ownership enforcement with rate-limited MFA logins, strict internal-resolver-only DNS egress rules, and automated SAST/DAST regression gates in the SDLC."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

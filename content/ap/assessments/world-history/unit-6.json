@@ -1,0 +1,520 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-6",
+  "kind": "unit-test",
+  "unitId": "u6",
+  "title": "Unit 6 test: Consequences of Industrialization (c. 1750–1900)",
+  "author": "wh-unit-author",
+  "directions": "Unit 6 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u6-f1",
+      "alt": "Grouped bar chart of railroad track mileage open to traffic in thousands of kilometers in 1870 versus 1913: British India grows from 7.7 to 55.8, Argentina from 0.7 to 33.5, South Africa and Egypt combined from 1.3 to 18.6, and Meiji Japan from 0.0 to 10.6.",
+      "caption": "Railroad expansion in British India, Argentina, South Africa & Egypt, and Meiji Japan (1870 vs. 1913)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u6-s1",
+      "title": "Public-Domain Excerpt: Rudyard Kipling, 'The White Man's Burden' (1899)",
+      "text": "Context: Published in 1899 as the United States debated annexing the Philippines following the Spanish-American War, British poet Rudyard Kipling urged Western powers to embrace overseas colonial governance.\n\n\"Take up the White Man's burden—\nSend forth the best ye breed—\nGo bind your sons to exile\nTo serve your captives' need;\nTo wait in heavy harness\nOn fluttered folk and wild—\nYour new-caught, sullen peoples,\nHalf devil and half child.\""
+    },
+    {
+      "id": "wh-u6-s2",
+      "title": "Public-Domain Excerpt: Commissioner Lin Zexu's Letter to Queen Victoria (1839; Chinese Repository Translation, 1840)",
+      "text": "Context: Appointed by the Daoguang Emperor to halt illegal British opium smuggling into Guangzhou (Canton), Qing Commissioner Lin Zexu addressed Britain's monarch directly.\n\n\"We find that your country is sixty or seventy thousand li from China. Yet there are barbarian ships that strive to come here for trade for the purpose of making a great profit... By what right do they then in return use the poisonous drug to injure the Chinese people? Even though the barbarians may not necessarily intend to do us harm, yet in coveting profit to an extreme, they have no regard for injuring others.\""
+    },
+    {
+      "id": "wh-u6-s3",
+      "title": "Railroad Network Expansion in Four Global Regions (1870 vs. 1913)",
+      "text": "Study the grouped bar chart showing thousands of kilometers of railroad track open in British India, Argentina, South Africa & Egypt, and Meiji Japan in 1870 versus 1913.",
+      "figureIds": [
+        "wh-u6-f1"
+      ]
+    },
+    {
+      "id": "wh-u6-s4",
+      "title": "Public-Domain Excerpt: General Act of the Berlin Conference (February 1885)",
+      "text": "Context: Fourteen Western powers met in Berlin without a single African delegate to establish diplomatic rules for annexing African territories.\n\n\"Article 34: Any Power which henceforth takes possession of a tract of land on the coasts of the African continent... shall accompany the respective act with a notification thereof, addressed to the other Signatory Powers of the present Act. Article 35: The Signatory Powers recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African continent sufficient to protect existing rights and freedom of trade.\""
+    },
+    {
+      "id": "wh-u6-s5",
+      "title": "Public-Domain Excerpt: United States Chinese Exclusion Act (May 1882)",
+      "text": "Context: Following decades of Chinese labor migration to California goldfields and transcontinental railroad construction, the U.S. Congress enacted sweeping ethnic immigration restrictions.\n\n\"Whereas, in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof: Therefore, Be it enacted... that from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended.\""
+    },
+    {
+      "id": "wh-u6-s6",
+      "title": "Liminal Practice Secondary Source: Indigenous Resistance Movements Against New Imperialism",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Across Asia, Africa, and the Americas during the nineteenth century, colonized and threatened peoples mounted varied challenges to Western dominance. Some pursued direct military defense using modernized weapons—as Ethiopia proved decisively at Adwa in 1896—while others forged new autonomous states, led spiritual renewal movements such as the Xhosa Cattle-Killing or Ghost Dance, or organized early nationalist congresses demanding self-rule.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u6-mc01",
+              "prompt": "Which nineteenth-century ideological justification for overseas empire is most clearly expressed in Rudyard Kipling's 1899 poem?",
+              "choices": [
+                "Anti-colonial national self-determination supporting immediate Filipino sovereignty",
+                "Marxist internationalism uniting colonized workers against European capitalists",
+                "Paternalistic civilizing-mission racism paired with Social Darwinist hierarchy",
+                "Free-trade pacifism arguing overseas colonies drained metropolitan treasuries"
+              ],
+              "key": "C",
+              "rationale": "Describing colonized people as 'half devil and half child' needing Western oversight captures the racialized 'civilizing mission' and Social Darwinist ideology used to justify late-nineteenth-century imperialism.",
+              "distractorNotes": {
+                "A": "Kipling urged the United States to annex and rule the Philippines rather than grant independence.",
+                "B": "Kipling defended imperial expansion and racial hierarchy, the opposite of anti-imperial socialism.",
+                "D": "Rather than opposing colonies on cost grounds, Kipling portrayed imperial rule as a noble moral duty."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "stimulusId": "wh-u6-s1"
+            },
+            {
+              "id": "wh-u6-mc02",
+              "prompt": "Which technological advances in the late nineteenth century most directly enabled European empires to penetrate interior tropical Africa and Asia far beyond earlier coastal forts?",
+              "choices": [
+                "Nuclear submarines, radar stations, and satellite imaging",
+                "Heavy bronze siege cannons hauled overland by camel caravans",
+                "Caravel sailing ships, astrolabes, and wooden crossbows",
+                "Quinine, steam gunboats, telegraphs, and breech-loading rifles"
+              ],
+              "key": "D",
+              "rationale": "Quinine reduced malaria mortality among European troops, shallow-draft steamboats ascended rivers like the Congo and Niger, and breech-loading rifles and Maxim guns created overwhelming battlefield asymmetry.",
+              "distractorNotes": {
+                "A": "Nuclear propulsion and radar emerged during the mid-twentieth century.",
+                "B": "Interior tropical conquest relied on steam riverboats, railways, quinine against malaria, and Maxim machine guns.",
+                "C": "Caravels and astrolabes belonged to fifteenth-century coastal exploration, not interior late-1800s conquest."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "stimulusId": "wh-u6-s1"
+            },
+            {
+              "id": "wh-u6-mc03",
+              "prompt": "How did British settler colonies such as Australia, Canada, and New Zealand differ politically from direct extractive colonies such as the Belgian Congo?",
+              "choices": [
+                "Settler colonies received local self-rule while displacing Indigenous majorities",
+                "Australia and Canada exported zero raw materials to industrializing Britain",
+                "Settler colonies halted European immigration to protect Indigenous territories",
+                "The Belgian Congo granted elected parliamentary home rule to Congolese chiefs in 1885"
+              ],
+              "key": "A",
+              "rationale": "In settler colonies, large European immigrant populations displaced Indigenous peoples and gained parliamentary self-government (Dominion status), whereas extractive colonies like Leopold's Congo relied on forced African labor under autocratic rule.",
+              "distractorNotes": {
+                "B": "Wool, wheat, timber, and minerals flowed steadily from settler dominions to British markets.",
+                "C": "Britain encouraged mass European settlement that pushed Aboriginal and Maori peoples off ancestral territories.",
+                "D": "King Leopold II ruled the Congo Free State as a brutal private rubber-extraction regime without African representation."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "stimulusId": "wh-u6-s1"
+            },
+            {
+              "id": "wh-u6-mc04",
+              "prompt": "Why had British merchants sharply expanded illicit opium shipments from British India into Qing China prior to Lin Zexu's 1839 protest?",
+              "choices": [
+                "Because Qing emperors invited British ships to replace rice crops with poppies",
+                "Because Britain had no industrial steamships capable of sailing past Singapore",
+                "To finance Chinese military alliances against Meiji Japan in 1839",
+                "To offset Britain's silver deficit from massive Chinese tea imports"
+              ],
+              "key": "D",
+              "rationale": "Facing a chronic outflow of silver to pay for Chinese tea, silk, and porcelain, British East India Company traders grew opium in Bengal and smuggled it into China to swing the bullion balance back in Britain's favor.",
+              "distractorNotes": {
+                "A": "Qing emperors explicitly outlawed opium and dispatched Lin Zexu to destroy confiscated opium chests.",
+                "B": "British steam-powered gunboats like the Nemesis proved decisive precisely during the First Opium War.",
+                "C": "The Meiji Restoration did not take place until 1868, nearly thirty years after Lin Zexu's letter."
+              },
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-u6-s2"
+            },
+            {
+              "id": "wh-u6-mc05",
+              "prompt": "What immediate diplomatic and economic consequence followed Britain's military victory in the First Opium War (1839–1842)?",
+              "choices": [
+                "Queen Victoria outlawed opium cultivation across British Bengal in 1842",
+                "Qing armies occupied London and imposed tariffs on Lancashire cotton mills",
+                "The Treaty of Nanjing ceded Hong Kong and opened five treaty ports",
+                "Britain annexed all of mainland China directly into the British Raj"
+              ],
+              "key": "C",
+              "rationale": "The 1842 Treaty of Nanjing forced Qing China to pay a steep indemnity, cede Hong Kong Island, open five treaty ports to British merchants, cap tariffs, and concede extraterritorial legal rights—launching the 'unequal treaty' era.",
+              "distractorNotes": {
+                "A": "Opium sales expanded further after the war and were legalized following the Second Opium War.",
+                "B": "Qing forces suffered crushing naval defeats, losing tariff autonomy under unequal treaties.",
+                "D": "Western powers carved economic spheres of influence and treaty ports rather than directly annexing mainland China."
+              },
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-u6-s2"
+            },
+            {
+              "id": "wh-u6-mc06",
+              "prompt": "How did economic imperialism operate in independent nineteenth-century Latin American republics such as Argentina and Peru?",
+              "choices": [
+                "European powers partitioned Argentina and Brazil at the 1884 Berlin Conference",
+                "Foreign banks and firms financed export rails and mines without formal annexation",
+                "Spain reconquered all South American republics and restored colonial viceroys in 1870",
+                "Latin American states barred all British investment and refused commodity exports"
+              ],
+              "key": "B",
+              "rationale": "Without formal colonial conquest, British and U.S. corporations dominated Latin American finance, railways, shipping, and raw-commodity exports (Argentine beef/grain, Peruvian guano, Central American fruit), creating economic dependency.",
+              "distractorNotes": {
+                "A": "The Berlin Conference addressed colonial partition in Africa, not independent Latin American states.",
+                "C": "Latin American republics remained formally independent sovereign nations throughout the nineteenth century.",
+                "D": "Elites welcomed British and U.S. loans, railways, and shipping to export beef, wheat, copper, and guano."
+              },
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-u6-s2"
+            },
+            {
+              "id": "wh-u6-mc07",
+              "prompt": "According to the railroad expansion chart, which region added the largest total number of railway kilometers between 1870 and 1913?",
+              "choices": [
+                "British India (adding 48.1 thousand km)",
+                "Argentina (adding 32.8 thousand km)",
+                "South Africa & Egypt (adding 17.3 thousand km)",
+                "Meiji Japan (adding 10.6 thousand km)"
+              ],
+              "key": "A",
+              "rationale": "British India expanded from 7.7 thousand km in 1870 to 55.8 thousand km in 1913—an addition of 48.1 thousand km, exceeding Argentina (+32.8k), South Africa/Egypt (+17.3k), and Japan (+10.6k).",
+              "distractorNotes": {
+                "B": "Argentina grew very rapidly from 0.7 to 33.5 thousand km, yet remained smaller in absolute track added than British India.",
+                "C": "South Africa and Egypt expanded substantially, but added far fewer total kilometers than India or Argentina.",
+                "D": "Japan built a dense domestic network quickly, but across a smaller island archipelago than India's subcontinent."
+              },
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM",
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "stimulusId": "wh-u6-s3"
+            },
+            {
+              "id": "wh-u6-mc08",
+              "prompt": "How did the economic function of the massive British-built railway network in India differ from Meiji Japan's state-directed railways shown in the chart?",
+              "choices": [
+                "Meiji Japan prohibited steam locomotives from hauling domestic coal or silk",
+                "Neither railway network reduced inland travel time or connected port cities",
+                "British India built railways to export Indian factory textiles to London",
+                "India's rails fed raw exports while Japan's linked domestic industry"
+              ],
+              "key": "D",
+              "rationale": "Colonial rail corridors in India and Argentina radiated chiefly from interior cash-crop or mining zones to coastal export ports (plus rapid troop deployment), whereas sovereign Meiji Japan built rails to knit together domestic manufacturing.",
+              "distractorNotes": {
+                "A": "Japanese rails linked domestic coal seams, silk-reeling districts, and shipyards to accelerate national industrialization.",
+                "B": "Railways dramatically slashed overland transport times and tied interior districts to oceanic steamship ports everywhere.",
+                "C": "Colonial tariffs and rail freight rates favored exporting raw cotton/grain out and distributing British mill cloth inland."
+              },
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-u6-s3"
+            },
+            {
+              "id": "wh-u6-mc09",
+              "prompt": "What unintended political consequence did Britain's expansive railway, postal, and English-language educational infrastructure produce inside late-nineteenth-century India?",
+              "choices": [
+                "It prompted British officials to dissolve the Indian Civil Service in 1880",
+                "It displaced India's regional vernacular languages within two decades",
+                "It linked educated Indians across regions, aiding the Indian National Congress",
+                "It quelled political opposition to British rule across Bengal and Punjab"
+              ],
+              "key": "C",
+              "rationale": "Railways and telegraphs allowed Western-educated Indian lawyers, journalists, and reformers from different provinces to travel, communicate, and form national organizations like the Indian National Congress (1885).",
+              "distractorNotes": {
+                "A": "British officials tightly guarded upper civil-service posts, fueling Indian nationalist frustration.",
+                "B": "Regional vernacular presses and languages actually expanded rapidly alongside English-medium debate.",
+                "D": "Shared transport and print networks strengthened pan-Indian anti-colonial organizing from 1885 onward."
+              },
+              "topics": [
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u6-s3"
+            },
+            {
+              "id": "wh-u6-mc10",
+              "prompt": "What primary goal did European statesmen seek through Articles 34 and 35 of the 1885 Berlin Conference Act?",
+              "choices": [
+                "Guaranteeing equal representation for African monarchs inside European parliaments",
+                "Preventing European war by setting effective-occupation rules in Africa",
+                "Halting European colonial expansion in Africa to preserve Ottoman suzerainty",
+                "Dividing South American rainforests equitably between Germany and Belgium"
+              ],
+              "key": "B",
+              "rationale": "By establishing 'effective occupation' (requiring troops, treaties, and administration on the ground), the Berlin Act prevented European rivals from fighting one another while triggering a frantic colonial race across Africa.",
+              "distractorNotes": {
+                "A": "No African leaders were invited to Berlin, and existing African state boundaries were ignored.",
+                "C": "The Act accelerated the Scramble for Africa rather than halting European annexations.",
+                "D": "The Berlin Conference exclusively regulated European territorial claims in Africa."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "stimulusId": "wh-u6-s4"
+            },
+            {
+              "id": "wh-u6-mc11",
+              "prompt": "Which African state successfully preserved its independence against European invasion in the decade immediately following the Berlin Conference?",
+              "choices": [
+                "Ethiopia, defeating Italian armies decisively at the Battle of Adwa (1896)",
+                "The Asante Empire, driving Britain out of the Gold Coast in 1900",
+                "The Congo Free State, securing full independence from Belgium in 1890",
+                "The Zulu Kingdom, annexing Cape Colony after the 1889 campaign"
+              ],
+              "key": "A",
+              "rationale": "Emperor Menelik II imported modern European rifles and artillery, mobilized unified Ethiopian forces, and crushed an invading Italian army at Adwa in 1896—leaving Ethiopia (alongside Liberia) independent.",
+              "distractorNotes": {
+                "B": "Despite Yaa Asantewaa's fierce 1900 uprising, British troops defeated Asante and annexed the kingdom.",
+                "C": "Congo remained under King Leopold II's brutal rule until transferred to the Belgian state in 1908.",
+                "D": "Despite their shock victory at Isandlwana (1879), British forces defeated and annexed Zululand shortly afterward."
+              },
+              "topics": [
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u6-s4"
+            },
+            {
+              "id": "wh-u6-mc12",
+              "prompt": "What enduring twentieth-century political problem resulted directly from the arbitrary colonial borders drawn across Africa after the Berlin Conference?",
+              "choices": [
+                "European empires relinquished colonial African mines shortly after 1900",
+                "Every colonial border matched pre-existing linguistic and ethnic homelands exactly",
+                "African colonies were united into one single continent-wide federation in 1900",
+                "Borders split ethnic groups and grouped rival peoples inside single states"
+              ],
+              "key": "D",
+              "rationale": "Colonial boundaries sliced across existing ethnic kingdoms and linguistic communities while forcing unrelated groups under single colonial administrations, creating enduring post-colonial boundary and governance tensions.",
+              "distractorNotes": {
+                "A": "Colonial mineral and cash-crop extraction intensified throughout the first half of the twentieth century.",
+                "B": "European diplomats drew straight geometric boundaries without consulting local ethnic or political geography.",
+                "C": "European rivals carved Africa into dozens of separate British, French, German, Belgian, and Portuguese jurisdictions."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION",
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u6-s4"
+            },
+            {
+              "id": "wh-u6-mc13",
+              "prompt": "Which combination of push and pull factors drove large numbers of southern Chinese laborers to migrate to the Americas and Southeast Asia during the mid-nineteenth century?",
+              "choices": [
+                "Qing imperial decrees outlawing rice agriculture across Guangdong",
+                "High-speed passenger airplanes making trans-Pacific commuting inexpensive in 1860",
+                "Taiping-era unrest and poverty paired with rail and plantation jobs",
+                "Abolition of gold mining and railroad construction across western North America"
+              ],
+              "key": "C",
+              "rationale": "Demographic strain, rural poverty, and wars such as the Taiping Rebellion pushed migrants from Guangdong and Fujian, while steamships and booming demand for railroad, mine, and plantation workers pulled them overseas.",
+              "distractorNotes": {
+                "A": "Chinese migrants fled population pressure, Opium War disruptions, and the devastating Taiping Rebellion rather than a farming ban.",
+                "B": "Commercial trans-Pacific passenger aviation emerged in the twentieth century; nineteenth-century migrants crossed by steamship or sailing vessel.",
+                "D": "California goldfields and the Central Pacific Railroad actively recruited thousands of Chinese laborers."
+              },
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR",
+                "WH.6.DIASPORAS_ETHNIC_ENCLAVES"
+              ],
+              "stimulusId": "wh-u6-s5"
+            },
+            {
+              "id": "wh-u6-mc14",
+              "prompt": "Which policy enacted in another Pacific settler society mirrored the racialized labor barriers established by the 1882 U.S. Chinese Exclusion Act?",
+              "choices": [
+                "France's 1789 Declaration of the Rights of Man establishing universal citizenship",
+                "Australia's White Australia policy restricting non-European immigration (1901)",
+                "Japan's 1868 Charter Oath welcoming Western technical advisors to Tokyo",
+                "Britain's 1833 abolition of plantation slavery across Caribbean colonies"
+              ],
+              "key": "B",
+              "rationale": "Just as nativist labor protests led the United States to enact the 1882 Chinese Exclusion Act, newly federated Australia passed the 1901 Immigration Restriction Act ('White Australia' policy) using dictation tests to block Asian migrants.",
+              "distractorNotes": {
+                "A": "The 1789 French Declaration was an Enlightenment revolutionary text, not a late-1800s Asian exclusion statute.",
+                "C": "Meiji Japan invited Western engineers selectively while modernizing rather than enacting anti-Asian settler bans.",
+                "D": "Abolition ended chattel slavery in British colonies and actually increased demand for Asian indentured labor."
+              },
+              "topics": [
+                "WH.6.DIASPORAS_ETHNIC_ENCLAVES"
+              ],
+              "stimulusId": "wh-u6-s5"
+            },
+            {
+              "id": "wh-u6-mc15",
+              "prompt": "How did nineteenth-century migrant diasporas—such as Chinese communities in Southeast Asia and the Americas or Indian communities in Trinidad and Fiji—adapt socially to host societies?",
+              "choices": [
+                "By building mutual-aid enclaves, sending remittances, and blending culture",
+                "By migrating mostly as wealthy European aristocrats purchasing estates",
+                "By severing family and financial ties with their home villages upon arrival",
+                "By abandoning all homeland languages and religious festivals within one year"
+              ],
+              "key": "A",
+              "rationale": "Diasporic communities created ethnic enclaves with benevolent associations, temples, and vernacular newspapers, sent vital cash remittances home, and fused homeland and local food, music, and religious practices.",
+              "distractorNotes": {
+                "B": "The vast majority migrated as wage workers, indentured laborers, or modest shopkeepers.",
+                "C": "Migrants regularly remitted wages home, funded village schools, and often returned after contracts ended.",
+                "D": "Ethnic enclaves such as Chinatowns and Indian-Caribbean communities preserved temples, festivals, and kinship networks while adapting locally."
+              },
+              "topics": [
+                "WH.6.DIASPORAS_ETHNIC_ENCLAVES",
+                "WH.6.CAUSES_MIGRATION_LABOR"
+              ],
+              "stimulusId": "wh-u6-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u6-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on indigenous responses to nineteenth-century imperialism (c. 1750–1900) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE",
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE specific armed rebellion OR anti-colonial war fought against European or Western imperial expansion between 1850 and 1905 and explain its outcome.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete armed conflict accurately with its outcome (e.g., Indian Rebellion of 1857 leading Britain to dissolve the EIC and impose direct Crown Raj rule; Ethiopia defeating Italy at Adwa [1896]; Zulu War [1879]; Samori Toure resisting France; Yaa Asantewaa War [1900]; or Philippine-American War)."
+                    }
+                  ],
+                  "answer": "In the Indian Rebellion of 1857, Indian sepoys and allied princes rose against British East India Company rule; although Britain suppressed the revolt militarily, Parliament abolished Company governance in 1858 and placed India under direct British Crown administration.",
+                  "steps": [
+                    "Name a concrete anti-colonial war or uprising between 1850 and 1905 and state its exact historical result."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE religiously or culturally motivated resistance movement against imperial encroachment during the nineteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete spiritual/cultural resistance movement accurately (e.g., Xhosa Cattle-Killing Movement [1856–1857] in southern Africa; Ghost Dance among Plains Native Americans; Mahdist revolt in Sudan [1880s]; or Tupac Amaru II / Boxer Uprising mixing spiritual invulnerability with anti-foreignism)."
+                    }
+                  ],
+                  "answer": "During the 1856–1857 Xhosa Cattle-Killing Movement in southern Africa, prophets urged people to slaughter cattle and destroy grain in hope that ancestral spirits would expel British colonial settlers—a spiritual response to severe land loss and livestock disease that tragically deepened famine.",
+                  "steps": [
+                    "Name one spiritual/religious movement, its region, and how it confronted imperial pressure."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way Western-educated colonial elites in Asia or Africa began challenging imperial rule using political or constitutional methods before 1914.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete reform/nationalist organization or thinker (e.g., formation of the Indian National Congress in 1885 petitioning for civil-service representation; Jose Rizal's novels in the Philippines; Dadabhai Naoroji's 'drain of wealth' economic critique; or early African newspapers/congresses)."
+                    }
+                  ],
+                  "answer": "Educated Indian reformers founded the Indian National Congress in 1885 and writers like Dadabhai Naoroji published quantitative critiques of the colonial 'drain of wealth,' using English-language newspapers and petitions to demand self-governance.",
+                  "steps": [
+                    "Link Western-style education or print culture directly to a named early nationalist organization or critique.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u6-s6"
+            },
+            {
+              "id": "wh-u6-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) examining global migration and coerced or contract labor between 1750 and 1900. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR",
+                "WH.6.DIASPORAS_ETHNIC_ENCLAVES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain ONE economic or legal development that triggered the rapid expansion of Asian indentured labor across the Caribbean, Indian Ocean, and Pacific after 1833.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how the abolition of slavery across the British Empire (1833), French colonies (1848), and later Cuba/Americas left tropical sugar and rubber plantations short of cheap labor, prompting colonial authorities and planters to recruit millions of Indian and Chinese indentured workers on multi-year contracts."
+                    }
+                  ],
+                  "answer": "After Britain abolished slavery in its colonies in 1833, Caribbean and Mauritian sugar planters faced acute labor shortages and turned to multi-year indentured labor contracts recruiting hundreds of thousands of Indian and Chinese workers.",
+                  "steps": [
+                    "Link emancipation of enslaved laborers causally to plantation reliance on Asian indentured contracts."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way nineteenth-century migration altered gender roles or household structures in migrants' HOME societies.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how predominantly male labor migration (e.g., from Italy, southern China, India, or rural southern Africa) left women behind to manage farms, raise children, oversee household finances using cash remittances, and gain broader local decision-making responsibility."
+                    }
+                  ],
+                  "answer": "Because most nineteenth-century indentured and wage migrants were young men, women who remained in home villages in southern China, India, and Italy took over daily farm management, administered cash remittances sent from abroad, and exercised greater autonomy over family affairs.",
+                  "steps": [
+                    "Connect male-skewed migration flows explicitly to women's expanded economic and household authority at home."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify ONE example of state-imposed ethnic exclusion or discrimination against migrants in a receiving society between 1850 and 1910, and explain ONE cause behind it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names a concrete exclusion law (e.g., 1882 U.S. Chinese Exclusion Act, 1901 Australian White Australia / Immigration Restriction Act, or Canadian Chinese head taxes) and links it to white labor fears of wage competition combined with racialized nativism."
+                    }
+                  ],
+                  "answer": "The United States enacted the 1882 Chinese Exclusion Act banning Chinese labor immigration largely because white working-class unions in California blamed Chinese workers for driving down railroad and mining wages alongside entrenched anti-Asian racial prejudice.",
+                  "steps": [
+                    "Name the specific law/policy and cite both economic wage competition fears and racial nativism.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

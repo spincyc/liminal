@@ -1,0 +1,115 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions for SAQ, DBQ, and broad LEQ",
+  "author": "eh-strategy-author",
+  "summary": "High-leverage historical writing habits that turn content recall into earned rubric points across Section II: defensible claims, contextualization bridges, HIPP document sourcing, and disciplined self-scoring.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "core-moves",
+      "title": "Four writing moves that earn points across every history task",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II accounts for 60% of the AP® European History Exam (20% SAQs, 25% DBQ, 15% broad LEQ). Readers do not award points for flowery prose or long narrative summaries; they look for explicit analytical moves matched directly to atomic rubric criteria. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "rule",
+          "title": "Use the 'Although X, Y because A and B' thesis architecture",
+          "text": "A defensible historical thesis must take a clear evaluative stance ('extent to which') AND specify concrete analytical categories (line of reasoning). Including an 'Although...' concession automatically sets up qualification and complexity later in the essay.",
+          "conditions": [
+            "Place your thesis cleanly at the end of your opening paragraph (and reinforce it in your conclusion).",
+            "Never merely restate the prompt ('Economic and political factors both influenced European imperialism'). Specify WHICH mattered more and WHY."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Bridge contextualization directly into the prompt's opening date",
+          "text": "Contextualization earns 1 point on both the DBQ and LEQ when you write 3–4 concrete sentences describing broader historical processes occurring immediately before or during the prompt's era—and end with an explicit bridge sentence linking that backdrop to the prompt's focus.",
+          "conditions": [
+            "Cite concrete named developments (e.g., 1871 German unification, 1873 Long Depression, quinine and Maxim guns) rather than vague remarks like 'throughout history empires wanted land.'",
+            "Do not double-count the exact same fact for both Contextualization and Evidence Beyond the Documents on a DBQ."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Model Contextualization + Thesis opening for a DBQ on European imperialism (1870–1914):",
+          "text": "Following the 1861–1871 unifications of Italy and Germany and the onset of the 1873 Long Depression, Second Industrial Revolution rivals erected protective tariffs across Europe just as quinine prophylaxis, iron steamboats, and Maxim guns suddenly enabled European armies to conquer the African interior. Amid this newly competitive continental balance of power, European statesmen, industrialists, and critics debated overseas expansion fiercely. Although fears of closed export markets and raw-material shortages catalyzed early colonial lobbying, European New Imperialism between 1870 and 1914 was driven even more decisively by competitive Great Power nationalism and racialized cultural ideology, even where newly partitioned African colonies generated modest actual trade."
+        }
+      ]
+    },
+    {
+      "id": "hipp-and-evidence",
+      "title": "HIPP sourcing and precision evidence",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Executing HIPP sourcing so it earns the DBQ Analysis point (minimum 2 docs; target 3–4).",
+          "head": [
+            "HIPP lens",
+            "Core question to answer",
+            "Sample scoring sentence"
+          ],
+          "rows": [
+            [
+              "H — Historical situation",
+              "What immediate event or crisis occurring right when this source was created shapes its claims?",
+              "Writing in 1879 right as Bismarck shifted Germany toward protective tariffs, Fabri framed colonies as an urgent industrial lifeline."
+            ],
+            [
+              "I — Intended audience",
+              "Who was meant to read or hear this, and how did the author tailor rhetoric for them?",
+              "Addressing European geographers and philanthropists in Brussels, King Leopold II cloaked territorial ambition in anti-slavery humanitarianism."
+            ],
+            [
+              "P — Purpose",
+              "What concrete political, social, or commercial outcome did the author try to achieve?",
+              "Speaking to the skeptical Catholic Parlement of Paris in 1599, Henry IV stressed shared French patriotism to persuade judges to register the Edict of Nantes."
+            ],
+            [
+              "P — Point of view",
+              "How did the author's class, nationality, religion, or office color what they saw or omitted?",
+              "As a Manchester mill owner's son, Friedrich Engels possessed unusual insider visibility into both bourgeois profits and hidden factory slums."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'Document 3 is biased because Fabri was German' and expecting a sourcing point.",
+          "fix": "Naming an author's nationality or calling a source 'biased' never earns HIPP credit. Always explain HOW and WHY that author's specific situation, audience, purpose, or role shaped the content of the document and why it matters to your argument."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "SAQ workshop guide",
+              "ref": "guide:fr-short-answer"
+            },
+            {
+              "label": "DBQ workshop guide",
+              "ref": "guide:fr-document-based"
+            },
+            {
+              "label": "Broad LEQ workshop guide",
+              "ref": "guide:fr-long-essay"
+            },
+            {
+              "label": "Historical thinking & rubrics master guide",
+              "ref": "guide:historical-thinking-and-rubrics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

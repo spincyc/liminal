@@ -1,0 +1,534 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "unit-7",
+  "kind": "unit-test",
+  "unitId": "u7",
+  "title": "Unit 7 test: Industrial and Economic Development Patterns and Processes",
+  "author": "hg-author",
+  "directions": "This Unit 7 practice test contains 15 five-choice multiple-choice questions (20 minutes) and 1 seven-point No-Stimulus free-response question (25 minutes), totaling 45 minutes. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-u7-f1",
+      "alt": "Weber locational triangle for copper smelting. Top-left vertex RM1 holds 10 tons of copper ore, bottom-left vertex RM2 holds 4 tons of coal, and right vertex Market receives 2 tons of finished copper ingots. Edge distances are RM1 to RM2 = 100 km, RM1 to Market = 200 km, and RM2 to Market = 200 km, at a transport rate of $1 per metric ton per km.",
+      "caption": "Transport weights and distances for a copper smelting operation."
+    },
+    {
+      "id": "hg-u7-f2",
+      "alt": "Scatter plot comparing GNI per capita in thousands of USD PPP (0 to 60k) on the horizontal axis against Gender Inequality Index (0.0 to 0.7) on the vertical axis. Plotted countries follow a downward trend from Country P ($4k, 0.58) through Country Q ($14k, 0.38), Country R ($28k, 0.22), and Country S ($52k, 0.08), while outlier Country T sits high and right at ($48k, 0.42).",
+      "caption": "Cross-national comparison of GNI per capita (PPP) and Gender Inequality Index (GII)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-u7-s1",
+      "title": "Weber Locational Triangle for Copper Smelting",
+      "text": "A mining firm must choose where to locate a copper smelter given the input weights, finished product weight, and transport distances shown below. Transport costs exactly $1 per metric ton per kilometer.",
+      "figureIds": [
+        "hg-u7-f1"
+      ]
+    },
+    {
+      "id": "hg-u7-s2",
+      "title": "GNI per Capita vs. Gender Inequality Index (Five Countries)",
+      "text": "The scatter plot compares national GNI per capita (PPP) and Gender Inequality Index (GII, where 0.00 represents full gender parity and 1.00 represents maximum inequality) across five countries.",
+      "figureIds": [
+        "hg-u7-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-u7-mc01",
+              "prompt": "Refer to the copper smelting locational triangle above. If the firm locates the smelter directly at RM1 (Copper Ore) to minimize shipping costs, what is the total transport cost per batch of 2 tons of copper ingots?",
+              "choices": [
+                "$800",
+                "$1,200",
+                "$1,400",
+                "$2,000",
+                "$2,800"
+              ],
+              "key": "A",
+              "rationale": "At RM1, 10 tons of copper ore travel 0 km; 4 tons of coal travel 100 km ($400); and 2 tons of finished ingots travel 200 km to Market ($400). Total = $400 + $400 = $800, far below $1,400 at RM2 or $2,800 at Market.",
+              "distractorNotes": {
+                "B": "Overstates shipping cost by applying 200 km to the 4 tons of coal instead of the given 100 km RM1–RM2 edge.",
+                "C": "Calculates total transport cost at RM2 instead of RM1: (10 t × 100 km) + (2 t × 200 km) = $1,400.",
+                "D": "Counts only shipping 10 tons of raw ore 200 km to the market without including coal or locating at RM1.",
+                "E": "Calculates total transport cost at the Market: (10 t × 200 km) + (4 t × 200 km) = $2,800—the costliest vertex."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ],
+              "stimulusId": "hg-u7-s1"
+            },
+            {
+              "id": "hg-u7-mc02",
+              "prompt": "Why does Alfred Weber's Least-Cost Theory pull the copper smelter tightly toward the ore deposit (RM1) while pulling soft-drink bottling plants tightly toward urban consumer markets?",
+              "choices": [
+                "Copper ingots weigh ten times more than ore after removing waste rock.",
+                "Beverage bottlers ship pure freshwater across continents rather than sourcing ubiquitous municipal water.",
+                "Weber's model ignores transport weight entirely and assumes all plants locate strictly near oceans.",
+                "Copper smelting loses heavy waste weight, whereas bottling adds local water.",
+                "Copper ingots spoil within a day unless chilled in coastal depots."
+              ],
+              "key": "D",
+              "rationale": "Bulk-reducing industries shed heavy waste during processing and locate near raw materials; bulk-gaining industries add ubiquitous inputs (water, volume) and locate near markets to avoid hauling heavy finished goods.",
+              "distractorNotes": {
+                "A": "Smelting burns off slag and reduces weight sharply (10 t ore + 4 t coal → 2 t copper), making it bulk-reducing.",
+                "B": "Bottlers ship light syrup concentrate and add ubiquitous local water near consumers, making finished cases heavier.",
+                "C": "Transport cost based on weight and distance is the primary variable in Weber's least-cost triangle.",
+                "E": "Copper ingots are non-perishable; ore-site location is driven by weight reduction, not spoilage."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ],
+              "stimulusId": "hg-u7-s1"
+            },
+            {
+              "id": "hg-u7-mc03",
+              "prompt": "A major deepwater container port where ocean freighters transfer bulk iron ore and shipping containers onto inland freight trains and interstate trucks operates as what key economic geography feature?",
+              "choices": [
+                "A footloose quaternary park independent of freight networks.",
+                "A break-of-bulk point where cargo changes transport modes, drawing factories.",
+                "A rural subsistence hearth cut off from national rail and highways.",
+                "A primate agricultural village practicing extensive nomadic grazing inside city limits.",
+                "A non-tariff import quota halting all raw materials from entering domestic factories."
+              ],
+              "key": "B",
+              "rationale": "At a break-of-bulk point (seaport, rail-to-truck terminal, airport cargo hub), cargo is unloaded and reloaded across transport modes, making it cost-effective for steel mills, refineries, and assembly plants to locate right there.",
+              "distractorNotes": {
+                "A": "Footloose industries (like software) are insensitive to transport cost; ports explicitly anchor heavy mode-transfer logistics.",
+                "C": "Container ports connect domestic rail/highway networks directly to global maritime trade.",
+                "D": "Break-of-bulk seaports are industrial and commercial intermodal hubs, not pastoral villages.",
+                "E": "Break-of-bulk refers to physical cargo transfer between transport modes, not a trade tariff barrier."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ]
+            },
+            {
+              "id": "hg-u7-mc04",
+              "prompt": "Which sequence correctly classifies a timber logger, a furniture factory machinist, a retail furniture salesperson, and a university materials-science researcher by economic sector?",
+              "choices": [
+                "Secondary (logger), Primary (machinist), Quaternary (salesperson), and Tertiary (researcher).",
+                "Primary (logger), Tertiary (machinist), Secondary (salesperson), and Quinary (researcher).",
+                "Tertiary (logger), Secondary (machinist), Primary (salesperson), and Secondary (researcher).",
+                "Quaternary (logger), Primary (machinist), Tertiary (salesperson), and Primary (researcher).",
+                "Primary (logger), Secondary (machinist), Tertiary (salesperson), and Quaternary (researcher)."
+              ],
+              "key": "E",
+              "rationale": "Economic sectors progress from primary (raw extraction: logging) → secondary (manufacturing: furniture machining) → tertiary (services/retail: sales) → quaternary (information/R&D: materials research).",
+              "distractorNotes": {
+                "A": "Raw resource extraction (logging) is primary, manufacturing (machinist) is secondary, and research is quaternary.",
+                "B": "Factory manufacturing belongs in the secondary sector, and retail sales belongs in the tertiary sector.",
+                "C": "Extracting timber from forests is primary extraction, not tertiary service work.",
+                "D": "Quaternary work involves knowledge, data, and R&D rather than physical timber harvesting."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ]
+            },
+            {
+              "id": "hg-u7-mc05",
+              "prompt": "Which three core dimensions are combined by the United Nations to calculate a country's Human Development Index (HDI)?",
+              "choices": [
+                "Total military budget, crude oil reserves, and total kilometers of paved interstate highways.",
+                "Arithmetic population density, agricultural export volume, and municipal recycling rates.",
+                "GNI per capita (PPP), years of schooling, and life expectancy at birth.",
+                "Percent of parliamentary seats held by women, teenage fertility rate, and maternal mortality.",
+                "Total national GDP, exchange-rate stability, and annual central-bank gold reserves."
+              ],
+              "key": "C",
+              "rationale": "HDI (scaled 0 to 1) synthesizes economic, social, and demographic progress across three equal dimensions: GNI per capita (PPP), mean/expected years of schooling, and life expectancy at birth.",
+              "distractorNotes": {
+                "A": "HDI measures human well-being (income, education, health) rather than military spending or oil stocks.",
+                "B": "Population density and recycling rates are environmental/demographic metrics outside the three-component HDI.",
+                "D": "Those three indicators specifically make up the Gender Inequality Index (GII), not the overall HDI.",
+                "E": "HDI uses per-capita purchasing-power income paired with education and health, not raw aggregate GDP or gold."
+              },
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ]
+            },
+            {
+              "id": "hg-u7-mc06",
+              "prompt": "Refer to the GNI per Capita vs. GII scatter plot above. Country T has nearly the same high GNI per capita ($48,000) as Country S ($52,000), yet Country T's Gender Inequality Index (0.42) is more than five times higher than Country S's (0.08). What conclusion does Country T illustrate?",
+              "choices": [
+                "Country T has higher gender equity than S because 0.42 tops 0.08.",
+                "High national income does not automatically ensure gender equity or labor access.",
+                "GNI per capita is mathematically identical to GII across every country in the global economy.",
+                "Country P ($4,000) shows lower gender inequality than R ($28,000).",
+                "High-income economies never restrict women's parliamentary representation or formal employment."
+              ],
+              "key": "B",
+              "rationale": "A higher GII signals greater gender disparity in reproductive health, political empowerment, and labor-force participation; Country T shows why composite social metrics must supplement raw GNI per capita.",
+              "distractorNotes": {
+                "A": "On GII, LOWER scores closer to 0.00 represent greater equality; 0.42 indicates substantially worse inequality than 0.08.",
+                "C": "Country T's sharp departure from the trend proves income alone does not dictate gender equality.",
+                "D": "Country P sits at GII 0.58 (much higher inequality) compared with Country R at 0.22.",
+                "E": "Resource-rich high-income states can still show elevated GII when legal or cultural barriers limit female participation."
+              },
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ],
+              "stimulusId": "hg-u7-s2"
+            },
+            {
+              "id": "hg-u7-mc07",
+              "prompt": "Why do national GDP per capita statistics often understate actual economic activity—especially for women and rural migrants—in developing cities with large street-vending, home-sewing, and unregistered repair markets?",
+              "choices": [
+                "Standard GDP excludes all farm exports and multinational factory sales.",
+                "Street vendors and informal workers pay triple the corporate income tax rate of large banks.",
+                "National accounts double-count every cash purchase made in unregistered neighborhood markets.",
+                "Informal-sector activity goes untaxed and unrecorded in formal national accounts.",
+                "Informal work occurs strictly in wealthy Stage 5 European bank hubs."
+              ],
+              "key": "D",
+              "rationale": "The informal economy consists of legal goods and services produced outside government regulation, taxation, and formal payroll reporting, causing reported GDP to miss substantial real livelihoods.",
+              "distractorNotes": {
+                "A": "Formal factory production and licensed agricultural exports are fully counted inside reported GDP.",
+                "B": "Informal-sector work operates outside state licensing, taxation, and formal labor protections.",
+                "C": "Unregistered cash activity is omitted or undercounted rather than double-counted in reported GDP.",
+                "E": "While informal work exists everywhere, it forms the largest share of employment across developing regions."
+              },
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ]
+            },
+            {
+              "id": "hg-u7-mc08",
+              "prompt": "In Walt Rostow's five-stage Modernization Model, which critical transition occurs during Stage 3 (Take-Off)?",
+              "choices": [
+                "Capital investment in leading industries sparks rapid manufacturing and urban growth.",
+                "Subsistence farming employs over eighty percent with minimal technology.",
+                "Consumer services and leisure industries replace heavy manufacturing.",
+                "Core states deliberately trap raw-material exporters in lasting debt.",
+                "Broad maturity diversifies every industrial branch across home markets."
+              ],
+              "key": "A",
+              "rationale": "Rostow's Stage 3 (Take-Off) marks the decisive industrial breakthrough in which capital accumulation and a handful of leading industries (e.g., textiles, rail, steel) spark sustained GDP growth.",
+              "distractorNotes": {
+                "B": "High subsistence farming with low investment defines Stage 1 (Traditional Society), not Stage 3.",
+                "C": "Consumer-driven service dominance characterizes Stage 5 (Age of High Mass Consumption).",
+                "D": "Structural core–periphery exploitation belongs to Wallerstein's World-Systems and Dependency theories, not Rostow.",
+                "E": "Broad-based multi-sector industrial diversification defines Stage 4 (Drive to Maturity), following Stage 3."
+              },
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY"
+              ]
+            },
+            {
+              "id": "hg-u7-mc09",
+              "prompt": "How does Immanuel Wallerstein's World-Systems Theory fundamentally critique Rostow's Modernization Model?",
+              "choices": [
+                "It claims every peripheral state automatically reaches Stage 5 mass consumption within twenty years.",
+                "It asserts international trade plays zero role in determining a nation's economic specialization.",
+                "It eliminates the semi-periphery category and claims all states share identical wage levels.",
+                "It attributes industrial success solely to high-latitude snowfall and alpine terrain.",
+                "Global trade links core and periphery asymmetrically rather than along independent ladders."
+              ],
+              "key": "E",
+              "rationale": "Unlike Rostow's internal linear stages, Wallerstein views the global economy as one interconnected capitalist system in which Core states capture high-value innovation while Periphery states supply raw commodities and low-wage labor, mediated by Semi-Periphery industrializers.",
+              "distractorNotes": {
+                "A": "Wallerstein argues structural inequality makes upward mobility difficult rather than automatic.",
+                "B": "World-Systems Theory places the global division of labor and trade flows at the exact center of analysis.",
+                "C": "Wallerstein explicitly distinguishes three interdependent tiers: Core, Semi-Periphery, and Periphery.",
+                "D": "Wallerstein explains global hierarchy through historical capitalism and political economy, not environmental determinism."
+              },
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY"
+              ]
+            },
+            {
+              "id": "hg-u7-mc10",
+              "prompt": "A country exports over 85 percent of its merchandise revenue from raw unrefined copper and cocoa beans, leaving its national budget vulnerable to sudden swings on global commodity exchanges. Which economic risk does this illustrate?",
+              "choices": [
+                "Post-Fordist diversification stabilizing tax revenue across software and aerospace patents.",
+                "Just-in-time logistics eliminating all maritime shipping distances between mines and ports.",
+                "Commodity dependence exposing export budgets to global price volatility.",
+                "Agglomeration diseconomies forcing tech headquarters out of congested global cities.",
+                "Comparative-advantage parity guaranteeing rising raw-mineral prices every calendar year."
+              ],
+              "key": "C",
+              "rationale": "Commodity dependence occurs when a country relies heavily on one or two primary exports (oil, minerals, raw crops), leaving fiscal revenue and currency stability exposed to global price crashes.",
+              "distractorNotes": {
+                "A": "Relying on two unprocessed primary goods is the opposite of diversified post-Fordist innovation.",
+                "B": "Just-in-time delivery coordinates factory component timing rather than eliminating commodity price shocks.",
+                "D": "Overcrowding costs in tech hubs differ completely from national reliance on raw primary exports.",
+                "E": "Primary commodity prices fluctuate sharply and often suffer declining terms of trade relative to manufactured imports."
+              },
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY",
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-u7-mc11",
+              "prompt": "Why do national governments in newly industrializing countries create Special Economic Zones (SEZs) or Export Processing Zones (EPZs) such as maquiladoras along coastlines and borders?",
+              "choices": [
+                "To enforce steep protective import tariffs blocking multinational firms from opening assembly plants.",
+                "To draw foreign factory investment via tax breaks, duty-free parts, and port customs.",
+                "To preserve untouched wilderness ecosystems by prohibiting port roads and manufacturing warehouses.",
+                "To match core wage scales so local firms outsource assembly abroad.",
+                "To limit all output strictly to subsistence grain eaten locally."
+              ],
+              "key": "B",
+              "rationale": "SEZs and EPZs offer tax holidays, duty-free imported components, infrastructure, and streamlined regulation to attract foreign assembly factories, boost exports, and integrate into global supply chains.",
+              "distractorNotes": {
+                "A": "SEZs/EPZs deliberately waive or cut tariffs and taxes to draw multinational manufacturers in.",
+                "C": "SEZs are designated industrial/export hubs built specifically around ports, rail, and assembly factories.",
+                "D": "Firms locate inside EPZs largely to pair lower local labor costs with duty-free export access.",
+                "E": "EPZs focus overwhelmingly on manufactured exports destined for global markets, not local subsistence grain."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-u7-mc12",
+              "prompt": "How does post-Fordist (flexible) manufacturing differ most fundamentally from classic twentieth-century Fordist mass production?",
+              "choices": [
+                "Post-Fordism puts every part and assembly step inside one giant plant.",
+                "Post-Fordism stockpiles six-month reserves of identical parts in sprawling warehouses beside assembly lines.",
+                "Post-Fordism bans computerized automation so workers repeat one unchanged manual screw task for decades.",
+                "Post-Fordism relies on global outsourcing, just-in-time logistics, and flexible batches.",
+                "Post-Fordism ends container shipping by barring foreign outsourcing."
+              ],
+              "key": "D",
+              "rationale": "Post-Fordism replaces rigid single-factory mass production and large stockpiles with flexible, computerized production, outsourced global component networks, and just-in-time inventory delivery.",
+              "distractorNotes": {
+                "A": "Single-roof vertical integration with massive inventories characterized classic Fordist factories.",
+                "B": "Post-Fordism replaces giant static warehouses with lean just-in-time delivery synchronized to real-time orders.",
+                "C": "Post-Fordist plants combine robotics, multi-skilled teams, and digital logistics rather than rigid single-task lines.",
+                "E": "Post-Fordism relies heavily on container shipping and the New International Division of Labor across multiple countries."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-u7-mc13",
+              "prompt": "When high-wage core economies experience deindustrialization as routine assembly plants relocate to lower-wage semi-peripheral nations, what paired economic shift typically unfolds inside former industrial heartlands (such as the US Rust Belt)?",
+              "choices": [
+                "Factory job and tax losses alongside growth in healthcare, tech, and services.",
+                "Rapid expansion of subsistence farming employing over half of metropolitan residents.",
+                "Immediate doubling of heavy steel blast furnaces inside historic riverfront downtowns.",
+                "Universal rise in industrial union employment across abandoned textile mill towns.",
+                "Total collapse of university research parks and metropolitan logistics distribution centers."
+              ],
+              "key": "A",
+              "rationale": "Deindustrialization shifts core labor forces away from secondary manufacturing toward tertiary, quaternary, and quinary services while creating severe structural unemployment and brownfield challenges in legacy mill cities.",
+              "distractorNotes": {
+                "B": "Deindustrializing core regions transition toward tertiary and quaternary services, not subsistence agriculture.",
+                "C": "Deindustrialization reflects the closure and offshoring of heavy manufacturing rather than blast-furnace expansion.",
+                "D": "Factory closures sharply reduce traditional manufacturing payrolls and often leave vacant brownfields.",
+                "E": "Many former manufacturing metros pivot toward eds-and-meds (universities, healthcare), finance, and tech."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS",
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ]
+            },
+            {
+              "id": "hg-u7-mc14",
+              "prompt": "Why have microlending (microfinance) programs expanded rapidly across rural South Asia, Latin America, and Sub-Saharan Africa as a grassroots development tool?",
+              "choices": [
+                "They issue multi-billion-dollar sovereign highway loans strictly to central national treasuries.",
+                "They require borrowers to pledge large industrial factory titles before receiving small working capital.",
+                "They outlaw local village craft sales in favor of large foreign-owned mining conglomerates.",
+                "They replace national currencies with tariff-free export processing zones along coastal harbors.",
+                "They provide small collateral-free loans—often to women entrepreneurs—to launch local enterprises and raise household welfare."
+              ],
+              "key": "E",
+              "rationale": "Microlending extends small loans without traditional collateral—predominantly to low-income women—enabling microenterprises that boost household income, girls' schooling, and local economic agency.",
+              "distractorNotes": {
+                "A": "Multi-billion-dollar sovereign infrastructure loans are issued by institutions like the World Bank, not microlenders.",
+                "B": "Microlending specifically serves low-income borrowers who lack traditional real-estate collateral.",
+                "C": "Microloans finance small community enterprises such as tailoring, poultry farming, solar kiosks, and craft workshops.",
+                "D": "Microfinance delivers household-scale financial inclusion rather than creating coastal tariff-free industrial zones."
+              },
+              "topics": [
+                "HG.7.SUSTAINABLE_DEVELOPMENT_ECOTOURISM"
+              ]
+            },
+            {
+              "id": "hg-u7-mc15",
+              "prompt": "Which tourism enterprise best fulfills the core criteria of sustainable ecotourism aligned with the UN Sustainable Development Goals?",
+              "choices": [
+                "A foreign-owned coastal mega-resort clearing mangrove wetlands for private golf courses and jet skis.",
+                "High-volume cruise ships discharging untreated bilge waste beside fragile coral reef sanctuaries.",
+                "Locally owned rainforest canopy lodges employing indigenous guides and funding wildlife habitat conservation.",
+                "Unregulated off-road vehicle tours disturbing endangered nesting habitats without entry limits.",
+                "All-inclusive enclave resorts importing all food and staff while barring local artisans from access."
+              ],
+              "key": "C",
+              "rationale": "Ecotourism minimizes ecological footprint, educates travelers, directs revenue into conservation of threatened habitats, and ensures meaningful ownership and wages for local communities.",
+              "distractorNotes": {
+                "A": "Destroying sensitive mangroves and leaking profits abroad directly violates ecotourism principles.",
+                "B": "Mass cruise pollution damages marine ecosystems and offers minimal local conservation financing.",
+                "D": "Ecotourism requires low-impact visitor limits and environmental education to protect biodiversity.",
+                "E": "True ecotourism retains economic benefits inside local host communities rather than leaking revenue abroad."
+              },
+              "topics": [
+                "HG.7.SUSTAINABLE_DEVELOPMENT_ECOTOURISM"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all seven parts (a–g) of the free-response question clearly using exact AP® Human Geography terminology and scale-of-analysis precision. Total: 7 raw points.",
+          "items": [
+            {
+              "id": "hg-u7-fr1",
+              "type": "FRNS",
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII",
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY",
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS",
+                "HG.7.SUSTAINABLE_DEVELOPMENT_ECOTOURISM"
+              ],
+              "prompt": "Global economic integration has reshaped manufacturing geography, altered national development measures, and sparked debate over sustainable pathways for developing economies.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define the term New International Division of Labor (NIDL).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately defines NIDL as the spatial reorganization of global production in which high-skill R&D, design, finance, and marketing concentrate in core countries while labor-intensive manufacturing and assembly shift to lower-wage semi-periphery and periphery countries."
+                    }
+                  ],
+                  "answer": "The New International Division of Labor is the global restructuring of production in which corporations retain high-value quaternary/quinary functions (R&D, design, finance, corporate headquarters) in core countries while outsourcing routine, labor-intensive manufacturing and assembly to lower-wage semi-peripheral and peripheral economies.",
+                  "steps": [
+                    "State the spatial split between core high-skill/high-value functions and outsourced lower-wage manufacturing."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE reason a multinational electronics firm would locate final product assembly inside an Export Processing Zone (EPZ) in a semi-peripheral country.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid EPZ incentive such as lower hourly labor costs, tax holidays/duty-free import of components, streamlined customs regulations, or proximity to deepwater container ports."
+                    }
+                  ],
+                  "answer": "A multinational electronics firm locates final assembly inside an EPZ to pair substantially lower assembly wage costs with government tax holidays, duty-free import of microchips and parts, and direct access to container-port export infrastructure.",
+                  "steps": [
+                    "Identify EPZ incentives (lower wages, tax/tariff breaks, port access).",
+                    "Connect directly to lower per-unit assembly and export costs."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE economic benefit AND ONE economic or social drawback that EPZ-driven industrialization can create for the host semi-peripheral country.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains one concrete benefit (e.g., rapid job creation—especially for women—infrastructure upgrades, foreign exchange earnings, technology/skill spillovers) AND one drawback (e.g., low wages/weak labor protections, environmental pollution, vulnerability to footloose firms relocating to cheaper countries, or minimal local tax revenue due to tax holidays)."
+                    }
+                  ],
+                  "answer": "Benefit: EPZs generate large numbers of formal factory jobs (often expanding women's independent wages), earn foreign currency, and finance port and power infrastructure. Drawback: Tax holidays limit municipal tax revenue while lax labor or environmental standards can expose workers to long hours and local waterways to industrial pollution—and firms may relocate abruptly if wages rise.",
+                  "steps": [
+                    "State one clear host-country benefit.",
+                    "State one clear host-country drawback."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why geographers use the Human Development Index (HDI) and Gender Inequality Index (GII) alongside GDP per capita when evaluating a country's level of development.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that GDP per capita measures only average monetary output (masking income inequality, health, schooling, and gender barriers), whereas HDI adds life expectancy and education, and GII explicitly captures disparities in reproductive health, political empowerment, and female labor access."
+                    }
+                  ],
+                  "answer": "GDP per capita captures only average economic output per resident and can mask severe income inequality, weak public health, or gender exclusion. Combining it with HDI (which incorporates life expectancy and years of schooling) and GII (which tracks maternal health, adolescent fertility, female legislative seats, and labor participation) gives a fuller picture of human well-being.",
+                  "steps": [
+                    "Note GDP per capita's narrow monetary scope.",
+                    "Explain what HDI and GII uniquely measure."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Compare how Walt Rostow's Modernization Model and Immanuel Wallerstein's World-Systems Theory explain why a peripheral country has not yet achieved high-income status.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Contrasts Rostow (internal domestic barriers: insufficient capital investment, weak infrastructure, traditional institutions holding a state in early linear stages) with Wallerstein (external structural position in global capitalism: unequal trade terms, raw-commodity dependence, and profit extraction toward core economies)."
+                    }
+                  ],
+                  "answer": "Rostow's Modernization Model attributes low income mainly to internal domestic factors—such as limited capital accumulation, traditional agricultural institutions, or inadequate infrastructure—assuming every state can climb the same five stages. Wallerstein's World-Systems Theory argues instead that external structural relationships in global capitalism trap peripheral states in low-value primary exports while core states capture high-value profits.",
+                  "steps": [
+                    "Rostow = internal domestic bottlenecks along an independent linear path.",
+                    "Wallerstein = external core–periphery structural interdependence and unequal value capture."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE way microlending supports grassroots economic development and progresses toward the UN Sustainable Development Goals.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that small collateral-free loans—predominantly to low-income women—enable small enterprises that reduce poverty (SDG 1), advance gender equality (SDG 5), and expand household spending on nutrition and education without relying on heavy foreign sovereign debt."
+                    }
+                  ],
+                  "answer": "Microlending extends small, collateral-free working capital directly to low-income entrepreneurs—mostly women—enabling them to purchase sewing machines, livestock, or market inventory; rising household earnings reduce poverty (SDG 1), strengthen women's decision-making power (SDG 5), and fund children's schooling.",
+                  "steps": [
+                    "Explain collateral-free small credit to local/women entrepreneurs.",
+                    "Connect directly to poverty reduction, gender empowerment, or SDG progress."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE limitation of ecotourism as a nationwide economic development strategy for a large developing country.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid limitation such as small visitor capacity (limiting total jobs/GDP scale), seasonal or global-recession revenue volatility, foreign-owned operator profit leakage, or ecological disturbance if poorly regulated."
+                    }
+                  ],
+                  "answer": "Because authentic ecotourism strictly limits visitor volumes to protect fragile ecosystems, it rarely generates enough total jobs or tax revenue to employ millions of workers nationwide, and its earnings remain vulnerable to seasonal weather, global economic downturns, or revenue leakage to foreign airlines and tour operators.",
+                  "steps": [
+                    "Identify a concrete structural limit (scale cap, revenue leakage, or demand volatility).",
+                    "Connect to national-scale economic development limits."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

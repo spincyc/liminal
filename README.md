@@ -1,12 +1,12 @@
 # Liminal
 
-Free, original classroom study guides, printable homework, and SAT/ACT
+Free, original classroom study guides, printable homework, and SAT/PSAT/ACT
 practice that run entirely in the browser.
 
 **Live site:** https://spincyc.github.io/liminal/
 
 The home page and shared navigation offer four entry points: **Courses**,
-**Readings**, **AP prep**, and **SAT/ACT**. Courses connects year plans,
+**Readings**, **AP prep**, and **SAT/ACT** (including **PSAT/NMSQT & PSAT 10**). Courses connects year plans,
 weekly work, high-school math, and grade-specific expanded lessons. Readings connects
 daily selections, reading-level checks, and reading instruction. Contextual
 links retain the selected grade or course when moving between plans and work.
@@ -46,25 +46,32 @@ coursework. Their scope is editorial, with explicit source references and no
 claim of complete Common Core or AP alignment. See the
 [sequence and prerequisite bridges](docs/high-school-math.md).
 
-**Courses for AP® exams** covers all 13 AP® STEM courses across four discipline
+**Courses for AP® exams** covers 26 AP® courses across seven discipline
 groups at `ap.html`: Mathematics (Precalculus, Calculus AB, Calculus BC,
-Statistics), Computer Science (Computer Science Principles, Computer Science A),
-Physics (Physics 1, Physics 2, Physics C: Mechanics, Physics C: Electricity and
-Magnetism), and Sciences (Biology, Chemistry, Environmental Science). Every
-course carries a 36-week course plan, unit tests, full-length May 2027 practice
-exams, interleaved mixed sets, free-response workshops, retrieval-first unit
-reviews, strategy guides, and spaced review plans (`246` assessments with
-`3,799` multiple-choice and `537` free-response questions, `217` guides, `9`
-original references, and `1,040` figures in all). Calculus AB, Calculus BC,
-Physics 1, and Physics C: Mechanics also include full 36-week weekly teaching and
-worksheets. Student copies and worked keys print separately. Reports show raw
-points, with no AP score conversion or prediction. These are independent
-preparation materials, not authorized AP courses. Paper investigations and
-sample Performance Task prompts do not replace required hands-on laboratory work
-or student-authored Create Performance Task submissions, and do not establish
+Statistics), Computer Science & Cybersecurity (Computer Science Principles,
+Computer Science A, Cybersecurity), Physics (Physics 1, Physics 2, Physics C:
+Mechanics, Physics C: Electricity and Magnetism), Sciences (Biology, Chemistry,
+Environmental Science), English (English Language and Composition, English
+Literature and Composition), Economics & Business (Macroeconomics,
+Microeconomics, Business with Personal Finance), and History & Social Sciences
+(Psychology, United States Government and Politics, Comparative Government and
+Politics, Human Geography, United States History, World History: Modern,
+European History). Every course carries a 36-week course plan, unit tests,
+full-length May 2027 practice exams, interleaved mixed sets, free-response
+workshops, retrieval-first unit reviews, strategy guides, and spaced review
+plans (`446` assessments with `7,556` multiple-choice and `859` free-response
+questions, `403` guides, `9` original references, and `1,478` figures in all).
+Calculus AB, Calculus BC, Physics 1, and Physics C: Mechanics also include full
+36-week weekly teaching and worksheets. Student copies and worked keys print
+separately. Reports show raw points, with no AP score conversion or prediction.
+These are independent preparation materials, not authorized AP courses. Paper
+investigations, essay self-scoring rubrics, and sample Performance Task /
+Business Canvas prompts do not replace required hands-on laboratory work,
+teacher scoring, or student-authored project submissions, and do not establish
 lab or college credit. See the [course contract](docs/ap-courses.md),
-[initial AP completion review](docs/reviews/2026-10-08-ap-completion.md), and
-[AP STEM expansion review](docs/reviews/2026-12-08-ap-stem-expansion.md).
+[initial AP completion review](docs/reviews/2026-10-08-ap-completion.md),
+[AP STEM expansion review](docs/reviews/2026-12-08-ap-stem-expansion.md), and
+[PSAT & 13-course AP expansion review](docs/reviews/2026-12-09-psat-and-ap-expansion.md).
 Calculus BC begins with precalculus prerequisites and teaches all ten units,
 including the shared AB content, integration techniques, parametric and polar
 calculus, and sequences and series. Its 36-week sequence includes cumulative
@@ -110,10 +117,13 @@ practice exams print. Paper practice does not replace the hands-on lab work
 the AP® physics courses require. See the
 [review record](docs/reviews/2026-10-22-physics-exam-prep.md).
 
-SAT, ACT and all 13 AP STEM courses share assessment ordering, timing metadata,
-student/key projections and typed scoring through a small
-[assessment platform](docs/assessment-platform.md). SAT template generation
-and adaptive practice, ACT banks and unscored essays, and AP handwritten
+SAT, PSAT/NMSQT & PSAT 10, ACT, and all 26 AP courses share assessment ordering,
+timing metadata, student/key projections and typed scoring through a small
+[assessment platform](docs/assessment-platform.md). SAT and PSAT template
+generation and adaptive practice (with PSAT/NMSQT & PSAT 10 moderated difficulty
+mixes, 98-question / 134-minute full-length forms, pure-ASCII LaTeX booklets,
+and exact official NMSC Selection Index `(2 × RW + Math) / 10` logging for
+PSAT/NMSQT only), ACT banks and unscored essays, and AP handwritten
 free-response rubrics retain their own policies. The shared layer preserves
 existing run codes and saved progress; AP prep remains a printable workflow.
 
@@ -407,7 +417,7 @@ npm run templates  # register new templates and re-version changed ones
 npm run report:write  # rewrite docs/content-report.md; the gate fails while it is stale
 node tools/check-lesson-modules.js # validate grade expansions and worksheet generation
 node tools/build-weekly.js  # validate and build available weekly courses
-node tools/check-ap.js --complete # require all four AP courses' assessments, exam-prep guides and references
+node tools/check-ap.js --complete # require all 26 AP courses' assessments, exam-prep guides and references
 node tools/lesson-packet.js --track common-core-math --grade 8 --unit topic-1 --days 10 --count 20 --seed home-1 --out .scratch/print/home-1 --pdf
 node tools/lesson-packet.js --track common-core-math --grade 8 --unit topic-1 --days 3 --count 20 --worksheets B,C,A --combined --out .scratch/print/mixed --pdf
 ```
@@ -432,10 +442,12 @@ Learn pages follow the rules in [`AGENTS.md`](AGENTS.md).
 ## Notice
 
 Independent educational practice. Not affiliated with, endorsed by, or
-sponsored by College Board or ACT, Inc. SAT® is a registered trademark of
-College Board. ACT® is a registered trademark of ACT, Inc. SAT/ACT questions
-and passages are original. Weekly reading also includes attributed
-public-domain works; each supplied text identifies its source.
+sponsored by College Board, National Merit Scholarship Corporation, or ACT, Inc.
+SAT® is a registered trademark of College Board. PSAT/NMSQT® is a registered
+trademark of College Board and National Merit Scholarship Corporation.
+PSAT™ 10 is a trademark of College Board. ACT® is a registered trademark of
+ACT, Inc. SAT/PSAT/ACT questions and passages are original. Weekly reading also
+includes attributed public-domain works; each supplied text identifies its source.
 
 AP® and Advanced Placement® are trademarks registered by the College Board, which is not affiliated with, and does not endorse, this website.
 

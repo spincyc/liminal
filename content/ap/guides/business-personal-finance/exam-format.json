@@ -1,0 +1,194 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "bpf-author",
+  "summary": "May 2027 inaugural AP® Business with Personal Finance Exam structure, Units 1–4 scope versus optional Unit 5, 60 set-based multiple-choice questions in 70 minutes, 4 free-response questions (1 BCV + 3 CASE) in 90 minutes, calculator policy, and timing checkpoints.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The May 2027 inaugural exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The inaugural May 2027 AP® Business with Personal Finance Exam lasts 2 hours 40 minutes (160 minutes total) and assesses Units 1 through 4. Unit 5 (Strategic Decision-Making and Wealth Building) is optional classroom enrichment and does not appear on the exam. Both sections are administered digitally in Bluebook, and a four-function calculator only is permitted throughout (scientific and graphing calculators are not allowed)."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Business with Personal Finance Exam structure. Source: College Board AP® Business with Personal Finance exam pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Exam weight"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "60 four-choice (A–D) set-based questions",
+              "70",
+              "Any approved (built-in in Bluebook)",
+              "60%"
+            ],
+            [
+              "Section II: Free response",
+              "4 questions (1 BCV + 3 CASE)",
+              "90",
+              "Any approved (built-in in Bluebook)",
+              "40%"
+            ],
+            [
+              "Whole exam",
+              "60 MC + 4 FR",
+              "160 (2 hr 40 min)",
+              "Allowed on both sections",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery: fully digital in Bluebook. Liminal practice exams are printable so you can annotate financial tables, sketch break-even lines, and drill written setups on paper.",
+            "Calculator policy: only a four-function calculator is permitted on both sections (Bluebook provides a built-in four-function calculator; handheld scientific and graphing calculators are not allowed). Confirm College Board's current calculator policy each fall.",
+            "No external formula sheet is provided on exam day. You must recall break-even, markup vs. margin, compound interest, APY, DTI, accounting identities, financial ratios, CAC/LTV, and reorder point formulas from memory.",
+            "Business Canvas Project notice: Liminal's sample Business Canvas briefs and Business Canvas Validation prompts are for standalone practice only and do not replace completing your own original Business Canvas Project during a course or satisfy official AP Course Audit requirements.",
+            "Liminal practice exams tally raw points only: 1 point per MC (60 raw points), 10 Liminal points for Business Canvas Validation (BCV), and 8 Liminal points for each of the 3 Case Analysis (CASE) questions (34 FR raw points; 94 total). Raw totals never convert to an AP® exam score."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Assessed unit weights (Units 1–4) and Liminal practice-exam Section I counts. Source: College Board AP® Business with Personal Finance course overview, checked 2026-12-09.",
+          "head": [
+            "Unit",
+            "Topic scope",
+            "Exam MC weight",
+            "Practice-exam MC count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Businesses, Competition, and New Ideas",
+              "20–30%",
+              "15 of 60 (25%)"
+            ],
+            [
+              "Unit 2",
+              "Marketing",
+              "20–30%",
+              "15 of 60 (25%)"
+            ],
+            [
+              "Unit 3",
+              "Personal Saving & Borrowing and Business Finance & Accounting",
+              "25–35%",
+              "18 of 60 (30%)"
+            ],
+            [
+              "Unit 4",
+              "Management and Operations",
+              "15–25%",
+              "12 of 60 (20%)"
+            ],
+            [
+              "Unit 5",
+              "Strategic Decision-Making and Wealth Building (optional)",
+              "Not assessed",
+              "0 of 60 (unit-5 test only)"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-exam-format-c1",
+          "prompt": "Identify whether each statement about the May 2027 AP® Business with Personal Finance Exam is true or false, and fix any false statements: (a) Unit 5 makes up 10% of Section I. (b) Only a four-function calculator is allowed on both Section I and Section II (scientific and graphing calculators are not allowed). (c) College Board supplies a financial-ratio formula sheet inside Bluebook. (d) Section I carries 60% of exam weight and Section II carries 40%.",
+          "hint": "Check the assessed-units table, calculator column, and formula-sheet bullet above.",
+          "answer": "(a) False: Unit 5 is optional enrichment and is not assessed on the exam; only Units 1–4 are tested. (b) True. (c) False: no external formula sheet is provided; core formulas must be memorized. (d) True.",
+          "steps": [
+            "(a) Units 1–4 cover 100% of exam MC weighting; Unit 5 is excluded from exam forms.",
+            "(b) Only a four-function calculator is permitted on both sections (Bluebook provides a built-in four-function calculator; handheld scientific and graphing calculators are not allowed).",
+            "(c) All financial, marketing, and operations formulas must be recalled from memory.",
+            "(d) Section I (60 MC, 70 min) is 60% and Section II (4 FR, 90 min) is 40%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing Section I and Section II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Seventy minutes for 60 set-based multiple-choice questions averages 1 minute 10 seconds per question—including time spent reading each business vignette, financial statement, or graph. Because 3 to 4 questions share one exhibit, investing 45 seconds upfront to read table headers, units (thousands vs. dollars, monthly vs. annual), and graph axes pays off across every item in the cluster."
+        },
+        {
+          "type": "table",
+          "caption": "Recommended timing checkpoints for a full 160-minute practice sitting.",
+          "head": [
+            "Section / Question",
+            "Target pace",
+            "Clock checkpoint"
+          ],
+          "rows": [
+            [
+              "Section I: 60 MC (70 min)",
+              "~1 min 10 sec avg (incl. exhibits)",
+              "Q20 by min 22; Q40 by min 44; first pass done by min 62; 8 min review"
+            ],
+            [
+              "Section II: Q1 (BCV, 10 pts)",
+              "25 minutes",
+              "Finish Q1 by minute 25 of Section II"
+            ],
+            [
+              "Section II: Q2 (CASE, 8 pts)",
+              "21–22 minutes",
+              "Finish Q2 by minute 47 of Section II"
+            ],
+            [
+              "Section II: Q3 (CASE, 8 pts)",
+              "21–22 minutes",
+              "Finish Q3 by minute 68 of Section II"
+            ],
+            [
+              "Section II: Q4 (CASE, 8 pts)",
+              "21–22 minutes",
+              "Finish Q4 by minute 88; 2 min check for units and missed subparts"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 40 minutes polishing the Business Canvas Validation prompt and leaving Case Analysis Question 4 half unanswered.",
+          "fix": "Set a hard stop at minute 25 for Question 1 and ~21–22 minutes per Case Analysis. Every Case Analysis opens with fast, high-certainty calculation points (ratios, break-even, ROP, or bottleneck output) that should never be left blank."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice methods for set-based exhibits",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response writing and rubric habits",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Core financial formulas and statements to memorize",
+              "ref": "guide:financial-formulas-and-statements"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

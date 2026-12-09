@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Period 3: 1754–1800",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 3 (1754–1800): Seven Years' War turning point, imperial tax crisis, Declaration and Revolutionary War, Articles of Confederation, Constitutional ratification compromises, Hamilton vs. Jefferson, and early frontier/gender boundaries.",
+  "minutes": 50,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 3 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Trace the causal chain from the end of the Seven Years' War (1763) to the outbreak of armed conflict in 1775, naming at least four specific British policies or colonial responses.",
+          "hint": "Sequence war debt -> Proclamation of 1763 -> Stamp Act Congress -> Townshend/Tea Party -> Coercive Acts -> First Continental Congress.",
+          "answer": "Britain's doubled war debt ended salutary neglect: the Proclamation of 1763 angered land-hungry colonists, and direct revenue taxes (Sugar Act 1764, Stamp Act 1765) provoked the Stamp Act Congress and nonimportation boycotts. Subsequent Townshend Duties, the Boston Massacre (1770), the Tea Act and Boston Tea Party (1773) prompted Britain's harsh Coercive (Intolerable) Acts (1774), uniting twelve colonies in the First Continental Congress before fighting erupted at Lexington and Concord (April 1775).",
+          "steps": [
+            "Anchor 1763 war debt as the root policy shift.",
+            "Sequence at least four concrete escalatory acts and colonial responses cleanly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Name the main structural weaknesses of the Articles of Confederation AND identify its single greatest legislative success.",
+          "hint": "Think taxation, commerce, executive/courts, Shays' Rebellion, and the Northwest Ordinance of 1787.",
+          "answer": "Weaknesses: Congress could not levy direct taxes, regulate interstate/foreign commerce, raise troops reliably, or act through a separate executive or federal judiciary, and amendments needed unanimous consent (exposed by Shays' Rebellion, 1786–87). Greatest success: the Northwest Ordinance of 1787, which created a clear path to equal western statehood, funded public education, and prohibited slavery north of the Ohio River.",
+          "steps": [
+            "List at least three structural flaws of the Articles.",
+            "Explain why the Northwest Ordinance (1787) mattered long-term."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u3-c3",
+          "see": "traps-and-models",
+          "prompt": "Identify three major compromises written into the 1787 U.S. Constitution and summarize why Anti-Federalists demanded a Bill of Rights.",
+          "hint": "Great Compromise, Three-Fifths Compromise, Slave Trade/Commerce Compromise, and protecting individual/state liberties.",
+          "answer": "Compromises: Great (Connecticut) Compromise (bicameral Congress: proportional House + equal Senate); Three-Fifths Compromise (counting 3/5 of enslaved persons for House apportionment/taxes); Slave Trade Compromise (barring federal abolition of the Atlantic slave trade until 1808). Anti-Federalists like Patrick Henry feared consolidated national power under the Supremacy and Necessary & Proper clauses threatened personal rights (press, jury, speech) and state autonomy unless explicitly safeguarded in a Bill of Rights (1791).",
+          "steps": [
+            "State the exact terms of three 1787 compromises.",
+            "Connect Anti-Federalist fears directly to the 1791 Bill of Rights."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u3-c4",
+          "see": "what-to-know",
+          "prompt": "Contrast Federalists (Hamilton/Adams) and Democratic-Republicans (Jefferson/Madison) across four areas in the 1790s: economy, constitutional interpretation, foreign sympathies, and 1798 civil-liberties clash.",
+          "hint": "National Bank/loose construction/Britain/Alien & Sedition Acts vs. agrarianism/strict construction/France/Virginia & Kentucky Resolutions.",
+          "answer": "Federalists backed Hamilton's debt assumption, First National Bank, loose construction (Necessary & Proper Clause), commercial ties with Britain (Jay's Treaty), and the 1798 Alien & Sedition Acts. Democratic-Republicans championed yeoman agriculture, strict construction (Tenth Amendment), sympathy for revolutionary France, and compact/nullification protests in the 1798 Virginia and Kentucky Resolutions.",
+          "steps": [
+            "Pair each party cleanly across all four dimensions.",
+            "Anchor the 1798 crisis to the Quasi-War and peaceful 1800 transfer of power."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 3 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how Thomas Paine's Common Sense (January 1776) and the Battle of Saratoga (1777) each served as distinct turning points in achieving American independence.",
+          "hint": "One transformed domestic political opinion; the other unlocked vital European military aid.",
+          "answer": "Common Sense shifted public debate from blaming Parliament to attacking hereditary monarchy itself, rallying ordinary colonists behind complete independence. Militarily, capturing Burgoyne's army at Saratoga (1777) convinced France that the U.S. could win, sealing the 1778 Franco-American Alliance whose money, troops, and navy proved decisive at Yorktown (1781).",
+          "steps": [
+            "Identify Paine's ideological impact.",
+            "Identify Saratoga's diplomatic/military impact."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u3-c6",
+          "see": "traps-and-models",
+          "prompt": "Evaluate BOTH continuity and change for women and African Americans as a result of the American Revolution (1776–1800).",
+          "hint": "Pair Republican Motherhood & northern gradual emancipation against coverture & constitutional slavery protections.",
+          "answer": "Change: Northern states enacted gradual or immediate emancipation (PA 1780, NY 1799), free Black churches emerged, and 'Republican Motherhood' expanded women's schooling to raise virtuous citizens. Continuity: Southern slavery expanded rapidly after the 1793 cotton gin under Constitutional protections, and women remained excluded from national suffrage and full legal autonomy under coverture.",
+          "steps": [
+            "Name concrete gains for both groups.",
+            "Qualify with enduring legal and regional limits."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 3: 1754–1800)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 3 (1754–1800) decisive turning points from empire to constitutional republic.",
+          "head": [
+            "Event / Document",
+            "Date",
+            "Core Turning Point"
+          ],
+          "rows": [
+            [
+              "Seven Years' War & Proclamation Line",
+              "1754–1763",
+              "France expelled from North America; British war debt ends salutary neglect"
+            ],
+            [
+              "Stamp Act Congress -> Coercive Acts",
+              "1765–1774",
+              "Taxation without consent sparks boycotts, Boston Tea Party, and First Continental Congress"
+            ],
+            [
+              "Common Sense, Declaration & Saratoga",
+              "1776–1777",
+              "Natural-rights break from monarchy; French alliance enables victory at Yorktown (1781)"
+            ],
+            [
+              "Northwest Ordinance & Shays' Rebellion",
+              "1786–1787",
+              "Orderly free-soil western statehood; farm unrest highlights Articles weaknesses"
+            ],
+            [
+              "Constitution, Federalist Papers & Bill of Rights",
+              "1787–1791",
+              "Federal supremacy + checks and balances ratified alongside first ten amendments"
+            ],
+            [
+              "Hamilton's Plan, Farewell Address & Election of 1800",
+              "1790–1800",
+              "First Party System emerges; Washington warns against alliances; first peaceful party transfer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 3 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that colonists sought complete independence immediately after the 1765 Stamp Act.",
+          "fix": "From 1765 through 1775 (even the July 1775 Olive Branch Petition), most colonists claimed 'rights of Englishmen' inside the British Empire; decisive support for independence arrived only in 1776 after Lexington/Concord and Common Sense."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing the 1781 Articles of Confederation with the 1787 U.S. Constitution, or claiming Washington's Farewell Address was a binding law.",
+          "fix": "Keep 1781–1789 (Articles: no president, no federal courts, no direct tax) distinct from 1789+ (Constitution). Washington's 1796 Farewell Address was influential precedent, not a statute—and partisan competition erupted immediately."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 3 thesis weighing radical change versus continuity in the Revolution:",
+          "text": "Although the American Revolution fundamentally replaced hereditary monarchy with written republican constitutionalism and sparked gradual emancipation across the North, its social reach remained sharply bounded by constitutional compromises protecting Southern slavery, coverture restricting women's legal rights, and renewed settler expansion onto Indigenous lands."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 3 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why George Washington's 1794 suppression of the Whiskey Rebellion contrasted sharply with the Confederation's handling of Shays' Rebellion in 1786–1787.",
+          "answer": "During Shays' Rebellion, the Articles Congress lacked taxing power and troops, leaving Massachusetts dependent on privately funded state militia. Under the new Constitution in 1794, President Washington federalized nearly 13,000 state militiamen under executive authority to disperse Pennsylvania whiskey-tax protesters peacefully—proving the new national government could enforce federal laws.",
+          "steps": [
+            "Contrast Articles impotence (1786–87) with Constitutional executive enforcement (1794).",
+            "Anchor both to fiscal/tax disputes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Practice Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

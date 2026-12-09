@@ -1,0 +1,134 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions: SAQ, DBQ, and LEQ",
+  "author": "ush-strategy-author",
+  "summary": "High-leverage historical writing habits across Section II: ACE paragraph structure for SAQs, defensible thesis and contextualization standards, HIPP sourcing moves, and strict rubric self-scoring.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "core-moves",
+      "title": "Core writing principles across all three FR types",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II supplies 60% of the AP® U.S. History Exam weight across five mandatory prompts: three Short-Answer Questions (Part A, 40 min), one 7-document DBQ (Part B, 60 min), and one broad-scope LEQ (Part B, 40 min). Historical essays reward clear analytical arguments backed by concrete, named evidence—never vague summaries or flowery prose."
+        },
+        {
+          "type": "rule",
+          "title": "The Defensible Thesis Formula (DBQ & LEQ)",
+          "text": "A rubric-earning thesis must do two jobs in one or two crisp sentences placed in the introduction (or conclusion): take a historically defensible evaluative stance on the exact prompt AND establish an explicit line of reasoning naming the analytical categories or mechanisms your body paragraphs will prove.",
+          "conditions": [
+            "Never merely restate the prompt ('Westward expansion had many political and economic causes').",
+            "Use evaluative extent words paired with a 'because / although' structure: 'Although X persisted, Y transformed Z dramatically because of A and B.'"
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Contextualization = setting the broader historical stage",
+          "text": "Contextualization earns 1 point on both the DBQ and LEQ when you devote 3–4 focused sentences at the start of the introduction to broader regional, national, or global developments immediately preceding or running alongside the prompt's era—and connect them explicitly to your thesis topic.",
+          "conditions": [
+            "A single passing phrase ('During the Gilded Age...') does not earn the contextualization point.",
+            "Link specific prior trends (e.g., Seven Years' War debt before 1765, or post-WWII industrial abundance before 1950s suburbs) directly into the prompt's problem."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "saq-and-hipp",
+      "title": "ACE for SAQs and HIPP sourcing for DBQs",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Fast operational frameworks for SAQ precision and DBQ document sourcing.",
+          "head": [
+            "Framework",
+            "Letters",
+            "What to write on the page"
+          ],
+          "rows": [
+            [
+              "ACE (SAQ)",
+              "A — Answer",
+              "Directly answer the exact part prompt in Sentence 1 with a clear claim."
+            ],
+            [
+              "ACE (SAQ)",
+              "C — Cite",
+              "Name one specific historical event, statute, group, court ruling, or figure."
+            ],
+            [
+              "ACE (SAQ)",
+              "E — Explain",
+              "Connect your named evidence causally back to the prompt in 1–2 sentences."
+            ],
+            [
+              "HIPP (DBQ)",
+              "H — Historical Situation",
+              "Explain the immediate surrounding crisis or trend shaping what the author wrote."
+            ],
+            [
+              "HIPP (DBQ)",
+              "I — Intended Audience",
+              "Explain who the author sought to persuade and how that shaped tone or omission."
+            ],
+            [
+              "HIPP (DBQ)",
+              "P — Purpose",
+              "Explain what specific policy, action, or coalition the author aimed to achieve."
+            ],
+            [
+              "HIPP (DBQ)",
+              "P — Point of View",
+              "Explain how the author's class, region, race, party, or office shaped their lens."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Quoting whole sentences from DBQ documents or listing 'Document 1 says...' without connecting the document to a historical claim.",
+          "fix": "Paraphrase the document's core idea in your own words, cite it cleanly in parentheses '(Doc 3)', and explain explicitly how it supports or qualifies your paragraph's topic sentence."
+        },
+        {
+          "type": "model",
+          "prompt": "Model HIPP sourcing sentence embedded inside an argument (not floating alone):",
+          "text": "Speaking in October 1928 at the height of stock-market prosperity to rally New York voters behind Republican business leadership (Doc 4, Audience/Historical Situation), Herbert Hoover framed federal economic intervention as European 'state socialism'—explaining why his administration initially resisted direct federal unemployment relief even after the 1929 crash."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "SAQ workshop guide",
+              "ref": "guide:fr-short-answer"
+            },
+            {
+              "label": "DBQ workshop guide",
+              "ref": "guide:fr-document-based"
+            },
+            {
+              "label": "LEQ workshop guide",
+              "ref": "guide:fr-long-essay"
+            },
+            {
+              "label": "Historical thinking & rubrics guide",
+              "ref": "guide:historical-thinking-and-rubrics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

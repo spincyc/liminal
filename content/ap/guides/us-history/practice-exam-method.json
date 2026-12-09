@@ -1,0 +1,105 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, self-score, and log an AP® U.S. History practice exam",
+  "author": "ush-strategy-author",
+  "summary": "Step-by-step protocol for running realistic 195-minute sittings of Practice exam A and Practice exam B, scoring SAQ/DBQ/LEQ rows honestly without score inflation, and turning your error log into targeted unit review.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "sitting-protocol",
+      "title": "Running a realistic 195-minute sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A full-length practice exam builds cognitive stamina and exposes pacing leaks that short quizzes hide. Treat Practice exam A as your diagnostic baseline and save Practice exam B for two to three weeks before exam day."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Simulate real constraints: quiet desk, timer, blank lined paper or distraction-free word processor, no notes, no internet, and no calculator.",
+            "Keep exact section boundaries: 55 minutes for Section I (55 MC), brief 5–10 minute break, 40 minutes for Section II Part A (3 SAQs), then 100 minutes for Section II Part B (60m DBQ + 40m LEQ).",
+            "Mark uncertain MC guesses with a quick 'G' on your answer sheet so you review lucky guesses alongside misses afterward."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scoring-and-logging",
+      "title": "Honest self-scoring and error-cause diagnosis",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Four-bucket error log to convert raw exam results into targeted review.",
+          "head": [
+            "Error bucket",
+            "Diagnostic sign",
+            "Immediate fix"
+          ],
+          "rows": [
+            [
+              "Period / Chronology gap",
+              "Picked an anachronistic distractor or confused two eras",
+              "Complete that period's retrieval review guide cold before checking summaries"
+            ],
+            [
+              "Stimulus / Attribution slip",
+              "Misread author's point of view or misread a chart axis",
+              "Practice attribution-first decoding on Mixed sets 1–4"
+            ],
+            [
+              "Vague FR evidence",
+              "Wrote 'laws helped workers' instead of naming Wagner Act / FDIC / FLSA",
+              "Drill named proper-noun evidence in the matching FR workshop"
+            ],
+            [
+              "Missing rubric move",
+              "Forgot HIPP link to argument or omitted DBQ outside evidence",
+              "Rewrite only the missed paragraph under a 10-minute timer and re-score"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Giving yourself credit on a DBQ or LEQ rubric row because you 'meant' to imply a point that is not explicitly written on the page.",
+          "fix": "Score like a strict reader: underline your thesis sentence, bracket your 3–4 sentence contextualization, highlight your 2+ HIPP explanations, and verify at least 1 explicit outside-evidence example. If a move is missing on paper, score it 0 and rewrite it."
+        },
+        {
+          "type": "text",
+          "text": "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format & pacing guide",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

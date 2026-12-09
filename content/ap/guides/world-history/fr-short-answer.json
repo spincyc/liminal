@@ -1,0 +1,106 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "fr-short-answer",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Short-Answer Questions (SAQ)",
+  "author": "wh-fr-guide-author",
+  "summary": "How to earn 3 of 3 points cleanly in ~13 minutes per SAQ under May 2027 rules (all 3 SAQs required: secondary text, primary text, and non-text visual source) using tight ACE responses.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "May 2027 three-SAQ format and ACE method",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In May 2027, Section II Part A gives you 40 minutes (20% of exam weight) to answer ALL THREE Short-Answer Questions—there is no optional Q3/Q4 choice. SAQ 1 presents a secondary-source historical interpretation, SAQ 2 presents a primary-source text, and SAQ 3 presents a non-text visual source (chart, map, or diagram). Each SAQ has parts (a), (b), and (c) worth 1 atomic point each."
+        },
+        {
+          "type": "rule",
+          "title": "Use ACE on every single SAQ part (a), (b), and (c)",
+          "text": "Write 2 to 4 concise complete sentences per part—no thesis paragraph, no intro, no conclusion. Label (a), (b), and (c) cleanly.",
+          "conditions": [
+            "A — Answer the prompt's exact verb ('Identify', 'Describe', or 'Explain') in sentence 1.",
+            "C — Cite one concrete proper noun (empire, law, treaty, movement, date, or exact visual chart value).",
+            "E — Explain explicitly HOW or WHY that piece of evidence proves your answer."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Tailoring strategy across the three required May 2027 SAQ stimulus types.",
+          "head": [
+            "SAQ",
+            "Stimulus type",
+            "Primary task focus",
+            "Must-do habit"
+          ],
+          "rows": [
+            [
+              "SAQ 1",
+              "Secondary-source interpretation",
+              "Identify a historian's claim or contrast two interpretations, then supply outside historical evidence.",
+              "Never copy sentences verbatim; paraphrase the argument cleanly and bring fresh proper nouns."
+            ],
+            [
+              "SAQ 2",
+              "Primary-source text",
+              "Connect a dated document to its historical cause, context, audience, or cross-regional comparison.",
+              "Anchor attribution date & author role first before drafting (a), (b), and (c)."
+            ],
+            [
+              "SAQ 3",
+              "Non-text visual source (chart/map)",
+              "Extract an exact trend or flow from the visual, then explain historical causes and regional contrasts.",
+              "Cite exact numbers, years, or map routes right inside part (a) before explaining causes in (b)–(c)."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "model-and-traps",
+      "title": "Model ACE response and common SAQ traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Sample SAQ part: Explain ONE historical factor that drove Germany's sharp coal expansion from 6 million tons (1850) to 149 million tons (1900).",
+          "text": "(b) German coal production surged twenty-five-fold after 1850 because political unification in 1871 combined with dense state-backed railways linked rich Ruhr and Silesian coalfields directly to Alsace-Lorraine iron ore and booming Second Industrial Revolution steel and chemical firms."
+        },
+        {
+          "type": "trap",
+          "text": "Using bullet-point fragments instead of complete sentences, or naming a historical term without explaining how it answers the prompt.",
+          "fix": "Always write complete grammatical sentences, and verify every 'Explain' part contains a causal connector ('because', 'which enabled', 'leading to')."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take SAQ workshop set (3 SAQs, 39 min)",
+              "ref": "test:fr-short-answer"
+            },
+            {
+              "label": "SAQ workshop answer key",
+              "ref": "key:fr-short-answer"
+            },
+            {
+              "label": "Proceed to DBQ workshop guide",
+              "ref": "guide:fr-document-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

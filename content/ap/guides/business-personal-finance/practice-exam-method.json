@@ -1,0 +1,113 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "bpf-author",
+  "summary": "Turn Practice exams A and B into measurable gains across Units 1–4: realistic timed sittings, confidence tagging, cold rework before opening the answer key, and error-cause routing without score-conversion myths.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "sitting-and-scoring",
+      "title": "Before, during, and right after a full sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A full 160-minute practice exam only produces lasting improvement when followed by disciplined cold rework and targeted repair. Never convert Liminal raw points into an AP® score; track raw totals by section (MC out of 60, FR out of 34) and by assessed unit (Units 1–4) to pinpoint where points were lost."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Simulate exam rules: 70 minutes for Section I (60 MC) and 90 minutes for Section II (4 FR) with only a four-function calculator and blank scratch paper—no formula sheet.",
+            "Mark confidence beside every MC item (? for guessed/unsure) and note exact minutes used on each FR question.",
+            "Before opening the answer key, estimate your raw Section I point total (out of 60) and Section II point total (out of 34) so you calibrate self-awareness.",
+            "Score Section I against the key letters only first, then rework every missed or guessed MC item COLD on fresh paper before reading the rationale.",
+            "Score Section II strictly row by row using Liminal's rubric: award a calculation point only if your setup and value match, and a justification point only if your response actually cites exhibit numbers and trade-offs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Routing every missed point to a concrete fix",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Diagnose the root cause of each miss and assign the matching next session.",
+          "head": [
+            "Error cause",
+            "Example symptom",
+            "Next practice task"
+          ],
+          "rows": [
+            [
+              "Formula slip",
+              "Used Selling Price instead of Contribution Margin or swapped Markup and Margin",
+              "Drill Financial formulas & statements guide + cold recall checks"
+            ],
+            [
+              "Exhibit reading slip",
+              "Missed 'monthly vs. annual' or ignored a balance-sheet short-term note",
+              "Review Multiple-choice methods + complete next timed Mixed set"
+            ],
+            [
+              "Unit concept gap",
+              "Confused LLC vs. C-Corp, product life-cycle stages, or bottleneck utilization",
+              "Work the matching Unit 1–4 retrieval review guide cold"
+            ],
+            [
+              "BCV / CASE writing gap",
+              "Computed numbers right yet skipped Canvas block names or opposing trade-off",
+              "Rewrite the missed FR part using BCV or CASE workshop models"
+            ],
+            [
+              "Pacing overrun",
+              "Left Q4 blank or guessed the last 10 MC items in 3 minutes",
+              "Practice timed 24-min Mixed sets and 21–25 min single-FR sprints"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Reading the answer key right away, nodding 'oh, that makes sense,' and moving straight to Practice exam B the next day.",
+          "fix": "Space Practice exam A and Practice exam B by 2 to 4 weeks. Rework misses cold, drill weak units with retrieval reviews and mixed sets in between, and leave the final 4 days before exam day for light retrieval rather than another full 160-minute exam."
+        },
+        {
+          "type": "check",
+          "id": "bpf-practice-exam-method-c1",
+          "prompt": "On Practice exam A, a student scores 14/15 in Unit 1, 13/15 in Unit 2, 10/18 in Unit 3, and 10/12 in Unit 4, and loses 5 of 10 points on Question 1 (BCV) because they never linked Canvas revisions to specific Canvas blocks. Which two study resources should they schedule next?",
+          "hint": "Match the lowest raw-share unit and the specific FR writing gap.",
+          "answer": "Schedule Unit 3 review (guide:review-u3) plus Financial formulas & statements (guide:financial-formulas-and-statements) to rebuild Unit 3 personal/accounting fluency (10/18 = 56%), and complete the Business Canvas Validation guide and workshop (guide:fr-business-canvas-validation / test:fr-business-canvas-validation) to practice explicit block-by-block revisions.",
+          "steps": [
+            "Compare raw shares by unit: Unit 3 (10/18) is the largest opportunity for MC gain.",
+            "Match missing Canvas block links directly to the BCV archetype guide and workshop."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A (baseline)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B (second full form)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format and timing guide",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

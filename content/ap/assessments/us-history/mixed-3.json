@@ -1,0 +1,498 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Social Movements, Gender, Race, and Civic Identity",
+  "author": "ush-mixed-author",
+  "directions": "This timed mixed set contains 20 stimulus-based multiple-choice questions spanning multiple AP® U.S. History periods in 20 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ush-mixed-3-f1",
+      "alt": "Line graph of female share of the U.S. civilian labor force from 1900 to 2000 from U.S. Census and BLS data: 1900 = 18%, 1920 = 20%, 1940 = 25%, 1950 = 30%, 1960 = 33%, 1970 = 38%, 1980 = 43%, 2000 = 47%.",
+      "caption": "Female share of the U.S. civilian labor force, 1900–2000 (U.S. Census and Bureau of Labor Statistics)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-mixed-3-s1",
+      "title": "Female Share of the U.S. Civilian Labor Force (1900–2000)",
+      "text": "Examine the line chart tracking women's steadily growing share of the U.S. civilian workforce across the twentieth century.",
+      "figureIds": [
+        "ush-mixed-3-f1"
+      ]
+    },
+    {
+      "id": "ush-mixed-3-s2",
+      "title": "Liminal Practice Secondary Source: Colonial Hierarchy and Religious Dissent",
+      "text": "Note: Original Liminal practice summary spanning Periods 1 and 2.\n\n\"Early American societies were structured by steep legal hierarchies of gender, servitude, and race—from Spanish casta rankings to English coverture and hereditary plantation slavery. Yet religious upheavals such as Quaker egalitarianism and the First Great Awakening periodically unsettled deferential norms by asserting spiritual equality before God.\""
+    },
+    {
+      "id": "ush-mixed-3-s3",
+      "title": "Liminal Practice Secondary Source: Republican Citizenship and Early Feminism (1776–1848)",
+      "text": "Note: Original Liminal practice summary spanning Periods 3 and 4.\n\n\"Independence transformed subjects into citizens, yet early state laws largely confined the ballot to white men. Over the next seven decades, northern women expanded female academies under Republican Motherhood, entered textile factories and reform petitions, and finally assembled at Seneca Falls in 1848 to claim full legal and voting equality.\""
+    },
+    {
+      "id": "ush-mixed-3-s4",
+      "title": "Liminal Practice Secondary Source: Emancipation, Citizenship, and Backlash (1863–1900)",
+      "text": "Note: Original Liminal practice summary spanning Periods 5 and 6.\n\n\"Emancipation and the Reconstruction Amendments wrote biracial citizenship into the Constitution for the first time, inspiring newly freed families to reunite, build churches, and attend schools. Yet economic dependence under sharecropping, mob terror, and Plessy v. Ferguson soon forced African Americans to build new institutions of self-help and protest against Jim Crow.\""
+    },
+    {
+      "id": "ush-mixed-3-s5",
+      "title": "Liminal Practice Secondary Source: Modernism, Suffrage, and Cultural Clashes (1910–1929)",
+      "text": "Note: Original Liminal practice summary on Period 7 social change.\n\n\"Between 1910 and 1929, urban growth, women's wartime work, and the Great Migration reshaped American culture dramatically. Passage of the Nineteenth Amendment, the rise of jazz and the Harlem Renaissance, and changing youth norms sparked fierce backlash from rural traditionalists, prohibitionists, and nativist quota backers.\""
+    },
+    {
+      "id": "ush-mixed-3-s6",
+      "title": "Liminal Practice Secondary Source: Rights Revolutions of the 1960s and 1970s",
+      "text": "Note: Original Liminal practice summary on Period 8 identity movements.\n\n\"Inspired by African American civil-rights organizing, diverse grassroots movements mobilized between 1963 and 1978 to challenge exclusion in workplaces, schools, farms, and reservations. Federal statutes and Supreme Court decisions expanded formal legal protections even as cultural counter-mobilizations fought back over busing, abortion, and the Equal Rights Amendment.\""
+    },
+    {
+      "id": "ush-mixed-3-s7",
+      "title": "Liminal Practice Secondary Source: Demographic Diversity and Culture Wars Since 1980",
+      "text": "Note: Original Liminal practice summary on Period 9 society.\n\n\"Since 1980, post-1965 immigration, changing family structures, and digital media made the United States more demographically diverse than ever before. Alongside landmark expansions of disability and LGBTQ civil rights—such as the 1990 ADA and 2015 Obergefell v. Hodges—enduring debates over religious liberty, reproductive law, and racial equity polarized national politics.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-mixed-3-mc01",
+              "stimulusId": "ush-mixed-3-s1",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "Which historical shock caused the notable step up in women's workforce share between 1940 (25%) and 1950 (30%) shown on the graph?",
+              "choices": [
+                "World War II defense recruitment drew millions of married women into paid work.",
+                "The 1947 Taft-Hartley Act reserved half of union apprenticeships for women.",
+                "Congress passed Title IX in 1943 requiring equal female hiring in heavy industry.",
+                "Great Depression bank closures forced employers to fire male clerks in favor of women."
+              ],
+              "key": "A",
+              "rationale": "Although many 'Rosie the Riveter' defense workers lost heavy-industry jobs to returning veterans in 1945, millions stayed in clerical, retail, and service employment, permanently lifting female labor participation.",
+              "distractorNotes": {
+                "B": "Taft-Hartley curbed union powers and contained no female apprenticeship quota.",
+                "C": "Title IX was enacted in 1972 and applied to federally funded education rather than WWII factories.",
+                "D": "During the 1930s Depression, 'marriage bars' often discouraged hiring married women; WWII labor shortages broke those barriers."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc02",
+              "stimulusId": "ush-mixed-3-s1",
+              "topics": [
+                "USH.7.TWENTIES_CULTURE_MIGRATION"
+              ],
+              "prompt": "During the 1920s (when women's labor share stood near 20%–25%), what occupational pattern characterized most employed women?",
+              "choices": [
+                "Complete legal exclusion of unmarried women from earning any paid urban wages",
+                "Dominance of unionized coal mining and locomotive engineering across the Midwest",
+                "Concentration in clerical, teaching, nursing, textile, and domestic service jobs",
+                "Equal representation with men as corporate executives, physicians, and federal judges"
+              ],
+              "key": "C",
+              "rationale": "Even as 'flapper' consumer culture and new office technologies expanded pink-collar clerical and retail openings, occupational segregation and lower pay persisted sharply.",
+              "distractorNotes": {
+                "A": "Young unmarried women worked widely as typists, telephone operators, sales clerks, and factory operatives.",
+                "B": "Heavy extraction and railroad engineering remained almost exclusively male occupations.",
+                "D": "Professional schools and executive suites remained heavily male-dominated throughout the 1920s."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc03",
+              "stimulusId": "ush-mixed-3-s1",
+              "topics": [
+                "USH.8.GREAT_SOCIETY_YOUTH_MOVEMENTS",
+                "USH.8.POSTWAR_PROSPERITY_SUBURBS"
+              ],
+              "prompt": "Which combination of social, legal, and economic factors accelerated women's labor-force share from 33% in 1960 to 43% in 1980?",
+              "choices": [
+                "A 1960s federal ban on suburban single-family housing pushing mothers into factories",
+                "Ratification of the Equal Rights Amendment in 1974 mandating uniform national wages",
+                "Collapse of higher education enrollment among American women during the 1970s",
+                "Second-wave feminism, Title VII/Title IX, birth control access, and 1970s inflation"
+              ],
+              "key": "D",
+              "rationale": "Betty Friedan's Feminine Mystique (1963), oral contraception, legal bans on job and school sex bias, expanding service jobs, and 1970s living-cost pressures brought millions of women—including mothers—into paid careers.",
+              "distractorNotes": {
+                "A": "Suburban growth continued rapidly; dual-income households grew alongside rising service jobs and 1970s stagflation pressures.",
+                "B": "The Equal Rights Amendment fell three states short of ratification after strong conservative opposition led by Phyllis Schlafly.",
+                "C": "Women's college and professional-school enrollment surged dramatically after Title IX (1972)."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc04",
+              "stimulusId": "ush-mixed-3-s1",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "By 2000 (47% female share on the chart), what structural shift in the Period 9 economy continued to support rising female workforce participation?",
+              "choices": [
+                "Elimination of the gender wage gap across every occupation by 1995",
+                "Growth of healthcare, education, finance, and information-service careers",
+                "Tripling of heavy steel-mill and coal-mining employment across Pennsylvania",
+                "Mandatory federal retirement for male workers at age fifty to open office jobs"
+              ],
+              "key": "B",
+              "rationale": "As the U.S. transitioned into a knowledge and service economy—and women surpassed men in bachelor's degrees earned—women approached nearly half the entire labor force.",
+              "distractorNotes": {
+                "A": "Although the gender pay gap narrowed notably after 1970, measurable earnings disparities persisted into the twenty-first century.",
+                "C": "Heavy industrial and mining jobs shrank steadily as a share of U.S. employment after 1970.",
+                "D": "No mandatory age-fifty retirement existed; expanding service industries absorbed both women and men."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc05",
+              "stimulusId": "ush-mixed-3-s2",
+              "topics": [
+                "USH.1.NATIVE_SOCIETIES_DIVERSITY"
+              ],
+              "prompt": "How did gender roles in many pre-contact Northeast Woodlands nations (such as the Haudenosaunee) differ sharply from European patriarchal norms?",
+              "choices": [
+                "Indigenous women served mainly as Catholic abbesses inside Spanish missions.",
+                "European legal coverture granted English colonial wives greater property power than Haudenosaunee women.",
+                "Woodlands societies banned women from agriculture, assigning men all maize planting.",
+                "Matrilineal clans gave women authority over fields, longhouses, and choosing chiefs."
+              ],
+              "key": "D",
+              "rationale": "Haudenosaunee clan mothers traced lineage through the female line, controlled agricultural fields and household stores, and held the power to nominate or depose male sachems.",
+              "distractorNotes": {
+                "A": "Haudenosaunee governance operated independently of Spanish Catholicism in the Northeast.",
+                "B": "Under English coverture, married women surrendered legal property control to husbands, whereas Haudenosaunee clan mothers held strong communal authority.",
+                "C": "Woodlands women performed primary farming duties while men hunted, fished, and waged war—a division European observers often misunderstood."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc06",
+              "stimulusId": "ush-mixed-3-s2",
+              "topics": [
+                "USH.2.AWAKENING_ENLIGHTENMENT_SOCIETY"
+              ],
+              "prompt": "How did the First Great Awakening (1730s–1740s) challenge established colonial hierarchies despite leaving legal slavery and coverture intact?",
+              "choices": [
+                "Revivalist ministers drafted the U.S. Bill of Rights outlawing property voting rules.",
+                "Great Awakening churches emancipated enslaved Virginians across parishes in 1741.",
+                "Itinerant revivals invited women and enslaved Africans into emotional spiritual equality.",
+                "Colonial assemblies appointed George Whitefield governor-general of New England."
+              ],
+              "key": "C",
+              "rationale": "Preaching that grace was open to all souls regardless of rank, revivals fostered independent Black Baptist congregations and allowed ordinary laypeople to challenge elite learned clergy.",
+              "distractorNotes": {
+                "A": "The Bill of Rights was drafted fifty years later in 1789 under the U.S. Constitution.",
+                "B": "Slavery expanded steadily through the 1700s even as Baptist and Methodist revivals welcomed Black converts.",
+                "D": "Whitefield was an itinerant Anglican evangelist who held no royal political office."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc07",
+              "stimulusId": "ush-mixed-3-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "Which seventeenth-century colonial religious group stood out most visibly for rejecting clerical hierarchy, tithes, oaths, and war while permitting women to speak in worship?",
+              "choices": [
+                "The Society of Friends (Quakers) centered in Pennsylvania",
+                "Massachusetts Bay Congregationalist ministers enforcing town church rates",
+                "Spanish Franciscan missionaries governing fortified New Mexico pueblos",
+                "Virginia Anglican vestrymen enforcing established Church of England parishes"
+              ],
+              "key": "A",
+              "rationale": "Believing every individual held an 'Inner Light,' Quakers practiced pacifism, opposed slavery earlier than most Europeans, and recognized women's spiritual ministry.",
+              "distractorNotes": {
+                "B": "Puritan magistrates enforced tax-supported churches and banished dissenters like Anne Hutchinson for preaching.",
+                "C": "Spanish missions operated under strict Catholic clerical authority backed by royal presidios.",
+                "D": "Colonial Virginia maintained an established Anglican clergy supported by public taxes."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc08",
+              "stimulusId": "ush-mixed-3-s3",
+              "topics": [
+                "USH.3.MIGRATION_IDENTITY_NORTHWEST",
+                "USH.3.REVOLUTION_INDEPENDENCE"
+              ],
+              "prompt": "Which post-Revolutionary state briefly allowed property-owning unmarried women and free Black residents to vote between 1776 and 1807 before revoking that right?",
+              "choices": [
+                "Virginia",
+                "New Jersey",
+                "Wyoming",
+                "South Carolina"
+              ],
+              "key": "B",
+              "rationale": "New Jersey's 1776 constitution enfranchised all property-holding 'inhabitants' worth £50—allowing single women and free Black property owners to cast ballots until partisan legislators restricted voting to white men in 1807.",
+              "distractorNotes": {
+                "A": "Virginia restricted voting exclusively to free white male freeholders throughout the early republic.",
+                "C": "Wyoming Territory granted women's suffrage nearly a century later in 1869.",
+                "D": "South Carolina restricted voting strictly to free white male property holders and planters."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc09",
+              "stimulusId": "ush-mixed-3-s3",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Which resolution proved the most controversial—barely passing with Frederick Douglass's backing—at the 1848 Seneca Falls Convention?",
+              "choices": [
+                "Encouraging women to support temperance pledges against alcohol abuse",
+                "Demanding women's right to the elective franchise (suffrage)",
+                "Expanding women's access to secondary academies and college schooling",
+                "Reforming state married-women's property laws to ease legal coverture"
+              ],
+              "key": "B",
+              "rationale": "Even some sympathetic reformers initially hesitated over woman suffrage as 'too radical,' until Elizabeth Cady Stanton and Frederick Douglass rallied delegates to adopt the ninth resolution.",
+              "distractorNotes": {
+                "A": "Temperance was the most widely accepted mainstream female reform cause of the era.",
+                "C": "Female education already enjoyed wide support among antebellum reformers like Emma Willard and Mary Lyon.",
+                "D": "Property-law reform passed New York's legislature in 1848 with broad backing; voting directly challenged male political monopoly."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc10",
+              "stimulusId": "ush-mixed-3-s3",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "How did Black abolitionist and women's rights speaker Sojourner Truth widen the antebellum reform movement during the 1850s?",
+              "choices": [
+                "She urged northern women to abandon abolitionism so male voters would back suffrage.",
+                "She championed colonizing free African Americans in West Africa rather than claiming U.S. rights.",
+                "She highlighted how Black women faced intersecting burdens of race and gender.",
+                "She defended separate-spheres domesticity as proof that women should avoid labor."
+              ],
+              "key": "C",
+              "rationale": "Formerly enslaved in New York, Truth challenged white middle-class gender stereotypes and insisted that both abolitionism and feminism must include Black women's lived realities.",
+              "distractorNotes": {
+                "A": "Sojourner Truth linked emancipation and women's equality tightly together throughout her public career.",
+                "B": "Truth fought passionately for full Black citizenship and equal rights inside the United States.",
+                "D": "At the 1851 Akron Women's Rights Convention, Truth exposed how 'delicate ladyhood' ignored enslaved Black women's brutal physical labor."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc11",
+              "stimulusId": "ush-mixed-3-s4",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS"
+              ],
+              "prompt": "Immediately following emancipation in 1865, what were the highest priorities pursued by newly freed African American families across the South?",
+              "choices": [
+                "Rejecting formal literacy to preserve oral plantation traditions across the South",
+                "Migrating instantly to Western Europe to escape U.S. citizenship duties",
+                "Reuniting kin, legalizing marriages, and building churches and schools",
+                "Joining white Redeemer Democratic clubs to oppose the Fourteenth Amendment"
+              ],
+              "key": "C",
+              "rationale": "Placing newspaper ads for lost relatives, formalizing marriages barred under slavery, leaving white-controlled churches for independent AME and Baptist congregations, and founding schools anchored freed communities.",
+              "distractorNotes": {
+                "A": "Freedpeople of all ages filled Freedmen's Bureau and Black-funded schools with extraordinary enthusiasm.",
+                "B": "Freedpeople overwhelmingly remained in the South to claim land, citizenship, and family unity.",
+                "D": "Freedpeople organized Union Leagues and overwhelmingly supported Republican civil-rights platforms."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc12",
+              "stimulusId": "ush-mixed-3-s4",
+              "topics": [
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "Which 1877 political agreement effectively ended federal military backing for Reconstruction governments in Louisiana, South Carolina, and Florida?",
+              "choices": [
+                "The Compromise of 1877 awarding the presidency to Republican Rutherford B. Hayes",
+                "The Compromise of 1850 establishing popular sovereignty in Utah and New Mexico",
+                "The Atlanta Compromise speech delivered by Booker T. Washington",
+                "The Treaty of Guadalupe Hidalgo settling western territorial borders"
+              ],
+              "key": "A",
+              "rationale": "To resolve twenty disputed electoral votes in the 1876 Hayes-Tilden election, Democrats accepted Hayes's presidency in exchange for withdrawing the last federal troops guarding Southern statehouses.",
+              "distractorNotes": {
+                "B": "The Compromise of 1850 occurred fifteen years before the Civil War ended.",
+                "C": "Booker T. Washington's Atlanta Compromise speech took place eighteen years later in 1895.",
+                "D": "The Treaty of Guadalupe Hidalgo ended the Mexican-American War in 1848."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc13",
+              "stimulusId": "ush-mixed-3-s4",
+              "topics": [
+                "USH.6.NEW_SOUTH_JIM_CROW"
+              ],
+              "prompt": "Which institution founded during Reconstruction and expanded in the Gilded Age trained generations of African American teachers, physicians, and lawyers despite Jim Crow exclusion?",
+              "choices": [
+                "Off-reservation assimilation schools modeled on the Carlisle Indian School",
+                "Historically Black Colleges and Universities such as Howard, Fisk, and Tuskegee",
+                "Ivy League state universities integrated voluntarily by Southern governors in 1885",
+                "Private corporate apprenticeship academies operated by John D. Rockefeller's Standard Oil"
+              ],
+              "key": "B",
+              "rationale": "Institutions like Howard, Fisk, Atlanta University, Hampton, and Tuskegee built a resilient Black professional and intellectual leadership class under Jim Crow.",
+              "distractorNotes": {
+                "A": "Carlisle was a federal boarding school aimed at erasing Indigenous tribal cultures, not HBCUs.",
+                "C": "Southern flagship state universities excluded Black students strictly until mid-twentieth-century federal court orders.",
+                "D": "HBCUs grew through Black churches, northern missionary societies (AMA), the Freedmen's Bureau, and the 1890 Second Morrill Act."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc14",
+              "stimulusId": "ush-mixed-3-s5",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "How did suffragist strategies in the 1910s—combining Carrie Chapman Catt's 'Winning Plan' with Alice Paul's picketing—finally achieve the Nineteenth Amendment?",
+              "choices": [
+                "Pairing state campaigns and WWI service arguments with militant federal pressure",
+                "Limiting suffrage petitions to southern states before expanding into the West",
+                "Waiting passively for the Supreme Court to reinterpret the Fourteenth Amendment",
+                "Boycotting all war-bond drives and Red Cross nursing work during World War I"
+              ],
+              "key": "A",
+              "rationale": "Catt's disciplined state-by-state pressure combined with Paul's relentless White House protests and women's WWI mobilization persuaded Wilson and Congress to pass the Nineteenth Amendment in 1919–1920.",
+              "distractorNotes": {
+                "B": "Western states led early full women's suffrage (Wyoming, Colorado, Utah, Idaho, California) well before eastern and southern ratification.",
+                "C": "In Minor v. Happersett (1875), the Supreme Court had ruled the 14th Amendment did NOT grant women's suffrage, requiring a dedicated amendment.",
+                "D": "NAWSA highlighted women's patriotic wartime service directly to persuade Woodrow Wilson and Congress."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc15",
+              "stimulusId": "ush-mixed-3-s5",
+              "topics": [
+                "USH.7.TWENTIES_CULTURE_MIGRATION"
+              ],
+              "prompt": "What cultural divide did the 1925 Scopes 'Monkey' Trial in Dayton, Tennessee symbolize during the Roaring Twenties?",
+              "choices": [
+                "Labor union disputes over eight-hour shifts inside southern textile factories",
+                "Protestant fundamentalist traditionalism versus modern urban scientific thought",
+                "Debates over repealing the Nineteenth Amendment across rural southern counties",
+                "Foreign-policy clashes between League of Nations backers and America First leaders"
+              ],
+              "key": "B",
+              "rationale": "Pitting fundamentalist champion William Jennings Bryan against ACLU defense lawyer Clarence Darrow over teaching evolution captured broader 1920s clashes between rural religious orthodoxy and urban modernism.",
+              "distractorNotes": {
+                "A": "The Scopes Trial centered on Tennessee's Butler Act barring public-school instruction of Darwinian evolution.",
+                "C": "The trial contested public-school biology curriculum and biblical literalism, not women's suffrage.",
+                "D": "William Jennings Bryan and Clarence Darrow debated science and religion, not foreign policy."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc16",
+              "stimulusId": "ush-mixed-3-s5",
+              "topics": [
+                "USH.7.TWENTIES_CULTURE_MIGRATION"
+              ],
+              "prompt": "Why did nationwide Prohibition under the Eighteenth Amendment (1920–1933) ultimately lose broad public support and end with the Twenty-First Amendment?",
+              "choices": [
+                "The Supreme Court declared the Eighteenth Amendment invalid under the Tenth Amendment.",
+                "Complete elimination of alcohol consumption rendered the amendment unnecessary by 1930.",
+                "Rural evangelical churches led the repeal movement in 1932 to lower grain tariffs.",
+                "Widespread bootlegging, organized crime, and Depression tax needs eroded support."
+              ],
+              "key": "D",
+              "rationale": "Underfunded enforcement (Volstead Act), violent organized crime, urban defiance, and desperate Depression-era need for jobs and excise taxes led to repeal in 1933.",
+              "distractorNotes": {
+                "A": "Prohibition ended through constitutional ratification of the Twenty-First Amendment (1933), not judicial invalidation.",
+                "B": "Defiance in major cities fueled lucrative bootlegging syndicates like Al Capone's Chicago operation.",
+                "C": "Urban ethnic voters, civil-liberties critics, and Depression-era lawmakers seeking liquor excise taxes drove repeal."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc17",
+              "stimulusId": "ush-mixed-3-s6",
+              "topics": [
+                "USH.8.GREAT_SOCIETY_YOUTH_MOVEMENTS"
+              ],
+              "prompt": "Which 1962 book by biologist Rachel Carson helped launch the modern environmental movement leading to Earth Day (1970) and the Environmental Protection Agency?",
+              "choices": [
+                "The Feminine Mystique critiquing suburban domestic confinement of women",
+                "The Other America documenting hidden rural and urban poverty in the U.S.",
+                "Silent Spring exposing ecological harm from synthetic pesticides like DDT",
+                "How the Other Half Lives photographing Gilded Age New York tenements"
+              ],
+              "key": "C",
+              "rationale": "Carson's scientifically grounded indictment of indiscriminate DDT spraying sparked nationwide public outcry, pesticide bans, the Clean Air/Water Acts, and the EPA (1970).",
+              "distractorNotes": {
+                "A": "Betty Friedan's The Feminine Mystique (1963) catalyzed second-wave feminism rather than environmental policy.",
+                "B": "Michael Harrington's The Other America (1962) helped inspire President Johnson's War on Poverty.",
+                "D": "Jacob Riis published How the Other Half Lives seventy-two years earlier in 1890."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc18",
+              "stimulusId": "ush-mixed-3-s6",
+              "topics": [
+                "USH.8.SEVENTIES_STAGFLATION_CONSERVATISM",
+                "USH.8.GREAT_SOCIETY_YOUTH_MOVEMENTS"
+              ],
+              "prompt": "How did conservative activist Phyllis Schlafly's STOP ERA campaign successfully block ratification of the Equal Rights Amendment during the 1970s?",
+              "choices": [
+                "By winning a Supreme Court decision striking down Title IX in 1976",
+                "By merging feminist organizations with the New Left Students for a Democratic Society",
+                "By persuading Congress not to submit the amendment to state legislatures",
+                "By mobilizing traditionalist women fearing loss of homemaker protections"
+              ],
+              "key": "D",
+              "rationale": "Warning that the ERA could subject women to military combat drafts, eliminate dependent-wife Social Security and alimony rules, and erode traditional family roles, Schlafly built a decisive state-level conservative firewall.",
+              "distractorNotes": {
+                "A": "Title IX remained intact federal law; STOP ERA succeeded in state legislatures.",
+                "B": "Schlafly led grassroots conservative opposition, mobilizing church networks and New Right allies against feminists.",
+                "C": "Congress overwhelmingly passed the ERA in 1972 and 35 states ratified it before Schlafly's campaign stalled it three states short of 38."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc19",
+              "stimulusId": "ush-mixed-3-s7",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "Which bipartisan 1990 civil-rights statute signed by President George H. W. Bush prohibited workplace and public-access discrimination against citizens with disabilities?",
+              "choices": [
+                "The Personal Responsibility and Work Opportunity Act",
+                "The No Child Left Behind Act",
+                "The Economic Recovery Tax Act",
+                "The Americans with Disabilities Act (ADA)"
+              ],
+              "key": "D",
+              "rationale": "Modeled in part on the 1964 Civil Rights Act, the 1990 ADA mandated reasonable workplace accommodations and physical accessibility across public transit, schools, and businesses.",
+              "distractorNotes": {
+                "A": "The 1996 Welfare Reform Act reshaped federal cash assistance under President Clinton.",
+                "B": "No Child Left Behind (2002) mandated K–12 standardized testing under George W. Bush.",
+                "C": "ERTA (1981) enacted Ronald Reagan's supply-side marginal tax cuts."
+              }
+            },
+            {
+              "id": "ush-mixed-3-mc20",
+              "stimulusId": "ush-mixed-3-s7",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS",
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "What constitutional guarantee did the Supreme Court invoke in Obergefell v. Hodges (2015) when affirming nationwide marriage equality for same-sex couples?",
+              "choices": [
+                "The Fourteenth Amendment's Due Process and Equal Protection Clauses",
+                "The Tenth Amendment's reservation of family codes to local state voters",
+                "Article I's Interstate Commerce Clause regulating commercial freight",
+                "The First Amendment's Establishment Clause governing state taxation"
+              ],
+              "key": "A",
+              "rationale": "Building on decades of grassroots LGBTQ organizing and earlier rulings (Lawrence v. Texas, United States v. Windsor), Obergefell extended Fourteenth Amendment due-process and equal-protection guarantees to same-sex marriage.",
+              "distractorNotes": {
+                "B": "Dissenters cited Tenth Amendment state autonomy; the majority held the Fourteenth Amendment protected marriage as a fundamental right nationwide.",
+                "C": "Unlike the 1964 Civil Rights Act's Title II, Obergefell relied directly on Fourteenth Amendment rights.",
+                "D": "Obergefell rested on personal liberty and legal equality under the Fourteenth Amendment rather than the Establishment Clause."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

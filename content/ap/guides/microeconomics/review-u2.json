@@ -1,0 +1,181 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Supply and Demand",
+  "author": "mic-review-author",
+  "summary": "Retrieval-first review of Unit 2 for AP® Microeconomics: shifts vs. movements, double-shift indeterminacy, midpoint price/income/cross elasticities and the total-revenue test, consumer/producer surplus geometry, binding ceilings and floors, per-unit taxes and incidence, and import tariffs.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "mic-review-u2-g1",
+      "alt": "Linear demand curve P = 40 − 0.5Q from (0, 40) to (80, 0), marked with dashed guides at its midpoint (40, $20) labeled Unit elastic (|E_d| = 1), upper half labeled Elastic (|E_d| > 1), and lower half labeled Inelastic (|E_d| < 1).",
+      "caption": "Price elasticity decreases continuously moving downward along linear demand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work every check cold on paper before opening the solutions. Use a four-function calculator only."
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "State how to tell whether a binding price control creates a shortage or a surplus, where a binding ceiling must sit relative to P*, and where a binding floor must sit relative to P*.",
+          "hint": "Think about which control prevents price from rising to equilibrium versus preventing price from falling to equilibrium.",
+          "answer": "A binding price ceiling sits strictly BELOW P* and creates a persistent shortage (Q_d > Q_s). A binding price floor sits strictly ABOVE P* and creates a persistent surplus (Q_s > Q_d). Non-binding controls (ceiling above P* or floor below P*) have zero effect.",
+          "steps": [
+            "Ceiling = legal maximum → binds only if P_max < P* → shortage.",
+            "Floor = legal minimum → binds only if P_min > P* → surplus."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Write the midpoint formula for price elasticity of demand, state the total-revenue test for elastic vs. inelastic vs. unit-elastic demand, and state what the signs of cross-price elasticity (XED) and income elasticity (YED) classify.",
+          "hint": "Divide %ΔQ by %ΔP using average bases; check whether P and TR move together or opposite.",
+          "answer": "|E_d| = |[(Q_2 − Q_1)/((Q_1+Q_2)/2)] ÷ [(P_2 − P_1)/((P_1+P_2)/2)]|. Total revenue moves opposite P when elastic (|E_d| > 1), with P when inelastic (|E_d| < 1), and stays constant when unit elastic (|E_d| = 1). XED > 0 substitutes, < 0 complements. YED > 0 normal (>1 luxury, 0–1 necessity), < 0 inferior.",
+          "steps": [
+            "State midpoint %ΔQ / %ΔP.",
+            "State TR test directions.",
+            "State sign classifications for XED and YED."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "State the tax-incidence rule linking relative elasticities of demand and supply to buyer and seller tax shares, and explain why statutory incidence (who writes the check to the government) does not change economic incidence.",
+          "hint": "Which side has fewer alternatives to walk away when price shifts?",
+          "answer": "The more INELASTIC side bears the larger share of a per-unit tax: buyer share = E_s/(|E_d|+E_s) and seller share = |E_d|/(|E_d|+E_s). Whether levied on sellers (S shifts up by t) or buyers (D shifts down by t), the exact same tax wedge produces identical Q_t, P_b, P_s, tax revenue, and DWL.",
+          "steps": [
+            "More inelastic side absorbs the larger share of the tax wedge.",
+            "Tax wedge P_b − P_s = t uniquely pins down Q_t regardless of which curve shifts."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u2-c4",
+          "see": "worked-examples",
+          "prompt": "On a domestic import-tariff graph where P_w < P_autarky, name the four welfare regions created when a tariff raises domestic price from P_w to P_t = P_w + tariff: what happens to domestic CS, domestic PS, government revenue, and DWL?",
+          "hint": "Trace the strip between P_w and P_t from Q = 0 across domestic S, imports, and domestic D.",
+          "answer": "Domestic CS shrinks by the entire trapezoid between P_w and P_t under D. Of that CS loss, the left trapezoid transfers to domestic PS, the center rectangle between Q_s(P_t) and Q_d(P_t) becomes government tariff revenue, and the two side triangles (overproduction + underconsumption) become deadweight loss.",
+          "steps": [
+            "CS falls; PS rises; tariff revenue = tariff × post-tariff imports; two DWL triangles = 0.5 × tariff × (ΔQ_s + ΔQ_d)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-checks",
+      "title": "Applied Unit 2 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "mic-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "When boutique coffee beans rise from $12 to $18 per pound, weekly quantity demanded falls from 70 to 50 pounds. Compute |E_d| using the midpoint formula and verify with total revenue.",
+          "hint": "Midpoint Q = 60, midpoint P = $15.",
+          "answer": "|E_d| = 0.83 (5/6, inelastic). Total revenue rises from $840 to $900 (+$60), confirming inelastic demand.",
+          "steps": [
+            "%ΔQ = −20/60 = −1/3 (−33.33%); %ΔP = +6/15 = +2/5 (+40%).",
+            "|E_d| = (1/3) ÷ (2/5) = 5/6 ≈ 0.83 < 1 (inelastic).",
+            "TR rises from $12 × 70 = $840 to $18 × 50 = $900, matching inelastic demand."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u2-c6",
+          "see": "model-wording-and-traps",
+          "prompt": "A market has demand P = 44 − Q and supply P = 4 + Q (Q* = 20, P* = $24). A $6 per-unit tax is levied on sellers. Find Q_t, P_b, P_s, tax revenue, and deadweight loss.",
+          "hint": "Shift S up by $6 to P = 10 + Q and intersect with P = 44 − Q.",
+          "answer": "Q_t = 17, P_b = $27, P_s = $21, tax revenue = $102, and DWL = $9.",
+          "steps": [
+            "Set 44 − Q = 10 + Q → 2Q = 34 → Q_t = 17.",
+            "P_b = 44 − 17 = $27; P_s = 27 − 6 = $21.",
+            "Tax revenue = $6 × 17 = $102; DWL = 0.5 × $6 × (20 − 17) = $9."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mic-review-u2-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Linear demand elasticity and total revenue",
+          "text": "Along any straight-line demand curve, slope is constant but elasticity is NOT: |E_d| > 1 above the midpoint, |E_d| = 1 at the exact midpoint (where total revenue is maximized), and |E_d| < 1 below the midpoint."
+        },
+        {
+          "type": "rule",
+          "title": "Double-shift indeterminacy rule",
+          "text": "Whenever BOTH supply and demand shift simultaneously without given magnitudes, exactly ONE equilibrium variable (P* or Q*) moves determinately and the OTHER is indeterminate."
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming a binding price ceiling above equilibrium creates a shortage, or forgetting the 1/2 factor on DWL triangles.",
+          "fix": "Always compare the ceiling/floor price directly to P* first, and write 0.5 × base × height explicitly on every triangle area."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why buyers bear more of an excise tax when demand is more inelastic than supply.",
+          "text": "Because buyers are relatively unresponsive to price increases (inelastic demand) compared with sellers' responsiveness (elastic supply), sellers can pass most of the tax wedge forward into a higher buyer price with only a small drop in quantity demanded, placing the majority of the economic tax burden on buyers."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Domestic demand for oats is P = 36 − 0.5Q and domestic supply is P = 6 + 0.5Q (autarky Q* = 30, P* = $21). World price is P_w = $12. If a $3 tariff raises domestic price to $15, calculate tariff revenue and total DWL.",
+          "answer": "Tariff revenue = $72; total DWL = $18.",
+          "steps": [
+            "At P_w = $12: Q_s = 12, Q_d = 48 (free-trade imports = 36).",
+            "At P_t = $15: Q_s = 18, Q_d = 42 (post-tariff imports = 42 − 18 = 24).",
+            "Tariff revenue = $3 × 24 = $72.",
+            "DWL = 0.5 × $3 × (18 − 12) + 0.5 × $3 × (48 − 42) = $9 + $9 = $18."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "FR workshop: Supply, Demand, Elasticity, and Welfare",
+              "ref": "guide:fr-supply-demand-and-elasticity"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Consequences of Industrialization (c. 1750–1900)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 6: New Imperialism ideologies (Social Darwinism, civilizing mission), Berlin Conference, settler vs. extractive colonies, indigenous armed and spiritual resistance, economic imperialism in China and Latin America, and global migration/diasporas.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 6 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "Identify three ideological rationalizations AND three industrial technologies that drove late-nineteenth-century New Imperialism across Africa and Asia.",
+          "hint": "Pair Social Darwinism/civilizing mission/nationalism with quinine/steam gunboats/Maxim guns.",
+          "answer": "Ideologies included Social Darwinism (misapplying biological evolution to race), paternalistic 'civilizing mission' rhetoric (Kipling's 'White Man's Burden'), and competitive European nationalism. Technologies included quinine against malaria, shallow-draft steam gunboats, railways/telegraphs, and breech-loading rifles/Maxim machine guns.",
+          "steps": [
+            "Keep ideological justifications distinct from material technological enablers."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish formal territorial imperialism (e.g., British Raj, Belgian Congo) from informal economic imperialism (e.g., Qing treaty ports, Argentina).",
+          "hint": "Compare direct colonial sovereignty against unequal treaties, foreign loans, and export control without annexation.",
+          "answer": "Formal imperialism imposed direct foreign political sovereignty and administration (British India after 1858, Scramble for Africa after the 1884–1885 Berlin Conference), whereas economic imperialism controlled raw exports, railways, finance, and tariff caps inside nominally sovereign states like Qing China (Treaty of Nanjing) and Latin American republics.",
+          "steps": [
+            "Use named examples for both formal colonial annexation and informal economic dominance."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u6-c3",
+          "see": "what-to-know",
+          "prompt": "Name four distinct indigenous resistance responses to nineteenth-century imperialism spanning Africa, Asia, and the Americas.",
+          "hint": "Recall Ethiopia (Adwa), Indian Rebellion (1857), Xhosa/Ghost Dance, Samori Toure, or Tupac Amaru II.",
+          "answer": "Examples include modernized military victory (Ethiopia defeating Italy at Adwa, 1896), protracted guerrilla warfare (Samori Toure against France, Yaa Asantewaa, 1857 Indian Rebellion), spiritual renewal movements (Xhosa Cattle-Killing, Plains Ghost Dance), and early constitutional nationalist congresses (Indian National Congress, 1885).",
+          "steps": [
+            "Show varied tactics: direct warfare, new autonomous states, spiritual movements, and political organizing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u6-c4",
+          "see": "traps-and-models",
+          "prompt": "Identify the three largest nineteenth-century global migration streams and explain why racial exclusion statutes emerged in Pacific settler states.",
+          "hint": "Recall Europe-to-Americas, India/South China-to-SE Asia/Caribbean, North China/Russia-to-Manchuria/Siberia + 1882/1901 bans.",
+          "answer": "Massive streams carried ~50M+ Europeans to the Americas, ~48M Indians and southern Chinese into Southeast Asia (plus Caribbean/Indian Ocean indenture after slavery's abolition), and ~42M northern Chinese and Russians into Manchuria and Siberia. Wage-competition fears fused with racial nativism led white settler societies to pass the 1882 U.S. Chinese Exclusion Act and Australia's 1901 White Australia policy.",
+          "steps": [
+            "Include intra-Asian/Eurasian flows alongside transatlantic emigration and tie nativist laws to wage/racial politics."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 6 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u6-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how the shift from private chartered companies to direct colonial state governance played out in BOTH British India (1858) and the Congo (1908).",
+          "hint": "Connect the 1857 Indian Rebellion and King Leopold II's rubber atrocities to metropolitan state takeover.",
+          "answer": "In both cases, severe crises discredited private/personal rule: the 1857 Indian Rebellion led Parliament to abolish the British East India Company and establish direct Crown Raj governance (1858), while international outrage over E.D. Morel's exposure of Leopold II's forced-rubber atrocities pushed Belgium's parliament to annex the Congo Free State directly (1908).",
+          "steps": [
+            "Pair each crisis directly with the resulting transition from private/personal rule to direct state rule."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u6-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain two ways nineteenth-century long-distance labor migration transformed BOTH home villages and receiving host societies.",
+          "hint": "Think women managing farms/remittances at home vs. ethnic enclaves/cultural blending abroad.",
+          "answer": "In home villages (Italy, India, Guangdong), male-skewed emigration expanded women's authority over farming and household remittances; in receiving societies (Trinidad, Singapore, California, Argentina), migrants built mutual-aid ethnic enclaves (huiguan, Chinatowns, Little Italys) that blended food, religion, and language while sustaining diaspora ties.",
+          "steps": [
+            "Address both sending-society gender shifts and receiving-society diasporic enclaves explicitly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Imperial extraction, resistance, and global migration (c. 1750–1900)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Key export commodities powering late-nineteenth-century economic imperialism.",
+          "head": [
+            "Commodity",
+            "Primary export region",
+            "Industrial / Metropolitan use",
+            "Local impact"
+          ],
+          "rows": [
+            [
+              "Raw cotton",
+              "India, Egypt, U.S. South",
+              "British & European mechanized textile mills",
+              "Cash-crop dependence; decline of Indian handlooms"
+            ],
+            [
+              "Rubber",
+              "Belgian Congo, Amazon, Malaya",
+              "Bicycle/auto pneumatic tires, electrical insulation",
+              "Brutal forced quotas in Congo; Asian plantation labor"
+            ],
+            [
+              "Palm oil",
+              "West Africa",
+              "Industrial machine lubricant & urban soap",
+              "Shift from Atlantic slave export to cash-crop trade"
+            ],
+            [
+              "Guano & nitrates",
+              "Peru & Chile",
+              "Synthetic-era precursor agricultural fertilizer",
+              "Debt cycles; Chinese contract labor in Peru"
+            ],
+            [
+              "Opium (reverse)",
+              "British Bengal -> Qing China",
+              "Reversed Britain's Chinese tea silver deficit",
+              "Addiction crisis, Opium Wars, unequal treaties"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 6 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Equating nineteenth-century Asian indentured servitude as completely identical to transatlantic chattel slavery.",
+          "fix": "Both involved intense coercion and planter abuse, yet indenture legally carried fixed five-year contracts, modest cash wages, and post-contract freedom to settle or return rather than lifelong hereditary racial bondage."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming colonial railways in British India or Argentina were designed to build balanced local manufacturing.",
+          "fix": "Colonial rails linked interior commodity districts to export ports and sped military deployment, reinforcing raw-export dependency—unlike sovereign Meiji Japan's integrated industrial rail grid."
+        },
+        {
+          "type": "model",
+          "prompt": "Model causation sentence linking abolition to Asian indenture:",
+          "text": "When Britain abolished colonial slavery in 1833 and freedmen left harsh sugar gang labor in Guyana, Trinidad, and Mauritius, colonial planters turned to multi-year indentured labor contracts recruiting over a million Indian and Chinese workers across tropical plantations."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 6 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why European states convened the 1884–1885 Berlin Conference and name one enduring consequence for Africa.",
+          "answer": "Chancellor Bismarck convened the Berlin Conference so rival European powers could agree on diplomatic rules ('effective occupation') for annexing African territory without fighting one another; excluding African leaders completely, European diplomats carved arbitrary geometric borders that split ethnic communities and grouped rival peoples inside single colonial states—sowing enduring post-independence political tensions.",
+          "steps": [
+            "Explain the diplomatic purpose ('effective occupation' to prevent intra-European war).",
+            "Trace the lasting legacy of arbitrary colonial boundaries."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 course plan",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Take Unit 6 test",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Continue to Unit 7 review",
+              "ref": "guide:review-u7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

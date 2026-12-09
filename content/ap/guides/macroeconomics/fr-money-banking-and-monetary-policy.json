@@ -1,0 +1,103 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "fr-money-banking-and-monetary-policy",
+  "kind": "fr-archetype",
+  "title": "Money, Banking, and Monetary Policy",
+  "author": "mac-author",
+  "summary": "How to master AP® Macroeconomics Section II questions on T-accounts, money multipliers, modern ample-reserves reserve-market graphs (IORB & discount rate), limited-reserves money-market graphs, and loanable funds credit transmission.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "mac-fr-money-banking-and-monetary-policy-g1",
+      "alt": "Side-by-side monetary and credit template graphs. Left: Ample-reserves reserve market with vertical S_R and demand shifting up from D_{R1} (IORB_1, DR_1) to D_{R2} (IORB_2, DR_2). Right: Loanable funds market with D_{LF1} shifting right to D_{LF2} along S_{LF}, raising real interest rate from r_1 to r_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "Separating Ample Reserves, Limited Reserves, and Loanable Funds",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 4 free-response questions test whether you select the exact financial graph requested by the prompt. First check the monetary regime: modern AP® Macroeconomics exams prominently feature AMPLE RESERVES (reserve market with administered IORB floor and discount-rate ceiling) alongside classic LIMITED RESERVES (money market + fractional-reserve T-accounts) and LOANABLE FUNDS (real interest rates, saving, and capital investment)."
+        },
+        {
+          "type": "figure",
+          "id": "mac-fr-money-banking-and-monetary-policy-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Three golden rules for banking T-account FR parts",
+          "text": "Always distinguish (1) a single bank's immediate loan capacity (= its current excess reserves ONLY) from the entire banking system's maximum expansion (= excess reserves × 1/rr), (2) a household cash deposit (initial ΔM1 = $0; subtract required reserves first!) from a central-bank bond purchase from a bank (100% enters excess reserves immediately!), and (3) maximum change in checkable deposits versus maximum change in M1."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why the central bank's open-market purchase of $2,000 in Treasury bonds directly from Commercial Bank X yields a larger maximum increase in M1 than a household depositing $2,000 of cash from home when rr = 20%.",
+          "text": "When the central bank buys $2,000 of bonds directly from Bank X, Bank X's demand deposits do not change initially, so required reserves stay unchanged and all $2,000 becomes excess reserves, expanding M1 by up to $2,000 × (1/0.20) = $10,000. When a household deposits $2,000 of cash (already inside M1), Bank X must hold 20% ($400) as required reserves, leaving only $1,600 in excess reserves and expanding M1 by up to $1,600 × 5 = $8,000."
+        },
+        {
+          "type": "trap",
+          "text": "Labeling the Loanable Funds vertical axis 'Nominal Interest Rate' or labeling the Reserve Market vertical axis 'Real Interest Rate.'",
+          "fix": "Memorize the exact three vertical axes: Reserve Market = Policy Rate; Money Market = Nominal Interest Rate; Loanable Funds = Real Interest Rate."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Under limited reserves with rr = 20%, a central bank buys $2,000 of Treasury securities from a bank holding zero initial excess reserves. Calculate the maximum resulting expansion in the money supply.",
+          "answer": "$10,000.",
+          "steps": [
+            "Bank trades $2,000 bonds for $2,000 reserves; demand deposits unchanged → +$2,000 excess reserves.",
+            "Money multiplier = 1 / 0.20 = 5 → max ΔM1 = $2,000 × 5 = $10,000."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-fr-money-banking-and-monetary-policy-c1",
+          "see": "anatomy",
+          "prompt": "A prompt states: 'The central bank operates with ample reserves and seeks to curb rising inflation.' Name the exact graph you must draw, the exact curves you must label, and the exact policy shift.",
+          "hint": "Do NOT draw vertical MS in the money market when the prompt specifies ample reserves.",
+          "answer": "Draw the Reserve Market (Policy Rate vs. Quantity of Reserves) with vertical reserve supply S_R intersecting the flat lower floor of kinked demand D_{R1} (ceiling = Discount Rate, floor = IORB). To fight inflation, raise administered rates (IORB and discount rate), shifting D_{R1} upward to D_{R2} and raising the equilibrium policy rate.",
+          "steps": [
+            "Ample reserves → Reserve Market graph (Policy Rate vs. Quantity of Reserves).",
+            "Contractionary policy → raise IORB & DR → D_R shifts up → Policy Rate rises."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-fr-money-banking-and-monetary-policy-c2",
+          "see": "anatomy",
+          "prompt": "Why does a fall in market nominal interest rates caused by expansionary monetary policy increase the resale price of previously issued corporate bonds?",
+          "hint": "Compare the fixed dollar coupon of an existing bond with coupons offered on newly issued bonds.",
+          "answer": "Existing bonds carry fixed nominal coupon payments locked in at older, higher rates; when market interest rates fall, newly issued bonds offer smaller coupons, so investors bid up the resale price of higher-paying existing bonds above par.",
+          "steps": [
+            "Inverse bond-price rule: market nominal interest rates ↓ → resale prices of existing fixed-rate bonds ↑."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the Money, Banking & Monetary Policy FR set (60 min)",
+              "ref": "test:fr-money-banking-and-monetary-policy"
+            },
+            {
+              "label": "Unit 4 review: Financial Sector",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Mixed set 2 (banking & credit focus)",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

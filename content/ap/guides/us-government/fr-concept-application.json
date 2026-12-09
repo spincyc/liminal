@@ -1,0 +1,110 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-concept-application",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Concept Application (Q1)",
+  "author": "usgov-fr-guide-author",
+  "summary": "How to earn 3 of 3 raw points in 20 minutes on Question 1 (Concept Application): decoding unfamiliar civic scenarios, anchoring answers to specific political actors, and avoiding unapplied textbook definitions.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "pattern",
+      "title": "Anatomy of a Concept Application prompt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 1 presents a concise real-world political or policy scenario involving federal or state actors—such as a congressional committee clash, a federal agency rule, a state grant dispute, or a campaign-media strategy—and asks three linked 1-point subparts (a), (b), and (c) in roughly 20 minutes (no calculator)."
+        },
+        {
+          "type": "table",
+          "caption": "Typical 3-point Concept Application rubric breakdown.",
+          "head": [
+            "Subpart",
+            "Points",
+            "Typical task",
+            "Scoring essential"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "1",
+              "Describe a political concept, power, or process in the scenario",
+              "Name the concept accurately AND tie it directly to an action in the stimulus"
+            ],
+            [
+              "(b)",
+              "1",
+              "Explain how an institutional constraint, constitutional tension, or rule operates in this context",
+              "Use explicit cause-and-effect wording ('because...', 'which limits...')"
+            ],
+            [
+              "(c)",
+              "1",
+              "Explain how another actor or linkage institution could respond or check the action",
+              "Name a concrete, constitutionally valid check—not a vague wish"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Traps and model sentences",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing a clean textbook definition ('Federalism divides power between national and state governments') without mentioning the actual policy or actors from the scenario.",
+          "fix": "Always plug the stimulus actors straight into your sentence: 'Congress exercised its Spending Clause authority by conditioning highway grants on state rail-safety compliance.'"
+        },
+        {
+          "type": "trap",
+          "text": "Proposing an unconstitutional or non-existent response in part (c), such as having a state governor fire a federal agency head or having the House confirm a judge.",
+          "fix": "Verify institutional ownership quickly: House originates taxes/impeaches; Senate confirms/ratifies treaties; Congress controls appropriations/statutes; Courts exercise judicial review; States decline conditional grants, sue, or lobby."
+        },
+        {
+          "type": "model",
+          "prompt": "Model high-scoring Concept Application sentence structure:",
+          "text": "The Senate Judiciary Committee can check the president's judicial strategy by delaying or rejecting confirmation votes under Article II advice and consent, forcing the White House either to negotiate a more moderate nominee or leave appellate seats vacant."
+        },
+        {
+          "type": "example",
+          "prompt": "Worked mini-model: A president signs an energy bill while issuing a written statement declaring that an internal reporting requirement will be treated strictly as advisory. (a) Identify the presidential tool. (b) Explain one constitutional check Congress holds in response.",
+          "answer": "(a) A presidential signing statement. (b) Congress can exercise oversight hearings, tighten statutory language, or withhold discretionary appropriations for the implementing department under Article I's power of the purse to compel compliance.",
+          "steps": [
+            "Part (a): Name the exact tool cleanly (signing statement) tied to the written declaration upon signing.",
+            "Part (b): Name a concrete Article I check (power of the purse / appropriations rider or oversight hearings) and explain how it pressures executive compliance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Concept Application workshop set (3 Qs, 60 min)",
+              "ref": "test:fr-concept-application"
+            },
+            {
+              "label": "Concept Application workshop answer key",
+              "ref": "key:fr-concept-application"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Party and Electoral Systems and Citizen Organizations",
+  "author": "cgov-review-author",
+  "summary": "Retrieval-first review of AP® Comparative Government Unit 4 (13–18% of MC): SMD plurality, proportional representation, mixed-member systems, runoffs, gender quotas, party-system typologies, social movements, and pluralism versus state corporatism.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "cgov-review-u4-g1",
+      "alt": "Grouped bar chart showing Illustrative Electoral Seat-Translation Contrast for identical party vote shares (40%, 30%, 20%, 10%): under SMD Plurality seats are 58%, 32%, 8%, 2%, whereas under Proportional Representation seats match vote shares exactly at 40%, 30%, 20%, 10%.",
+      "caption": "How electoral rules translate identical vote shares into sharply different legislative seat shares."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 4 check from memory before viewing the solution. Pay special attention to exact seat formulas and linkage concepts."
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u4-c1",
+          "see": "electoral-rules",
+          "prompt": "State Duverger's Law and explain BOTH its mechanical effect and its psychological effect using the United Kingdom's House of Commons.",
+          "hint": "Think vote-to-seat disproportionality AND strategic voting against 'wasted' ballots.",
+          "answer": "Duverger's Law states that single-member district (SMD) plurality rules tend to produce two-party systems. Mechanically, winner-take-all districts reward the plurality leader with bonus seats while severely underrepresenting dispersed third parties (like the UK Liberal Democrats). Psychologically, voters avoid 'wasting' ballots on likely third-place parties and vote strategically for Labour or Conservatives (except where regional parties like the SNP are concentrated).",
+          "steps": [
+            "Define mechanical seat distortion AND psychological strategic voting, noting the regional-concentration exception."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u4-c2",
+          "see": "electoral-rules",
+          "prompt": "Give the exact lower-chamber electoral formulas for the United Kingdom, Mexico, Nigeria, and Russia.",
+          "hint": "Check seat totals and SMD vs. PR splits: 650, 300+200, 360, and 225+225.",
+          "answer": "UK House of Commons (650 seats): 100% SMD plurality. Mexico Chamber of Deputies (500 seats): mixed-member with 300 SMD plurality + 200 regional PR (gender parity). Nigeria House of Representatives (360 seats): 100% SMD plurality. Russia State Duma (450 seats): mixed-member parallel with 225 SMD + 225 national PR (5% threshold).",
+          "steps": [
+            "Memorize each exact seat split and threshold."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u4-c3",
+          "see": "electoral-rules",
+          "prompt": "Explain the two-part constitutional requirement to win Nigeria's presidency on the first ballot, and state its political purpose.",
+          "hint": "Combine national plurality with a geographic spread rule across Nigeria's 36 states.",
+          "answer": "A candidate must win both a national plurality of votes AND at least 25% of the vote in at least two-thirds (24) of Nigeria's 36 states. This prevents a purely regional or single-ethnic candidate from winning, compelling cross-regional national coalition-building.",
+          "steps": [
+            "Include national plurality + 25% in 24/36 states + national-unity purpose."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u4-c4",
+          "see": "traps-and-examples",
+          "prompt": "Classify the party systems of all six core countries (one-party, dominant-party, two-party-plus-regional, multiparty, or factional/weak-party).",
+          "hint": "Watch carefully for Iran (fluid factions) and Russia (dominant party United Russia) vs. China (single-party CCP).",
+          "answer": "China: single-party system (CCP + 8 advisory united-front parties). Russia: dominant-party authoritarian system (United Russia + systemic opposition). Iran: weak/non-institutionalized party system dominated by fluid conservative/principlist and reformist factions. UK: two-party dominant (Labour, Conservative) with strong regional/third parties. Mexico: multiparty (Morena dominant recently alongside PAN, PRI, MC). Nigeria: multiparty catch-all competition (APC, PDP, Labour Party).",
+          "steps": [
+            "Distinguish single-party (China) from dominant-party (Russia) and factional (Iran)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u4-c5",
+          "see": "traps-and-examples",
+          "prompt": "Contrast pluralism, state corporatism, and patron-clientelism (including Mexico's historical camarillas and Nigeria's prebendalism).",
+          "hint": "Ask who initiates interest groups and what gets exchanged.",
+          "answer": "Pluralism features autonomous, competing interest groups lobbying openly (e.g., UK CBI and TUC). State corporatism licenses a single state-supervised peak federation per sector while barring independent rivals (e.g., China's ACFTU and historical PRI Mexico). Patron-clientelism exchanges public jobs, contracts, or cash for political loyalty (Mexico's historical camarillas; Nigeria's prebendalism).",
+          "steps": [
+            "Pair each linkage model with its exact mechanism and core-country example."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u4-c6",
+          "see": "worked-examples",
+          "prompt": "How do enforceable gender-parity quotas explain the sharp gap in women's lower-house representation between Mexico (~50%) and Nigeria (<5%)?",
+          "hint": "Connect statutory nomination parity in a mixed-member system versus pure SMD without binding quotas.",
+          "answer": "Mexico's electoral code mandates 50–50 gender parity across both SMD nominations and closed PR regional lists, enforced by the electoral institute (INE), lifting women to roughly half of Congress. Nigeria lacks binding statutory quotas inside its pure SMD primaries, where patronage barriers and financing hurdles keep women's legislative representation below 5%.",
+          "steps": [
+            "Compare binding mixed-member parity enforcement (Mexico) with unquoted SMD party-primary barriers (Nigeria)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electoral-rules",
+      "title": "Electoral mechanics and seat translation",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cgov-review-u4-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Comparing core electoral systems and their political trade-offs.",
+          "head": [
+            "Electoral system",
+            "Core country examples",
+            "Primary strength",
+            "Primary drawback"
+          ],
+          "rows": [
+            [
+              "SMD Plurality (FPTP)",
+              "UK Commons, Nigeria National Assembly",
+              "Clear local constituency link; tends to yield decisive single-party majorities",
+              "High disproportionality; penalizes dispersed third parties and wastes minority votes"
+            ],
+            [
+              "Proportional Representation (PR)",
+              "PR tiers of Mexico & Russia (also Scottish/Welsh devolved tiers)",
+              "Seat shares closely track vote shares; broad minority & gender representation",
+              "Can fragment legislatures into unstable multiparty coalitions; weaker local ties"
+            ],
+            [
+              "Mixed-Member (SMD + PR)",
+              "Mexico Chamber (300/200), Russia Duma (225/225)",
+              "Balances local district representation with broader party proportionality",
+              "Can still be skewed if incumbents dominate SMD seats (as United Russia did post-2016)"
+            ],
+            [
+              "Two-Round Majority Runoff",
+              "Iran presidential elections (when no candidate passes 50%)",
+              "Ensures winner commands an absolute majority (>50%) and encourages round-two coalitions",
+              "Higher administrative cost; meaningless if vetting excludes authentic challengers"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Electoral rules interact with regime type",
+          "text": "Identical electoral mechanics produce starkly different outcomes in democracies versus authoritarian states. Both Mexico and Russia use mixed-member lower chambers, yet Mexico's INE and open party competition yield multiparty alternation while Russia's state media, candidate bans, and administrative leverage turn 225 SMD seats into a United Russia supermajority.",
+          "conditions": [
+            "Minimum PR thresholds (e.g., Russia 5%, Mexico 3%) screen out tiny micro-parties.",
+            "Social movements push specific causes from outside office; political parties run candidates to govern."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-examples",
+      "title": "Common Unit 4 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Calling Russia a 'single-party state' like China.",
+          "fix": "China is a single-party state (CCP monopoly); Russia is a dominant-party authoritarian system where United Russia dominates alongside legally registered 'systemic opposition' parties (CPRF, LDPR) in the State Duma."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming SMD plurality eliminates ALL third parties everywhere in the United Kingdom.",
+          "fix": "Duverger's Law suppresses geographically dispersed third parties (like the Greens or Lib Dems), yet geographically concentrated regional parties (like the SNP in Scotland or Plaid Cymru in Wales) can still win many SMD constituencies."
+        },
+        {
+          "type": "model",
+          "prompt": "Model pluralism vs. state corporatism contrast:",
+          "text": "Whereas the United Kingdom's pluralist arena allows autonomous labor and business associations such as the TUC and CBI to form and lobby Parliament independently, China's state-corporatist framework channels workers into the single CCP-supervised ACFTU while prohibiting rival national trade unions."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 4 example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In the illustrative chart above (Vote shares: 40%, 30%, 20%, 10%), calculate the seat-share bonus for Party 1 under SMD plurality and explain how switching to PR would reshape cabinet formation in a parliamentary democracy.",
+          "answer": "Under SMD plurality, Party 1 wins 58% of seats on 40% of votes—a +18 percentage-point seat bonus delivering an outright single-party majority (>50%). Switching to pure PR cuts Party 1 down to 40% of seats, eliminating its majority and forcing multiparty coalition negotiations (e.g., Party 1 + Party 3 = 60%, or Party 2 + Party 3 + Party 4 = 60%) to command parliamentary confidence.",
+          "steps": [
+            "Subtract 58% − 40% = +18 percentage points.",
+            "Show loss of >50% majority under PR (40% < 50%) → coalition bargaining required."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Review Unit 4 plan objectives",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test (15 MC + QA & COMP)",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Move to Unit 5 review: Economic Changes & Development",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

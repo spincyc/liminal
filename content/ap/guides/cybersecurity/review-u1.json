@@ -1,0 +1,173 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Introduction to Security",
+  "author": "cybersecurity-author",
+  "summary": "Retrieval-first review of Unit 1: CIA triad, non-repudiation, risk calculations, threat actors, social engineering, authentication factors, RBAC/DAC/MAC, and security governance.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check below from memory before opening the summary sections. Note any uncertain answers and review the referenced section."
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Distinguish Confidentiality, Integrity, and Availability by giving one concrete workplace failure affecting each property independently.",
+          "hint": "Contrast unauthorized disclosure, unauthorized alteration, and service disruption.",
+          "answer": "Confidentiality protects against unauthorized disclosure (for example, accidentally emailing an unencrypted payroll spreadsheet to an outside mailing list). Integrity protects against unauthorized or undetected modification (for example, an attacker silently altering bank routing numbers in a vendor payment file). Availability ensures timely, reliable access for legitimate users (for example, a DDoS flood or ransomware outage taking a hospital scheduling portal offline).",
+          "steps": [
+            "The CIA triad classifies security failures by whether secrecy, trustworthiness of data, or timely access was harmed, guiding selection of matching controls."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Compute Annualized Loss Expectancy (ALE) when Single Loss Expectancy is $35,000 and Annualized Rate of Occurrence is 0.2, and name the four risk-treatment strategies.",
+          "hint": "Multiply SLE by ARO; recall avoid, mitigate, transfer, accept.",
+          "answer": "ALE = SLE × ARO = $35,000 × 0.2 = $7,000 per year. The four risk-treatment strategies are avoid (stop the risky activity), mitigate (apply controls to lower likelihood or impact), transfer (shift financial loss via insurance or contracts), and accept (retain residual risk deliberately when control cost exceeds expected loss).",
+          "steps": [
+            "Quantitative risk multiplies per-incident loss by annual frequency so leadership can weigh mitigation cost against avoidance, transference, or acceptance."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u1-c3",
+          "see": "traps-and-patterns",
+          "prompt": "Explain why combining a password with a four-digit PIN is NOT two-factor authentication, and give a valid two-factor pairing.",
+          "hint": "Check whether both credentials belong to the knowledge category.",
+          "answer": "Both a password and a PIN belong to the same authentication category—knowledge (something you know)—so combining them remains single-factor authentication and shares the same phishing or shoulder-surfing weaknesses. A valid two-factor pairing combines two distinct categories, such as a passphrase (knowledge) plus a FIDO2 hardware key or TOTP authenticator app (possession), or a smart card (possession) plus a fingerprint scan (inherence).",
+          "steps": [
+            "Multi-factor authentication requires distinct categories (knowledge, possession, or inherence) so compromising one factor type does not defeat the second."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u1-c4",
+          "see": "traps-and-patterns",
+          "prompt": "Differentiate pretexting, baiting, and watering-hole social engineering attacks and identify one human-layer defense and one technical defense.",
+          "hint": "Focus on how each tactic establishes trust or delivers the lure.",
+          "answer": "Pretexting invents a believable scenario or impersonated role to persuade a victim to disclose sensitive data or take action; baiting entices a victim with a physical or digital lure (such as a dropped USB drive or free software) to trigger compromise; a watering-hole attack infects a legitimate website frequented by the target organization to compromise visitors. Human-layer defense: regular awareness training with out-of-band callback verification for sensitive requests. Technical defense: phishing-resistant FIDO2 MFA, email authentication (SPF/DKIM/DMARC), or blocking unauthorized USB media.",
+          "steps": [
+            "Social engineering exploits trust, urgency, or curiosity across communication channels; layered awareness training plus phishing-resistant MFA limits credential theft."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "Contrast Discretionary Access Control (DAC), Role-Based Access Control (RBAC), and Mandatory Access Control (MAC) in terms of who assigns permissions.",
+          "hint": "Compare resource owner, job role, and central clearance label.",
+          "answer": "In DAC, the owner or creator of a file or object decides which users or groups receive permissions. In RBAC, administrators map permissions to organizational job roles and assign users to those roles rather than configuring per-file rights manually. In MAC, the system enforces centrally defined classification labels and user clearances set by security policy, which individual resource owners cannot override.",
+          "steps": [
+            "Access-control models trade administrative flexibility for strict enforcement, ranging from owner-managed DAC to role-driven RBAC and label-enforced MAC."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "CIA triad, non-repudiation, and defense in depth",
+          "text": "Confidentiality prevents unauthorized disclosure, integrity prevents unauthorized modification, availability ensures reliable access, and non-repudiation prevents denying a verified action. Defense in depth layers administrative, physical, and technical safeguards."
+        },
+        {
+          "type": "table",
+          "caption": "Core Unit 1 governance and authentication distinctions.",
+          "head": [
+            "Concept",
+            "Core principle",
+            "Defensive example"
+          ],
+          "rows": [
+            [
+              "Risk treatment",
+              "Avoid, mitigate, transfer, or accept based on ALE",
+              "Insuring residual outage losses while patching key hosts"
+            ],
+            [
+              "Authentication factors",
+              "Knowledge, possession, inherence",
+              "Passphrase plus hardware FIDO2 security key"
+            ],
+            [
+              "Governance controls",
+              "Least privilege, separation of duties, coordinated disclosure",
+              "Dual approval on vendor wire transfers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-patterns",
+      "title": "Common traps and patterns",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Confusing authentication (proving identity) with authorization (checking permitted actions).",
+          "fix": "Authentication answers 'who are you?'; authorization answers 'what may you access?'"
+        },
+        {
+          "type": "trap",
+          "text": "Assuming risk transference (buying insurance) eliminates technical vulnerabilities.",
+          "fix": "Insurance offsets financial loss only; technical controls are still required to reduce breach likelihood."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked conceptual example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A clinic shares one administrator login across four receptionists with no MFA and no access review. Identify the violated principles and outline a layered fix.",
+          "answer": "Violated principles: non-repudiation and individual accountability (shared credentials hide who performed each action), least privilege (front-desk staff hold administrator rights), and strong authentication/governance (missing MFA and periodic access audits). Layered fix: retire the shared login, provision unique standard-user accounts scoped to receptionist duties via RBAC, reserve separate privileged accounts for IT administration, require MFA on all logins, enable per-user audit logging, and perform recurring access reviews.",
+          "steps": [
+            "Shared administrative accounts undermine non-repudiation and least privilege by hiding individual accountability and granting excessive rights. Issuing unique standard accounts with MFA and periodic access audits restores governance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Unit 1 test key",
+              "ref": "key:unit-1"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-argument-essay",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Argument Essay (Q4)",
+  "author": "usgov-fr-guide-author",
+  "summary": "How to earn 6 of 6 raw points in 40 minutes on Question 4 (Argument Essay): writing a defensible thesis with a line of reasoning, deploying foundational-document evidence accurately, connecting evidence back to your claim, and executing a concise rebuttal.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "rubric-anatomy",
+      "title": "The 6-point Argument Essay rubric",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 4 allocates 40 minutes and 6 of the 17 Section II points. You must take a defensible stance on an enduring constitutional or civic debate, support it with at least ONE required foundational document listed in the prompt plus ONE additional specific piece of evidence, explain your reasoning explicitly, and respond to an alternate perspective."
+        },
+        {
+          "type": "table",
+          "caption": "Liminal's 6 atomic 1-point rows for the Argument Essay.",
+          "head": [
+            "Component",
+            "Points",
+            "Requirement",
+            "Instant point-saver"
+          ],
+          "rows": [
+            [
+              "Claim / Thesis",
+              "1",
+              "Defensible stance answering the prompt + explicit line of reasoning ('because...')",
+              "Put your thesis in the very first sentence—never merely restate the prompt"
+            ],
+            [
+              "Evidence Row 1",
+              "1",
+              "Name one listed foundational document and provide a specific relevant piece of evidence from it",
+              "Name the exact essay/clause (e.g., Federalist No. 51's interbranch checks)"
+            ],
+            [
+              "Evidence Row 2",
+              "1",
+              "Accurately describe/develop that foundational-document evidence in relation to the topic",
+              "Avoid name-dropping a title with zero explanation of its constitutional argument"
+            ],
+            [
+              "Evidence Row 3",
+              "1",
+              "Provide a second distinct specific piece of evidence (another listed document, landmark case, or institutional fact)",
+              "Pair a foundational doc with a second doc OR a landmark SCOTUS case / statute"
+            ],
+            [
+              "Line of Reasoning",
+              "1",
+              "Explain explicitly HOW and WHY both pieces of evidence prove your thesis",
+              "Write a clear closing synthesis sentence tying both facts back to your 'because' claim"
+            ],
+            [
+              "Alternate Perspective",
+              "1",
+              "Identify a credible counterargument AND refute, rebut, or concede/qualify it with reasoning",
+              "State the rival view fairly ('Critics citing Brutus No. 1 argue...'), then explain why your thesis still holds ('However...')"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "blueprint-and-traps",
+      "title": "4-paragraph timing blueprint and common traps",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–7 (Outline): Pick the side you have the strongest foundational-document evidence for (not necessarily your personal preference). Jot down Thesis + Doc 1 + Evidence 2 + Counterargument.",
+            "Minutes 7–12 (Paragraph 1 — Thesis): 2 crisp sentences stating your defensible claim and line of reasoning.",
+            "Minutes 12–28 (Paragraphs 2–3 — Evidence + Reasoning): Dedicate one focused paragraph to your required foundational document and one to your second specific piece of evidence, ending each with explicit reasoning linking back to your claim.",
+            "Minutes 28–36 (Paragraph 4 — Alternate Perspective): Name the strongest opposing constitutional argument (ideally invoking a contrasting foundational document) and rebut or qualify it cleanly.",
+            "Minutes 36–40 (Audit): Check off all 6 rubric rows mentally before stopping."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Mentioning a counterargument ('Some people disagree with me') without giving an actual opposing constitutional reason or rebutting it.",
+          "fix": "Earn the counterargument point reliably with a two-sentence move: Sentence 1 gives the opposing constitutional argument specifically ('Supporters of state autonomy cite the Tenth Amendment and Brutus No. 1...'). Sentence 2 rebuts or qualifies it ('Yet without a Fourteenth Amendment floor, local autonomy historically enabled unequal civil rights...')."
+        },
+        {
+          "type": "trap",
+          "text": "Attempting to quote Martin Luther King Jr.'s Letter from Birmingham Jail from fuzzy memory instead of explaining its constitutional concepts clearly.",
+          "fix": "You never need verbatim memorization on Question 4. Accurately explain King's conceptual framework—nonviolent direct action, distinguishing just from unjust laws imposed on disenfranchised minorities, and demanding immediate constitutional equality."
+        },
+        {
+          "type": "model",
+          "prompt": "Model high-scoring Argument Essay thesis sentence:",
+          "text": "An independent federal judiciary strengthens constitutional democracy because life-tenured judges insulated from short-term electoral pressure can strike down unconstitutional statutes and protect minority rights when legislative majorities fail to do so."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Argument Essay workshop set (2 essays, 80 min)",
+              "ref": "test:fr-argument-essay"
+            },
+            {
+              "label": "Argument Essay workshop answer key",
+              "ref": "key:fr-argument-essay"
+            },
+            {
+              "label": "Master 9 foundational documents reference",
+              "ref": "guide:foundational-documents-and-cases"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

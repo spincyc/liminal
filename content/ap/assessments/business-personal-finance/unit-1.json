@@ -1,0 +1,501 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Businesses, Competition, and New Ideas",
+  "author": "bpf-author",
+  "directions": "This Unit 1 practice test has two sections: Section I contains 15 four-choice multiple-choice questions (25 minutes), and Section II contains 1 Business and Personal Finance Case Analysis free-response question worth 8 raw points (25 minutes; 50 minutes total). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted on both sections. No external formula sheet is provided. Show every calculation setup clearly on free-response parts. Results are raw points for practice only and are not converted to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-u1-f1",
+      "alt": "Nine-block Business Model Canvas diagram for Hearth & Sprout Meal-Prep Kits listing Key Partners (local organic farms, regional cold-chain couriers, compostable box supplier), Key Activities (weekly menu R&D, cold-pack assembly, route scheduling), Key Resources (commercial kitchen, subscription portal, farm contracts), Value Propositions (15-min pre-chopped local dinners, zero plastic liners, $11/meal pricing), Customer Relationships (weekly SMS swaps, pause-anytime plan), Channels (direct website, local gym pop-ups, referral links), Customer Segments (dual-income suburban households, time-strapped commuters), Cost Structure ($6.50/meal variable and $18,000/month fixed), and Revenue Streams ($66/week 6-meal family plan and $18/week breakfast add-ons at 40% gross margin).",
+      "caption": "Sample Business Model Canvas for Hearth & Sprout Meal-Prep Kits."
+    },
+    {
+      "id": "bpf-u1-f2",
+      "alt": "Monthly break-even coordinate graph for ClearPath Solar Chargers with Monthly Units Sold from 0 to 1000 on the horizontal axis and Dollars from $0 to $40k on the vertical axis. A dashed horizontal Fixed Cost line sits at $12,000, a dashed Total Cost line rises from (0, $12,000) to (1000, $28,000), and a solid Total Revenue line rises from (0, $0) to (1000, $40,000). The two lines intersect at the marked break-even point (500, $20,000), with the profit zone shaded to the right.",
+      "caption": "ClearPath Solar Chargers monthly Total Revenue and Total Cost graph."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-u1-s1",
+      "title": "Hearth & Sprout Meal-Prep Kits — Sample Business Canvas",
+      "text": "Hearth & Sprout delivers pre-chopped, locally sourced dinner kits across one metropolitan area. The founders drafted the sample Business Canvas shown below to test whether a plastic-free subscription can outcompete national meal-kit brands.",
+      "figureIds": [
+        "bpf-u1-f1"
+      ]
+    },
+    {
+      "id": "bpf-u1-s2",
+      "title": "ClearPath Solar Chargers — Launch Cost Structure",
+      "text": "ClearPath builds pocket solar chargers for hikers and emergency kits. Management tracks monthly revenue and total costs across projected sales volumes using the break-even chart below (selling price $40 per unit, variable cost $16 per unit, fixed cost $12,000 per month).",
+      "figureIds": [
+        "bpf-u1-f2"
+      ]
+    },
+    {
+      "id": "bpf-u1-s3",
+      "title": "CedarLine Outdoor Gear — Expansion & Legal Form Comparison",
+      "text": "Two founders currently operate CedarLine Outdoor Gear as a general partnership selling insulated camp chairs online. They plan to open a retail storefront, hire six staff members, and seek $450,000 from outside venture investors who require preferred shares.\n\n| Business Form | Owner Liability | Double Taxation on Dividends | Ability to Issue Preferred Stock |\n| --- | --- | --- | --- |\n| Sole Proprietorship | Unlimited personal | No | No |\n| General Partnership | Unlimited joint & several | No | No |\n| LLC | Limited to investment | Optional (pass-through default) | Limited (membership units) |\n| C-Corporation | Limited to investment | Yes | Yes |"
+    },
+    {
+      "id": "bpf-u1-s4",
+      "title": "MetroCycle Repair — Regional Feasibility Survey",
+      "text": "Before leasing a downtown bike-repair shop, MetroCycle gathered market-sizing data from city census records and surveyed 250 commuters outside transit stations:\n\n| Metric | Value |\n| --- | --- |\n| Metropolitan households with adult bicycles (TAM base) | 40,000 households |\n| Share commuting by bike within 4 miles of shop (SAM filter) | 15% |\n| Projected Year 1 market share of local bike commuters (SOM) | 20% |\n| Expected annual tune-up and repair spend per active customer | $85 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Select the best answer (A–D) for each question. Only a four-function calculator is permitted (scientific and graphing calculators are not allowed).",
+          "items": [
+            {
+              "id": "bpf-u1-mc01",
+              "prompt": "According to the Hearth & Sprout Business Canvas, how many 6-meal family plans ($66/week) — equivalently how many individual meals ($11/meal) — must the company sell per month to break even on its core meal plan alone, ignoring breakfast add-ons?",
+              "choices": [
+                "1,636 meals",
+                "2,769 meals",
+                "4,000 meals",
+                "6,500 meals"
+              ],
+              "key": "C",
+              "rationale": "Each meal generates $11.00 − $6.50 = $4.50 in contribution margin. Dividing monthly fixed costs of $18,000 by $4.50 gives 4,000 meals per month to break even.",
+              "distractorNotes": {
+                "A": "Divides $18,000 fixed costs by the full $11 selling price instead of the $4.50 contribution margin per meal.",
+                "B": "Divides $18,000 fixed costs by the $6.50 variable cost per meal rather than by unit contribution margin.",
+                "D": "Confuses variable cost per meal ($6.50) scaled by 1,000 with the required monthly break-even meal volume."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-u1-s1"
+            },
+            {
+              "id": "bpf-u1-mc02",
+              "prompt": "Which pairing of Business Canvas blocks best illustrates operational alignment between Hearth & Sprout's zero-plastic value proposition and its cost drivers?",
+              "choices": [
+                "Compostable box supplier (Key Partners) paired with higher packaging cost inside Cost Structure",
+                "Local gym pop-ups (Channels) paired with commercial kitchen equipment inside Key Resources",
+                "Weekly SMS menu swaps (Customer Relationships) paired with breakfast bundle add-ons in Revenue Streams",
+                "Dual-income suburban households (Customer Segments) paired with farm contract renewals inside Key Activities"
+              ],
+              "key": "A",
+              "rationale": "Delivering a zero-plastic liner promise requires sourcing compostable packaging through a specialized partner, which directly raises per-meal variable packaging costs.",
+              "distractorNotes": {
+                "B": "Gym pop-ups are a customer-facing acquisition channel rather than a direct operational driver of plastic-free packaging.",
+                "C": "SMS menu swaps support customer retention and flexibility rather than aligning directly with zero-plastic packaging costs.",
+                "D": "Suburban households identify the paying segment, whereas farm contracts secure local produce rather than plastic-free liners."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-u1-s1"
+            },
+            {
+              "id": "bpf-u1-mc03",
+              "prompt": "A national meal-kit competitor launches a $9/meal discount tier in the same metro area. Which strategic vulnerability on Hearth & Sprout's Business Canvas creates the greatest immediate risk?",
+              "choices": [
+                "Its pause-anytime policy legally prevents the venture from offering annual membership discounts to new households",
+                "Its fixed monthly overhead of $18,000 requires steady subscriber volume, limiting how far price can fall",
+                "Its variable ingredient cost of $6.50 per meal automatically becomes zero whenever weekly orders decline sharply",
+                "Its commercial kitchen lease forbids adding regional cold-chain couriers to expand evening delivery coverage"
+              ],
+              "key": "B",
+              "rationale": "If Hearth & Sprout cuts price from $11 to $9, contribution margin drops from $4.50 to $2.50 per meal, raising break-even volume from 4,000 to 7,200 meals to cover the $18,000 fixed base.",
+              "distractorNotes": {
+                "A": "Flexible pause terms are a retention feature, not a legal barrier against introducing discounted subscription plans.",
+                "C": "Total variable costs fall with volume, yet unit variable cost remains $6.50 per meal and does not protect fixed overhead.",
+                "D": "Nothing in the canvas indicates a lease restriction on delivery couriers; the core exposure is margin pressure against fixed costs."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-u1-s1"
+            },
+            {
+              "id": "bpf-u1-mc04",
+              "prompt": "Why does Hearth & Sprout include optional $18/week breakfast bundles carrying a 40% gross margin alongside its main dinner plan?",
+              "choices": [
+                "They convert fixed commercial kitchen lease payments into variable expenses that disappear during slow weeks",
+                "They eliminate the company's need to sign recurring supply agreements with regional organic produce farms",
+                "They raise revenue per existing delivery stop while leveraging already-paid route and acquisition costs",
+                "They allow the venture to operate without any customer acquisition channels or local referral marketing links"
+              ],
+              "key": "C",
+              "rationale": "Cross-selling higher-margin add-ons into the same cold-chain box increases contribution dollars per household without adding a separate delivery stop or new customer acquisition spend.",
+              "distractorNotes": {
+                "A": "Lease payments remain fixed regardless of product add-ons; extra margin simply helps cover fixed overhead faster.",
+                "B": "Adding breakfast kits increases ingredient sourcing rather than eliminating supply relationships with local farms.",
+                "D": "Add-on bundles expand revenue from current subscribers rather than replacing channels needed to acquire new buyers."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-u1-s1"
+            },
+            {
+              "id": "bpf-u1-mc05",
+              "prompt": "Based on the ClearPath Solar Chargers break-even graph, what is the company's monthly operating profit if it sells 750 chargers in a month?",
+              "choices": [
+                "$4,000",
+                "$6,000",
+                "$12,000",
+                "$18,000"
+              ],
+              "key": "B",
+              "rationale": "At 750 units, Total Revenue is 750 × $40 = $30,000 and Total Cost is $12,000 + 750 × $16 = $24,000, yielding operating profit of $6,000 (equivalently, 250 units above break-even × $24 contribution margin).",
+              "distractorNotes": {
+                "A": "Understates profit by misreading the vertical gap between Total Revenue ($30,000) and Total Cost ($24,000).",
+                "C": "Equals monthly fixed costs rather than operating profit at 750 units ($30,000 revenue minus $24,000 total cost).",
+                "D": "Computes total contribution margin (750 × $24) without subtracting the $12,000 monthly fixed costs."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-u1-s2"
+            },
+            {
+              "id": "bpf-u1-mc06",
+              "prompt": "Suppose ClearPath upgrades its warehouse, raising monthly fixed costs from $12,000 to $14,400 while keeping price at $40 and variable cost at $16 per charger. What is ClearPath's new monthly break-even quantity?",
+              "choices": [
+                "360 units",
+                "450 units",
+                "500 units",
+                "600 units"
+              ],
+              "key": "D",
+              "rationale": "Contribution margin stays $40 − $16 = $24 per charger. Dividing the higher $14,400 fixed cost by $24 yields 600 units per month (100 extra units to cover the extra $2,400).",
+              "distractorNotes": {
+                "A": "Divides the new $14,400 fixed cost by the $40 selling price instead of the $24 unit contribution margin.",
+                "B": "Divides $14,400 by $32 (miscomputing contribution margin) instead of $40 − $16 = $24 per charger.",
+                "C": "Retains the old break-even point before accounting for the $2,400 increase in fixed monthly warehouse rent."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-u1-s2"
+            },
+            {
+              "id": "bpf-u1-mc07",
+              "prompt": "In the ClearPath break-even chart, what does the vertical distance between the Total Revenue line and the Total Cost line represent at 300 units sold?",
+              "choices": [
+                "Total fixed overhead remaining after subtracting direct battery and casing materials from sales",
+                "A monthly operating profit of $4,800 because contribution margin exceeds variable cost per charger",
+                "Total monthly variable cost of $4,800 incurred solely to manufacture 300 pocket solar chargers",
+                "A monthly operating loss of $4,800 because total revenue falls short of total cost below 500 units"
+              ],
+              "key": "D",
+              "rationale": "At 300 units (200 units below break-even), Total Revenue is $12,000 while Total Cost is $12,000 + $4,800 = $16,800; the $4,800 gap below the cost line is a monthly operating loss.",
+              "distractorNotes": {
+                "A": "At 300 units, revenue ($12,000) minus variable cost ($4,800) leaves $7,200 contribution toward $12,000 fixed cost, leaving a $4,800 loss.",
+                "B": "At 300 units, Total Revenue ($12,000) is still below Total Cost ($16,800), producing a loss rather than a profit.",
+                "C": "Total variable cost is the vertical gap between Total Cost and the Fixed Cost line, not between Total Revenue and Total Cost."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-u1-s2"
+            },
+            {
+              "id": "bpf-u1-mc08",
+              "prompt": "ClearPath tests a rugged waterproof casing that raises variable cost per charger by $4 while allowing a competitive price of $40 to remain unchanged. How does the graph change?",
+              "choices": [
+                "The Total Cost line pivots upward from $12,000, shifting the break-even intersection rightward to 600 units",
+                "The Total Cost line shifts straight up in parallel while keeping its exact original slope of $16 per unit",
+                "The Total Revenue line rotates downward while the break-even point moves leftward below 500 units",
+                "Both fixed costs and unit contribution margin increase together, leaving break-even quantity unchanged at 500"
+              ],
+              "key": "A",
+              "rationale": "Raising variable cost from $16 to $20 steepens the Total Cost line while keeping its $12,000 y-intercept fixed. Unit contribution margin falls to $20, so break-even moves right to $12,000 / $20 = 600 units.",
+              "distractorNotes": {
+                "B": "A parallel upward shift occurs when fixed costs rise; a variable-cost increase steepens the Total Cost slope.",
+                "C": "Selling price stays $40, so the Total Revenue line does not rotate, and higher variable cost increases break-even volume.",
+                "D": "Fixed costs are unchanged at $12,000 while contribution margin shrinks from $24 to $20, lifting break-even to 600 units."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-u1-s2"
+            },
+            {
+              "id": "bpf-u1-mc09",
+              "prompt": "Which legal structure best meets CedarLine's expansion goals of shielding the founders' personal homes from retail slip-and-fall lawsuits AND issuing preferred stock to institutional venture investors?",
+              "choices": [
+                "General Partnership",
+                "C-Corporation",
+                "Sole Proprietorship",
+                "Single-Member LLC"
+              ],
+              "key": "B",
+              "rationale": "A C-Corporation provides limited liability protection to owners and supports multiple classes of stock (including preferred shares demanded by venture capital funds).",
+              "distractorNotes": {
+                "A": "General partnerships expose partners to unlimited personal liability and cannot issue corporate preferred stock.",
+                "C": "A sole proprietorship accommodates only one owner, lacks liability protection, and cannot issue preferred shares.",
+                "D": "Two founders cannot form a single-member LLC, and standard LLC membership units do not satisfy venture preferred-stock mandates."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-u1-s3"
+            },
+            {
+              "id": "bpf-u1-mc10",
+              "prompt": "If CedarLine remains a general partnership after opening its storefront and one partner signs a supply contract that leads to a $120,000 unpaid court judgment, what liability rule applies?",
+              "choices": [
+                "Creditors may seize store inventory and bank cash only, leaving all personal assets legally protected",
+                "Only the partner who signed the supply agreement can be held financially liable for the unpaid judgment",
+                "Both partners face unlimited joint and several liability, exposing their personal savings and property",
+                "Each partner's maximum legal loss is automatically capped at half of the original startup capital invested"
+              ],
+              "key": "C",
+              "rationale": "In a general partnership, partners are personally, jointly, and severally liable for partnership debts and legal judgments, putting personal assets at risk.",
+              "distractorNotes": {
+                "A": "Limited liability shields personal assets in corporations and LLCs, not in general partnerships.",
+                "B": "Under general partnership law, partners share joint and several liability for business obligations incurred within partnership authority.",
+                "D": "General partnership losses are not capped at contributed capital; creditors can pursue personal assets beyond business equity."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-u1-s3"
+            },
+            {
+              "id": "bpf-u1-mc11",
+              "prompt": "What tax trade-off do CedarLine's founders accept if they incorporate as a C-Corporation and later distribute profits as shareholder dividends?",
+              "choices": [
+                "All retained profits kept inside the business automatically pass through onto each founder's personal tax form",
+                "Corporate revenue is exempt from federal income tax, while shareholders pay double payroll taxes on capital gains",
+                "Founders cannot deduct ordinary store rent or employee wages before calculating taxable corporate net income",
+                "Corporate earnings are taxed at the corporate level, and distributed dividends are taxed again on owners' personal returns"
+              ],
+              "key": "D",
+              "rationale": "Double taxation occurs in C-Corporations because net profits are taxed once at the corporate rate and distributed dividends are taxed a second time on shareholders' personal income tax returns.",
+              "distractorNotes": {
+                "A": "Automatic pass-through taxation characterizes sole proprietorships, partnerships, and default LLCs, not C-Corporations.",
+                "B": "C-Corporations pay federal corporate income tax on net profit; double taxation refers to corporate tax plus dividend tax.",
+                "C": "Legitimate business operating expenses such as rent and staff wages remain deductible for C-Corporations."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-u1-s3"
+            },
+            {
+              "id": "bpf-u1-mc12",
+              "prompt": "Before launch, CedarLine learns a factory batch of camp chairs has a faulty hinge that pinches fingers under heavy weight. Fixing the batch delays opening by three weeks and costs $9,000. Which action best reflects stakeholder-centered business ethics?",
+              "choices": [
+                "Halt shipment, repair or replace the defective hinges before sale, and transparently notify pre-order buyers of the delay",
+                "Ship the defective batch as scheduled while inserting fine-print disclaimers waiving warranty coverage for heavy users",
+                "Sell the faulty chairs at a 20% clearance discount without disclosing the hinge defect so launch cash flow stays on track",
+                "Restrict defect disclosures strictly to venture investors while instructing retail staff not to mention hinge failures"
+              ],
+              "key": "A",
+              "rationale": "Stakeholder ethics balances investor returns with customer safety and long-term reputation; proactively fixing the defect and communicating honestly prevents injuries, lawsuits, and brand collapse.",
+              "distractorNotes": {
+                "B": "Shifting known safety defects onto unaware customers violates ethical duties and exposes the brand to severe recall liability.",
+                "C": "Discounting an unsafe product without disclosure harms customers and destroys long-term brand trust.",
+                "D": "Concealing a known safety flaw from consumers prioritizes short-term revenue over customer safety and ethical transparency."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-u1-s3"
+            },
+            {
+              "id": "bpf-u1-mc13",
+              "prompt": "Using MetroCycle's market-sizing table, what is the venture's projected Year 1 serviceable obtainable market (SOM) in annual revenue?",
+              "choices": [
+                "$102,000",
+                "$510,000",
+                "$680,000",
+                "$3,400,000"
+              ],
+              "key": "A",
+              "rationale": "SAM = 40,000 × 0.15 = 6,000 local bike commuters. SOM = 6,000 × 0.20 = 1,200 Year 1 customers. Annual SOM revenue = 1,200 × $85 = $102,000.",
+              "distractorNotes": {
+                "B": "Calculates SAM revenue (6,000 local bike commuters × $85) without applying the 20% obtainable Year 1 share.",
+                "C": "Applies 20% directly to the entire 40,000-household TAM base instead of filtering to the 15% local SAM commuters first.",
+                "D": "Computes total addressable market revenue (40,000 × $85) across the entire metropolitan area rather than Year 1 SOM."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-u1-s4"
+            },
+            {
+              "id": "bpf-u1-mc14",
+              "prompt": "How should MetroCycle classify its two data sources: city census bicycle-ownership records versus its own 250-commuter intercept survey?",
+              "choices": [
+                "Census records are primary research; the 250-commuter intercept survey is secondary research",
+                "Census records are secondary research; the 250-commuter intercept survey is primary research",
+                "Both sources qualify as primary research because both involve quantitative counts of metro commuters",
+                "Both sources qualify as secondary research because neither comes from completed shop sales receipts"
+              ],
+              "key": "B",
+              "rationale": "Existing public census statistics are secondary data, while firsthand commuter interviews gathered directly by MetroCycle for its own decision constitute primary research.",
+              "distractorNotes": {
+                "A": "Primary research is collected firsthand by the venture itself, whereas census records were previously compiled by a government agency.",
+                "C": "Quantitative vs. qualitative describes data form, not whether the venture collected the data firsthand or reused existing reports.",
+                "D": "Surveys conducted directly by the founding team are primary market research even prior to commercial sales."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-u1-s4"
+            },
+            {
+              "id": "bpf-u1-mc15",
+              "prompt": "MetroCycle interviewed commuters exclusively at one downtown light-rail station during a sunny Tuesday morning rush hour. What methodological limitation most threatens the validity of its 20% Year 1 capture estimate?",
+              "choices": [
+                "Primary surveys always produce lower accuracy than national industry averages regardless of neighborhood geography",
+                "Surveying 250 riders is legally barred unless the venture has already registered as a C-Corporation with the state",
+                "Sampling bias toward fair-weather transit riders may overstate year-round repair demand across the wider 4-mile radius",
+                "Intercept surveys cannot measure stated willingness to pay unless participants bring broken bicycles to the station"
+              ],
+              "key": "C",
+              "rationale": "Sampling only fair-weather commuters at a single transit hub introduces selection bias and ignores seasonal drops, recreational riders, and non-transit commuters, risking an inflated SOM forecast.",
+              "distractorNotes": {
+                "A": "Well-designed local primary surveys often outperform national averages because they reflect local commuter behavior.",
+                "B": "No corporate registration is required to conduct informal commuter market research surveys.",
+                "D": "Respondents can report past repair spending and preferences without bringing a bicycle, though stated intent still requires validation."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-u1-s4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Case Analysis (Calculator allowed)",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Answer all parts of the Case Analysis question using evidence from the exhibit. Show all formulas and intermediate calculations.",
+          "items": [
+            {
+              "id": "bpf-u1-fr1",
+              "type": "CASE",
+              "prompt": "UrbanPaws Mobile Grooming plans to launch a single retrofitted pet-grooming van serving apartment residents in a mid-sized city. Currently the founder operates solo out of home as a sole proprietorship, charging $75 per dog grooming appointment.\n\n| Exhibit Item | Projected Monthly / Unit Figure |\n| --- | --- |\n| Average revenue per grooming appointment | $75 |\n| Variable cost per appointment (shampoo, water, fuel, payment fee) | $23 |\n| Fixed monthly costs (van lease, commercial auto/liability insurance, software) | $5,200 |\n| Expected steady-state monthly appointments (Year 1) | 140 appointments |\n| Key competitor 1: Brick-and-mortar salon 2 miles away | $60 per groom; 3-hour drop-off wait |\n| Key competitor 2: National mobile grooming franchise | $95 per groom; 2-week waitlist |",
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.MARKET_RESEARCH_COMPETITION",
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define UrbanPaws's competitive positioning and value proposition relative to the two competitors listed in the exhibit.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the differentiated value proposition: convenient curbside/doorstep service saving apartment owners a 3-hour salon drop-off wait."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contrasts UrbanPaws's $75 mid-tier pricing and faster booking availability against both the $60 walk-in salon (less convenient) and the $95 national mobile franchise (higher price, 2-week waitlist)."
+                    }
+                  ],
+                  "answer": "UrbanPaws positions itself as an accessible, mid-priced mobile convenience alternative: it eliminates the 3-hour drop-off inconvenience of the $60 brick-and-mortar salon while undercutting the $95 national mobile franchise by $20 and solving its 2-week waitlist.",
+                  "steps": [
+                    "Compare convenience: mobile van at the apartment curb vs. 3-hour salon drop-off.",
+                    "Compare price and availability: $75 sits $20 below the $95 mobile franchise while targeting faster turnaround."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate (i) the unit contribution margin per appointment, (ii) the monthly break-even number of appointments, and (iii) the projected monthly operating profit at 140 appointments. Show all work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes unit contribution margin = $75 − $23 = $52 per appointment and break-even quantity = $5,200 / $52 = 100 appointments/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes monthly operating profit at 140 appointments = (140 × $52) − $5,200 = $7,280 − $5,200 = $2,080 (or $10,500 revenue − $8,420 total cost = $2,080)."
+                    }
+                  ],
+                  "answer": "Unit contribution margin is $52; monthly break-even volume is 100 appointments; projected monthly operating profit at 140 appointments is $2,080.",
+                  "steps": [
+                    "Unit contribution margin = Price − Variable Cost = $75 − $23 = $52.",
+                    "Break-even appointments = Fixed Costs / Contribution Margin = $5,200 / $52 = 100 appointments.",
+                    "Profit at 140 appointments = (140 − 100) × $52 = 40 × $52 = $2,080 (check: Revenue $10,500 − VC $3,220 − FC $5,200 = $2,080)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "The founder is debating whether to remain a sole proprietorship or form a single-member Limited Liability Company (LLC) before driving the van and grooming clients' pets. Recommend one legal form and justify your choice with two concrete reasons tied to UrbanPaws's risks and tax treatment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends forming an LLC and links it directly to limiting personal liability from van traffic accidents or accidental pet injury lawsuits."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides a second valid justification (e.g., retains pass-through taxation avoiding C-Corporation double taxation, relatively low administrative burden compared with a C-Corp, or stronger credibility with commercial lessors/insurers)."
+                    }
+                  ],
+                  "answer": "Form a single-member LLC. First, driving a commercial van and handling live animals creates significant accident and injury liability risks; an LLC separates the founder's personal savings and assets from business claims (unlike a sole proprietorship's unlimited liability). Second, an LLC preserves simple pass-through taxation without corporate double taxation while keeping setup and governance far simpler than a C-Corporation.",
+                  "steps": [
+                    "Connect vehicle operation and pet handling to high personal-liability risk under a sole proprietorship.",
+                    "Explain that an LLC shields personal assets while keeping pass-through taxation and low administrative overhead."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Before signing a 3-year van lease, suppose commercial insurance quotes come in $780/month higher than budgeted. Calculate the new monthly break-even volume and propose one concrete feasibility test UrbanPaws should run before committing to the lease.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes new fixed costs = $5,200 + $780 = $5,980 and new break-even volume = $5,980 / $52 = 115 appointments/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes an actionable low-cost feasibility test before signing the 3-year lease (e.g., collecting refundable $25 deposits or pre-booked appointments from apartment complexes, partnering with one property manager for a weekend pop-up pilot, or renting a van short-term to verify real appointment pace and willingness to pay $75)."
+                    }
+                  ],
+                  "answer": "With fixed costs rising to $5,980/month, the new break-even volume is $5,980 / $52 = 115 appointments/month (leaving a narrower safety margin of 25 appointments below the 140-appointment forecast). Before signing a 3-year lease, UrbanPaws should run a pre-commitment pilot with two target apartment complexes—collecting refundable booking deposits at $75—to confirm real conversion rates and daily appointment capacity.",
+                  "steps": [
+                    "New fixed costs = $5,200 + $780 = $5,980.",
+                    "New break-even = $5,980 / $52 = 115 appointments per month.",
+                    "Design a low-commitment market test (refundable pre-bookings or short-term rental pilot) that measures actual willingness to pay rather than hypothetical survey answers."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

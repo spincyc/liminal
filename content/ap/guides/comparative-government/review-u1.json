@@ -1,0 +1,215 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Political Systems, Regimes, and Governments",
+  "author": "cgov-review-author",
+  "summary": "Retrieval-first review of AP® Comparative Government Unit 1 (18–27% of MC): empirical versus normative analysis, macro indices, states/nations/regimes/governments, democratic versus authoritarian systems, legitimacy sources, and federal versus unitary power. Answer all six recall checks cold before reading the summary.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "cgov-review-u1-g1",
+      "alt": "Two-by-two comparative matrix sorting all six core countries by Regime Type (Democratic vs. Authoritarian) and Territorial Structure (Federal vs. Unitary): Democratic Federal (Mexico, Nigeria), Democratic Unitary with asymmetric devolution (United Kingdom), Authoritarian Federal with centralized power vertical (Russia), and Authoritarian Unitary (China, Iran).",
+      "caption": "Unit 1 comparative matrix placing all six core course countries by regime type and territorial power."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check from memory before opening its solution. Each missed check directs you to the exact summary section below."
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u1-c1",
+          "see": "core-concepts",
+          "prompt": "Distinguish empirical statements from normative statements, and name what three core dimensions the Human Development Index (HDI), Gini Index, and Freedom House ratings measure.",
+          "hint": "Separate verifiable factual measurement from 'ought / should' value claims.",
+          "answer": "Empirical statements make verifiable claims grounded in observable data; normative statements express value judgments about what governments ought to do. HDI measures health (life expectancy), education, and per-capita income; the Gini Index measures income inequality (0–100); Freedom House evaluates political rights and civil liberties.",
+          "steps": [
+            "Confirm empirical = testable observation vs. normative = value prescription.",
+            "Verify all three indices (HDI = development, Gini = inequality, Freedom House = rights/liberties)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u1-c2",
+          "see": "core-concepts",
+          "prompt": "Explain the difference among state, nation, regime, and government, and classify the United Kingdom's change from Conservative to Labour prime ministers versus Nigeria's 1999 transition from military rule to the Fourth Republic.",
+          "hint": "Ask whether the constitutional rules of gaining power changed or only the officeholders changed.",
+          "answer": "A state is the enduring sovereign territorial apparatus; a nation is a group sharing cultural/historical identity; a regime is the fundamental set of rules and institutions governing power; a government is the current set of officials holding office. UK partisan turnover is a change of government; Nigeria's 1999 return to civilian constitutionalism is a regime transition.",
+          "steps": [
+            "Map the four nested definitions cleanly.",
+            "Tag UK election turnover = government change; Nigeria 1999 = regime change."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u1-c3",
+          "see": "core-concepts",
+          "prompt": "Name Max Weber's three classical sources of political legitimacy—plus performance legitimacy—and match one specific core country example to each.",
+          "hint": "Think hereditary monarchy, revolutionary/personal appeal, constitutional law/ballots, and post-1978 GDP growth.",
+          "answer": "Traditional legitimacy (UK ceremonial monarchy), charismatic legitimacy (Ayatollah Khomeini in 1979 Iran or Mao in revolutionary China), rational-legal legitimacy (UK/Mexico/Nigeria constitutional rules and elections), and performance legitimacy (China's post-1978 economic growth and poverty reduction).",
+          "steps": [
+            "Pair each legitimacy type with a concrete country institution or era."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u1-c4",
+          "see": "traps-and-examples",
+          "prompt": "Identify all three federal core countries and all three unitary core countries, and explain why the United Kingdom's devolution to Scotland, Wales, and Northern Ireland is NOT constitutional federalism.",
+          "hint": "Ask who holds ultimate legal sovereignty to alter regional powers.",
+          "answer": "Federal: Mexico, Nigeria, Russia. Unitary: United Kingdom, China, Iran. UK devolution rests on Westminster parliamentary statutes rather than an entrenched federal constitution, so Parliament legally retains sovereignty to modify or suspend devolved powers.",
+          "steps": [
+            "Recall the 3–3 split accurately.",
+            "Contrast statutory parliamentary delegation (devolution) with constitutionally entrenched power-sharing (federalism)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u1-c5",
+          "see": "traps-and-examples",
+          "prompt": "Contrast procedural (electoral) democracy with substantive (liberal) democracy, and explain what distinguishes a hybrid (competitive authoritarian) regime from closed authoritarianism.",
+          "hint": "Focus on what happens BETWEEN election days (courts, press, civil liberties, level playing field).",
+          "answer": "Procedural democracy holds regular competitive ballots; substantive (liberal) democracy adds independent courts, enforceable civil liberties, free media, and minority protections between elections. Hybrid regimes hold legal multiparty contests on an uneven playing field tilted by incumbents, whereas closed authoritarian regimes ban competitive opposition altogether.",
+          "steps": [
+            "Separate ballot mechanics from liberal rule-of-law safeguards."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u1-c6",
+          "see": "worked-examples",
+          "prompt": "Suppose Country A has a GDP per capita of $36k and Freedom score of 18, while Country B has $8k GDP per capita and Freedom score of 52. State one empirical conclusion and explain why correlation does not prove causation here.",
+          "hint": "Report exact numerical comparisons first, then note confounders or reverse counterexamples.",
+          "answer": "Empirical conclusion: Country A has $28k higher GDP per capita than Country B yet scores 34 points lower on the Freedom scale. Even if a larger dataset shows wealth correlating positively with democracy, correlation does not prove wealth automatically causes democracy—natural-resource rents, institutional history, or state-led growth can decouple wealth from political freedom.",
+          "steps": [
+            "Subtract $36k − $8k = $28k and 52 − 18 = 34 points.",
+            "Explain omitted variables / resource-rent confounders."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 1 frameworks and rules",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cgov-review-u1-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Essential Unit 1 macro indicators and what each measures.",
+          "head": [
+            "Indicator",
+            "Scale / direction",
+            "Core analytical use"
+          ],
+          "rows": [
+            [
+              "GDP & GDP per capita (PPP)",
+              "USD (higher = larger output per person)",
+              "Compares material output adjusted for local purchasing power; hides income distribution."
+            ],
+            [
+              "Gini Coefficient / Index",
+              "0–1 or 0–100 (higher = MORE inequality)",
+              "Measures income dispersion; high in Mexico (45), lower in UK (32)."
+            ],
+            [
+              "Human Development Index (HDI)",
+              "0–1 (higher = better development)",
+              "Combines life expectancy, schooling, and GNI per capita; high in UK, Russia, China, Iran, Mexico; lower in Nigeria."
+            ],
+            [
+              "Freedom House / Democracy indices",
+              "Higher freedom = stronger rights & liberties",
+              "Separates consolidated democracies (UK) and electoral democracies (Mexico, Nigeria) from authoritarian states (Russia, Iran, China)."
+            ],
+            [
+              "Corruption Perceptions Index (CPI)",
+              "0–100 (higher = CLEANER public sector)",
+              "Captures expert perceptions of public-sector graft; useful cross-nationally but perception-based."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Separate state capacity from regime type",
+          "text": "A state's capacity (ability to collect taxes, maintain order, and deliver services across its territory) is independent of whether its regime is democratic or authoritarian. China exhibits high capacity under authoritarianism; Nigeria and parts of Mexico show democratic elections paired with localized security or administrative capacity gaps.",
+          "conditions": [
+            "Sovereignty = recognized legal authority; state capacity = real-world enforcement reach.",
+            "Formal federal status does not guarantee high fiscal or political autonomy (e.g., Russia's centralized 'power vertical')."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-examples",
+      "title": "Common Unit 1 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Reading a higher Gini Index number (like 45 vs. 32) as meaning MORE equality.",
+          "fix": "Higher Gini ALWAYS means MORE inequality (0 = total equality, 100 = one person holds all income)."
+        },
+        {
+          "type": "trap",
+          "text": "Calling China a federal system because provinces execute a large share of public spending.",
+          "fix": "China is a unitary single-party state: Beijing delegates administrative spending downward while controlling provincial leaders centrally through CCP nomenklatura appointments."
+        },
+        {
+          "type": "model",
+          "prompt": "Model explanation of democratic backsliding:",
+          "text": "Democratic backsliding occurs when elected incumbents incrementally weaken horizontal checks—such as judicial independence, electoral commissions, and independent media—hollowing out liberal accountability while keeping formal ballots intact."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 1 example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Compare how Russia and the United Kingdom illustrate the difference between formal constitutional structure and real territorial power distribution.",
+          "answer": "Russia is constitutionally an asymmetric federation of over eighty federal subjects, yet post-2000 Kremlin reforms ('power vertical,' federal districts, fiscal centralization) concentrated practical authority in Moscow. Conversely, the United Kingdom is constitutionally a unitary state under Westminster parliamentary sovereignty, yet asymmetric devolution transferred genuine democratic governance over domestic affairs to elected parliaments in Scotland, Wales, and Northern Ireland.",
+          "steps": [
+            "State Russia's formal federal label vs. practical centralization.",
+            "State the UK's formal unitary label vs. practical democratic devolution."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Review Unit 1 plan objectives",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test (15 MC + CON & QA)",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Move to Unit 2 review: Political Institutions",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Short Fiction I",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 1: character perspective and revealing textual details, setting and atmosphere, dramatic conflict, and narrator point of view in short fiction. Answer all five self-checks cold before studying the summary rules and worked models.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "elit-review-u1-g1",
+      "alt": "Triangle diagram for Unit 1 Short Fiction Foundations showing Character Perspective at top, Setting and Atmosphere at bottom left, and Narrator Point of View at bottom right, connected by dashed lines around Central Conflict and Dramatic Tension in the middle.",
+      "caption": "Character perspective, setting, and narrator point of view interlock to shape short fiction's central conflict."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold close-reading checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check from memory before revealing the answer. Each missed check links directly to the summary section below to review."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u1-c1",
+          "see": "core-concepts",
+          "prompt": "Distinguish 'narrator point of view' from 'character perspective' in a third-person short story, and explain why confusing the two weakens literary analysis.",
+          "hint": "Separate who tells the story (grammatical voice and scope) from how a character interprets events (values, fears, assumptions).",
+          "answer": "Narrator point of view is the grammatical vantage point telling the story (first-person, third-person limited, third-person omniscient), whereas character perspective is an individual character's beliefs, desires, and way of reading their world. Confusing them makes readers miss ironic gaps whenever a narrator sees blind spots a character overlooks.",
+          "steps": [
+            "Ask first: 'Whose voice narrates?' (point of view).",
+            "Ask second: 'Whose values, fears, and biases filter these details?' (character perspective)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u1-c2",
+          "see": "core-concepts",
+          "prompt": "A short story opens with a young woman leaning tiredly against dusty window curtains, listening to footsteps fade down a gray avenue while gazing at a broken harmonium. Name two specific ways setting details function beyond mere physical backdrop here.",
+          "hint": "Connect physical stillness and dust directly to mood and to the character's internal conflict.",
+          "answer": "First, stale sensory details ('dusty', 'broken') establish a heavy, stagnant atmosphere mirroring inner exhaustion. Second, placing her indoors peering through a windowpane toward the street concretizes her central conflict between confining domestic familiarity and uncertain departure.",
+          "steps": [
+            "Link physical objects directly to emotional mood ('dusty cretonne' -> weariness and stasis).",
+            "Look at spatial boundaries (window, door, threshold) that enact character dilemmas."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u1-c3",
+          "see": "traps-and-models",
+          "prompt": "Identify the flaw in this draft analytical sentence: 'The author uses setting to help the reader picture the gloomy boarding house and make the story more vivid.' Rewrite it into true Unit 1 literary commentary.",
+          "hint": "Replace 'help the reader picture' and 'more vivid' with an exact emotional or psychological effect.",
+          "answer": "The draft fails because 'picture' and 'more vivid' could describe any description in any book. Revision: 'Transforming the damp stair carpet into rank, sunless moss renders the boarding house predatory and decaying, intensifying the seeker's creeping dread inside a transient district.'",
+          "steps": [
+            "Cut reader-visualization fillers ('helps the reader picture', 'paints a picture', 'flows smoothly').",
+            "Tie one exact sensory detail to character mood or thematic conflict."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u1-c4",
+          "see": "worked-examples",
+          "prompt": "Read this miniature original excerpt: 'Every Tuesday Mr. Halvorsen lined up six sharpened pencils beside an unopened ledger, straightened his cuffs, and waited until the hallway clock chimed nine before unlocking the shop door—though no customer had crossed the threshold since autumn.' What do these small concrete actions reveal about his perspective and internal conflict?",
+          "hint": "Contrast his meticulous preparation against the empty shop since autumn.",
+          "answer": "His clockwork ritual of sharpening pencils and aligning cuffs despite months without customers reveals stubborn pride and clinging to professional dignity—exposing an internal conflict between maintaining orderly self-respect and confronting quiet economic decline.",
+          "steps": [
+            "Notice the sharpest contrast in the sentence ('lined up six sharpened pencils... though no customer had crossed since autumn').",
+            "Infer motives and values from physical habits rather than waiting for the narrator to state them directly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u1-c5",
+          "see": "core-concepts",
+          "prompt": "Why does short fiction frequently open 'in medias res' (mid-situation) with minimal backstory, and what should an AP® reader look for in the opening paragraph?",
+          "hint": "Think about how compressed word counts require immediate dramatic tension.",
+          "answer": "Opening inside an active moment forces every physical detail, gesture, and fragment of exposition to do double duty. In paragraph one, immediately identify the dramatic situation, emotional atmosphere, narrative distance, and central tension pulling the protagonist.",
+          "steps": [
+            "Scan paragraph one for contrast words ('except', 'still', 'but', 'once') that expose underlying conflict immediately.",
+            "Treat every named object in a short opening as intentional characterization."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 1 rules: Character, setting, conflict, and POV",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "elit-review-u1-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Unit 1 Short Fiction close-reading framework.",
+          "head": [
+            "Element",
+            "What to Annotate",
+            "Analytical Payoff"
+          ],
+          "rows": [
+            [
+              "Character Perspective",
+              "Repeated habits, treasured objects, private doubts, exact word choices in thoughts/dialogue",
+              "Reveals unstated values, fears, blind spots, and competing desires"
+            ],
+            [
+              "Setting & Atmosphere",
+              "Light/darkness, weather, enclosed vs. open spaces, decay vs. neatness",
+              "Mirrors psychological mood and embodies social or economic constraints"
+            ],
+            [
+              "Plot & Conflict",
+              "Inciting tension, internal hesitation vs. external obstacle, turning shifts",
+              "Frames why the scene matters right now instead of summarizing events"
+            ],
+            [
+              "Narrator Point of View",
+              "Pronouns ('I' vs. 'he/she'), scope of mind access, judgmental vs. neutral diction",
+              "Determines intimacy, bias, reliability, and potential ironic distance"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Inference from concrete detail beats generic trait labels",
+          "text": "Do not stop at labeling a character 'sad' or 'nervous.' Anchor every interpretation in how specific textual choices—a hesitant gesture, an unnamed photograph kept on a parlor wall, a weary sigh—generate tension.",
+          "conditions": [
+            "Distinguish external conflict (character vs. authority, poverty, environment) from internal conflict (duty vs. longing, pride vs. vulnerability).",
+            "Notice when a third-person narrator's diction sounds suspiciously close to the character's own voice (early signal of free indirect discourse)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 1 traps and model commentary",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing 'The narrator is third-person limited, which makes the reader feel closer to the character' as a canned one-size-fits-all claim.",
+          "fix": "Specify WHAT exact private fear, illusion, or blind spot third-person limited narration reveals—and what outside perspectives it deliberately withholds."
+        },
+        {
+          "type": "trap",
+          "text": "Summarizing a short story's exposition chronologically instead of identifying the core tension driving the scene.",
+          "fix": "Condense exposition into a single subordinate clause ('Sitting alone in her dusty Dublin parlor...') and spend your main clause arguing how setting intensifies her paralysis."
+        },
+        {
+          "type": "model",
+          "prompt": "Turning a flat observation about first-person retrospective narration into strong Unit 1 commentary.",
+          "text": "Weak: 'The story is told in first person looking back on his childhood.' Stronger: 'By filtering boyhood longing through an older narrator who calls his past passion \"my foolish blood,\" the opening balances intoxicating romantic immediacy with gentle adult self-irony.'"
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked close-reading example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Original practice micro-passage: 'Clara folded her father's folded railroad pass three times smaller than necessary and tucked it behind the cracked porcelain clock—far enough back that she could still pretend she had lost it before morning.' Analyze how action and setting detail expose Clara's internal conflict.",
+          "answer": "Clara's deliberate, anxious concealment reveals her painful split between filial duty (or fear of departure) and longing to delay an inevitable choice.",
+          "steps": [
+            "Detail 1 ('folded... three times smaller than necessary'): Excessive precision signals nervous hesitation rather than calm practicality.",
+            "Detail 2 ('behind the cracked porcelain clock'): Hiding a ticket of motion behind a 'cracked' timepiece fuses stalled time with fragile domestic ties.",
+            "Detail 3 ('so she could still pretend she had lost it'): Third-person limited insight exposes deliberate self-deception—she wants escape from responsibility without directly defying her father."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Prose Fiction Analysis (Q2) workshop guide",
+              "ref": "guide:fr-prose-fiction-analysis"
+            },
+            {
+              "label": "Practise Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

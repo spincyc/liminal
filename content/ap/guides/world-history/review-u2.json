@@ -1,0 +1,201 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Networks of Exchange (c. 1200–1450)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 2: Silk Road credit and caravanserai, Mongol Empire conquests and Pax Mongolica transfers, Indian Ocean monsoon diasporas, Trans-Saharan gold-salt commerce, travelers, crops, and the Black Death.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "wh-review-u2-g1",
+      "alt": "Three-panel synthesis grid comparing Silk Roads (caravanserai, flying cash, silk/porcelain/paper, Samarkand/Kashgar/Hangzhou, Buddhism/Islam/Black Death), Indian Ocean (compass, lateen sail, astrolabe, junk, spices/cotton/ivory/timber, Kilwa/Calicut/Malacca, diasporas/Zheng He), and Trans-Saharan routes (camel saddles, gold/salt/textiles, Timbuktu/Gao/Cairo, Mali Islam/Mansa Musa).",
+      "caption": "Unit 2 synthesis: comparing the three interlocking Afro-Eurasian exchange networks (c. 1200–1450)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 2 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "List three commercial or transport innovations that expanded overland Silk Road and Trans-Saharan trade between 1200 and 1450.",
+          "hint": "Think roadside lodging, lightweight credit tools, and desert pack equipment.",
+          "answer": "Walled caravanserai offered secure water, stables, and marketplaces; Chinese paper money and bills of exchange ('flying cash') reduced theft risk from hauling heavy metal coins; and improved camel saddles let caravans haul heavier salt and gold loads across the Sahara.",
+          "steps": [
+            "Pair each concrete innovation directly with how it lowered risk or transport cost."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Name the four successor Mongol khanates and explain two policies that fostered the Pax Mongolica across Eurasia.",
+          "hint": "Recall Yuan, Chagatai, Ilkhanate, Golden Horde + horse relays and passports.",
+          "answer": "The Yuan Dynasty (China), Chagatai Khanate (Central Asia), Ilkhanate (Persia), and Golden Horde (Russia) fostered safe overland trade through Yam postal horse-relay stations, metal paiza safe-conduct passports, artisan transfers, and pragmatic religious tolerance.",
+          "steps": [
+            "Name all four khanates and tie Yam/paiza institutions directly to cross-Eurasian integration."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "Explain why seasonal Indian Ocean monsoon winds gave rise to permanent diasporic merchant communities in ports like Kilwa, Calicut, and Malacca.",
+          "hint": "Think about what traders did during the months before seasonal winds reversed.",
+          "answer": "Because southwest winds blew toward India and Southeast Asia in summer and northeast winds reversed toward Arabia and East Africa in winter, Arab, Persian, Gujarati, and Chinese merchants waited months in foreign ports—intermarrying, building mosques/temples, and establishing lasting cultural diasporas.",
+          "steps": [
+            "Link predictable seasonal wind reversals directly to merchant wait periods and cultural mixing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u2-c4",
+          "see": "traps-and-models",
+          "prompt": "Trace BOTH one positive agricultural transfer AND one catastrophic biological consequence of Afro-Eurasian connectivity between 1200 and 1450.",
+          "hint": "Recall Champa rice/bananas/citrus alongside the 1340s Crimean-to-Mediterranean plague route.",
+          "answer": "Positively, Southeast Asian bananas reached Africa, citrus spread across the Mediterranean, and Champa rice boosted Chinese food supplies. Catastrophically, integrated Mongol caravan and Black Sea shipping routes carried Yersinia pestis (the Black Death) across China, the Middle East, and Europe, killing 30–50% of affected populations.",
+          "steps": [
+            "Pair beneficial crop diffusion cleanly against Black Death mortality and its labor-wage consequences."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 2 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "Compare the historical purpose and outcome of Mansa Musa's 1324 hajj from Mali with Admiral Zheng He's 1405–1433 Ming treasure voyages.",
+          "hint": "Contrast gold-flooded Cairo diplomatic prestige against maritime tribute projection halted by Ming fiscal priorities.",
+          "answer": "Both projected immense imperial wealth and prestige beyond regional borders: Mansa Musa's gold-laden pilgrimage linked Mali tightly to North African Islamic scholarship and depressed Cairo gold prices, while Zheng He's colossal Indian Ocean fleets enrolled thirty states in Ming tribute diplomacy before court officials ended voyages to prioritize northern border defense.",
+          "steps": [
+            "Identify the shared diplomatic prestige goal AND distinct regional contexts/endings."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "Why could Indian Ocean dhows and Chinese junks transport timber, cotton cloth, and rice profitably whereas Silk Road caravans focused chiefly on silk, spices, and porcelain?",
+          "hint": "Compare per-ton freight physics of pack animals versus sailing hulls.",
+          "answer": "Sailing ships riding free monsoon winds carried far heavier tonnage per crew member than desert camels, allowing maritime trade to move bulky low-margin staples alongside luxury items while high overland pack costs restricted Silk Road cargoes mainly to lightweight luxuries.",
+          "steps": [
+            "Tie transport economics (ship tonnage vs. pack-camel limits) directly to cargo composition."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Three interlocking Afro-Eurasian trade networks (c. 1200–1450)",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "wh-review-u2-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Key Unit 2 travelers and what their writings reveal.",
+          "head": [
+            "Traveler",
+            "Route & Era",
+            "Key historical insight",
+            "Perspective / Limitation"
+          ],
+          "rows": [
+            [
+              "Marco Polo",
+              "Venice to Yuan China (1271–1295)",
+              "Yuan paper currency, Yam relays, Hangzhou commercial scale",
+              "Foreign court favorite emphasizing imperial spectacle"
+            ],
+            [
+              "Ibn Battuta",
+              "Morocco to Mali, Kilwa, India, China (1325–1354)",
+              "Shared Sharia legal unity across Dar al-Islam",
+              "North African jurist critical of West African gender customs"
+            ],
+            [
+              "Margery Kempe",
+              "England to Jerusalem, Rome, Santiago (c. 1413–1438)",
+              "Christian pilgrimage routes & female lay piety in Europe",
+              "Focuses on personal mystical devotion rather than trade data"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 2 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming potatoes, maize, or silver from Potosi traveled along the pre-1450 Silk Roads.",
+          "fix": "American crops and Potosi silver entered Afro-Eurasia ONLY AFTER 1492 (Unit 4). Keep pre-1450 ecological diffusion strictly within Afro-Eurasia (Champa rice, bananas, citrus, sugar, Black Death)."
+        },
+        {
+          "type": "trap",
+          "text": "Portraying the Mongols solely as destructive conquerors OR solely as peaceful free-traders.",
+          "fix": "High-scoring essays balance both: catastrophic sieges (Baghdad 1258, Nishapur, Kiev) AND subsequent Pax Mongolica commercial security, artisan relocation, and scientific exchange."
+        },
+        {
+          "type": "model",
+          "prompt": "Model causation sentence linking the Black Death to Western European social change:",
+          "text": "By killing roughly a third to half of Europe's population along Mongol-linked Mediterranean routes, the Black Death created acute labor shortages that allowed surviving Western European peasants to demand cash wages and accelerated the decline of manorial serfdom."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 2 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain one way Mongol governance differed between the Ilkhanate in Persia and the Golden Horde in Russia.",
+          "answer": "In the Ilkhanate, Mongol rulers settled directly inside Persian cities, converted to Islam under Ghazan Khan, and relied on Persian viziers like Rashid al-Din to administer taxation; in the Golden Horde, khans stayed largely on the steppe around Sarai and collected tribute indirectly through local Russian princes such as Moscow.",
+          "steps": [
+            "Contrast direct urban assimilation in Persia against indirect steppe tributary rule in Russia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Continue to Unit 3 review",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "unit-7",
+  "kind": "unit-test",
+  "unitId": "u7",
+  "title": "Unit 7 test: 19th-Century Perspectives and Political Developments (c. 1815–1914)",
+  "author": "eh-units-author",
+  "directions": "Unit 7 practice test covering Realpolitik national unification, Darwinism and modernist science/culture, mass politics and welfare states, and New Imperialism: 15 stimulus-based multiple-choice questions (18 minutes) and 2 Short-Answer Questions (27 minutes; 45 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-u7-f1",
+      "alt": "Multi-series line graph titled Second Industrial Revolution: Crude Steel Production (1880–1913) in million metric tons: Germany surges from 0.7 to 2.2, 6.6, 13.7, and 17.6; Great Britain grows from 1.3 to 3.6, 5.0, 6.5, and 7.8; Russian Empire rises from 0.3 to 4.9; France rises from 0.4 to 4.7.",
+      "caption": "Illustrative historical output of crude steel across four major European powers, 1880–1913."
+    },
+    {
+      "id": "eh-u7-f2",
+      "alt": "Horizontal bar chart titled Territorial Partition of Africa by 1914 vs. 1876 Baseline showing European control jumping from 11% of African land area in 1876 to 90% by 1914 (36% French, 32% British, 16% German and Belgian, with 10% remaining independent in Ethiopia and Liberia).",
+      "caption": "Approximate share of African continental territory under European imperial control, 1876 vs. 1914."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-u7-s1",
+      "title": "Public-Domain Excerpt: Otto von Bismarck, Address to the Prussian Budget Commission (September 1862)",
+      "text": "Context: Appointed Prussian Minister-President by King William I during a constitutional deadlock with liberal deputies refusing military expansion taxes, Otto von Bismarck stated his doctrine of Realpolitik.\n\n\"Germany does not look to Prussia's liberalism, but to its power... Prussia must concentrate its strength and hold it for the favorable moment, which has already come and gone several times... The great questions of the day will not be settled by means of speeches and majority decisions—that was the great mistake of 1848 and 1849—but by iron and blood.\""
+    },
+    {
+      "id": "eh-u7-s2",
+      "title": "Visual Data: European Crude Steel Production (1880–1913)",
+      "text": "Note: Illustrative historical industrial statistics tracking annual crude steel output in million metric tons across Britain, Germany, France, and Russia on the eve of World War I.",
+      "figureIds": [
+        "eh-u7-f1"
+      ]
+    },
+    {
+      "id": "eh-u7-s3",
+      "title": "Public-Domain Excerpt: Charles Darwin, On the Origin of Species (1859) & Herbert Spencer Social-Darwinist Note",
+      "text": "Context: Mid- to late-nineteenth-century biological and physical breakthroughs reshaped both science and social ideologies across Europe.\n\nDarwin (1859): \"As many more individuals of each species are born than can possibly survive; and as, consequently, there is a frequently recurring struggle for existence, it follows that any being, if it vary however slightly in any manner profitable to itself... will have a better chance of surviving, and thus be naturally selected.\"\n\nLiminal historical note: Although Darwin applied natural selection strictly to biological species, social commentators such as Herbert Spencer and imperialists later coined 'survival of the fittest' to argue that economic inequality and imperial conquest reflected natural racial or national hierarchy."
+    },
+    {
+      "id": "eh-u7-s4",
+      "title": "Public-Domain Excerpt: Emmeline Pankhurst, 'Freedom or Death' Speech (1913) & Bismarckian Welfare Summary",
+      "text": "Context: Between 1870 and 1914, expanding male electorates, mass socialist parties, and militant women's suffrage leagues transformed European domestic politics.\n\nPankhurst (1913, explaining Women's Social and Political Union militancy): \"We were called militant, and we were quite willing to accept the name. We were determined to press this question of the enfranchisement of women to the point where we were no longer to be ignored by the politicians.\"\n\nLiminal historical note on conservative statecraft: In Germany (1883–1889), Chancellor Bismarck introduced mandatory national health, accident, and old-age insurance specifically to win industrial workers' loyalty away from the rapidly growing Social Democratic Party (SPD)."
+    },
+    {
+      "id": "eh-u7-s5",
+      "title": "Liminal Historical Summary: Jules Ferry, Chamber of Deputies Speech (July 1885) & J. A. Hobson, Imperialism (1902)",
+      "text": "Context: Former French Premier Jules Ferry addressing the Chamber of Deputies (Paris, July 1885) and British economist J. A. Hobson (London, 1902).\n\nJules Ferry (July 1885): Defending French colonial expansion in Indochina and Africa, Ferry argued that nations he regarded as superior held both a right and a duty to bring European civilization to colonized peoples, while insisting that a first-rank maritime navy required overseas coaling stations, safe harbors, and protected export markets to remain competitive.\n\nJ. A. Hobson (1902): Critiquing European expansion, Hobson contended that aggressive overseas conquest failed to benefit the broader public, serving instead narrow cliques of financiers, bondholders, and armaments makers who exported surplus capital abroad because unequal domestic wages restricted home consumption."
+    },
+    {
+      "id": "eh-u7-s6",
+      "title": "Public-Domain Excerpt: Theodor Herzl, The Jewish State (1896) & Dreyfus Affair Context",
+      "text": "Context: Covering the 1894 treason trial and public degradation of French Jewish army captain Alfred Dreyfus in Paris, Austro-Hungarian journalist Theodor Herzl concluded that legal emancipation alone had not ended European antisemitism.\n\nHerzl (1896): \"We have honestly endeavored everywhere to merge ourselves in the social life of surrounding communities and to preserve the faith of our fathers. We are not permitted to do so... In countries where we have lived for centuries we are still cried down as strangers... Let the sovereignty be granted us over a portion of the globe large enough to satisfy the rightful requirements of a nation.\""
+    },
+    {
+      "id": "eh-u7-s7",
+      "title": "Visual Data: Territorial Partition of Africa (1876 vs. 1914)",
+      "text": "Note: Illustrative historical summary comparing the approximate share of African continental land area controlled by European empires before and after the Berlin Conference (1884–1885).",
+      "figureIds": [
+        "eh-u7-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u7-mc01",
+              "prompt": "What political lesson from 1848–1849 is Bismarck invoking in his 'iron and blood' speech?",
+              "choices": [
+                "A democratic Frankfurt assembly could peacefully unite Austria and Prussia.",
+                "German unification required surrendering Prussian sovereignty to Vienna.",
+                "Prussia should disarm its army to avoid antagonizing Napoleon III's France.",
+                "Prussian military power, not parliamentary speeches, would unify Germany."
+              ],
+              "key": "D",
+              "rationale": "Mocking the failed liberal Frankfurt Parliament of 1848–1849, Bismarck practiced conservative Realpolitik—using three calculated wars (Denmark 1864, Austria 1866, France 1870–71) to unify Germany under Prussian monarchy.",
+              "distractorNotes": {
+                "A": "Bismarck explicitly derided 'speeches and majority decisions' as the fatal mistake of the 1848–1849 Frankfurt delegates.",
+                "B": "Bismarck engineered the Austro-Prussian War (1866) specifically to expel Austria from German leadership (Kleindeutsch solution).",
+                "C": "Bismarck was demanding increased Prussian military appropriations precisely to forge a decisive Prussian army."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-u7-s1"
+            },
+            {
+              "id": "eh-u7-mc02",
+              "prompt": "Which earlier European conflict shattered the 1815 Concert of Europe and created the diplomatic opening exploited by both Cavour in Italy and Bismarck in Germany?",
+              "choices": [
+                "The War of the Spanish Succession concluding at Utrecht in 1713",
+                "The Crimean War shattering the Austro-Russian conservative pact",
+                "The Boer War (1899–1902) in southern Africa",
+                "The Seven Years' War (1756–1763) between Britain and Bourbon France"
+              ],
+              "key": "B",
+              "rationale": "Austria's failure to back Russia during the Crimean War permanently alienated St. Petersburg from Vienna, leaving Austria diplomatically isolated when Piedmont-Sardinia (1859) and Prussia (1866) struck.",
+              "distractorNotes": {
+                "A": "The Treaty of Utrecht predated nineteenth-century nationalism and the Concert of Europe by a century.",
+                "C": "The Boer War occurred roughly three decades after Italian and German unification were already complete.",
+                "D": "The Seven Years' War occurred a full century earlier during the eighteenth-century colonial balance of power."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-u7-s1"
+            },
+            {
+              "id": "eh-u7-mc03",
+              "prompt": "How did Count Camillo di Cavour's unification strategy in Italy resemble Bismarck's Realpolitik while incorporating a crucial grassroots element?",
+              "choices": [
+                "Cavour paired Piedmontese diplomacy with Garibaldi's southern volunteers.",
+                "Cavour peacefully persuaded Austria to donate Venetia and Lombardy without war.",
+                "Cavour established a radical socialist republic centered in papal Rome.",
+                "Cavour rejected French military aid and relied on Austrian dynastic pacts."
+              ],
+              "key": "A",
+              "rationale": "Like Bismarck, Cavour modernized Piedmont-Sardinia and allied opportunistically with France (1859) against Austria, then co-opted Giuseppe Garibaldi's Red Shirts conquering Sicily and Naples into King Victor Emmanuel II's monarchy.",
+              "distractorNotes": {
+                "B": "Italy won Lombardy via war in 1859 and Venetia by allying with Prussia against Austria in 1866.",
+                "C": "Cavour was a moderate constitutional monarchist who blocked Mazzini's republicanism and sidelined radical democrats.",
+                "D": "Cavour explicitly negotiated a secret pact with Napoleon III at Plombieres (1858) to gain French troops against Austria."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-u7-s1"
+            },
+            {
+              "id": "eh-u7-mc04",
+              "prompt": "Which dramatic economic-geopolitical shift between 1880 and 1913 is revealed by the steel production chart?",
+              "choices": [
+                "Russian steel production fell continuously between 1890 and 1913.",
+                "France surpassed Germany's steel production shortly after 1900.",
+                "Great Britain remained Europe's largest crude steel producer through 1913.",
+                "Germany passed Britain by 1900 and doubled British output by 1913."
+              ],
+              "key": "D",
+              "rationale": "Germany's crude steel output exploded from 0.7 million metric tons in 1880 to 6.6M in 1900 (passing Britain's 5.0M) and 17.6M in 1913—more than double Britain's 7.8M tons.",
+              "distractorNotes": {
+                "A": "Russian steel output grew more than tenfold between 1890 (0.4M) and 1913 (4.9M) under state railway investment.",
+                "B": "France's steel output stood at 4.7M tons in 1913, less than one-third of Germany's 17.6M tons.",
+                "C": "Britain led in 1880 (1.3M vs. 0.7M) and 1890 (3.6M vs. 2.2M), yet fell sharply behind Germany after 1900."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK",
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES"
+              ],
+              "stimulusId": "eh-u7-s2"
+            },
+            {
+              "id": "eh-u7-mc05",
+              "prompt": "How did Germany's industrial steel surge shown in the chart directly heighten pre-1914 diplomatic tensions with Great Britain?",
+              "choices": [
+                "It led Germany to abandon continental railways in favor of pacifist neutrality.",
+                "It convinced Britain to dismantle the Royal Navy and join the Triple Alliance.",
+                "It fueled Admiral Tirpitz's naval buildup challenging British sea mastery.",
+                "It prompted Britain and Russia to cede Alsace-Lorraine back to France in 1905."
+              ],
+              "key": "C",
+              "rationale": "Harnessing Ruhr steel and Krupp shipyards, Wilhelm II and Admiral Tirpitz launched a battleship arms race (dreadnoughts) that alarmed London and pushed Britain into the 1904 Entente Cordiale with France and 1907 Anglo-Russian Entente.",
+              "distractorNotes": {
+                "A": "Germany expanded both its army railways and its High Seas Fleet simultaneously under Weltpolitik.",
+                "B": "Rather than disarming, Britain accelerated HMS Dreadnought construction and moved diplomatically closer to France and Russia.",
+                "D": "Alsace-Lorraine remained under German rule from 1871 until the 1919 Treaty of Versailles."
+              },
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES"
+              ],
+              "stimulusId": "eh-u7-s2"
+            },
+            {
+              "id": "eh-u7-mc06",
+              "prompt": "Which Russian finance minister's state-directed policies—including foreign loans, gold standard adoption, and the Trans-Siberian Railway—helped drive Russia's steel climb from 0.4M to 4.9M tons?",
+              "choices": [
+                "Jean-Baptiste Colbert during the 1660s",
+                "Neville Chamberlain during the 1930s",
+                "Sergei Witte during the 1890s",
+                "Klemens von Metternich during the 1820s"
+              ],
+              "key": "C",
+              "rationale": "Finance Minister Sergei Witte attracted massive French investment, erected protective tariffs, and poured state funds into railroads and metallurgy—modernizing Russian heavy industry rapidly while squeezing peasants with heavy taxes.",
+              "distractorNotes": {
+                "A": "Colbert was Louis XIV's seventeenth-century French finance minister, unrelated to imperial Russia.",
+                "B": "Neville Chamberlain was a twentieth-century British prime minister associated with interwar appeasement.",
+                "D": "Metternich was the conservative Austrian foreign minister who opposed radical economic and political upheaval after 1815."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-u7-s2"
+            },
+            {
+              "id": "eh-u7-mc07",
+              "prompt": "How did intellectual innovators such as Friedrich Nietzsche, Sigmund Freud, and Albert Einstein parallel Darwin's disruption of nineteenth-century certainties?",
+              "choices": [
+                "They restored literal Aristotelian physics across European universities.",
+                "They proved that human behavior is governed by conscious rational logic.",
+                "They confirmed that Newtonian mechanics explained subatomic and mental acts.",
+                "They undermined nineteenth-century faith in rational progress and Newtonian certainty."
+              ],
+              "key": "D",
+              "rationale": "Freud emphasized irrational unconscious drives, Nietzsche questioned objective bourgeois morality, and Einstein's relativity replaced absolute Newtonian space and time—collectively fueling fin-de-siecle modernism and anxiety.",
+              "distractorNotes": {
+                "A": "Modernist science moved radically beyond classical Newtonian physics rather than reviving medieval Aristotelianism.",
+                "B": "Freudian psychoanalysis argued that repressed instincts and unconscious impulses powerfully shape human actions.",
+                "C": "Einstein's special and general relativity plus Max Planck's quantum theory demonstrated that Newtonian physics broke down at extreme speeds and atomic scales."
+              },
+              "topics": [
+                "EH.7.DARWIN_MODERNISM_SCIENCE"
+              ],
+              "stimulusId": "eh-u7-s3"
+            },
+            {
+              "id": "eh-u7-mc08",
+              "prompt": "How did late nineteenth-century Social Darwinists misuse Darwin's biological theory in European public life?",
+              "choices": [
+                "They invoked evolution to abolish European overseas colonies in Africa.",
+                "They claimed natural selection justified poverty and empire.",
+                "They demanded global disarmament to end violent national competition.",
+                "They argued that human societies progressed identically without struggle."
+              ],
+              "key": "B",
+              "rationale": "Social Darwinists distorted evolutionary biology into political ideology, arguing that welfare harmed 'fitness' and that 'stronger' European nations were biologically destined to dominate weaker peoples.",
+              "distractorNotes": {
+                "A": "Imperialists routinely used pseudo-scientific racial Social Darwinism to rationalize seizing African and Asian territories.",
+                "C": "Social Darwinists glorified international military struggle as a test of national vigor rather than promoting disarmament.",
+                "D": "Social Darwinism explicitly asserted ruthless competition and hierarchy rather than egalitarian cooperation."
+              },
+              "topics": [
+                "EH.7.DARWIN_MODERNISM_SCIENCE"
+              ],
+              "stimulusId": "eh-u7-s3"
+            },
+            {
+              "id": "eh-u7-mc09",
+              "prompt": "Which late-nineteenth and early-twentieth-century visual art shift paralleled photography's rise and scientific modernism?",
+              "choices": [
+                "Impressionism and Cubism broke with literal camera realism to probe perception.",
+                "Royal academies banned oil painting once daguerreotype cameras appeared.",
+                "Baroque papal portraiture became the sole acceptable modernist art style.",
+                "European painters returned to gilded Byzantine mosaic traditions."
+              ],
+              "key": "A",
+              "rationale": "Because cameras could reproduce surface likenesses mechanically, painters such as Monet, Van Gogh, and Picasso explored fleeting light, raw psychological emotion, and fractured geometric perspectives.",
+              "distractorNotes": {
+                "B": "Oil painting flourished in radical new directions outside conservative academies through exhibitions like the Salon des Refuses.",
+                "C": "Baroque church portraiture belonged to the seventeenth-century Counter-Reformation, not fin-de-siecle modernism.",
+                "D": "Modernist artists experimented boldly with color, abstraction, and form rather than reverting to medieval Byzantine icons."
+              },
+              "topics": [
+                "EH.7.DARWIN_MODERNISM_SCIENCE"
+              ],
+              "stimulusId": "eh-u7-s3"
+            },
+            {
+              "id": "eh-u7-mc10",
+              "prompt": "Why did Emmeline Pankhurst's Women's Social and Political Union (WSPU) adopt militant tactics such as window-smashing and hunger strikes by 1913?",
+              "choices": [
+                "Decades of peaceful suffrage petitions had been shelved by Parliament.",
+                "Parliament had rolled back industrial male voting rights in 1906.",
+                "Suffragettes opposed women entering industrial factories or universities.",
+                "British women already voted nationally and sought seats in the House of Lords."
+              ],
+              "key": "A",
+              "rationale": "Frustrated by decades of stalled bills from Liberal and Conservative leaders despite peaceful campaigning by Millicent Fawcett's NUWSS, Pankhurst's suffragettes escalated direct protest to force suffrage onto the national agenda.",
+              "distractorNotes": {
+                "B": "Male suffrage had actually expanded significantly under the 1867 and 1884 British Reform Acts.",
+                "C": "Feminist reformers actively campaigned for women's higher education, property rights, and professional entry.",
+                "D": "British women remained barred from parliamentary elections until the Representation of the People Act of 1918 (for women age 30+)."
+              },
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE"
+              ],
+              "stimulusId": "eh-u7-s4"
+            },
+            {
+              "id": "eh-u7-mc11",
+              "prompt": "What political strategy connected Bismarck's 1880s social insurance laws with Britain's 1906–1911 Liberal welfare reforms (People's Budget)?",
+              "choices": [
+                "Both measures curtailed factory inspections and municipal poor relief.",
+                "Both governments replaced capitalism with Soviet-style collective farms.",
+                "Both laws disenfranchised industrial workers to shrink national elections.",
+                "State social insurance aimed to draw industrial workers away from radicalism."
+              ],
+              "key": "D",
+              "rationale": "Facing mass working-class electorates and growing Marxist or Labour parties, both conservative Bismarckian Germany and New Liberal Britain enacted state pensions, sickness insurance, and unemployment aid to integrate workers into the nation-state.",
+              "distractorNotes": {
+                "A": "These landmark programs CREATED Europe's first modern national health insurance and old-age pension systems.",
+                "B": "Both Bismarck and British Liberals David Lloyd George and Herbert Asquith preserved private capitalist property firmly.",
+                "C": "Germany already had universal male Reichstag suffrage (1871), and Britain widened male suffrage through 1884."
+              },
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE"
+              ],
+              "stimulusId": "eh-u7-s4"
+            },
+            {
+              "id": "eh-u7-mc12",
+              "prompt": "How did Eduard Bernstein's 'revisionist' (evolutionary) socialism reshape European socialist parties like the German SPD before 1914?",
+              "choices": [
+                "It urged workers to boycott parliamentary elections and assassinate monarchs.",
+                "It merged socialist parties into Catholic ultramontane monarchist leagues.",
+                "It favored winning reforms via ballots and unions over revolution.",
+                "It abolished trade unions in favor of aristocratic paternalism."
+              ],
+              "key": "C",
+              "rationale": "Observing rising real wages, legal unions, and growing SPD vote totals, Bernstein argued that workers could achieve socialism gradually through democratic parliamentary legislation rather than catastrophic Marxist collapse.",
+              "distractorNotes": {
+                "A": "Boycotting ballots and assassinating rulers characterized militant anarchism ('propaganda of the deed'), not Bernstein's revisionism.",
+                "B": "Social Democratic parties remained secular and distinct from conservative Catholic or monarchist parties.",
+                "D": "Revisionist socialists relied heavily on mass trade unions to win shorter hours and better pay."
+              },
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE"
+              ],
+              "stimulusId": "eh-u7-s4"
+            },
+            {
+              "id": "eh-u7-mc13",
+              "prompt": "Which combination of justifications for New Imperialism is explicitly advanced by Jules Ferry in the July 1885 summary?",
+              "choices": [
+                "Strict non-intervention in Africa to avoid rival diplomatic crises",
+                "Marxist proletarian solidarity paired with colonial self-determination",
+                "Paternalistic 'civilizing' rhetoric paired with naval strategy",
+                "Free-trade pacifism paired with dismantling the French navy"
+              ],
+              "key": "C",
+              "rationale": "Ferry combined racialized cultural paternalism (mission civilisatrice) with hard geopolitical competition—arguing France needed coaling stations, ports, and export outlets to stay a first-rank power after losing Alsace-Lorraine in 1871.",
+              "distractorNotes": {
+                "A": "Ferry actively championed French expansion in Tunisia, Indochina, and West Africa despite domestic critics.",
+                "B": "Ferry was a moderate bourgeois republican promoting empire, not an anti-colonial Marxist.",
+                "D": "Ferry explicitly argued for naval supply stations and protected colonial markets rather than pacifist disarmament."
+              },
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES"
+              ],
+              "stimulusId": "eh-u7-s5"
+            },
+            {
+              "id": "eh-u7-mc14",
+              "prompt": "How did J. A. Hobson's 1902 critique directly challenge pro-imperialist claims like Jules Ferry's?",
+              "choices": [
+                "Hobson argued that superior European technology proved racial moral duty.",
+                "Hobson argued overseas empire enriched narrow financiers rather than the public.",
+                "Hobson claimed tropical colonies benefited European taxpayers while hurting bankers.",
+                "Hobson urged Britain to seize more African territory to boost domestic wages."
+              ],
+              "key": "B",
+              "rationale": "Hobson contended that imperialism served specialized financiers and arms merchants exporting surplus capital while draining public tax funds and risking great-power war—an argument Vladimir Lenin later adapted in Imperialism, the Highest Stage of Capitalism.",
+              "distractorNotes": {
+                "A": "Hobson sharply mocked moralistic 'civilizing' rhetoric as ideological cover for financial self-interest.",
+                "C": "Hobson argued the exact opposite: public taxpayers paid military costs while narrow financial syndicates reaped private profits.",
+                "D": "Hobson urged domestic wealth redistribution and social reform at home instead of overseas conquest."
+              },
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES"
+              ],
+              "stimulusId": "eh-u7-s5"
+            },
+            {
+              "id": "eh-u7-mc15",
+              "prompt": "Which technological cluster enabled European powers to conquer the African interior so rapidly after 1880 compared with earlier coastal trading posts?",
+              "choices": [
+                "Quinine, steam gunboats, telegraph cables, and the Maxim machine gun",
+                "Wooden caravels, crossbows, and wind-powered river barges",
+                "Medieval siege catapults and feudal knight cavalry levies",
+                "Nuclear submarines, jet aircraft, and orbital communications satellites"
+              ],
+              "key": "A",
+              "rationale": "Quinine prophylaxis protected Europeans from malaria, iron steamboats navigated upriver against currents, telegraphs coordinated armies, and breech-loading rifles and Maxim guns created overwhelming firepower asymmetries.",
+              "distractorNotes": {
+                "B": "Caravels and early firearms belonged to fifteenth- and sixteenth-century exploration, when tropical disease barred Europeans from inland Africa.",
+                "C": "Medieval siege engines were obsolete centuries before the nineteenth-century Scramble for Africa.",
+                "D": "Nuclear power, jet planes, and satellites were mid-to-late twentieth-century Cold War technologies."
+              },
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES"
+              ],
+              "stimulusId": "eh-u7-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions (parts a, b, and c for each). Write concise, historically specific responses using complete sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u7-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE",
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "prompt": "Using Theodor Herzl's 1896 excerpt, the Dreyfus Affair context, and your knowledge of late nineteenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the political movement founded by Theodor Herzl in response to the problem described in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies political Zionism—the nationalist movement advocating the establishment of a legally secured, sovereign Jewish homeland (ultimately focused on Palestine) because assimilation in Europe had failed to end persecution."
+                    }
+                  ],
+                  "answer": "Theodor Herzl founded modern political Zionism, advocating the creation of an independent Jewish nation-state (focusing on Palestine) after concluding that legal emancipation and assimilation could not protect European Jews from persistent antisemitism.",
+                  "steps": [
+                    "Name political Zionism explicitly.",
+                    "Connect its goal (sovereign national homeland) to Herzl's diagnosis of failed assimilation."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the Dreyfus Affair (1894–1906) divided French society and reshaped politics in the French Third Republic.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the wrongful conviction of Jewish Captain Alfred Dreyfus polarized France between right-wing monarchists, Catholic clericals, and army nationalists versus liberal republicans and socialists (such as Emile Zola's J'Accuse); Dreyfus's eventual exoneration strengthened radical republicans, leading to the 1905 law separating church and state."
+                    }
+                  ],
+                  "answer": "The wrongful treason conviction of Captain Alfred Dreyfus split France between conservative nationalists, monarchists, and clericals against liberal republicans and socialists rallied by Emile Zola's J'Accuse; Dreyfus's ultimate vindication discredited the far right and led the Third Republic to pass the 1905 law separating church and state.",
+                  "steps": [
+                    "Contrast the two French camps (anti-Dreyfusard right/army/clericals vs. Dreyfusard liberals/Zola).",
+                    "Explain a concrete political outcome in the Third Republic (e.g., 1905 separation of church and state)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE other manifestation of rising political antisemitism in Central or Eastern Europe between 1870 and 1914.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete regional example—such as violent anti-Jewish pogroms in the Russian Empire (especially after Tsar Alexander II's 1881 assassination and the May Laws restricting Jews to the Pale of Settlement, sparking mass emigration), OR Karl Lueger's electoral antisemitic Christian Social Party winning the Vienna mayoralty in Habsburg Austria."
+                    }
+                  ],
+                  "answer": "In the Russian Empire after 1881, state-tolerated pogroms and the restrictive May Laws confined most Jews to the Pale of Settlement and barred them from rural leases and universities, driving over two million Eastern European Jews to emigrate—while in Vienna, Karl Lueger built a mass electoral base on political antisemitism.",
+                  "steps": [
+                    "Cite a specific Central or Eastern European example (Russian pogroms/May Laws or Karl Lueger in Vienna).",
+                    "Explain its broader social or political impact before 1914.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u7-s6"
+            },
+            {
+              "id": "eh-u7-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES"
+              ],
+              "prompt": "Using the horizontal bar chart showing the territorial partition of Africa (1876 vs. 1914) and your knowledge of late nineteenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major change illustrated by the chart between 1876 and 1914, citing exact figures.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately notes the explosive speed and scale of European partition—citing that European control rose from roughly 11% of African land in 1876 to 90% by 1914, led by France (36%) and Britain (32%), leaving only about 10% (Ethiopia and Liberia) independent."
+                    }
+                  ],
+                  "answer": "Within less than forty years, European imperial control jumped from roughly 11% of African territory in 1876 to 90% by 1914—dominated by France (36%) and Britain (32%) alongside Germany and Belgium (16%)—leaving only about 10% of the continent (Ethiopia and Liberia) independent.",
+                  "steps": [
+                    "Highlight the massive jump from 11% (1876) to 90% (1914).",
+                    "Cite specific empire shares or the remaining 10% independent share."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE diplomatic mechanism European powers used to manage rival African claims without immediately going to war with each other in the 1880s.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the Berlin Conference of 1884–1885 convened by Otto von Bismarck—which established the rule of 'effective occupation' (requiring administrative/military presence rather than paper claims), recognized King Leopold II's Congo Free State, and negotiated partition lines among European powers without African representation."
+                    }
+                  ],
+                  "answer": "At the 1884–1885 Berlin Conference hosted by Bismarck, European powers negotiated formal rules for partitioning Africa without African delegates—requiring 'effective occupation' on the ground to validate territorial claims and recognizing Leopold II's Congo Free State to prevent direct European war over the Congo basin.",
+                  "steps": [
+                    "Name the 1884–1885 Berlin Conference.",
+                    "Explain its 'effective occupation' rule and exclusion of African leaders."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE specific example of African resistance OR intra-European diplomatic crisis resulting from the partition shown in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains either: (1) African resistance—such as Emperor Menelik II's Ethiopian army decisively defeating Italy at the Battle of Adwa (1896) to preserve Ethiopian independence, Samori Toure's resistance in West Africa, or the Zulu/Herero-Nama uprisings; OR (2) intra-European crises—such as the 1898 Fashoda standoff (Britain vs. France) or the 1905 and 1911 Moroccan Crises (Germany testing the Anglo-French Entente)."
+                    }
+                  ],
+                  "answer": "Imperial partition triggered fierce African resistance and dangerous European flashpoints: Emperor Menelik II modernized Ethiopia's army and defeated Italian invaders at the Battle of Adwa (1896) to preserve Ethiopian sovereignty, while Kaiser Wilhelm II's challenges to French influence in the 1905 and 1911 Moroccan Crises tightened the Anglo-French Entente against Germany.",
+                  "steps": [
+                    "Cite one concrete resistance case (Adwa 1896, Zulu, Samori Toure) or diplomatic crisis (Fashoda 1898, Moroccan Crises 1905/1911).",
+                    "Explain its direct historical consequence.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u7-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

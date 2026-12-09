@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Reading and Writing practice",
+  "author": "elang-mixed-author",
+  "directions": "This timed mixed set contains 18 multiple-choice questions spanning all four AP® English Language skill categories (9 Reading questions and 9 Writing questions) in 24 minutes. No calculator is allowed. Record raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elang-mixed-1-s1",
+      "title": "Passage 1: Mary Austin, The Land of Little Rain (1903), Chapter I",
+      "text": "Context: Writing for readers largely unfamiliar with the arid American Southwest, naturalist Mary Austin describes the desert region stretching east from California's Sierra Nevada.\n\nEast away from the Sierras, south from Panamint and Amargosa, east and south many an uncounted mile, is the Country of Lost Borders.\n\nUte, Paiute, Mojave, and Shoshone inhabit its frontiers, and as far into the heart of it as a man dare go. Not the law, but the land sets the limit. Desert is the name it wears upon the maps, but the Indian’s is the better word. Desert is a loose term to indicate land that supports no man; whether the land can be bitted and broken to that purpose is not proven. Void of life it never is, however dry the air and villainous the soil.\n\nThis is the nature of that country. There are hills, rounded, blunt, burned, squeezed up out of chaos, chrome and vermilion painted, aspiring to the snow-line. Between the hills lie high level-looking plains full of intolerable sun glare, or narrow valleys drowned in a blue haze. The hill surface is streaked with ash drift and black, unweathered lava flows. After rains water accumulates in the hollows of small closed valleys, and, evaporating, leaves hard dry levels of pure desertness that get the local name of dry lakes. Where the mountains are steep and the rains heavy, the pool is never quite dry, but dark and bitter, rimmed about with the efflorescence of alkaline deposits. A thin crust of it lies along the marsh over the vegetating area, which has neither beauty nor freshness. In the broad wastes open to the wind the sand drifts in hummocks about the stubby shrubs, and between them the soil shows saline traces. The sculpture of the hills here is more wind than water work, though the quick storms do sometimes scar them past many a year’s redeeming. In all the Western desert edges there are essays in miniature at the famed, terrible Grand Cañon, to which, if you keep on long enough in this country, you will come at last.\n\nSince this is a hill country one expects to find springs, but not to depend upon them; for when found they are often brackish and unwholesome, or maddening, slow dribbles in a thirsty soil. Here you find the hot sink of Death Valley, or high rolling districts where the air has always a tang of frost. Here are the long heavy winds and breathless calms on the tilted mesas where dust devils dance, whirling up into a wide, pale sky. Here you have no rain when all the earth cries for it, or quick downpours called cloud-bursts for violence. A land of lost rivers, with little in it to love; yet a land that once visited must be come back to inevitably. If it were not so there would be little told of it.\n\nThis is the country of three seasons. From June on to November it lies hot, still, and unbearable, sick with violent unrelieving storms; then on until April, chill, quiescent, drinking its scant rain and scanter snows; from April to the hot season again, blossoming, radiant, and seductive. These months are only approximate; later or earlier the rain-laden wind may drift up the water gate of the Colorado from the Gulf, and the land sets its seasons by the rain."
+    },
+    {
+      "id": "elang-mixed-1-s2",
+      "title": "Passage 2: Draft Opinion Article on Neighborhood Tool-Lending Libraries (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of an opinion article advocating municipal funding for neighborhood tool-lending libraries.\n\n[1] Walk through any suburban garage or cramped apartment closet, and you will likely find a cordless power drill that has spun for less than twenty minutes since the day it was purchased. [2] Industrial engineers estimate that the average household power drill sits idle for more than 99% of its lifespan while duplicate motors, lithium batteries, and plastic casings pile up across every block. [3] Tool-lending libraries—community workshops operating much like public book branches—are helping neighborhoods replace solitary ownership with shared stewardship. [4] For a modest annual membership fee or waived low-income pass, residents can borrow tile saws, torque wrenches, sewing machines, and pressure washers for weeklong home projects. [5] In 2019, a major hardware conglomerate opened three automated distribution warehouses in Nevada. [6] Skeptical retailers initially worried that public tool sharing would erode local hardware sales. [7] However, managers at independent neighborhood hardware stores near established tool libraries report steadier revenue from screws, sandpaper, paint, and plumbing fittings bought by renters who finally tackle small repairs themselves. [8] Borrowing a specialty tool rather than buying a cheap single-use version also keeps broken plastic housings out of municipal landfills. [9] In addition to cutting household expenses and lowering solid waste, tool libraries host weekend repair clinics where retired carpenters and electricians mentor beginners safely. [10] Teaching a neighbor how to patch drywall or rewire a lamp builds practical confidence that no instruction video can fully replace. [11] Running a lending shop requires dedicated storage space, routine safety inspections, and liability waivers—practical hurdles that modest city grants easily cover. [12] In short, tool libraries lend tools and save money for many residents."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Read each passage carefully and choose the single best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elang-mixed-1-mc01",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In the second paragraph of Passage 1, Austin contrasts 'Desert is the name it wears upon the maps' with 'the Indian's is the better word' primarily to",
+              "choices": [
+                "concede Indigenous groups avoided the interior basins",
+                "argue federal surveyors should redraw county lines",
+                "challenge a sterile mapmaker's label that misrepresents a living landscape",
+                "suggest that printed nineteenth-century atlases omitted the Sierra Nevada mountain chain"
+              ],
+              "key": "C",
+              "rationale": "Austin rejects 'Desert' as a 'loose term' implying emptiness and praises 'Country of Lost Borders' to correct outsiders' misconception that arid land is lifeless.",
+              "distractorNotes": {
+                "B": "Austin critiques conceptual naming habits rather than proposing county-line legislation.",
+                "A": "She explicitly states Ute, Paiute, Mojave, and Shoshone inhabit its frontiers and interior.",
+                "D": "Maps clearly show the region; her dispute is with the dismissive word 'Desert' printed on them."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc02",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "In paragraph 2, the equestrian metaphor 'whether the land can be bitted and broken to that purpose is not proven' characterizes the desert as",
+              "choices": [
+                "a fragile agricultural meadow ruined by reckless cattle ranching",
+                "a profitable frontier pasture waiting patiently for eastern settlers",
+                "an untamed, resistant force that refuses easy human domestication",
+                "a gentle valley easily shaped by modern irrigation canals and fences"
+              ],
+              "key": "C",
+              "rationale": "Comparing the terrain to a wild horse resisting bit and bridle portrays the arid Southwest as fiercely autonomous and hostile to human subjugation.",
+              "distractorNotes": {
+                "A": "Cattle overgrazing is never discussed in this paragraph.",
+                "B": "Austin explicitly questions whether the land can ever be tamed to support settled agriculture.",
+                "D": "The metaphor stresses stubborn resistance rather than ease of taming."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc03",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "What stylistic effect does Austin's inverted syntax in 'Void of life it never is, however dry the air and villainous the soil' produce at the close of paragraph 2?",
+              "choices": [
+                "It softens her critique with apologetic phrasing.",
+                "It confuses the reader about whether plants survive inside dry alkali valleys.",
+                "It mimics the casual conversational idioms spoken by gold prospectors in Death Valley.",
+                "It fronts the negated misconception ('Void of life') to deliver an emphatic rebuttal."
+              ],
+              "key": "D",
+              "rationale": "Placing 'Void of life' first before 'it never is' spotlights the false stereotype of barrenness only to knock it down decisively.",
+              "distractorNotes": {
+                "A": "The inversion is bold and declarative rather than tentative or apologetic.",
+                "B": "The statement is crystal clear in affirming that the land is never devoid of life.",
+                "C": "The formal inverted cadence sounds literary and authoritative, not like casual prospector slang."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc04",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "In paragraph 3 ('This is the nature of that country...'), Austin organizes her geological portrait primarily by",
+              "choices": [
+                "comparing California mining profits with Colorado silver",
+                "recounting a chronological rescue expedition across Death Valley during a summer flood",
+                "cataloguing landforms, alkali lakes, and terrain to show the region's fierce character",
+                "arguing inductively that volcanic eruptions caused the Sierra Nevada snow-line to recede"
+              ],
+              "key": "C",
+              "rationale": "Austin moves systematically across hills, sun-glared plains, dry lakes, alkaline marshes, and miniature canyons to make the arid landscape's harsh beauty tangible.",
+              "distractorNotes": {
+                "B": "No rescue expedition narrative occurs anywhere in paragraph 3.",
+                "A": "Mining profits and Colorado silver are never mentioned in the excerpt.",
+                "D": "She credits wind and sudden storms—not receding volcanoes—with sculpting the hills."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc05",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "Which pairing best captures Austin's overall attitude toward the arid Southwest in Passage 1?",
+              "choices": [
+                "Unsentimental honesty tempered by deep, magnetic fascination",
+                "Bitter dread warning eastern travelers never to cross the mountain passes",
+                "Clinical detachment mixed with impatience toward local Indigenous folklore",
+                "Playful satire mocking romantic nineteenth-century landscape painters"
+              ],
+              "key": "A",
+              "rationale": "Austin candidly calls the soil 'villainous' and water 'brackish' yet marvels at 'chrome and vermilion' hills and concludes it is 'a land that once visited must be come back to inevitably.'",
+              "distractorNotes": {
+                "C": "She explicitly respects Indigenous naming ('the Indian's is the better word') and writes with vivid lyrical engagement.",
+                "B": "Rather than warning readers away in dread, she insists the region draws visitors irresistibly back.",
+                "D": "Her tone toward the landscape is reverent and austere, not satiric."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc06",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "In paragraph 4, Austin writes 'A land of lost rivers, with little in it to love; yet a land that once visited must be come back to inevitably.' This sentence functions rhetorically to",
+              "choices": [
+                "admit earlier geological notes exaggerated harshness",
+                "concede the desert's forbidding surface while asserting its haunting allure",
+                "prove that scarce desert springs make permanent human settlement impossible",
+                "explain why eastern publishers refused to print maps of Death Valley"
+              ],
+              "key": "B",
+              "rationale": "By granting openly that the country offers 'little in it to love,' Austin bolsters her credibility before asserting the paradoxical hold it exerts over anyone who experiences it.",
+              "distractorNotes": {
+                "A": "She reaffirms harshness ('lost rivers', 'little... to love') rather than walking it back.",
+                "C": "Paragraph 2 already affirmed Indigenous habitation across the region.",
+                "D": "Eastern publishers and map printing decisions are never mentioned."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc07",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "In paragraph 4, how does repeating the sentence opener 'Here you find... Here are... Here you have...' reinforce the paragraph's structure?",
+              "choices": [
+                "It builds a cumulative catalog of environmental extremes across one place.",
+                "It traces an exact east-to-west train timetable between coastal California towns.",
+                "It contrasts four legal water-rights jurisdictions.",
+                "It signals a humorous shift from natural history into frontier tall tales."
+              ],
+              "key": "A",
+              "rationale": "The anaphoric 'Here...' frames link heat sinks and frost-tinged mesas, heavy winds and breathless calms, drought and cloudbursts into one paradoxical ecosystem.",
+              "distractorNotes": {
+                "B": "No train timetable or coastal cities appear in paragraph 4.",
+                "C": "Legal jurisdictions are never discussed; paragraph 2 noted 'Not the law, but the land sets the limit.'",
+                "D": "The tone remains austere and evocative rather than humorous."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc08",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "In the final paragraph, Austin explains that 'This is the country of three seasons... and the land sets its seasons by the rain' mainly to help eastern readers",
+              "choices": [
+                "memorize exact monthly rainfall totals needed for commercial wheat planting",
+                "predict exact dates Gulf hurricanes cross California",
+                "abandon temperate four-season assumptions when reading arid ecology",
+                "conclude that winter snow never falls anywhere inside California's interior"
+              ],
+              "key": "C",
+              "rationale": "Replacing temperate four-season categories with rain-driven cycles teaches outside readers to understand the desert on its own ecological terms rather than imposed eastern grids.",
+              "distractorNotes": {
+                "A": "No rainfall totals or commercial wheat-planting guidelines appear in paragraph 5.",
+                "B": "Austin explicitly notes the months are 'only approximate' rather than predictable storm dates.",
+                "D": "She directly mentions the land 'drinking its scant rain and scanter snows.'"
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc09",
+              "stimulusId": "elang-mixed-1-s1",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "In paragraph 3, why does Austin mention 'essays in miniature at the famed, terrible Grand Cañon'?",
+              "choices": [
+                "To prove the Grand Canyon sits near the Sierras",
+                "To anchor unfamiliar desert erosion in a landmark readers already picture",
+                "To criticize eastern tourists who prefer Arizona canyons over California deserts",
+                "To launch a lengthy geological dispute over how rivers carve sandstone cliffs"
+              ],
+              "key": "B",
+              "rationale": "Referencing a famous monumental landmark gives distant readers an immediate visual anchor for the scale and dramatic wind-and-storm sculpting of lesser-known desert edges.",
+              "distractorNotes": {
+                "A": "She notes you reach the Grand Canyon only 'if you keep on long enough,' not that it lies closer than Death Valley.",
+                "C": "Tourists are neither mentioned nor criticized in the passage.",
+                "D": "The allusion occupies one closing sentence rather than launching a lengthy geological dispute."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc10",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.1.STRATEGIC_INTRODUCTIONS"
+              ],
+              "prompt": "In Passage 2, how do sentences [1] and [2] work together to open the opinion article?",
+              "choices": [
+                "They narrate the writer's personal career building custom oak cabinets in a basement workshop.",
+                "They quote classical economists to define municipal budget formulas before introducing tools.",
+                "They blame renters for refusing to buy carpentry gear.",
+                "They pair a familiar everyday image with a stark statistic on wasteful duplication."
+              ],
+              "key": "D",
+              "rationale": "Inviting readers into their own closet ('cordless power drill... less than twenty minutes') followed immediately by the 'more than 99% idle' figure hooks general readers and establishes clear exigence.",
+              "distractorNotes": {
+                "B": "No historical economists or budget formulas appear in sentences [1] and [2].",
+                "C": "Renters appear later in sentence [7] as constructive beneficiaries, not objects of blame.",
+                "A": "No personal woodworking biography appears in the opening."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc11",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Should the writer keep or delete sentence [5] ('In 2019, a major hardware conglomerate opened three automated distribution warehouses in Nevada')?",
+              "choices": [
+                "Keep it, because warehouse automation demonstrates why individual renters rarely own saws.",
+                "Delete it, because corporate warehouses distract from local tool lending.",
+                "Keep it, because Nevada balances suburban garages.",
+                "Delete it, because 2019 occurred before lithium batteries were used in power drills."
+              ],
+              "key": "B",
+              "rationale": "Sentence [5] inserts an unrelated corporate logistics fact between how patrons borrow tools ([4]) and local retailers' concerns ([6]), breaking paragraph cohesion.",
+              "distractorNotes": {
+                "A": "Automated distribution warehouses have no logical connection to tool-library borrowing mechanics.",
+                "C": "Geographic trivia unrelated to the claim does not strengthen an opinion essay.",
+                "D": "Lithium-ion cordless drills were widespread long before 2019; irrelevance is the real flaw."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc12",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "What rhetorical move do sentences [6] and [7] accomplish together in Passage 2?",
+              "choices": [
+                "They prove that independent hardware shops should merge directly with public book libraries.",
+                "They concede that tool-lending libraries force small hardware stores to close within two years.",
+                "They anticipate local merchants' fears and answer with retail evidence.",
+                "They shift the essay's main focus from neighborhood tool lending to national supply chains."
+              ],
+              "key": "C",
+              "rationale": "Voicing retailers' concern about lost sales ([6]) and countering with steadier consumable revenue—screws, paint, sandpaper ([7])—turns a likely local opponent into a beneficiary.",
+              "distractorNotes": {
+                "A": "Merging private stores with public libraries is never suggested.",
+                "B": "Sentence [7] reports steadier revenue rather than store closures.",
+                "D": "Both sentences remain focused squarely on local neighborhood stores beside tool libraries."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc13",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "In sentence [9], the opening phrase 'In addition to cutting household expenses and lowering solid waste' serves primarily to",
+              "choices": [
+                "echo earlier savings and waste claims while introducing repair mentoring",
+                "contradict the environmental claim made immediately beforehand in sentence [8]",
+                "repeat the exact liability hurdles that will be addressed later in sentence [11]",
+                "signal that repair clinics replace borrowing tools as the library's only funded service"
+              ],
+              "key": "A",
+              "rationale": "The idea-echo transition ties together household savings ([4]/[7]) and landfill reduction ([8]) cleanly before launching the community-mentorship dimension.",
+              "distractorNotes": {
+                "B": "Sentence [9] extends rather than contradicts sentence [8]'s landfill point.",
+                "C": "Liability and storage hurdles first appear in sentence [11], not sentence [9].",
+                "D": "Repair clinics supplement tool lending ('In addition to') rather than replacing it."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc14",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.4.RHETORICAL_PUNCTUATION_MODIFIERS"
+              ],
+              "prompt": "In sentence [3], why does the writer set off 'community workshops operating much like public book branches' with paired em-dashes?",
+              "choices": [
+                "To spotlight a defining analogy making an unfamiliar civic model clear",
+                "To bury an unimportant technical footnote that casual readers can ignore",
+                "To correct a subject-verb agreement mistake between 'libraries' and 'helping'",
+                "To separate two unrelated independent clauses without using a conjunction"
+              ],
+              "key": "A",
+              "rationale": "The appositive between em-dashes immediately clarifies an unfamiliar institution ('tool-lending libraries') by linking it emphatically to a beloved civic analog ('public book branches').",
+              "distractorNotes": {
+                "C": "The plural subject 'Tool-lending libraries' already agrees cleanly with 'are helping.'",
+                "B": "Em-dashes emphasize clarifying definitions rather than hiding footnotes.",
+                "D": "The enclosed words form a noun-phrase appositive, not an independent clause."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc15",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "The writer wants to add the following sentence to Passage 2: 'One municipal survey found that 74% of borrowers repaired an appliance or piece of furniture they would otherwise have thrown away.' Where should this sentence be placed?",
+              "choices": [
+                "After sentence [12], to introduce a new objection about municipal liability insurance",
+                "Before sentence [1], to establish suburban garage habits before mentioning power drills",
+                "Immediately after sentence [6], to illustrate why hardware merchants feared declining sales",
+                "After sentence [8], to back the landfill-reduction claim with concrete data"
+              ],
+              "key": "D",
+              "rationale": "Sentence [8] argues that borrowing specialty tools keeps discarded items out of landfills; adding the 74% repair-instead-of-discard survey right after [8] anchors that claim in hard data.",
+              "distractorNotes": {
+                "B": "Placing borrower statistics before introducing tool libraries leaves 'borrowers' without an antecedent.",
+                "C": "Repairing discarded furniture does not explain hardware retailers' fear of lost drill sales.",
+                "A": "The survey addresses waste reduction, not liability insurance, and weakens the closing if tacked on after sentence [12]."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc16",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.4.GRAMMAR_MECHANICS_REVISION"
+              ],
+              "prompt": "Suppose the writer revises sentence [10] for tighter phrasing. Which version preserves all meaning without redundancy or awkward modifiers?",
+              "choices": [
+                "By teaching neighbors drywall patching and also rewiring lamps, instruction videos are totally replaced by confidence.",
+                "Teaching a neighbor how to patch drywall or rewire a lamp builds practical confidence no video can match.",
+                "Practical confidence, teaching a neighbor to patch drywall or rewire a lamp, replaces every online video completely.",
+                "Because instruction videos never teach practical skills, neighbors who patch drywall gain confidence easily."
+              ],
+              "key": "B",
+              "rationale": "Cutting 'fully replace' and tightening the clause yields an active, rhythmic sentence preserving both concrete repairs and the contrast against passive videos.",
+              "distractorNotes": {
+                "A": "Contains a dangling modifier ('instruction videos' are not teaching neighbors) and overstates 'totally replaced.'",
+                "C": "Misplaces the modifier so 'Practical confidence' appears to be teaching a neighbor, and overstates 'every video completely.'",
+                "D": "Drops the lamp-rewiring detail and distorts the original by claiming videos 'never teach practical skills.'"
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc17",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.1.RHETORICAL_REVISIONS"
+              ],
+              "prompt": "Why does the writer include sentence [11] ('Running a lending shop requires dedicated storage space, routine safety inspections, and liability waivers...') right near the end of the draft?",
+              "choices": [
+                "To warn city councils that insurance costs make tool libraries too risky to fund",
+                "To show pragmatic awareness of operational duties while affirming their affordability",
+                "To argue that retired volunteer mentors should pay municipal storage rent personally",
+                "To shift the audience from civic taxpayers to commercial tool-insurance brokers"
+              ],
+              "key": "B",
+              "rationale": "Candidly acknowledging storage, safety inspections, and waivers before noting that 'modest city grants easily cover' them shows practical foresight and builds civic ethos.",
+              "distractorNotes": {
+                "A": "Sentence [11] explicitly argues these hurdles are 'easily' covered by modest grants, not prohibitive.",
+                "C": "Asking retired volunteers to pay rent is never proposed.",
+                "D": "The mention of city grants keeps the focus squarely on municipal funding and civic readers."
+              }
+            },
+            {
+              "id": "elang-mixed-1-mc18",
+              "stimulusId": "elang-mixed-1-s2",
+              "topics": [
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "Sentence [12] ('In short, tool libraries lend tools and save money for many residents') ends Passage 2 abruptly with hollow repetition. Which revision provides the strongest concluding synthesis?",
+              "choices": [
+                "Ultimately, tool lending libraries are useful community places that offer saws, sewing machines, and workshops.",
+                "In conclusion, power drills sit idle 99% of the time while hardware stores sell screws and sandpaper to renters.",
+                "Therefore, every suburban homeowner should immediately donate all personal lawnmowers to city hall.",
+                "By turning idle gadgets into shared civic assets, tool libraries rebuild both household thrift and neighborly self-reliance."
+              ],
+              "key": "D",
+              "rationale": "This closing echoes the opening 'idle' drill motif cleanly and broadens the draft into a resonant civic takeaway uniting thrift, sustainability, and neighborly skill.",
+              "distractorNotes": {
+                "B": "Mechanically recycles two earlier facts without adding synthetic insight.",
+                "C": "Overreaches into a coercive mandate ('donate all personal lawnmowers') unsupported by the essay.",
+                "A": "Flatly lists items already named in sentence [4] without widening implications."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

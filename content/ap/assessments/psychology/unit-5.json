@@ -1,0 +1,497 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Mental and Physical Health",
+  "author": "psy-units-author",
+  "directions": "This Unit 5 practice test contains 15 multiple-choice questions (20 minutes) and 1 Article Analysis Question (AAQ, 7 points, 25 minutes; 45 minutes total). No calculator is permitted. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-u5-f1",
+      "alt": "Line graph of General Adaptation Syndrome physiological resistance index (0 to 100) across Days 0 to 21 of an unrelieved stressor. Normal baseline is a dashed horizontal line at 50. During Stage 1 Alarm (Days 0 to 4), resistance dips to 34 on Day 2 before climbing; during Stage 2 Resistance (Days 4 to 15), it plateaus near 78 on Days 7 to 10; during Stage 3 Exhaustion (Days 15 to 21), it drops steeply to 22 on Day 21.",
+      "caption": "Physiological resistance trajectory across the three stages of General Adaptation Syndrome (GAS)."
+    },
+    {
+      "id": "psy-u5-f2",
+      "alt": "Bar chart of simulated 8-week trial post-treatment generalized anxiety symptom scores (0 to 40 scale, mean plus or minus 1 SD, lower indicates fewer symptoms): Waitlist Control 26.4 plus or minus 4.1, Mindful Walking 21.8 plus or minus 4.4, and Cognitive-Behavioral Therapy 14.2 plus or minus 3.8.",
+      "caption": "Simulated 8-week trial: post-treatment generalized anxiety scores (±1 SD) across three conditions."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-u5-s1",
+      "title": "Physiological Adaptation Under Chronic Stress",
+      "text": "Health psychologists modeled physiological stress resistance across 21 consecutive days of an unrelieved environmental stressor using Hans Selye's General Adaptation Syndrome (GAS) framework.",
+      "figureIds": [
+        "psy-u5-f1"
+      ]
+    },
+    {
+      "id": "psy-u5-s2",
+      "title": "Simulated Study Summary: Cognitive-Behavioral Therapy vs. Mindful Walking for Generalized Anxiety",
+      "text": "Note: This is an original simulated peer-reviewed study summary created for practice.\n\nBackground: Clinical psychologists conducted an 8-week trial to test whether weekly group Cognitive-Behavioral Therapy (CBT) reduces generalized anxiety symptoms more effectively than structured Mindful Walking or a Waitlist Control condition.\n\nParticipants and Sampling: Ninety adult outpatients (ages 21–58, meeting DSM-5-TR criteria for generalized anxiety disorder, baseline mean anxiety score = 27.5 on a 0–40 clinical inventory) were recruited via referrals from three urban community health clinics. Before enrollment, an Institutional Review Board (IRB) reviewed the clinical safety protocol, and every participant gave written informed consent, including assurance that Waitlist Control participants would receive full CBT free of charge immediately after the 8-week trial ended.\n\nProcedure and Measures: Using concealed random assignment, 30 patients entered each condition: (1) CBT (eight weekly 60-minute therapist-led sessions targeting catastrophic appraisal and graded worry exposure), (2) Mindful Walking (eight weekly 60-minute group brisk walks focusing on breath awareness), or (3) Waitlist Control (routine primary care only). At Week 8, independent clinicians who did NOT know which condition each patient had received interviewed every participant using the 20-item Generalized Anxiety Symptom Inventory (0–40 scale; higher totals indicate more severe daily worry, muscle tension, and sleep disruption). Six participants dropped out before Week 8 (2 from CBT, 3 from Mindful Walking, 1 from Waitlist).\n\nResults: At Week 8, post-treatment anxiety means were 26.4 (SD = 4.1) for Waitlist Control, 21.8 (SD = 4.4) for Mindful Walking, and 14.2 (SD = 3.8) for CBT. Statistical tests showed CBT reduced symptoms significantly more than both Waitlist Control (p < 0.001) and Mindful Walking (p = 0.003); Mindful Walking also outperformed Waitlist Control (p = 0.024). Researchers concluded that CBT offers substantial clinical relief for generalized anxiety.",
+      "figureIds": [
+        "psy-u5-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-u5-mc01",
+              "prompt": "According to the General Adaptation Syndrome (GAS) graph, by how many resistance index points does physiological resistance drop from its peak during the Resistance phase (Day 7) to Day 21 in the Exhaustion phase?",
+              "choices": [
+                "22 points",
+                "28 points",
+                "44 points",
+                "56 points"
+              ],
+              "key": "D",
+              "rationale": "At Day 7 (Resistance plateau), the index peaks at 78; by Day 21 (Exhaustion), it falls to 22, a drop of 78 − 22 = 56 points.",
+              "distractorNotes": {
+                "A": "Reads only the Day 21 exhaustion endpoint without subtracting it from the Day 7 resistance peak of 78.",
+                "B": "Measures the drop below the normal baseline of 50 (50 − 22) rather than from the Resistance peak of 78.",
+                "C": "Computes the rise from the Alarm dip (34) to the Resistance peak (78) instead of the subsequent Exhaustion decline."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ],
+              "stimulusId": "psy-u5-s1"
+            },
+            {
+              "id": "psy-u5-mc02",
+              "prompt": "During Days 1 to 2 of the graph (Stage 1: Alarm), which physiological system immediately releases epinephrine and cortisol to mobilize energy reserves?",
+              "choices": [
+                "Sympathetic nervous system and the HPA stress axis",
+                "Cerebellar motor circuits inhibiting autonomic arousal",
+                "Parasympathetic vagal brake slowing glucose release",
+                "Pineal melatonin surge promoting slow-wave deep sleep"
+              ],
+              "key": "A",
+              "rationale": "During Selye's Alarm stage, the sympathetic nervous system and HPA axis trigger epinephrine and cortisol release to mobilize glucose and blood flow toward immediate coping.",
+              "distractorNotes": {
+                "B": "The cerebellum coordinates balance and skilled movement rather than neuroendocrine stress responses.",
+                "C": "Parasympathetic activation restores calm after danger passes rather than driving initial alarm mobilization.",
+                "D": "Melatonin governs circadian sleep onset rather than acute emergency stress mobilization."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH",
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ],
+              "stimulusId": "psy-u5-s1"
+            },
+            {
+              "id": "psy-u5-mc03",
+              "prompt": "Why does prolonged exposure entering Stage 3 (Exhaustion, Days 16–21) heighten vulnerability to viral infections and cardiovascular strain?",
+              "choices": [
+                "Exhaustion only occurs when stressors are framed as minor daily hassles",
+                "The body permanently stops producing any autonomic neurotransmitters",
+                "Chronic cortisol suppresses immune cells and strains blood vessels over time",
+                "Stress hormones turn off sensory transduction across the retina and cochlea"
+              ],
+              "key": "C",
+              "rationale": "Sustained cortisol release over weeks suppresses immune cells (such as lymphocytes) and elevates blood pressure and inflammation, increasing susceptibility to illness during Exhaustion.",
+              "distractorNotes": {
+                "A": "Unrelieved major or chronic stressors deplete physiological resources and lead into exhaustion.",
+                "B": "Exhaustion reflects chronic physiological wear and immune suppression rather than complete cessation of neurotransmitter synthesis.",
+                "D": "Chronic stress impairs immune and cardiovascular function without halting basic visual or auditory transduction."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ],
+              "stimulusId": "psy-u5-s1"
+            },
+            {
+              "id": "psy-u5-mc04",
+              "prompt": "After losing a beloved home in a wildfire, a community volunteer reports developing deeper gratitude for family relationships, stronger personal empathy, and a clearer sense of life purpose two years later. Which positive-psychology concept describes this outcome?",
+              "choices": [
+                "Cognitive avoidance coping",
+                "Learned helplessness",
+                "Hedonic adaptation neutrality",
+                "Post-traumatic growth"
+              ],
+              "key": "D",
+              "rationale": "Post-traumatic growth refers to positive psychological changes—such as deeper appreciation for life, stronger relationships, and renewed personal strength—emerging through struggling with severe adversity.",
+              "distractorNotes": {
+                "A": "Avoidance coping ignores distressing emotions rather than fostering deeper relationships and renewed purpose.",
+                "B": "Learned helplessness involves passive resignation after uncontrollable adversity rather than constructive psychological growth.",
+                "C": "Hedonic adaptation describes returning to one's prior baseline happiness rather than emerging with strengthened meaning and empathy."
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            },
+            {
+              "id": "psy-u5-mc05",
+              "prompt": "In an experiment, participants randomly assigned to write down three specific events they felt grateful for each evening for four weeks reported higher subjective well-being than participants who listed three daily chores (p = 0.012). Why was listing daily chores a strong control condition?",
+              "choices": [
+                "It eliminated the need for IRB ethics review or participant debriefing",
+                "It matched daily writing time and reflection without activating gratitude",
+                "It guaranteed stratified random sampling across every demographic group",
+                "It prevented volunteers from knowing they were in a psychology study"
+              ],
+              "key": "B",
+              "rationale": "An active neutral control (listing daily chores) matches time spent writing and journaling attention, isolating gratitude itself as the cause of the well-being increase.",
+              "distractorNotes": {
+                "A": "Control conditions never waive ethical requirements such as IRB oversight or debriefing.",
+                "C": "A control task isolates the active ingredient within the sample rather than changing how participants were sampled.",
+                "D": "Informed consent ensures participants know they are in a study; matching activity controls for writing effort, not awareness of participation."
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            },
+            {
+              "id": "psy-u5-mc06",
+              "prompt": "A violinist loses track of time for two hours while rehearsing a challenging concerto passage that perfectly matches her skill level—neither boringly easy nor overwhelmingly hard. Which positive-psychology state is she experiencing?",
+              "choices": [
+                "Flow state",
+                "Type A hostility",
+                "Dissociative fugue",
+                "Rumination"
+              ],
+              "key": "A",
+              "rationale": "Mihaly Csikszentmihalyi defined flow as a deeply focused, intrinsically rewarding state of immersion occurring when task challenge matches high personal skill.",
+              "distractorNotes": {
+                "B": "Type A hostility involves chronic impatience and anger linked to cardiovascular risk, not joyful absorption.",
+                "C": "Dissociative fugue is a rare clinical loss of autobiographical identity involving unexpected travel, not focused creative mastery.",
+                "D": "Rumination passively replays negative distress rather than creating energized, skillful immersion."
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            },
+            {
+              "id": "psy-u5-mc07",
+              "prompt": "A clinician evaluates an adult experiencing persistent insomnia, loss of pleasure, and heavy drinking that both began six months ago. When diagnosing both major depressive disorder and alcohol use disorder in the same patient, which clinical concept applies?",
+              "choices": [
+                "Spontaneous remission",
+                "Comorbidity",
+                "Diagnostic stigmatization",
+                "Diathesis protection"
+              ],
+              "key": "B",
+              "rationale": "Comorbidity refers to the simultaneous occurrence of two or more diagnosable psychological or medical disorders in the same individual.",
+              "distractorNotes": {
+                "A": "Spontaneous remission means symptom recovery without formal treatment, not simultaneous diagnoses.",
+                "C": "Stigma involves negative social labeling rather than the clinical co-occurrence of two distinct disorders.",
+                "D": "Diathesis denotes underlying vulnerability rather than the co-existence of two diagnosed conditions."
+              },
+              "topics": [
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS"
+              ]
+            },
+            {
+              "id": "psy-u5-mc08",
+              "prompt": "According to the diathesis-stress model of psychological disorders, why might one sibling with a genetic vulnerability to depression develop a depressive episode while an identical twin with the same genes does not?",
+              "choices": [
+                "Childhood cultural norms cause disorders without any biological contribution",
+                "Genetic predispositions inevitably produce disorders regardless of life events",
+                "Biological vulnerability interacts directly with severe environmental stress",
+                "Diagnostic manuals classify identical twins into mutually exclusive categories"
+              ],
+              "key": "C",
+              "rationale": "The diathesis-stress model explains that inherited or biological vulnerability (diathesis) combines with triggering environmental stressors to produce psychological disorders.",
+              "distractorNotes": {
+                "A": "Ignoring biological vulnerability omits the diathesis half of the diathesis-stress framework.",
+                "B": "Deterministic genetics contradicts the diathesis-stress model, which explicitly requires environmental interaction.",
+                "D": "Diagnostic criteria evaluate each individual's symptoms independently rather than barring shared diagnoses."
+              },
+              "topics": [
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS",
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-u5-mc09",
+              "prompt": "Before labeling an unusual behavior as a psychological disorder under DSM-5-TR standards, clinicians evaluate whether the behavior is atypical, causes significant distress, and impairs daily functioning. Why is cultural context essential during this evaluation?",
+              "choices": [
+                "Normative expressions of grief or faith vary substantially across cultures",
+                "Cultural norms prevent clinicians from ever using structured diagnostic interviews",
+                "Cultural context replaces the need to check biological or cognitive symptoms",
+                "Disorders exist strictly in Western industrialized nations and nowhere else"
+              ],
+              "key": "A",
+              "rationale": "Assessing whether behavior deviates from cultural norms prevents misdiagnosing culturally sanctioned rituals, mourning practices, or communication styles as psychopathology.",
+              "distractorNotes": {
+                "B": "Clinicians use culturally informed structured interviews to improve diagnostic validity rather than abandoning assessment.",
+                "C": "The biopsychosocial approach integrates cultural context alongside biological and psychological evidence rather than discarding them.",
+                "D": "Major conditions like schizophrenia and depression appear worldwide, though symptom expression varies culturally."
+              },
+              "topics": [
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS"
+              ]
+            },
+            {
+              "id": "psy-u5-mc10",
+              "prompt": "For nine months, an office worker experiences unwanted, intrusive thoughts that he accidentally left the stove burning and feels compelled to drive home four times every morning to check each knob in a strict sequence. Which disorder best matches this symptom pattern?",
+              "choices": [
+                "Generalized anxiety disorder",
+                "Obsessive-compulsive disorder",
+                "Situational specific phobia",
+                "Agoraphobic panic disorder"
+              ],
+              "key": "B",
+              "rationale": "OCD is defined by recurrent, distressing intrusive thoughts (obsessions) paired with repetitive behaviors or mental rituals (compulsions) performed to temporarily relieve anxiety.",
+              "distractorNotes": {
+                "A": "GAD involves diffuse, free-floating worry across many life domains rather than specific intrusive obsessions neutralized by rigid rituals.",
+                "C": "Specific phobia entails an intense, circumscribed fear and avoidance of a particular object or situation rather than compulsive checking cycles.",
+                "D": "Panic disorder features sudden, brief surges of intense physical terror and fear of future panic attacks, not checking rituals."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-u5-mc11",
+              "prompt": "A 24-year-old experiences persistent auditory hallucinations and fixed false beliefs that radio towers are broadcasting his private thoughts, alongside flat emotional expression and social withdrawal. In schizophrenia spectrum classification, how are these symptoms grouped?",
+              "choices": [
+                "Hallucinations and flat affect indicate bipolar mania rather than psychosis",
+                "Hallucinations and delusions are negative symptoms; flat affect and withdrawal are positive symptoms",
+                "Hallucinations and delusions are positive symptoms; flat affect and withdrawal are negative symptoms",
+                "All four features are classified exclusively as somatic dissociative symptoms"
+              ],
+              "key": "C",
+              "rationale": "Positive symptoms add abnormal experiences (hallucinations, delusions, disorganized speech), whereas negative symptoms reflect an absence or reduction of typical emotional and motivational functioning (flat affect, avolition).",
+              "distractorNotes": {
+                "A": "Mania centers on elevated expansive mood, racing grandiosity, and decreased need for sleep, not persistent flat affect.",
+                "B": "Reverses the clinical terminology: 'positive' means added abnormal experiences, whereas 'negative' means diminished normal functions.",
+                "D": "Psychotic hallucinations, delusions, and flat affect define schizophrenia spectrum disorders, not dissociative amnesia or fugue."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-u5-mc12",
+              "prompt": "How does Bipolar I disorder differ clinically from Major Depressive Disorder?",
+              "choices": [
+                "Bipolar I is diagnosed solely when symptoms follow severe trauma",
+                "Bipolar I includes at least one distinct manic episode with high energy",
+                "Bipolar I never involves episodes of depressed mood or fatigue",
+                "Major Depressive Disorder lasts strictly less than 48 hours per episode"
+              ],
+              "key": "B",
+              "rationale": "While Major Depressive Disorder involves unipolar depressive episodes, Bipolar I requires at least one full manic episode characterized by abnormally elevated or irritable mood, grandiosity, impulsivity, and decreased need for sleep.",
+              "distractorNotes": {
+                "A": "Trauma-triggered intrusions and hyperarousal characterize PTSD rather than manic episodes.",
+                "C": "Most individuals with Bipolar I experience major depressive episodes in addition to mania.",
+                "D": "Major Depressive Disorder requires persistent symptoms lasting at least two consecutive weeks."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-u5-mc13",
+              "prompt": "A therapist helps a client with fear of elevators build a ranked anxiety hierarchy—from looking at an elevator photo to riding ten floors alone—while practicing slow diaphragmatic breathing at each step until fear subsides. Which behavioral therapy technique is used?",
+              "choices": [
+                "Systematic desensitization",
+                "Psychodynamic free association",
+                "Aversive conditioning",
+                "Electroconvulsive therapy (ECT)"
+              ],
+              "key": "A",
+              "rationale": "Systematic desensitization applies classical counterconditioning by gradually pairing relaxation responses with progressively more intimidating steps on an anxiety hierarchy.",
+              "distractorNotes": {
+                "B": "Free association explores uncensored spoken thoughts to uncover unconscious conflicts rather than graded exposure with relaxation.",
+                "C": "Aversive conditioning pairs an unwanted habit with an unpleasant stimulus to discourage it, the opposite of pairing relaxation with a feared cue.",
+                "D": "ECT is a biomedical intervention reserved for severe treatment-resistant depression, not graded phobia exposure."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT",
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ]
+            },
+            {
+              "id": "psy-u5-mc14",
+              "prompt": "Selective serotonin reuptake inhibitors (SSRIs) are widely prescribed for depression and anxiety disorders. How do SSRIs alter synaptic transmission in the central nervous system?",
+              "choices": [
+                "They stimulate the adrenal medulla to double circulating cortisol levels",
+                "They permanently destroy postsynaptic serotonin receptors to stop neural firing",
+                "They block reuptake so serotonin stays active in the synapse longer",
+                "They prevent action potentials from traveling along myelinated peripheral axons"
+              ],
+              "key": "C",
+              "rationale": "SSRIs selectively inhibit presynaptic reuptake transporters, leaving released serotonin in the synaptic cleft longer to bind postsynaptic receptors.",
+              "distractorNotes": {
+                "A": "SSRIs modulate synaptic serotonin rather than driving adrenal cortisol surges.",
+                "B": "Blocking postsynaptic receptors describes an antagonist, whereas SSRIs act as indirect agonists increasing synaptic serotonin availability.",
+                "D": "SSRIs target central serotonergic synapses rather than blocking peripheral skeletal motor impulses."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT",
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-u5-mc15",
+              "prompt": "In a small clinic pilot group, six clients completing 10 sessions of cognitive-behavioral therapy recorded final distress ratings of 8, 10, 12, 14, 16, and 18 (on a 0–40 scale). What is the mean distress rating of this group?",
+              "choices": [
+                "10",
+                "11",
+                "12",
+                "13"
+              ],
+              "key": "D",
+              "rationale": "The sum of the six symmetric values is 78, so the mean is 78 / 6 = 13 (matching the median of (12 + 14)/2 = 13).",
+              "distractorNotes": {
+                "A": "Calculates the total range (18 − 8 = 10) instead of the arithmetic mean of the six ratings.",
+                "B": "Underestimates the mean by dropping the highest rating of 18 when averaging the group.",
+                "C": "Selects the third ordered value rather than averaging the middle two values or dividing the total sum by six."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all parts (a)–(g) of the Article Analysis Question clearly in complete sentences. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-u5-fr1",
+              "type": "AAQ",
+              "stimulusId": "psy-u5-s2",
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT",
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ],
+              "prompt": "Refer to the simulated study summary and bar chart comparing CBT, Mindful Walking, and Waitlist Control for generalized anxiety to answer parts (a)–(g).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the research method used in this study and explain the purpose of using outcome interviewers who did not know each participant's group assignment.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the design as a randomized controlled experiment (clinical RCT) AND explains that blind outcome assessors (single-blind assessment) prevent experimenter/observer bias from distorting symptom ratings."
+                    }
+                  ],
+                  "answer": "This study is a randomized controlled experiment (clinical trial). Keeping the Week-8 outcome interviewers unaware of group assignment (blind assessment) prevented experimenter bias from consciously or unconsciously skewing clinical anxiety ratings in favor of CBT.",
+                  "steps": [
+                    "Name randomized controlled experiment and connect blind raters to eliminating experimenter bias."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the operational definition of generalized anxiety symptoms used in this trial.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that generalized anxiety symptoms were operationally defined as the participant's total score (0–40 scale) on the 20-item Generalized Anxiety Symptom Inventory administered by an independent interviewer at Week 8 (with higher totals reflecting greater worry, muscle tension, and sleep disruption)."
+                    }
+                  ],
+                  "answer": "Generalized anxiety symptoms were operationally defined as the participant's score on the 0–40 scale of the 20-item Generalized Anxiety Symptom Inventory administered by an independent clinician at Week 8.",
+                  "steps": [
+                    "Quote the exact scale, item count, and timing from the Procedure paragraph."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compare the post-treatment mean of the CBT group against the Waitlist Control group (including percent reduction or point difference) and interpret the p-value (p < 0.001).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reports the 12.2-point lower mean (14.2 vs. 26.4, a 46.2% reduction relative to Waitlist) AND explains that p < 0.001 (< 0.05) indicates the difference is statistically significant and unlikely to reflect random chance."
+                    }
+                  ],
+                  "answer": "At Week 8, the CBT group averaged 14.2 compared with 26.4 in Waitlist Control—12.2 points lower, or a 46.2% reduction relative to waitlist. Because p < 0.001 is far below 0.05, this symptom reduction is statistically significant and unlikely due to chance.",
+                  "steps": [
+                    "Subtract means (26.4 − 14.2 = 12.2 pts; 12.2 / 26.4 = 46.2%) and interpret p < 0.001."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one APA ethical consideration specifically addressed by offering free CBT to Waitlist Control participants after Week 8, and explain why it matters in clinical research.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies protection from harm / beneficence (or ethical treatment of clinical controls alongside informed consent and IRB review) and explains that offering delayed access to effective therapy prevents withholding care indefinitely from distressed patients."
+                    }
+                  ],
+                  "answer": "Promising free CBT to Waitlist Control patients immediately after the 8-week trial addresses protection from harm (beneficence) and ethical fairness, ensuring distressed clinical volunteers are not permanently denied an effective intervention simply for serving in a control group.",
+                  "steps": [
+                    "Connect waitlist post-trial access directly to protection from harm / ethical clinical care."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one factor in the sample or procedure that limits the generalizability of these findings.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific limitation such as urban community clinic referrals only (excluding adolescents under 21, older adults over 58, or rural populations), modest group sizes (n = 30), or 8-week follow-up without long-term relapse data."
+                    }
+                  ],
+                  "answer": "Generalizability is limited because participants were 90 adults aged 21–58 referred from three urban clinics, so results may not generalize to adolescents, adults over 58, rural communities, or long-term outcomes beyond 8 weeks without follow-up data.",
+                  "steps": [
+                    "Tie sample demographics, setting, or short 8-week duration explicitly to external validity."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain why including the Mindful Walking condition strengthens the researchers' support for CBT beyond what a Waitlist Control alone could establish.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Mindful Walking acts as an active comparison controlling for weekly group social contact, structured activity, and placebo expectancy, so CBT's significant advantage over Mindful Walking (14.2 vs. 21.8, p = 0.003) shows specific therapeutic benefits beyond generic attention or group support."
+                    }
+                  ],
+                  "answer": "Mindful Walking matched weekly 60-minute group contact, routine structure, and expectancy effects; because CBT still outperformed Mindful Walking significantly (14.2 vs. 21.8, p = 0.003), the trial supports CBT's specific cognitive and behavioral mechanisms rather than mere placebo or social-contact effects.",
+                  "steps": [
+                    "Contrast active comparison vs. passive waitlist for ruling out placebo/social-contact confounds."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Apply two core principles of Cognitive-Behavioral Therapy (cognitive restructuring and behavioral exposure) to explain how the CBT group achieved lower anxiety scores.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately explains how cognitive restructuring identifies and challenges maladaptive catastrophic appraisals AND how graded behavioral exposure breaks avoidance cycles through habituation/extinction of anxiety."
+                    }
+                  ],
+                  "answer": "Cognitive restructuring trains clients to recognize and replace maladaptive, catastrophic worry thoughts with realistic appraisals, reducing emotional distress. Graded exposure simultaneously confronts feared situations rather than avoiding them, allowing conditioned anxiety responses to extinguish and building coping self-efficacy.",
+                  "steps": [
+                    "Connect both the 'C' (cognitive restructuring of catastrophic appraisal) and 'B' (graded exposure breaking avoidance) to symptom decline."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Securing Devices",
+  "author": "cybersecurity-author",
+  "summary": "Retrieval-first review of Unit 4: OS hardening and patching, Unix permissions and least privilege, endpoint malware detection, mobile/IoT security, and incident response forensics.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all five recall checks cold before reading the summary sections."
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Convert Unix modes `600`, `640`, `750`, and `755` into symbolic `rwx` strings and state why `777` on a root-owned cron script is critical.",
+          "hint": "Map 4=r, 2=w, 1=x across owner, group, and others.",
+          "answer": "600 is -rw-------, 640 is -rw-r-----, 750 is -rwxr-x---, and 755 is -rwxr-xr-x. Mode 777 (-rwxrwxrwx) on a root-owned cron script is a critical local privilege-escalation flaw because any unprivileged user can overwrite the script and have the cron daemon execute attacker commands with root privileges.",
+          "steps": [
+            "World-writable permissions on automated privileged scripts let unprivileged local accounts tamper with commands executed with elevated rights."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish signature-based detection from behavioral EDR detection and explain how application allow-listing protects fixed-purpose kiosks.",
+          "hint": "Consider how unknown zero-day binaries behave at runtime.",
+          "answer": "Signature-based detection identifies malware by matching known file hashes or byte patterns, so it misses novel or altered zero-day binaries. Behavioral EDR monitors runtime actions—such as suspicious process trees, memory injection, and unexpected outbound connections—to flag malicious behavior without a prior signature. Application allow-listing enforces a default-deny execution rule on fixed-purpose kiosks so only specifically permitted signed executables can run.",
+          "steps": [
+            "Behavioral analytics catch malicious runtime patterns even without known hashes, and default-deny allow-listing prevents unapproved binaries from launching."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u4-c3",
+          "see": "traps-and-patterns",
+          "prompt": "Compare MDM containerization, full-device encryption, and IoT VLAN isolation as endpoint safeguards for mobile and embedded hardware.",
+          "hint": "Focus on devices that leave the perimeter or cannot install host security agents.",
+          "answer": "MDM containerization isolates organizational apps and data from personal use on mobile devices so administrators can enforce policies and selectively wipe work data if a phone is lost or an employee departs. Full-device encryption protects stored data confidentiality when portable hardware is stolen offline. IoT VLAN isolation separates embedded devices that cannot run endpoint security agents onto restricted network segments with strict firewall boundaries.",
+          "steps": [
+            "Mobile endpoints rely on encryption, screen locks, and selective work-container wipe, while agentless IoT hardware requires strict VLAN isolation and unique credentials."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u4-c4",
+          "see": "what-to-know",
+          "prompt": "List the six incident-response lifecycle phases in order and explain why volatile RAM is captured before shutting down a compromised server.",
+          "hint": "Recall order of volatility and containment before eradication.",
+          "answer": "The six incident-response phases in order are Preparation, Detection and Analysis (Identification), Containment, Eradication, Recovery, and Post-Incident Activity (Lessons Learned). Capturing volatile RAM before powering off a compromised server preserves active processes, network sockets, memory-resident malware, and encryption keys that vanish permanently once power is removed.",
+          "steps": [
+            "Following Preparation through Lessons Learned keeps response disciplined; capturing RAM prior to power-off preserves transient processes and keys lost on shutdown."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "Explain why forensic examiners verify SHA-256 hashes of write-blocked disk clones and rebuild compromised hosts from clean images during recovery.",
+          "hint": "Separate evidence integrity from eradication completeness.",
+          "answer": "Matching SHA-256 hashes between a write-blocked original disk and its forensic clone prove bit-for-bit integrity throughout collection and analysis, preserving evidentiary reliability. Rebuilding compromised hosts from clean, verified images during recovery ensures hidden persistence—such as rootkits, altered system binaries, or rogue scheduled tasks—cannot survive partial manual cleanup.",
+          "steps": [
+            "Matching hashes prove forensic copies stayed bit-exact, while clean reimaging removes hidden persistence mechanisms that partial file deletion can miss."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "OS baselines, least privilege, and incident response",
+          "text": "Harden endpoints by removing unnecessary services, enforcing staged timely patching, assigning non-admin daily accounts and non-interactive service shells, and maintaining centralized tamper-resistant log forwarding."
+        },
+        {
+          "type": "table",
+          "caption": "Core endpoint hardening and forensic safeguards.",
+          "head": [
+            "Focus",
+            "Key practice",
+            "Security outcome"
+          ],
+          "rows": [
+            [
+              "Permissions",
+              "Mode `600` on secrets, non-world-writable scripts, RBAC",
+              "Blocks credential theft and local privilege escalation"
+            ],
+            [
+              "Platform integrity",
+              "UEFI Secure Boot, TPM full-disk encryption, MDM",
+              "Blocks bootkits and offline theft exposure"
+            ],
+            [
+              "Forensics & IR",
+              "Isolate NIC, capture RAM, hash cloned disk, reimage",
+              "Limits spread while preserving admissible evidence"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-patterns",
+      "title": "Common traps and patterns",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Immediately pulling the power cord on a compromised server during active investigation.",
+          "fix": "Isolate the network interface first so volatile memory and active socket state can be captured before shutdown."
+        },
+        {
+          "type": "trap",
+          "text": "Resetting only a compromised account's password without revoking active tokens or SSH keys.",
+          "fix": "Invalidate active sessions, refresh tokens, and SSH keys simultaneously during containment."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked conceptual example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An endpoint log shows a standard user editing a `777` maintenance script minutes before a root cron job initiates an unusual outbound connection. Outline containment and root-cause remediation.",
+          "answer": "Containment and evidence preservation: isolate the host from the network without cutting power, capture volatile RAM and open socket data, collect SHA-256-hashed copies of the altered script and system logs, and revoke any credentials or tokens accessible on the host. Root-cause remediation: rebuild the host from a clean image after verifying eradication, lock down the maintenance script to root-only ownership with mode 700 or 750, audit all cron tasks and file permissions, restrict outbound firewall rules to required destinations, and monitor privileged script paths for changes.",
+          "steps": [
+            "Isolating the host and capturing volatile artifacts stops outbound leakage while preserving evidence; durable hardening restricts script permissions, audits scheduled tasks, and closes unnecessary egress ports."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Unit 4 test key",
+              "ref": "key:unit-4"
+            },
+            {
+              "label": "Log & Attack Detection workshop",
+              "ref": "test:fr-log-and-attack-detection"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

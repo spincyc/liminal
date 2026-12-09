@@ -1,0 +1,130 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "fr-literary-argument",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Literary Argument Essay (Q3)",
+  "author": "elit-fr-author",
+  "directions": "This Literary Argument workshop contains 2 open-choice essay prompts (80 minutes total; 40 minutes each—about 6 minutes planning and 34 minutes writing). Select a different work of literary merit for each prompt and build a claim-driven line of reasoning anchored in concrete scenes rather than plot summary. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Literary Argument Essays (Q3)",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Spend about 40 minutes on each Literary Argument prompt. Organize body paragraphs around analytical claims tracing how specific scenes illuminate the work as a whole.",
+          "items": [
+            {
+              "id": "elit-fr-literary-argument-fr1",
+              "type": "LA",
+              "topics": [
+                "ELIT.3.LITERARY_ARGUMENT_THESIS",
+                "ELIT.3.SETTING_SOCIAL_CONTEXT",
+                "ELIT.6.LINE_OF_REASONING_COMPLEXITY",
+                "ELIT.9.SOPHISTICATED_LITERARY_ARGUMENT"
+              ],
+              "prompt": "Physical exile, social ostracism, or psychological estrangement from a home community frequently places a literary character on the margins—yet that outsider vantage point often exposes contradictions the settled community refuses to confront.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Select a novel or play of literary merit in which a character's exile or estrangement from home or community plays a central role—such as The Scarlet Letter, Frankenstein, Silas Marner, Jane Eyre, Hamlet, Wuthering Heights, or another comparable work from your study. Write a well-organized essay analyzing how that character's marginal position illuminates hidden values of the society and contributes to the meaning of the work as a whole. Do not merely summarize the plot.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Presents a defensible claim naming one specific work and estranged character, arguing how their marginal vantage point exposes contradictions in the surrounding society and shapes whole-work meaning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — General Evidence & Summary (1 of 4): Selects a suitable work and character but recounts plot events about being ostracized with minimal analytical interpretation."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Details with Partial Commentary (2 of 4): References concrete scenes of exclusion with uneven commentary that describes the character's loneliness without connecting it deeply to societal values or whole-work meaning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Clear Line of Reasoning & Analysis (3 of 4): Constructs a clear line of reasoning across 2–3 named moments explaining how the character's exile lays bare communal hypocrisy, fear, or moral limits."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Craft-to-Meaning Analysis (4 of 4): Sustains persuasive, cohesive thematic analysis throughout, demonstrating how the character's shifting relationship to the margins resolves or complicates the work's central argument."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Explores complex ethical or structural tensions—such as how exile simultaneously wounds and liberates the outsider into moral independence, or how the community quietly relies on the very outcast it condemns."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis (using Nathaniel Hawthorne's The Scarlet Letter): By banishing Hester Prynne to a cottage on the peninsula's edge while forcing her to wear the scarlet letter in public view, Puritan Boston inadvertently creates an independent moral observer whose quiet charity and radical interior freedom expose the hypocrisy of a community obsessed with outward righteousness.\n\nModel Claim-Driven Outline:\n1. Public Shaming Turned Into Quiet Autonomy (Opening Scaffold & Edge Cottage): Forced onto the scaffold before stern magistrates, Hester refuses to betray her lover and even embroiders the scarlet 'A' with defiant gold thread. Her isolated seaside cottage—situated literally between the ordered town and the untamed forest—embodies her liminal status: excluded from polite society, she gains intellectual distance to question patriarchal dogma that conforming citizens dare not examine.\n2. Contrast With Concealed Guilt Inside the Community (Foil Contrast With Dimmesdale): While open ostracism hardens Hester into honest endurance and practical mercy (causing townspeople eventually to reinterpret 'A' as 'Able'), Arthur Dimmesdale remains revered at the center of Puritan authority yet rots inward from secret hypocrisy. Juxtaposing Hester's visible exile against Dimmesdale's applauded misery exposes how Puritan judgment values public reputation above inward truth.\n3. Voluntary Return and Whole-Work Meaning (Resolution): Even after she is free to leave Boston forever, Hester chooses to return to her cottage and resume the scarlet letter voluntarily as confidante to sorrowing women. Hawthorne uses her enduring marginality to argue that authentic moral wisdom grows not from institutional coercion, but from hard-won empathy forged outside self-righteous consensus.",
+                  "steps": [
+                    "Check Row A: Does your thesis explain BOTH how exile affects the character AND what hidden social contradictions that outsider view exposes?",
+                    "Check Anti-Summary Discipline: Did each body paragraph open with an analytical claim rather than 'First in the book...'?",
+                    "Check Nuance: Did you examine both the real pain of ostracism AND the clarity or freedom gained at the margins?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elit-fr-literary-argument-fr2",
+              "type": "LA",
+              "topics": [
+                "ELIT.3.CHARACTER_DEVELOPMENT_MOTIVES",
+                "ELIT.6.FOILS_CHARACTER_COMPLEXITY",
+                "ELIT.9.SUSPENSE_TRAGIC_COMIC_ARCS",
+                "ELIT.9.SOPHISTICATED_LITERARY_ARGUMENT"
+              ],
+              "prompt": "Many enduring novels and plays center on a character forced to choose between personal conscience and competing loyalties to family, political authority, romantic passion, or inherited tradition.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Choose a novel or play of literary merit in which a character confronts an agonizing conflict between competing loyalties or moral duties—such as Hamlet, Antigone, Othello, Great Expectations, Ethan Frome, The Awakening, or another comparable work from your study. Write a well-organized essay analyzing how the character's struggle and ultimate choice illuminate the meaning of the work as a whole. Do not merely summarize the plot.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Presents a defensible claim identifying one specific work and character caught between rival loyalties, arguing how their struggle and choice reveal an overarching insight about human ethics or society."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — General Evidence & Summary (1 of 4): Identifies an appropriate character and conflict but mainly summarizes what happens without explaining thematic significance."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Details with Partial Commentary (2 of 4): Recalls specific scenes of internal conflict with partial commentary that frames the dilemma simplistically as 'good versus evil.'"
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Clear Line of Reasoning & Analysis (3 of 4): Builds a coherent line of reasoning across 2–3 pivotal scenes analyzing why BOTH competing obligations exert real moral force and how the character's choice shapes meaning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Craft-to-Meaning Analysis (4 of 4): Sustains deep, unified commentary linking character psychology, foil contrasts, and structural turning points directly to the work's resolution and broader theme."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Illuminates irreconcilable moral tension—showing why no clean, cost-free decision exists in the character's world, or how delayed or compromised action reshapes tragic/ironic resonance with lucid prose."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis (using William Shakespeare's Hamlet): Caught between the Ghost's command of filial vengeance and his own humanist demand for moral and epistemological certainty, Hamlet's agonizing hesitation—contrasted sharply against rash foils like Laertes and Fortinbras—exposes a corrupt political world where neither passive reflection nor bloody retaliation can restore justice without destroying the innocent.\n\nModel Claim-Driven Outline:\n1. Competing Demands of Filial Duty and Rational Conscience (Act I–II): Sworn to avenge his father's murder yet suspicious that the Ghost 'May be a devil,' Hamlet cannot simply adopt the feudal revenge code without violating his Wittenberg conscience. Staging The Mousetrap reveals a protagonist trying desperately to verify moral truth before shedding blood—showing that his delay reflects ethical seriousness, not mere cowardice.\n2. Paralysis and Collateral Ruin (Act III Turning Point & Foils): Sparing Claudius at prayer to avoid granting him salvation, then impulsively stabbing Polonius behind the arras moments later, exposes the tragic paradox of Hamlet's dilemma: overthinking stalls deliberate justice while sudden fury slays an innocent bystander and drives Ophelia toward death. Foil Laertes—who storms Elsinore vowing to cut Hamlet's throat 'i' the church'—proves that blind, immediate vengeance is just as easily manipulated by Claudius into poisoned treachery.\n3. Hard-Won Readiness and Tragic Cost (Act V Resolution): Returning from sea with sober acceptance ('the readiness is all'), Hamlet finally fulfills his duty only when Claudius's own plot reveals itself publicly—yet the poisoned blades claim Gertrude, Laertes, and Hamlet himself while foreign soldier Fortinbras inherits Denmark. Shakespeare refuses easy moral triumph, suggesting that within a rotten state, reconciling conscience with political action comes at an inescapable human cost.",
+                  "steps": [
+                    "Check Row A: Does your thesis acknowledge BOTH competing loyalties as genuinely compelling rather than reducing the conflict to simplistic good vs. evil?",
+                    "Check Structural Proof: Did you anchor your reasoning in 2–3 concrete turning points (and foils, where relevant) rather than summarizing the entire plot?",
+                    "Check Whole-Work Meaning: Did you explain what the cost of the character's choice says about human nature, duty, or society as a whole?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

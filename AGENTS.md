@@ -111,19 +111,18 @@ For a coherent ACT bank batch:
   verification. Textbook references identify scope; all instruction and
   exercises are original. Never commit scanned textbook pages or student work.
 
-- Courses for AP® exams (track `ap`, all 13 AP® STEM courses grouped under
-  Mathematics, Computer Science, Physics, and Sciences) follow
+- Courses for AP® exams (track `ap`, 26 AP® courses grouped across 7 discipline
+  groups: Mathematics, Computer Science & Cybersecurity, Physics, Sciences,
+  English, Economics & Business, and History & Social Sciences) follow
   `docs/ap-courses.md`. Four courses (`calculus-ab`, `calculus-bc`,
   `physics-1`, `physics-c-mechanics`, `hasWeekly: true`) carry full 36-week
   weekly coursework through the weekly engine alongside exam preparation; the
-  other nine STEM courses (`precalculus`, `statistics`,
-  `computer-science-principles`, `computer-science-a`, `physics-2`,
-  `physics-c-em`, `biology`, `chemistry`, `environmental-science`,
-  `hasWeekly: false`) provide 36-week course plans plus complete exam-prep
-  suites. Unit tests, practice exams, mixed sets, and free-response sets are
-  `liminal-ap-assessment` documents in `content/ap/assessments/<course>/`,
-  validated by `node tools/check-ap.js [--course <id>] [--complete]` and built
-  by `tools/build-ap.js`. Exam preparation (`ap.html#<course>/prep`, all 13
+  other 22 courses (`hasWeekly: false`) provide 36-week course plans plus
+  complete exam-prep suites. Unit tests, practice exams, mixed sets, and
+  free-response sets are `liminal-ap-assessment` documents in
+  `content/ap/assessments/<course>/`, validated by
+  `node tools/check-ap.js [--course <id>] [--complete]` and built by
+  `tools/build-ap.js`. Exam preparation (`ap.html#<course>/prep`, all 26
   courses) is the course's `prep` block in `content/ap.json`: strategy guides,
   retrieval-first unit reviews (opening with checks before any summary), and
   workshop guides are `liminal-ap-guide` documents in
@@ -135,9 +134,10 @@ For a coherent ACT bank batch:
   student copies and answer keys are separate routes and printouts. Report
   raw points only (no score prediction or conversion), never claim an
   authorized AP course, keep the exact College Board disclaimer on every page
-  and export that shows the marks, and state clearly that paper investigations
-  and sample Performance Task prompts do not replace required hands-on lab work
-  or student-authored Create Performance Task submissions.
+  and export that shows the marks, and state clearly that paper investigations,
+  essay self-scoring rubrics, and sample Performance Task / Business Canvas
+  prompts do not replace required hands-on lab work, teacher scoring, or
+  student-authored project submissions.
 
 - Every page has one Liminal header: its source holds the placeholder
   `<!-- liminal:site-header -->`, which `tools/build.js` replaces with the
@@ -147,7 +147,7 @@ For a coherent ACT bank batch:
   destination and contextual route decisions; `src/app/navigation.js` updates
   the header as hashes change, preserving course/grade context. The build
   inserts these shared scripts and `tools/smoke-static.js` validates the
-  canonical header and assets. Test prep keeps its SAT | ACT switch and views
+  canonical header and assets. Test prep keeps its SAT | PSAT | ACT switch and views
   in a bar beneath, in normal flow. Browsing pages share the palette and type
   in `tokens.css`; the active assessment shell retains its separate theme.
 - The browser app has no module loader; each page loads plain scripts in
@@ -156,7 +156,7 @@ For a coherent ACT bank batch:
     `#directorySearch`, dynamic pathway expansion lists, and
     `images/study-desk.webp`), `styles/home.css`, and `app/home.js` (also
     handling legacy practice-hash redirects). It loads no test banks
-    or progress storage. SAT/ACT module links select `?test=SAT` or `?test=ACT`.
+    or progress storage. SAT/PSAT/ACT module links select `?test=SAT`, `?test=PSAT`, or `?test=ACT`.
   - `practice.html`: the generated catalog, answer signs, template registries
     and Desmos routes (`content/desmos-routes.js`), then `lib/core.js`, `lib/template-mask.js`, `lib/question-identity.js`, `lib/runs.js`,
     `lib/modules.js`, `lib/simulation.js`, `lib/assessment.js`,
@@ -164,7 +164,7 @@ For a coherent ACT bank batch:
     `lib/session-store.js`, `lib/annotations.js`, `lib/line-reader.js`,
     `lib/progress.js`, `lib/review-queue.js`,
     `lib/practice.js`, `lib/analytics.js`, `lib/progress-io.js`,
-    `app/render.js`, `app/test-shell.js`, `app/site.js` (the SAT | ACT
+    `app/render.js`, `app/test-shell.js`, `app/site.js` (the SAT | PSAT | ACT
     switch in the test-prep bar), the views in `app/views/`, then `app/app.js`.
     Stylesheets: `tokens.css`, `app.css`, `test-shell.css`, `math.css`,
     `review.css`, `progress.css`, `test-prep.css`, `brand.css`.

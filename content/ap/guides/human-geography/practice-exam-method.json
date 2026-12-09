@@ -1,0 +1,92 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a full practice exam",
+  "author": "hg-author",
+  "summary": "Evidence-based protocol for running timed AP® Human Geography practice exams, scoring 7-point free-response rubrics honestly, and converting every error into a targeted next review action.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "exam-protocol",
+      "title": "Before, during, and immediately after a timed sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A full practice exam raises performance only when it mimics real exam constraints and routes every miss into active retrieval repair. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Simulate May 2027 timing strictly without a calculator: 60 minutes for Section I (60 five-choice MC), a brief break, then 75 minutes for Section II (3 seven-point FRs paced at 25 minutes each).",
+            "Mark uncertain multiple-choice items with a light '?' in the margin so you distinguish lucky guesses from solid mastery during review.",
+            "Before opening the answer key, predict your raw MC count (out of 60) and raw FR count (out of 21) to calibrate your self-assessment.",
+            "Redo missed MC stems and missed FR subparts cold from memory BEFORE reading explanations, then categorize every miss into one of four actionable error causes below."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Action-routing error log for AP® Human Geography practice exams.",
+          "head": [
+            "Error cause",
+            "How to spot it",
+            "Immediate next task"
+          ],
+          "rows": [
+            [
+              "Vocabulary / model mix-up",
+              "Swapped two related terms (e.g., packing vs. cracking, Rostow vs. Wallerstein)",
+              "Complete the unit review's cold recall checks and write a two-line contrast card"
+            ],
+            [
+              "Scale-of-analysis slip",
+              "Correct concept applied at the wrong scale (national vs. local)",
+              "Redo two scale items in Mixed sets 1–4 and highlight scale words in every stem"
+            ],
+            [
+              "Formula / stimulus misread",
+              "Misread pyramid % axis, forgot to divide NIR by 10, or inverted GII direction",
+              "Drill the formulas table in Geographic Models & Formulas and re-solve quantitative items cold"
+            ],
+            [
+              "Task-verb under-explanation",
+              "Gave a one-sentence Identify when the FR rubric demanded an Explain causal chain",
+              "Rewrite the missed FR subpart using Cause -> Mechanism -> Outcome, then drill the matching FR workshop"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-practice-exam-method-c1",
+          "prompt": "Suppose you score 42/60 raw MC points and 14/21 raw FR points on Practice exam A, losing 4 FR points specifically on Explain subparts that lacked a causal mechanism and 5 MC points in Unit 4 political geography. What are your next two highest-leverage study tasks?",
+          "hint": "Route each specific weakness to its matching review guide and workshop.",
+          "answer": "1. Complete Unit 4 review cold (checking UNCLOS, boundary types, gerrymandering, and devolution) before re-testing with Mixed sets. 2. Read the Free-Response Writing guide on Explain causal chains and rewrite all four missed FR subparts cold, followed by a timed FR workshop set.",
+          "steps": [
+            "Target the weakest content unit (Unit 4 review).",
+            "Target the recurring FR skill gap (Explain causal chains via rewrite + FR workshop)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A (135 min)",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Check Practice exam A answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B later in prep (135 min)",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

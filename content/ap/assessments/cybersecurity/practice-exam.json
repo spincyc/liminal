@@ -1,0 +1,1409 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: full-length May 2027 format",
+  "author": "cybersecurity-author",
+  "directions": "This original Liminal full-length practice exam follows the May 2027 AP® Cybersecurity format: Section I has 60 multiple-choice questions (80 minutes, 70% weight) and Section II has 1 Device Security Analysis free-response question worth 12 practice points (50 minutes, 30% weight). No calculator is permitted. Record raw points by section and unit; Liminal does not convert practice tallies into AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-pe-f1",
+      "alt": "Network diagram of Oakridge College connecting the Internet to Edge Firewall 198.51.100.1, DMZ 198.51.100.0/27 hosting Web/Portal 198.51.100.14, a VPN Gateway, and a Core Switch leading to Faculty VLAN 100 (172.16.10.0/24), Student Labs VLAN 200 (172.16.20.0/24), and Admin DB VLAN 300 (172.16.30.0/25).",
+      "caption": "Oakridge College segmented network topology."
+    },
+    {
+      "id": "cyb-pe-f2",
+      "alt": "Bar chart titled Annual Verified Security Alerts by Control Layer with y-axis from 0 to 100 showing five bars: Physical 14, Network 86, Endpoint 52, Application 68, and Cloud Data 30.",
+      "caption": "Annual verified alerts across five security layers."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-pe-s1",
+      "title": "Oakridge College Annual Security Metrics",
+      "text": "Oakridge College compiles verified annual security alerts across five defensive layers (shown in the bar chart below). The college's risk team also estimates a Single Loss Expectancy (SLE) of $80,000 for a full registrar outage with an Annualized Rate of Occurrence (ARO) of 0.25.",
+      "figureIds": [
+        "cyb-pe-f2"
+      ]
+    },
+    {
+      "id": "cyb-pe-s2",
+      "title": "Oakridge College Core ACL and Topology",
+      "text": "Use the Oakridge College Segmented Network Architecture diagram and the core switch ordered ACL below (evaluated top-down on first match).\n```text\nRule  Action  Proto  Source           Destination       Dst Port\n1     DENY    TCP    172.16.20.0/24   172.16.30.0/25    ANY\n2     ALLOW   TCP    172.16.10.0/24   172.16.30.12/32   443\n3     ALLOW   TCP    ANY              198.51.100.14/32  443\n4     ALLOW   TCP    172.16.20.0/24   172.16.30.12/32   443\n5     DENY    ANY    ANY              ANY               ANY\n```",
+      "figureIds": [
+        "cyb-pe-f1"
+      ]
+    },
+    {
+      "id": "cyb-pe-s3",
+      "title": "Linux Build Server File & Process Snapshot",
+      "text": "```text\nPermissions  Owner    Group    Path\n-rwxr-x---   ci_svc   devops   /opt/ci/deploy.sh\n-rw-r--r--   root     root     /etc/ci/webhook.conf\n-rwx------   root     root     /root/rotate-keys.sh\n-rw-rw-rw-   ci_svc   devops   /var/ci/api-token.env\n```"
+    },
+    {
+      "id": "cyb-pe-s4",
+      "title": "Web Registration API Code & Backup Policy",
+      "text": "```python\n# Handler A\nsql = \"SELECT email FROM students WHERE id = '\" + req.args['sid'] + \"'\"\n# Handler B\nsql = \"SELECT email FROM students WHERE id = %s\"\ncursor.execute(sql, (req.args['sid'],))\n```\nBackup Summary: Nightly encrypted database dumps are written to an off-site immutable vault, while a second copy stays on a local SAN array."
+    },
+    {
+      "id": "cyb-pe-s5",
+      "title": "Device Security Analysis Packet: Library Portal Host `web-lib-01`",
+      "text": "Device: `web-lib-01` (`198.51.100.20`, DMZ Linux host serving Oakridge College's public catalog and connecting to internal DB `172.16.30.8`).\n\nWritten Security Policy Excerpt:\n- Section 1.2: Administrative SSH (TCP 22) to DMZ hosts is permitted only from the Admin VPN subnet `172.16.99.0/28` using key-based authentication and MFA.\n- Section 2.5: Sensitive database credentials must be readable only by their owning service account (`600`), and service accounts must not hold interactive sudo shell rights.\n- Section 3.1: Public web applications must validate ownership on user profile endpoints and hash passwords with unique per-user salts.\n\nActive Firewall Rules on Edge/Core Boundary (Top-Down First Match):\n```\nRule  Action  Proto  Source            Destination        Dst Port\n1     ALLOW   TCP    ANY               198.51.100.20/32   443\n2     ALLOW   TCP    ANY               198.51.100.20/32   22\n3     DENY    TCP    203.0.113.0/24    198.51.100.20/32   22\n4     ALLOW   TCP    198.51.100.20/32  172.16.30.8/32     3306\n5     DENY    ANY    ANY               ANY                ANY\n```\n\nHost Permissions & Account Roles on `web-lib-01`:\n```\n-rw-r--r--  svc_web  staff   /etc/libportal/db-creds.env\n-rwxrwxrwx  root     staff   /usr/local/sbin/cache-clean.sh\nAccount     Role       Shell       MFA       Sudoers\nsvc_web     Service    /bin/bash   Disabled  ALL=(ALL) NOPASSWD\nadmin_lee   Admin      /bin/bash   Enabled   ALL=(ALL) PASSWD\n```\n\nCorrelated Auth, Web, and System Log Excerpt:\n```\n03:11:05 UTC  FW_ALLOW   rule=2  src=203.0.113.41  dst=198.51.100.20  dport=22\n03:11:52 UTC  SSH_OK     user=svc_web  src=203.0.113.41  method=password\n03:12:40 UTC  FILE_READ  user=svc_web  path=/etc/libportal/db-creds.env\n03:13:35 UTC  SUDO_EXEC  user=svc_web  cmd=/usr/local/sbin/cache-clean.sh\n03:14:18 UTC  HTTP_200   GET /api/patron?id=8814  auth_user=patron_1022\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Answer all 60 questions. Choose the best answer for each question; there is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-pe-mc01",
+              "prompt": "Using the Oakridge College Annual Security Metrics chart, what percentage of the 250 annual verified alerts originated from the Endpoint and Application layers combined?",
+              "choices": [
+                "28%",
+                "34%",
+                "48%",
+                "62%"
+              ],
+              "key": "C",
+              "rationale": "Adding Endpoint (52) and Application (68) gives 120 out of 250 alerts, which is 48%.",
+              "distractorNotes": {
+                "A": "28% equals roughly 70 of 250 alerts, far below the combined Endpoint (52) plus Application (68) total of 120.",
+                "B": "34% corresponds to the Network layer alone (86 / 250 = 34.4%) rather than Endpoint plus Application.",
+                "D": "62% overstates the sum; Endpoint (52) plus Application (68) equals 120 out of 250 alerts, which is 48%."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ],
+              "stimulusId": "cyb-pe-s1"
+            },
+            {
+              "id": "cyb-pe-mc02",
+              "prompt": "Based on the Oakridge College Annual Security Metrics summary, what is the Annualized Loss Expectancy (ALE) for a full registrar outage?",
+              "choices": [
+                "$20,000",
+                "$40,000",
+                "$60,000",
+                "$80,000"
+              ],
+              "key": "A",
+              "rationale": "Multiplying the $80,000 single loss expectancy by an annualized rate of occurrence of 0.25 gives $20,000.",
+              "distractorNotes": {
+                "B": "$40,000 corresponds to ARO = 0.5 ($80,000 × 0.5), double the stated 0.25 annual rate.",
+                "C": "$60,000 corresponds to ARO = 0.75 ($80,000 × 0.75) rather than multiplying $80,000 by 0.25.",
+                "D": "$80,000 is the single-incident SLE assuming an occurrence rate of 1.0 instead of 0.25 per year."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ],
+              "stimulusId": "cyb-pe-s1"
+            },
+            {
+              "id": "cyb-pe-mc03",
+              "prompt": "A regional airline's flight-dispatch portal suffers a volumetric traffic flood so pilots cannot retrieve departure manifests, even though no records are read or changed. Which CIA triad property is primarily degraded?",
+              "choices": [
+                "Non-repudiation, because pilot signatures expired early.",
+                "Confidentiality, because private passenger data was stolen.",
+                "Integrity, because departure weights were quietly altered.",
+                "Availability, because timely operational access is disrupted."
+              ],
+              "key": "D",
+              "rationale": "Interrupting timely access to systems without reading or altering data directly violates availability.",
+              "distractorNotes": {
+                "A": "Non-repudiation prevents denying a signed action, whereas a traffic flood blocks timely portal access.",
+                "B": "No passenger records were copied or disclosed during the volumetric flood, so confidentiality stayed intact.",
+                "C": "Departure manifests were neither modified nor corrupted; the incident prevented pilots from reaching them."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc04",
+              "prompt": "A software vendor decides to retire a risky legacy browser plug-in completely rather than spend engineering funds patching it every month. Which risk-response strategy does this illustrate?",
+              "choices": [
+                "Risk avoidance.",
+                "Risk transference.",
+                "Risk acceptance.",
+                "Residual risk logging."
+              ],
+              "key": "A",
+              "rationale": "Removing the vulnerable activity or component altogether eliminates exposure, defining risk avoidance.",
+              "distractorNotes": {
+                "B": "Risk transference shifts financial loss to an insurer or vendor rather than retiring the risky plug-in outright.",
+                "C": "Risk acceptance leaves the component running and absorbs potential losses instead of decommissioning it.",
+                "D": "Residual risk logging documents remaining exposure after controls rather than removing the vulnerable plug-in."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc05",
+              "prompt": "An organized criminal group encrypts a municipality's file servers and demands cryptocurrency payment to restore operations. Which threat-actor motivation best characterizes this incident?",
+              "choices": [
+                "Political protest aimed solely at public visibility.",
+                "Financial gain pursued through extortion.",
+                "Unintentional misconfiguration by internal staff.",
+                "Academic research conducted under disclosure rules."
+              ],
+              "key": "B",
+              "rationale": "Ransomware extortion is primarily driven by direct financial profit rather than ideology or accidental error.",
+              "distractorNotes": {
+                "A": "Political protest describes hacktivism focused on publicity rather than demanding cryptocurrency ransom payments.",
+                "C": "Ransomware encryption coupled with an extortion demand is a deliberate external attack, not an internal error.",
+                "D": "Coordinated academic security researchers report flaws lawfully without encrypting city servers for payment."
+              },
+              "topics": [
+                "CYB.1.THREAT_ACTORS_SURFACES"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc06",
+              "prompt": "A cloud engineering team removes an unused administrative staging API and closes three test database ports before public release. What does this action directly shrink?",
+              "choices": [
+                "The number of valid employee authentication factors.",
+                "The length of symmetric encryption session keys.",
+                "The application's exposed attack surface.",
+                "The required retention period for legal tax archives."
+              ],
+              "key": "C",
+              "rationale": "Closing unneeded endpoints and ports minimizes the attack surface available to external probing.",
+              "distractorNotes": {
+                "A": "Removing unused staging APIs and test ports closes exposed interfaces without reducing user MFA factors.",
+                "B": "Closing listening ports reduces entry points rather than altering symmetric cipher key lengths.",
+                "D": "Data retention schedules are governed by legal and compliance rules, not by disabling staging ports."
+              },
+              "topics": [
+                "CYB.1.THREAT_ACTORS_SURFACES"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc07",
+              "prompt": "A caller impersonating a bank fraud investigator phones an employee, recites publicly posted job details to build trust, and asks the employee to read aloud an incoming SMS verification code. Which social engineering method is occurring?",
+              "choices": [
+                "Tailgating behind a badged employee at a lobby gate.",
+                "Physical shoulder surfing at a kiosk.",
+                "Watering-hole script injection.",
+                "Vishing combined with pretexting."
+              ],
+              "key": "D",
+              "rationale": "Conducting a fabricated scenario over a phone call to steal credentials exemplifies pretexting delivered via vishing.",
+              "distractorNotes": {
+                "A": "Tailgating is physically walking behind a badged worker through a doorway, not calling on the telephone.",
+                "B": "Physical shoulder surfing observes screens in person rather than extracting SMS codes over a voice call.",
+                "C": "Watering-hole attacks compromise websites visited by targets rather than impersonating bank investigators by phone."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc08",
+              "prompt": "Why does phishing-resistant MFA (such as FIDO2 hardware security keys) outperform SMS one-time codes against real-time adversary-in-the-middle login pages?",
+              "choices": [
+                "Hardware keys bind auth to the true domain.",
+                "SMS messages omit cellular radio encryption.",
+                "Hardware keys remove the need to remember any device unlock PIN.",
+                "SMS passcodes remain valid for thirty consecutive calendar days."
+              ],
+              "key": "A",
+              "rationale": "Origin-bound cryptographic protocols refuse to sign authentication challenges for lookalike phishing domains.",
+              "distractorNotes": {
+                "B": "SMS interception risks go beyond radio links; even over encrypted channels, a victim can type an SMS code into a spoofed site.",
+                "C": "Hardware security keys often still use a local device PIN or biometric check and protect via cryptographic domain binding.",
+                "D": "SMS one-time codes expire within minutes; their core weakness against phishing proxies is lacking origin verification."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS",
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc09",
+              "prompt": "A research laboratory assigns every file an explicit classification label ('Public', 'Confidential', 'Secret') and enforces kernel rules so users cannot grant broader access even to files they created. Which access-control model is enforced?",
+              "choices": [
+                "Discretionary Access Control (DAC).",
+                "Mandatory Access Control (MAC).",
+                "Unrestricted peer file sharing.",
+                "Anonymous guest kiosk access across all lab desktops."
+              ],
+              "key": "B",
+              "rationale": "MAC centrally enforces label-based clearances that individual resource owners cannot override.",
+              "distractorNotes": {
+                "A": "Under DAC, file creators control access permissions on their own objects rather than obeying immutable kernel labels.",
+                "C": "Unrestricted peer sharing lets users distribute files freely, the opposite of strict kernel clearance enforcement.",
+                "D": "Anonymous guest kiosk access grants unauthenticated browsing rather than enforcing Secret and Confidential labels."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc10",
+              "prompt": "Which practice best upholds legal and ethical governance when conducting an internal vulnerability assessment for an employer?",
+              "choices": [
+                "Storing discovered plaintext passwords on a personal USB drive.",
+                "Testing partner company servers to compare external defenses.",
+                "Obtaining written scope and rules of engagement before scanning.",
+                "Skipping change-control approval to keep system tests realistic."
+              ],
+              "key": "C",
+              "rationale": "Written scope and rules of engagement define lawful testing boundaries and prevent unintended service disruption.",
+              "distractorNotes": {
+                "A": "Copying discovered plaintext passwords to a personal USB violates data handling policy and creates theft risk.",
+                "B": "Scanning external partner servers without explicit permission exceeds lawful scope and risks legal liability.",
+                "D": "Skipping change-control approval risks disrupting live business services and breaks organizational governance."
+              },
+              "topics": [
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc11",
+              "prompt": "A financial data center installs an electronic mantrap whose outer door must latch closed before the inner biometric reader unlocks. What physical threat does this control primarily block?",
+              "choices": [
+                "Unauthorized remote SSH login attempts from external subnets.",
+                "Radio-frequency signal jamming.",
+                "Utility brownouts on power feeds.",
+                "Tailgating and piggybacking."
+              ],
+              "key": "D",
+              "rationale": "Interlocked mantrap doors permit single-person entry verification, stopping an unbadged individual from slipping behind staff.",
+              "distractorNotes": {
+                "A": "Remote SSH attacks occur over TCP/IP networks and require perimeter firewalls and MFA rather than doorway mantraps.",
+                "B": "Radio-frequency jamming disrupts wireless links and is unaffected by interlocked physical lobby doors.",
+                "C": "Utility power brownouts threaten electrical availability and require UPS or generator protection, not a mantrap."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc12",
+              "prompt": "Why do high-security server rooms use fail-secure locks on unoccupied rack cabinets while keeping fail-safe locks on human emergency exit doors?",
+              "choices": [
+                "Cabinets stay protected during outages while occupants can exit safely.",
+                "Fail-secure hardware draws zero electricity during normal operations.",
+                "Emergency exits require dual-custody mechanical keys during fires.",
+                "Rack cabinets must unlock automatically whenever HVAC cooling stops."
+              ],
+              "key": "A",
+              "rationale": "Fail-safe doors prioritize life safety during power loss, whereas fail-secure equipment locks preserve asset security.",
+              "distractorNotes": {
+                "B": "Electric fail-secure strikes still draw power during unlocking; the design choice balances life safety against asset lockup.",
+                "C": "Requiring dual-custody keys on an emergency exit would delay evacuation dangerously during a fire.",
+                "D": "Server cabinets should stay locked during HVAC faults rather than opening physical access to critical racks."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc13",
+              "prompt": "A server closet consumes 1,500 W continuously and connects to an Uninterruptible Power Supply (UPS) providing 6,000 Wh of usable battery capacity. How many hours can the UPS power the closet during a grid failure?",
+              "choices": [
+                "2 hours",
+                "3 hours",
+                "4 hours",
+                "5 hours"
+              ],
+              "key": "C",
+              "rationale": "Dividing usable capacity (6,000 Wh) by continuous load (1,500 W) gives 4 hours of battery runtime.",
+              "distractorNotes": {
+                "A": "2 hours would consume only 3,000 Wh at 1,500 W; 6,000 Wh divided by 1,500 W yields 4 hours.",
+                "B": "Sustaining 1,500 W for 3 hours uses 4,500 Wh, leaving 1,500 Wh of usable capacity unaccounted for.",
+                "D": "5 hours at a 1,500 W load would require 7,500 Wh of usable battery energy rather than 6,000 Wh."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc14",
+              "prompt": "Which environmental monitoring combination provides the earliest protection against gradual water leaks and static discharge inside a raised-floor data center?",
+              "choices": [
+                "Exterior perimeter motion floodlights paired with lobby turnstiles.",
+                "Sub-floor moisture sensors paired with relative-humidity controls.",
+                "Card-badge tailgating alarms paired with visitor clipboards.",
+                "Magnetic door contacts paired with privacy screen filters."
+              ],
+              "key": "B",
+              "rationale": "Moisture detectors catch sub-floor leaks early, and controlled humidity prevents both condensation and electrostatic discharge.",
+              "distractorNotes": {
+                "A": "Perimeter floodlights and lobby turnstiles guard physical access rather than detecting leaks or static electricity.",
+                "C": "Tailgating alarms and visitor logs monitor human entry rather than sub-floor water or dry air conditions.",
+                "D": "Door contacts and privacy screens stop physical intrusion and shoulder surfing, not environmental leaks or static."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc15",
+              "prompt": "A university is transferring 40 retired magnetic hard disk drives that previously held sensitive financial aid records for off-site disposal. Which sanitization approach ensures data cannot be reconstructed?",
+              "choices": [
+                "Deleting user folders and renaming partition volumes prior to resale.",
+                "Formatting each drive quickly inside the operating-system file manager.",
+                "Strong magnetic degaussing or physical shredding with destruction logs.",
+                "Storing the drives unplugged inside an unlocked hallway closet first."
+              ],
+              "key": "C",
+              "rationale": "Degaussing disrupts magnetic domains and physical shredding destroys platters, preventing forensic recovery of magnetic media.",
+              "distractorNotes": {
+                "A": "Deleting folders and renaming volumes updates filesystem metadata while leaving magnetic data sectors recoverable.",
+                "B": "Quick formatting clears directory tables without overwriting or destroying underlying financial aid blocks.",
+                "D": "Leaving unencrypted drives in an unlocked hallway closet exposes confidential records to physical theft."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc16",
+              "prompt": "Why should IT teams tag every laptop, switch, and server in a central hardware asset register before deployment?",
+              "choices": [
+                "To eliminate the need for locked server racks in shared offices.",
+                "To replace wireless encryption across branch office access points.",
+                "To prevent operating systems from installing automatic updates.",
+                "To track custody, patching status, and retirement throughout lifecycle."
+              ],
+              "key": "D",
+              "rationale": "Comprehensive asset inventories maintain ownership visibility so lost, rogue, or end-of-life hardware is identified promptly.",
+              "distractorNotes": {
+                "A": "Tagging assets records ownership and location passively and never replaces locking physical server enclosures.",
+                "B": "Hardware inventory tags support lifecycle accountability rather than supplying wireless encryption on access points.",
+                "C": "Asset registers help verify patch compliance rather than blocking operating systems from receiving updates."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc17",
+              "prompt": "A facility audit finds that surveillance cameras point at the main hallway but leave the rear server-room emergency door in a blind spot, and video clips overwrite every 24 hours. What is the main investigative consequence?",
+              "choices": [
+                "After-hours rear-door entry leaves no visual record.",
+                "Electronic badge readers stop daytime logging.",
+                "Backup generators fail to start automatically during utility blackouts.",
+                "Server cooling fans spin down whenever camera storage reaches capacity."
+              ],
+              "key": "A",
+              "rationale": "Coverage blind spots and very short video retention periods prevent investigators from verifying weekend or delayed physical breaches.",
+              "distractorNotes": {
+                "B": "Camera placement and storage retention are independent of electronic doorway badge-reader logging.",
+                "C": "Standby diesel generators trigger from utility transfer switches, not from security camera storage loops.",
+                "D": "Server cooling fans respond to internal thermal sensors rather than video-recorder storage capacity."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc18",
+              "prompt": "A physical security log flags repeated badge-access denials at 02:30 UTC followed two minutes later by a forced-door contact alarm with no valid badge swipe. What action should security personnel prioritize?",
+              "choices": [
+                "Wait until the next quarterly badge audit to compare records.",
+                "Dispatch physical verification and review live cameras immediately.",
+                "Disable the door contact sensor to reduce overnight alert noise.",
+                "Issue a temporary visitor badge remotely for the unknown caller."
+              ],
+              "key": "B",
+              "rationale": "Denied scans immediately preceding a forced-door alarm indicate an active physical intrusion requiring immediate response.",
+              "distractorNotes": {
+                "A": "Waiting until a quarterly audit allows an active physical intruder full unchallenged time inside the server room.",
+                "C": "Disabling a working door-forced sensor blinds detective alerting during a potential real intrusion.",
+                "D": "Issuing a remote visitor badge to an unverified person after denied scans directly aids an unauthorized breach."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc19",
+              "prompt": "In the Oakridge College Segmented Network Architecture diagram, how many usable host IPv4 addresses are available inside the DMZ subnet `198.51.100.0/27`?",
+              "choices": [
+                "14",
+                "30",
+                "32",
+                "62"
+              ],
+              "key": "B",
+              "rationale": "A /27 prefix leaves 5 host bits (32 addresses); subtracting network and broadcast addresses leaves 30 usable hosts.",
+              "distractorNotes": {
+                "A": "14 usable hosts belongs to a /28 subnet (2^4 − 2), which is half the size of a /27 block.",
+                "C": "32 is the total IP address count of a /27 subnet (2^5) before subtracting network and broadcast addresses.",
+                "D": "62 usable hosts belongs to a /26 subnet (2^6 − 2), which leaves 6 host bits instead of 5."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ],
+              "stimulusId": "cyb-pe-s2"
+            },
+            {
+              "id": "cyb-pe-mc20",
+              "prompt": "Using the Oakridge College Segmented Network Architecture diagram, how many usable host IPv4 addresses exist on VLAN 300 (`172.16.30.0/25`)?",
+              "choices": [
+                "126",
+                "128",
+                "254",
+                "510"
+              ],
+              "key": "A",
+              "rationale": "A /25 prefix provides 7 host bits (128 addresses); reserving network and broadcast yields 126 usable addresses.",
+              "distractorNotes": {
+                "B": "128 is the total address count in a /25 block (2^7) before subtracting the reserved network and broadcast addresses.",
+                "C": "254 usable hosts belongs to a /24 subnet (2^8 − 2), twice the capacity of a /25 subnet.",
+                "D": "510 usable hosts belongs to a /23 subnet (2^9 − 2), four times larger than VLAN 300's /25 prefix."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ],
+              "stimulusId": "cyb-pe-s2"
+            },
+            {
+              "id": "cyb-pe-mc21",
+              "prompt": "Referring to the Oakridge College Core ACL, what happens to an HTTPS packet (TCP 443) sent from student lab host `172.16.20.55` to Admin DB host `172.16.30.12`?",
+              "choices": [
+                "Allowed by Rule 2 because both hosts are internal.",
+                "Allowed by Rule 4 because port 443 matches explicitly.",
+                "Denied by Rule 1 because Rule 1 shadows Rule 4.",
+                "Denied by Rule 5 after skipping all earlier rules."
+              ],
+              "key": "C",
+              "rationale": "First-match evaluation hits Rule 1's broader block on VLAN 20 to VLAN 30 before reaching Rule 4, denying the packet.",
+              "distractorNotes": {
+                "A": "Rule 2 matches only source subnet 172.16.10.0/24 (Faculty), not student lab source 172.16.20.55.",
+                "B": "Evaluation halts at Rule 1 (DENY 172.16.20.0/24 -> 172.16.30.0/25 ANY), so Rule 4 is shadowed and never reached.",
+                "D": "Rule 1 already matches and drops the packet at the top of the table before reaching Rule 5."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-pe-s2"
+            },
+            {
+              "id": "cyb-pe-mc22",
+              "prompt": "In the Oakridge College Core ACL, what happens to an SSH packet (TCP 22) sent from faculty host `172.16.10.8` to Admin DB host `172.16.30.12`?",
+              "choices": [
+                "Allowed by Rule 3 because `ANY` matches internal campus packets.",
+                "Allowed by Rule 2 because `172.16.10.0/24` can reach `172.16.30.12`.",
+                "Denied by Rule 1 because it targets the Admin DB subnet.",
+                "Denied by Rule 5 because no earlier rule allows TCP 22."
+              ],
+              "key": "D",
+              "rationale": "Rule 2 restricts faculty access to port 443 only; TCP 22 matches no earlier rule and falls to Rule 5 deny.",
+              "distractorNotes": {
+                "A": "Rule 3 matches only destination 198.51.100.14/32 on port 443, not Admin DB 172.16.30.12 on port 22.",
+                "B": "Rule 2 permits TCP traffic from 172.16.10.0/24 to 172.16.30.12 strictly on port 443, not port 22.",
+                "C": "Rule 1 applies only to source subnet 172.16.20.0/24 (Student Labs), so Faculty host 172.16.10.8 skips Rule 1."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-pe-s2"
+            },
+            {
+              "id": "cyb-pe-mc23",
+              "prompt": "Which network protocol translates private RFC 1918 addresses on internal campus workstations into a shared public IP address at the perimeter router?",
+              "choices": [
+                "Network Address Translation (NAT).",
+                "Domain Name System Security Extensions (DNSSEC).",
+                "Simple Mail Transfer Protocol (SMTP).",
+                "Lightweight Directory Access Protocol (LDAP)."
+              ],
+              "key": "A",
+              "rationale": "NAT maps private internal addresses to routable external addresses at the boundary router.",
+              "distractorNotes": {
+                "B": "DNSSEC cryptographically signs DNS records for integrity rather than translating private IPv4 addresses.",
+                "C": "SMTP transfers email messages between mail servers rather than rewriting private-to-public IP headers.",
+                "D": "LDAP queries and manages directory services like user accounts rather than performing IP address translation."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc24",
+              "prompt": "Why is a stateful firewall more resilient than a purely stateless packet filter against spoofed return traffic?",
+              "choices": [
+                "It encrypts TCP payloads between switches.",
+                "It tracks active sessions and matches return replies.",
+                "It disables all UDP traffic across the enterprise backbone network.",
+                "It scans local hard drives on employee laptops for malware signatures."
+              ],
+              "key": "B",
+              "rationale": "Stateful inspection maintains connection tables so unsolicited external packets pretending to be replies are dropped.",
+              "distractorNotes": {
+                "A": "Stateful firewalls track Layer 3/4 session state and do not encrypt TCP payloads between internal switches.",
+                "C": "Stateful firewalls track both TCP connections and UDP pseudo-sessions rather than disabling all UDP backbone traffic.",
+                "D": "Scanning laptop hard drives for malware signatures is an endpoint antivirus/EDR function, not stateful firewalling."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc25",
+              "prompt": "Which design principle characterizes a Zero-Trust network architecture compared with a traditional castle-and-moat perimeter?",
+              "choices": [
+                "Placing all public web servers and private databases on one flat VLAN.",
+                "Implicit trust for every device connected to an internal Ethernet jack.",
+                "Explicit authentication and least-privilege checks on every request.",
+                "Disabling TLS encryption inside corporate data centers to save CPU."
+              ],
+              "key": "C",
+              "rationale": "Zero Trust assumes no implicit trust based on network location and verifies identity and policy continuously.",
+              "distractorNotes": {
+                "A": "Combining public web servers and private databases on one flat VLAN violates segmentation and Zero Trust.",
+                "B": "Implicitly trusting any device plugged into an internal jack describes the legacy perimeter model Zero Trust rejects.",
+                "D": "Zero Trust favors encrypting east-west traffic inside data centers rather than disabling internal TLS."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc26",
+              "prompt": "A coffee-shop visitor connects to an open wireless hotspot named identically to the shop's legitimate network, allowing an attacker nearby to observe unencrypted traffic. Which wireless attack is taking place?",
+              "choices": [
+                "SQL injection against a local router database.",
+                "Bluetooth firmware downgrade.",
+                "Wired switch port flooding.",
+                "Evil twin rogue access point."
+              ],
+              "key": "D",
+              "rationale": "An evil twin impersonates a legitimate wireless SSID to lure clients onto an attacker-controlled access point.",
+              "distractorNotes": {
+                "A": "SQL injection targets database queries in web applications rather than impersonating a local Wi-Fi SSID.",
+                "B": "Bluetooth firmware downgrades target short-range peripheral links rather than rogue Wi-Fi hotspots.",
+                "C": "Wired switch port flooding overflows Ethernet MAC tables rather than broadcasting a fake wireless network name."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc27",
+              "prompt": "What security advantage does WPA3-Personal's Simultaneous Authentication of Equals (SAE) handshake provide over WPA2-Personal's four-way handshake?",
+              "choices": [
+                "Resistance to offline dictionary cracking and forward secrecy.",
+                "Automatic hiding of wireless SSID beacons from scanning tools.",
+                "Elimination of passphrases in favor of open guest onboarding.",
+                "Direct replacement of firewall ACLs on wired core switches."
+              ],
+              "key": "A",
+              "rationale": "SAE prevents passive capture of handshake material for offline password guessing and establishes forward-secret session keys.",
+              "distractorNotes": {
+                "B": "SAE upgrades key agreement security and has nothing to do with hiding wireless SSID beacon broadcasts.",
+                "C": "WPA3-Personal still authenticates users using a shared passphrase rather than leaving networks open.",
+                "D": "SAE secures wireless client-to-AP handshakes and never replaces Layer 3/4 firewall ACLs on core switches."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc28",
+              "prompt": "Why do organizations enforce split-tunnel restrictions (full-tunnel VPN) on remote laptops handling regulated financial data?",
+              "choices": [
+                "Split tunneling disables full-disk encryption on remote endpoints.",
+                "All traffic routes through corporate inspection and egress filters.",
+                "Full-tunnel VPN eliminates the need for browser TLS certificates.",
+                "Full tunneling prevents home routers from assigning private IPs."
+              ],
+              "key": "B",
+              "rationale": "Full-tunnel routing prevents remote endpoints from sending sensitive traffic directly to untrusted local networks outside corporate monitoring.",
+              "distractorNotes": {
+                "A": "Split tunneling routes non-corporate internet traffic outside the VPN without altering local full-disk encryption.",
+                "C": "Full-tunnel VPN secures the transport path back to headquarters while HTTPS/TLS certificates still verify web endpoints.",
+                "D": "Remote endpoints still obtain private local IP addresses from home routers before building a full-tunnel VPN."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc29",
+              "prompt": "An IDS flags a workstation sending tiny periodic HTTPS beacons every 60 seconds to a newly registered external IP address all night while no user is logged in. What behavior does this telemetry suggest?",
+              "choices": [
+                "Normal local ARP broadcast resolution for the default gateway.",
+                "Routine human web browsing across news websites.",
+                "Automated command-and-control beaconing from a compromised host.",
+                "Scheduled hardware UPS battery self-test notifications."
+              ],
+              "key": "C",
+              "rationale": "Regular, unattended outbound callbacks to unfamiliar external infrastructure are a classic indicator of automated persistence.",
+              "distractorNotes": {
+                "A": "ARP broadcasts stay on the local Ethernet broadcast domain and never connect to external public IPs over HTTPS.",
+                "B": "Human web browsing generates irregular daytime traffic across varied sites, not fixed 60-second overnight callbacks.",
+                "D": "UPS battery self-tests report to internal management consoles rather than beaconing externally every 60 seconds."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc30",
+              "prompt": "Why is configuring Network Time Protocol (NTP) synchronization across firewalls, switches, and servers essential for intrusion triage?",
+              "choices": [
+                "Synchronized clocks prevent hard drives from filling with log files.",
+                "Time synchronization encrypts syslog packets over UDP port 514.",
+                "NTP automatically blocks spoofed source IP addresses at the edge.",
+                "Consistent timestamps allow accurate cross-device event correlation."
+              ],
+              "key": "D",
+              "rationale": "Aligned clocks ensure analysts can reconstruct exact chronological event order across separate network and host logs.",
+              "distractorNotes": {
+                "A": "Synchronized timestamps standardize log order and do not control disk usage or log-rotation quotas.",
+                "B": "NTP aligns system clocks rather than providing TLS encryption for syslog packets over UDP 514.",
+                "C": "Blocking spoofed external IPs is handled by ingress filtering and ACLs, not clock synchronization."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc31",
+              "prompt": "An attacker sends forged ICMP or UDP requests bearing a victim's spoofed source IP address to public reflectors that return much larger replies to the victim. Which attack pattern is this?",
+              "choices": [
+                "Amplified reflection denial-of-service attack.",
+                "Local ARP cache poisoning on an office switch.",
+                "Cross-site request forgery against a web session.",
+                "Credential stuffing using leaked email passwords."
+              ],
+              "key": "A",
+              "rationale": "Reflection spoofs the target's address so third-party servers direct magnified response traffic at the victim.",
+              "distractorNotes": {
+                "B": "ARP cache poisoning forges Layer 2 MAC mappings on a local switch rather than bouncing traffic off public reflectors.",
+                "C": "CSRF tricks a victim's browser into forging authenticated web requests rather than amplifying spoofed UDP/ICMP traffic.",
+                "D": "Credential stuffing replays leaked password pairs on login forms rather than reflecting volumetric network traffic."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc32",
+              "prompt": "Why does deploying HTTPS with HTTP Strict Transport Security (HSTS) protect users on untrusted public networks?",
+              "choices": [
+                "HSTS hides destination domain names from local DNS resolvers.",
+                "Browsers refuse cleartext HTTP downgrades and enforce encrypted TLS.",
+                "HSTS automatically rotates database passwords on the web server.",
+                "Browsers skip certificate expiration checks on previously visited sites."
+              ],
+              "key": "B",
+              "rationale": "HSTS instructs browsers to connect strictly over HTTPS, blocking protocol-downgrade interception on hostile networks.",
+              "distractorNotes": {
+                "A": "HSTS enforces HTTPS connections in browsers while leaving queried domain names visible unless DoH or DoT is used.",
+                "C": "HSTS is an HTTP response header governing browser transport security and never rotates backend database passwords.",
+                "D": "HSTS actually enforces stricter TLS behavior by blocking click-through overrides on invalid or expired certificates."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT",
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc33",
+              "prompt": "In a TLS 1.3 connection using Ephemeral Diffie-Hellman (ECDHE), why does compromise of the server's long-term private key months later fail to decrypt previously recorded network captures?",
+              "choices": [
+                "Recorded packet captures strip out all TCP headers during storage.",
+                "TLS 1.3 relies solely on static passwords.",
+                "Ephemeral session keys are discarded when sessions close.",
+                "Long-term server private keys are used only to compress web images."
+              ],
+              "key": "C",
+              "rationale": "Ephemeral key exchange produces short-lived session secrets independent of the long-term certificate key, guaranteeing forward secrecy.",
+              "distractorNotes": {
+                "A": "Standard packet captures record full TCP headers and ciphertext; forward secrecy protects payloads cryptographically, not via stripping.",
+                "B": "TLS 1.3 uses asymmetric certificates and ephemeral Diffie-Hellman key exchange rather than static passwords.",
+                "D": "The server's long-term private key signs the handshake for authentication rather than compressing web images."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc34",
+              "prompt": "In the Linux Build Server File & Process Snapshot, what numeric `chmod` mode corresponds to `/opt/ci/deploy.sh` (`-rwxr-x---`)?",
+              "choices": [
+                "640",
+                "700",
+                "750",
+                "755"
+              ],
+              "key": "C",
+              "rationale": "Owner `rwx` is 7, group `r-x` is 5, and others `---` is 0, giving octal mode 750.",
+              "distractorNotes": {
+                "A": "640 maps to -rw-r-----, missing both the owner execute bit and the group execute bit in -rwxr-x---.",
+                "B": "700 maps to -rwx------, denying all group read and execute permissions shown for devops.",
+                "D": "755 maps to -rwxr-xr-x, granting read and execute rights to others even though the final triplet is ---."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ],
+              "stimulusId": "cyb-pe-s3"
+            },
+            {
+              "id": "cyb-pe-mc35",
+              "prompt": "Based on the Linux Build Server File & Process Snapshot, which file presents the most urgent confidentiality and tampering exposure for local users outside the `devops` group?",
+              "choices": [
+                "`/etc/ci/webhook.conf`, which lets non-root accounts read public defaults.",
+                "`/root/rotate-keys.sh`, which restricts all access strictly to `root`.",
+                "`/opt/ci/deploy.sh`, which blocks all permissions for users outside `devops`.",
+                "`/var/ci/api-token.env`, which grants read and write access to all users."
+              ],
+              "key": "D",
+              "rationale": "World-readable and world-writable mode (`666`) on an API token file lets any local user steal or modify credentials.",
+              "distractorNotes": {
+                "A": "/etc/ci/webhook.conf is 644 (writable only by root) and contains non-secret defaults rather than world-writable API tokens.",
+                "B": "/root/rotate-keys.sh is strictly restricted to mode 700 (-rwx------) owned by root, blocking all non-root users.",
+                "C": "/opt/ci/deploy.sh is mode 750 (-rwxr-x---), completely blocking read, write, and execute access for users outside devops."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ],
+              "stimulusId": "cyb-pe-s3"
+            },
+            {
+              "id": "cyb-pe-mc36",
+              "prompt": "An administrator runs `chmod 700 /root/rotate-keys.sh` on a Linux host. Who can read, modify, or execute this script?",
+              "choices": [
+                "Only the file owner (`root`).",
+                "The file owner and members of the `staff` group.",
+                "Any authenticated local user with a login shell.",
+                "No user at all, including the `root` account."
+              ],
+              "key": "A",
+              "rationale": "Mode 700 grants full `rwx` rights exclusively to the owner while removing all group and other permissions.",
+              "distractorNotes": {
+                "B": "The middle octal digit is 0 (---), granting zero permissions to group members.",
+                "C": "The final octal digit is 0 (---), denying read, write, and execute access to all other local users.",
+                "D": "The leading octal digit 7 grants full read, write, and execute permissions (rwx) to the owner, root."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ],
+              "stimulusId": "cyb-pe-s3"
+            },
+            {
+              "id": "cyb-pe-mc37",
+              "prompt": "Why should a system baseline disable automatic execution from removable USB drives and remove unused compiler tools on production web servers?",
+              "choices": [
+                "Removing compilers increases CPU clock speed for HTTPS decryption.",
+                "Reducing local utilities limits attacker post-compromise options.",
+                "Disabling USB autorun encrypts all files stored on local SSDs.",
+                "Fewer local utilities eliminate the need for network firewalls."
+              ],
+              "key": "B",
+              "rationale": "Minimizing installed tools and auto-run vectors shrinks the endpoint attack surface and complicates unauthorized execution.",
+              "distractorNotes": {
+                "A": "Uninstalling unused compilers frees disk space and removes build tools without changing CPU clock speeds.",
+                "C": "Disabling USB autorun stops automatic code launch from removable media rather than encrypting local SSDs.",
+                "D": "Host-level attack-surface reduction complements perimeter and host firewalls under defense in depth rather than replacing them."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc38",
+              "prompt": "A vendor discloses a critical remotely exploitable flaw in a widely deployed server library before a patch is released. What term describes this unpatched vulnerability window?",
+              "choices": [
+                "Scheduled maintenance outage.",
+                "Deprecated cipher downgrade.",
+                "Zero-day vulnerability.",
+                "False-positive alert threshold."
+              ],
+              "key": "C",
+              "rationale": "A zero-day vulnerability is unknown to the vendor or lacks a vendor fix at the time of discovery or exploitation.",
+              "distractorNotes": {
+                "A": "A scheduled maintenance outage is planned operational downtime rather than an unpatched remotely exploitable flaw.",
+                "B": "A deprecated cipher downgrade weakens cryptographic negotiation rather than describing an unpatched vulnerability window.",
+                "D": "A false-positive threshold tunes alert sensitivity in an IDS/SIEM rather than naming an unpatched software flaw."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc39",
+              "prompt": "When a zero-day flaw lacks a vendor patch for 72 hours, which compensating strategy best reduces endpoint risk immediately?",
+              "choices": [
+                "Turn off endpoint logging to keep disk I/O low during scanning.",
+                "Leave the service exposed until next quarter.",
+                "Grant all staff local admin rights to manually edit system binaries.",
+                "Filter traffic, disable the feature, and monitor logs."
+              ],
+              "key": "D",
+              "rationale": "Compensating controls—such as network filtering, feature disablement, and heightened detection—contain exposure until a patch arrives.",
+              "distractorNotes": {
+                "A": "Disabling endpoint logging removes detective visibility precisely when active zero-day exploitation risk is highest.",
+                "B": "Leaving an actively exploitable service exposed for a full quarter invites compromise while waiting for fixes.",
+                "C": "Giving all staff local admin rights violates least privilege and invites instability or broader compromise."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc40",
+              "prompt": "Why should service accounts used by web servers or backup daemons be configured with non-interactive shells and no interactive sudo privileges?",
+              "choices": [
+                "It blocks interactive shell escalation from a breached app.",
+                "Service users cannot read their own files.",
+                "Disabling sudo automatically encrypts inbound TLS traffic on port 443.",
+                "Service accounts without shells bypass operating-system file permissions."
+              ],
+              "key": "A",
+              "rationale": "Restricting service accounts to minimal, non-interactive permissions limits lateral movement and privilege escalation if an app is breached.",
+              "distractorNotes": {
+                "B": "Non-interactive service accounts still run daemons and access their own owned files without needing an interactive shell.",
+                "C": "Removing sudo rights hardens local privilege boundaries and has nothing to do with TLS encryption on port 443.",
+                "D": "OS kernel permission checks still apply identically to service accounts regardless of whether they hold a login shell."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc41",
+              "prompt": "Unlike a Trojan that waits for user execution, how does a network worm propagate across an unsegmented office subnet?",
+              "choices": [
+                "It requires employees plugging in USB drives.",
+                "It scans for vulnerable hosts and spreads autonomously.",
+                "It activates only when a user opens an emailed spreadsheet macro.",
+                "It hides exclusively inside physical router firmware during factory shipping."
+              ],
+              "key": "B",
+              "rationale": "Worms self-propagate over networks by discovering and infecting reachable vulnerable devices automatically.",
+              "distractorNotes": {
+                "A": "Requiring staff to plug in USB drives describes physical baiting or removable-media transfer rather than autonomous worm spread.",
+                "C": "Waiting for a user to open an emailed spreadsheet macro characterizes Trojan or macro-malware execution, not a worm.",
+                "D": "Factory router firmware implants describe supply-chain compromise rather than autonomous subnet scanning and spread."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc42",
+              "prompt": "A security analyst notices a hidden startup script launching a concealed administrative process that alters system directory listings so its own files do not appear in standard commands. Which malware class matches this behavior?",
+              "choices": [
+                "Simple browser cookie tracker.",
+                "Adware banner plug-in.",
+                "Rootkit.",
+                "Volumetric reflection botnet."
+              ],
+              "key": "C",
+              "rationale": "Rootkits modify operating-system behavior to conceal processes, files, or persistent privileged access from standard tools.",
+              "distractorNotes": {
+                "A": "Browser cookie trackers record web activity passively without modifying OS directory listings or hiding privileged processes.",
+                "B": "Adware displays unwanted advertisements inside browsers rather than tampering with OS utilities to hide backdoors.",
+                "D": "A reflection botnet generates volumetric network floods rather than concealing local startup files and admin processes."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc43",
+              "prompt": "Why do organizations enforce application allow-listing on point-of-sale kiosks rather than relying solely on traditional block-list antivirus?",
+              "choices": [
+                "Allow-listing replaces physical tamper locks on card-reader terminals.",
+                "Allow-listing needs no software inventory.",
+                "Block-lists prevent kiosks from running approved payment applications.",
+                "Allow-listing permits only signed approved binaries."
+              ],
+              "key": "D",
+              "rationale": "Fixed-purpose kiosks run a narrow set of known programs, making default-deny allow-listing highly effective against novel malware.",
+              "distractorNotes": {
+                "A": "Application allow-listing controls software execution at the OS layer and cannot substitute for physical terminal locks.",
+                "B": "Effective allow-listing depends on maintaining an accurate inventory of permitted signed binaries and updates.",
+                "C": "Block-lists fail primarily by missing unknown malware rather than blocking known legitimate payment apps."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc44",
+              "prompt": "A manufacturing plant connects 60 legacy temperature controllers that support only unencrypted HTTP management and cannot run modern OS updates. Which architecture best secures them?",
+              "choices": [
+                "Isolate controllers on an OT VLAN behind a jump host.",
+                "Expose controllers with longer passwords.",
+                "Place controllers on the corporate guest Wi-Fi to simplify vendor access.",
+                "Disable switch monitoring so legacy packets experience lower latency."
+              ],
+              "key": "A",
+              "rationale": "Network isolation behind a controlled jump host compensates for unpatchable embedded devices that lack modern encryption.",
+              "distractorNotes": {
+                "B": "Longer passwords still travel in cleartext over unencrypted HTTP and leave unpatched firmware directly reachable.",
+                "C": "Putting industrial controllers on guest Wi-Fi exposes critical operational hardware to untrusted visitors.",
+                "D": "Disabling switch monitoring removes vital intrusion visibility on unpatchable legacy OT hardware."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc45",
+              "prompt": "In a Bring-Your-Own-Device (BYOD) mobile policy, how does containerization protect corporate data while respecting employee privacy?",
+              "choices": [
+                "It wipes personal photos without warning.",
+                "It separates work data so IT wipes only work files.",
+                "It disables lock-screen passcodes on personal messaging applications.",
+                "It routes all personal home media streaming through corporate databases."
+              ],
+              "key": "B",
+              "rationale": "MDM containerization isolates corporate storage and policies from personal apps, enabling selective enterprise wipe.",
+              "distractorNotes": {
+                "A": "Wiping personal photos without separation violates BYOD privacy goals; containerization targets only the work partition.",
+                "C": "MDM policies typically strengthen device lock-screen passcodes rather than disabling them on personal apps.",
+                "D": "Routing personal media streaming through corporate databases wastes capacity and blurs personal/corporate boundaries."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc46",
+              "prompt": "An endpoint alert confirms ransomware has begun encrypting files on one finance workstation connected to shared network folders. What is the highest-priority immediate containment action?",
+              "choices": [
+                "Email the entire company asking everyone to open the suspicious attachment.",
+                "Immediately power off the machine and run a disk defragmentation tool.",
+                "Isolate the workstation from the network while keeping volatile state intact.",
+                "Delete all security logs on the workstation to free disk capacity."
+              ],
+              "key": "C",
+              "rationale": "Network isolation stops ransomware from encrypting shared network drives while preserving memory artifacts for investigation.",
+              "distractorNotes": {
+                "A": "Asking employees to open a suspicious attachment would spread the ransomware rapidly across the entire enterprise.",
+                "B": "Cutting power destroys volatile RAM forensics, and defragmenting an infected disk wastes time and risks evidence loss.",
+                "D": "Deleting security logs destroys critical forensic evidence needed to determine initial entry and scope."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc47",
+              "prompt": "Why do incident-response playbooks require a formal post-incident lessons-learned review after recovery finishes?",
+              "choices": [
+                "To disable multi-factor authentication on accounts cleared of compromise.",
+                "To assign blame publicly before confirming technical log evidence.",
+                "To delete forensic hash records once systems return to service.",
+                "To fix root-cause gaps and refine detections before future attacks."
+              ],
+              "key": "D",
+              "rationale": "Post-incident analysis feeds real root-cause lessons back into preparation, closing recurring vulnerabilities and blind spots.",
+              "distractorNotes": {
+                "A": "Post-incident reviews strengthen authentication controls rather than disabling MFA after recovery.",
+                "B": "Blameless root-cause analysis focuses on systemic improvements backed by verified evidence rather than public blame.",
+                "C": "Forensic hashes and evidence archives are retained per legal and policy schedules rather than deleted on recovery."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc48",
+              "prompt": "A regional mesh network contains 15 independent telemetry gateways that must communicate securely in pairs. How many unique shared keys are required using purely symmetric pairwise keys?",
+              "choices": [
+                "30",
+                "60",
+                "90",
+                "105"
+              ],
+              "key": "D",
+              "rationale": "Pairwise symmetric keying requires n(n-1)/2 = 15*14/2 = 105 unique shared keys.",
+              "distractorNotes": {
+                "A": "30 equals 2n, which is the linear key count for asymmetric public/private pairs rather than pairwise symmetric keys.",
+                "B": "60 miscalculates the pairwise count; n(n − 1)/2 for n = 15 equals 15 × 14 / 2 = 105.",
+                "C": "90 underestimates the quadratic formula 15 × 14 / 2 = 105 distinct pairwise keys."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc49",
+              "prompt": "How many total keys (public and private combined) are needed if those same 15 telemetry gateways instead use asymmetric public-key pairs?",
+              "choices": [
+                "15",
+                "30",
+                "45",
+                "105"
+              ],
+              "key": "B",
+              "rationale": "Each host holds one public key and one private key, so 15 hosts require 2*15 = 30 keys.",
+              "distractorNotes": {
+                "A": "15 counts only one key per gateway instead of both a public key and a private key for each of the 15 hosts.",
+                "C": "45 gives three keys per gateway (3n) rather than one public/private key pair each (2n = 30).",
+                "D": "105 is the quadratic pairwise symmetric count n(n − 1)/2 rather than the linear asymmetric count 2n."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc50",
+              "prompt": "An engineering team upgrades a random password salt from 8 bits to 16 bits. By what factor does the number of possible distinct salt values increase?",
+              "choices": [
+                "2",
+                "8",
+                "16",
+                "256"
+              ],
+              "key": "D",
+              "rationale": "Adding 8 bits multiplies possible values by 2^8 = 256, dramatically lowering salt-collision probability.",
+              "distractorNotes": {
+                "A": "Doubling the bit count from 8 to 16 raises possibilities exponentially by 2^(16 − 8) = 256, not by a factor of 2.",
+                "B": "8 is the number of bits added (16 − 8), whereas each added binary bit doubles the total salt space.",
+                "C": "16 is the new total salt bit length rather than the multiplicative growth factor 2^8 = 256."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc51",
+              "prompt": "Why do real-world secure protocols such as TLS use hybrid cryptography (asymmetric key exchange plus symmetric bulk encryption) rather than encrypting entire multi-gigabyte file transfers with RSA?",
+              "choices": [
+                "Asymmetric math is slow; symmetric ciphers run fast.",
+                "Symmetric ciphers skip binary files.",
+                "Asymmetric keys are shorter than symmetric keys for equivalent strength.",
+                "Hybrid protocols remove the need for trusted Certificate Authorities."
+              ],
+              "key": "A",
+              "rationale": "Hybrid designs combine asymmetric authentication and key agreement with high-speed symmetric encryption for payload throughput.",
+              "distractorNotes": {
+                "B": "Symmetric block and stream ciphers encrypt arbitrary binary files natively at gigabit speeds.",
+                "C": "Asymmetric keys (such as 2048-bit RSA) are much longer than symmetric keys (such as 128- or 256-bit AES) for equivalent security.",
+                "D": "Hybrid TLS still relies on trusted Certificate Authorities to verify the server's asymmetric identity certificate."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc52",
+              "prompt": "In the Web Registration API Code & Backup Policy snippet, why is Handler B strongly preferred over Handler A?",
+              "choices": [
+                "Handler B encrypts the browser cookie automatically before transmission.",
+                "Parameterized queries prevent user input from modifying SQL structure.",
+                "Handler A cannot retrieve email strings containing period characters.",
+                "Handler B skips authentication checks to improve database throughput."
+              ],
+              "key": "B",
+              "rationale": "Bound parameters separate untrusted input from executable query syntax, stopping SQL injection cleanly.",
+              "distractorNotes": {
+                "A": "Database parameterization secures SQL query compilation on the server and does not encrypt browser cookies.",
+                "C": "String concatenation can still return email addresses with periods; its flaw is allowing untrusted input to alter SQL syntax.",
+                "D": "Parameterized statements defend against SQL injection and never bypass application authentication checks."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES",
+                "CYB.5.SECURE_CODING_SDLC"
+              ],
+              "stimulusId": "cyb-pe-s4"
+            },
+            {
+              "id": "cyb-pe-mc53",
+              "prompt": "In the Web Registration API Code & Backup Policy snippet, how does the described backup architecture strengthen availability during a ransomware attack?",
+              "choices": [
+                "Local SAN arrays block all outbound DNS traffic from compromised web servers.",
+                "Encrypted backups automatically patch SQL injection flaws inside Handler A.",
+                "The off-site immutable vault preserves clean recovery data beyond attacker reach.",
+                "Nightly snapshots eliminate the need for TLS on student registration forms."
+              ],
+              "key": "C",
+              "rationale": "An off-site immutable backup cannot be encrypted or deleted by compromised local credentials, enabling reliable restoration.",
+              "distractorNotes": {
+                "A": "A local SAN stores backup data and does not inspect or filter outbound DNS traffic from web servers.",
+                "B": "Encrypted backups aid recovery after compromise and cannot modify or patch vulnerable Python code in Handler A.",
+                "D": "Nightly database snapshots protect availability at rest and never replace TLS encryption for student forms in transit."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ],
+              "stimulusId": "cyb-pe-s4"
+            },
+            {
+              "id": "cyb-pe-mc54",
+              "prompt": "A web portal stores session tokens in browser cookies. Which pair of cookie flags helps prevent both client-side script theft and plaintext network interception?",
+              "choices": [
+                "`ReadOnly` and `Plaintext`.",
+                "`Public` and `Cache-Control`.",
+                "`Autocomplete` and `Expires`.",
+                "`HttpOnly` and `Secure`."
+              ],
+              "key": "D",
+              "rationale": "`HttpOnly` blocks client-side script access to cookies, and `Secure` restricts transmission to encrypted HTTPS links.",
+              "distractorNotes": {
+                "A": "ReadOnly and Plaintext are not standard HTTP cookie security flags and would not restrict JavaScript or plaintext links.",
+                "B": "Public and Cache-Control relate to HTTP response caching rather than protecting session cookies from XSS or sniffing.",
+                "C": "Autocomplete is an HTML form attribute and Expires sets cookie lifetime without blocking script theft or cleartext HTTP."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc55",
+              "prompt": "A bank's web app fails to validate that a user requesting `/transfer` actually initiated the form from the bank's own origin, allowing a malicious external page to trigger an authenticated transfer in the victim's browser. Which flaw is exploited?",
+              "choices": [
+                "Cross-Site Request Forgery (CSRF).",
+                "Buffer overflow in kernel memory.",
+                "DNS cache poisoning on recursive resolvers.",
+                "Physical USB media auto-execution."
+              ],
+              "key": "A",
+              "rationale": "CSRF abuses automatic browser cookie attachment to submit unintended state-changing requests from an external site.",
+              "distractorNotes": {
+                "B": "A kernel buffer overflow corrupts low-level OS memory rather than tricking a browser into submitting a forged bank form.",
+                "C": "DNS cache poisoning injects false IP records into resolvers rather than abusing authenticated browser cookies on /transfer.",
+                "D": "Physical USB auto-execution requires inserting hardware locally rather than luring a victim onto a malicious external page."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc56",
+              "prompt": "Why should developers use context-aware output encoding when rendering user-supplied text inside HTML pages?",
+              "choices": [
+                "Output encoding hashes passwords before saving them into database columns.",
+                "Encoding turns special characters into literal display text.",
+                "Encoding compresses image assets to lower web server bandwidth usage.",
+                "Output encoding prevents SQL queries from reading unindexed tables."
+              ],
+              "key": "B",
+              "rationale": "Context-aware encoding ensures browser parsers treat untrusted characters as literal display text rather than executable markup.",
+              "distractorNotes": {
+                "A": "Password storage uses salted slow cryptographic hashing, not HTML output encoding.",
+                "C": "Output encoding escapes markup characters like < and > for browser safety rather than compressing images.",
+                "D": "Preventing unauthorized SQL access requires parameterized queries and authorization checks, not HTML encoding."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC",
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc57",
+              "prompt": "Why should API keys and database credentials never be committed directly into a shared source-code repository?",
+              "choices": [
+                "Committed credentials prevent continuous-integration pipelines from compiling.",
+                "Version control systems automatically encrypt source files with weak ciphers.",
+                "Repository history exposes secrets to anyone with clone access or leaked forks.",
+                "Source repositories strip special punctuation from configuration strings."
+              ],
+              "key": "C",
+              "rationale": "Hardcoded secrets persist in commit history and clones; secrets belong in dedicated vault or environment-variable managers.",
+              "distractorNotes": {
+                "A": "CI pipelines compile code containing hardcoded strings normally; the risk is persistent secret exposure across clones and logs.",
+                "B": "Git stores commits in plaintext compressed objects rather than encrypting source code with weak ciphers.",
+                "D": "Version-control systems preserve configuration strings verbatim, including punctuation, exposing the exact working secret."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc58",
+              "prompt": "An enterprise tests its backup restoration quarterly by rebuilding a staging database from off-site snapshots rather than only checking green backup-job emails. Why is restore testing necessary?",
+              "choices": [
+                "Quarterly restores eliminate software patching on production endpoints.",
+                "Restore drills automatically increase disk space on production database volumes.",
+                "Testing snapshots removes the need to encrypt backups stored off-site.",
+                "Unverified backups may suffer silent corruption, missing keys, or slow recovery times."
+              ],
+              "key": "D",
+              "rationale": "Backup integrity and Recovery Time Objectives (RTO) are confirmed only when teams actually rehearse full restoration.",
+              "distractorNotes": {
+                "A": "Backup restore drills verify recovery readiness and never remove the need to patch production operating systems.",
+                "B": "Testing restores in a staging environment validates backups without adding disk capacity to production volumes.",
+                "C": "Restore testing verifies that encryption keys work during recovery rather than eliminating off-site backup encryption."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc59",
+              "prompt": "A developer configures a cloud IAM policy for an analytics script that only needs to read monthly summary reports from one bucket. Which policy adheres to least privilege?",
+              "choices": [
+                "Grant `ReadOnly` access strictly on the single summary bucket.",
+                "Attach `AdministratorAccess` across every account service.",
+                "Enable public anonymous read access on the entire storage account.",
+                "Share the cloud root account credentials across the analytics team."
+              ],
+              "key": "A",
+              "rationale": "Scoping IAM permissions to exact actions and resources prevents an analytics bug from reading or altering unrelated cloud data.",
+              "distractorNotes": {
+                "B": "Attaching AdministratorAccess grants full control over every cloud service, violating least privilege if the script is breached.",
+                "C": "Enabling public anonymous reads exposes monthly reports to the entire internet rather than scoping access to the script.",
+                "D": "Sharing root credentials destroys individual accountability and risks total cloud account takeover."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            },
+            {
+              "id": "cyb-pe-mc60",
+              "prompt": "When a SaaS payroll provider hosts an employer's human-resources software in the cloud, which security task typically stays with the customer organization?",
+              "choices": [
+                "Patching the cloud provider's physical server motherboards and hypervisors.",
+                "Managing user provisioning, MFA enforcement, and prompt offboarding.",
+                "Guarding perimeter doors at the SaaS provider's regional hosting facility.",
+                "Maintaining redundant diesel generators for the provider's data center."
+              ],
+              "key": "B",
+              "rationale": "Even in SaaS, customers retain responsibility for identity lifecycle, role assignments, MFA, and data governance.",
+              "distractorNotes": {
+                "A": "Patching underlying physical motherboards and hypervisors is handled by the SaaS/cloud provider, not the customer.",
+                "C": "Guarding physical perimeter doors at regional hosting facilities belongs to the cloud hosting provider.",
+                "D": "Maintaining backup diesel generators at the hosting data center is a provider facility responsibility."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 50,
+          "calculator": "none",
+          "directions": "Review the Device Security Analysis Packet for `web-lib-01` and respond clearly to parts (a)–(d), citing specific log lines, rules, and policy requirements.",
+          "items": [
+            {
+              "id": "cyb-pe-fr1",
+              "prompt": "Review the Device Security Analysis Packet for Oakridge College host `web-lib-01` and answer parts (a) through (d). Cite specific firewall rules, file permissions, account settings, timestamps, and policy sections.",
+              "type": "DSA",
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION",
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE",
+                "CYB.4.ENDPOINT_LOGS_MALWARE",
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ],
+              "stimulusId": "cyb-pe-s5",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Analyze the firewall rule table and `03:11:05 UTC` log entry to explain why external SSH from `203.0.113.41` reached `web-lib-01` despite Rule 3, and cite the policy section violated.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces top-down first-match evaluation at 03:11:05 UTC showing Rule 2 (ALLOW TCP ANY -> 198.51.100.20/32:22) matched 203.0.113.41 first and permitted traffic."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains rule shadowing, noting that Rule 2 prevented Rule 3 (DENY TCP 203.0.113.0/24 -> 198.51.100.20/32:22) from being evaluated."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites Policy Section 1.2, identifying that SSH must be restricted exclusively to Admin VPN subnet 172.16.99.0/28 using key-based auth and MFA."
+                    }
+                  ],
+                  "answer": "Because the edge firewall processes ACLs top-down on first match, the 03:11:05 UTC inbound SSH packet from 203.0.113.41 to web-lib-01 (198.51.100.20) on TCP port 22 skipped Rule 1 (port 443) and matched Rule 2 (ALLOW TCP ANY -> 198.51.100.20/32 port 22), logging FW_ALLOW rule=2. Rule 2's broad ANY source shadows Rule 3 (DENY TCP 203.0.113.0/24 -> 198.51.100.20/32 port 22), halting rule evaluation before the deny entry is ever reached. Permitting ANY source on TCP 22 directly violates Policy Section 1.2, which restricts administrative SSH exclusively to the Admin VPN subnet 172.16.99.0/28 with key-based authentication and MFA.",
+                  "steps": [
+                    "First-match ACL evaluation applies the broadest matching rule listed first, so permitting `ANY` to port 22 above a specific block shadows the deny rule and breaches network access policy. Reordering or scoping management rules strictly to the designated VPN subnet closes unintended perimeter exposure."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Correlate the permissions table, account roles, and `03:11:52`–`03:13:35 UTC` logs to trace how the attacker gained elevated execution and database credential exposure on `web-lib-01`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Links 03:11:52 UTC SSH_OK (svc_web, password) to svc_web's interactive /bin/bash shell and disabled MFA, violating Policy Sections 1.2 and 2.5."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links 03:12:40 UTC FILE_READ of /etc/libportal/db-creds.env to database credential exposure (noting its world-readable -rw-r--r-- / 644 mode vs. Policy 2.5's 600 rule and reachability to DB 172.16.30.8:3306 via Rule 4)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links 03:13:35 UTC SUDO_EXEC of /usr/local/sbin/cache-clean.sh to svc_web's ALL=(ALL) NOPASSWD sudoers right (violating Policy 2.5) and the script's world-writable 777 mode enabling root-level execution."
+                    }
+                  ],
+                  "answer": "At 03:11:52 UTC, the attacker logged in over SSH as svc_web using only a password (SSH_OK method=password), which succeeded because svc_web had an interactive /bin/bash shell and disabled MFA—violating Policy Sections 1.2 and 2.5. At 03:12:40 UTC, the attacker read /etc/libportal/db-creds.env; in addition to svc_web owning that file, its -rw-r--r-- (644) permissions violated Policy Section 2.5's 600 requirement by leaving database credentials world-readable, exposing internal DB 172.16.30.8 (reachable from web-lib-01 on port 3306 via Rule 4). Finally, at 03:13:35 UTC, the attacker ran sudo on /usr/local/sbin/cache-clean.sh (SUDO_EXEC), exploiting both svc_web's ALL=(ALL) NOPASSWD sudoers privilege (violating Policy 2.5) and the script's world-writable -rwxrwxrwx (777) permissions to achieve arbitrary root-level execution.",
+                  "steps": [
+                    "Combining password login on an interactive service account, world-readable database secrets, and passwordless sudo over a world-writable script creates a direct chain from remote entry to privileged compromise. Least-privilege permissions and non-interactive service roles break this escalation chain."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain the application-layer vulnerability indicated by the `03:14:18 UTC` HTTP log entry and state which security policy requirement addresses it.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the 03:14:18 UTC log (patron_1022 retrieving patron id=8814 with HTTP 200) as Broken Access Control / Insecure Direct Object Reference (IDOR)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the confidentiality impact: missing server-side ownership validation allows horizontal enumeration of other patrons' records."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites Policy Section 3.1, specifying server-side ownership checks on user profile endpoints."
+                    }
+                  ],
+                  "answer": "The 03:14:18 UTC entry (HTTP_200 for GET /api/patron?id=8814 while authenticated as auth_user=patron_1022) demonstrates Broken Object-Level Access Control, specifically an Insecure Direct Object Reference (IDOR). Because the server fails to verify that the requested patron ID matches the authenticated session identity, any logged-in user (or attacker) can tamper with the id query parameter to retrieve other patrons' private profiles, compromising data confidentiality. Policy Section 3.1 directly addresses this flaw by requiring public web applications to validate resource ownership on user profile endpoints (returning HTTP 403 Forbidden on mismatched ownership).",
+                  "steps": [
+                    "Returning another patron's profile record with HTTP 200 for a differently authenticated session demonstrates broken object-level access control. Enforcing server-side ownership checks on every resource request prevents horizontal data exposure."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend a layered containment, eradication, and hardening plan spanning firewall rules, host permissions/accounts, credential rotation, and application access control.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Containment and rotation: isolates web-lib-01, preserves forensic artifacts (RAM/hashed logs), rotates exposed svc_web and DB credentials on 172.16.30.8, and audits DB activity."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Firewall and host hardening: scopes Rule 2 SSH exclusively to Admin VPN 172.16.99.0/28 (removing shadowed Rule 3), sets svc_web to non-interactive without sudo, tightens db-creds.env to 600, and removes world-writable permissions on cache-clean.sh."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Application hardening and recovery: rebuilds cleanly, adds server-side ownership checks on /api/patron (and verifies salted password hashing per Policy 3.1), and restores monitoring."
+                    }
+                  ],
+                  "answer": "A layered response begins with immediate containment and forensic preservation: isolate web-lib-01 from the network without cutting power, capture volatile RAM and SHA-256-hashed disk/log evidence, terminate active sessions, and immediately rotate both svc_web credentials and the exposed database credentials on 172.16.30.8 (auditing the database for unauthorized access via Rule 4). Next, eradicate and rebuild web-lib-01 from a clean image and apply durable hardening across every layer: (1) Firewall: replace Rule 2 with ALLOW TCP 172.16.99.0/28 -> 198.51.100.20/32 port 22, remove shadowed Rule 3, and enforce SSH key-only login with MFA per Policy 1.2. (2) Accounts & permissions: change svc_web's shell to /usr/sbin/nologin, remove its ALL=(ALL) NOPASSWD sudoers entry, set /etc/libportal/db-creds.env to 600 (svc_web), and restrict /usr/local/sbin/cache-clean.sh to 700 or 750 owned by root per Policy 2.5. (3) Application: enforce server-side ownership checks on /api/patron and confirm salted password hashing per Policy 3.1.",
+                  "steps": [
+                    "Comprehensive remediation isolates the affected host, rotates exposed database and service credentials, restricts SSH exclusively to the MFA-backed Admin VPN, locks down file permissions (`600` on secrets, non-world-writable scripts, non-interactive service accounts), and enforces server-side authorization checks."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

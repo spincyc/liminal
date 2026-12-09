@@ -1,0 +1,583 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "unit-6",
+  "kind": "unit-test",
+  "unitId": "u6",
+  "title": "Unit 6 test: Open Economy—International Trade and Finance",
+  "author": "mac-author",
+  "directions": "This original practice unit test reports raw points only. A four-function calculator is allowed throughout both sections, and no formula sheet is provided. Pay strict attention to which currency is on the horizontal axis and how the exchange-rate ratio is labeled on the vertical axis.",
+  "figures": [
+    {
+      "id": "mac-u6-f1",
+      "alt": "Foreign exchange market for euros with USD/Euro on vertical axis and Quantity of Euros on horizontal axis. Upward supply S_1 intersects initial demand D_1 at (Q_1, $1.10); demand shifts rightward to dashed D_2, moving equilibrium to (Q_2, $1.25)."
+    },
+    {
+      "id": "mac-u6-f2",
+      "alt": "Completed side-by-side graphs. Left panel: U.S. loanable funds market with D_{LF1} shifting rightward to dashed D_{LF2}, raising real interest rate from r_1 to r_2 and quantity from Q_1 to Q_2. Right panel: Foreign exchange market for U.S. dollars with Euros/USD on vertical axis and Quantity of USD on horizontal axis; demand shifts rightward from D_1 to dashed D_2, raising exchange rate from e_1 to e_2."
+    },
+    {
+      "id": "mac-u6-f3",
+      "alt": "Completed foreign exchange market for Veridian crowns with USD/Crown on vertical axis and Quantity of Crowns on horizontal axis. Supply shifts rightward from S_1 to dashed S_2 along downward D_1, lowering equilibrium exchange rate from e_1 to e_2 while increasing quantity from Q_1 to Q_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mac-u6-mc01",
+              "prompt": "In a floating exchange-rate economy with zero statistical discrepancy, exports of goods and services equal $410 billion, imports equal $490 billion, net primary investment income is +$25 billion, and net secondary transfers are −$15 billion. What must the Capital and Financial Account (CFA) balance equal?",
+              "choices": [
+                "−$80 billion",
+                "−$70 billion",
+                "+$10 billion",
+                "+$60 billion",
+                "+$70 billion"
+              ],
+              "key": "E",
+              "rationale": "Current Account (CA) = (410 − 490) + 25 − 15 = −$70 billion. Because CA + CFA = 0 under floating exchange rates, the Capital and Financial Account must be +$70 billion (a $70B net financial capital inflow).",
+              "distractorNotes": {
+                "A": "Reports the merchandise and services trade balance ($410B − $490B) rather than the offsetting Capital and Financial Account.",
+                "B": "Reports the Current Account balance itself instead of reversing the sign for the Capital and Financial Account.",
+                "C": "Sums only net primary income (+$25B) and net transfers (−$15B) while omitting the −$80B trade deficit.",
+                "D": "Subtracts net primary income instead of adding it when computing the Current Account before offsetting into CFA."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc02",
+              "prompt": "Which international transaction is recorded as a credit (positive inflow) in the United States Capital and Financial Account (CFA)?",
+              "choices": [
+                "A Canadian tourist pays $1,800 to stay at a hotel in Colorado during ski season.",
+                "A German airline buys $200 million in commercial jet engines manufactured in Ohio.",
+                "An American mutual fund purchases $200 million in corporate shares issued by a French automaker.",
+                "An immigrant working in Texas sends $500 in family remittances back to relatives in Mexico.",
+                "A Japanese pension fund purchases $200 million in U.S. Treasury bonds."
+              ],
+              "key": "E",
+              "rationale": "Foreign purchases of U.S. financial assets (such as Treasury bonds) bring financial capital into the United States, registering as a positive credit in the U.S. Capital and Financial Account.",
+              "distractorNotes": {
+                "A": "Foreign tourist spending inside the U.S. counts as a service export credit in the Current Account.",
+                "B": "Exports of U.S. manufactured goods enter as a credit in the U.S. Current Account, not the Capital and Financial Account.",
+                "C": "U.S. purchases of foreign financial assets represent a capital outflow (debit/negative entry) in the U.S. CFA.",
+                "D": "Personal remittances across borders are unilateral transfers recorded as a debit in the Current Account."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc03",
+              "prompt": "When an American manufacturer pays $40 million in annual stock dividends to European shareholders who own shares of its company, where is that dividend payment recorded in the U.S. Balance of Payments?",
+              "choices": [
+                "As a debit (outflow) in the U.S. Capital and Financial Account because stocks are financial assets",
+                "As a credit (inflow) in the U.S. Capital and Financial Account offsetting European merchandise imports",
+                "As a credit (inflow) in the U.S. Current Account because American corporate profits increased",
+                "As a debit (outflow) in the U.S. Current Account under primary investment income",
+                "Excluded from both Balance of Payments accounts because corporate dividends are omitted from GDP"
+              ],
+              "key": "D",
+              "rationale": "Ongoing factor-income payments such as interest and dividends paid to foreign asset holders are recorded in the Current Account (primary income), and paying dividends to foreign residents is a U.S. outflow (debit).",
+              "distractorNotes": {
+                "A": "Buying or selling the shares themselves enters the CFA, whereas ongoing dividend and interest payments enter the Current Account.",
+                "B": "Income payments on foreign-owned assets belong to the Current Account and flow out as a debit.",
+                "C": "Dividends paid TO foreign owners send income out of the United States, creating a Current Account debit.",
+                "E": "Cross-border factor income (interest and dividends) is explicitly recorded in the Current Account even though stock trades are outside GDP."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc04",
+              "prompt": "A Japanese camera sells for 25,000 yen in Tokyo. If the exchange rate changes from 125 yen per U.S. dollar to 160 yen per U.S. dollar, what is the new dollar price of the camera for an American buyer?",
+              "choices": [
+                "$156.25",
+                "$160.00",
+                "$200.00",
+                "$256.00",
+                "$320.00"
+              ],
+              "key": "A",
+              "rationale": "At 160 yen per dollar, the dollar has appreciated (each dollar buys more yen), so a 25,000-yen camera costs 25,000 / 160 = $156.25 (down from $200.00 at 125 yen per dollar).",
+              "distractorNotes": {
+                "B": "Confuses the exchange rate (160 yen per dollar) with the dollar price of the camera.",
+                "C": "Calculates the original dollar price at 125 yen per dollar (25,000 / 125) before the dollar appreciated.",
+                "D": "Multiplies $200 by 160/125 instead of dividing, mistakenly treating dollar appreciation as raising import prices.",
+                "E": "Doubles the exchange rate instead of dividing 25,000 yen by 160 yen per dollar."
+              },
+              "topics": [
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc05",
+              "prompt": "Refer to the foreign exchange market for euros above, where demand shifts rightward from D_1 to D_2 and the exchange rate rises from $1.10/euro to $1.25/euro. Which statement correctly describes both currencies?",
+              "choices": [
+                "The euro has depreciated against the dollar because buyers now pay more dollars to obtain a single euro.",
+                "Both the euro and the U.S. dollar have appreciated because the equilibrium quantity of euros traded rose to Q_2.",
+                "Neither currency changed in real value because supply of euros (S_1) did not shift alongside demand.",
+                "The U.S. dollar has appreciated against the euro, making European vacations cheaper for American tourists.",
+                "The euro has appreciated against the dollar, and the U.S. dollar has simultaneously depreciated against the euro."
+              ],
+              "key": "E",
+              "rationale": "Moving from $1.10 per euro to $1.25 per euro means each euro buys more dollars (euro appreciated) and each dollar buys fewer euros (dollar depreciated).",
+              "distractorNotes": {
+                "A": "Requiring more dollars ($1.25 vs. $1.10) to buy 1 euro means the euro has become more valuable (appreciated), not depreciated.",
+                "B": "In a bilateral currency pair, both currencies cannot appreciate simultaneously; higher trading volume does not mean both strengthened.",
+                "C": "A rightward shift in demand along an upward-sloping supply curve raises the equilibrium price of the euro, appreciating it.",
+                "D": "When 1 euro costs $1.25 instead of $1.10, European travel becomes more expensive for Americans because the dollar depreciated."
+              },
+              "topics": [
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ],
+              "figureIds": [
+                "mac-u6-f1"
+              ]
+            },
+            {
+              "id": "mac-u6-mc06",
+              "prompt": "Which economic event could have caused the rightward shift in demand for euros (D_1 → D_2) shown in the foreign exchange market above?",
+              "choices": [
+                "The United States experiences a severe recession that sharply lowers American household incomes.",
+                "Real interest rates in the Eurozone rise significantly above real interest rates in the United States.",
+                "European investors increase their purchases of newly issued U.S. corporate bonds and Treasury bills.",
+                "Eurozone consumer prices surge much faster than U.S. consumer prices due to European inflation.",
+                "American consumers shift their tastes away from European automobiles toward domestically built models."
+              ],
+              "key": "B",
+              "rationale": "Higher real interest rates in the Eurozone attract U.S. financial investors seeking higher real returns, increasing demand for euros to buy European bonds (D_1 → D_2) and appreciating the euro.",
+              "distractorNotes": {
+                "A": "Lower U.S. income cuts American demand for European imports, shifting demand for euros leftward rather than rightward.",
+                "C": "European demand for U.S. assets causes Europeans to supply more euros in exchange for dollars, shifting S_1 right (depreciating the euro).",
+                "D": "Higher European inflation makes European goods less competitive, reducing U.S. demand for euros (D shifts left).",
+                "E": "Weaker U.S. taste for European goods reduces demand for euros, shifting D_1 leftward."
+              },
+              "topics": [
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS"
+              ],
+              "figureIds": [
+                "mac-u6-f1"
+              ]
+            },
+            {
+              "id": "mac-u6-mc07",
+              "prompt": "In a floating exchange-rate system, Country M records a Current Account deficit of −$120 billion while foreign investors purchase $300 billion of Country M's stocks, bonds, and real estate. Assuming no statistical discrepancy, how much did Country M's residents spend purchasing foreign financial assets abroad?",
+              "choices": [
+                "$120 billion",
+                "$180 billion",
+                "$300 billion",
+                "$420 billion",
+                "$480 billion"
+              ],
+              "key": "B",
+              "rationale": "Because CA = −$120B and CA + CFA = 0, CFA must equal +$120B. Since CFA = Financial Inflows − Financial Outflows, +$120B = $300B − Outflows → Outflows = $180 billion.",
+              "distractorNotes": {
+                "A": "Reports the required net CFA surplus ($120B) rather than total domestic purchases of foreign financial assets.",
+                "C": "Sets financial outflows equal to inflows, which would give a CFA balance of $0 instead of +$120B.",
+                "D": "Adds $120B to $300B, which produces a CFA deficit of −$120B rather than the +$120B surplus needed to balance CA.",
+                "E": "Adds $180B to $300B instead of solving $300B − outflows = +$120B."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS",
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc08",
+              "prompt": "Suppose real GDP in Canada grows rapidly while real GDP in the United States remains stagnant. In the foreign exchange market for U.S. dollars (priced in Canadian dollars per U.S. dollar), what happens immediately?",
+              "choices": [
+                "Supply of U.S. dollars shifts right as Americans import more Canadian goods, depreciating the U.S. dollar.",
+                "Demand for U.S. dollars shifts left because wealthier Canadian shoppers stop buying American products.",
+                "Demand for U.S. dollars shifts right as Canadians buy more U.S. exports, appreciating the U.S. dollar.",
+                "The exchange rate stays unchanged because income growth only affects domestic consumption, not trade.",
+                "Supply of U.S. dollars shifts left as Canadian tourists stop exchanging Canadian dollars for U.S. dollars."
+              ],
+              "key": "C",
+              "rationale": "Rising Canadian real income boosts Canadian demand for U.S. exports, requiring Canadians to buy more U.S. dollars. Demand for U.S. dollars shifts rightward, appreciating the U.S. dollar (and depreciating the Canadian dollar).",
+              "distractorNotes": {
+                "A": "American income is stagnant, so American import demand does not surge; Canadian income growth raises Canadian demand for U.S. goods.",
+                "B": "Higher Canadian real income increases Canadian purchases of imports (normal goods), shifting demand for U.S. dollars rightward.",
+                "D": "Imports rise with domestic national income, directly changing foreign-exchange demand and exchange rates.",
+                "E": "Stronger Canadian income boosts Canadian travel to the U.S., increasing demand for U.S. dollars rather than shifting supply left."
+              },
+              "topics": [
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc09",
+              "prompt": "If the inflation rate in Mexico stays substantially higher than the inflation rate in the United States over several years, how does this price-level divergence affect the foreign exchange market for Mexican pesos (priced in USD per peso)?",
+              "choices": [
+                "Demand for pesos shifts left and supply of pesos shifts right, causing the peso to depreciate.",
+                "Demand for pesos shifts right and supply of pesos shifts left, causing the peso to appreciate.",
+                "Only supply of pesos shifts left as Mexican shoppers buy fewer American imports at lower U.S. prices.",
+                "Only demand for pesos shifts right because American importers need more pesos to pay higher Mexican sticker prices.",
+                "The exchange rate remains fixed because differences in national inflation never alter trade competitiveness."
+              ],
+              "key": "A",
+              "rationale": "Higher inflation in Mexico makes Mexican goods relatively pricier than U.S. goods. U.S. buyers cut imports from Mexico (demand for pesos shifts left) while Mexican buyers purchase more U.S. imports (supply of pesos shifts right), depreciating the peso.",
+              "distractorNotes": {
+                "B": "Higher Mexican inflation makes Mexican goods less price-competitive relative to U.S. goods, reducing peso demand and raising peso supply.",
+                "C": "Relatively cheaper U.S. goods induce Mexican buyers to purchase MORE U.S. imports, increasing the supply of pesos on FX markets.",
+                "D": "American shoppers switch away from relatively costlier Mexican goods toward cheaper U.S. goods, reducing demand for pesos.",
+                "E": "Higher relative inflation erodes export competitiveness and depreciates a nation's floating currency."
+              },
+              "topics": [
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc10",
+              "prompt": "When the Japanese yen depreciates sharply against the U.S. dollar under floating exchange rates, what is the direct effect on Japanese exports to the United States, Japanese imports from the United States, and Japanese aggregate demand?",
+              "choices": [
+                "Japanese exports decrease, Japanese imports increase, and Japanese aggregate demand shifts left.",
+                "Japanese exports decrease and Japanese imports decrease, shifting Japanese SRAS rightward immediately.",
+                "Both Japanese exports and Japanese imports increase, leaving Japanese aggregate demand unchanged.",
+                "Japanese exports increase, Japanese imports decrease, and Japanese aggregate demand shifts right.",
+                "Japanese exports stay fixed while Japanese capital outflows raise Japanese real GDP directly."
+              ],
+              "key": "D",
+              "rationale": "A depreciated yen makes Japanese exports cheaper for dollar holders (X ↑) and makes U.S. imports costlier in yen terms (M ↓). Higher net exports (NX ↑) shift Japanese AD rightward.",
+              "distractorNotes": {
+                "A": "Describes currency appreciation rather than depreciation; a weaker yen makes Japanese goods cheaper in dollar terms.",
+                "B": "A cheaper yen stimulates foreign demand for Japanese exports, raising net exports (NX) and shifting AD right.",
+                "C": "A weaker yen makes U.S. imports costlier in yen terms, reducing Japanese imports while expanding Japanese exports.",
+                "E": "Export competitiveness responds directly to a depreciated exchange rate, raising NX = X − M and shifting AD right."
+              },
+              "topics": [
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc11",
+              "prompt": "Suppose the United States runs a large deficit-financed fiscal expansion that pushes U.S. real interest rates higher relative to foreign economies. Trace the open-economy feedback chain on U.S. net capital inflows, the U.S. dollar, and U.S. net exports.",
+              "choices": [
+                "Net capital inflows increase, the U.S. dollar appreciates, and U.S. net exports decrease.",
+                "Net capital inflows increase, the U.S. dollar depreciates, and U.S. net exports increase.",
+                "Net capital inflows decrease, the U.S. dollar depreciates, and U.S. net exports increase.",
+                "Net capital inflows increase, the U.S. dollar appreciates, and U.S. net exports increase.",
+                "Net capital inflows decrease, the U.S. dollar appreciates, and U.S. net exports stay unchanged."
+              ],
+              "key": "A",
+              "rationale": "Higher U.S. real interest rates draw foreign capital inflows (CFA ↑) → higher demand for USD → USD appreciates → U.S. goods become costlier abroad and imports cheaper → U.S. net exports fall (CA ↓), partially offsetting the fiscal expansion.",
+              "distractorNotes": {
+                "B": "Foreign investors demanding U.S. dollars to buy higher-yielding U.S. bonds push the dollar UP (appreciation), not down.",
+                "C": "Higher domestic real interest rates attract foreign financial capital rather than driving capital abroad.",
+                "D": "A stronger (appreciated) dollar makes U.S. exports costlier abroad and foreign imports cheaper, reducing net exports.",
+                "E": "Higher U.S. real interest rates increase capital inflows, and the resulting dollar appreciation lowers U.S. net exports."
+              },
+              "topics": [
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS",
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc12",
+              "prompt": "How does open-economy currency adjustment reinforce expansionary monetary policy (a cut in domestic interest rates) under floating exchange rates?",
+              "choices": [
+                "Lower domestic interest rates attract foreign capital inflows that appreciate the currency and boost net exports.",
+                "Lower domestic interest rates cause the currency to appreciate, lowering import prices and cutting aggregate demand.",
+                "Lower domestic interest rates keep the exchange rate unchanged while forcing foreign central banks to raise tariffs.",
+                "Lower domestic interest rates raise foreign tariffs automatically, reducing both exports and imports to zero.",
+                "Lower domestic interest rates cause capital outflows, depreciating the currency and raising net exports."
+              ],
+              "key": "E",
+              "rationale": "Expansionary monetary policy lowers domestic real interest rates → capital flows outward toward higher foreign yields → domestic currency depreciates → exports become cheaper and imports costlier → NX ↑, reinforcing the rightward AD shift.",
+              "distractorNotes": {
+                "A": "Lower real rates cause capital outflows (not inflows), and currency appreciation would shrink rather than boost net exports.",
+                "B": "Lower domestic real rates reduce foreign demand for domestic bonds, causing currency depreciation rather than appreciation.",
+                "C": "Floating exchange rates respond rapidly to interest-rate differentials through international financial capital flows.",
+                "D": "Monetary policy transmits through floating exchange rates and net exports without triggering automatic foreign tariffs."
+              },
+              "topics": [
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc13",
+              "prompt": "In the foreign exchange market for British pounds (priced in U.S. dollars per pound), who makes up the SUPPLY curve of British pounds?",
+              "choices": [
+                "American tourists exchanging U.S. dollars to pay for hotels and museum tickets in London.",
+                "Holders of pounds — such as British importers, tourists, and investors — exchanging pounds for U.S. dollars.",
+                "British exporters who receive U.S. dollars from American customers and convert those dollars back into pounds.",
+                "Only the Bank of England printing new physical banknotes for domestic cash machines.",
+                "American mutual funds converting U.S. dollars to buy British government bonds in London."
+              ],
+              "key": "B",
+              "rationale": "The supply of pounds on the USD/GBP exchange market comes from people holding pounds who wish to exchange them for dollars to buy U.S. goods, travel in the U.S., or purchase U.S. financial assets.",
+              "distractorNotes": {
+                "A": "Americans converting dollars into pounds create DEMAND for British pounds, not supply of pounds.",
+                "C": "Exporters converting earned dollars back into pounds create DEMAND for pounds, not supply of pounds.",
+                "D": "FX supply consists of private and official holders offering pounds in exchange for foreign currency, not merely printing ATM cash.",
+                "E": "Foreign buyers of British financial assets demand pounds in the FX market rather than supplying pounds."
+              },
+              "topics": [
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc14",
+              "prompt": "If a nation runs a persistent Current Account deficit under floating exchange rates, what must simultaneously be true of its Capital and Financial Account?",
+              "choices": [
+                "Its domestic real interest rate must stay permanently at 0% to discourage foreign investors from buying local bonds.",
+                "It must also run an equal Capital and Financial Account deficit so total trade and capital flows move together.",
+                "Its central bank must continuously purchase gold reserves equal to the value of imported consumer goods.",
+                "It runs an offsetting Capital and Financial Account surplus from net foreign capital inflows.",
+                "Domestic residents must be buying far more foreign factories and bonds than foreigners buy domestically."
+              ],
+              "key": "D",
+              "rationale": "Under floating exchange rates, CA + CFA = 0: when a country imports more goods/services/income than it exports (CA < 0), foreign sellers use those surplus currency balances to invest in domestic assets (CFA > 0, net capital inflow).",
+              "distractorNotes": {
+                "A": "A CFA surplus means foreign investors ARE buying domestic assets, often attracted by competitive real returns.",
+                "B": "CA + CFA = 0 requires opposite signs; a Current Account deficit is financed by a Capital and Financial Account surplus.",
+                "C": "Under floating exchange rates, private financial inflows naturally balance a Current Account deficit without gold purchases.",
+                "E": "Net domestic purchases of foreign assets would create a CFA deficit (net capital outflow), requiring a Current Account surplus."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS",
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            },
+            {
+              "id": "mac-u6-mc15",
+              "prompt": "When a small open economy experiences a sudden surge in foreign financial capital inflows (foreign investors buying its domestic corporate and government bonds), what happens in its domestic loanable funds market?",
+              "choices": [
+                "Demand for loanable funds shifts right, raising the domestic real interest rate and crowding out domestic firms.",
+                "Supply of loanable funds shifts left because foreign capital displaces every dollar of household bank deposits.",
+                "Supply of loanable funds shifts right, lowering the domestic real interest rate and increasing domestic investment.",
+                "Demand for loanable funds shifts left, lowering both the domestic real interest rate and equilibrium investment.",
+                "Real interest rates stay unchanged because foreign bond purchases appear solely in the Current Account."
+              ],
+              "key": "C",
+              "rationale": "Net capital inflows supplement domestic saving, shifting the supply of loanable funds (S_{LF}) rightward, which lowers the domestic real interest rate and increases equilibrium quantity of loanable funds borrowed for investment.",
+              "distractorNotes": {
+                "A": "Foreign savings flowing into domestic bond markets add to the SUPPLY of loanable funds rather than borrowing demand.",
+                "B": "Net capital inflows add external savings on top of national saving, expanding rather than shrinking loanable funds supply.",
+                "D": "Lower real interest rates from higher supply of funds stimulate a movement down along D_{LF}, increasing equilibrium investment.",
+                "E": "Foreign bond purchases enter the Capital and Financial Account and directly expand the supply of loanable funds."
+              },
+              "topics": [
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 42,
+          "calculator": "four-function",
+          "directions": "Answer Question 1 (Long, 10 points) and Question 2 (Short, 5 points). Show all Balance of Payments arithmetic and label FX axes clearly.",
+          "items": [
+            {
+              "id": "mac-u6-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS",
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS",
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS",
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ],
+              "prompt": "Assume the United States and the Eurozone operate under flexible (floating) exchange rates and begin in macroeconomic equilibrium. Now the U.S. federal government substantially increases deficit-financed infrastructure spending, increasing government borrowing in U.S. credit markets while European fiscal and monetary policies stay unchanged.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled graph of the U.S. market for loanable funds showing the effect of the increased federal deficit borrowing on the U.S. real interest rate (labeling r_1 and r_2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled loanable funds graph (Real Interest Rate on vertical axis, Quantity of Loanable Funds on horizontal axis) with initial equilibrium (Q_1, r_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts D_{LF1} rightward to D_{LF2} (or S_{LF} leftward due to reduced public saving), showing the U.S. real interest rate rising from r_1 to r_2."
+                    }
+                  ],
+                  "answer": "See left panel of completed graph (mac-u6-f2): increased federal borrowing shifts D_{LF1} rightward to D_{LF2} (or shifts S_{LF} left), raising the U.S. equilibrium real interest rate from r_1 to r_2.",
+                  "steps": [
+                    "Deficit borrowing increases demand for credit (D_{LF1} → D_{LF2}).",
+                    "Equilibrium real interest rate rises from r_1 to r_2."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u6-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Based on the change in the U.S. real interest rate from part (a), explain what happens to financial capital flows between the Eurozone and the United States, and state the effect on the U.S. Capital and Financial Account.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that higher U.S. real interest rates relative to Eurozone rates make U.S. financial assets more attractive, increasing European purchases of U.S. bonds/assets (net capital inflows into the U.S.)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the U.S. Capital and Financial Account moves toward a surplus (becomes more positive)."
+                    }
+                  ],
+                  "answer": "Because U.S. real interest rates are now higher relative to Eurozone rates, European investors increase purchases of higher-yielding U.S. financial assets, generating net financial capital inflows into the United States and moving the U.S. Capital and Financial Account toward a surplus.",
+                  "steps": [
+                    "Higher relative U.S. real rate → European investors buy U.S. assets → net capital inflows into U.S.",
+                    "Capital inflows enter as credits → U.S. CFA moves toward surplus."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Draw a correctly labeled graph of the foreign exchange market for U.S. dollars (with Euros per U.S. dollar on the vertical axis) showing the effect of the financial capital flow from part (b) on the equilibrium exchange rate (labeling e_1 and e_2). State whether the U.S. dollar appreciates or depreciates.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled FX graph for U.S. dollars with Euros/USD on the vertical axis, Quantity of USD on the horizontal axis, and initial equilibrium (Q_1, e_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts demand for U.S. dollars rightward from D_1 to D_2, raising the equilibrium exchange rate from e_1 to e_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States explicitly that the U.S. dollar appreciates against the euro."
+                    }
+                  ],
+                  "answer": "See right panel of completed graph (mac-u6-f2): European investors need U.S. dollars to buy U.S. financial assets, shifting demand for USD right from D_1 to D_2 and raising the exchange rate from e_1 to e_2; the U.S. dollar appreciates.",
+                  "steps": [
+                    "FX axes: Euros / USD (vertical) and Quantity of USD (horizontal).",
+                    "Higher European demand for U.S. assets → D_1 shifts right to D_2 → e_1 rises to e_2 → USD appreciates."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how the exchange-rate change in part (c) affects U.S. exports, U.S. imports, and the U.S. Current Account balance.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that an appreciated U.S. dollar makes U.S. goods more expensive for European buyers (U.S. exports fall) and European goods cheaper for American buyers (U.S. imports rise)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that U.S. net exports decline, moving the U.S. Current Account toward a deficit (offsetting the CFA surplus)."
+                    }
+                  ],
+                  "answer": "The appreciated dollar makes U.S. goods more expensive in euro terms (reducing U.S. exports) and makes European goods cheaper in dollar terms (increasing U.S. imports). Consequently, U.S. net exports fall and the U.S. Current Account moves toward a deficit.",
+                  "steps": [
+                    "USD appreciates → U.S. exports ↓, U.S. imports ↑ → NX ↓ → U.S. Current Account moves toward deficit."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "State whether this open-economy net-export change strengthens or partially offsets the expansionary short-run impact of the U.S. infrastructure spending on U.S. aggregate demand.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the fall in net exports (NX ↓) partially offsets (weakens) the expansionary rightward shift of U.S. aggregate demand."
+                    }
+                  ],
+                  "answer": "It partially offsets the fiscal stimulus: because net exports (NX) are a component of AD = C + I + G + NX, the drop in NX dampens the net rightward shift of U.S. aggregate demand.",
+                  "steps": [
+                    "G ↑ shifts AD right, while NX ↓ pulls AD partially back left (open-economy crowding out)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-u6-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS",
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS",
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS"
+              ],
+              "prompt": "The country of Veridia uses its own floating currency, the crown, and trades primarily with the United States. Veridia's international accounts for the current year show:\n\n| International Account Item | Billions of Dollars |\n| --- | --- |\n| Exports of goods and services | $320 |\n| Imports of goods and services | $380 |\n| Net primary investment income | +$15 |\n| Net secondary transfers | −$5 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Veridia's Current Account balance and state the required balance of Veridia's Capital and Financial Account (assuming zero statistical discrepancy). Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Current Account = ($320B − $380B) + $15B − $5B = −$50 billion (a $50 billion Current Account deficit)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that because CA + CFA = 0 under floating exchange rates, the Capital and Financial Account must equal +$50 billion (a $50 billion surplus / net capital inflow)."
+                    }
+                  ],
+                  "answer": "Current Account = −$50 billion (deficit); Capital and Financial Account = +$50 billion (surplus).",
+                  "steps": [
+                    "Trade balance = $320B − $380B = −$60B.",
+                    "CA = −$60B + $15B − $5B = −$50 billion.",
+                    "CA + CFA = 0 → CFA = +$50 billion."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Now suppose Veridia experiences rapid economic growth that significantly boosts Veridian household incomes, while U.S. income stays unchanged. Draw a correctly labeled graph of the foreign exchange market for Veridian crowns (with USD per crown on the vertical axis) showing the effect of Veridia's higher income on the exchange rate of the crown.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled FX graph for crowns (USD/Crown on vertical axis, Quantity of Crowns on horizontal axis) with initial equilibrium (Q_1, e_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts the supply of crowns rightward from S_1 to S_2, lowering the exchange rate from e_1 to e_2 (depreciating the crown)."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-u6-f3): wealthier Veridian households buy more U.S. imports and supply more crowns in exchange for U.S. dollars, shifting S_1 rightward to S_2 and lowering the exchange rate from e_1 to e_2 (crown depreciates).",
+                  "steps": [
+                    "Higher Veridian income → Veridians buy more U.S. imports → supply more crowns on FX market.",
+                    "S_1 shifts right to S_2 → USD/Crown falls from e_1 to e_2 → crown depreciates."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u6-f3"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify how the exchange-rate movement in part (b) affects the price of Veridian exports to American buyers, and state its effect on Veridia's aggregate demand.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the depreciated crown makes Veridian exports cheaper in U.S. dollar terms, raising Veridia's net exports and shifting Veridia's aggregate demand rightward."
+                    }
+                  ],
+                  "answer": "The depreciated crown makes Veridian exports cheaper for American buyers, boosting Veridia's net exports and shifting Veridia's aggregate demand rightward.",
+                  "steps": [
+                    "Crown depreciates → Veridian goods cheaper in USD → Veridian exports ↑ → NX ↑ → Veridian AD shifts right."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

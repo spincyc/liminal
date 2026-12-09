@@ -1,0 +1,495 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Demographics, Constitutionalism, and Reform Across Periods",
+  "author": "ush-mixed-author",
+  "directions": "This timed mixed set contains 20 stimulus-based multiple-choice questions spanning multiple AP® U.S. History periods in 20 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ush-mixed-1-f1",
+      "alt": "Bar chart of estimated population of British North America and the United States from 1700 to 1800 in millions (excluding uncounted Indigenous nations): 1700 = 0.25M, 1730 = 0.63M, 1760 = 1.59M, 1780 = 2.78M, 1790 = 3.93M, 1800 = 5.31M.",
+      "caption": "Estimated colonial and early republic population growth, 1700–1800 (U.S. Census historical series)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-mixed-1-s1",
+      "title": "Population of British North America and the United States (1700–1800)",
+      "text": "Examine the bar chart tracking rapid demographic expansion across eighteenth-century British North America and the early United States.",
+      "figureIds": [
+        "ush-mixed-1-f1"
+      ]
+    },
+    {
+      "id": "ush-mixed-1-s2",
+      "title": "Liminal Practice Secondary Source: Imperial Encounters in Early North America",
+      "text": "Note: Original Liminal practice summary synthesizing early colonial scholarship.\n\n\"European empires entered North America with sharply different demographic goals. Spanish viceroys established missions and extractive estates across populous Mesoamerican and Southwestern regions, whereas French traders relied on small forts and Great Lakes Indigenous kinship alliances. Along the Atlantic seaboard, expanding English agricultural settlements steadily pressed westward into Indigenous hunting and farming territories.\""
+    },
+    {
+      "id": "ush-mixed-1-s3",
+      "title": "Constitutional Comparison: Articles of Confederation (1781) vs. U.S. Constitution (1787)",
+      "text": "Compare two foundational clauses from U.S. constitutional history:\n\nArticles of Confederation, Article II (1781): \"Each state retains its sovereignty, freedom, and independence, and every power, jurisdiction, and right, which is not by this confederation expressly delegated to the United States, in Congress assembled.\"\n\nU.S. Constitution, Article VI (1787): \"This Constitution, and the Laws of the United States which shall be made in Pursuance thereof... shall be the supreme Law of the Land; and the Judges in every State shall be bound thereby.\""
+    },
+    {
+      "id": "ush-mixed-1-s4",
+      "title": "Liminal Practice Secondary Source: Antebellum Moral Reform and Abolitionism",
+      "text": "Note: Original Liminal practice summary on Period 4–5 reform networks.\n\n\"Evangelical revivals in the early 1800s convinced thousands of Northerners that individual salvation required eradicating public sins such as drunkenness, imprisonment for debt, and human bondage. While gradualists once hoped slavery might fade naturally, new black and white abolitionists demanded immediate emancipation, polarizing national churches and political parties well before the 1850s.\""
+    },
+    {
+      "id": "ush-mixed-1-s5",
+      "title": "Liminal Practice Secondary Source: Civil War Transformation and Postwar Retreat",
+      "text": "Note: Original Liminal practice summary on Period 5–6 institutional change.\n\n\"Union mobilization between 1861 and 1865 dramatically strengthened national authority over currency, banking, western lands, and emancipation. Yet after a remarkable decade of biracial Southern legislatures and constitutional amendments, northern economic exhaustion and southern paramilitary violence enabled white Redeemer governments to restrict Black civil participation by the late 1870s.\""
+    },
+    {
+      "id": "ush-mixed-1-s6",
+      "title": "Liminal Practice Secondary Source: Industrial Giants and Progressive Responses",
+      "text": "Note: Original Liminal practice summary on Period 6–7 economic regulation.\n\n\"By 1900, giant vertically and horizontally integrated corporations controlled steel, oil, meatpacking, and rail transport across continental markets. Investigative journalists exposed dangerous work sites, contaminated food, and municipal graft, rallying middle-class reformers to demand expert regulatory commissions and direct democratic election reforms.\""
+    },
+    {
+      "id": "ush-mixed-1-s7",
+      "title": "Data Summary: Key Federal Civil Rights Milestones (1948–1968)",
+      "text": "Selected federal actions expanding civil rights during Period 8:\n\n| Year | Federal Measure | Primary Scope |\n| --- | --- | --- |\n| 1948 | Executive Order 9981 | Ended racial segregation in U.S. armed forces |\n| 1954 | Brown v. Board of Education | Struck down 'separate but equal' public schools |\n| 1964 | Civil Rights Act | Outlawed discrimination in public accommodations and jobs |\n| 1965 | Voting Rights Act | Suspended literacy tests and dispatched federal voting examiners |\n| 1968 | Fair Housing Act | Barred racial discrimination in home sales and rentals |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-mixed-1-mc01",
+              "stimulusId": "ush-mixed-1-s1",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES",
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "Which two factors primarily drove the rapid British North American population surge from 0.25 million in 1700 to 1.59 million in 1760 shown on the chart?",
+              "choices": [
+                "High colonial birthrates alongside Scots-Irish, German, and enslaved African arrivals",
+                "Federal Homestead Act grants drawing European settlers to California ports before 1760",
+                "Annexation of populated Spanish Mexico and French Quebec into the thirteen colonies in 1730",
+                "Massive migration of Southern and Eastern European industrial workers through Ellis Island"
+              ],
+              "key": "A",
+              "rationale": "Lower mortality than Europe, abundant farmland supporting large families, non-English European migration (Scots-Irish and German), and expanded forced transport of enslaved Africans propelled colonial growth.",
+              "distractorNotes": {
+                "B": "The Homestead Act passed in 1862, over a century after 1760.",
+                "C": "Britain acquired Quebec in 1763 (after 1760) and never annexed Spanish Mexico.",
+                "D": "Ellis Island and peak Southern/Eastern European immigration occurred after 1880 in Period 6."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc02",
+              "stimulusId": "ush-mixed-1-s1",
+              "topics": [
+                "USH.2.INDIGENOUS_RELATIONS_CONFLICT"
+              ],
+              "prompt": "How did the rapid colonial demographic growth shown between 1730 and 1760 intensify imperial rivalry in North America?",
+              "choices": [
+                "Expanding British cities led France to sell Louisiana to George Washington in 1754.",
+                "Rising settler numbers ended Indigenous clashes by creating joint colonial parliaments.",
+                "Land-hungry British colonists pushed into the Ohio Valley, sparking the Seven Years' War.",
+                "Colonial population growth led Britain to bar European migrants from Atlantic ports."
+              ],
+              "key": "C",
+              "rationale": "As eastern coastal farmland grew crowded, colonial speculators and backcountry families moved west across the Appalachians into French-claimed Ohio Country, triggering global war in 1754.",
+              "distractorNotes": {
+                "A": "France ceded Louisiana to Spain in 1762 and later sold it to President Jefferson in 1803.",
+                "B": "Rapid land encroachment intensified frontier violence and pushed many interior tribes to ally with France.",
+                "D": "Parliament encouraged colonial settlement until the Proclamation of 1763 sought to curb frontier wars."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc03",
+              "stimulusId": "ush-mixed-1-s1",
+              "topics": [
+                "USH.3.MIGRATION_IDENTITY_NORTHWEST"
+              ],
+              "prompt": "What constitutional purpose did the first U.S. Census count of 3.93 million residents in 1790 serve?",
+              "choices": [
+                "Calculating national-origins immigration quotas restricting European entry into New York",
+                "Apportioning House seats and direct taxes while counting enslaved people at three-fifths",
+                "Determining equal Senate seat allocations among large and small coastal states",
+                "Distributing federal Social Security pensions to Revolutionary War widows across states"
+              ],
+              "key": "B",
+              "rationale": "Article I required a decennial census to allocate proportional U.S. House representation, applying the Three-Fifths Compromise to enslaved populations and excluding 'Indians not taxed.'",
+              "distractorNotes": {
+                "A": "National-origins immigration quotas began in 1921 and 1924 during Period 7.",
+                "C": "Every state received exactly two Senate seats regardless of census population under the Great Compromise.",
+                "D": "Social Security was enacted in 1935 during the New Deal, not in 1790."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc04",
+              "stimulusId": "ush-mixed-1-s2",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Which long-term cultural outcome resulted directly from Spain's early colonial settlement model described in the summary?",
+              "choices": [
+                "Immediate abandonment of precious-metal mining in favor of beaver-pelt exports",
+                "Rapid establishment of elected Protestant town meetings across New Mexico and Florida",
+                "Widespread intermarriage producing mestizo communities and a formal casta hierarchy",
+                "Strict separation preventing any Spanish contact with Indigenous or African residents"
+              ],
+              "key": "C",
+              "rationale": "Because Spanish colonization brought relatively few European women early on, unions among Spaniards, Indigenous peoples, and Africans shaped a distinctive multiethnic casta society.",
+              "distractorNotes": {
+                "A": "Silver mining at Potosí and Zacatecas remained central to Spanish imperial revenue, whereas fur trading characterized New France.",
+                "B": "Spanish provinces were governed by royal viceroys and Catholic mission institutions, not Puritan town meetings.",
+                "D": "Spanish colonial society featured extensive biological and cultural blending alongside strict ancestry ranks."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc05",
+              "stimulusId": "ush-mixed-1-s2",
+              "topics": [
+                "USH.1.NATIVE_SOCIETIES_DIVERSITY"
+              ],
+              "prompt": "Prior to European arrival, why did Algonquian and Iroquoian nations in the Northeast Woodlands maintain semi-permanent villages rather than wholly nomadic bands?",
+              "choices": [
+                "Three Sisters farming of maize, beans, and squash yielded reliable food surpluses.",
+                "Spanish missionaries constructed irrigated adobe cities along the Hudson River.",
+                "European horses and iron plows allowed deep plowing of rocky Appalachian valleys.",
+                "Dense Pacific salmon runs migrated annually through Great Lakes canal networks."
+              ],
+              "key": "A",
+              "rationale": "Intercropping maize, beans, and squash replenished soil nutrients and supported populous matrilineal longhouse villages supplemented by hunting and fishing.",
+              "distractorNotes": {
+                "B": "Irrigated adobe pueblos belonged to the arid American Southwest, far from the Hudson Valley.",
+                "C": "Horses and iron plows were Old World introductions arriving only after European contact.",
+                "D": "Salmon abundance characterized Pacific Northwest coastal societies, not Northeast Woodlands."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc06",
+              "stimulusId": "ush-mixed-1-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "How did French relationships with Huron and Algonquian allies differ most noticeably from English colonial relations with neighboring coastal tribes?",
+              "choices": [
+                "French royal edicts banned the fur trade to preserve western beaver populations.",
+                "Small French trading posts fostered mutual dependence, fur alliances, and Jesuit exchange.",
+                "English settlers rejected fenced private property in favor of communal woodland hunting.",
+                "France sent larger waves of English-style farming families into the St. Lawrence Valley."
+              ],
+              "key": "B",
+              "rationale": "Because New France lacked massive settler numbers and depended on Indigenous hunters for pelts and military defense, French coureurs de bois and Jesuits accommodated Indigenous customs more readily.",
+              "distractorNotes": {
+                "A": "Beaver pelts were the economic lifeblood of New France.",
+                "C": "English doctrines of fenced 'improved' farmland collided sharply with Indigenous seasonal land-use traditions.",
+                "D": "British North America outnumbered New France by roughly fifteen to one by 1750."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc07",
+              "stimulusId": "ush-mixed-1-s3",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "Which key structural shift is illustrated directly by comparing Article II of the Articles of Confederation with Article VI of the 1787 Constitution?",
+              "choices": [
+                "Replacing a powerful single executive under the Articles with weak legislative committees",
+                "Moving from sovereign states in a loose league to federal constitutional supremacy",
+                "Eliminating Congress's authority to sign foreign treaties or borrow public money",
+                "Abolishing state courts and state legislatures across all thirteen former colonies"
+              ],
+              "key": "B",
+              "rationale": "Whereas Article II kept ultimate sovereignty in individual states, Article VI's Supremacy Clause bound state judges and laws beneath the U.S. Constitution, federal statutes, and treaties.",
+              "distractorNotes": {
+                "A": "The Articles had no separate executive; the 1787 Constitution created the presidency.",
+                "C": "Both charters permitted diplomacy, while the Constitution greatly strengthened federal taxing and treaty enforcement.",
+                "D": "The Constitution preserved dual federalism, keeping state governments intact beneath supreme federal law."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc08",
+              "stimulusId": "ush-mixed-1-s3",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "How did the framers of the Bill of Rights (1791) address Anti-Federalist anxieties triggered by the sweeping language of Article VI's Supremacy Clause?",
+              "choices": [
+                "By outlawing the Supreme Court from ever hearing disputes involving state laws",
+                "By creating a national parliamentary monarchy accountable to colonial royal governors",
+                "By adding individual civil liberties plus Tenth Amendment reserved state powers",
+                "By repealing the Supremacy Clause and restoring unanimous 13-state voting for taxes"
+              ],
+              "key": "C",
+              "rationale": "Ratifying the first ten amendments safeguarded speech, press, religion, and jury rights while confirming in the Tenth Amendment that undelegated powers stay with the states or the people.",
+              "distractorNotes": {
+                "A": "The Judiciary Act of 1789 explicitly empowered Supreme Court review over state rulings touching federal law.",
+                "B": "Anti-Federalists wanted stronger local democracy and rights protections, never royal governors.",
+                "D": "The Supremacy Clause remained fully intact, and Congress kept its Article I taxing authority."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc09",
+              "stimulusId": "ush-mixed-1-s3",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "Which early nineteenth-century Supreme Court decision forcefully enforced Article VI's Supremacy Clause against a state effort to tax a federal institution?",
+              "choices": [
+                "Dred Scott v. Sandford (1857)",
+                "Worcester v. Georgia (1832)",
+                "Plessy v. Ferguson (1896)",
+                "McCulloch v. Maryland (1819)"
+              ],
+              "key": "D",
+              "rationale": "In McCulloch v. Maryland, Chief Justice John Marshall held that 'the power to tax involves the power to destroy' and used the Supremacy Clause to strike down Maryland's tax on the Second Bank of the United States.",
+              "distractorNotes": {
+                "A": "Dred Scott invalidated the Missouri Compromise and denied Black citizenship rather than striking down a state tax on a federal agency.",
+                "B": "Worcester dealt with state interference inside Cherokee Nation lands rather than taxing a federal bank.",
+                "C": "Plessy upheld state racial segregation statutes under the Fourteenth Amendment."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc10",
+              "stimulusId": "ush-mixed-1-s4",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Why did northern middle-class women play such prominent public roles across temperance, moral reform, and abolitionism during the 1830s–1840s?",
+              "choices": [
+                "Women already held full national voting rights and served as U.S. senators in New York.",
+                "Federal welfare grants paid female reformers full civil-service salaries across New England.",
+                "Separate-spheres ideology cast women as moral guardians, pulling them into public advocacy.",
+                "Male church ministers widely welcomed women preaching and leading mixed conventions."
+              ],
+              "key": "C",
+              "rationale": "Invoking their accepted cultural role as guardians of family morality gave women socially legitimate entry into petition drives, reform societies, and eventually direct demands for women's legal and voting equality.",
+              "distractorNotes": {
+                "A": "Women lacked national suffrage until 1920 and could not sit in the U.S. Senate during the 1840s.",
+                "B": "Antebellum reform groups operated as private voluntary associations funded by donations, not federal grants.",
+                "D": "Facing exclusion at events like the 1840 World Anti-Slavery Convention spurred Lucretia Mott and Elizabeth Cady Stanton to organize Seneca Falls."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc11",
+              "stimulusId": "ush-mixed-1-s4",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Which split among antebellum Protestant denominations in the 1840s foreshadowed the national political breakdown of the 1850s?",
+              "choices": [
+                "Catholic bishops merged with Puritan congregations to back the Know-Nothing Party.",
+                "All American churches dissolved voluntary reform groups to support the Gag Rule.",
+                "Quakers reversed their antislavery stance and backed plantation cotton expansion.",
+                "Methodists and Baptists fractured into separate Northern and Southern churches over slavery."
+              ],
+              "key": "D",
+              "rationale": "As abolitionist conviction collided with Southern pro-slavery theology, the Methodist (1844) and Baptist (1845) denominations ruptured along sectional lines—severing vital cultural bonds of national unity.",
+              "distractorNotes": {
+                "A": "The Know-Nothing Party was fiercely anti-Catholic and never partnered with Catholic bishops.",
+                "B": "Northern churches expanded antislavery petition campaigns despite the House Gag Rule.",
+                "C": "Quakers remained among America's earliest and most steadfast abolitionist advocates."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc12",
+              "stimulusId": "ush-mixed-1-s4",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "How did the Free-Soil Party (1848) and later Republican Party differ strategically from Garrisonian immediate abolitionists?",
+              "choices": [
+                "They sought to block slavery's western expansion rather than immediately abolish it in states.",
+                "They favored extending plantation slavery into Oregon and Kansas to protect Southern trade.",
+                "They shunned electoral politics and publicly burned copies of the U.S. Constitution.",
+                "They championed armed raids across Virginia plantations to liberate enslaved workers instantly."
+              ],
+              "key": "A",
+              "rationale": "By focusing on keeping western territories open to free white laborers rather than attacking slavery directly inside existing Southern states, Free-Soilers and Republicans built a broad Northern electoral majority.",
+              "distractorNotes": {
+                "B": "Their central slogan—'Free Soil, Free Speech, Free Labor, and Free Men'—opposed western slavery expansion.",
+                "C": "Garrison shunned electoral politics and burned the Constitution; Free-Soilers and Republicans organized mass electoral coalitions.",
+                "D": "Armed insurrection was pursued by radical militants like John Brown, whereas Republicans disavowed violent raids."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc13",
+              "stimulusId": "ush-mixed-1-s5",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Which wartime fiscal innovation enacted by the Republican Congress in 1862–1863 illustrated the Civil War expansion of national economic authority?",
+              "choices": [
+                "Legal-tender 'greenback' currency, war bonds, and the National Banking Acts",
+                "Eliminating all federal tariffs to promote free trade with Confederate blockade runners",
+                "Establishing the Federal Reserve System to manage open-market interest rates",
+                "Paying Union soldiers in foreign Spanish silver doubloons instead of paper"
+              ],
+              "key": "A",
+              "rationale": "To finance massive armies without relying on chaotic state-bank notes, Congress issued national greenbacks, chartered national banks, levied the first temporary federal income tax, and enacted the Morrill Tariff.",
+              "distractorNotes": {
+                "B": "The Morrill Tariff of 1861 raised protective import duties sharply to fund the Union war effort and shield Northern mills.",
+                "C": "The Federal Reserve System was created fifty years later in 1913 under President Wilson.",
+                "D": "The Union financed mobilization through domestic greenbacks, income taxes, excise levies, and Jay Cooke's war-bond drives."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc14",
+              "stimulusId": "ush-mixed-1-s5",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS"
+              ],
+              "prompt": "What milestone in American democracy occurred inside Southern states during Congressional Reconstruction between 1867 and 1877?",
+              "choices": [
+                "Southern states dismantled all public elementary schools to save state property taxes.",
+                "Former Confederates stayed barred from casting ballots or holding office until 1900.",
+                "Women won full voting rights across every former Confederate state constitution.",
+                "Over 1,500 African Americans held public office, including two U.S. senators."
+              ],
+              "key": "D",
+              "rationale": "Backed by the Reconstruction Acts and Fifteenth Amendment, Black voters helped elect Hiram Revels and Blanche Bruce to the U.S. Senate plus hundreds of state legislators, sheriffs, and delegates.",
+              "distractorNotes": {
+                "A": "Reconstruction biracial legislatures actually created the South's first state-funded public school systems.",
+                "B": "The Amnesty Act of 1872 restored political rights to nearly all former Confederates, aiding Redeemer campaigns.",
+                "C": "Women's suffrage first succeeded in western territories like Wyoming (1869), not Reconstruction Southern states."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc15",
+              "stimulusId": "ush-mixed-1-s5",
+              "topics": [
+                "USH.6.NEW_SOUTH_JIM_CROW"
+              ],
+              "prompt": "Which system of forced labor expanded across Southern states after Reconstruction as Redeemer legislatures criminalized petty offenses?",
+              "choices": [
+                "Unionized eight-hour factory shifts enforced by the AFL across Georgia coal fields",
+                "Convict leasing supplying predominantly Black prisoners to mines and railroads",
+                "Indentured contracts signed voluntarily by wealthy Northern industrialists",
+                "Federal Civilian Conservation Corps timber camps funded by Washington"
+              ],
+              "key": "B",
+              "rationale": "Exploiting the Thirteenth Amendment's 'except as a punishment for crime' clause, Southern states leased arrested Black men to coal mines, turpentine camps, and railroads.",
+              "distractorNotes": {
+                "A": "Convict leasing undercut free labor unions and subjected prisoners to brutal conditions without pay.",
+                "C": "Convict leasing exploited the Thirteenth Amendment's criminal-punishment exception overwhelmingly against Black Southerners.",
+                "D": "The CCC was a voluntary 1930s New Deal youth employment program."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc16",
+              "stimulusId": "ush-mixed-1-s6",
+              "topics": [
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR"
+              ],
+              "prompt": "How did John D. Rockefeller's Standard Oil Trust achieve roughly 90% control of U.S. petroleum refining by the 1880s?",
+              "choices": [
+                "Winning an exclusive constitutional patent banning competing refineries in Article I",
+                "Horizontal integration buying out or undercutting rival refiners via rail rebates",
+                "Relying on local artisanal workshops without interstate pipelines or rail tank cars",
+                "Operating as a federally owned public utility managed by the Interior Department"
+              ],
+              "key": "B",
+              "rationale": "By combining secret railroad freight rebates with predatory pricing and buying out competitors into a centralized trust, Rockefeller perfected horizontal integration.",
+              "distractorNotes": {
+                "A": "No constitutional monopoly existed; Standard Oil built market dominance through aggressive mergers, secret rail rebates, and pricing cuts.",
+                "C": "Rockefeller built vast interstate pipelines, tank cars, and centralized refineries to achieve crushing economies of scale.",
+                "D": "Standard Oil was a private corporate trust later broken up by the Supreme Court in 1911."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc17",
+              "stimulusId": "ush-mixed-1-s6",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Which Progressive muckraker's 1906 novel shocked readers with unsanitary Chicago meatpacking descriptions and sped passage of the Meat Inspection and Pure Food and Drug Acts?",
+              "choices": [
+                "Upton Sinclair (The Jungle)",
+                "Ida Tarbell (The History of the Standard Oil Company)",
+                "Lincoln Steffens (The Shame of the Cities)",
+                "Rachel Carson (Silent Spring)"
+              ],
+              "key": "A",
+              "rationale": "Although socialist Upton Sinclair hoped to highlight immigrant worker exploitation, readers focused on spoiled meat ('I aimed at the public's heart, and by accident I hit it in the stomach'), spurring 1906 federal food-safety laws.",
+              "distractorNotes": {
+                "B": "Ida Tarbell exposed Rockefeller's oil monopoly practices in McClure's Magazine, not Chicago meatpacking.",
+                "C": "Lincoln Steffens exposed corrupt municipal machine bribery rather than meatpacking sanitation.",
+                "D": "Rachel Carson's Silent Spring launched modern environmentalism in 1962 during Period 8 by exposing DDT pesticides."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc18",
+              "stimulusId": "ush-mixed-1-s6",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Which package of state-level political reforms championed by Wisconsin Governor Robert La Follette sought to curb corporate and machine control over voters?",
+              "choices": [
+                "Poll taxes, property tests, and lifetime appointments for municipal bosses",
+                "Ending secret ballots so party ward bosses could verify every factory hand's vote",
+                "Direct primaries, initiatives, referendums, and recall elections",
+                "Abolishing state courts so railroad presidents could arbitrate rate disputes"
+              ],
+              "key": "C",
+              "rationale": "The direct primary, ballot initiative, referendum, and recall—alongside the Seventeenth Amendment—gave citizens direct levers to bypass entrenched party machines.",
+              "distractorNotes": {
+                "A": "Progressive political reforms aimed to broaden direct voter control over parties and legislatures (though largely focused on white voters).",
+                "B": "Reformers championed the Australian secret ballot specifically to prevent boss intimidation.",
+                "D": "La Follette's 'Wisconsin Idea' used university experts and regulatory commissions to oversee railroads and utilities."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc19",
+              "stimulusId": "ush-mixed-1-s7",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT"
+              ],
+              "prompt": "What international Cold War pressure reinforced domestic grassroots organizing in pushing presidents from Truman to Johnson to back the civil-rights measures listed in the table?",
+              "choices": [
+                "The United Nations stationed blue-helmet troops inside Alabama to register voters.",
+                "NATO allies threatened to expel the United States unless Congress repealed the 14th Amendment.",
+                "Cold War defense spending eliminated racial housing discrimination automatically by 1950.",
+                "Soviet propaganda used Jim Crow violence to undermine U.S. prestige in newly free nations."
+              ],
+              "key": "D",
+              "rationale": "In briefs filed in Brown v. Board and during crises at Little Rock and Birmingham, federal officials warned that Jim Crow handed Moscow potent propaganda across decolonizing Asia and Africa.",
+              "distractorNotes": {
+                "A": "Federal enforcement came from U.S. marshals, federalized National Guard units, and Justice Department examiners, not UN troops.",
+                "B": "Allies did not seek repeal of the 14th Amendment; rather, State Department briefs warned that Jim Crow hurt U.S. diplomacy in Asia and Africa.",
+                "C": "Housing discrimination remained deeply entrenched, requiring the 1968 Fair Housing Act and persistent enforcement battles."
+              }
+            },
+            {
+              "id": "ush-mixed-1-mc20",
+              "stimulusId": "ush-mixed-1-s7",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT"
+              ],
+              "prompt": "Which immediate national tragedy preceded passage of the final milestone listed in the table, the Fair Housing Act of April 1968?",
+              "choices": [
+                "The Supreme Court's decision striking down school segregation in Brown v. Board",
+                "The outbreak of the Korean War across the 38th parallel",
+                "President Richard Nixon's resignation following the Watergate tapes",
+                "The assassination of civil-rights leader Martin Luther King Jr. in Memphis"
+              ],
+              "key": "D",
+              "rationale": "Following King's assassination on April 4, 1968 and widespread urban unrest, President Johnson pressed Congress to pass the long-stalled Fair Housing Act (Civil Rights Act of 1968) one week later.",
+              "distractorNotes": {
+                "A": "Brown occurred fourteen years earlier in May 1954.",
+                "B": "The Korean War began eighteen years earlier in June 1950.",
+                "C": "Nixon resigned six years later in August 1974."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

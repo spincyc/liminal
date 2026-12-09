@@ -1,0 +1,1641 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: AP® United States History",
+  "author": "ush-exam-a-author",
+  "directions": "Full-length practice examination aligned with the May 2027 AP® United States History format (195 minutes total): Section I Part A contains 55 stimulus-based multiple-choice questions (55 minutes, 40% of exam weight); Section II Part A contains 3 required Short-Answer Questions—secondary text, primary text, and non-text visual source (40 minutes, 20% of exam weight); Section II Part B contains 1 seven-document Document-Based Question (60 minutes including a 15-minute reading period, 25% of exam weight) and 1 mandatory broad-scope Long Essay Question (40 minutes, 15% of exam weight). No calculator or reference sheet is permitted. Record raw points by section and unit only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-pe-f1",
+      "alt": "Grouped bar chart of estimated enslaved share of population across four British North American colonial regions in 1700 versus 1770: New England 2% to 3%; Middle Colonies 6% to 7%; Chesapeake (VA and MD) 13% to 38%; Lower South (SC and GA) 18% to 61%.",
+      "caption": "Estimated enslaved proportion of total colonial population by region, 1700 vs. 1770."
+    },
+    {
+      "id": "ush-pe-f2",
+      "alt": "Dual-axis line graph of U.S. railroad track mileage in thousands of miles and average farm wheat price per bushel from 1865 to 1895: railroad track climbs from 35k in 1865 to 53k (1870), 74k (1875), 93k (1880), 128k (1885), 164k (1890), and 181k (1895), while wheat prices fall from $1.52 in 1865 to $1.04 (1870), $1.01 (1875), $0.95 (1880), $0.77 (1885), $0.84 (1890), and $0.51 (1895).",
+      "caption": "U.S. railroad mileage expansion and average farm wheat prices, 1865–1895 (U.S. Census and USDA historical records)."
+    },
+    {
+      "id": "ush-pe-f3",
+      "alt": "Dual-series line graph of U.S. enslaved population in millions and cotton output in millions of bales from 1800 to 1860: enslaved population increases from 0.89M in 1800 to 1.19M (1810), 1.54M (1820), 2.01M (1830), 2.49M (1840), 3.20M (1850), and 3.95M (1860); cotton output grows from 0.07M bales in 1800 to 0.18M (1810), 0.33M (1820), 0.73M (1830), 1.35M (1840), 2.13M (1850), and 3.84M (1860).",
+      "caption": "U.S. cotton production and enslaved population growth, 1800–1860 (U.S. Census records)."
+    },
+    {
+      "id": "ush-pe-f4",
+      "alt": "Dual-series line graph of U.S. civilian unemployment rate and federal outlays as a percentage of GDP from 1929 to 1944: unemployment rises from 3.2% in 1929 to 15.9% (1931) and 24.9% (1933), moderates to 20.1% (1935) and 14.3% (1937), ticks up to 17.2% (1939), and falls to 9.9% (1941) and 1.2% (1944); federal outlays rise from 3.0% of GDP in 1929 to 7.9% (1933), 8.9% (1935), 10.1% (1939), 11.7% (1941), and 42.7% (1944).",
+      "caption": "Document 6 (DBQ): U.S. civilian unemployment rate and federal outlays as share of GDP, 1929–1944 (BLS and OMB)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-pe-s1",
+      "title": "Adapted Public-Domain Excerpt: Álvar Núñez Cabeza de Vaca, La Relación (1542)",
+      "text": "Context: After surviving the shipwreck of the 1528 Narváez expedition along the Gulf Coast, Spanish explorer Álvar Núñez Cabeza de Vaca traveled eight years among Indigenous communities across Texas and northern Mexico.\n\n\"These people along the coast live on roots and fish during the winter months, shifting their camps across the marshes as the seasons turn... Farther inland toward the dry river valleys, we found settled towns of earthen houses where the inhabitants grew abundant maize, beans, and gourds, trading turquoise and woven cotton blankets across distant paths. Throughout our journey, we saw how swiftly rumors of Spanish armed slaving parties filled these valleys with terror, driving whole villages into the mountains.\""
+    },
+    {
+      "id": "ush-pe-s2",
+      "title": "Estimated Enslaved Share of Population by British Colonial Region (1700 vs. 1770)",
+      "text": "Examine the grouped bar chart comparing the proportion of enslaved Africans across four regions of British North America between 1700 and 1770.",
+      "figureIds": [
+        "ush-pe-f1"
+      ]
+    },
+    {
+      "id": "ush-pe-s3",
+      "title": "Primary Source: Declaration of Rights and Grievances, Stamp Act Congress (October 19, 1765)",
+      "text": "Context: Convening in New York City with delegates from nine colonies, the Stamp Act Congress drafted a formal petition to King George III and Parliament.\n\n\"That His Majesty's liege subjects in these colonies are entitled to all the inherent rights and liberties of his natural born subjects within the kingdom of Great Britain... That it is inseparably essential to the freedom of a people, and the undoubted right of Englishmen, that no taxes be imposed on them, but with their own consent, given personally, or by their representatives... That the only representatives of the people of these colonies, are persons chosen therein by themselves, and that no taxes ever have been, or can be constitutionally imposed on them, but by their respective legislatures.\""
+    },
+    {
+      "id": "ush-pe-s4",
+      "title": "Primary Source: Alexander Hamilton, Report on a National Bank (December 14, 1790)",
+      "text": "Context: As the first Secretary of the Treasury, Alexander Hamilton submitted this report to the House of Representatives urging Congress to charter the First Bank of the United States.\n\n\"It is a fact well understood, that public Banks have found admission and patronage among the principal and most enlightened commercial nations... Trade and industry, wherever they have been tried, have been indebted to them for important aid, and Government has been repeatedly under the greatest obligations to them, in dangerous and distressing emergencies... By facilitating the payment of taxes, expanding active capital, and furnishing a uniform circulating currency, a National Bank becomes an indispensable engine of national credit.\""
+    },
+    {
+      "id": "ush-pe-s5",
+      "title": "Primary Source: President James Monroe, Seventh Annual Message to Congress ('Monroe Doctrine,' December 2, 1823)",
+      "text": "Context: Issued after most of Spanish America had won independence and amid rumors of European monarchies intervening to restore Spain's empire, President Monroe declared a new U.S. hemispheric policy.\n\n\"The American continents, by the free and independent condition which they have assumed and maintain, are henceforth not to be considered as subjects for future colonization by any European powers... In the wars of the European powers in matters relating to themselves we have never taken any part, nor does it comport with our policy so to do... We should consider any attempt on their part to extend their system to any portion of this hemisphere as dangerous to our peace and safety.\""
+    },
+    {
+      "id": "ush-pe-s6",
+      "title": "Adapted Public-Domain Excerpt: Alexis de Tocqueville, Democracy in America (1835–1840)",
+      "text": "Context: Traveling across the United States in 1831–1832 to study American civic life, French observer Alexis de Tocqueville commented on egalitarian manners, voluntary associations, and stark racial exclusion.\n\n\"Americans of all ages, all conditions, and all dispositions constantly form associations... to give entertainments, to found seminaries, to build inns, to construct churches, to diffuse books, to send missionaries... Yet while democratic equality levels ranks among white citizens, the three races inhabiting the United States—European, Indigenous, and African—remain sharply separated by law and prejudice, and the fate of slavery casts a dark shadow over the future of the Union.\""
+    },
+    {
+      "id": "ush-pe-s7",
+      "title": "Primary Source: Senator Henry Clay, Speech Introducing the Compromise of 1850 (February 1850)",
+      "text": "Context: Seeking to avert Southern secession after California applied for admission as a free state following the Mexican-American War, Senator Henry Clay appealed to Northern and Southern colleagues.\n\n\"I ask senators from the North, what is it you want? You have nature, climate, and soil on your side in New Mexico and Utah; you have California asking to enter free, and you seek to abolish the slave trade in the District of Columbia. And to senators from the South, I say: you have a constitutional right to a more effectual law restoring fugitive labor escaped across state lines. Mutual concession alone can save this Union from civil war.\""
+    },
+    {
+      "id": "ush-pe-s8",
+      "title": "Primary Source: President Abraham Lincoln, Gettysburg Address (November 19, 1863)",
+      "text": "Context: Dedicating the Soldiers' National Cemetery in Pennsylvania four months after the decisive Union victory at Gettysburg, President Lincoln reframed the meaning of the Civil War.\n\n\"Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal. Now we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure... It is rather for us to be here dedicated to the great task remaining before us—that this nation, under God, shall have a new birth of freedom—and that government of the people, by the people, for the people, shall not perish from the earth.\""
+    },
+    {
+      "id": "ush-pe-s9",
+      "title": "U.S. Railroad Mileage and Average Farm Wheat Prices (1865–1895)",
+      "text": "Examine the dual-axis line graph comparing the expansion of U.S. railroad mileage against declining average farm wheat prices during the Gilded Age.",
+      "figureIds": [
+        "ush-pe-f2"
+      ]
+    },
+    {
+      "id": "ush-pe-s10",
+      "title": "Primary Source: Jacob Riis, How the Other Half Lives (1890)",
+      "text": "Context: Danish-born photojournalist Jacob Riis documented living conditions inside New York City's crowded Lower East Side immigrant tenements.\n\n\"Long ago it was said that 'one half of the world does not know how the other half lives.'... Today three-fourths of New York's people live in the tenements, and the nineteenth-century dumbbell apartment packs twenty-four families onto a narrow twenty-five-foot lot where sunlight barely reaches the inner airshaft. In these dark rooms, mothers and children stitch garments past midnight for pennies while polluted hallways breed tuberculosis and cholera.\""
+    },
+    {
+      "id": "ush-pe-s11",
+      "title": "Primary Source: President Theodore Roosevelt, Annual Message to Congress ('Roosevelt Corollary,' December 6, 1904)",
+      "text": "Context: Concerned that European creditors might seize customs houses in indebted Caribbean nations, President Roosevelt expanded the 1823 Monroe Doctrine.\n\n\"Chronic wrongdoing, or an impotence which results in a general loosening of the ties of civilized society, may in America, as elsewhere, ultimately require intervention by some civilized nation, and in the Western Hemisphere the adherence of the United States to the Monroe Doctrine may force the United States, however reluctantly, in flagrant cases of such wrongdoing or impotence, to the exercise of an international police power.\""
+    },
+    {
+      "id": "ush-pe-s12",
+      "title": "Primary Source: President Woodrow Wilson, War Message to Congress (April 2, 1917)",
+      "text": "Context: Following Germany's resumption of unrestricted submarine warfare and the intercepted Zimmermann Telegram, President Wilson asked Congress to declare war on Germany.\n\n\"Property can be paid for; the lives of peaceful and innocent people cannot be. The present German submarine warfare against commerce is a warfare against mankind... We have no selfish ends to serve. We desire no conquest, no dominion... The world must be made safe for democracy. Its peace must be planted upon the tested foundations of political liberty.\""
+    },
+    {
+      "id": "ush-pe-s13",
+      "title": "Primary Source: Secretary of State George C. Marshall, Harvard Commencement Address (June 5, 1947)",
+      "text": "Context: Addressing the devastation of postwar Western Europe two years after World War II, Secretary of State Marshall outlined the European Recovery Program.\n\n\"Aside from the demoralizing effect on the world at large and the possibilities of disturbances arising as a result of the desperation of the people concerned, the consequences to the economy of the United States should be apparent to all. It is logical that the United States should do whatever it is able to do to assist in the return of normal economic health in the world, without which there can be no political stability and no assured peace. Our policy is directed not against any country or doctrine but against hunger, poverty, desperation and chaos.\""
+    },
+    {
+      "id": "ush-pe-s14",
+      "title": "Primary Source: Civil Rights Act of 1964 (Public Law 88-352, July 2, 1964)",
+      "text": "Context: Enacted following sustained grassroots civil-rights campaigns and bipartisan congressional passage overcoming a lengthy Southern Senate filibuster, the Civil Rights Act reshaped American public life.\n\n\"Title II, Sec. 201: All persons shall be entitled to the full and equal enjoyment of the goods, services, facilities, privileges, advantages, and accommodations of any place of public accommodation... without discrimination or segregation on the ground of race, color, religion, or national origin.\nTitle VII, Sec. 703: It shall be an unlawful employment practice for an employer to fail or refuse to hire or to discharge any individual, or otherwise to discriminate against any individual... because of such individual's race, color, religion, sex, or national origin.\""
+    },
+    {
+      "id": "ush-pe-s15",
+      "title": "Adapted Public-Domain Remarks: President Barack Obama on Signing the Affordable Care Act (March 23, 2010)",
+      "text": "Context: Enacted without Republican votes amid sharp partisan polarization following the 2008 Great Recession, the Affordable Care Act became the largest expansion of federal healthcare policy since Medicare and Medicaid.\n\n\"Today, after almost a century of trying; today, after over a year of debate; today, after all the votes have been tallied—health insurance reform becomes law in the United States of America... We are enshrining the core principle that everybody should have some basic security when it comes to their health care. It doesn't happen overnight, and it won't fix everything all at once, yet it marks a decisive step toward broader coverage and consumer protections.\""
+    },
+    {
+      "id": "ush-pe-s16",
+      "title": "Liminal Practice Secondary Sources: Was the American Revolution Radical or Conservative?",
+      "text": "Note: Original Liminal practice secondary interpretations representing major historiographical perspectives on the American Revolution.\n\nInterpretation A: \"The American Revolution unleashed a truly radical social and ideological transformation. Dismantling royal deference and aristocratic titles, the Revolution elevated ordinary farmers and artisans into sovereign citizens, sparked gradual emancipation laws across the North, inspired religious disestablishment, and set in motion democratic claims that marginalized groups invoked for generations.\"\n\nInterpretation B: \"Viewed structurally, the American Revolution was a largely conservative rebellion led by colonial property elites seeking to preserve existing local self-rule against new British taxes. Far from leveling society, the 1787 Constitution safeguarded chattel slavery through the Three-Fifths Clause, kept voting largely tied to white male property, and accelerated settler dispossession of Indigenous nations.\""
+    },
+    {
+      "id": "ush-pe-s17",
+      "title": "Primary Source: W. E. B. Du Bois, The Souls of Black Folk (1903)",
+      "text": "Context: In Chapter III ('Of Mr. Booker T. Washington and Others'), sociologist and scholar W. E. B. Du Bois challenged Washington's policy of accommodating Southern segregation.\n\n\"Mr. Washington distinctly asks that black people give up, at least for the present, three things,—First, political power, Second, insistence on civil rights, Third, higher education of Negro youth,—and concentrate all their energies on industrial education, the accumulation of wealth, and the conciliation of the South... As a result of this tender of the palm-branch, what has been the return? In these years there have occurred: 1. The disfranchisement of the Negro. 2. The legal creation of a distinct status of civil inferiority for the Negro. 3. The steady withdrawal of aid from institutions for the higher training of the Negro.\""
+    },
+    {
+      "id": "ush-pe-s18",
+      "title": "U.S. Cotton Production and Enslaved Population (1800–1860)",
+      "text": "Examine the dual-series line chart displaying historical U.S. Census data on cotton production (millions of bales) and enslaved population (millions of people) from 1800 to 1860.",
+      "figureIds": [
+        "ush-pe-f3"
+      ]
+    },
+    {
+      "id": "ush-pe-s19",
+      "title": "DBQ Document Packet (Documents 1–7): Federal Economic Regulation and Social Welfare (1890–1945)",
+      "text": "Directions: Read Documents 1 through 7 carefully—including the quantitative graph in Document 6—to plan and write your Document-Based Question essay.\n\nDocument 1 — Sherman Antitrust Act (U.S. Federal Statute, July 2, 1890): \"Sec. 1. Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States, or with foreign nations, is hereby declared to be illegal. Every person who shall make any such contract or engage in any such combination or conspiracy, shall be deemed guilty of a misdemeanor... Sec. 2. Every person who shall monopolize, or attempt to monopolize... any part of the trade or commerce among the several States, or with foreign nations, shall be deemed guilty of a misdemeanor.\"\n\nDocument 2 — Former President Theodore Roosevelt, 'The New Nationalism' Speech, Osawatomie, Kansas (August 31, 1910): \"The essence of any struggle for healthy liberty has always been, and must always be, to take from some one man or class of men the right to enjoy power, or wealth, or position, or immunity, which has not been earned by service to his or their fellows... We grudge no man a fortune in civil life if it is honorably obtained and well used. It is not even enough that it should have been gained without doing damage to the community. We should permit it to be gained only so long as the gaining represents benefit to the community... This means that our government, National and State, must be freed from the sinister influence or control of special interests.\"\n\nDocument 3 — Justice William R. Day, Majority Opinion in Hammer v. Dagenhart (U.S. Supreme Court, June 3, 1918), striking down the Keating-Owen Child Labor Act of 1916: \"The thing intended to be accomplished by this statute is the denial of the facilities of interstate commerce to those manufacturers in the States who employ children within the prohibited ages. The act in its effect does not regulate transportation among the States, but aims to standardize the ages at which children may be employed in mining and manufacturing within the States. The goods shipped are of themselves harmless... The grant of power to Congress over the subject of interstate commerce was to enable it to regulate such commerce, and not to give it authority to control the States in their exercise of the police power over local trade and manufacture.\"\n\nDocument 4 — Republican Presidential Nominee Herbert Hoover, 'Principles and Ideals of the United States Government' ('Rugged Individualism' Address, New York City, October 22, 1928): \"When the war closed... we were challenged with a peace-time choice between the American system of rugged individualism and a European philosophy of diametrically opposed doctrines—doctrines of paternalism and state socialism... Bureaucracy is ever desirous of spreading its influence and its power. You cannot extend the mastery of the government over the daily working life of a people without at the same time making it the master of the people's souls and thoughts... Liberalism should be found not striving to spread bureaucracy but striving to set bounds to it.\"\n\nDocument 5 — President Franklin D. Roosevelt, Message to Congress on Social Security (January 17, 1935): \"Among our objectives I place the security of the men, women, and children of the Nation first... It is overwhelmingly important to avoid any danger of permanently discrediting the sound and necessary policy of Federal legislation for economic security by attempting to apply it on too ambitious a scale before actual experience has provided guidance... The system adopted, except for the money necessary to initiate it, should be self-sustaining in the sense that funds for the payment of insurance benefits should not come from the proceeds of general taxation. I recommend the following types of legislation: 1. Unemployment compensation. 2. Old-age benefits, including compulsory and voluntary annuities. 3. Federal aid to dependent children through grants to States.\"\n\nDocument 6 — U.S. Civilian Unemployment Rate and Federal Outlays as a Percentage of GDP, 1929–1944 (Bureau of Labor Statistics and Office of Management and Budget Historical Tables): Examine the dual-series line graph below comparing civilian unemployment (%) against federal spending as a share of Gross Domestic Product (%) across the Great Depression, New Deal, and World War II.\n\nDocument 7 — Chief Justice Charles Evans Hughes, Majority Opinion in NLRB v. Jones & Laughlin Steel Corp. (U.S. Supreme Court, April 12, 1937), upholding the National Labor Relations (Wagner) Act of 1935: \"Employees have as clear a right to organize and select their representatives for lawful purposes as the respondent has to organize its business and select its own officers and agents... Although activities may be intrastate in character when separately considered, if they have such a close and substantial relation to interstate commerce that their control is essential or appropriate to protect that commerce from burdens and obstructions, Congress cannot be denied the power to exercise that control... Experience has abundantly demonstrated that the recognition of the right of employees to self-organization and to have representatives of their own choosing for the purpose of collective bargaining is often an essential condition of industrial peace.\"",
+      "figureIds": [
+        "ush-pe-f4"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer all 55 stimulus-based multiple-choice questions in 55 minutes. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-pe-mc01",
+              "stimulusId": "ush-pe-s1",
+              "topics": [
+                "USH.1.NATIVE_SOCIETIES_DIVERSITY"
+              ],
+              "prompt": "What contrast in pre-contact Indigenous lifeways does Cabeza de Vaca's 1542 account highlight between Gulf coastal groups and inland river-valley societies?",
+              "choices": [
+                "Coastal groups migrated seasonally for marine fish, while inland peoples farmed maize in towns.",
+                "Inland societies rejected long-distance trade in cotton or mineral ornaments.",
+                "Coastal groups relied on mounted bison hunting while inland villages practiced whaling.",
+                "Both regions ran identical plantation monocultures ruled by hereditary Aztec kings."
+              ],
+              "key": "A",
+              "rationale": "Cabeza de Vaca's firsthand narrative illustrates how North American Indigenous societies adapted subsistence and settlement mobility closely to coastal versus arid river-valley environments.",
+              "distractorNotes": {
+                "B": "The excerpt specifically notes inland communities 'trading turquoise and woven cotton blankets across distant paths.'",
+                "C": "Mounted Plains bison hunting expanded only after horses spread northward, and inland valleys had no Atlantic whaling.",
+                "D": "Cabeza de Vaca explicitly contrasts mobile coastal root-and-fish bands against sedentary inland maize farmers."
+              }
+            },
+            {
+              "id": "ush-pe-mc02",
+              "stimulusId": "ush-pe-s1",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "Why did rumors of Spanish armed parties fill northern Mexican valleys 'with terror,' as Cabeza de Vaca observed?",
+              "choices": [
+                "Spanish conquistadors raided communities for enslaved laborers to work mines and estates.",
+                "French fur traders had hired Spanish soldiers to seize turquoise from Texas villages.",
+                "Indigenous villages feared Spanish ships would cut off their active tobacco trade with England.",
+                "Spanish troops were withdrawing from northern Mexico following the New Laws of 1542."
+              ],
+              "key": "A",
+              "rationale": "Frontier slave-raiding expeditions sought coerced Indigenous labor for Spanish silver mines and encomiendas, provoking widespread flight and resistance.",
+              "distractorNotes": {
+                "B": "French colonial operations centered far north in the St. Lawrence Valley, not Spanish northern Mexico.",
+                "C": "English Atlantic tobacco trade did not begin until seventeenth-century Jamestown.",
+                "D": "Spanish imperial conquest expanded northward throughout the sixteenth century rather than evacuating."
+              }
+            },
+            {
+              "id": "ush-pe-mc03",
+              "stimulusId": "ush-pe-s1",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Which long-term consequence followed Spanish expeditions like Narváez's and Coronado's into the southern borderlands of North America during the 1500s?",
+              "choices": [
+                "Spain founded missions and forts such as St. Augustine (1565) and Santa Fe (1610).",
+                "British Puritans colonized Texas in the 1550s to rival Spanish silver convoys.",
+                "Spain abandoned all claims north of central Mexico and yielded Florida to Portugal.",
+                "European pathogens spared southwestern settlements due to the arid desert climate."
+              ],
+              "key": "A",
+              "rationale": "Although early expeditions failed to locate mythic golden cities like Cibola, Spain established strategic defensive outposts and Franciscan mission towns across Florida and New Mexico.",
+              "distractorNotes": {
+                "B": "Puritan colonization began in Massachusetts in the 1620s–1630s, far from Spanish Texas.",
+                "C": "Spain fortified Florida (St. Augustine, 1565) and New Mexico to protect treasure fleets and convert souls.",
+                "D": "Old World diseases spread rapidly along Indigenous trade networks, causing severe mortality across the Southwest as well."
+              }
+            },
+            {
+              "id": "ush-pe-mc04",
+              "stimulusId": "ush-pe-s2",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "Based on the colonial demographic chart, which region experienced the largest percentage-point increase in its enslaved population share between 1700 and 1770?",
+              "choices": [
+                "The Chesapeake, where enslaved share rose from 13% to 38%",
+                "The Middle Colonies, where enslaved share rose from 6% to 7%",
+                "The Lower South, where enslaved share rose from 18% to 61%",
+                "New England, where enslaved share rose from 2% to 3%"
+              ],
+              "key": "C",
+              "rationale": "In the Lower South, enslaved Africans grew from 18% of the population in 1700 to an outright majority of 61% by 1770 (+43 percentage points).",
+              "distractorNotes": {
+                "A": "The Chesapeake rose 25 percentage points, substantial yet smaller than the Lower South's 43-point surge (18% to 61%).",
+                "B": "Middle Colonies' share edged up only 1 percentage point over the seventy-year span.",
+                "D": "New England's enslaved share grew by just 1 percentage point compared with 43 percentage points in the Lower South."
+              }
+            },
+            {
+              "id": "ush-pe-mc05",
+              "stimulusId": "ush-pe-s2",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY",
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "Which economic factor best explains why the Lower South reached a 61% enslaved majority by 1770 while New England remained at 3%?",
+              "choices": [
+                "Labor-intensive rice and indigo plantations expanded across coastal Southern lowlands.",
+                "New England colonists refused to trade with Caribbean sugar planters out of moral scruples.",
+                "Parliamentary statutes prohibited enslaving Africans anywhere north of Maryland before 1770.",
+                "Spanish coastal raids drove white planters out of South Carolina by 1750."
+              ],
+              "key": "A",
+              "rationale": "Subtropical coastal swamps in South Carolina and Georgia proved ideal for export rice and indigo—crops whose cultivation relied heavily on West African agricultural expertise and coerced plantation labor.",
+              "distractorNotes": {
+                "B": "New England merchants actively shipped fish, lumber, and rum within the Atlantic slave economy.",
+                "C": "Slavery was legal in all thirteen British colonies in 1770, including Massachusetts and New York.",
+                "D": "Wealthy white planter elites remained entrenched in Charleston and dominated South Carolina's assembly."
+              }
+            },
+            {
+              "id": "ush-pe-mc06",
+              "stimulusId": "ush-pe-s2",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "How did the dramatic expansion of the enslaved majority in South Carolina shown on the chart shape African American cultural life there during the 1700s?",
+              "choices": [
+                "Enslaved workers lost memory of African music, religion, and craft in a decade.",
+                "Large, dense Black communities sustained West African customs and Gullah Creole speech.",
+                "Planters eased slave codes because larger enslaved populations needed fewer guards.",
+                "South Carolina awarded assembly seats to enslaved Lowcountry rice cultivators."
+              ],
+              "key": "B",
+              "rationale": "Demographic density and the rice task system enabled enslaved people in the Lowcountry to forge resilient syncretic communities, preserving West African kinship, basketry, spirituals, and Gullah Creole.",
+              "distractorNotes": {
+                "A": "Task-system autonomy and demographic concentration allowed Sea Island communities to preserve rich African linguistic and cultural forms.",
+                "C": "Fear of rebellion among a Black majority led planters to pass harsher slave patrols and the restrictive Negro Act of 1740.",
+                "D": "Enslaved Africans possessed zero legal or political rights under South Carolina's Barbados-modeled slave code."
+              }
+            },
+            {
+              "id": "ush-pe-mc07",
+              "stimulusId": "ush-pe-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES",
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "What primary shift in the Chesapeake (Virginia and Maryland) labor market drove its enslaved share from 13% in 1700 to 38% by 1770?",
+              "choices": [
+                "Discovery of vast silver mines along the Potomac River requiring skilled African miners",
+                "A royal decree converting every white yeoman farmer in Maryland into an enslaved worker",
+                "Passage of the Northwest Ordinance banning European migration to Virginia",
+                "Falling English servant supply and planter fears after Bacon's Rebellion"
+              ],
+              "key": "D",
+              "rationale": "Improving wages in England reduced indentured servant migration just as Bacon's Rebellion (1676) convinced Virginia elites to invest in permanent enslaved African labor and stricter racial codes.",
+              "distractorNotes": {
+                "A": "The Chesapeake economy centered on tobacco plantations, not silver mining.",
+                "B": "Colonial law strictly reserved hereditary chattel slavery for people of African ancestry.",
+                "C": "The Northwest Ordinance (1787) applied to lands north of the Ohio River after independence."
+              }
+            },
+            {
+              "id": "ush-pe-mc08",
+              "stimulusId": "ush-pe-s3",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "In the 1765 Declaration excerpt, upon what constitutional foundation do Stamp Act Congress delegates base their rejection of parliamentary taxation?",
+              "choices": [
+                "The written text of the U.S. Articles of Confederation ratified earlier in 1763",
+                "French Enlightenment treaties granting colonies full commercial independence from London",
+                "A call for immediate armed overthrow of King George III and creation of a republic",
+                "Traditional 'rights of Englishmen' requiring consent through elected colonial assemblies"
+              ],
+              "key": "D",
+              "rationale": "Claiming all liberties of 'natural born subjects,' delegates rejected Parliament's claim of 'virtual representation' and insisted only locally elected assemblies could tax colonists.",
+              "distractorNotes": {
+                "A": "The Articles of Confederation were not drafted until 1777 during the Revolutionary War.",
+                "B": "The delegates anchored their protest squarely in British constitutional tradition, not French treaties.",
+                "C": "In 1765 delegates still called themselves 'His Majesty's liege subjects' seeking constitutional redress, not independence."
+              }
+            },
+            {
+              "id": "ush-pe-mc09",
+              "stimulusId": "ush-pe-s3",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "Which grassroots colonial tactic worked alongside the Stamp Act Congress's petitions to force Parliament to repeal the Stamp Act in 1766?",
+              "choices": [
+                "Colonial assemblies paying double the requested stamp revenue voluntarily to win royal favor",
+                "An appeal to the U.S. Supreme Court declaring parliamentary statutes unconstitutional",
+                "A formal military alliance signed between the Stamp Act Congress and Spain in 1765",
+                "Intercolonial nonimportation boycotts and street protests by Sons and Daughters of Liberty"
+              ],
+              "key": "D",
+              "rationale": "Merchant nonimportation agreements hurt British exporters deeply while crowds pressured stamp agents, prompting Parliament to repeal the Stamp Act (though passing the Declaratory Act asserting future authority).",
+              "distractorNotes": {
+                "A": "Colonists refused to buy stamped paper and intimidated royal stamp distributors into resigning.",
+                "B": "No U.S. Supreme Court existed prior to ratification of the Constitution in 1789.",
+                "C": "No European military alliance occurred until France recognized the United States in 1778."
+              }
+            },
+            {
+              "id": "ush-pe-mc10",
+              "stimulusId": "ush-pe-s3",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "Why was the 1765 Stamp Act Congress a significant institutional milestone on the road to American independence?",
+              "choices": [
+                "It created the permanent Continental Army commanded by George Washington.",
+                "It dismissed royal governors across North America by a binding majority vote.",
+                "It ratified the Treaty of Paris establishing the Mississippi River as the U.S. border.",
+                "It proved nine diverse colonies could coordinate shared political resistance."
+              ],
+              "key": "D",
+              "rationale": "Overcoming long-standing intercolonial rivalries (which had doomed Franklin's 1754 Albany Plan), nine colonies united to assert common constitutional principles—a model repeated in the Continental Congresses.",
+              "distractorNotes": {
+                "A": "The Second Continental Congress created the Continental Army ten years later in June 1775.",
+                "B": "Royal governors remained in power until the outbreak of armed conflict in 1775–1776.",
+                "C": "The Treaty of Paris ending the Revolutionary War was signed in 1783."
+              }
+            },
+            {
+              "id": "ush-pe-mc11",
+              "stimulusId": "ush-pe-s3",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE",
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "How did colonial arguments evolve between the 1765 Stamp Act Declaration and the 1776 Declaration of Independence?",
+              "choices": [
+                "Patriots dropped economic grievances to emphasize Puritan church doctrines.",
+                "Patriots abandoned claims of legislative consent and accepted virtual representation.",
+                "Patriots stopped criticizing King George III and blamed colonial merchants instead.",
+                "Patriots shifted from invoking British subject rights to universal natural rights."
+              ],
+              "key": "D",
+              "rationale": "When appeals to historic English liberties failed after the Coercive Acts and Lexington/Concord, Jefferson's Declaration grounded independence in universal Lockean natural rights and the right to alter tyrannical government.",
+              "distractorNotes": {
+                "A": "Trade restrictions, taxation, and quartering of troops remained core grievances in 1776.",
+                "B": "Consent of the governed remained central; colonists simply concluded Britain would never honor it.",
+                "C": "The 1776 Declaration leveled twenty-seven specific charges directly against King George III."
+              }
+            },
+            {
+              "id": "ush-pe-mc12",
+              "stimulusId": "ush-pe-s4",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Which constitutional clause did Alexander Hamilton invoke to justify Congress chartering the National Bank advocated in his 1790 report?",
+              "choices": [
+                "The Tenth Amendment reserving unenumerated authority to individual states",
+                "The Full Faith and Credit Clause governing interstate recognition of court judgments",
+                "The Necessary and Proper Clause granting implied congressional powers",
+                "The Third Amendment regulating the peacetime quartering of troops in private homes"
+              ],
+              "key": "C",
+              "rationale": "Arguing that a bank was a practical, 'necessary and proper' means to collect taxes, borrow money, and regulate currency, Hamilton persuaded President Washington to sign the bank charter in 1791.",
+              "distractorNotes": {
+                "A": "Thomas Jefferson—not Hamilton—cited the Tenth Amendment to oppose the bank under strict construction.",
+                "B": "Article IV's Full Faith and Credit Clause governs interstate legal records rather than congressional fiscal powers.",
+                "D": "The Third Amendment dealt with military quartering and had zero connection to national banking."
+              }
+            },
+            {
+              "id": "ush-pe-mc13",
+              "stimulusId": "ush-pe-s4",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Which political compromise did Hamilton negotiate with Thomas Jefferson and James Madison in 1790 to secure congressional approval for federal assumption of state war debts?",
+              "choices": [
+                "Granting Southern states a veto over future protective manufacturing tariffs",
+                "Locating the permanent new federal capital along the Potomac River in the South",
+                "Repealing the federal whiskey excise tax across western Pennsylvania",
+                "Canceling the Bank of the United States charter after a single two-year trial"
+              ],
+              "key": "B",
+              "rationale": "Because Virginia and several Southern states had largely paid off their war debts, Jefferson and Madison resisted assumption until Hamilton agreed to place the new capital (Washington, D.C.) on the Potomac.",
+              "distractorNotes": {
+                "A": "No sectional tariff veto existed; Southern planters later resorted to nullification theory in the 1830s.",
+                "C": "The whiskey excise remained in force, sparking the 1794 Whiskey Rebellion.",
+                "D": "The First Bank received a full twenty-year charter running from 1791 to 1811."
+              }
+            },
+            {
+              "id": "ush-pe-mc14",
+              "stimulusId": "ush-pe-s4",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION",
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Which financial weakness of the 1780s Articles of Confederation directly motivated Hamilton's emphasis on 'national credit' in 1790?",
+              "choices": [
+                "British banks had already forgiven every American public and private debt in 1783.",
+                "Confederation presidents had overregulated New York stockbrokers with federal income taxes.",
+                "Excessive federal gold surpluses under the Articles had caused runaway deflation.",
+                "Unpaid Revolutionary debts and worthless paper currencies had ruined U.S. credit."
+              ],
+              "key": "D",
+              "rationale": "Under the Articles, unpaid foreign loans, depreciated Continental bills, and state fiscal squabbles shattered U.S. creditworthiness; Hamilton's program restored investor confidence swiftly.",
+              "distractorNotes": {
+                "A": "Unpaid pre-war debts to British creditors remained a bitter diplomatic irritant resolved only in Jay's Treaty.",
+                "B": "No president or federal income tax existed under the Articles of Confederation.",
+                "C": "The Confederation Congress was chronically broke because it could not levy taxes directly."
+              }
+            },
+            {
+              "id": "ush-pe-mc15",
+              "stimulusId": "ush-pe-s5",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL",
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "In 1823, why was the Monroe Doctrine largely enforceable in practice despite the United States possessing only a modest navy?",
+              "choices": [
+                "The United States already operated the world's largest steel battleship fleet.",
+                "Spain voluntarily turned over its entire Caribbean fleet to President Monroe.",
+                "Great Britain's Royal Navy shared an interest in blocking European reconquest.",
+                "France and Russia formally ratified the Monroe Doctrine as binding international law."
+              ],
+              "key": "C",
+              "rationale": "Britain wanted newly independent Latin American markets open to British commerce rather than closed under restored Spanish mercantilism, so the Royal Navy effectively shielded the hemisphere.",
+              "distractorNotes": {
+                "A": "The modern U.S. steel navy was not built until the 1890s under Mahan's influence.",
+                "B": "Spain had lost most of its mainland colonies to independence wars and never gave its fleet to Washington.",
+                "D": "European powers largely ignored or resented Monroe's unilateral statement until Britain's naval dominance deterred intervention."
+              }
+            },
+            {
+              "id": "ush-pe-mc16",
+              "stimulusId": "ush-pe-s5",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "What domestic political climate immediately preceded President Monroe's 1823 message?",
+              "choices": [
+                "Violent sectional warfare across Kansas following repeal of the Missouri Compromise",
+                "Bitter partisan deadlock between Federalists and Whigs over the Louisiana Purchase",
+                "Post-War of 1812 nationalism during the single-party 'Era of Good Feelings'",
+                "Post-Civil War Military Reconstruction dividing the South into federal districts"
+              ],
+              "key": "C",
+              "rationale": "Following the War of 1812 and the demise of the Federalists, Monroe presided over heightened national pride ('Era of Good Feelings'), though the Panic of 1819 and the 1820 Missouri crisis soon exposed deep tensions.",
+              "distractorNotes": {
+                "A": "Bleeding Kansas took place thirty years later during the mid-1850s.",
+                "B": "The Federalist Party collapsed after the 1814 Hartford Convention, and the Whig Party did not form until the 1830s.",
+                "D": "Reconstruction occurred over forty years after Monroe's presidency."
+              }
+            },
+            {
+              "id": "ush-pe-mc17",
+              "stimulusId": "ush-pe-s5",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL"
+              ],
+              "prompt": "Which foreign-policy precedent from Period 3 did President Monroe echo in pledging never to interfere in purely European wars?",
+              "choices": [
+                "The Embargo Act of 1807 barring American ships from all hemispheric harbors",
+                "President George Washington's 1793 Neutrality Proclamation and Farewell Address",
+                "The Treaty of Ghent transferring Oregon Country to Great Britain",
+                "The 1778 Treaty of Alliance binding the U.S. to future French wars"
+              ],
+              "key": "B",
+              "rationale": "Monroe paired non-colonization in the Americas with Washington's classic doctrine of U.S. non-involvement in internal European power politics.",
+              "distractorNotes": {
+                "A": "Monroe actively encouraged hemispheric commercial ties while rejecting European political meddling.",
+                "C": "The Treaty of Ghent (1814) ended the War of 1812 status quo ante bellum; Oregon was jointly occupied until 1846.",
+                "D": "Washington and Adams stepped back from permanent European entanglements, formally ending the 1778 pact in 1800."
+              }
+            },
+            {
+              "id": "ush-pe-mc18",
+              "stimulusId": "ush-pe-s5",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL"
+              ],
+              "prompt": "Earlier in Period 4, how had the 1803 Louisiana Purchase transformed the strategic and constitutional landscape of the United States?",
+              "choices": [
+                "It doubled U.S. land and prompted Jefferson to use pragmatic executive treaty power.",
+                "It gave Great Britain permanent navigation rights down the Mississippi to New Orleans.",
+                "It barred slavery across all federal territories west of the Mississippi in 1803.",
+                "It forced President Jefferson to amend the Constitution explicitly before signing the treaty."
+              ],
+              "key": "A",
+              "rationale": "Acquiring 828,000 square miles from France eliminated French imperial threats on the Mississippi while setting a major precedent for broad executive action and western agricultural expansion.",
+              "distractorNotes": {
+                "B": "Buying Louisiana from Napoleon secured full U.S. control over New Orleans and the Mississippi River.",
+                "C": "Slavery was already established in Louisiana and soon became fiercely contested in Missouri (1820).",
+                "D": "Despite earlier strict-construction scruples, Jefferson completed the purchase rapidly via the presidential treaty power without a constitutional amendment."
+              }
+            },
+            {
+              "id": "ush-pe-mc19",
+              "stimulusId": "ush-pe-s6",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Which widespread antebellum phenomenon best exemplifies Tocqueville's observation that Americans 'constantly form associations' to build schools, churches, and spread print?",
+              "choices": [
+                "Medieval European craft guilds enforcing hereditary apprenticeship bans",
+                "Federal defense aerospace contractors funded by Cold War Pentagon budgets",
+                "Federal New Deal regulatory commissions overseeing Wall Street trading",
+                "Temperance, abolitionist, public-school, and asylum reform societies"
+              ],
+              "key": "D",
+              "rationale": "Energized by the Second Great Awakening and democratic culture, antebellum Americans formed vibrant civic networks—from the American Temperance Society and American Anti-Slavery Society to Horace Mann's common-school crusade and Dorothea Dix's mental-health reforms.",
+              "distractorNotes": {
+                "A": "Tocqueville specifically contrasted fluid American voluntary civic societies against rigid European aristocratic ranks.",
+                "B": "Cold War defense contracting emerged after World War II.",
+                "C": "The SEC and federal regulatory commissions belonged to the 1930s, a century after Tocqueville's visit."
+              }
+            },
+            {
+              "id": "ush-pe-mc20",
+              "stimulusId": "ush-pe-s6",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "During Tocqueville's 1831–1832 visit, what major clash between President Andrew Jackson and Congress demonstrated the fierce partisan contests of Jacksonian democracy?",
+              "choices": [
+                "The impeachment trial of President Andrew Johnson over the Tenure of Office Act",
+                "The Bank War vetoing recharter of the Second Bank of the United States",
+                "The Senate rejection of the Treaty of Versailles and the League of Nations",
+                "Passage of the Alien and Sedition Acts suppressing Democratic-Republican editors"
+              ],
+              "key": "B",
+              "rationale": "Attacking Nicholas Biddle's Second Bank of the United States as an aristocratic 'monster' serving eastern elites, Jackson vetoed its 1832 recharter and shifted federal deposits to state 'pet banks,' galvanizing his Whig opponents.",
+              "distractorNotes": {
+                "A": "Andrew Johnson's impeachment took place in 1868 during Reconstruction.",
+                "C": "The Versailles treaty rejection occurred in 1919–1920 under Woodrow Wilson.",
+                "D": "The Alien and Sedition Acts were passed in 1798 under John Adams."
+              }
+            },
+            {
+              "id": "ush-pe-mc21",
+              "stimulusId": "ush-pe-s6",
+              "topics": [
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE"
+              ],
+              "prompt": "Which dramatic 1831 event occurred in Virginia during the very year Tocqueville traveled the United States, intensifying Southern fears over 'the fate of slavery'?",
+              "choices": [
+                "The Stono Rebellion along the coastal rice estates of South Carolina",
+                "Nat Turner's Rebellion in Southampton County, Virginia",
+                "The ratification of the Thirteenth Amendment ending slavery nationwide",
+                "John Brown's raid on the federal arsenal at Harpers Ferry"
+              ],
+              "key": "B",
+              "rationale": "Nat Turner's deadly 1831 slave uprising terrified Southern planters, prompting Virginia to reject gradual emancipation and leading Southern legislatures to pass harsher slave codes and suppress abolitionist mailings.",
+              "distractorNotes": {
+                "A": "The Stono Rebellion occurred nearly a century earlier in 1739 during Period 2.",
+                "C": "The Thirteenth Amendment was ratified in December 1865 after the Civil War.",
+                "D": "John Brown's raid took place twenty-eight years later in October 1859."
+              }
+            },
+            {
+              "id": "ush-pe-mc22",
+              "stimulusId": "ush-pe-s6",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Alongside civic reform clubs, which intellectual and literary movement emerged in New England during the 1830s–1840s celebrating individual conscience and nature over materialism?",
+              "choices": [
+                "Social Darwinism defending Gilded Age industrial monopolies in the 1880s",
+                "Transcendentalism led by Ralph Waldo Emerson and Henry David Thoreau",
+                "Beat Generation poets critiquing 1950s suburban conformity and nuclear anxiety",
+                "The Lost Generation literary circle protesting World War I disillusionment"
+              ],
+              "key": "B",
+              "rationale": "Emerson's 'Self-Reliance' and Thoreau's 'Civil Disobedience' and 'Walden' championed moral intuition, individual autonomy, and principled resistance to unjust institutions like slavery and the Mexican-American War.",
+              "distractorNotes": {
+                "A": "Social Darwinism rose in the late nineteenth century, opposite to Transcendentalist spiritual individualism.",
+                "C": "Beat writers like Allen Ginsberg and Jack Kerouac belonged to the postwar 1950s.",
+                "D": "Lost Generation writers like Hemingway and Fitzgerald emerged in the 1920s after WWI."
+              }
+            },
+            {
+              "id": "ush-pe-mc23",
+              "stimulusId": "ush-pe-s7",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "Which provision of the Compromise of 1850 proved most explosive in polarizing Northern public opinion during the 1850s?",
+              "choices": [
+                "Extending the Missouri Compromise line all the way to the Pacific coast of California",
+                "Admitting California to the Union as an additional slave state below 36°30'",
+                "The stricter Fugitive Slave Act empowering federal commissioners in Northern states",
+                "Outlawing slavery across Virginia, Georgia, and South Carolina by statute"
+              ],
+              "key": "C",
+              "rationale": "By denying accused fugitives jury trials and compelling Northern citizens to assist slave catchers, the 1850 Fugitive Slave Act outraged Northerners, inspired Harriet Beecher Stowe's Uncle Tom's Cabin (1852), and prompted state personal-liberty laws.",
+              "distractorNotes": {
+                "A": "Rather than extending 36°30', the compromise admitted California free and applied popular sovereignty to Utah and New Mexico.",
+                "B": "California entered the Union as a free state under the Compromise of 1850.",
+                "D": "The compromise ended only the public slave trade—not slavery itself—inside Washington, D.C., leaving Southern states untouched."
+              }
+            },
+            {
+              "id": "ush-pe-mc24",
+              "stimulusId": "ush-pe-s7",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "What legislative act four years after Clay's speech destroyed the fragile truce of 1850 and shattered the Second Party System?",
+              "choices": [
+                "The Compromise of 1877 resolving the disputed Hayes-Tilden presidential election",
+                "Senator Stephen Douglas's 1854 Kansas-Nebraska Act repealing 36°30'",
+                "President Polk's annexation treaty for the Republic of Texas in 1845",
+                "The Wade-Davis Bill requiring a 50% loyalty oath for Confederate states"
+              ],
+              "key": "B",
+              "rationale": "To secure a Chicago-based transcontinental rail route, Douglas repealed the Missouri Compromise's 36°30' ban via popular sovereignty in Kansas and Nebraska, collapsing the Whig Party and birthing the antislavery Republican Party.",
+              "distractorNotes": {
+                "A": "The Compromise of 1877 ended Reconstruction twenty-seven years after 1850.",
+                "C": "Texas annexation preceded the Compromise of 1850 by five years.",
+                "D": "The Wade-Davis Bill was a Reconstruction measure passed by Congress in 1864."
+              }
+            },
+            {
+              "id": "ush-pe-mc25",
+              "stimulusId": "ush-pe-s7",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR",
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "What 1848 development forced Congress to confront California's admission and the territorial status of New Mexico and Utah in Clay's speech?",
+              "choices": [
+                "U.S. acquisition of the Mexican Cession under the Treaty of Guadalupe Hidalgo",
+                "France's sale of the Louisiana Territory to President Thomas Jefferson",
+                "Russia's sale of Alaska and coastal Pacific islands to Secretary Seward",
+                "Spain's cession of Puerto Rico and Guam after the Spanish-American War"
+              ],
+              "key": "A",
+              "rationale": "Victory in the Mexican-American War added over half a million square miles of western territory, making sectional conflict over slavery's expansion impossible to defer.",
+              "distractorNotes": {
+                "B": "The Louisiana Purchase occurred forty-seven years earlier in 1803.",
+                "C": "The Alaska Purchase took place in 1867 after the Civil War.",
+                "D": "The Spanish-American War occurred in 1898, nearly half a century later."
+              }
+            },
+            {
+              "id": "ush-pe-mc26",
+              "stimulusId": "ush-pe-s7",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "How did the nativist Know-Nothing (American) Party complicate Northern and border-state politics briefly during the mid-1850s?",
+              "choices": [
+                "It swept the 1860 presidential election and prevented Southern secession peacefully.",
+                "It united Irish Catholic immigrants and Southern planters behind immediate abolition.",
+                "It championed unrestricted Chinese immigration into California's mining camps.",
+                "It drew ex-Whigs through anti-Catholic hostility to immigrants before slavery split it."
+              ],
+              "key": "D",
+              "rationale": "Surging Irish and German immigration fueled brief Know-Nothing electoral gains in 1854–1855, yet escalating sectional clashes over Kansas soon eclipsed nativism and consolidated Northern voters behind Republicans.",
+              "distractorNotes": {
+                "A": "The party fractured over Kansas slavery by 1856, with most Northern members joining the Republican Party.",
+                "B": "The Know-Nothings were fiercely anti-Catholic and anti-immigrant, targeting Irish and German newcomers.",
+                "C": "Nativist movements strongly opposed foreign—and especially Asian and Catholic—immigration."
+              }
+            },
+            {
+              "id": "ush-pe-mc27",
+              "stimulusId": "ush-pe-s8",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "How did President Lincoln redefine the ideological meaning of the United States in the Gettysburg Address?",
+              "choices": [
+                "He declared Union forces would halt combat and recognize Confederate independence.",
+                "He rooted the Union in the Declaration's equality creed and a 'new birth of freedom.'",
+                "He embraced John C. Calhoun's compact theory allowing states to leave the Union peacefully.",
+                "He proposed replacing the Constitution with a temporary military dictatorship after the war."
+              ],
+              "key": "B",
+              "rationale": "Dating the nation's birth to 1776 ('Four score and seven years ago') rather than 1787 elevated the Declaration's equality proposition to the moral core of the Union war effort.",
+              "distractorNotes": {
+                "A": "Lincoln called on citizens to rededicate themselves to 'the great task remaining before us' until Union victory.",
+                "C": "Lincoln firmly rejected state secession, insisting the United States was a single perpetual nation founded in 1776.",
+                "D": "Lincoln explicitly affirmed preserving democratic 'government of the people, by the people, for the people.'"
+              }
+            },
+            {
+              "id": "ush-pe-mc28",
+              "stimulusId": "ush-pe-s8",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Why were the nearly simultaneous Union victories at Gettysburg and Vicksburg in July 1863 decisive turning points in the Civil War?",
+              "choices": [
+                "They triggered immediate British naval intervention breaking the Union blockade.",
+                "They prompted Lincoln to rescind the Emancipation Proclamation to placate border states.",
+                "They halted Lee's northern advance and split the Confederacy along the Mississippi.",
+                "They ended Confederate resistance instantly without further combat in 1864 or 1865."
+              ],
+              "key": "C",
+              "rationale": "General Meade repelled Lee's invasion of Pennsylvania at Gettysburg on July 3, and Grant captured Vicksburg on July 4, giving the Union full control of the Mississippi River.",
+              "distractorNotes": {
+                "A": "Gettysburg and Vicksburg ended any lingering Confederate hope of British or French diplomatic recognition.",
+                "B": "Union military success solidified—not reversed—emancipation and Black military enlistment.",
+                "D": "Bitter fighting continued through Grant's Overland Campaign and Sherman's march until Appomattox in April 1865."
+              }
+            },
+            {
+              "id": "ush-pe-mc29",
+              "stimulusId": "ush-pe-s8",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Which domestic Civil War tension on the Union homefront exposed deep class and racial resentments in July 1863?",
+              "choices": [
+                "The New York City Draft Riots protesting conscription exemptions and emancipation",
+                "The Whiskey Rebellion challenging federal excise collectors in western Pennsylvania",
+                "The Bonus Army encampment of unemployed veterans marching on Washington, D.C.",
+                "The Pullman Rail Strike halting transcontinental mail shipments outside Chicago"
+              ],
+              "key": "A",
+              "rationale": "Angered by the Enrollment Act's $300 commutation fee favoring wealthy men and fearing labor competition from freed African Americans, predominantly white working-class mobs rioted in New York until federal troops restored order.",
+              "distractorNotes": {
+                "B": "The Whiskey Rebellion happened in 1794 under George Washington.",
+                "C": "The Bonus Army protest occurred in 1932 during the Great Depression.",
+                "D": "The Pullman Strike took place thirty-one years later in 1894 during the Gilded Age."
+              }
+            },
+            {
+              "id": "ush-pe-mc30",
+              "stimulusId": "ush-pe-s8",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS",
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "How did the Fifteenth Amendment (ratified 1870) extend Lincoln's 'new birth of freedom'—and what structural loophole later undermined it?",
+              "choices": [
+                "It outlawed race-based voting restrictions while omitting poll taxes and literacy tests.",
+                "It applied only to Northern states while exempting the eleven former Rebel states.",
+                "It transferred oversight of state voter rolls to federal military commanders.",
+                "It granted universal voting rights to adult men and women nationwide in 1870."
+              ],
+              "key": "A",
+              "rationale": "While outlawing explicit racial denials of suffrage, the Fifteenth Amendment left room for Redeemers in the 1890s to deploy poll taxes, literacy tests, and grandfather clauses.",
+              "distractorNotes": {
+                "B": "Congress required unreconstructed Southern states to ratify the Fifteenth Amendment before regaining representation.",
+                "C": "States retained authority to set seemingly race-neutral voting rules, enabling Jim Crow disfranchisement once federal troops withdrew.",
+                "D": "The Fifteenth Amendment did not include sex, leaving women's suffrage until the Nineteenth Amendment in 1920."
+              }
+            },
+            {
+              "id": "ush-pe-mc31",
+              "stimulusId": "ush-pe-s9",
+              "topics": [
+                "USH.6.GILDED_AGE_POPULISM",
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR"
+              ],
+              "prompt": "According to the dual-axis graph, how did U.S. railroad mileage and farm wheat prices move relative to each other between 1865 and 1895?",
+              "choices": [
+                "Rail mileage stagnated after 1880 while wheat prices climbed steadily above $2.00.",
+                "Rail mileage more than quintupled while wheat prices fell by roughly two-thirds.",
+                "Both railroad mileage and wheat prices declined steeply throughout the entire thirty-year span.",
+                "Wheat prices tripled after 1885 because western railroads lowered shipping capacity."
+              ],
+              "key": "B",
+              "rationale": "Track jumped from 35,000 to 181,000 miles as wheat slid from $1.52 to $0.51 per bushel, squeezing indebted farmers between falling crop earnings and monopolistic shipping/elevator rates.",
+              "distractorNotes": {
+                "A": "Track surged from 93k to 181k miles between 1880 and 1895 while wheat prices plunged to $0.51 per bushel.",
+                "C": "The two lines moved in opposite directions: rail track rose sharply while wheat prices fell.",
+                "D": "Expanded acreage, mechanization, and global competition drove wheat prices down from $0.77 (1885) to $0.51 (1895)."
+              }
+            },
+            {
+              "id": "ush-pe-mc32",
+              "stimulusId": "ush-pe-s9",
+              "topics": [
+                "USH.6.GILDED_AGE_POPULISM"
+              ],
+              "prompt": "How did midwestern and western farmers initially organize in the 1870s–1880s to confront the price squeeze and railroad power illustrated in the graph?",
+              "choices": [
+                "By demanding Congress repeal the Homestead Act and end western grain farming",
+                "By backing President McKinley's strict gold standard and high industrial tariffs",
+                "By founding the Congress of Industrial Organizations (CIO) to unionize steel mills",
+                "By building the Grange and Farmers' Alliances to push state rate laws and co-ops"
+              ],
+              "key": "D",
+              "rationale": "The Patrons of Husbandry (Grange) won state 'Granger laws' regulating grain elevators and rail rates (upheld initially in Munn v. Illinois, 1877), and Farmers' Alliances built cooperative stores before launching the Populist Party.",
+              "distractorNotes": {
+                "A": "Farmers sought fair credit, currency inflation, and rail regulation so family homesteads could survive.",
+                "B": "Agrarian reformers largely opposed the rigid gold standard and high tariffs on manufactured farm tools.",
+                "C": "The CIO formed in the 1930s for industrial factory workers, not Gilded Age farmers."
+              }
+            },
+            {
+              "id": "ush-pe-mc33",
+              "stimulusId": "ush-pe-s9",
+              "topics": [
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR",
+                "USH.6.GILDED_AGE_POPULISM"
+              ],
+              "prompt": "After the Supreme Court ruled in Wabash v. Illinois (1886) that states could not regulate interstate rail rates, how did Congress respond in 1887?",
+              "choices": [
+                "It passed the Interstate Commerce Act creating the first federal regulatory agency.",
+                "It enacted the Clayton Antitrust Act shielding farm cooperatives from labor injunctions.",
+                "It nationalized all western rail lines under the U.S. Department of War.",
+                "It exempted interstate railroads from federal taxation and state safety rules."
+              ],
+              "key": "A",
+              "rationale": "Although initially weak in court enforcement, the 1887 Interstate Commerce Commission (ICC) established the crucial precedent of federal administrative oversight over private interstate corporations.",
+              "distractorNotes": {
+                "B": "The Clayton Antitrust Act was passed twenty-seven years later in 1914 under Woodrow Wilson.",
+                "C": "The Interstate Commerce Act kept railroads privately owned while barring pools, rebates, and discriminatory long- vs. short-haul rates.",
+                "D": "Congress moved toward federal oversight rather than granting permanent immunity."
+              }
+            },
+            {
+              "id": "ush-pe-mc34",
+              "stimulusId": "ush-pe-s9",
+              "topics": [
+                "USH.6.WESTERN_FRONTIER_INDIGENOUS_POLICY"
+              ],
+              "prompt": "How did the federal government directly subsidize the massive railroad construction reflected in the 1865–1895 graph?",
+              "choices": [
+                "By outlawing private railroad corporations in favor of state-owned canal companies",
+                "By purchasing rail tracks from European empires using Confederate war reparations",
+                "By granting millions of acres of western public land and low-interest loans",
+                "By collecting a 50% graduated income tax on steel and oil magnates starting in 1866"
+              ],
+              "key": "C",
+              "rationale": "Beginning with the 1862 Pacific Railway Act, Congress awarded railroad companies alternating checkerboard tracts of federal land—totaling over 130 million acres—which firms sold to finance rapid expansion.",
+              "distractorNotes": {
+                "A": "Private companies like Union Pacific and Central Pacific received massive public land subsidies to lay track.",
+                "B": "The Confederacy paid no international war reparations; federal subsidies came from domestic land grants and bonds.",
+                "D": "No permanent peacetime federal income tax existed until the Sixteenth Amendment in 1913."
+              }
+            },
+            {
+              "id": "ush-pe-mc35",
+              "stimulusId": "ush-pe-s10",
+              "topics": [
+                "USH.6.IMMIGRATION_URBANIZATION"
+              ],
+              "prompt": "What primary goal did Jacob Riis pursue by pairing stark photographs with journalism in How the Other Half Lives (1890)?",
+              "choices": [
+                "To prove that laissez-faire markets eliminated urban poverty without municipal laws",
+                "To spur middle-class outrage and municipal tenement housing and sanitation reform",
+                "To persuade rural Southern sharecroppers to move into Lower East Side sweatshops",
+                "To advertise dumbbell apartments as profitable real-estate investments for banks"
+              ],
+              "key": "B",
+              "rationale": "Using flash photography to show prosperous readers dark, overcrowded slums, Riis pioneered investigative photojournalism that catalyzed building-code, park, and sanitation reforms.",
+              "distractorNotes": {
+                "A": "Riis's reporting directly contradicted laissez-faire complacency, inspiring New York's Tenement House Act of 1901.",
+                "C": "Riis addressed middle- and upper-class urban reformers to expose urban squalor and demand building codes.",
+                "D": "Riis attacked greedy tenement landlords harshly rather than promoting tenement speculation."
+              }
+            },
+            {
+              "id": "ush-pe-mc36",
+              "stimulusId": "ush-pe-s10",
+              "topics": [
+                "USH.6.IMMIGRATION_URBANIZATION"
+              ],
+              "prompt": "Which prominent Gilded Age urban religious movement shared Riis's moral urgency toward industrial poverty and tenement conditions?",
+              "choices": [
+                "William Graham Sumner's laissez-faire defense of survival of the fittest",
+                "The Social Gospel led by Protestant ministers like Walter Rauschenbusch",
+                "The Salem covenant theology of seventeenth-century Massachusetts Bay",
+                "The First Great Awakening revivals led by Jonathan Edwards in New England"
+              ],
+              "key": "B",
+              "rationale": "Social Gospel ministers argued Christians had an active duty to apply gospel ethics to urban poverty, unsafe factories, child labor, and slums—bridging Gilded Age charity and Progressive reform.",
+              "distractorNotes": {
+                "A": "Sumner's Social Darwinism opposed charitable and legislative intervention as unnatural interference.",
+                "C": "Puritan covenant theology belonged to colonial New England over two centuries earlier.",
+                "D": "The First Great Awakening took place in the 1730s–1740s during Period 2."
+              }
+            },
+            {
+              "id": "ush-pe-mc37",
+              "stimulusId": "ush-pe-s10",
+              "topics": [
+                "USH.6.IMMIGRATION_URBANIZATION",
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR"
+              ],
+              "prompt": "How did immigrant families living in ethnic enclaves like New York's Lower East Side cope with industrial hardship and nativist hostility?",
+              "choices": [
+                "They built mutual-aid societies, foreign-language presses, synagogues, and parishes.",
+                "They joined the American Protective Association to support stricter immigration bans.",
+                "They quickly dropped native languages and dispersed evenly onto western ranches.",
+                "They relied on federal unemployment checks funded by the Social Security Act."
+              ],
+              "key": "A",
+              "rationale": "Mutual-benefit associations, ethnic banks, churches, synagogues, and neighborhood theaters offered vital financial cushions, cultural continuity, and community solidarity.",
+              "distractorNotes": {
+                "B": "The American Protective Association was an anti-Catholic nativist group opposing New Immigrants.",
+                "C": "Most New Immigrants lacked capital for farms and settled in tight-knit urban ethnic neighborhoods preserving cultural traditions.",
+                "D": "Federal unemployment insurance did not exist until the 1935 Social Security Act."
+              }
+            },
+            {
+              "id": "ush-pe-mc38",
+              "stimulusId": "ush-pe-s11",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "How did the 1904 Roosevelt Corollary alter the original 1823 Monroe Doctrine?",
+              "choices": [
+                "It shifted from warning Europe off to justifying active U.S. policing in Latin America.",
+                "It renounced U.S. military intervention in the Western Hemisphere under treaty.",
+                "It ended U.S. construction of the Panama Canal to preserve Colombian sovereignty.",
+                "It invited European navies to collect customs debts across Caribbean ports jointly."
+              ],
+              "key": "A",
+              "rationale": "Claiming an 'international police power,' the Roosevelt Corollary ushered in decades of U.S. financial and military interventions in the Dominican Republic, Haiti, Nicaragua, and Cuba.",
+              "distractorNotes": {
+                "B": "Non-intervention came thirty years later under Franklin Roosevelt's 1933 Good Neighbor Policy.",
+                "C": "Roosevelt had backed Panama's 1903 independence from Colombia specifically to secure the Panama Canal Zone.",
+                "D": "Roosevelt asserted unilateral U.S. intervention specifically to keep European creditors from landing troops."
+              }
+            },
+            {
+              "id": "ush-pe-mc39",
+              "stimulusId": "ush-pe-s11",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "On the domestic front, how did President Theodore Roosevelt's 'Square Deal' embody Progressive-era governance?",
+              "choices": [
+                "It repealed the Sherman Antitrust Act so industrial trusts could expand without oversight.",
+                "It sent federal troops to break the 1902 Anthracite Coal Strike on behalf of mine owners.",
+                "It balanced trust regulation, consumer protection, labor mediation, and conservation.",
+                "It privatized Yellowstone and sold western watersheds to corporate lumber syndicates."
+              ],
+              "key": "C",
+              "rationale": "Roosevelt's Square Deal expanded active executive stewardship through the 1902 coal arbitration, Hepburn Act, Pure Food and Drug Act, Meat Inspection Act, and federal conservation.",
+              "distractorNotes": {
+                "A": "Roosevelt revived the Sherman Act to break up the Northern Securities railroad monopoly (1904).",
+                "B": "Unlike Gilded Age presidents in 1877 and 1894, Roosevelt threatened federal mine takeover to compel arbitration—winning miners higher pay and shorter hours.",
+                "D": "Roosevelt expanded national forests, wildlife refuges, and monuments dramatically alongside Gifford Pinchot."
+              }
+            },
+            {
+              "id": "ush-pe-mc40",
+              "stimulusId": "ush-pe-s11",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Which contrast accurately distinguishes the foreign-policy emphasis of William Howard Taft from Theodore Roosevelt's 'Big Stick' approach?",
+              "choices": [
+                "Taft surrendered the Philippines to Japan in exchange for tariff reductions.",
+                "Taft annexed Canada and Mexico militarily while cutting naval budgets in half.",
+                "Taft used Dollar Diplomacy loans and investments to stabilize regional allies.",
+                "Taft opposed private U.S. bank investments across Latin America and East Asian ports."
+              ],
+              "key": "C",
+              "rationale": "Taft sought to 'substitute dollars for bullets' by steering American private capital into Caribbean and Asian debts to promote stability and U.S. commercial influence—though military interventions still occurred when regimes faltered.",
+              "distractorNotes": {
+                "A": "The United States retained the Philippines as a colonial territory until 1946.",
+                "B": "Neither Canada nor Mexico was annexed; Taft used private capital alongside occasional Marine deployments.",
+                "D": "Taft actively encouraged Wall Street banks to finance Latin American debts and Chinese railways."
+              }
+            },
+            {
+              "id": "ush-pe-mc41",
+              "stimulusId": "ush-pe-s11",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Which constitutional change ratified in 1920 crowned decades of organizing by Carrie Chapman Catt's NAWSA and Alice Paul's National Woman's Party?",
+              "choices": [
+                "The Eighteenth Amendment banning the manufacture and sale of intoxicating liquors",
+                "The Equal Rights Amendment prohibiting all state legal distinctions based on sex",
+                "The Seventeenth Amendment establishing direct popular election of U.S. senators",
+                "The Nineteenth Amendment guaranteeing women's right to vote nationwide"
+              ],
+              "key": "D",
+              "rationale": "Combining state-by-state campaigns, wartime service arguments, and militant White House picketing, suffragists secured the Nineteenth Amendment in August 1920.",
+              "distractorNotes": {
+                "A": "The Eighteenth Amendment (1919) enacted Prohibition, not women's suffrage.",
+                "B": "The ERA passed Congress in 1972 but fell short of the 38 states needed for ratification.",
+                "C": "The Seventeenth Amendment (1913) reformed Senate elections without enfranchising women."
+              }
+            },
+            {
+              "id": "ush-pe-mc42",
+              "stimulusId": "ush-pe-s12",
+              "topics": [
+                "USH.7.WORLD_WAR_I_HOMEFRONT"
+              ],
+              "prompt": "Which immediate German provocations pushed President Wilson from his 1916 'He Kept Us Out of War' slogan to his April 1917 war message?",
+              "choices": [
+                "Germany's surprise aerial bombardment of the U.S. Pacific Fleet at Pearl Harbor",
+                "Russia's Bolshevik Revolution invading Alaska across the Bering Strait",
+                "Unrestricted U-boat attacks on merchant ships and the Zimmermann Telegram",
+                "Austria-Hungary's naval blockade of California grain shipments to Great Britain"
+              ],
+              "key": "C",
+              "rationale": "When Germany resumed unrestricted submarine warfare in February 1917 and Britain revealed the Zimmermann Telegram proposing a German-Mexican alliance, Wilson asked Congress to declare war.",
+              "distractorNotes": {
+                "A": "Japan attacked Pearl Harbor in December 1941, triggering U.S. entry into World War II.",
+                "B": "The Bolshevik Revolution occurred in late 1917 after U.S. entry and led Russia to exit WWI via Brest-Litovsk.",
+                "D": "Germany's Atlantic U-boat campaign—not an Austro-Hungarian Pacific blockade—sank U.S. merchant vessels."
+              }
+            },
+            {
+              "id": "ush-pe-mc43",
+              "stimulusId": "ush-pe-s12",
+              "topics": [
+                "USH.7.WORLD_WAR_I_HOMEFRONT",
+                "USH.7.TWENTIES_CULTURE_MIGRATION"
+              ],
+              "prompt": "How did U.S. foreign policy during the 1920s compare with Wilson's idealist internationalism in the 1917 excerpt?",
+              "choices": [
+                "President Harding joined the League of Nations and stationed U.S. troops in France.",
+                "Congress passed war declarations against Mussolini's Italy and Imperial Japan.",
+                "U.S. leaders stayed out of the League while pursuing naval arms limits and debt accords.",
+                "The United States severed every diplomatic, commercial, and banking link with Europe."
+              ],
+              "key": "C",
+              "rationale": "While rejecting collective-security obligations in the League of Nations, 1920s Republicans pursued 'independent internationalism' through the Washington Naval Treaties, Dawes Plan loans, and the Kellogg-Briand Pact.",
+              "distractorNotes": {
+                "A": "The United States never joined the League of Nations and rapidly demobilized its expeditionary army.",
+                "B": "1920s administrations relied on disarmament treaties and moral pacts rather than military intervention.",
+                "D": "Far from pure isolation, U.S. bankers funded the Dawes Plan (1924) and diplomats hosted the Washington Naval Conference (1921–22) and Kellogg-Briand Pact (1928)."
+              }
+            },
+            {
+              "id": "ush-pe-mc44",
+              "stimulusId": "ush-pe-s12",
+              "topics": [
+                "USH.7.GREAT_DEPRESSION_NEW_DEAL"
+              ],
+              "prompt": "Which deeper structural vulnerabilities of the 1920s economy turned the October 1929 stock market crash into the decade-long Great Depression?",
+              "choices": [
+                "Overproduction, farm distress, unequal wealth, margin debt, and fragile banks",
+                "An OPEC oil embargo tripling gasoline prices across the Midwest in 1928",
+                "Massive New Deal entitlement deficits and 1920s Social Security payroll taxes",
+                "Total disappearance of consumer goods manufacturing due to federal factory bans"
+              ],
+              "key": "A",
+              "rationale": "Agricultural depression, concentrated wealth limiting consumer demand, reckless stock-margin speculation, weak uninsured banks, and Smoot-Hawley tariff retaliation compounded the 1929 crash.",
+              "distractorNotes": {
+                "B": "OPEC oil shocks occurred in 1973 and 1979 during Period 8.",
+                "C": "The New Deal and Social Security began after 1933 in response to the Depression, not before 1929.",
+                "D": "Factories actually overproduced automobiles and appliances relative to stagnant worker purchasing power."
+              }
+            },
+            {
+              "id": "ush-pe-mc45",
+              "stimulusId": "ush-pe-s12",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "How did Franklin Roosevelt gradually shift the United States from strict 1930s Neutrality Acts toward supporting Britain before Pearl Harbor?",
+              "choices": [
+                "By signing a joint non-aggression and trade pact with Nazi Germany in 1940",
+                "By enacting 'Cash and Carry,' Destroyers-for-Bases, and the 1941 Lend-Lease Act",
+                "By repealing all tariffs with Japan while expanding U.S. oil exports to Tokyo in 1941",
+                "By sending two million U.S. ground soldiers to France in September 1939"
+              ],
+              "key": "B",
+              "rationale": "Moving step by step as Axis forces conquered Europe, FDR secured Cash-and-Carry (1939), Destroyers-for-Bases (1940), the first peacetime draft, Lend-Lease (March 1941), and the Atlantic Charter.",
+              "distractorNotes": {
+                "A": "Roosevelt backed Britain and later the Soviet Union against Axis expansion rather than allying with Hitler.",
+                "C": "In July 1941 Roosevelt froze Japanese assets and embargoed oil and steel exports after Japan entered Indochina.",
+                "D": "Strong isolationist sentiment (America First) kept U.S. ground forces out of combat until December 1941."
+              }
+            },
+            {
+              "id": "ush-pe-mc46",
+              "stimulusId": "ush-pe-s13",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "Despite Marshall's diplomatic assurance that aid targeted 'hunger, poverty, desperation and chaos' rather than 'any country or doctrine,' what core Cold War purpose did the Marshall Plan serve?",
+              "choices": [
+                "Financing Soviet five-year industrial plans across Eastern Europe through 1960",
+                "Dismantling West German factories to convert Germany into a rural pastoral farm zone",
+                "Replacing the United States dollar with the British pound in international trade",
+                "Rebuilding Western European economies so local Communist parties lost voter appeal"
+              ],
+              "key": "D",
+              "rationale": "Pouring roughly $13 billion into sixteen Western European nations stabilized democracies, boosted U.S. trade, and checked strong Communist electoral gains in France and Italy.",
+              "distractorNotes": {
+                "A": "Stalin rejected Marshall Plan participation for the USSR and barred Eastern European satellites from accepting U.S. aid.",
+                "B": "Marshall Plan dollars rapidly revitalized West German industry as an anchor of Western Europe.",
+                "C": "Marshall Plan grants strengthened U.S. export markets and the Bretton Woods dollar system."
+              }
+            },
+            {
+              "id": "ush-pe-mc47",
+              "stimulusId": "ush-pe-s13",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "How did the 1948–1949 Berlin Airlift and the 1949 creation of NATO mark a historic departure in U.S. foreign policy?",
+              "choices": [
+                "The United States entered its first permanent peacetime military alliance in Europe.",
+                "Congress revived Washington's 1796 Farewell Address rule barring alliances outside the Americas.",
+                "Washington dismantled its strategic nuclear bombers in exchange for Soviet withdrawal from Poland.",
+                "The U.S. abandoned West Berlin to Soviet control to prevent economic strain."
+              ],
+              "key": "A",
+              "rationale": "Signing the North Atlantic Treaty (1949) committed the United States to collective defense ('an attack on one is an attack on all') across Western Europe throughout the Cold War and beyond.",
+              "distractorNotes": {
+                "B": "NATO explicitly broke the century-and-a-half tradition against permanent peacetime European alliances.",
+                "C": "The nuclear arms race intensified immediately after the Soviet Union tested its first atomic bomb in August 1949.",
+                "D": "U.S. and British aircraft supplied West Berlin for eleven months until Stalin lifted the blockade in May 1949."
+              }
+            },
+            {
+              "id": "ush-pe-mc48",
+              "stimulusId": "ush-pe-s13",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "How did President Kennedy resolve the October 1962 Cuban Missile Crisis without triggering nuclear war?",
+              "choices": [
+                "An immediate full-scale ground invasion toppling Fidel Castro's government in Havana",
+                "Conceding permanent Soviet nuclear bases in Cuba in return for free elections in Berlin",
+                "Launching a preemptive tactical nuclear strike on Soviet cargo ships in the Atlantic",
+                "A naval 'quarantine' plus diplomatic pledges removing Soviet missiles from Cuba"
+              ],
+              "key": "D",
+              "rationale": "Combining firm naval quarantine pressure with back-channel compromise avoided catastrophe and spurred early arms-control steps such as the 1963 Limited Test Ban Treaty.",
+              "distractorNotes": {
+                "A": "Kennedy rejected Air Force calls for immediate airstrikes and invasion, choosing a naval blockade and diplomacy.",
+                "B": "Khrushchev removed the offensive missiles from Cuba in exchange for a U.S. non-invasion pledge and a quiet later removal of obsolete U.S. Jupiter missiles in Turkey.",
+                "C": "Both superpowers pulled back from the nuclear brink and soon installed the Moscow-Washington hotline and signed the 1963 Limited Test Ban Treaty."
+              }
+            },
+            {
+              "id": "ush-pe-mc49",
+              "stimulusId": "ush-pe-s13",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM",
+                "USH.8.SEVENTIES_STAGFLATION_CONSERVATISM"
+              ],
+              "prompt": "Why did the January 1968 Tet Offensive become a pivotal turning point in domestic American politics during the Vietnam War?",
+              "choices": [
+                "It convinced antiwar college protesters to enlist enthusiastically behind escalation.",
+                "North Vietnamese forces captured Honolulu, forcing President Johnson to seek peace.",
+                "Televised combat across South Vietnam shattered government claims of imminent victory.",
+                "It ended all American ground combat in Vietnam within thirty days."
+              ],
+              "key": "C",
+              "rationale": "Even though U.S. and South Vietnamese troops repelled the attacks militarily, graphic nightly broadcasts convinced millions of Americans—and key journalists—that the war was an unwinnable stalemate.",
+              "distractorNotes": {
+                "A": "Tet widened the 'credibility gap,' boosted antiwar challengers like Eugene McCarthy, and led Johnson to halt bombing escalation and decline re-election.",
+                "B": "Tet took place across cities in South Vietnam, including Saigon and Hue, not Hawaii.",
+                "D": "President Nixon pursued 'Vietnamization' and bombing across Cambodia before the 1973 Paris Peace Accords ended direct U.S. combat."
+              }
+            },
+            {
+              "id": "ush-pe-mc50",
+              "stimulusId": "ush-pe-s14",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT"
+              ],
+              "prompt": "In upholding Title II of the Civil Rights Act of 1964 against challenges from segregated motels and restaurants (Heart of Atlanta Motel v. United States), what constitutional power did the Supreme Court rely on?",
+              "choices": [
+                "The Second Amendment's protection of state militia regulation",
+                "The Tenth Amendment's delegation of private hotel licensing to state governors",
+                "Congress's Article I authority to regulate interstate commerce",
+                "The Eighteenth Amendment's federal inspection powers over local taverns"
+              ],
+              "key": "C",
+              "rationale": "Because the 1883 Civil Rights Cases had limited Fourteenth Amendment reach to state action, Congress and the Supreme Court anchored Title II firmly in the Commerce Clause.",
+              "distractorNotes": {
+                "A": "The Second Amendment was wholly unrelated to public accommodations desegregation.",
+                "B": "Motel owners invoked state police powers and property rights; the Court ruled interstate travel placed accommodations within federal Commerce Clause reach.",
+                "D": "The Eighteenth Amendment had been repealed in 1933."
+              }
+            },
+            {
+              "id": "ush-pe-mc51",
+              "stimulusId": "ush-pe-s14",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT",
+                "USH.8.GREAT_SOCIETY_YOUTH_MOVEMENTS"
+              ],
+              "prompt": "How did the inclusion of 'sex' in Title VII of the 1964 Civil Rights Act unexpectedly accelerate another major postwar social movement?",
+              "choices": [
+                "It exempted private employers from equal-pay standards until 1990.",
+                "It required women to leave postwar corporate offices to preserve male veteran seniority.",
+                "It ended all debate over the Equal Rights Amendment by enacting constitutional parity.",
+                "It gave feminists a federal legal tool to fight workplace sex discrimination via the EEOC."
+              ],
+              "key": "D",
+              "rationale": "When the newly formed Equal Employment Opportunity Commission initially hesitated to enforce Title VII's sex provision, activists like Betty Friedan founded the National Organization for Women (NOW, 1966) to demand enforcement.",
+              "distractorNotes": {
+                "A": "The Equal Pay Act (1963) and Title VII (1964) immediately gave working women federal legal remedies.",
+                "B": "Title VII outlawed sex-segregated job ads and hiring bars, opening new careers to women.",
+                "C": "Title VII covered employment discrimination by statute, leaving broader constitutional debates over the ERA active through the 1970s."
+              }
+            },
+            {
+              "id": "ush-pe-mc52",
+              "stimulusId": "ush-pe-s14",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT",
+                "USH.8.SEVENTIES_STAGFLATION_CONSERVATISM"
+              ],
+              "prompt": "What major partisan realignment accelerated across the American South following enactment of the Civil Rights Act of 1964 and Voting Rights Act of 1965?",
+              "choices": [
+                "Conservative white Southerners gradually shifted from Democrats to the Republican Party.",
+                "Southern states abolished both major parties in favor of a permanent Populist coalition.",
+                "White Southern voters rewarded President Johnson with record Democratic majorities through 1988.",
+                "African American voters abandoned the Democratic Party to back Barry Goldwater in 1964."
+              ],
+              "key": "A",
+              "rationale": "Signing the 1964–1965 civil rights statutes cemented Black loyalty to Democrats while accelerating the realignment of conservative white Southerners into the Republican coalition.",
+              "distractorNotes": {
+                "B": "After George Wallace's 1968 third-party run, white Southern conservatives consolidated steadily inside the Republican Party via Nixon's Southern Strategy and Reagan.",
+                "C": "The century-old Democratic 'Solid South' fractured decisively in presidential elections beginning in 1964–1972.",
+                "D": "Goldwater voted against the 1964 Civil Rights Act; Black voters backed Johnson overwhelmingly (>90%) while Goldwater carried five Deep South states."
+              }
+            },
+            {
+              "id": "ush-pe-mc53",
+              "stimulusId": "ush-pe-s15",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "The fierce partisan conflict surrounding the 2010 Affordable Care Act highlighted what enduring divide in U.S. politics since 1980?",
+              "choices": [
+                "Disputes over restoring the nineteenth-century gold standard for hospital billing",
+                "Bipartisan support for ending private insurers in favor of full federal ownership",
+                "Competing visions of federal social insurance versus free-market health deregulation",
+                "Debates over repealing the Nineteenth Amendment to restrict suburban turnout"
+              ],
+              "key": "C",
+              "rationale": "Just as Reagan's 1980s revolution challenged New Deal and Great Society assumptions, the ACA debate—and the 2010 Tea Party midterm wave—crystallized competing views over federal reach.",
+              "distractorNotes": {
+                "A": "Healthcare debates centered on insurance mandates, Medicaid expansion, subsidies, and market competition—not the gold standard.",
+                "B": "The ACA retained employer and private insurance markets through regulated exchanges rather than creating single-payer ownership.",
+                "D": "Women's voting rights were uncontested; the dispute focused on federal regulatory authority and healthcare costs."
+              }
+            },
+            {
+              "id": "ush-pe-mc54",
+              "stimulusId": "ush-pe-s15",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Which demographic trend since 1980 has made healthcare costs, Medicare solvency, and Social Security recurring fiscal concerns?",
+              "choices": [
+                "Federal statutes lowering the Medicare eligibility age automatically to twenty-one",
+                "The aging of the large postwar Baby Boom generation and rising life expectancy",
+                "A sudden halving of the U.S. population due to mass emigration to Western Europe",
+                "The complete disappearance of post-1965 immigration from Asia and Latin America"
+              ],
+              "key": "B",
+              "rationale": "As roughly 76 million Baby Boomers entered retirement starting around 2010 alongside longer lifespans, entitlement spending grew as a share of the federal budget.",
+              "distractorNotes": {
+                "A": "Medicare remained anchored at age 65 (plus disabled beneficiaries), facing strain as Baby Boomers retired.",
+                "C": "Total U.S. population grew steadily from 226 million in 1980 to over 330 million in 2020.",
+                "D": "Immigration from Latin America and Asia remained a major driver of U.S. workforce and population growth."
+              }
+            },
+            {
+              "id": "ush-pe-mc55",
+              "stimulusId": "ush-pe-s15",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH",
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "How did the expansion of digital media and cable news between 1980 and the 2020s reshape American political culture?",
+              "choices": [
+                "Digital media ended geographic sorting so rural and urban counties voted identically.",
+                "Fragmented outlets and social platforms sped mobilization yet deepened polarization.",
+                "Online grassroots fundraising eliminated corporate donations and partisan election spending.",
+                "Three broadcast television networks regained a complete monopoly over political journalism."
+              ],
+              "key": "B",
+              "rationale": "Talk radio, 24-hour cable news, and algorithmic social media democratized organizing while allowing voters to self-sort into ideologically distinct information ecosystems.",
+              "distractorNotes": {
+                "A": "Geographic and partisan polarization between urban metropolitan hubs and rural counties intensified markedly.",
+                "C": "Campaign spending climbed sharply after Citizens United v. FEC (2010) alongside small-dollar online fundraising.",
+                "D": "Cable channels, talk radio, and internet platforms broke the mid-century three-network broadcast consensus."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer all THREE mandatory Short-Answer Questions (Question 1: Secondary Source; Question 2: Primary Source; Question 3: Non-Text Visual Source) in 40 minutes total (~13 minutes each). Label parts (a), (b), and (c) clearly. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-pe-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-pe-s16",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE",
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "Question 1 (Short Answer — Secondary Source). Use the two Liminal practice secondary interpretations of the American Revolution (1763–1789) to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe one major difference between Interpretation A and Interpretation B regarding the nature of the American Revolution.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Interpretation A portrays the Revolution as a genuinely radical ideological and social transformation expanding equality and democracy, whereas Interpretation B views it as a conservative movement by colonial elites that preserved slavery, restricted suffrage, and accelerated Indigenous dispossession."
+                    }
+                  ],
+                  "answer": "Interpretation A argues that the American Revolution was a deeply radical upheaval that dismantled royal hierarchy and spurred democratic and antislavery reform, whereas Interpretation B argues it was a largely conservative preservation of colonial elite power that entrenched slavery, property-based voting, and frontier dispossession.",
+                  "steps": [
+                    "Contrast Interpretation A (radical democratic/social shift) with Interpretation B (conservative elite continuity)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how ONE specific historical development from 1775 to 1800 not explicitly mentioned in Interpretation A supports Interpretation A.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately explains a concrete 1775–1800 example not named in Interpretation A—such as Pennsylvania's 1776 radical state constitution abolishing property requirements for white male voting, Thomas Jefferson's Virginia Statute for Religious Freedom (1786), abolition of primogeniture and entail laws, or expansion of female academies under Republican Motherhood."
+                    }
+                  ],
+                  "answer": "Thomas Jefferson's Virginia Statute for Religious Freedom (1786) and the abolition of aristocratic primogeniture and entail statutes across most states support Interpretation A by showing how Revolutionary ideals dismantled legally entrenched religious establishments and hereditary landed estates.",
+                  "steps": [
+                    "Choose a concrete 1775–1800 change not named in Interpretation A.",
+                    "Link it clearly to radical ideological or social transformation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how ONE specific historical development from 1775 to 1800 not explicitly mentioned in Interpretation B supports Interpretation B.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately explains a concrete 1775–1800 example not named in Interpretation B—such as the Fugitive Slave Clause or 20-year international slave-trade protection in the 1787 Constitution, suppression of Shays' Rebellion (1786–87) prompting a stronger centralized Constitution, the Treaty of Greenville (1795) forcing Ohio Indigenous land cessions, or New Jersey revoking women's temporary suffrage by 1807."
+                    }
+                  ],
+                  "answer": "The suppression of debt-ridden farmers in Shays' Rebellion (1786–1787)—which alarmed merchant and planter elites into drafting a stronger Constitution protecting creditor contracts—together with the Treaty of Greenville (1795) stripping Indigenous nations of most of Ohio supports Interpretation B's emphasis on elite consolidation and dispossession.",
+                  "steps": [
+                    "Choose a concrete 1775–1800 continuity/exclusion not named in Interpretation B.",
+                    "Tie it directly to elite preservation or ongoing racial/Indigenous subordination.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-pe-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-pe-s17",
+              "topics": [
+                "USH.6.NEW_SOUTH_JIM_CROW",
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Question 2 (Short Answer — Primary Source). Use the 1903 excerpt from W. E. B. Du Bois's The Souls of Black Folk to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe W. E. B. Du Bois's central critique of Booker T. Washington's strategy in the 1903 excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Du Bois criticizes Washington's accommodationism—urging Black Americans to temporarily surrender political power, civil rights, and higher education for vocational/economic work—arguing that conceding rights failed to appease the South and coincided instead with disfranchisement, legal segregation, and cutbacks to Black higher education."
+                    }
+                  ],
+                  "answer": "Du Bois contends that Washington's strategy of setting aside political rights, civil equality, and liberal higher education to conciliate white Southerners backfired, accompanying systematic Black disfranchisement, codified civil inferiority, and declining support for Black colleges.",
+                  "steps": [
+                    "Identify the three concessions Du Bois says Washington demanded.",
+                    "State the negative outcomes Du Bois attributes to accommodation."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain the historical situation in the South between 1890 and 1903 that shaped the debate between Washington and Du Bois.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the rapid consolidation of Jim Crow—Mississippi Plan and state constitutional conventions stripping Black voting rights (poll taxes, literacy tests), Plessy v. Ferguson (1896) validating 'separate but equal,' soaring rates of racial lynching, and federal Republican abandonment of Southern enforcement."
+                    }
+                  ],
+                  "answer": "Between 1890 and 1903, Southern states rewrote their constitutions to disfranchise Black voters with poll taxes and literacy tests, Plessy v. Ferguson (1896) validated Jim Crow segregation nationwide, and mob lynchings surged—forcing Black leaders to debate whether cautious economic survival (Washington) or uncompromising rights agitation (Du Bois) was more viable.",
+                  "steps": [
+                    "Anchor to 1890–1903 Jim Crow milestones (Plessy, disfranchisement, lynching).",
+                    "Show why this hostile climate sparked strategic disagreement."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain ONE concrete organizational step Du Bois and allied activists took between 1905 and 1920 to pursue the goals he championed in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies and explains the Niagara Movement (1905) and/or co-founding the National Association for the Advancement of Colored People (NAACP, 1909) and its magazine The Crisis, which pursued federal court litigation (e.g., Guinn v. United States, 1915 striking down grandfather clauses; Buchanan v. Warley, 1917 striking down racial zoning) and antilynching lobbying."
+                    }
+                  ],
+                  "answer": "Du Bois helped launch the Niagara Movement (1905) and co-founded the NAACP (1909), editing its magazine The Crisis while the organization mounted federal lawsuits that won early victories such as Guinn v. United States (1915) striking down Oklahoma's grandfather clause.",
+                  "steps": [
+                    "Name the Niagara Movement (1905) or NAACP (1909).",
+                    "Cite a concrete action (The Crisis, litigation, antilynching campaigns).",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-pe-fr3",
+              "type": "SAQ",
+              "stimulusId": "ush-pe-s18",
+              "topics": [
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE",
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "Question 3 (Short Answer — Visual Data Source). Use the line chart of U.S. Cotton Production and Enslaved Population (1800–1860) to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe the relationship between cotton production and the enslaved population from 1800 to 1860 shown in the chart, citing exact figures.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a steep, tightly linked upward expansion in both series: as cotton output surged over fifty-fold from 0.07 million bales in 1800 to 3.84 million bales in 1860, the enslaved population more than quadrupled from 0.89 million to 3.95 million despite Congress ending legal international slave imports in 1808."
+                    }
+                  ],
+                  "answer": "Both variables climbed sharply together across the antebellum period: U.S. cotton output soared from 0.07 million bales in 1800 to 3.84 million bales in 1860, while the enslaved population expanded in tandem more than fourfold from 0.89 million to 3.95 million.",
+                  "steps": [
+                    "State the direct positive relationship clearly.",
+                    "Cite specific start and end data points from the SVG graph."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain ONE technological OR territorial cause of the sharp post-1820 acceleration in cotton production visible on the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete driver—such as Eli Whitney's cotton gin (1793) combined with power-loom textile demand in Britain and New England, OR forced removal of Southeastern Indigenous nations (Indian Removal Act of 1830 / Trail of Tears) opening fertile 'Black Belt' lands in Alabama, Mississippi, Louisiana, and Texas, OR the internal domestic slave trade moving roughly one million enslaved people from Upper South to Deep South."
+                    }
+                  ],
+                  "answer": "After Eli Whitney's cotton gin made short-staple cotton hugely profitable for British and New England textile mills, the Indian Removal Act of 1830 opened fertile 'Black Belt' soils in Mississippi and Alabama, while the domestic slave trade forcibly marched roughly one million enslaved people from the Upper South to new Deep South cotton plantations.",
+                  "steps": [
+                    "Name a concrete technological, territorial, or labor driver.",
+                    "Explain directly how it accelerated post-1820 cotton output."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain ONE political consequence of the trend shown in the chart between 1844 and 1860.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete political consequence—such as Southern planters demanding westward expansion of slavery into Texas, the Mexican Cession, and Kansas (spurring the Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Dred Scott, and the Republican Party) OR Southern economic confidence in 'King Cotton' emboldening Deep South states to secede in 1860–1861."
+                    }
+                  ],
+                  "answer": "Because cotton agriculture depleted soil and required continual expansion onto fresh western tracts, Southern leaders fought fiercely to extend slavery into Texas, the Mexican Cession, and Kansas—triggering the Kansas-Nebraska Act, Dred Scott, the rise of the antislavery Republican Party, and ultimately Deep South secession in 1860–1861.",
+                  "steps": [
+                    "Connect booming cotton and slavery directly to 1844–1860 political battles over territorial expansion or secession.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Document-Based & Long Essay",
+          "minutes": 100,
+          "calculator": "none",
+          "directions": "Complete BOTH mandatory essays in 100 minutes total: Question 4 is a 7-document Document-Based Question (7 raw points; suggested time 60 minutes including a 15-minute reading period) and Question 5 is a single broad-scope Long Essay Question (6 raw points; suggested time 40 minutes). Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-pe-fr4",
+              "type": "DBQ",
+              "stimulusId": "ush-pe-s19",
+              "topics": [
+                "USH.7.GREAT_DEPRESSION_NEW_DEAL",
+                "USH.7.IMPERIALISM_PROGRESSIVISM",
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "Question 4 (Document-Based Question — suggested time: 60 minutes, including a 15-minute reading period). Carefully read Documents 1 through 7 in the packet above, including the quantitative chart in Document 6.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which the role of the federal government in regulating the American economy and promoting social welfare changed from 1890 to 1945.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Responds directly to the prompt with a historically defensible thesis evaluating the extent of change (and continuity) in federal economic regulation and social welfare between 1890 and 1945, establishing a clear line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates the argument by describing broader historical developments relevant to the prompt—such as Gilded Age rapid industrialization, corporate trusts, laissez-faire Social Darwinism, Populist agrarian protest, or the 1929 collapse triggering mass unemployment."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Description (1 pt): Accurately describes the content of at least THREE documents from Documents 1–7 relevant to federal regulation, judicial limits, individualism, social insurance, or wartime spending."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Argument Support (1 pt): Uses the content of at least FOUR documents accurately and analytically to support an argument responding to the prompt (e.g., tracing expansion from Sherman Antitrust and New Nationalism through New Deal Social Security, Wagner Act, and WWII outlays while weighing conservative resistance in Docs 3 and 4)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Incorporates at least ONE specific piece of additional historical evidence outside the packet (such as the Pure Food and Drug Act, Federal Reserve Act, CCC/WPA/FDIC, Schechter Poultry / Court-packing fight, Fair Labor Standards Act of 1938, or the War Production Board / GI Bill) and explains how it supports the argument."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Sourcing — HIPP (1 pt): Explains how or why Historical Situation, Intended Audience, Purpose, or Point of View is relevant to the argument for at least TWO documents (for instance, Hoover's 1928 campaign-eve prosperity audience defending 'rugged individualism' in Doc 4 versus FDR's pragmatic 1935 warning to Congress in Doc 5 to build a self-sustaining Social Security fund)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates complex historical understanding throughout—such as analyzing competing forces (constitutional judicial pushback in Doc 3 giving way to the 1937 constitutional revolution in Doc 7), qualifying limits of change (preserving private capitalism and wartime vs. New Deal spending scale in Doc 6), or corroborating all 7 documents effectively."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis:\nBetween 1890 and 1945, the federal government's role in the American economy transformed profoundly—shifting from cautious, judicially constrained antitrust oversight in the 1890s into a permanent regulatory, collective-bargaining, and social-insurance state by the New Deal and World War II—even though recurring conservative pushback and an enduring commitment to private capitalism ensured that federal intervention regulated rather than replaced market enterprise.\n\nModel Contextualization:\nIn the decades following the Civil War, rapid railroad expansion, Bessemer steel production, and corporate trusts such as Standard Oil concentrated unprecedented economic power in private hands while prevailing laissez-faire and Social Darwinist doctrines discouraged federal intervention. Recurring financial panics (1873, 1893), violent labor strikes, and Populist agrarian protests gradually forced national lawmakers to reconsider whether states alone could police interstate corporations or cushion industrial workers against economic ruin.\n\nModel Line-of-Reasoning & Document Synthesis Outline:\n1. Early Regulatory Foundations vs. Constitutional Restraints (1890–1929; Docs 1, 2, 3, 4):\n   - Cite Doc 1 (Sherman Antitrust Act, 1890) as an initial statutory break with pure laissez-faire declaring interstate monopolies illegal—yet note as outside evidence that early federal courts narrowed it (United States v. E. C. Knight Co., 1895) until Progressive trustbusting and laws like the Pure Food and Drug Act (1906) and Federal Reserve Act (1913) gave federal agencies teeth.\n   - Cite Doc 2 (Theodore Roosevelt's 1910 New Nationalism) calling for active federal stewardship curbing 'special interests' to align wealth with public benefit. Sourcing (HIPP): Speaking in Kansas in 1910 after returning from abroad to rally insurgent Midwestern Progressives against President Taft's conservative wing, Roosevelt's audience and purpose pushed him toward bold national regulatory rhetoric.\n   - Qualify with continuity/resistance in Doc 3 (Hammer v. Dagenhart, 1918) and Doc 4 (Herbert Hoover, 1928): the Supreme Court repeatedly invoked narrow Commerce Clause boundaries to strike down federal child-labor laws as state police matters, while Hoover—speaking in October 1928 at the crest of 1920s prosperity to persuade New York voters to preserve Republican business policies (HIPP)—branded federal economic management 'state socialism' threatening 'rugged individualism.'\n\n2. The Great Depression, New Deal Social Welfare, and the 1937 Judicial Shift (1933–1939; Docs 5, 6, 7):\n   - Pair Doc 6 (unemployment spiking from 3.2% in 1929 to 24.9% in 1933 while federal outlays rose from 3.0% to 7.9%–10.1% of GDP) with Doc 5 (FDR's 1935 Social Security message): catastrophic unemployment shattered faith in purely voluntary local charity, prompting FDR to create permanent federal unemployment insurance, old-age pensions, and aid to dependent children. Sourcing (HIPP): Addressing a Congress wary of endless deficits and critics on both left (Huey Long) and right (Liberty League), Roosevelt emphasized 'self-sustaining' payroll contributions to make Social Security politically durable.\n   - Pair Doc 3 against Doc 7 (NLRB v. Jones & Laughlin Steel, 1937) for high-value complexity: after striking down early New Deal agencies like NIRA (Schechter Poultry, 1935—outside evidence) and facing FDR's 1937 court-packing bill, Chief Justice Hughes reversed earlier Commerce Clause narrowness to uphold the Wagner Act's protection of collective bargaining inside interstate manufacturing—cementing a constitutional revolution.\n\n3. World War II Mobilization and Complexity / Limits of Change (1940–1945; Doc 6 + Outside Evidence):\n   - Return to Doc 6 to demonstrate quantitative nuance: New Deal spending peaked near 10% of GDP and unemployment still hovered at 17.2% in 1939; only massive WWII mobilization—driving federal outlays to 42.7% of GDP by 1944 through agencies like the War Production Board and Office of Price Administration (outside evidence)—drove unemployment down to 1.2%.\n   - Complexity synthesis: Even at its height, American intervention preserved private corporate ownership and omitted many agricultural/domestic workers (disproportionately Black and Latino) from initial Social Security coverage, proving that 1890–1945 built a mixed regulatory welfare state rather than European-style state socialism.",
+                  "steps": [
+                    "Audit Thesis & Context (2 pts): Does your introduction situate Gilded Age laissez-faire/industrialization and advance a clear thesis evaluating extent of change AND continuity?",
+                    "Audit Document Usage (2 pts): Did you accurately describe at least 3 docs and analytically use 4+ docs (ideally 6–7, including the Doc 6 quantitative graph)?",
+                    "Audit Outside Evidence & HIPP Sourcing (2 pts): Did you explain 1+ specific outside historical fact (e.g., Pure Food and Drug Act, FDIC, WPA, Schechter Poultry, War Production Board) AND connect HIPP to your argument for at least 2 documents?",
+                    "Audit Complexity (1 pt): Did you trace the judicial reversal from Doc 3 to Doc 7 and distinguish New Deal outlays (~8–10% GDP) from WWII mobilization (42.7% GDP) while noting persistent market/racial limits?",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-pe-fr5",
+              "type": "LEQ",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR",
+                "USH.6.IMMIGRATION_URBANIZATION"
+              ],
+              "prompt": "Question 5 (Long Essay Question — suggested time: 40 minutes; single mandatory broad-scope prompt). Plan your argument carefully across multiple periods before writing.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the relative importance of technological innovation, federal government policy, and migration in transforming American economic life between 1800 and 1920.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible claim ranking or weighing the relative importance of technological innovation, federal government policy, and migration in transforming the U.S. economy (1800–1920) with a clear line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates the 1800–1920 transformation in broader historical developments—such as early-republic agrarian subsistence farming, Atlantic mercantilism, British textile industrialization, or post-Revolutionary constitutional powers over interstate commerce."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specific Historical Evidence (1 pt): Identifies concrete, named historical examples across the 1800–1920 span (e.g., Erie Canal, cotton gin, Bessemer steel, Homestead Act, Pacific Railway Act, Irish/German and Southern/Eastern European immigration, Great Migration)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Argumentative Support with Evidence (1 pt): Deploys specific evidence systematically across at least two historical eras (e.g., Market Revolution 1800–1848 and Gilded Age/Progressive Era 1865–1920) to substantiate why one factor was primary or how factors interacted."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Historical Reasoning Process (1 pt): Frames the essay explicitly using causation (ranking primary vs. enabling causes) and/or continuity and change over time across the 1800–1920 arc."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates nuanced multi-causal synthesis—explaining how technology, federal policy, and migration reinforced one another differently by region (industrial North/Midwest vs. agricultural South/West) or addressing counter-rankings thoughtfully."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis:\nAlthough federal government policies supplied indispensable legal, financial, and territorial frameworks and domestic and foreign migration provided the essential labor force, technological innovation was the most decisive catalyst transforming American economic life between 1800 and 1920 because breakthroughs in transportation, manufacturing, and communication repeatedly created the new markets and industrial scale that policies subsidized and migrants staffed.\n\nModel Contextualization:\nIn 1800, over ninety percent of Americans lived on rural farms oriented around local subsistence or coastal export staples like Chesapeake tobacco and Carolina rice, constrained by slow dirt roads and household artisan workshops. Meanwhile, Britain's early textile Industrial Revolution and the 1787 U.S. Constitution's creation of a unified national market set the stage for a century-long economic takeoff.\n\nModel Body Paragraph Plan (Causation & Cross-Period Synthesis):\n1. Primary Driver — Technological Innovation Across Two Industrial Waves (Periods 4, 6, 7):\n   - Antebellum Market Revolution (1800–1848): Eli Whitney's cotton gin (1793) and interchangeable parts, Robert Fulton's steamboat (1807), the Erie Canal (1825), McCormick's mechanical reaper, and Samuel Morse's telegraph (1844) collapsed distance and turned scattered regions into an integrated national commercial market.\n   - Second Industrial Revolution (1865–1920): The Bessemer steel process, transcontinental rail networks, electric power, refrigerated railcars (Gustavus Swift), and Henry Ford's moving assembly line (1913) vaulted the United States past Britain and Germany into the world's leading industrial manufacturer.\n2. Crucial Enabler — Federal Government Policy (Periods 4, 5, 6, 7):\n   - Early to Civil War era: Marshall Court rulings (McCulloch v. Maryland, Gibbons v. Ogden) secured national commerce and contracts; high tariffs shielded infant mills; Indian Removal (1830) and the 1862 Civil War laws (Homestead Act, Pacific Railway Act land grants, Morrill Land-Grant Act) mobilized public land and capital for western expansion.\n   - Late nineteenth to early twentieth century: Federal troops broke major labor strikes (1877, 1894 Pullman) favoring corporate expansion, before Progressive statutes (Federal Reserve Act 1913, Clayton Antitrust Act 1914) stabilized modern industrial capitalism. Argue why policy enabled rather than originated industrial breakthroughs.\n3. Indispensable Workforce & Market — Immigration and Internal Migration (Periods 4, 6, 7):\n   - Antebellum Irish and German immigrants dug canals, laid rail track, and staffed Lowell textile mills; post-1880 'New Immigrants' from Italy, Poland, and Eastern Europe powered Pittsburgh steel mills, Chicago meatpacking, and New York garment sweatshops, while World War I triggered the African American Great Migration into northern defense factories.\n4. Complexity & Regional Qualification:\n   - Qualify the thesis regionally: in the antebellum and Jim Crow South, technological gains like the cotton gin reinforced coerced plantation slavery and later sharecropping rather than triggering urban factory diversification—proving that technology's economic effects always interacted with regional legal, racial, and political institutions.",
+                  "steps": [
+                    "Check Thesis Ranking (1 pt): Did you weigh the RELATIVE importance of all three factors rather than merely listing that 'all three were important'?",
+                    "Check Multi-Period Span (2 pts): Did you support your argument with named specifics from BOTH the nineteenth-century Market Revolution AND post-1865 industrial/Progressive eras?",
+                    "Check Historical Reasoning & Complexity (2 pts): Did you explain causally how technology, federal subsidies, and migrant labor interacted—and qualify how the South diverged from the North?",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

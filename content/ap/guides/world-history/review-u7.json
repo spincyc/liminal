@@ -1,0 +1,192 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u7",
+  "kind": "unit-review",
+  "unitId": "u7",
+  "title": "Unit 7 review: Global Conflict (c. 1900–Present)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 7: collapse of land empires (Qing, Ottoman, Russian, Austro-Hungarian), Mexican Revolution, WWI causes and total war, Versailles and mandates, Great Depression, Stalinism and fascism, WWII theaters and technologies, and twentieth-century mass atrocities.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 7 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u7-c1",
+          "see": "what-to-know",
+          "prompt": "Identify the four major empires that collapsed between 1911 and 1923 AND explain what political system replaced each one.",
+          "hint": "Think Qing (1911), Russia (1917), Austria-Hungary/Germany (1918), and Ottoman (1922–1923).",
+          "answer": "Qing China fell to Sun Yat-sen's 1911 Chinese Republic (followed by warlordism and civil war); Tsarist Russia fell to Lenin's 1917 Bolshevik Soviet state; Austria-Hungary split into Central European nation-states while Germany became the Weimar Republic; and the Ottoman Empire gave way to Ataturk's secular Republic of Turkey plus British/French Middle Eastern mandates.",
+          "steps": [
+            "Pair each fallen dynasty accurately with its successor regime."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u7-c2",
+          "see": "what-to-know",
+          "prompt": "Compare how democracies (U.S. New Deal), the Soviet Union (Five-Year Plans), and fascist states (Italy/Germany) responded economically to the Great Depression.",
+          "hint": "Contrast Keynesian public works, insulated state command planning, and militarized corporatism.",
+          "answer": "Western democracies adopted Keynesian deficit spending and social safety nets (FDR's New Deal); Stalin's USSR pushed rapid state-run heavy industry via Five-Year Plans largely insulated from capitalist crashes (at terrible famine cost); and fascist Italy and Nazi Germany mobilized private corporations under state-directed rearmament and aggressive expansion.",
+          "steps": [
+            "Distinguish all three economic models clearly rather than lumping fascism and communism together."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u7-c3",
+          "see": "what-to-know",
+          "prompt": "Explain two ways World War II (1939–1945) escalated total-war destruction beyond World War I (1914–1918).",
+          "hint": "Consider geographic theaters (Asia 1931/1937 + mobile fronts) and aerial/atomic civilian targeting.",
+          "answer": "First, WWII expanded into mobile multi-continental warfare across Europe, North Africa, mainland China (from 1937), Southeast Asia, and Pacific carriers rather than WWI's largely static trenches. Second, strategic heavy bombers, incendiary firebombing (London, Dresden, Tokyo), and atomic weapons (Hiroshima, Nagasaki) deliberately targeted civilian cities on an unprecedented scale.",
+          "steps": [
+            "Contrast both battlefield mobility/scope and direct civilian devastation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u7-c4",
+          "see": "traps-and-models",
+          "prompt": "Name four distinct twentieth-century mass atrocities or genocides and state the state ideology or crisis driving each.",
+          "hint": "Recall Armenia (1915), Holodomor (1932–33), Holocaust (1941–45), Cambodia (1975–79), and Rwanda (1994).",
+          "answer": "Armenian Genocide (1915–17): Ottoman Young Turk wartime ethno-nationalist scapegoating; Ukrainian Holodomor (1932–33): Stalinist forced grain collectivization crushing resistance; Holocaust (1941–45): Nazi anti-Semitic racial extermination; Cambodian Genocide (1975–79): Khmer Rouge radical agrarian Maoism; and Rwandan Genocide (1994): post-colonial extremist Hutu ethnic incitement against Tutsis.",
+          "steps": [
+            "Pair exact dates, perpetrators, targeted groups, and ideological drivers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 7 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u7-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how the 1919 Paris Peace Conference and League of Nations Mandate System simultaneously fueled anti-colonial nationalism in BOTH China and the Middle East.",
+          "hint": "Recall Shandong's transfer to Japan (May Fourth Movement) and British/French Arab mandates.",
+          "answer": "Despite Woodrow Wilson's self-determination rhetoric, Versailles transferred former German rights in Shandong to Japan—sparking China's nationalist May Fourth Movement—while Article 22 carved former Ottoman Arab provinces (Syria, Lebanon, Iraq, Palestine) into French and British mandates rather than independent Arab states.",
+          "steps": [
+            "Link Versailles hypocrisy directly to concrete 1919 anti-colonial backlash in East Asia and Southwest Asia."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u7-c6",
+          "see": "traps-and-models",
+          "prompt": "How did the Mexican Revolution (1910–1920) parallel the Russian (1917) and Chinese (1911) revolutions in attacking oligarchic rule while differing in its final political outcome?",
+          "hint": "Compare Porfirio Diaz/1917 Constitution against Bolshevik communism and Chinese civil war.",
+          "answer": "Like Russia and China, Mexico's revolution toppled an entrenched autocrat (Porfirio Diaz) amid peasant land hunger and foreign economic dominance; however, Mexico's 1917 Constitution created a secular nationalist republic combining land reform, labor rights, and later resource nationalization (oil, 1938) under the PRI rather than a Marxist-Leninist command economy.",
+          "steps": [
+            "Show both shared anti-oligarchic triggers and Mexico's distinct constitutional-nationalist path."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Global conflicts, interwar crises, and total war (1900–1945)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing World War I and World War II on key AP® World dimensions.",
+          "head": [
+            "Dimension",
+            "World War I (1914–1918)",
+            "World War II (1939–1945; Asia from 1937)"
+          ],
+          "rows": [
+            [
+              "Core triggers",
+              "Militarism, alliances, imperialism, Balkan nationalism (Sarajevo)",
+              "Axis expansion (Japan/Germany/Italy), Versailles resentment, Depression, appeasement failure"
+            ],
+            [
+              "Key technologies",
+              "Machine guns, trenches, poison gas, tanks, U-boats",
+              "Blitzkrieg armor, aircraft carriers, radar, firebombing, atomic weapons"
+            ],
+            [
+              "Colonial role",
+              "Millions of Indian, African, & Dominion soldiers; Arab Revolt",
+              "Massive colonial troop mobilization, Japanese SE Asia conquest, Bengal Famine"
+            ],
+            [
+              "Peace / Legacy",
+              "Treaty of Versailles, weak League of Nations, Mandate System",
+              "United Nations, Nuremberg Trials, superpower Cold War, rapid decolonization"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 7 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Treating Italian/German fascism and Soviet communism as ideologically identical because both were totalitarian police states.",
+          "fix": "Both used secret police, propaganda, and one-party terror, YET fascism exalted extreme racial/national hierarchy and kept private firms under state direction, whereas Soviet Marxism-Leninism nationalized all property in the name of international class revolution."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting non-European theaters of World War I and World War II.",
+          "fix": "Always remember WWI combat in East Africa, Mesopotamia, and Gallipoli plus millions of Indian and African soldiers—and WWII beginning in full fury in China (1937) alongside Pacific, Burmese, and North African campaigns."
+        },
+        {
+          "type": "model",
+          "prompt": "Model causation sentence tying the Great Depression to World War II:",
+          "text": "By collapsing global export prices and triggering protectionist tariff walls, the Great Depression undermined fragile democracies and emboldened militarist regimes in Japan, Italy, and Germany to seek self-sufficient resource empires through armed conquest."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 7 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why the League of Nations failed to stop Axis aggression in the 1930s and how the United Nations Charter attempted to correct that flaw in 1945.",
+          "answer": "The League lacked United States membership, possessed no standing enforcement force, and required unanimous Council agreement—rendering it helpless when Japan seized Manchuria (1931) and Italy invaded Ethiopia (1935). In 1945, the UN embedded both superpowers (U.S. and USSR) permanently in the Security Council with legal power to impose sanctions and authorize peacekeeping forces.",
+          "steps": [
+            "Name concrete institutional defects of the League paired with 1930s failures.",
+            "Contrast directly with the 1945 UN Security Council framework."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 7 course plan",
+              "ref": "unit:u7"
+            },
+            {
+              "label": "Take Unit 7 test",
+              "ref": "test:unit-7"
+            },
+            {
+              "label": "Continue to Unit 8 review",
+              "ref": "guide:review-u8"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

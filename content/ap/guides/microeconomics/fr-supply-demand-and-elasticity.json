@@ -1,0 +1,110 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "fr-supply-demand-and-elasticity",
+  "kind": "fr-archetype",
+  "title": "Supply, Demand, Elasticity, and Welfare FR Workshop",
+  "author": "mic-fr-author",
+  "summary": "How to earn full points on Units 1–2 Long and Short AP® Microeconomics free-response questions: tax and tariff welfare geometry, midpoint elasticity + total revenue checks, MU/P consumer optimization tables, and comparative-advantage terms of trade.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "mic-fr-supply-demand-and-elasticity-g1",
+      "alt": "Tariff welfare blueprint showing domestic demand D_dom, domestic supply S_dom, free-trade P_w = $12, tariff price P_w + t = $16, shaded Rev rectangle between Q = 24 and Q = 48, and two shaded DWL triangles on [16, 24] and [48, 56].",
+      "caption": "Tariff welfare blueprint: separate domestic PS gain, tariff revenue, and both DWL triangles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "archetype-anatomy",
+      "title": "What this workshop tests and what earns points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 1–2 free-response questions test welfare geometry (excise taxes, tariffs, price ceilings, price floors), midpoint elasticity linked to total revenue, comparative-advantage tables, and consumer MU/P optimization. On Liminal practice workshops, Long questions carry 10 raw points (30 min) and Short questions carry 5 raw points (15 min)."
+        },
+        {
+          "type": "figure",
+          "id": "mic-fr-supply-demand-and-elasticity-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Separate every welfare transfer from true deadweight loss",
+          "text": "When a tariff or excise tax shrinks quantity, lost consumer surplus divides into (1) transfers to producers or government (rectangles/trapezoids) and (2) deadweight loss (triangles). Never include tax revenue or tariff revenue inside deadweight loss.",
+          "conditions": [
+            "Excise tax: 1 DWL triangle = 0.5 × tax × (Q* − Q_t); Tax Revenue = tax × Q_t.",
+            "Import tariff: 2 DWL triangles = 0.5 × tariff × (ΔQ_s + ΔQ_d); Tariff Revenue = tariff × post-tariff imports."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Justify why statutory tax incidence does not alter economic tax incidence.",
+          "text": "Whether a $6 per-unit tax is collected legally from sellers (shifting S up by $6) or buyers (shifting D down by $6), the equilibrium quantity Q_t must satisfy P_D(Q_t) − P_S(Q_t) = $6. That unique wedge produces the exact same buyer price, net seller price, tax revenue, deadweight loss, and buyer/seller tax burdens."
+        },
+        {
+          "type": "trap",
+          "text": "Calculating tariff revenue using pre-tariff imports (Q_d(P_w) − Q_s(P_w)) instead of post-tariff imports.",
+          "fix": "Always read both Q_s and Q_d along the HIGHER tariff-inclusive price line P_t = P_w + tariff before multiplying by the per-unit tariff."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Domestic demand for cotton is P = 40 − 0.5Q and domestic supply is P = 4 + 0.5Q. Under world price P_w = $12, a $4 tariff raises domestic price to $16. Find tariff revenue and total deadweight loss.",
+          "answer": "Tariff revenue = $96; total DWL = $32.",
+          "steps": [
+            "At P_w = $12: Q_s = 16, Q_d = 56 (imports = 40).",
+            "At P_t = $16: Q_s = 24, Q_d = 48 (post-tariff imports = 24).",
+            "Tariff revenue = $4 × 24 = $96; DWL = 0.5 × $4 × (24 − 16) + 0.5 × $4 × (56 − 48) = $16 + $16 = $32."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-fr-supply-demand-and-elasticity-c1",
+          "see": "archetype-anatomy",
+          "prompt": "If a binding price floor is set at $30 in a market with demand P = 50 − Q and supply P = 10 + Q (equilibrium Q* = 20, P* = $30), what are the surplus and deadweight loss?",
+          "hint": "Compare the floor price ($30) directly with equilibrium price P* before computing any triangles.",
+          "answer": "Surplus = 0 and DWL = $0 because a price floor equal to (or below) P* = $30 is NON-BINDING.",
+          "steps": [
+            "Check equilibrium: 50 − Q = 10 + Q → Q* = 20, P* = $30.",
+            "A floor at $30 does not prevent the market from clearing at $30 → non-binding, zero surplus, zero DWL."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-fr-supply-demand-and-elasticity-c2",
+          "see": "archetype-anatomy",
+          "prompt": "In a comparative-advantage prompt, Country A requires 5 hours per table and 10 hours per chair, while Country B requires 8 hours per table and 8 hours per chair. Which country exports tables, and what is the acceptable terms-of-trade range for 1 table?",
+          "hint": "This is an INPUT (hours) table—use OC(table) = hours(table) ÷ hours(chair).",
+          "answer": "Country A exports tables (OC = 5/10 = 0.5 chairs < B's 8/8 = 1 chair). Acceptable terms of trade lie strictly between 0.5 and 1.0 chairs per table.",
+          "steps": [
+            "A's OC(table) = 0.5 chairs; B's OC(table) = 1.0 chair → A specializes in tables.",
+            "Mutually beneficial trade range: 0.5 < price of 1 table < 1.0 chairs."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete Supply, Demand, Elasticity, and Welfare practice set (60 min)",
+              "ref": "test:fr-supply-demand-and-elasticity"
+            },
+            {
+              "label": "Unit 1 review",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 2 review",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

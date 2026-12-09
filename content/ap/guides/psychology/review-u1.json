@@ -1,0 +1,240 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Biological Bases of Behavior",
+  "author": "psy-review-author",
+  "summary": "A retrieval-first review of AP® Psychology Unit 1: behavioral genetics and epigenetics, nervous and endocrine systems, action potentials and neurotransmitters, brain structures and neuroimaging, sleep architecture, and sensory transduction. Answer all six self-checks cold before studying the summaries.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "psy-review-u1-g1",
+      "alt": "Schematic diagram of a neuron showing branching dendrites feeding into the soma cell body, a myelinated axon insulated by three myelin sheath segments separated by Nodes of Ranvier, axon terminals releasing neurotransmitter dots across the synaptic cleft onto postsynaptic receptors, with an impulse direction arrow underneath.",
+      "caption": "Neuronal structure and unidirectional all-or-none impulse transmission."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every recall check from memory before revealing the answer. Each missed check names the exact summary section below to review."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Explain what a heritability estimate (h^2) actually measures, and contrast behavioral genetics with epigenetic gene regulation.",
+          "hint": "Distinguish population variance from an individual's trait percentage, then think about chemical tags switching gene expression.",
+          "answer": "Heritability (h^2) estimates the proportion of trait VARIATION across individuals in a specific population linked to genetic differences—never the percentage of one person's trait caused by genes. Epigenetics explains how environmental experiences (stress, nutrition) attach chemical tags such as methyl groups that switch genes on or off without altering the underlying DNA sequence.",
+          "steps": [
+            "State population-level variance for h^2.",
+            "Note epigenetics changes gene expression, not DNA base sequences."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Trace the ion flows across an axonal membrane during resting potential (−70 mV), depolarization (+35 mV), repolarization, and hyperpolarization, and explain the all-or-none principle.",
+          "hint": "Pair sodium (Na+) entry with depolarization and potassium (K+) exit with repolarization.",
+          "answer": "At rest (~−70 mV), the inside of the axon is negative. Once excitation reaches threshold (~−55 mV), voltage-gated Na+ channels open and sodium rushes IN (depolarization to ~+35 mV). Then K+ channels open and potassium flows OUT (repolarization), briefly overshooting to ~−80 mV (hyperpolarization / relative refractory period). Under the all-or-none principle, every action potential fires at full identical peak voltage once threshold is met; stronger stimuli increase firing frequency, not spike height.",
+          "steps": [
+            "Na+ IN = depolarization; K+ OUT = repolarization.",
+            "Intensity is coded by firing rate (spikes/sec), not spike amplitude."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "Match each of these four brain structures to its signature function: thalamus, hippocampus, amygdala, and cerebellum.",
+          "hint": "Separate sensory routing, explicit memory consolidation, threat/fear emotion, and smooth motor timing.",
+          "answer": "Thalamus: central sensory relay hub for all senses except smell. Hippocampus: consolidates new explicit (episodic and semantic) memories. Amygdala: processes emotional salience, fear conditioning, and threat detection. Cerebellum: coordinates smooth motor timing, posture, balance, and implicit procedural skills.",
+          "steps": [
+            "Recall the exception for the thalamus: olfaction (smell) bypasses it directly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u1-c4",
+          "see": "traps-and-models",
+          "prompt": "Contrast EEG, fMRI, and structural MRI in terms of spatial versus temporal resolution and what each technique measures.",
+          "hint": "Ask which tracks millisecond electrical waves, which maps blood oxygenation during active tasks, and which captures static anatomy.",
+          "answer": "EEG records scalp electrical waves with millisecond temporal resolution (ideal for sleep stages and event-related timing) but low spatial depth. fMRI tracks oxygenated blood flow (BOLD signal) with strong spatial localization of active deep/cortical structures during cognitive tasks, though slower in time. Structural MRI maps high-resolution static brain anatomy without measuring dynamic activity.",
+          "steps": [
+            "EEG = fast timing; fMRI = active functional map; MRI = detailed static anatomy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 1 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 1 biological concepts to realistic clinical, sensory, and research scenarios."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "An investigator administers a new chemical compound that binds postsynaptic GABA receptors and amplifies chloride influx into neurons. Classify this drug as an agonist or antagonist, and predict whether it will increase or decrease overall neural firing.",
+          "hint": "Recall that GABA is the primary inhibitory neurotransmitter and check whether the drug mimics or blocks GABA.",
+          "answer": "The compound is a GABA agonist because it binds and enhances GABA's natural postsynaptic action. Because GABA is inhibitory (hyperpolarizing via negative chloride influx), the agonist DECREASES overall neural firing (producing calming/sedative effects).",
+          "steps": [
+            "Enhancing a natural neurotransmitter = agonist.",
+            "Enhancing an INHIBITORY neurotransmitter lowers neural firing rate."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u1-c6",
+          "see": "traps-and-models",
+          "prompt": "A listener detects a sound increase when a 40-decibel tone rises by 2 units (Weber constant k = 0.05 on a linear intensity scale of 40 units). How many units must a 120-unit baseline signal increase to reach a just-noticeable difference? Explain why rods dominate in dim starlight while cones dominate when reading colored road signs.",
+          "hint": "Multiply 0.05 by the new baseline, then compare rod light sensitivity against cone color acuity.",
+          "answer": "0.05 × 120 = 6 units for the just-noticeable difference. Rods (peripheral retina) are highly sensitive to dim light and support dark adaptation without color detail; cones (concentrated in the central fovea) require bright illumination and provide high visual acuity and color vision.",
+          "steps": [
+            "Apply Weber's law: ΔI = 0.05 × 120 = 6.",
+            "Link rods to dim/peripheral vision and cones to bright/foveal color acuity."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core biological systems and neurotransmitter reference",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-review-u1-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Major neurotransmitters, core roles, and clinical associations.",
+          "head": [
+            "Neurotransmitter",
+            "Primary action",
+            "Key behavioral / clinical links"
+          ],
+          "rows": [
+            [
+              "Acetylcholine (ACh)",
+              "Excitatory at neuromuscular junctions",
+              "Muscle contraction, attention, and memory (depleted in Alzheimer's disease)"
+            ],
+            [
+              "Dopamine",
+              "Modulatory reward & movement",
+              "Movement initiation, reward signaling (depleted in Parkinson's; excess activity linked to positive schizophrenia symptoms)"
+            ],
+            [
+              "Serotonin",
+              "Modulatory mood & sleep",
+              "Mood stability, sleep, appetite (targeted by SSRIs for depression and anxiety)"
+            ],
+            [
+              "Norepinephrine",
+              "Arousal & alertness",
+              "Sympathetic fight-or-flight vigilance and mood activation"
+            ],
+            [
+              "GABA",
+              "Primary central inhibitory messenger",
+              "Calms neural excitability; underactivity linked to seizures and anxiety"
+            ],
+            [
+              "Glutamate",
+              "Primary central excitatory messenger",
+              "Synaptic plasticity and long-term potentiation (LTP) in learning/memory"
+            ],
+            [
+              "Endorphins",
+              "Inhibitory endogenous opioids",
+              "Natural analgesia (pain reduction) and stress/exercise mood lift"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Autonomic balance and endocrine signaling",
+          "text": "The sympathetic division mobilizes emergency energy (dilated pupils, elevated heart rate, adrenal epinephrine/cortisol release, slowed digestion), while the parasympathetic division restores calm homeostasis. Endocrine hormones travel via the bloodstream—slower to start than synaptic transmission, but far longer lasting.",
+          "conditions": [
+            "The hypothalamus directs the pituitary ('master gland') and synchronizes circadian melatonin via the SCN and pineal gland.",
+            "Spinal reflex arcs bypass cortical planning via sensory → interneuron → motor pathways for millisecond withdrawal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Psychology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Saying that a split-brain patient's left visual field goes to the left hemisphere.",
+          "fix": "Visual fields cross contralaterally at the optic chiasm: the RIGHT visual field of both eyes projects to the verbal LEFT hemisphere, while the LEFT visual field projects to the nonverbal spatial RIGHT hemisphere."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming an agonist always excites the brain into hyperactivity.",
+          "fix": "Agonist means 'mimics or boosts a neurotransmitter's natural effect.' A GABA agonist boosts inhibition and calms firing; a GABA antagonist blocks inhibition and increases excitability."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why sleep deprivation impairs daytime emotional self-control using two Unit 1 structures.",
+          "text": "Insufficient sleep weakens top-down regulatory connectivity from the prefrontal cortex while heightening threat reactivity in the limbic amygdala, making emotionally negative stimuli provoke stronger impulsive distress."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A study compares 40 identical twin pairs and 40 fraternal twin pairs on an impulsivity scale and reports r_MZ = +0.64 and r_DZ = +0.29. Explain what this implies about genetic and environmental contributions, and name one research limitation of twin studies.",
+          "answer": "Because MZ correlations (+0.64) are more than twice DZ correlations (+0.29), genetics explains substantial variance in impulsivity; yet because r_MZ is well below +1.00, nonshared environmental factors also play a major role. A key limitation is the equal-environments assumption—MZ twins may be treated more similarly by parents and peers than DZ twins.",
+          "steps": [
+            "Compare genetic relatedness (100% MZ vs. 50% DZ) to observed correlations.",
+            "Note 1.00 − 0.64 leaves substantial room for nonshared environment.",
+            "Cite equal-environments assumption as a classic twin-design critique."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Practise Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Research methods and ethics guide",
+              "ref": "guide:research-methods-and-ethics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

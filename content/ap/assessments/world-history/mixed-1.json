@@ -1,0 +1,496 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Global Networks, Empires, and Turning Points (Units 1–9)",
+  "author": "wh-mixed-author",
+  "directions": "Timed cumulative multiple-choice drill (20 stimulus-based four-choice questions in 20 minutes) spanning multiple units of AP® World History: Modern (c. 1200–Present). No calculator is permitted. Record raw points by unit to identify gaps.",
+  "figures": [
+    {
+      "id": "wh-mixed-1-f1",
+      "alt": "Multi-series line graph of estimated Afro-Eurasian population across the Black Death and recovery (1300–1500) in millions: China moves 100M, 85M, 72M, 88M, 110M; Europe moves 78M, 60M, 52M, 61M, 75M; Middle East and North Africa moves 30M, 23M, 19M, 21M, 24M.",
+      "caption": "Estimated Afro-Eurasian population trajectories across the Black Death and recovery (1300–1500)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-mixed-1-s1",
+      "title": "Estimated Population Trajectory Across Afro-Eurasia (1300–1500)",
+      "text": "Examine the multi-series line graph comparing estimated population levels in China, Europe, and the Middle East & North Africa from 1300 to 1500.",
+      "figureIds": [
+        "wh-mixed-1-f1"
+      ]
+    },
+    {
+      "id": "wh-mixed-1-s2",
+      "title": "Adapted Historical Primary-Source Summary: Delhi Sultanate and Songhai Statecraft (14th–16th Centuries)",
+      "text": "Context: Muslim rulers in South Asia and West Africa adapted Islamic administrative customs to govern diverse non-Muslim and newly converted rural populations.\n\n\"In northern India, Delhi Sultans retained local Hindu village headmen to gather agrarian taxes while levying the jizya on non-Muslim subjects. In West Africa's Songhai Empire, Askia Muhammad strengthened central courts using Islamic Sharia judges in Timbuktu and Gao while organizing standing river fleets along the Niger.\""
+    },
+    {
+      "id": "wh-mixed-1-s3",
+      "title": "Adapted Historical Primary-Source Summary: Ottoman Capitulations and Ming Maritime Edicts (16th–17th Centuries)",
+      "text": "Context: Land-based Asian empires regulated foreign European maritime merchants cautiously while projecting continental power.\n\n\"Ottoman sultans granted commercial privileges (capitulations) allowing French and Venetian merchants safe harbor inside Levant ports to stimulate customs revenue. Meanwhile, Ming courts restricted private coastal shipping periodically to curb pirate raids before licensing limited trade through Macau and Manila.\""
+    },
+    {
+      "id": "wh-mixed-1-s4",
+      "title": "Public-Domain Excerpt: Declaration of Sentiments, Seneca Falls Convention (July 1848)",
+      "text": "Context: Modeled explicitly on the 1776 U.S. Declaration of Independence, reformers in New York challenged legal and educational exclusions imposed on women.\n\n\"We hold these truths to be self-evident: that all men and women are created equal... The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman, having in direct object the establishment of an absolute tyranny over her.\""
+    },
+    {
+      "id": "wh-mixed-1-s5",
+      "title": "Adapted Historical Primary-Source Summary: Suez Canal Opening (1869) and Imperial Logistics",
+      "text": "Context: Completed by French engineers using heavily coerced Egyptian corvee labor and later bought in major shares by Britain in 1875, the Suez Canal linked the Mediterranean directly to the Red Sea.\n\n\"By eliminating the long voyage around southern Africa's Cape of Good Hope, the Suez Canal cut steamship travel between London and Bombay nearly in half—making Egypt a vital imperial artery guarded closely by British forces after 1882.\""
+    },
+    {
+      "id": "wh-mixed-1-s6",
+      "title": "Liminal Illustrative Historical Document Summary: Post-1945 Global Institutions and Regional Conflict (1945–1995)",
+      "text": "Note: Original Liminal historical summary of twentieth-century global politics.\n\n\"Created in 1945 to replace the failed League of Nations, the United Nations paired diplomatic peacekeeping with global development agencies such as UNICEF and the WHO. Yet Cold War vetoes frequently deadlocked the Security Council during crises in Korea, Hungary, Vietnam, and the Middle East before post-1991 globalization accelerated both trade integration and ethnic conflicts in Yugoslavia and Rwanda.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions at exam pace (1 minute per item). No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-mixed-1-mc01",
+              "prompt": "According to the population graph, which decade interval saw the deepest shared demographic trough across China, Europe, and the Middle East/North Africa?",
+              "choices": [
+                "Around 1300, just prior to major Mongol expansion across Central Asia",
+                "Around 1500, shortly after American crops reached Afro-Eurasian farms",
+                "Around 1450–1500, as all three curves halved",
+                "Around 1400, after repeated plague waves and regional warfare"
+              ],
+              "key": "D",
+              "rationale": "All three regional curves bottom out at 1400 (China 72M, Europe 52M, Middle East/North Africa 19M) following successive waves of bubonic plague before rebounding over the fifteenth century.",
+              "distractorNotes": {
+                "A": "All three curves stood near their pre-plague peak in 1300 (China 100M, Europe 78M, Middle East 30M).",
+                "B": "By 1500 all three regions had recovered sharply, with China reaching 110M—above its 1300 level.",
+                "C": "All three curves rose steadily between 1400 and 1500 rather than declining."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-mixed-1-s1"
+            },
+            {
+              "id": "wh-mixed-1-mc02",
+              "prompt": "What shared historical factor helps explain why bubonic plague struck China, the Middle East, and Europe within the same fourteenth-century window shown in the graph?",
+              "choices": [
+                "Industrial railroad networks spread urban crowding across all three continents",
+                "Global isolation prevented any travelers or caravans from crossing between Asia and Europe",
+                "Unified Eurasian trade corridors under the Mongol khanates linked distant regions",
+                "Transatlantic slave ships carried the pathogen directly from Peru to Egypt in 1345"
+              ],
+              "key": "C",
+              "rationale": "Caravan relays and Black Sea/Mediterranean shipping integrated under the Pax Mongolica carried plague-infected rodents and fleas across China, Central Asia, Egypt, and Europe.",
+              "distractorNotes": {
+                "A": "Steam railroads were nineteenth-century inventions, centuries after 1350.",
+                "B": "Heightened commercial traffic across Mongol caravan and maritime routes drove rapid transcontinental transmission.",
+                "D": "Transatlantic ocean voyages began in 1492, nearly 150 years after the 1340s Black Death."
+              },
+              "topics": [
+                "WH.2.MONGOL_EMPIRE_EURASIA"
+              ],
+              "stimulusId": "wh-mixed-1-s1"
+            },
+            {
+              "id": "wh-mixed-1-mc03",
+              "prompt": "Why had China's population surpassed its 1300 level by 1500 (reaching 110M) faster than Europe or the Middle East in the graph?",
+              "choices": [
+                "Steam tractors doubled Yangzi wheat by 1480",
+                "Double-cropped rice and Ming canal restoration rebuilt food supply",
+                "China suffered zero deaths from the fourteenth-century plague or dynastic war",
+                "Ming emperors imported millions of European peasants to farm Manchuria in 1450"
+              ],
+              "key": "B",
+              "rationale": "Early Ming agrarian reforms—replanting trees, repairing irrigation dikes, restoring the Grand Canal, and expanding Champa rice cultivation—rebuilt China's massive caloric base quickly.",
+              "distractorNotes": {
+                "A": "Mechanized farming equipment emerged during the nineteenth and twentieth centuries.",
+                "C": "China's curve dropped dramatically from 100M in 1300 to 72M in 1400 before rebounding.",
+                "D": "Ming agricultural recovery relied on domestic peasant resettlement, dikes, irrigation, and high-yield rice."
+              },
+              "topics": [
+                "WH.1.EAST_ASIA_SONG_STATE",
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-mixed-1-s1"
+            },
+            {
+              "id": "wh-mixed-1-mc04",
+              "prompt": "How did the demographic shock shown for Europe (falling from 78M to 52M) alter social relations in medieval Western Europe?",
+              "choices": [
+                "Peasant labor became scarce, strengthening wages and weakening manorial serfdom",
+                "Nobles easily lowered peasant wages because millions of unemployed farmers flooded manors",
+                "The Catholic papacy dissolved all European kingdoms into one elected republic",
+                "Western Europeans abandoned settled grain farming for nomadic herding"
+              ],
+              "key": "A",
+              "rationale": "Severe mortality tipped economic leverage toward surviving peasants and artisans in Western Europe, spurring cash wages, tenant farming, and peasant uprisings against attempts to freeze pre-plague dues.",
+              "distractorNotes": {
+                "B": "High mortality created severe labor shortages that gave surviving workers stronger bargaining leverage.",
+                "C": "European monarchies actually began centralizing royal tax power over weakened feudal lords.",
+                "D": "Grain agriculture persisted alongside rising urban artisan wages and commercial expansion."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-mixed-1-s1"
+            },
+            {
+              "id": "wh-mixed-1-mc05",
+              "prompt": "What administrative similarity connected the Delhi Sultanate in South Asia and the Songhai Empire in West Africa?",
+              "choices": [
+                "Both were governed directly by Roman Catholic bishops dispatched from Spain",
+                "Both barred merchant caravans from entering their major urban markets",
+                "Both abandoned inland agriculture to rely on maritime spice raids",
+                "Both paired Islamic courts with pragmatic local administration"
+              ],
+              "key": "D",
+              "rationale": "Both Muslim states used Islamic courts and scholarship to unify administration while relying pragmatically on local tax intermediaries and diverse rural communities.",
+              "distractorNotes": {
+                "A": "Both were independent Muslim empires centered in South Asia and West Africa respectively.",
+                "B": "Both empires actively taxed thriving caravan and regional commercial hubs like Delhi, Timbuktu, and Gao.",
+                "C": "Both empires taxed rich agrarian river basins—the Indo-Gangetic Plain and the Niger valley—alongside trade."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS",
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-mixed-1-s2"
+            },
+            {
+              "id": "wh-mixed-1-mc06",
+              "prompt": "Which military technology decisively enabled Moroccan forces armed with European-style weapons to defeat the Songhai Empire at the Battle of Tondibi in 1591?",
+              "choices": [
+                "Armored aircraft dropping incendiary bombs across Timbuktu",
+                "Ironclad steam gunboats on the Niger River",
+                "Arquebus matchlock firearms and light field cannons",
+                "Heavy medieval trebuchets constructed from Saharan salt blocks"
+              ],
+              "key": "C",
+              "rationale": "Crossing the Sahara with matchlock arquebuses and cannons, Moroccan troops routed Songhai's far larger traditional infantry and cavalry army at Tondibi, illustrating early modern gunpowder asymmetry.",
+              "distractorNotes": {
+                "A": "Military aircraft were twentieth-century inventions, centuries after 1591.",
+                "B": "Ironclad steamships did not exist until the mid-nineteenth century.",
+                "D": "Moroccan mercenaries carried arquebuses and cannons that routed Songhai cavalry and spears."
+              },
+              "topics": [
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "stimulusId": "wh-mixed-1-s2"
+            },
+            {
+              "id": "wh-mixed-1-mc07",
+              "prompt": "What major role did Timbuktu's Sankore Mosque and manuscript libraries continue playing under Songhai's Askia Muhammad?",
+              "choices": [
+                "Manufacturing fine porcelain for Ming Dynasty tribute fleets",
+                "Premier hub of Islamic law, astronomy, and Arabic book trade",
+                "Training European Jesuit navigators for Atlantic spice expeditions",
+                "Enforcing feudal serfdom copied from England"
+              ],
+              "key": "B",
+              "rationale": "Under Askia Muhammad's patronage, Timbuktu flourished as West Africa's foremost hub of Islamic jurisprudence, literature, astronomy, and thriving book copying.",
+              "distractorNotes": {
+                "A": "Timbuktu lay in interior West Africa and excelled in manuscript scholarship and gold-salt commerce, not Chinese porcelain.",
+                "C": "Sankore was an Islamic university center within Dar al-Islam, not a European Catholic seminary.",
+                "D": "Timbuktu scholars taught Islamic Maliki jurisprudence, grammar, and theology."
+              },
+              "topics": [
+                "WH.1.DAR_AL_ISLAM_SCHOLARSHIP"
+              ],
+              "stimulusId": "wh-mixed-1-s2"
+            },
+            {
+              "id": "wh-mixed-1-mc08",
+              "prompt": "Why did early Ottoman sultans voluntarily grant trade capitulations to French and Venetian merchants during the sixteenth century?",
+              "choices": [
+                "To boost customs revenue and counter Habsburg rivals diplomatically",
+                "Because Ottoman artisans had stopped producing carpets, textiles, or spices",
+                "To compel France to adopt Sunni Islamic courts as its national legal code",
+                "Because European armies had already conquered Istanbul and deposed the sultan"
+              ],
+              "key": "A",
+              "rationale": "At the height of Ottoman strength, Suleyman used capitulations strategically to draw trade revenue into Ottoman harbors and align France diplomatically against mutual Habsburg rivals—though weaker nineteenth-century Ottomans later suffered from these extraterritorial privileges.",
+              "distractorNotes": {
+                "B": "Levant ports thrived on silk, spices, coffee, and Ottoman manufactures flowing into Mediterranean markets.",
+                "C": "Capitulations were commercial and diplomatic agreements granting European traders legal protections inside Ottoman ports.",
+                "D": "In the sixteenth century, the Ottoman Empire stood at its peak under Suleyman the Magnificent, negotiating from strength."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY",
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-mixed-1-s3"
+            },
+            {
+              "id": "wh-mixed-1-mc09",
+              "prompt": "Which small Portuguese coastal enclave leased from Ming China in 1557 served as a vital intermediary linking Japanese silver, Chinese silk, and Indian Ocean spices?",
+              "choices": [
+                "Potosi",
+                "Goa",
+                "Batavia",
+                "Macau"
+              ],
+              "key": "D",
+              "rationale": "Because Ming emperors banned direct Sino-Japanese trade amid coastal piracy, Portuguese carracks based at Macau earned huge profits carrying Chinese silk to Nagasaki in exchange for Japanese silver.",
+              "distractorNotes": {
+                "A": "Potosi was Spain's high-altitude Andean silver mining city in Upper Peru (Bolivia).",
+                "B": "Goa was Portugal's Indian Ocean headquarters on India's western coast, not inside China.",
+                "C": "Batavia (modern Jakarta) was the Dutch VOC's headquarters in Java, Indonesia."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-mixed-1-s3"
+            },
+            {
+              "id": "wh-mixed-1-mc10",
+              "prompt": "How did the Spanish founding of Manila in 1571 reshape maritime trade across the Pacific Ocean?",
+              "choices": [
+                "Manila cut off all contact between the Americas and East Asia until 1850",
+                "Spain used Manila primarily to ship Andean llamas to Ming farms",
+                "Galleons exchanged American silver directly for Chinese silk and porcelain",
+                "Ming emperors annexed the Philippine archipelago as a tribute province"
+              ],
+              "key": "C",
+              "rationale": "Linking Acapulco to Manila, the galleon trade created the first continuous trans-Pacific commercial highway connecting American silver output straight into East Asian markets.",
+              "distractorNotes": {
+                "A": "The Manila Galleons sustained continuous trans-Pacific trade for over two centuries (1571–1815).",
+                "B": "Silver bullion westward and Asian textiles/porcelain/spices eastward defined the Acapulco–Manila trade.",
+                "D": "Spain governed the Philippines as a colonial outpost administered via New Spain (Mexico)."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-mixed-1-s3"
+            },
+            {
+              "id": "wh-mixed-1-mc11",
+              "prompt": "Why did the authors of the 1848 Seneca Falls Declaration deliberately mirror the language of the 1776 Declaration of Independence?",
+              "choices": [
+                "To oppose schooling for married women",
+                "To expose how denying women equality violated Enlightenment rights",
+                "To support Karl Marx's call for immediate abolition of private farms in New York",
+                "To demand that the United States reunite politically with the British monarchy"
+              ],
+              "key": "B",
+              "rationale": "Inserting 'and women' directly into Jefferson's iconic phrase exposed the contradiction between universal natural-rights ideology and legal exclusions denying women suffrage, education, and property control.",
+              "distractorNotes": {
+                "A": "Equal access to higher education, property rights, and suffrage stood at the heart of their demands.",
+                "C": "The Seneca Falls convention appealed explicitly to Enlightenment natural-rights republicanism.",
+                "D": "Seneca Falls activists sought to expand American democratic rights to women, not restore British rule."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS",
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-mixed-1-s4"
+            },
+            {
+              "id": "wh-mixed-1-mc12",
+              "prompt": "Which other major social reform movement across Britain and the United States shared dense networks of female activists and moral rhetoric with early nineteenth-century feminism?",
+              "choices": [
+                "The transatlantic abolitionist movement campaigning to end African chattel slavery",
+                "The Tokugawa movement reinforcing hereditary samurai privileges",
+                "The European absolutist Holy Alliance defending hereditary divine right",
+                "The late-nineteenth-century Social Darwinist movement justifying colonial empires"
+              ],
+              "key": "A",
+              "rationale": "Many Seneca Falls organizers—including Lucretia Mott and Elizabeth Cady Stanton—first built organizing skills in the abolitionist movement, recognizing parallels between chattel bondage and women's legal subordination.",
+              "distractorNotes": {
+                "B": "Tokugawa feudal norms upheld strict Confucian gender hierarchy rather than Western feminist reform.",
+                "C": "The Holy Alliance (Russia, Prussia, Austria) opposed liberal, democratic, and feminist reforms.",
+                "D": "Social Darwinism argued for biological hierarchy rather than universal human equality."
+              },
+              "topics": [
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-mixed-1-s4"
+            },
+            {
+              "id": "wh-mixed-1-mc13",
+              "prompt": "How did the Industrial Revolution in the United States and Western Europe help stimulate public reform movements like labor unionism and women's suffrage?",
+              "choices": [
+                "Industrialization eliminated cities and isolated reformers on distant estates",
+                "Factory owners voluntarily adopted eight-hour workdays and broad suffrage in 1800",
+                "Telegraph networks were reserved for anti-industrial agrarian poets",
+                "Urban density, rising literacy, and cheaper print media enabled rapid civic organizing"
+              ],
+              "key": "D",
+              "rationale": "Concentrated industrial cities, rising literacy, cheap steam-printed newspapers, and rail links enabled unions, abolitionists, and suffragists to build coordinated national campaigns.",
+              "distractorNotes": {
+                "A": "Rapid urbanization concentrated workers and middle-class reformers in dense towns ideal for meetings and unions.",
+                "B": "Reform movements arose precisely because harsh conditions and political exclusions persisted.",
+                "C": "Railroads, postal systems, and steam-powered printing presses lowered costs for national reform newspapers and conventions."
+              },
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS"
+              ],
+              "stimulusId": "wh-mixed-1-s4"
+            },
+            {
+              "id": "wh-mixed-1-mc14",
+              "prompt": "Why did Britain purchase controlling shares of the Suez Canal in 1875 and occupy Egypt militarily in 1882?",
+              "choices": [
+                "To hand the canal over to the Russian Empire under the Treaty of Versailles",
+                "Because Egypt had abolished cotton exports and joined Meiji Japan's navy",
+                "To guard its shortest lifeline to India and European bondholders",
+                "To shut the waterway so Asian spices would travel overland by camel"
+              ],
+              "key": "C",
+              "rationale": "As the shortest steamship artery linking Britain to India, Australia, and Asian trade—and amid Egyptian debt default and Urabi's nationalist revolt—Britain seized control of Suez and established a de facto protectorate over Egypt.",
+              "distractorNotes": {
+                "A": "Britain jealously guarded the Suez Canal against Russian and French rivals; Versailles came decades later in 1919.",
+                "B": "Egypt was heavily indebted after cotton price swings and infrastructure borrowing, prompting European financial intervention.",
+                "D": "Britain wanted rapid, uninterrupted steamship passage for troops, mail, and trade between London and India."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION",
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-mixed-1-s5"
+            },
+            {
+              "id": "wh-mixed-1-mc15",
+              "prompt": "Which comparable transoceanic engineering project completed by the United States in 1914 similarly compressed maritime shipping routes and reflected expanding imperial power?",
+              "choices": [
+                "The Erie Canal linking Lake Erie to the Hudson River in 1825",
+                "The Panama Canal linking the Atlantic and Pacific",
+                "China's Grand Canal linking the Yellow and Yangzi Rivers",
+                "The Trans-Siberian Railway linking Moscow to Vladivostok"
+              ],
+              "key": "B",
+              "rationale": "Backing Panama's 1903 separation from Colombia, the United States built the Panama Canal (1914) to slash naval and commercial transit between the Atlantic and Pacific Oceans, echoing Suez's strategic role.",
+              "distractorNotes": {
+                "A": "The Erie Canal was an early domestic U.S. barge waterway, not an overseas imperial interoceanic ship canal.",
+                "C": "China's Grand Canal was built over a millennium earlier (Sui/Song eras) for internal river commerce.",
+                "D": "The Trans-Siberian was an overland Russian railway rather than an interoceanic ship canal."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "stimulusId": "wh-mixed-1-s5"
+            },
+            {
+              "id": "wh-mixed-1-mc16",
+              "prompt": "How did steamships and interoceanic canals like Suez transform global human migration patterns between 1869 and 1914?",
+              "choices": [
+                "Cheaper, faster voyages spurred huge seasonal and permanent migration",
+                "Steamships lengthened sea crossings, curbing European overseas migration",
+                "Canals prohibited working-class passengers from traveling between Asia and Africa",
+                "Only military generals could afford maritime tickets after 1870"
+              ],
+              "key": "A",
+              "rationale": "Regular steel steamship lines and canals slashed voyage duration, mortality, and ticket prices, enabling both mass permanent relocation and temporary circular labor migration ('birds of passage').",
+              "distractorNotes": {
+                "B": "Steamships cut transatlantic crossings from six weeks to under ten days, triggering unprecedented migration volumes.",
+                "C": "Steamers carried tens of millions of European settlers, seasonal 'birds of passage,' and Asian contract workers.",
+                "D": "Cheap steerage fares made long-distance migration accessible to rural peasants and urban laborers across Eurasia."
+              },
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR"
+              ],
+              "stimulusId": "wh-mixed-1-s5"
+            },
+            {
+              "id": "wh-mixed-1-mc17",
+              "prompt": "How did the institutional structure of the United Nations (1945) deliberately attempt to overcome key weaknesses of the interwar League of Nations?",
+              "choices": [
+                "It stripped all Asian and African nations of General Assembly membership indefinitely",
+                "It closed UN health and refugee agencies",
+                "It barred the United States and Soviet Union from diplomatic voting",
+                "It included both superpowers on the Security Council with peacekeeping powers"
+              ],
+              "key": "D",
+              "rationale": "Learning from the League's failure without U.S. membership or enforcement power, the 1945 UN Charter embedded the major powers inside the Security Council with authority for sanctions and peacekeeping while creating global health and relief organs.",
+              "distractorNotes": {
+                "A": "Every newly independent sovereign nation joined the UN General Assembly on a one-state, one-vote basis.",
+                "B": "The UN expanded technical and relief agencies widely—including the WHO, UNICEF, UNESCO, and UNHCR.",
+                "C": "Both the U.S. and USSR were founding permanent members of the UN Security Council in 1945."
+              },
+              "topics": [
+                "WH.7.WORLD_WAR_II_TOTAL_WAR",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-1-s6"
+            },
+            {
+              "id": "wh-mixed-1-mc18",
+              "prompt": "Why was the UN Security Council able to authorize an international military coalition to defend South Korea in June 1950 despite Cold War deadlock?",
+              "choices": [
+                "The Korean War predated the 1945 UN Charter",
+                "Joseph Stalin enthusiastically voted alongside the United States to invade North Korea",
+                "A Soviet boycott over China's UN seat prevented a Moscow veto",
+                "Neither the United States nor the Soviet Union held veto power in 1950"
+              ],
+              "key": "C",
+              "rationale": "Protesting the UN's refusal to seat Mao's People's Republic of China instead of Nationalist Taiwan, the Soviet delegate boycotted Security Council meetings in June 1950—allowing the U.S.-backed resolution aiding South Korea to pass unvetoed.",
+              "distractorNotes": {
+                "A": "The Korean War erupted in June 1950, five years after the UN's creation.",
+                "B": "Stalin backed North Korea's Kim Il-sung; Moscow missed the vote strictly due to its temporary boycott.",
+                "D": "All five permanent Security Council members possessed full veto authority from 1945 onward."
+              },
+              "topics": [
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES"
+              ],
+              "stimulusId": "wh-mixed-1-s6"
+            },
+            {
+              "id": "wh-mixed-1-mc19",
+              "prompt": "What painful limitation of post-Cold War international peacekeeping was starkly exposed during the 1994 Rwandan Genocide and 1995 Srebrenica Massacre?",
+              "choices": [
+                "UN agencies successfully abolished ethnic nationalism across Africa and Europe by 1993",
+                "Major powers hesitated to intervene militarily rapidly enough to halt mass ethnic killings",
+                "Both crises stemmed from major regional earthquakes rather than militia violence",
+                "The Soviet Union vetoed all humanitarian relief flights into Rwanda in 1994"
+              ],
+              "key": "B",
+              "rationale": "Despite warnings from UN peacekeepers on the ground, geopolitical reluctance among major Security Council powers delayed decisive intervention in Rwanda (where ~800,000 died in 100 days) and Bosnia, prompting later international criminal tribunals.",
+              "distractorNotes": {
+                "A": "Post-Cold War ethnic violence erupted brutally in both Rwanda and former Yugoslavia.",
+                "C": "Both atrocities were deliberate, politically organized genocidal campaigns targeting Tutsis and Bosnian Muslims.",
+                "D": "The Soviet Union had dissolved three years earlier in December 1991."
+              },
+              "topics": [
+                "WH.7.MASS_ATROCITIES_GENOCIDE",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-1-s6"
+            },
+            {
+              "id": "wh-mixed-1-mc20",
+              "prompt": "Which landmark global public-health triumph led by the World Health Organization (WHO) between 1967 and 1980 proved the potential of international scientific cooperation even during the Cold War?",
+              "choices": [
+                "Global eradication of smallpox via coordinated vaccination",
+                "The discovery of penicillin inside medieval Italian monasteries",
+                "The abolition of international air travel to prevent flu outbreaks",
+                "The total elimination of climate change through a 1975 coal ban"
+              ],
+              "key": "A",
+              "rationale": "Working cooperatively across Cold War borders—including U.S. and Soviet medical teams—the WHO's intensified vaccination campaign eliminated smallpox in the wild worldwide by 1980.",
+              "distractorNotes": {
+                "B": "Alexander Fleming discovered penicillin in London in 1928, decades before the WHO existed.",
+                "C": "Commercial aviation expanded rapidly worldwide while public health relied on vaccines and surveillance.",
+                "D": "Global fossil-fuel combustion and carbon emissions climbed steeply throughout the late twentieth century."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-mixed-1-s6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

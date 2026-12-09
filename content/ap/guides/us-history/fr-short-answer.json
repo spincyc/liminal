@@ -1,0 +1,101 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "fr-short-answer",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Short-Answer Questions (SAQ)",
+  "author": "ush-fr-guide-author",
+  "summary": "Mastering the May 2027 mandatory three-SAQ sequence (40 min, 20% of exam weight): decoding paired secondary sources (Q1), sourcing primary texts (Q2), extracting trends from non-text visuals (Q3), and writing tight ACE paragraphs.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "may-2027-saq-sequence",
+      "title": "The May 2027 mandatory 3-SAQ lineup",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Under the May 2027 AP® U.S. History format, Section II Part A gives you 40 minutes to answer three required Short-Answer Questions—no choosing between Question 3 and Question 4. Each SAQ has three 1-point parts labeled (a), (b), and (c) (9 raw points total; ~13 minutes per SAQ)."
+        },
+        {
+          "type": "table",
+          "caption": "Task focus and fastest winning move for each mandatory SAQ.",
+          "head": [
+            "Prompt",
+            "Stimulus type",
+            "What usually earns each point"
+          ],
+          "rows": [
+            [
+              "SAQ 1",
+              "Secondary-source interpretation(s)",
+              "(a) State key interpretive contrast; (b) & (c) cite a concrete event NOT named in the excerpt supporting each historian."
+            ],
+            [
+              "SAQ 2",
+              "Primary-source text excerpt",
+              "(a) Anchor author's claim/situation; (b) explain historical cause or context; (c) trace a concrete historical consequence."
+            ],
+            [
+              "SAQ 3",
+              "Non-text visual (chart, map, diagram)",
+              "(a) Describe exact visual trend with numbers/labels; (b) explain a specific cause; (c) explain a concrete historical effect."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "ace-execution",
+      "title": "Writing crisp 3-sentence ACE responses",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Label (a), (b), (c) separately and skip introductions",
+          "text": "SAQs are NOT mini-essays: you earn zero credit for a thesis paragraph or flowery conclusion. Write 2 to 4 crisp sentences per labeled part using Answer -> Cite specific proper noun -> Explain the causal link.",
+          "conditions": [
+            "Every part must include a named historical fact (statute, event, group, institution, court case, or exact chart value) unless the part asks strictly to summarize an excerpt.",
+            "When a secondary-source SAQ asks for evidence 'not explicitly mentioned in the excerpt,' double-check that you did not accidentally reuse a proper noun already printed in the box!"
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Repeating a historian's exact example from Interpretation A on a secondary-source SAQ that asks for outside supporting evidence.",
+          "fix": "Scan the excerpt with your pen and cross out proper nouns already cited there so you deliberately pull a fresh event from the exact date range requested."
+        },
+        {
+          "type": "model",
+          "prompt": "Model 1-point SAQ part using ACE (on the 1924 Immigration Act):",
+          "text": "(c) Congress curtailed Southern and Eastern European arrivals sharply through the National Origins Act of 1924 (Johnson-Reed Act). By capping annual European visas at 2% of each nationality's 1890 U.S. Census population—before peak New Immigration—the statute slashed Italian, Polish, and Russian Jewish immigration from 6.1 million in 1900–1909 down to 1.1 million in 1920–1929."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take SAQ workshop set (3 SAQs, 39 min)",
+              "ref": "test:fr-short-answer"
+            },
+            {
+              "label": "SAQ workshop answer key",
+              "ref": "key:fr-short-answer"
+            },
+            {
+              "label": "DBQ workshop guide",
+              "ref": "guide:fr-document-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

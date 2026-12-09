@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Realistic Fiction & Lyric Poetry",
+  "author": "elit-mixed-author",
+  "directions": "This timed mixed multiple-choice set contains 18 questions across one nineteenth-century fiction excerpt and one lyric poem (20 minutes total, spanning Units 1, 2, 4, 5, 7, and 8). No calculator is allowed. Score raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elit-mixed-3-s1",
+      "title": "Passage 1: Stephen Crane, The Red Badge of Courage (1895), Chapter 7",
+      "text": "Context: Having fled his Civil War regiment during battle, young soldier Henry Fleming retreats deep into a quiet woodland.\n\nAt length he reached a place where the high, arching boughs made a chapel. He softly pushed the green doors aside and entered. Pine needles were a gentle brown carpet. There was a religious half light.\n\nNear the threshold he stopped, horror-stricken at the sight of a thing.\n\nHe was being looked at by a dead man who was seated with his back against a columnlike tree. The corpse was dressed in a uniform that once had been blue, but was now faded to a melancholy shade of green. The eyes, staring at the youth, had changed to the dull hue to be seen on the side of a dead fish. The mouth was open. Its red had changed to an appalling yellow. Over the gray skin of the face ran little ants. One was trundling some sort of a bundle along the upper lip.\n\nThe youth gave a shriek as he confronted the thing. He was for moments turned to stone before it. He remained staring into the liquid-looking eyes. The dead man and the living man exchanged a long look. Then the youth cautiously put one hand behind him and brought it against a tree. Leaning upon this he retreated, step by step, with his face still toward the thing. He feared that if he turned his back the body might spring up and stealthily pursue him.\n\nThe branches, pushing against him, threatened to throw him over upon it. His unguided feet, too, caught aggravatingly in brambles; and with it all he received a subtle suggestion to touch the corpse. As he thought of his hand upon it he shuddered profoundly.\n\nAt last he burst the bonds which had fastened him to the spot and fled, unheeding the underbrush. He was pursued by a sight of the black ants swarming greedily upon the gray face and venturing horribly near to the eyes.\n\nAfter a time he paused, and, breathless and panting, listened. He imagined some strange voice would come from the dead throat and squawk after him in horrible menaces.\n\nThe trees about the portal of the chapel moved soughingly in a soft wind. A sad silence was upon the little guarding edifice."
+    },
+    {
+      "id": "elit-mixed-3-s2",
+      "title": "Poem 1: Emily Dickinson, 'The Railway Train' (published 1891)",
+      "text": "Context: Read the following poem carefully before answering the questions.\n\n[1] I LIKE to see it lap the miles,\nAnd lick the valleys up,\nAnd stop to feed itself at tanks;\nAnd then, prodigious, step\n\n[5] Around a pile of mountains,\nAnd, supercilious, peer\nIn shanties by the sides of roads;\nAnd then a quarry pare\n\nTo fit its sides, and crawl between,\n[10] Complaining all the while\nIn horrid, hooting stanza;\nThen chase itself down hill\n\nAnd neigh like Boanerges;\nThen, punctual as a star,\n[15] Stop—docile and omnipotent—\nAt its own stable door."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Read each literary selection carefully and choose the best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elit-mixed-3-mc01",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.7.PACING_FORESHADOWING_IRONY"
+              ],
+              "prompt": "In Passage 1, how does the opening paragraph—describing arching boughs as 'a chapel', pine needles as 'a gentle brown carpet', and 'a religious half light'—set up situational irony?",
+              "choices": [
+                "It establishes serene sanctuary expectations that the rotting corpse shatters.",
+                "It confirms that a military chaplain is secretly waiting inside the grove.",
+                "It proves the young soldier values peaceful forest scenery over army life.",
+                "It signals that battle noise has finally stopped across the entire valley."
+              ],
+              "key": "A",
+              "rationale": "Entering a woodland 'chapel' of hushed 'religious half light' promises solace and safety, making the sudden shock of an ant-covered dead soldier sitting upright inside devastatingly ironic.",
+              "distractorNotes": {
+                "B": "No living chaplain appears; 'chapel' is a metaphor for the arching forest trees.",
+                "C": "Henry entered the woods fleeing battle and immediately flees again in terror upon seeing the corpse.",
+                "D": "No mention of distant battle stopping appears; the silence belongs specifically to the eerie grove."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc02",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.1.CHARACTER_PERSPECTIVE"
+              ],
+              "prompt": "Why does the narrator repeatedly refer to the dead soldier as 'a thing' and 'the thing' before and after describing his uniform and face?",
+              "choices": [
+                "To show the narrator cannot identify whether the body is human or animal",
+                "To convey Henry's recoiling horror at death stripping away living humanity",
+                "To mock Henry for losing his military rifle while retreating through trees",
+                "To suggest the corpse is an optical illusion formed by tangled branches"
+              ],
+              "key": "B",
+              "rationale": "Reducing a uniformed fellow soldier to 'a thing' mirrors Henry's shock as decay turns a human comrade into an alien, repulsive object.",
+              "distractorNotes": {
+                "A": "Paragraph three explicitly identifies 'a dead man' in a faded blue uniform.",
+                "C": "No lost rifle is mentioned anywhere in the excerpt.",
+                "D": "The vivid physical details—faded uniform, ants on gray skin, open mouth—confirm the corpse's stark reality."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc03",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.1.SETTING_ATMOSPHERE"
+              ],
+              "prompt": "In paragraph three of Passage 1, comparing the corpse's staring eyes to 'the side of a dead fish' and detailing an ant 'trundling some sort of a bundle along the upper lip' serves primarily to",
+              "choices": [
+                "idealize wartime sacrifice as noble, serene, and untouched by decay",
+                "create lighthearted suspense showing nature cleans forest floors neatly",
+                "strip death of heroic glory through stark, unsparing naturalist detail",
+                "prove the soldier died years earlier in an unrelated frontier skirmish"
+              ],
+              "key": "C",
+              "rationale": "Clinical, unromantic sensory details—fish-like eyes, yellowing mouth, industrious ants—demolish romantic illusions of noble battlefield death.",
+              "distractorNotes": {
+                "A": "'Appalling yellow' and 'dead fish' produce visceral repulsion, the opposite of noble serenity.",
+                "B": "The black ants 'swarming greedily' near the eyes intensify horror rather than lighthearted neatness.",
+                "D": "His faded blue uniform marks him as a Civil War soldier from the ongoing conflict."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc04",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.7.EPIPHANY_CHANGE_AMBIGUITY"
+              ],
+              "prompt": "When the narrator remarks in paragraph four that 'The dead man and the living man exchanged a long look' and later notes Henry 'received a subtle suggestion to touch the corpse,' these moments reveal",
+              "choices": [
+                "Henry's calm scientific curiosity about battlefield medical injuries",
+                "a literal supernatural trance freezing Henry until sunrise",
+                "Henry's brave decision to bury his fallen comrade with military honors",
+                "an eerie, morbid pull binding Henry's fear to fascinated confrontation"
+              ],
+              "key": "D",
+              "rationale": "Frozen 'turned to stone' in a silent exchange with the staring corpse—and shuddering at an irrational impulse to touch it—Henry experiences dread tangled inextricably with dark fascination.",
+              "distractorNotes": {
+                "A": "Henry shrieks and shudders profoundly in terror rather than studying injuries clinically.",
+                "B": "He bursts free and flees through the underbrush moments later; his paralysis is psychological.",
+                "C": "Rather than burying the corpse, Henry backs out step by step and runs away panting."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc05",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.4.NARRATIVE_DISTANCE_RELIABILITY"
+              ],
+              "prompt": "How does Crane's third-person limited narration distort the woodland setting in paragraphs five through seven ('The branches, pushing against him, threatened to throw him over upon it'; 'He imagined some strange voice...')?",
+              "choices": [
+                "It filters ordinary forest obstacles through Henry's panicked projection.",
+                "It proves the forest trees are literally enchanted to trap deserting soldiers.",
+                "It shifts abruptly into an omniscient history of Civil War troop movements.",
+                "It shows Henry calmly mapping an escape trail back toward his regiment."
+              ],
+              "key": "A",
+              "rationale": "Because Henry backs away staring at the corpse, innocent brambles and branches feel actively hostile ('threatened to throw him over upon it'), revealing how terror warps perception.",
+              "distractorNotes": {
+                "B": "The narrator signals subjectivity directly ('He feared', 'He imagined'), grounding the scene in psychological realism.",
+                "C": "The perspective remains tightly locked to Henry's immediate senses without wider military history.",
+                "D": "He flees blindly 'unheeding the underbrush,' breathless and terrified of an imagined squawking voice."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc06",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.7.SYMBOLIC_SETTINGS_OBJECTS"
+              ],
+              "prompt": "In the final paragraph of Passage 1, returning to 'The trees about the portal of the chapel moved soughingly in a soft wind. A sad silence was upon the little guarding edifice' primarily emphasizes",
+              "choices": [
+                "the woodland's anger at Henry for disturbing its peaceful undergrowth",
+                "nature's quiet, impassive indifference framing brutal human mortality",
+                "Henry's solemn vow to build a wooden monument over the fallen soldier",
+                "the arrival of rescuing scouts entering the quiet pine clearing"
+              ],
+              "key": "B",
+              "rationale": "After Henry's frantic shriek and flight, the grove returns effortlessly to soft wind and 'sad silence,' juxtaposing frantic human terror against nature's tranquil, indifferent permanence.",
+              "distractorNotes": {
+                "A": "The soft wind and sad silence convey calm stillness rather than active anger.",
+                "C": "Henry has fled breathless into the woods and makes no vow to return.",
+                "D": "No other soldiers or scouts enter the deserted clearing."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc07",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.1.PLOT_CONFLICT_STRUCTURE"
+              ],
+              "prompt": "How does encountering the corpse inside the woodland 'chapel' complicate Henry's central conflict after fleeing battle?",
+              "choices": [
+                "It convinces him that hiding deep inside woods guarantees easy safety.",
+                "It proves that enemy scouts have already surrendered to his regiment.",
+                "It shows him that war's horror pursues him even inside tranquil refuge.",
+                "It reminds him of a cheerful family picnic held under tall pine trees."
+              ],
+              "key": "C",
+              "rationale": "Seeking peace away from combat inside a natural sanctuary, Henry discovers death already seated on the threshold—proving flight cannot outrun mortality or dread.",
+              "distractorNotes": {
+                "A": "Finding a corpse inside the quietest sanctuary shatters any illusion that woods offer easy escape.",
+                "B": "The faded blue uniform belongs to a dead soldier, giving no sign of enemy surrender.",
+                "D": "No cheerful family memory appears anywhere in Henry's terrified retreat."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc08",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.4.SETTING_VALUES_TENSION"
+              ],
+              "prompt": "The contrast between the corpse's uniform ('once had been blue, but was now faded to a melancholy shade of green') and the surrounding pine grove highlights",
+              "choices": [
+                "how effectively military uniforms camouflage wounded soldiers in battle",
+                "how proudly armies honor fallen heroes with seasonal forest wreaths",
+                "how carefully Henry inspects clothing to determine his comrade's rank",
+                "how quickly nature reclaims human emblems of allegiance into anonymous decay"
+              ],
+              "key": "D",
+              "rationale": "Union blue fading into forest green—while ants crawl over gray skin—erases martial identity, absorbing the soldier back into the indifferent woodland floor.",
+              "distractorNotes": {
+                "A": "The fading signals weather-beaten decay after death, not intentional tactical camouflage.",
+                "B": "No ceremonial honors or wreaths attend the solitary, ant-covered body.",
+                "C": "Henry is frozen in horror by the staring eyes and ants rather than examining insignia of rank."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc09",
+              "stimulusId": "elit-mixed-3-s1",
+              "topics": [
+                "ELIT.4.COMMENTARY_TEXTUAL_EVIDENCE"
+              ],
+              "prompt": "Which analytical sentence best interprets Crane's craft in Passage 1 without lapsing into plot summary?",
+              "choices": [
+                "By framing the woodland clearing as a 'chapel' with 'green doors' before unveiling a fish-eyed corpse, Crane turns sanctuary imagery into an ironic rebuke of Henry's flight.",
+                "Henry Fleming walks into a quiet forest that looks like a chapel, sees a dead soldier covered in ants leaning against a tree, and runs away in fright.",
+                "Stephen Crane uses imagery, suspense, and natural settings throughout Chapter 7 of The Red Badge of Courage to make the scene scary.",
+                "When Henry backs away from the body, the branches catch his feet and make him worry that the dead soldier might chase him."
+              ],
+              "key": "A",
+              "rationale": "Embedding concise textual details ('chapel', 'green doors', fish-eyed corpse) to explain HOW Crane weaponizes sanctuary expectations against Henry's flight delivers strong literary commentary.",
+              "distractorNotes": {
+                "B": "This merely narrates the sequence of events from entry to flight without analyzing craft or theme.",
+                "C": "Listing generic literary labels to call the scene 'scary' offers no interpretive argument.",
+                "D": "This paraphrases paragraphs four and five literally without connecting Henry's panic to narrative technique."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc10",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.5.EXTENDED_METAPHOR_CONCEIT"
+              ],
+              "prompt": "Throughout Poem 1, Dickinson develops an extended conceit portraying the railway train primarily as",
+              "choices": [
+                "a fragile wooden carriage struggling uphill along muddy dirt trails",
+                "a gigantic, spirited horse roaming wild yet obeying its own stable",
+                "a silent ghost drifting invisibly past sleeping New England towns",
+                "a cruel military weapon destroying peaceful valleys and cottages"
+              ],
+              "key": "B",
+              "rationale": "Verbs and details—'lap', 'lick', 'feed itself at tanks', 'neigh like Boanerges', 'docile and omnipotent', 'stable door'—sustain an inventive equine/beast conceit from line 1 to line 16.",
+              "distractorNotes": {
+                "A": "The train moves with 'prodigious' speed and 'omnipotent' power, never struggling feebly.",
+                "C": "Far from silent, it complains 'In horrid, hooting stanza' and neighs thunderously like Boanerges.",
+                "D": "The speaker opens affectionately ('I LIKE to see it') with amused wonder rather than condemning war destruction."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc11",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In lines 6–7 of Poem 1 ('And, supercilious, peer / In shanties by the sides of roads'), the word 'supercilious' characterizes the train as",
+              "choices": [
+                "shyly hesitant about disturbing impoverished families inside their homes",
+                "mechanically blind to the rural villages standing beside the track",
+                "haughtily looking down on humble roadside dwellings as it glides past",
+                "eagerly stopping to welcome travelers waiting outside tiny cabins"
+              ],
+              "key": "C",
+              "rationale": "'Supercilious' (arrogantly disdainful) personifies the towering locomotive as a proud aristocrat peering casually into lowly 'shanties' from above.",
+              "distractorNotes": {
+                "A": "'Supercilious' conveys condescending superiority, the opposite of shy hesitation.",
+                "B": "Rather than blind, the train is personified as peering deliberately into roadside shanties.",
+                "D": "It sweeps past the shanties toward a quarry and stops only at 'its own stable door.'"
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc12",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.5.SOUND_RHYTHM_SYNTAX"
+              ],
+              "prompt": "How does Dickinson's relentless enjambment across stanzas 1–4—breaking lines and stanzas mid-clause ('step / Around', 'pare / To fit', 'down hill / And neigh')—enhance the poem?",
+              "choices": [
+                "It halts the rhythm abruptly after every couplet to emphasize stillness.",
+                "It isolates each stanza into an unrelated memory from separate seasons.",
+                "It signals confusion as the speaker loses track of where the train heads.",
+                "It mimics the continuous, surging momentum of the speeding locomotive."
+              ],
+              "key": "D",
+              "rationale": "Spilling a single breath-long sentence ('I LIKE to see it lap... And... And... Then...') right across stanza gaps enacts the train's unstoppable forward rush until the final full stop.",
+              "distractorNotes": {
+                "A": "Enjambment accelerates movement across breaks instead of halting every couplet; stillness arrives only at line 15 ('Stop').",
+                "B": "All four stanzas form one unbroken grammatical journey from feeding at tanks to halting at the station.",
+                "C": "The speaker tracks the train's precise geographic route effortlessly from valleys to mountains to quarry to station."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc13",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY"
+              ],
+              "prompt": "In line 15 of Poem 1, pairing the contradictory adjectives 'docile and omnipotent' inside dashes crystallizes the poem's central paradox by showing that the train is",
+              "choices": [
+                "immensely powerful yet seamlessly tamed to human schedules and stops",
+                "outwardly fierce yet physically too weak to climb steep rocky hills",
+                "completely unpredictable despite railroad companies printing timetables",
+                "harmlessly tiny once viewed up close beside a rural barn door"
+              ],
+              "key": "A",
+              "rationale": "Fusing 'omnipotent' (all-powerful) with 'docile' (obedient) captures industrial awe: a thunderous machine that pares quarries and outruns valleys nevertheless halts 'punctual as a star' at its depot.",
+              "distractorNotes": {
+                "B": "It steps around mountains, pares quarries, and races downhill effortlessly—never physically weak.",
+                "C": "Line 14 explicitly praises it as 'punctual as a star,' emphasizing clockwork precision.",
+                "D": "Calling it 'prodigious' and 'omnipotent' preserves its colossal stature even when stopped."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc14",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.5.PERSONIFICATION_ALLUSION"
+              ],
+              "prompt": "In line 13 of Poem 1, the simile 'neigh like Boanerges' (the biblical 'Sons of Thunder') contributes to the poem by",
+              "choices": [
+                "criticizing noisy railroad engineers for breaking Sunday quiet laws",
+                "elevating the locomotive's whistle into mythic, thunderous grandeur",
+                "comparing the iron locomotive to a frightened colt fleeing lightning",
+                "suggesting the train travels solely between ancient religious shrines"
+              ],
+              "key": "B",
+              "rationale": "Invoking 'Boanerges' (literally 'Sons of Thunder') fuses the horse conceit ('neigh') with biblical thunder, magnifying the downhill whistle into awesome cosmic roar.",
+              "distractorNotes": {
+                "A": "No moral rebuke of engineers or Sunday laws enters the speaker's delighted observation.",
+                "C": "The train chases itself downhill and roars thunderously with confident power, never fright.",
+                "D": "The allusion magnifies sound and majesty rather than describing literal travel to shrines."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc15",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION"
+              ],
+              "prompt": "Opening with the candid declaration 'I LIKE to see it lap the miles' establishes a speaker whose attitude toward modern machinery is primarily",
+              "choices": [
+                "bitter hostility mourning the ruin of untouched agrarian meadows",
+                "bored familiarity dismissing railroad travel as tedious daily routine",
+                "playful, admiring fascination blending amusement with real awe",
+                "terrified dread predicting that steam engines will enslave humanity"
+              ],
+              "key": "C",
+              "rationale": "Starting with 'I LIKE to see it' and mixing witty details ('Complaining... In horrid, hooting stanza') with grand comparisons ('punctual as a star', 'omnipotent') radiates delighted wonder.",
+              "distractorNotes": {
+                "A": "Unlike anti-industrial laments, the speaker genuinely relishes watching the train's spirited antics.",
+                "B": "Playful verbs ('lap', 'lick', 'chase itself') show lively engagement rather than bored routine.",
+                "D": "Ending 'docile' at 'its own stable door' tames the beast comfortably rather than prophesying doom."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc16",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In lines 10–11 ('Complaining all the while / In horrid, hooting stanza'), Dickinson's pun on 'stanza' adds subtle wit by",
+              "choices": [
+                "admitting the speaker struggles to rhyme her own poem smoothly",
+                "comparing the train's screeching whistle to rhythmic poetic verse",
+                "describing an actual printed songbook carried by train conductors",
+                "proving the quarry rock echoes classical opera melodies clearly"
+              ],
+              "key": "B",
+              "rationale": "Turning metallic chugging and shrieking into a 'horrid, hooting stanza' playfully casts the mechanical monster as a grumbling rival poet chanting its own loud meter.",
+              "distractorNotes": {
+                "A": "The speaker handles her ballad-like quatrains and slant rhymes with tight artistic control.",
+                "C": "No conductors or printed songbooks appear; 'stanza' metaphorically characterizes the engine's repetitive blasts.",
+                "D": "'Horrid, hooting' humorously evokes harsh whistle blasts, not refined classical opera."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc17",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "How does the abrupt imperative-like rhythm of lines 15–16 ('Stop—docile and omnipotent— / At its own stable door.') create a striking structural resolution?",
+              "choices": [
+                "Heavy dashes brake the poem's rushing momentum into sudden, poised rest.",
+                "A sudden question mark invites the reader to guess where the train goes next.",
+                "Enjambment accelerates even faster to show the locomotive derailing.",
+                "The speaker turns away from the train to describe a real wooden barn."
+              ],
+              "key": "A",
+              "rationale": "After fourteen surging lines of motion verbs ('lap', 'lick', 'step', 'pare', 'crawl', 'chase'), the stark stressed verb 'Stop' flanked by dashes halts the poem right as the engine halts at the station.",
+              "distractorNotes": {
+                "B": "The poem ends cleanly on a firm period, not a question mark.",
+                "C": "The train arrives 'punctual as a star' and stops safely—never derailing.",
+                "D": "'Its own stable door' extends the horse metaphor cleanly onto the train depot rather than abandoning the train."
+              }
+            },
+            {
+              "id": "elit-mixed-3-mc18",
+              "stimulusId": "elit-mixed-3-s2",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "Pairing cosmic precision ('punctual as a star') with humble domestic familiarity ('At its own stable door') in the final three lines gives the closing tone a blend of",
+              "choices": [
+                "cold indifference and cynical mockery",
+                "bitter nostalgia and quiet despair",
+                "solemn grief and moral warning",
+                "cosmic awe and affectionate whimsy"
+              ],
+              "key": "D",
+              "rationale": "Linking starlike celestial reliability directly to a horse returning home to its stable door balances genuine reverence for industrial power with charming, domestic playfulness.",
+              "distractorNotes": {
+                "A": "The speaker's exuberant 'I LIKE to see it' rules out cold indifference or cynicism.",
+                "B": "Nothing in the poem mourns a lost past or expresses despair.",
+                "C": "No tragedy or ethical warning clouds the train's neat, punctual arrival."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

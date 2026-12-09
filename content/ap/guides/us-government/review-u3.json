@@ -1,0 +1,210 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Civil Liberties and Civil Rights",
+  "author": "usgov-review-author",
+  "summary": "Retrieval-first review of AP® U.S. Government Unit 3: First Amendment religion, speech, and press cases, Fourteenth Amendment selective incorporation, defendants' rights and substantive due process/privacy debates (including Dobbs/Roe context), Equal Protection, Brown v. Board, and civil-rights movements.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "usgov-review-u3-g1",
+      "alt": "Flowchart of Selective Incorporation Through the Fourteenth Amendment: Bill of Rights (originally bound federal government only) connects via arrow to the 14th Amendment Due Process Clause ('...nor shall any State deprive any person...'), connecting via arrow to State and Local Governments (bound by Court rulings), with a bottom panel listing four landmark incorporation cases: Engel (1962) 1st Amend. Establishment, Tinker (1969) 1st Amend. Speech, Gideon (1963) 6th Amend. Counsel, and McDonald (2010) 2nd Amend. Arms.",
+      "caption": "How case-by-case selective incorporation extends fundamental Bill of Rights liberties to states."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 3 holds more required Supreme Court cases than any other unit. Retrieve each case's exact constitutional clause and holding cold before opening the summary tables."
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Pair all five First Amendment required cases (Engel, Yoder, Tinker, New York Times Co. v. U.S., Schenck) with their exact First Amendment clause and core constitutional test or holding.",
+          "hint": "Separate Establishment, Free Exercise, symbolic school speech, prior restraint on press, and wartime danger limits.",
+          "answer": "Engel v. Vitale (1962): Establishment Clause — barred state-written voluntary school prayer. Wisconsin v. Yoder (1972): Free Exercise Clause — exempted Amish families from compulsory high school past 8th grade. Tinker v. Des Moines (1969): Free Speech — protected peaceful student armbands absent material and substantial disruption. New York Times Co. v. U.S. (1971): Freedom of the Press — heavy presumption against prior restraint (Pentagon Papers). Schenck v. U.S. (1919): Free Speech — upheld WWI anti-draft leaflet convictions under 'clear and present danger' (later narrowed by Brandenburg's imminent lawless action test).",
+          "steps": [
+            "Never write just 'First Amendment'—always specify Establishment, Free Exercise, Free Speech, or Freedom of the Press."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Define selective incorporation under the Fourteenth Amendment Due Process Clause, and explain how Gideon v. Wainwright (1963) and McDonald v. Chicago (2010) exemplify it.",
+          "hint": "Recall which Bill of Rights amendment each case extended to bind state and local governments.",
+          "answer": "Selective incorporation is the Supreme Court's case-by-case process of binding state and local governments to fundamental Bill of Rights protections through the Fourteenth Amendment Due Process Clause. Gideon v. Wainwright (1963) incorporated the Sixth Amendment right to counsel, requiring states to provide attorneys for indigent felony defendants; McDonald v. Chicago (2010) incorporated the Second Amendment individual right to keep a handgun for self-defense against state and municipal bans.",
+          "steps": [
+            "Gideon = 6th Amend. counsel via 14th Due Process.",
+            "McDonald = 2nd Amend. self-defense arms via 14th Due Process."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u3-c3",
+          "see": "traps-and-models",
+          "prompt": "Explain the Fourth, Fifth, and Sixth Amendment protections for criminal suspects (exclusionary rule, Miranda warnings, right to counsel), and note how Dobbs v. Jackson Women's Health Organization (2022) reshaped substantive due process privacy doctrine.",
+          "hint": "Link Mapp (4th), Miranda (5th), Gideon (6th), and Dobbs overturning Roe (1973).",
+          "answer": "Fourth Amendment (Mapp v. Ohio): exclusionary rule bars unlawfully seized evidence from trial. Fifth Amendment (Miranda v. Arizona): suspects in custody undergoing interrogation must be warned of silence and counsel rights to guard against compelled self-incrimination. Sixth Amendment (Gideon): right to appointed counsel and speedy jury trial. On substantive due process/privacy: Dobbs v. Jackson Women's Health Organization (2022) overturned Roe v. Wade (1973), holding the Constitution does not confer a right to abortion and returning regulation to states and voters, while substantive due process debates over unenumerated privacy rights continue.",
+          "steps": [
+            "Separate procedural trial protections (4th/5th/6th) from substantive due process privacy disputes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u3-c4",
+          "see": "what-to-know",
+          "prompt": "Explain how Brown v. Board of Education (1954), Martin Luther King Jr.'s conceptual argument in Letter from Birmingham Jail (1963), the Civil Rights Act of 1964, the Voting Rights Act of 1965, and Title IX (1972) advanced Equal Protection.",
+          "hint": "Trace judicial precedent -> grassroots nonviolent direct action -> landmark federal statutes.",
+          "answer": "Brown v. Board (1954) unanimously ruled under the Fourteenth Amendment Equal Protection Clause that segregated public schools are inherently unequal, rejecting Plessy in public education. Conceptually, King's Letter from Birmingham Jail defended organized nonviolent direct action against unjust segregation laws imposed on disenfranchised minorities to create urgent moral pressure for constitutional equality. Congress then enacted concrete statutory enforcement: the Civil Rights Act of 1964 (outlawing public-accommodation and employment discrimination), the Voting Rights Act of 1965 (banning literacy tests and deploying federal examiners), and Title IX of 1972 (barring sex discrimination in federally funded schools and athletics).",
+          "steps": [
+            "Connect judicial rulings, nonviolent social movements, and congressional statutes into one causal arc."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 3 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "usgov-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "A state legislature passes a law prohibiting peaceful political leafleting near state parks while allowing commercial flyers in the exact same areas. Explain which First Amendment principle is violated and contrast it with a valid time, place, and manner rule.",
+          "hint": "Check whether the restriction targets content/viewpoint or applies neutrally.",
+          "answer": "The law violates the First Amendment Free Speech Clause (via the Fourteenth Amendment) through unconstitutional content discrimination—targeting political speech while permitting commercial speech in a public forum. By contrast, a valid time, place, and manner regulation applies neutrally regardless of message (for instance, prohibiting all loudspeakers after 10 p.m. in public parks) and leaves ample alternative channels of communication.",
+          "steps": [
+            "Contrast content/viewpoint discrimination (presumptively invalid) against neutral time, place, and manner rules (valid)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u3-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain why Fourteenth Amendment Equal Protection challenges to racial classifications trigger 'strict scrutiny' rather than 'rational-basis review,' and cite one landmark required case applying Equal Protection to voting/redistricting.",
+          "hint": "Recall suspect classifications plus Baker v. Carr (1962) and Shaw v. Reno (1993).",
+          "answer": "Because racial classifications carry a profound history of invidious discrimination, courts treat race as a suspect classification under strict scrutiny—requiring the government to prove the classification is narrowly tailored to a compelling state interest. Under the Equal Protection Clause, Baker v. Carr (1962) made unequal district populations justiciable ('one person, one vote'), and Shaw v. Reno (1993) subjected bizarrely shaped districts drawn predominantly by race to strict scrutiny.",
+          "steps": [
+            "Define strict scrutiny (compelling interest + narrow tailoring).",
+            "Connect Equal Protection to Brown, Baker, and Shaw."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Civil liberties vs. civil rights reference",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Key Unit 3 doctrinal splits tested repeatedly on AP® U.S. Government.",
+          "head": [
+            "Doctrine",
+            "Constitutional anchor",
+            "Core landmark cases / laws"
+          ],
+          "rows": [
+            [
+              "Religion: Establishment vs. Free Exercise",
+              "1st Amend. (incorporated via 14th)",
+              "Engel (1962) bars state school prayer; Yoder (1972) protects Amish religious schooling exemption"
+            ],
+            [
+              "Speech & Press: Protected vs. Limited",
+              "1st Amend. (incorporated via 14th)",
+              "Tinker (1969) protects peaceful symbolic speech; NYT v. U.S. (1971) bars prior restraint; Schenck (1919) / Brandenburg (1969) define incitement limits"
+            ],
+            [
+              "Defendants' Procedural Rights",
+              "4th, 5th, 6th, 8th Amends. (via 14th Due Process)",
+              "Mapp (exclusionary rule), Miranda (custodial warnings), Gideon (1963, counsel for indigent felony defendants)"
+            ],
+            [
+              "Equal Protection & Civil Rights",
+              "14th Amend. Equal Protection + Commerce/15th enforcement",
+              "Brown (1954), Civil Rights Act (1964), Voting Rights Act (1965), Title IX (1972), Baker (1962), Shaw (1993)"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "usgov-review-u3-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 3 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that the First Amendment prevents private employers or private social-media platforms from moderating speech.",
+          "fix": "The Bill of Rights and Fourteenth Amendment restrict GOVERNMENT action (federal, state, and local actors such as public schools and police)—not private companies or private schools."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing Due Process incorporation (Gideon, McDonald) with Equal Protection civil rights (Brown, Shaw).",
+          "fix": "Extending a Bill of Rights liberty to bind states = Fourteenth Amendment Due Process Clause. Challenging unequal group treatment or discriminatory racial districts = Fourteenth Amendment Equal Protection Clause."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence distinguishing protected student speech from punishable disruption under Tinker:",
+          "text": "Under Tinker v. Des Moines (1969), public school administrators may not censor peaceful student symbolic speech merely because it provokes political disagreement; discipline is constitutional only when the expression causes or reasonably forecasts a material and substantial disruption to classroom order."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 3 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A state arrests a felony suspect, denies his request for a court-appointed lawyer because he cannot afford private fees, and convicts him after trial. Identify the exact constitutional violation and controlling Supreme Court precedent.",
+          "answer": "The state violated the Sixth Amendment right to assistance of counsel, selectively incorporated against states via the Fourteenth Amendment Due Process Clause under Gideon v. Wainwright (1963).",
+          "steps": [
+            "Name the Sixth Amendment right to counsel.",
+            "Specify selective incorporation through the Fourteenth Amendment Due Process Clause.",
+            "Cite Gideon v. Wainwright (1963)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "SCOTUS Comparison workshop",
+              "ref": "test:fr-scotus-comparison"
+            },
+            {
+              "label": "Master documents & 14 SCOTUS cases guide",
+              "ref": "guide:foundational-documents-and-cases"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

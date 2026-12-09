@@ -1,0 +1,496 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Statecraft, Commerce, and Ideology Across Periods",
+  "author": "eh-mixed-author",
+  "directions": "Timed mixed multiple-choice practice set spanning multiple AP® European History periods and themes: 20 stimulus-based four-choice questions in 20 minutes. No calculator is permitted. Record raw points by unit only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "eh-mixed-1-f1",
+      "alt": "Schematic diagram titled Atlantic Commercial System and Mercantilist Flows (c. 1700–1780) connecting Western Europe (Bristol, Nantes, Seville) sending textiles, metalware, and firearms to West and Central Africa, the Middle Passage forcibly transporting enslaved Africans to the Caribbean and Americas, and American plantations shipping sugar, silver, tobacco, coffee, and cotton back to Europe.",
+      "caption": "Schematic diagram of Atlantic triangular trade and mercantilist commodity networks, c. 1700–1780."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-mixed-1-s1",
+      "title": "Visual Diagram: Atlantic Commercial System and Mercantilist Flows (c. 1700–1780)",
+      "text": "Note: Schematic representation of the triangular Atlantic commercial network linking European port cities, West African coastal forts, and Caribbean/American plantations.",
+      "figureIds": [
+        "eh-mixed-1-f1"
+      ]
+    },
+    {
+      "id": "eh-mixed-1-s2",
+      "title": "Liminal Historical Summary: Concordat of Bologna (1516) & Peace of Augsburg (1555)",
+      "text": "Context: Church-state agreements in France (1516) and the Holy Roman Empire (1555).\n\nConcordat of Bologna (1516): Pope Leo X granted French King Francis I the right to nominate French bishops and abbots in exchange for papal collection of first-year ecclesiastical revenues (annates), giving the French crown decisive administrative leverage over a loyal Catholic church.\n\nPeace of Augsburg (1555): Ended the Schmalkaldic Wars in the Holy Roman Empire by recognizing territorial princes' right to establish either Catholicism or Lutheranism within their principalities."
+    },
+    {
+      "id": "eh-mixed-1-s3",
+      "title": "Liminal Historical Summary: Baron d'Holbach & Salon Culture (1770s)",
+      "text": "Context: Enlightenment salon culture in Paris and Scotland, 1770s.\n\nLiminal historical note: While Voltaire favored rational deism and constitutional checks, radical salon hosts like Baron d'Holbach (The System of Nature, 1770) rejected organized religion entirely as superstition, while Scottish skeptic David Hume questioned whether human reason could prove miracles or absolute metaphysical causation."
+    },
+    {
+      "id": "eh-mixed-1-s4",
+      "title": "Liminal Historical Summary: Olympe de Gouges & Revolutionary Women's Clubs (1791–1793)",
+      "text": "Context: National Convention Deputy Jean-Baptiste Amar, Paris, October 1793.\n\nParisian working-class and intellectual women had participated prominently in bread protests, legislative galleries, and groups such as the Society of Revolutionary Republican Women before the Jacobin National Convention outlawed women's political associations in October 1793. Speaking for the Committee of General Security to justify the ban, Deputy Amar contended that women were unsuited for elevated political deliberation and that nature destined them for domestic duties, childcare, and nurturing civic virtue within the private household."
+    },
+    {
+      "id": "eh-mixed-1-s5",
+      "title": "Public-Domain Excerpt: Thomas Robert Malthus, An Essay on the Principle of Population (1798)",
+      "text": "Context: Writing amid rapid British population growth and wartime grain inflation, clergyman and political economist Thomas Malthus challenged Enlightenment optimism about boundless human improvement.\n\n\"Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio... By that law of our nature which makes food necessary to the life of man, the effects of these two unequal powers must be kept equal. This implies a strong and constantly operating check on population from the difficulty of subsistence.\""
+    },
+    {
+      "id": "eh-mixed-1-s6",
+      "title": "Liminal Illustrative Historical Summary: World War I Total-War Economic Mobilization (1914–1918)",
+      "text": "Context: Economic agencies in wartime Germany and Great Britain, 1914–1918.\n\nLiminal historical summary: During World War I, belligerent governments suspended nineteenth-century laissez-faire assumptions to coordinate industry, food distribution, and public morale. Germany's War Raw Materials Board (directed initially by industrialist Walther Rathenau) and Britain's Ministry of Munitions (under David Lloyd George) allocated steel, rationed bread and coal, restricted strikes, and deployed mass propaganda posters to sustain total war."
+    },
+    {
+      "id": "eh-mixed-1-s7",
+      "title": "Liminal Historical Summary: Treaty of Westphalia Diplomatic Clauses (1648)",
+      "text": "Context: Concluding thirty years of religious and dynastic bloodshed across Central Europe, delegates at Munster and Osnabruck codified a new European diplomatic order.\n\nSummary of key terms: Confirmed the sovereignty of imperial estates to make foreign alliances not directed against the emperor, extended Peace of Augsburg religious rights to Calvinists alongside Catholics and Lutherans, and formally recognized the independence of the United Provinces (Dutch Republic) and Swiss Confederation."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-mixed-1-mc01",
+              "prompt": "How did European port cities such as Bristol, Liverpool, and Nantes accumulate capital through the Atlantic system shown in the diagram?",
+              "choices": [
+                "Through maritime shipping, marine insurance, and colonial sugar re-exports",
+                "By trading overland with Russia while closing Atlantic port harbors",
+                "By importing finished factory textiles from West African industrial cities",
+                "By banning enslaved labor across Caribbean sugar and tobacco islands"
+              ],
+              "key": "A",
+              "rationale": "Atlantic slave-trading and plantation commerce enriched European banking, shipbuilding, insurance firms (such as Lloyd's of London), and sugar-refining ports across Britain and France.",
+              "distractorNotes": {
+                "B": "Atlantic maritime trade surpassed traditional Baltic and overland networks in growth during the seventeenth and eighteenth centuries.",
+                "C": "Europe exported manufactured textiles, hardware, and firearms TO West Africa in exchange for captives and raw commodities.",
+                "D": "European Atlantic profits relied heavily on chattel slavery across Caribbean and American plantations until nineteenth-century abolition."
+              },
+              "topics": [
+                "EH.3.MERCANTILISM_GLOBAL_TRADE"
+              ],
+              "stimulusId": "eh-mixed-1-s1"
+            },
+            {
+              "id": "eh-mixed-1-mc02",
+              "prompt": "Which European power emerged from the Seven Years' War (1756–1763) controlling the largest share of the Atlantic and Indian Ocean commercial system?",
+              "choices": [
+                "Habsburg Austria, seizing France's Caribbean sugar colonies",
+                "Sweden, establishing a global naval monopoly across the Atlantic",
+                "Great Britain, winning French Canada and dominance in India",
+                "Bourbon Spain, annexing both British North America and Dutch Java"
+              ],
+              "key": "C",
+              "rationale": "Under the 1763 Treaty of Paris, Britain gained French Canada, eastern Louisiana, several Caribbean islands, and decisive commercial-military supremacy over France in Bengal and South Asia.",
+              "distractorNotes": {
+                "A": "Austria fought primarily in Central Europe to regain Silesia from Prussia without capturing Caribbean sugar colonies.",
+                "B": "Sweden had lost Great Power status decades earlier in the Great Northern War against Russia.",
+                "D": "Spain lost Florida to Britain in 1763 (gaining western Louisiana from France as compensation) rather than seizing British America."
+              },
+              "topics": [
+                "EH.5.GLOBAL_MARKETS_SEVEN_YEARS"
+              ],
+              "stimulusId": "eh-mixed-1-s1"
+            },
+            {
+              "id": "eh-mixed-1-mc03",
+              "prompt": "Which demographic impact did the Middle Passage link shown in the diagram inflict on West and Central African societies between 1500 and 1800?",
+              "choices": [
+                "Voluntary migration of European serfs settling across West African plantations",
+                "Severe regional depopulation, skewed gender ratios, and firearm-fueled wars",
+                "Rapid industrialization of West African ports with steam railways by 1750",
+                "Complete abolition of coastal kingdoms in favor of peaceful equality"
+              ],
+              "key": "B",
+              "rationale": "Forcibly extracting ten to twelve million Africans—disproportionately young men—disrupted household demographics and incentivized coastal states trading European firearms to raid inland neighbors.",
+              "distractorNotes": {
+                "A": "European populations did not migrate as serfs to West Africa; forced migration moved Africans across the Atlantic.",
+                "C": "Steam railways did not exist anywhere in the world in 1750.",
+                "D": "Some coastal African kingdoms expanded militarily through firearm imports while destabilizing interior societies through raiding."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "stimulusId": "eh-mixed-1-s1"
+            },
+            {
+              "id": "eh-mixed-1-mc04",
+              "prompt": "Why did the 1516 Concordat of Bologna give King Francis I little political incentive to break with the Roman Catholic Church later during the Reformation?",
+              "choices": [
+                "The papacy had already moved the papal court to Paris before 1516.",
+                "He already controlled French bishop appointments and church wealth.",
+                "Francis I had converted to Lutheranism before signing the Concordat.",
+                "France lacked any wealthy bishops or monastic estates worth taxing."
+              ],
+              "key": "B",
+              "rationale": "Unlike German princes or Henry VIII who broke with Rome partly to seize clerical control and wealth, the Valois monarchy already nominated French bishops under the 1516 Concordat.",
+              "distractorNotes": {
+                "A": "The Avignon Papacy had ended more than a century earlier in 1377; the papacy remained firmly in Rome.",
+                "C": "The Concordat of Bologna was signed in 1516—a year before Luther's Ninety-Five Theses—and Francis I remained Catholic.",
+                "D": "The French Catholic Church was immensely wealthy, and the Concordat let the king direct its richest appointments to loyal nobles."
+              },
+              "topics": [
+                "EH.1.NEW_MONARCHIES_STATECRAFT"
+              ],
+              "stimulusId": "eh-mixed-1-s2"
+            },
+            {
+              "id": "eh-mixed-1-mc05",
+              "prompt": "What political pattern connected both the 1516 Concordat of Bologna in France and the 1555 Peace of Augsburg in Germany?",
+              "choices": [
+                "Secular monarchs and princes widened state authority over territorial churches.",
+                "Both treaties established Calvinism as Europe's sole protected Christian faith.",
+                "Both settlements abolished secular kingship in favor of papal rule.",
+                "Both agreements granted modern individual freedom of religion to subjects."
+              ],
+              "key": "A",
+              "rationale": "Whether staying Catholic (France) or legalizing Lutheran options (German states), sixteenth-century rulers expanded secular territorial control over ecclesiastical appointments, wealth, and religious uniformity.",
+              "distractorNotes": {
+                "B": "Calvinism was explicitly excluded from the 1555 Peace of Augsburg and persecuted in Valois France.",
+                "C": "Both agreements expanded secular dynastic power rather than restoring medieval papal supremacy.",
+                "D": "Neither settlement granted individual freedom of conscience; rulers decided institutional church alignment for their realms."
+              },
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS"
+              ],
+              "stimulusId": "eh-mixed-1-s2"
+            },
+            {
+              "id": "eh-mixed-1-mc06",
+              "prompt": "Why did Habsburg Emperor Charles V reluctantly accept the 1555 Peace of Augsburg despite his lifelong desire for Catholic unity?",
+              "choices": [
+                "Spain's American silver mines had already run dry by the late 1540s.",
+                "Pope Paul IV commanded Charles V to recognize Lutheran princes legally.",
+                "Wars with France and the Ottomans drained imperial Habsburg armies.",
+                "Charles V converted to Lutheranism after hearing Martin Luther at Worms."
+              ],
+              "key": "C",
+              "rationale": "Overstretched fighting Valois France in Italy, Ottoman armies in Hungary and the Mediterranean, and allied German Lutheran princes, Charles V accepted Augsburg and abdicated in 1556.",
+              "distractorNotes": {
+                "A": "Potosi silver production actually surged sharply beginning in the late 1540s.",
+                "B": "The papacy strongly objected to Augsburg's legal concessions to Lutheran rulers.",
+                "D": "Charles V remained a devout Catholic who condemned Luther at the 1521 Diet of Worms and retired to a Spanish monastery."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-mixed-1-s2"
+            },
+            {
+              "id": "eh-mixed-1-mc07",
+              "prompt": "What does the divergence between Voltaire's deism and Baron d'Holbach's atheism demonstrate about the eighteenth-century Enlightenment?",
+              "choices": [
+                "Enlightenment philosophes unanimously backed atheist revolution against kings.",
+                "Enlightenment writers upheld traditional medieval scholastic theology.",
+                "Parisian salons admitted orthodox Catholic clerics to philosophical debates.",
+                "Enlightenment thinkers shared critical inquiry yet held diverse views on religion."
+              ],
+              "key": "D",
+              "rationale": "Far from forming a single dogma, the Enlightenment spanned moderate Christian reformers, constitutional deists like Voltaire and Montesquieu, Scottish skeptics like Hume, and radical materialists like d'Holbach.",
+              "distractorNotes": {
+                "A": "Voltaire famously argued against atheism ('If God did not exist, it would be necessary to invent him') and preferred enlightened monarchy to revolution.",
+                "B": "Philosophes across all wings broke with medieval scholastic appeals to blind scriptural or Aristotelian authority.",
+                "C": "Salons actively hosted secular philosophes, foreign visitors, and daring manuscripts outside clerical university control."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-mixed-1-s3"
+            },
+            {
+              "id": "eh-mixed-1-mc08",
+              "prompt": "How did Voltaire and Montesquieu evade strict French royal censors when publishing sharp critiques of church and crown?",
+              "choices": [
+                "Through satirical fiction, foreign letters, and Dutch or Swiss presses",
+                "By waiting until Britain abolished French censorship in 1763",
+                "By relying on oral peasant ballads rather than printed pamphlets",
+                "By printing pamphlets directly on King Louis XV's private palace press"
+              ],
+              "key": "A",
+              "rationale": "Works such as Montesquieu's Persian Letters (framing satire through foreign travelers) and Voltaire's Candide were printed in freer Amsterdam or Geneva presses and smuggled widely into France.",
+              "distractorNotes": {
+                "B": "Britain had no authority over French domestic press censorship after the Seven Years' War.",
+                "C": "Enlightenment culture was overwhelmingly print-driven, relying on books, pamphlets, journals, and clandestinely distributed editions.",
+                "D": "French royal censors banned Diderot's Encyclopedia and arrested writers in the Bastille rather than printing radical tracts."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-mixed-1-s3"
+            },
+            {
+              "id": "eh-mixed-1-mc09",
+              "prompt": "Why did David Hume's empirical skepticism represent a challenging edge of Enlightenment philosophy?",
+              "choices": [
+                "He defended witch trials as reliable empirical legal proceedings.",
+                "He urged Scottish universities to ban Newtonian physics and chemistry.",
+                "He insisted royal divine right was proved mathematically by geometry.",
+                "He questioned whether habit can prove miracles or causality."
+              ],
+              "key": "D",
+              "rationale": "Pushing John Locke's empiricism to its logical limit, Hume showed that we observe constant conjunction rather than unbreakable causal necessity—challenging both traditional religious miracles and naive rationalist certainty (awaking Immanuel Kant from his 'dogmatic slumber').",
+              "distractorNotes": {
+                "A": "Hume's skepticism undermined belief in supernatural witchcraft and miraculous testimony completely.",
+                "B": "Hume belonged to the vibrant Scottish Enlightenment alongside Adam Smith and embraced observational natural science.",
+                "C": "Hume critiqued both divine-right claims and unhistorical social-contract myths through pragmatic empiricism."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM",
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-mixed-1-s3"
+            },
+            {
+              "id": "eh-mixed-1-mc10",
+              "prompt": "What paradox of the radical Jacobin Republic (1793–1794) is directly exposed by Deputy Amar's justification for banning women's clubs?",
+              "choices": [
+                "Jacobins armed female combat battalions while stripping women of inheritance rights.",
+                "Radicals invoked democratic equality while confining women to private domesticity.",
+                "Deputies restricted Parisian political clubs to propertied royalist noblewomen.",
+                "Jacobins suppressed women's clubs for opposing revolutionary grain-price ceilings."
+              ],
+              "key": "B",
+              "rationale": "Echoing Rousseau's gendered separate-spheres ideals, male Jacobins feared outspoken working-class women activists (like Pauline Leon and Claire Lacombe), silencing women's clubs while executing Olympe de Gouges.",
+              "distractorNotes": {
+                "A": "The revolutionary National Convention barred women from military service and instead had expanded equal inheritance for daughters in 1791–1793.",
+                "C": "Jacobins actively suppressed royalist aristocrats and banned all women's political societies, including radical sans-culotte women's clubs.",
+                "D": "Working-class women's clubs such as the Society of Revolutionary Republican Women actually championed strict grain-price ceilings (the Law of the Maximum)."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-mixed-1-s4"
+            },
+            {
+              "id": "eh-mixed-1-mc11",
+              "prompt": "Which group of urban Parisian wage earners and small shopkeepers formed the radical street backbone of the 1792–1794 Revolution?",
+              "choices": [
+                "Conservative British Tories backing Edmund Burke's political pamphlets",
+                "Refractory Catholic bishops opposing the Civil Constitution of the Clergy",
+                "Emigre aristocrats demanding restoration of Louis XVI's Versailles court",
+                "The sans-culottes demanding bread price controls and direct democracy"
+              ],
+              "key": "D",
+              "rationale": "Named for wearing long working trousers instead of aristocratic knee-breeches (culottes), the sans-culottes pressured the National Convention to abolish monarchy, enact the Law of the Maximum, and prosecute hoarders.",
+              "distractorNotes": {
+                "A": "British Tories fiercely opposed radical French republicanism and fought revolutionary France.",
+                "B": "Refractory Catholic priests resisted revolutionary church policies, especially in rural western France.",
+                "C": "Emigre nobles fled France and sought foreign monarchical invasion to crush the Revolution."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-mixed-1-s4"
+            },
+            {
+              "id": "eh-mixed-1-mc12",
+              "prompt": "How did Napoleon's 1804 Civil Code treat the gender boundary articulated by Deputy Amar in 1793?",
+              "choices": [
+                "It reversed Amar's stance by granting French women equal voting and office rights.",
+                "It legalized women's revolutionary political clubs across French departments.",
+                "It codified husbands' legal dominance over family property and divorce.",
+                "It replaced civil marriage with medieval noble dowry tribunals."
+              ],
+              "key": "C",
+              "rationale": "Building directly on the conservative gender rollback begun in 1793, the Napoleonic Code stripped away revolutionary equal-divorce and inheritance gains, subordinating wives legally to their husbands.",
+              "distractorNotes": {
+                "A": "French women did not win national voting rights until 1944, more than a century after Napoleon.",
+                "B": "Napoleon suppressed independent political clubs and opposition newspapers tightly for both men and women.",
+                "D": "Napoleon retained secular civil marriage while strengthening patriarchal authority inside the family."
+              },
+              "topics": [
+                "EH.5.NAPOLEON_EMPIRE_REFORMS"
+              ],
+              "stimulusId": "eh-mixed-1-s4"
+            },
+            {
+              "id": "eh-mixed-1-mc13",
+              "prompt": "How did British policymakers apply Thomas Malthus's population argument in the excerpt during the 1830s?",
+              "choices": [
+                "To enact universal state old-age pensions across British industrial towns",
+                "To redistribute aristocratic landed estates equally to landless factory hands",
+                "To create generous child stipends encouraging larger working-class families",
+                "To justify the harsh 1834 Poor Law restricting relief to grim workhouses"
+              ],
+              "key": "D",
+              "rationale": "Accepting Malthus's warning that generous parish handouts simply encouraged higher birthrates and worse famine, classical liberals designed the 1834 Poor Law Amendment Act to make workhouse relief harsher than the lowest wage.",
+              "distractorNotes": {
+                "A": "State old-age pensions appeared in Britain only over seventy years later under the 1908–1911 Liberal reforms.",
+                "B": "British classical liberals fiercely defended private property and never proposed confiscating aristocratic estates.",
+                "C": "Malthus explicitly argued that generous subsidies to poor families accelerated unsustainable population growth."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-mixed-1-s5"
+            },
+            {
+              "id": "eh-mixed-1-mc14",
+              "prompt": "Why did nineteenth-century Western Europe ultimately avoid the permanent Malthusian famine trap predicted in 1798?",
+              "choices": [
+                "Parliament prohibited European families from having more than one child.",
+                "Western Europe abandoned industrial factories to return to subsistence serfdom.",
+                "Railways, steamships, chemical fertilizers, and smaller families lifted food output.",
+                "European populations declined steadily across each decade between 1800 and 1900."
+              ],
+              "key": "C",
+              "rationale": "Although the 1845–1852 Irish Potato Famine showed tragic vulnerability, global grain imports via steamship/rail, agricultural chemistry, and late nineteenth-century family planning broke the Malthusian ceiling across industrial Europe.",
+              "distractorNotes": {
+                "A": "Declining family sizes in the late 1800s resulted from voluntary middle- and working-class choices rather than state one-child bans.",
+                "B": "Industrial productivity and global food markets—not returning to serfdom—expanded food supply per capita.",
+                "D": "European population more than doubled during the nineteenth century even as average living standards rose after 1850."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES",
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "eh-mixed-1-s5"
+            },
+            {
+              "id": "eh-mixed-1-mc15",
+              "prompt": "Which catastrophic mid-nineteenth-century crisis inside the United Kingdom exposed the human toll of dogmatic laissez-faire indifference inspired in part by Malthusian views?",
+              "choices": [
+                "The 1572 St. Bartholomew's Day Massacre in Renaissance Paris",
+                "The Great Irish Famine (1845–1852) killing one million people",
+                "The 1929 New York stock-market crash sparking Weimar bank failures",
+                "The 1666 Great Fire of London destroying medieval wooden guild halls"
+              ],
+              "key": "B",
+              "rationale": "When potato blight destroyed Irish peasants' primary subsistence crop, London officials hesitated to provide direct food relief for fear of distorting markets, contributing to one million deaths and over a million emigrants.",
+              "distractorNotes": {
+                "A": "The St. Bartholomew's Day Massacre was a sixteenth-century French religious conflict.",
+                "C": "The 1929 Depression occurred in the twentieth century, eighty years after the Irish Famine.",
+                "D": "The Great Fire of London occurred in 1666, more than a century before Malthus wrote."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-mixed-1-s5"
+            },
+            {
+              "id": "eh-mixed-1-mc16",
+              "prompt": "How did World War I 'total war' institutions like Germany's War Raw Materials Board and Britain's Ministry of Munitions alter European economic thinking?",
+              "choices": [
+                "They normalized large-scale state economic planning.",
+                "They suspended national taxation to let private charities finance armies.",
+                "They dismantled central ministries in favor of unregulated laissez-faire trade.",
+                "They abolished trade unions across democratic Britain and France."
+              ],
+              "key": "A",
+              "rationale": "Managing munitions, rationing, labor, and rail logistics showed both democratic reformers and authoritarian planners (including Lenin and later fascist leaders) how aggressively states could direct modern economies.",
+              "distractorNotes": {
+                "B": "Warring states raised income taxes steeply and sold massive war bonds to pay for industrial warfare.",
+                "C": "Total war suspended nineteenth-century laissez-faire principles dramatically to mobilize every factory and worker.",
+                "D": "Democratic governments actually cooperated closely with mainstream labor leaders to maintain wartime munitions production."
+              },
+              "topics": [
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION"
+              ],
+              "stimulusId": "eh-mixed-1-s6"
+            },
+            {
+              "id": "eh-mixed-1-mc17",
+              "prompt": "Which British wartime naval measure severely worsened civilian hunger inside Germany—known as the 'Turnip Winter' of 1916–1917—and accelerated Germany's collapse?",
+              "choices": [
+                "Russian naval control of the Atlantic Ocean starving Hamburg ports",
+                "Britain's invasion and occupation of Berlin in autumn 1915",
+                "The Royal Navy blockade cutting off food and fertilizer imports",
+                "Germany's voluntary embargo halting domestic rye and potato harvests"
+              ],
+              "key": "C",
+              "rationale": "Britain's tight maritime blockade choked off overseas grain, nitrates, and fats, provoking severe civilian malnutrition, bread strikes, and Germany's fatal gamble on unrestricted submarine warfare in 1917.",
+              "distractorNotes": {
+                "A": "The Imperial Russian Navy remained bottled up inside the Baltic and Black Seas rather than commanding the Atlantic.",
+                "B": "Allied troops never invaded Berlin during World War I; Germany asked for an armistice in November 1918 while fighting outside its borders.",
+                "D": "Germany desperately tried to maximize domestic food output via ersatz substitutes rather than halting farming."
+              },
+              "topics": [
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION"
+              ],
+              "stimulusId": "eh-mixed-1-s6"
+            },
+            {
+              "id": "eh-mixed-1-mc18",
+              "prompt": "Why did Germany's decision to resume unrestricted submarine warfare in early 1917 prove strategically decisive?",
+              "choices": [
+                "It drew the United States into the war alongside Britain and France.",
+                "It forced Britain to surrender its Royal Navy within three weeks.",
+                "It persuaded Tsar Nicholas II to ally with Kaiser Wilhelm II.",
+                "It ended trench warfare quickly by forcing France to exit the war."
+              ],
+              "key": "A",
+              "rationale": "Combined with the intercepted Zimmermann Telegram, German U-boat attacks on merchant ships brought fresh American troops, credit, and industrial supplies into the Entente—tipping the Western Front balance decisively in 1918.",
+              "distractorNotes": {
+                "B": "Allied convoy escorts overcame the U-boat threat and kept Britain supplied through 1918.",
+                "C": "Tsar Nicholas II abdicated in March 1917, and Russia remained at war with Germany until the Bolshevik Treaty of Brest-Litovsk.",
+                "D": "France endured mutinies in 1917 yet held the Western Front until American reinforcements arrived in 1918."
+              },
+              "topics": [
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION"
+              ],
+              "stimulusId": "eh-mixed-1-s6"
+            },
+            {
+              "id": "eh-mixed-1-mc19",
+              "prompt": "Why do diplomatic historians mark the 1648 Peace of Westphalia as the end of Europe's 'Age of Religious Wars'?",
+              "choices": [
+                "European states abandoned Christianity and became secular republics in 1648.",
+                "Secular state interest replaced religious crusades in European diplomacy.",
+                "European armies ceased fighting territorial wars after 1648.",
+                "Pope Innocent X gained binding arbitration over European royal treaties."
+              ],
+              "key": "B",
+              "rationale": "By legalizing Catholic, Lutheran, and Calvinist principalities and affirming independent state sovereignty despite papal protests, Westphalia inaugurated balance-of-power statecraft over pan-European religious wars.",
+              "distractorNotes": {
+                "A": "Established state churches persisted across Europe for centuries; secular state diplomacy replaced religious wars, not Christianity itself.",
+                "C": "Dynastic and commercial balance-of-power wars actually intensified under Louis XIV and eighteenth-century rivals.",
+                "D": "Pope Innocent X actually denounced the Peace of Westphalia in vain, illustrating the decline of papal diplomatic leverage."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-mixed-1-s7"
+            },
+            {
+              "id": "eh-mixed-1-mc20",
+              "prompt": "Which two rising powers benefited most strategically from the permanent fragmentation of the Holy Roman Empire confirmed at Westphalia?",
+              "choices": [
+                "The Italian Papal States annexing Bavaria and Saxony in 1648",
+                "Habsburg Spain regaining full sovereignty over the Dutch Republic",
+                "Poland-Lithuania consolidating absolute centralized control over Austria",
+                "Bourbon France in the west and Brandenburg-Prussia inside northern Germany"
+              ],
+              "key": "D",
+              "rationale": "With Habsburg imperial authority hollowed out across 300+ sovereign German states, France gained Alsace and continental primacy while ambitious Brandenburg-Prussia acquired eastern Pomerania and began its rise.",
+              "distractorNotes": {
+                "A": "The Papal States gained no German territory and lost diplomatic influence in the 1648 settlement.",
+                "B": "Westphalia forced Habsburg Spain to formally recognize the permanent independence of the Dutch Republic.",
+                "C": "Poland-Lithuania entered decades of devastating invasions ('the Deluge') and noble paralysis rather than dominating Austria."
+              },
+              "topics": [
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY"
+              ],
+              "stimulusId": "eh-mixed-1-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

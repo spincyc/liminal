@@ -1,0 +1,173 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Securing Spaces",
+  "author": "cybersecurity-author",
+  "summary": "Retrieval-first review of Unit 2: layered physical entry controls, fail-safe vs. fail-secure locks, UPS/HVAC/fire resilience, media sanitization, and facility monitoring.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all five recall checks from memory before reviewing the summary rules."
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Explain how an interlocked mantrap prevents tailgating and state where fail-safe versus fail-secure locks belong.",
+          "hint": "Separate life-safety human exits from unattended hardware cabinets.",
+          "answer": "An interlocked mantrap holds two doors in a small vestibule where the inner door cannot unlock until the outer door closes and the occupant completes a second identity check (often paired with weight sensors or cameras), stopping a second person from following closely behind a valid badge swipe. Fail-safe locks release automatically on power loss and belong on occupied human egress and emergency exit doors for life safety; fail-secure locks stay locked on power loss and belong on unattended server racks, wiring closets, or protected storage enclosures.",
+          "steps": [
+            "Mantraps enforce single-person authentication between interlocked doors, while lock failure modes balance safe human egress (fail-safe) against equipment security (fail-secure)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Calculate battery runtime for a 2,400 Wh UPS powering an 800 W rack, and explain why data centers pair UPS batteries with standby generators.",
+          "hint": "Divide watt-hours by continuous watts, then compare switchover time vs. fuel endurance.",
+          "answer": "Estimated battery runtime is 2,400 Wh / 800 W = 3 hours. Data centers pair UPS units with standby generators because a UPS delivers instantaneous, zero-interruption power to keep servers running through voltage sags and the generator's startup delay, while a fuel-powered generator sustains continuous electricity across multi-hour or multi-day grid outages.",
+          "steps": [
+            "UPS systems provide immediate zero-interruption bridging power while generators sustain multi-hour availability during prolonged grid failures."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u2-c3",
+          "see": "traps-and-patterns",
+          "prompt": "Why does magnetic degaussing fail to sanitize retired solid-state drives (SSDs), and what sanitization approaches work reliably instead?",
+          "hint": "Recall how flash memory stores charge compared with magnetic platters.",
+          "answer": "Degaussing disrupts magnetic fields on spinning hard-drive platters or tapes, whereas SSDs store bits as electrical charges inside NAND flash cells that are unaffected by magnetic fields. Reliable SSD sanitization uses cryptographic erase (destroying the internal media encryption key on an encrypted drive), built-in NVMe/ATA purge commands, or physical destruction (shredding or pulverizing the flash chips) with documented chain of custody.",
+          "steps": [
+            "Flash memory stores data electronically rather than magnetically, so reliable SSD retirement relies on cryptographic erase or physical destruction."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u2-c4",
+          "see": "traps-and-patterns",
+          "prompt": "Why do hot-aisle/cold-aisle containment and clean-agent fire suppression protect server-room availability better than open airflow and wet-pipe sprinklers?",
+          "hint": "Consider thermal recirculation and water damage to energized racks.",
+          "answer": "Hot-aisle/cold-aisle containment aligns server intakes along chilled cold aisles and isolates hot exhaust air in separate aisles so heated exhaust cannot recirculate into equipment intakes and cause overheating shutdowns. Clean-agent fire suppression extinguishes electrical fires quickly using non-conductive, residue-free gas without shorting out and destroying energized servers as wet-pipe water sprinklers would.",
+          "steps": [
+            "Separating exhaust heat stabilizes hardware operating temperatures, and clean-agent suppression extinguishes electrical fires without conductive water damage."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how correlating badge-access logs, door-ajar alarms, and CCTV footage exposes physical intrusions that badge logs alone would miss.",
+          "hint": "Think about propped doors and tailgating behind a valid swipe.",
+          "answer": "Badge logs capture only credential swipes, so they look normal when an intruder follows behind an employee (tailgating) or walks through a propped door. Correlating badge logs with door-ajar alarms flags unlatched entry points, and reviewing synchronized CCTV footage at those timestamps exposes multiple people entering on one swipe or entries with no matching badge event.",
+          "steps": [
+            "Cross-referencing credential logs with physical door sensors and video confirms actual entry counts and detects propped-door bypasses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Concentric physical zones and environmental continuity",
+          "text": "Progress from outer perimeter barriers (fences, bollards, lighting) through staffed reception and mantraps to locked racks. Protect availability with redundant power (UPS + generator), HVAC humidity/temperature control, and clean-agent fire suppression."
+        },
+        {
+          "type": "table",
+          "caption": "Media sanitization and physical monitoring overview.",
+          "head": [
+            "Stage",
+            "Effective safeguard",
+            "Primary threat mitigated"
+          ],
+          "rows": [
+            [
+              "Active use",
+              "Asset inventory, locked racks, port locks, privacy screens",
+              "Hardware theft, rogue USB devices, shoulder surfing"
+            ],
+            [
+              "Monitoring",
+              "Badge logs, held-open sensors, CCTV, tamper seals",
+              "Tailgating and covert hardware tampering"
+            ],
+            [
+              "Disposal",
+              "Purge, cryptographic erase, degauss (HDD), shred + chain of custody",
+              "Data remanence on retired drives"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-patterns",
+      "title": "Common traps and patterns",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Treating a quick OS format or emptying the recycle bin as media sanitization before selling retired hardware.",
+          "fix": "Quick formats clear file indexes only; require full purge, cryptographic erase, or physical destruction with custody records."
+        },
+        {
+          "type": "trap",
+          "text": "Installing fail-secure locks on occupied building emergency exit doors.",
+          "fix": "Human egress doors must fail safe on power loss to preserve life safety."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked conceptual example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A branch wiring closet has a propped badge door, no UPS, and retired unencrypted drives awaiting pickup. Prioritize three immediate physical remediations.",
+          "answer": "(1) Remove the door prop immediately, repair the closer, and enable held-open door alarms with badge-and-camera logging to restore physical access control. (2) Lock the retired unencrypted drives inside secure custody immediately and complete documented sanitization (full purge or physical shredding with chain of custody) before disposal to prevent data remanence exposure. (3) Install a properly sized UPS on the closet's network switches and gateway equipment to prevent sudden outages and hardware damage during power dips.",
+          "steps": [
+            "Removing door props with held-open alerting restores perimeter control, adding a UPS stabilizes hardware availability, and securing plus sanitizing retired drives closes immediate confidentiality exposure."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Unit 2 test key",
+              "ref": "key:unit-2"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

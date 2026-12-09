@@ -1,0 +1,488 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Unit economics, legal forms, cash flow, and continuity",
+  "author": "bpf-author",
+  "directions": "Complete all 20 multiple-choice questions across Units 1–4 in 24 minutes (exam pace). A four-function calculator is permitted; no formula sheet is provided. Unit 5 is not tested on mixed sets. Record raw points only.",
+  "figures": [
+    {
+      "id": "bpf-mixed-3-f1",
+      "alt": "Grouped vertical bar chart for PetPantry Treat Box comparing CAC and LTV in dollars from $0 to $300 across three channels: Email Referral (CAC $20, LTV $180), Paid Social (CAC $75, LTV $240), and Retail Pop-Up (CAC $120, LTV $210).",
+      "caption": "PetPantry Treat Box CAC and LTV across three subscriber acquisition channels."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-mixed-3-s1",
+      "title": "PetPantry Treat Box — Acquisition Economics Chart",
+      "text": "PetPantry sells a $30/month dog-treat subscription box at a 50% gross profit margin ($15 gross profit per box per month). Marketing compared CAC and lifetime gross profit (LTV) across three channels.",
+      "figureIds": [
+        "bpf-mixed-3-f1"
+      ]
+    },
+    {
+      "id": "bpf-mixed-3-s2",
+      "title": "SolarTent Gear — Venture Structure, Feasibility & Canvas",
+      "text": "Two engineers launch SolarTent Gear, manufacturing portable solar camp-lantern kits sold for $55 each ($30 variable cost, $11,000 monthly fixed overhead). They form a Multi-Member LLC to protect personal assets and run a paid pre-order test at regional camping expos before signing a 5-year factory lease."
+    },
+    {
+      "id": "bpf-mixed-3-s3",
+      "title": "CivicBike Urban Rentals — Personal Finance & Borrowing Snapshot",
+      "text": "A young engineer, Omar, earns $4,600/month net, saves $920/month (20%), and holds a $10,000 emergency-plus savings CD earning 5.0% compounded annually for 10 years. He is comparing a 48-month $16,000 auto loan at 6.0% APR ($376/mo) against a 72-month loan at 7.2% APR ($274/mo)."
+    },
+    {
+      "id": "bpf-mixed-3-s4",
+      "title": "ValleyView Nursery — Financial Statements & Cash Flow",
+      "text": "ValleyView Nursery generated $300,000 Revenue, $165,000 COGS, $85,000 Operating Expenses (including $15,000 depreciation), $6,000 Interest, and $8,000 Taxes (Net Income = $36,000). Year-end balance sheet: Current Assets $84,000, Property & Greenhouses $186,000, Current Liabilities $42,000, Long-Term Loan $78,000. During the year, AR rose $11,000, Inventory rose $8,000, and AP rose $4,000."
+    },
+    {
+      "id": "bpf-mixed-3-s5",
+      "title": "MetroMed Linen Services — Operations, HR & Continuity",
+      "text": "MetroMed launders surgical linens for 18 clinics across 45 plant employees. Over the past year, 9 workers departed (costing $4,000 each to replace), steam-ironing bottlenecks capped daily capacity at 800 bundles/shift (below 950 requested), and a single municipal water main feeds the entire plant without backup storage tanks."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 24,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–D) for each question.",
+          "items": [
+            {
+              "id": "bpf-mixed-3-mc01",
+              "prompt": "Using PetPantry's CAC vs. LTV bar chart, what are the LTV-to-CAC ratios for Email Referral and Paid Social?",
+              "choices": [
+                "9.0:1 for Email Referral and 3.2:1 for Paid Social",
+                "8.0:1 for Email Referral and 2.2:1 for Paid Social",
+                "9.0:1 for Email Referral and 1.75:1 for Paid Social",
+                "6.0:1 for Email Referral and 4.0:1 for Paid Social"
+              ],
+              "key": "A",
+              "rationale": "Email Referral LTV:CAC = $180 / $20 = 9.0:1. Paid Social LTV:CAC = $240 / $75 = 3.2:1 (both above the 3.0:1 benchmark).",
+              "distractorNotes": {
+                "B": "Subtracts CAC before dividing, reporting net return ratios instead of LTV:CAC.",
+                "C": "Reports Retail Pop-Up's ratio ($210 / $120 = 1.75:1) instead of Paid Social's ($240 / $75 = 3.2:1).",
+                "D": "Miscalculates both $180 / $20 (= 9.0) and $240 / $75 (= 3.2)."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-mixed-3-s1"
+            },
+            {
+              "id": "bpf-mixed-3-mc02",
+              "prompt": "With $15/month gross profit per PetPantry subscriber, how many months are required to recover Paid Social's $75 CAC?",
+              "choices": [
+                "2.5 months",
+                "5.0 months",
+                "8.0 months",
+                "16.0 months"
+              ],
+              "key": "B",
+              "rationale": "CAC Payback = $75 / $15 monthly gross profit = 5.0 months.",
+              "distractorNotes": {
+                "A": "Divides $75 CAC by full $30 subscription revenue rather than $15 monthly gross profit.",
+                "C": "Divides Retail Pop-Up's $120 CAC by $15 instead of Paid Social's $75 CAC.",
+                "D": "Computes total average Paid Social tenure ($240 LTV / $15) rather than CAC payback period."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-mixed-3-s1"
+            },
+            {
+              "id": "bpf-mixed-3-mc03",
+              "prompt": "Why does Retail Pop-Up ($120 CAC, $210 LTV → 1.75:1) pose a cash-flow risk if PetPantry scales it aggressively?",
+              "choices": [
+                "Retail booths automatically double manufacturing COGS on every dog biscuit in the box",
+                "Its LTV of $210 is lower than its $120 CAC, losing $90 per acquired subscriber",
+                "Pop-up booths legally prevent subscribers from renewing their monthly boxes online",
+                "Its 8-month payback ties up working capital and leaves thin margin above acquisition cost"
+              ],
+              "key": "D",
+              "rationale": "At $120 CAC and $15/month gross profit, Retail Pop-Up takes 8 months just to recoup acquisition spend and yields only 1.75:1, straining cash and overhead coverage.",
+              "distractorNotes": {
+                "A": "High booth rent and staffing inflate CAC rather than changing treat manufacturing COGS.",
+                "B": "LTV ($210) still exceeds CAC ($120) by $90, yet 1.75:1 is too thin to cover fixed overhead and slow payback strains cash.",
+                "C": "Pop-up subscribers still renew online; the issue is excessive upfront acquisition cost ($120)."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-mixed-3-s1"
+            },
+            {
+              "id": "bpf-mixed-3-mc04",
+              "prompt": "PetPantry segments dog owners into 'single-puppy households' versus 'multi-dog households' and offers a larger value box for multi-dog owners. Which segmentation base is applied?",
+              "choices": [
+                "Demographic household size and behavioral usage volume",
+                "Geographic climate-zone and corporate industry segmentation",
+                "Exclusive luxury distribution and price-skimming segmentation",
+                "Single-source supply-chain segmentation"
+              ],
+              "key": "A",
+              "rationale": "Household dog count reflects household composition (demographic) paired with heavier treat consumption rate (behavioral).",
+              "distractorNotes": {
+                "B": "Dog count per household does not segment buyers by regional climate or corporate industry code.",
+                "C": "Value-sizing for multi-dog households is segment-tailored product packaging, not luxury skimming.",
+                "D": "Supply-chain sourcing is an operations decision rather than a consumer market-segmentation variable."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-mixed-3-s1"
+            },
+            {
+              "id": "bpf-mixed-3-mc05",
+              "prompt": "PetPantry launches a seasonal holiday treat box priced 20% higher with gift wrapping for existing subscribers during Maturity. Which product life-cycle goal does this serve?",
+              "choices": [
+                "Harvesting cash during Decline by shutting down subscription renewals completely",
+                "Educating consumers for the first time about what commercial pet treats are",
+                "Refreshing mature demand and lifting average revenue per existing subscriber",
+                "Replacing direct-to-consumer subscriptions with below-cost wholesale liquidation"
+              ],
+              "key": "C",
+              "rationale": "Limited-edition seasonal variants stimulate engagement and expand revenue per customer during the Maturity stage.",
+              "distractorNotes": {
+                "A": "Launching seasonal add-ons expands engagement during Maturity rather than liquidating a dying product.",
+                "B": "Category-level awareness education belongs to Introduction, not seasonal extensions in Maturity.",
+                "D": "Premium gift wrapping raises rather than cuts per-box selling price."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-mixed-3-s1"
+            },
+            {
+              "id": "bpf-mixed-3-mc06",
+              "prompt": "How many $55 solar camp-lantern kits ($30 variable cost, $11,000 monthly fixed cost) must SolarTent Gear sell each month to break even?",
+              "choices": [
+                "200 kits",
+                "367 kits",
+                "440 kits",
+                "550 kits"
+              ],
+              "key": "C",
+              "rationale": "Contribution margin = $55 − $30 = $25/kit. Monthly break-even = $11,000 / $25 = 440 kits.",
+              "distractorNotes": {
+                "A": "Divides $11,000 fixed costs by the $55 selling price rather than the $25 contribution margin.",
+                "B": "Divides $11,000 fixed costs by the $30 variable cost rather than the $25 contribution margin.",
+                "D": "Divides $11,000 by $20 instead of $55 − $30 = $25 unit contribution margin."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-mixed-3-s2"
+            },
+            {
+              "id": "bpf-mixed-3-mc07",
+              "prompt": "Why does SolarTent Gear choose a Multi-Member LLC instead of a General Partnership before selling lithium-battery solar lanterns?",
+              "choices": [
+                "An LLC shields personal assets from liability while keeping pass-through taxes",
+                "An LLC guarantees that zero lithium batteries can ever overheat during camping trips",
+                "A General Partnership requires paying double corporate taxation on every distributed profit dollar",
+                "An LLC automatically provides free commercial product-liability insurance from state regulators"
+              ],
+              "key": "A",
+              "rationale": "Consumer electronics with lithium batteries carry product-liability exposure; an LLC separates personal wealth from business claims without C-Corporation double taxation.",
+              "distractorNotes": {
+                "B": "Legal structure limits personal financial liability but does not alter physical battery engineering safety.",
+                "C": "General partnerships use pass-through taxation; their main drawback here is unlimited personal liability.",
+                "D": "LLCs must still purchase commercial product-liability insurance separately."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-mixed-3-s2"
+            },
+            {
+              "id": "bpf-mixed-3-mc08",
+              "prompt": "What startup risk does SolarTent Gear reduce by testing paid pre-orders at camping expos BEFORE signing a 5-year factory lease?",
+              "choices": [
+                "Having to file federal pass-through tax returns for the Multi-Member LLC",
+                "Paying any variable solar-panel component costs once commercial shipments begin",
+                "Committing to multi-year fixed leases before proving buyers pay $55",
+                "Competing with rival lantern makers after the 5-year lease eventually begins"
+              ],
+              "key": "C",
+              "rationale": "Validating real purchase demand before signing a long-term fixed lease avoids getting trapped under heavy fixed costs if sales fall short of 440 kits/month.",
+              "distractorNotes": {
+                "A": "Testing demand before leasing does not change federal partnership/LLC tax filing obligations.",
+                "B": "Variable component costs still occur whenever lanterns are manufactured; pre-orders de-risk fixed lease commitments.",
+                "D": "Rivals can still enter the market; pre-orders test real demand and price acceptance before fixed lock-in."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-mixed-3-s2"
+            },
+            {
+              "id": "bpf-mixed-3-mc09",
+              "prompt": "On SolarTent Gear's Business Canvas, adding a 1-year free battery-swap warranty strengthens Value Propositions. Which other Canvas block must be updated simultaneously to keep the model realistic?",
+              "choices": [
+                "No other block changes because product warranties have zero financial or operational footprint",
+                "Customer Segments, by removing all campers who travel in summer months",
+                "Channels, by closing the direct online checkout page permanently",
+                "Cost Structure, by adding expected per-unit warranty replacement reserves"
+              ],
+              "key": "D",
+              "rationale": "Business Canvas coherence requires matching Value Proposition promises (warranty swaps) with corresponding Cost Structure reserves and Key Activities (returns handling).",
+              "distractorNotes": {
+                "A": "Every warranty promise requires replacement parts inventory, support workflow, and a Cost Structure reserve.",
+                "B": "Adding a warranty broadens buyer confidence rather than removing core summer campers.",
+                "C": "Warranties enhance conversion across existing channels rather than forcing channel closure."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-mixed-3-s2"
+            },
+            {
+              "id": "bpf-mixed-3-mc10",
+              "prompt": "When SolarTent collects 200 camper comments at expos alongside a published national outdoor-recreation participation report, which pairing accurately identifies both research types?",
+              "choices": [
+                "Expo comments are primary qualitative data; the trade report is secondary data",
+                "Expo camper comments are secondary data; the national participation report is primary data",
+                "Both inputs are secondary quantitative audits conducted by federal tax agencies",
+                "Both inputs are primary experiments proving 100% market capture at $55"
+              ],
+              "key": "A",
+              "rationale": "Direct buyer interviews collected by the founders are qualitative primary data; published industry participation figures are quantitative secondary data.",
+              "distractorNotes": {
+                "B": "Firsthand expo interviews are primary research, whereas published national reports are secondary.",
+                "C": "Neither expo interviews nor trade outdoor reports are federal tax audits.",
+                "D": "A published national report is secondary, and verbal comments alone do not prove 100% capture."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-mixed-3-s2"
+            },
+            {
+              "id": "bpf-mixed-3-mc11",
+              "prompt": "If Omar's $10,000 CD earns 5.0% compounded annually for 10 years, what is the balance at the end of Year 10, rounded to the nearest dollar? (Reference factors: (1.05)^5 ≈ 1.27628; (1.05)^10 ≈ 1.62889; (1.005)^10 ≈ 1.05114.)",
+              "choices": [
+                "$15,000",
+                "$15,513",
+                "$16,289",
+                "$17,103"
+              ],
+              "key": "C",
+              "rationale": "A = $10,000 × (1.05)^10 = $16,288.95 ≈ $16,289.",
+              "distractorNotes": {
+                "A": "Applies simple interest ($10,000 × (1 + 0.05 × 10) = $15,000) rather than annual compounding.",
+                "B": "Compounds for only 9 years instead of 10 full years ($10,000 × 1.05^9 = $15,513).",
+                "D": "Compounds for 11 years ($10,000 × 1.05^11 = $17,103) instead of 10 years."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-mixed-3-s3"
+            },
+            {
+              "id": "bpf-mixed-3-mc12",
+              "prompt": "Comparing Omar's two $16,000 auto-loan quotes (48 months at 6.0% = $376/mo vs. 72 months at 7.2% = $274/mo), approximately how much MORE total cash does Omar pay over the 72-month loan than the 48-month loan?",
+              "choices": [
+                "$102",
+                "$1,680",
+                "$2,048",
+                "$3,728"
+              ],
+              "key": "B",
+              "rationale": "48-month total payments = 48 × $376 = $18,048. 72-month total payments = 72 × $274 = $19,728. Extra total paid = $19,728 − $18,048 = $1,680.",
+              "distractorNotes": {
+                "A": "Reports the monthly payment difference ($376 − $274) rather than total payments over the full loan terms.",
+                "C": "Reports total interest on the 48-month loan ($18,048 − $16,000) instead of the difference between the two loans.",
+                "D": "Reports total interest on the 72-month loan ($19,728 − $16,000) without subtracting 48-month interest."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-mixed-3-s3"
+            },
+            {
+              "id": "bpf-mixed-3-mc13",
+              "prompt": "From ValleyView Nursery's statements ($84k CA, $186k Property, $42k CL, $78k LT Loan, $36k Net Income), what are its Current Ratio and Return on Equity (ROE)?",
+              "choices": [
+                "Current Ratio 2.25 and ROE 24.0%",
+                "Current Ratio 2.00 and ROE 24.0%",
+                "Current Ratio 2.00 and ROE 13.3%",
+                "Current Ratio 2.00 and ROE 12.0%"
+              ],
+              "key": "B",
+              "rationale": "Current Ratio = $84k / $42k = 2.00. Total Assets = $270k; Total Liabilities = $120k → Equity = $150k → ROE = $36k / $150k = 24.0%.",
+              "distractorNotes": {
+                "A": "Divides Total Assets ($270k) by Total Liabilities ($120k) instead of Current Assets ($84k) by Current Liabilities ($42k).",
+                "C": "Computes Return on Assets ($36k / $270k = 13.3%) rather than Return on Equity ($36k / $150k = 24.0%).",
+                "D": "Reports Net Profit Margin ($36k / $300k = 12.0%) instead of ROE ($36k / $150k = 24.0%)."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-mixed-3-s4"
+            },
+            {
+              "id": "bpf-mixed-3-mc14",
+              "prompt": "Reconciling ValleyView's $36,000 Net Income, $15,000 depreciation, and working-capital shifts (AR +$11,000, Inventory +$8,000, AP +$4,000), what was ValleyView's Operating Cash Flow?",
+              "choices": [
+                "$21,000",
+                "$36,000",
+                "$51,000",
+                "$66,000"
+              ],
+              "key": "B",
+              "rationale": "OCF = $36,000 + $15,000 − $11,000 − $8,000 + $4,000 = $36,000.",
+              "distractorNotes": {
+                "A": "Omits the $15,000 add-back for non-cash depreciation expense.",
+                "C": "Adds depreciation ($36k + $15k) while ignoring the −$15,000 net working-capital cash outflow.",
+                "D": "Adds the AR and Inventory increases instead of subtracting them when reconciling cash flow."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-mixed-3-s4"
+            },
+            {
+              "id": "bpf-mixed-3-mc15",
+              "prompt": "ValleyView buys a $30,000 delivery van with $6,000 cash down and a $24,000 bank loan. How does the balance sheet change immediately on purchase day?",
+              "choices": [
+                "Total Assets drop by $6,000 while Net Income immediately drops by $30,000",
+                "Total Assets rise by $30,000, Total Liabilities rise by $24,000, and Owner's Equity rises by $6,000",
+                "Total Assets rise by $24,000, Total Liabilities rise by $24,000, and Owner's Equity stays unchanged",
+                "Total Liabilities stay unchanged while Owner's Equity drops by $24,000"
+              ],
+              "key": "C",
+              "rationale": "Assets: +$30k Van − $6k Cash = +$24k net. Liabilities: +$24k Loan. Accounting identity A = L + E stays balanced with $0 change in Equity.",
+              "distractorNotes": {
+                "A": "Purchasing a long-lived van capitalizes an equipment asset rather than expensing $30,000 immediately.",
+                "B": "Overlooks that Cash dropped by $6,000, so net Asset increase is $30k − $6k = $24k, keeping Equity unchanged.",
+                "D": "A $24,000 bank loan directly increases Liabilities by $24,000 and leaves Owner's Equity unchanged."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-mixed-3-s4"
+            },
+            {
+              "id": "bpf-mixed-3-mc16",
+              "prompt": "If ValleyView borrows $45,000 to build a heated greenhouse instead of selling equity, what financial risk rises?",
+              "choices": [
+                "Greenhouse plants can no longer be recorded as Inventory on the balance sheet",
+                "Founders immediately surrender 45% of their voting shares and permanent future dividends",
+                "Interest payments become non-deductible penalties forbidden on business income statements",
+                "Fixed loan payments raise solvency risk if spring freezes cut sales"
+              ],
+              "key": "D",
+              "rationale": "Adding debt increases fixed financial leverage obligations that must be paid even during weather-driven seasonal revenue slumps.",
+              "distractorNotes": {
+                "A": "Financing method does not alter how nursery inventory is recorded under accounting rules.",
+                "B": "Debt preserves 100% founder ownership rather than diluting shares; the risk is fixed debt service.",
+                "C": "Legitimate business loan interest is generally tax-deductible as an expense."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-mixed-3-s4"
+            },
+            {
+              "id": "bpf-mixed-3-mc17",
+              "prompt": "From MetroMed's workforce figures (9 departures out of 45 plant employees at $4,000 replacement cost each), what were its annual turnover rate and direct replacement expense?",
+              "choices": [
+                "20.0% turnover rate and $36,000 direct replacement expense",
+                "9.0% turnover rate and $36,000 direct replacement expense",
+                "20.0% turnover rate and $180,000 direct replacement expense",
+                "25.0% turnover rate and $36,000 direct replacement expense"
+              ],
+              "key": "A",
+              "rationale": "Turnover rate = 9 / 45 = 20.0%. Direct replacement cost = 9 × $4,000 = $36,000.",
+              "distractorNotes": {
+                "B": "Confuses the headcount of 9 departed workers with a 9.0% turnover rate instead of 9 / 45 = 20.0%.",
+                "C": "Multiplies $4,000 by all 45 active employees rather than the 9 who departed.",
+                "D": "Divides 9 departures by the 36 remaining workers instead of average headcount (45)."
+              },
+              "topics": [
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-mixed-3-s5"
+            },
+            {
+              "id": "bpf-mixed-3-mc18",
+              "prompt": "Why does MetroMed's single municipal water main with zero backup storage tanks rank in the high-impact quadrant of an operational risk matrix?",
+              "choices": [
+                "Water pipes represent a minor cosmetic concern that never disrupts commercial laundry washing",
+                "One main break halts all washers, breaching 18 clinic contracts",
+                "Single water mains eliminate the need to track steam-ironing bottleneck capacity",
+                "Municipal utilities automatically pay clinics $100,000 per hour whenever a pipe undergoes repairs"
+              ],
+              "key": "B",
+              "rationale": "A single point of utility failure that can shut down an entire healthcare-supply plant immediately warrants high-impact contingency mitigation (reserve tanks + backup partner laundry).",
+              "distractorNotes": {
+                "A": "Commercial surgical sterilization depends completely on continuous water pressure; losing it stops production.",
+                "C": "Infrastructure utility failure is an independent continuity risk alongside internal ironing capacity.",
+                "D": "Utilities rarely compensate downstream B2B contract penalties; MetroMed needs backup water tanks and continuity agreements."
+              },
+              "topics": [
+                "BPF.4.PROJECT_RISK_CONTINGENCY"
+              ],
+              "stimulusId": "bpf-mixed-3-s5"
+            },
+            {
+              "id": "bpf-mixed-3-mc19",
+              "prompt": "MetroMed's washing machines can process 1,100 bundles/shift, yet steam-ironing caps output at 800 bundles/shift against 950 requested. Which capital investment actually solves the 150-bundle shortfall?",
+              "choices": [
+                "Doubling delivery truck parking spaces while leaving steam-ironing at 800 bundles/shift",
+                "Buying a larger washing machine to lift washing capacity from 1,100 to 1,400 bundles/shift",
+                "Adding an extra steam-ironing press or running an overlapping ironing shift at the bottleneck",
+                "Skipping sterile quality checks on 150 bundles to ship unpressed hospital sheets directly"
+              ],
+              "key": "C",
+              "rationale": "Throughput rises only when capacity expands at the bottleneck itself (steam-ironing) via additional equipment, staggered shifts, or cross-trained operators.",
+              "distractorNotes": {
+                "A": "Extra trucks cannot deliver bundles that never cleared the 800-bundle ironing bottleneck.",
+                "B": "Expanding an already-excess upstream non-bottleneck adds zero finished bundles while piling up wet linens.",
+                "D": "Bypassing medical sterilization/quality standards violates healthcare compliance and risks losing all 18 clinic contracts."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-mixed-3-s5"
+            },
+            {
+              "id": "bpf-mixed-3-mc20",
+              "prompt": "Which weekly dashboard KPI best tracks whether MetroMed's plant upgrades improve reliability for its 18 clinic clients?",
+              "choices": [
+                "Number of job postings published online without tracking retention or bundle quality",
+                "Total gallons of detergent stored in the warehouse regardless of bundles delivered",
+                "Historical purchase price of delivery vans bought four years ago",
+                "On-Time-In-Full (OTIF) sterile bundle delivery rate alongside ironing station throughput"
+              ],
+              "key": "D",
+              "rationale": "OTIF sterile delivery rate directly reflects client satisfaction and contract compliance while bottleneck throughput monitors operational capacity.",
+              "distractorNotes": {
+                "A": "Job-posting volume measures recruiting activity rather than clinic delivery reliability.",
+                "B": "Raw detergent stock on shelves does not measure whether clinics receive sterile bundles on time.",
+                "C": "Historical asset costs provide no operational visibility into current clinic service levels."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-mixed-3-s5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

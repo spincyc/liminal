@@ -1,0 +1,500 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Civil Liberties and Civil Rights",
+  "author": "usgov-units-author",
+  "directions": "This Unit 3 practice test contains 15 multiple-choice questions (20 minutes) and 2 free-response questions: 1 SCOTUS Comparison (4 points) and 1 Argument Essay (6 points) in 55 minutes (75 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "stimuli": [
+    {
+      "id": "usgov-u3-s1",
+      "title": "Public-Domain Excerpt: Justice Hugo Black, Engel v. Vitale (1962)",
+      "text": "\"It is neither sacrilegious nor antireligious to say that each separate government in this country should stay out of the business of writing or sanctioning official prayers and leave that purely religious function to the people themselves and to those the people choose to look to for religious guidance.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-u3-mc01",
+              "prompt": "In Engel v. Vitale (1962), why did the Supreme Court strike down the New York Board of Regents' brief, nondenominational school prayer even though students could remain silent or leave the room?",
+              "choices": [
+                "Private lunch prayer violates the Fourteenth Amendment Equal Protection Clause.",
+                "State-composed prayer violates the First Amendment Establishment Clause.",
+                "School districts lack Tenth Amendment power to set daily schedules.",
+                "The prayer amounted to unprotected fighting words inciting violence."
+              ],
+              "key": "B",
+              "rationale": "The Court ruled that it is not part of the business of government to compose prayers for any group of people to recite, making the state-written prayer unconstitutional under the Establishment Clause even when nominally voluntary.",
+              "distractorNotes": {
+                "A": "Engel never banned private, student-initiated prayer; it barred state-composed prayer exercises.",
+                "C": "States and districts control public school schedules; the constitutional violation was state establishment of religion.",
+                "D": "Fighting words is a speech doctrine unrelated to religious establishment under the First Amendment."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES",
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ],
+              "stimulusId": "usgov-u3-s1"
+            },
+            {
+              "id": "usgov-u3-mc02",
+              "prompt": "How does the constitutional principle upheld in Wisconsin v. Yoder (1972) differ from the principle applied in Engel v. Vitale (1962)?",
+              "choices": [
+                "Yoder upheld state speech rules; Engel struck down private homeschooling.",
+                "Yoder applied only to Congress; Engel applied only to private schools.",
+                "Yoder rested on the Sixth Amendment; Engel rested on the Second Amendment.",
+                "Yoder upheld Free Exercise; Engel barred state prayer under Establishment."
+              ],
+              "key": "D",
+              "rationale": "Engel enforced the Establishment Clause against state-authored religious devotion, whereas Yoder upheld the Free Exercise Clause by shielding Amish families from a compulsory high-school law that burdened their religious community.",
+              "distractorNotes": {
+                "A": "Yoder exempted Amish families from compulsory schooling past eighth grade, and Engel did not involve homeschooling.",
+                "B": "Both Yoder (Wisconsin) and Engel (New York) involved state laws applied through the Fourteenth Amendment to public education.",
+                "C": "Both landmark cases interpreted the two religion clauses of the First Amendment."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ],
+              "stimulusId": "usgov-u3-s1"
+            },
+            {
+              "id": "usgov-u3-mc03",
+              "prompt": "During an overseas conflict, high school students wear quiet green ribbons to class to protest military conscription without interrupting lessons or damaging property. Under Tinker v. Des Moines (1969), may the school suspend them?",
+              "choices": [
+                "Yes, public students forfeit all First Amendment speech rights on campus.",
+                "Yes, the First Amendment protects spoken words, not symbolic ribbons.",
+                "No, peaceful symbolic speech stands absent substantial school disruption.",
+                "No, the Third Amendment bars public schools from taking military stances."
+              ],
+              "key": "C",
+              "rationale": "Tinker established that public schools cannot censor peaceful political symbolic speech out of mere discomfort or fear of disagreement; administrators must show substantial disruption or invasion of others' rights.",
+              "distractorNotes": {
+                "A": "Tinker famously held that students do not shed their constitutional rights to freedom of speech at the schoolhouse gate.",
+                "B": "Tinker expressly recognized silent symbolic armbands as closely akin to pure political speech.",
+                "D": "The Third Amendment addresses quartering troops in private homes, not student political expression."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc04",
+              "prompt": "In New York Times Co. v. United States (1971), why did the Supreme Court allow newspapers to publish leaked classified historical studies known as the Pentagon Papers?",
+              "choices": [
+                "The First Amendment grants journalists absolute immunity from prosecution.",
+                "The executive failed to meet the heavy burden justifying prior restraint.",
+                "Federal statutes automatically declassify military histories after five years.",
+                "The president lacked standing without a formal congressional declaration of war."
+              ],
+              "key": "B",
+              "rationale": "Because censorship before publication (prior restraint) strikes at the heart of a free press, the government must prove inevitable, direct, and immediate grave harm—a threshold it did not meet.",
+              "distractorNotes": {
+                "A": "Several justices noted the ruling blocked prior restraint before publication without granting blanket post-publication immunity.",
+                "C": "The decision rested on First Amendment press freedom against prior restraint, not an automatic five-year statutory rule.",
+                "D": "The decisive issue was the First Amendment presumption against prior restraint, not formal war-declaration standing."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc05",
+              "prompt": "How did the Supreme Court's First Amendment speech standard evolve from Schenck v. United States (1919) to modern doctrine under Brandenburg v. Ohio (1969)?",
+              "choices": [
+                "It narrowed from clear and present danger to imminent lawless action.",
+                "It ended wartime speech rights so Congress could ban foreign criticism.",
+                "It removed all speech limits, protecting true threats and fraud fully.",
+                "It moved all free-speech review from the First to the Tenth Amendment."
+              ],
+              "key": "A",
+              "rationale": "Schenck upheld convictions for anti-draft leaflets under a deferential clear-and-present-danger test, whereas modern precedent protects even radical advocacy unless directed to inciting imminent lawless action and likely to produce it.",
+              "distractorNotes": {
+                "B": "Modern doctrine became substantially MORE protective of political dissent than Schenck's World War I standard.",
+                "C": "Unprotected categories such as incitement, true threats, defamation, and obscenity remain outside First Amendment protection.",
+                "D": "Free speech jurisprudence remains firmly anchored in the First Amendment (incorporated via the Fourteenth)."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc06",
+              "prompt": "Which constitutional mechanism did the Supreme Court use to apply most protections of the Bill of Rights—originally written to restrict only the federal government—to state and local governments?",
+              "choices": [
+                "Direct enforcement of the Ninth Amendment through Article I appropriations bills",
+                "Automatic total incorporation under the Preamble and Articles of Confederation",
+                "Interstate reciprocity mandated by the Article IV Full Faith and Credit Clause",
+                "Selective incorporation through the Fourteenth Amendment Due Process Clause"
+              ],
+              "key": "D",
+              "rationale": "Through selective incorporation, the Supreme Court determines case by case whether a specific Bill of Rights liberty is fundamental and therefore binding on states via the Fourteenth Amendment Due Process Clause.",
+              "distractorNotes": {
+                "A": "Selective incorporation operates case by case through Fourteenth Amendment judicial rulings, not Ninth Amendment spending bills.",
+                "B": "The Court rejected total incorporation in favor of case-by-case selective incorporation under the Fourteenth Amendment.",
+                "C": "Full Faith and Credit covers state court judgments and public acts, not extending Bill of Rights liberties to states."
+              },
+              "topics": [
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc07",
+              "prompt": "What constitutional holding did the Supreme Court reach in McDonald v. Chicago (2010)?",
+              "choices": [
+                "The Second Amendment bans all background checks and state gun permits.",
+                "Only state National Guard militias hold Second Amendment gun protections.",
+                "The Second Amendment self-defense right binds states via the Fourteenth.",
+                "The Commerce Clause lets Congress nullify all local safety ordinances."
+              ],
+              "key": "C",
+              "rationale": "McDonald extended the individual Second Amendment right to keep a handgun at home for self-defense to bind states and municipalities through the Fourteenth Amendment Due Process Clause.",
+              "distractorNotes": {
+                "A": "The Court reaffirmed that longstanding regulatory measures such as bans on possession by felons were not automatically invalidated.",
+                "B": "Building on Heller (2008), McDonald confirmed an individual right to self-defense inside the home, not solely militia service.",
+                "D": "McDonald was decided on Second Amendment selective incorporation under the Fourteenth Amendment, not the Commerce Clause."
+              },
+              "topics": [
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc08",
+              "prompt": "How did Gideon v. Wainwright (1963) expand procedural protections for criminal defendants in state courts?",
+              "choices": [
+                "Police must recite verbal silence warnings during routine traffic stops.",
+                "States must supply counsel to indigent felony defendants under the Sixth.",
+                "Prosecutors cannot introduce physical items seized without a search warrant.",
+                "State grand juries must send all misdemeanor appeals directly to Congress."
+              ],
+              "key": "B",
+              "rationale": "Gideon held that the Sixth Amendment right to legal counsel is fundamental to a fair trial and applies to the states through the Fourteenth Amendment, obligating states to appoint counsel for defendants who cannot afford one.",
+              "distractorNotes": {
+                "A": "Custodial interrogation warnings stem from Miranda v. Arizona (1966) under the Fifth Amendment, not Gideon.",
+                "C": "The exclusionary rule for warrantless searches stems from the Fourth Amendment in Mapp v. Ohio (1961).",
+                "D": "Grand jury indictment has never been selectively incorporated against the states."
+              },
+              "topics": [
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS",
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc09",
+              "prompt": "Police arrest a burglary suspect, transport him to an interrogation room, and question him about the crime without informing him of his right to remain silent or to have an attorney present. Under Miranda v. Arizona (1966), what is the primary legal consequence?",
+              "choices": [
+                "Unwarned custodial confessions are generally excluded from trial.",
+                "All criminal charges are dismissed forever under Double Jeopardy.",
+                "Arresting officers lose immunity automatically under the Eighth Amendment.",
+                "The trial shifts straight to the Supreme Court's original jurisdiction."
+              ],
+              "key": "A",
+              "rationale": "To safeguard the Fifth Amendment privilege against compelled self-incrimination during custodial interrogation, Miranda requires warnings; unwarned statements are generally excluded from the prosecution's case-in-chief (subject to narrow exceptions like public safety).",
+              "distractorNotes": {
+                "B": "A Miranda violation excludes unwarned custodial statements from the prosecution's main case; prosecutors may still proceed using independent evidence.",
+                "C": "Miranda enforces the Fifth Amendment privilege against self-incrimination rather than Eighth Amendment bail or punishment rules.",
+                "D": "Criminal trials remain in state or federal trial courts; Supreme Court original jurisdiction applies only to narrow Article III disputes."
+              },
+              "topics": [
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc10",
+              "prompt": "How did the Supreme Court's ruling in Dobbs v. Jackson Women's Health Organization (2022) alter constitutional doctrine regarding substantive due process and privacy?",
+              "choices": [
+                "It used the Ninth Amendment to mandate uniform national abortion access.",
+                "It overruled Gideon v. Wainwright and ended criminal-rights incorporation.",
+                "It invoked the Tenth Amendment to abolish state medical licensing boards.",
+                "It overturned Roe v. Wade, returning abortion rules to states and voters."
+              ],
+              "key": "D",
+              "rationale": "Applying a history-and-tradition test to unenumerated substantive due process claims, the Dobbs majority overruled Roe v. Wade and returned authority over abortion policy to state legislatures and citizens.",
+              "distractorNotes": {
+                "A": "Dobbs eliminated the federal constitutional right recognized in Roe rather than expanding federal mandates.",
+                "B": "Dobbs specifically addressed abortion under substantive due process and explicitly distinguished other constitutional precedents.",
+                "C": "Dobbs returned regulatory authority over abortion to state legislatures and electoral processes rather than dismantling state boards."
+              },
+              "topics": [
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS",
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc11",
+              "prompt": "What constitutional clause formed the foundation for the Supreme Court's unanimous decision in Brown v. Board of Education (1954) rejecting the 'separate but equal' doctrine in public schools?",
+              "choices": [
+                "The First Amendment Petition Clause",
+                "The Fifth Amendment Takings Clause",
+                "The Equal Protection Clause",
+                "The Fifteenth Amendment Suffrage Clause"
+              ],
+              "key": "C",
+              "rationale": "The unanimous Brown Court concluded that state-mandated racial segregation in public education is inherently unequal and therefore violates the Fourteenth Amendment Equal Protection Clause.",
+              "distractorNotes": {
+                "A": "Brown evaluated racial segregation under equal protection rather than the right to petition government.",
+                "B": "The Takings Clause governs just compensation for private property seized for public use.",
+                "D": "The Fifteenth Amendment protects voting rights against racial discrimination, whereas Brown addressed public school segregation."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc12",
+              "prompt": "How did the Civil Rights Act of 1964 and the Voting Rights Act of 1965 build upon judicial decisions like Brown v. Board of Education?",
+              "choices": [
+                "Congress repealed the Fourteenth Amendment to empower state governors.",
+                "Congress banned public-accommodation bias and outlawed literacy tests.",
+                "Congress abolished district courts so juries could run desegregation.",
+                "Congress barred private advocacy groups from filing federal lawsuits."
+              ],
+              "key": "B",
+              "rationale": "Because court rulings alone moved slowly against entrenched state resistance, Congress enacted sweeping federal statutes—drawing on the Commerce Clause and Fifteenth Amendment—to ban discrimination in public accommodations, employment, and voting.",
+              "distractorNotes": {
+                "A": "Both laws strengthened federal enforcement of the Fourteenth and Fifteenth Amendments rather than repealing them.",
+                "C": "Federal courts and the Justice Department played expanded enforcement roles under both landmark statutes.",
+                "D": "Civil-rights litigation by private citizens and advocacy organizations remained a central enforcement tool."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS",
+                "USGOV.3.SOCIAL_MOVEMENTS_LITIGATION"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc13",
+              "prompt": "Under Title IX of the Education Amendments of 1972, what requirement applies to public high schools and universities that receive federal education funds?",
+              "choices": [
+                "They may not discriminate by sex in covered academics or athletics.",
+                "They must hold daily nonsectarian assemblies for moral instruction.",
+                "They must replace all merit scholarships with random lottery entry.",
+                "They must transfer curriculum control to the Department of Defense."
+              ],
+              "key": "A",
+              "rationale": "Title IX leverages federal education funding to bar sex-based exclusion or unequal treatment in covered schools and universities, dramatically expanding women's academic and athletic participation.",
+              "distractorNotes": {
+                "B": "Mandatory state-led religious assemblies violate the Establishment Clause and are unrelated to Title IX.",
+                "C": "Title IX prohibits sex-based discrimination rather than banning merit scholarships or academic admissions standards.",
+                "D": "State and local authorities retain primary curriculum control; Title IX attaches a sex-nondiscrimination condition to federal education funding."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc14",
+              "prompt": "In his 1963 Letter from Birmingham Jail, how did Martin Luther King Jr. conceptually distinguish an unjust statute from a just statute to defend nonviolent direct action?",
+              "choices": [
+                "Citizens should wait patiently for gradual reform instead of staging demonstrations.",
+                "Activists should violate municipal rules secretly to avoid arrest and court review.",
+                "Foundational national ideals like the Declaration do not apply to local ordinances.",
+                "Unjust laws degrade dignity and bind disenfranchised people, justifying open protest."
+              ],
+              "key": "D",
+              "rationale": "King's letter justified nonviolent direct action by distinguishing just laws from discriminatory statutes imposed on disfranchised citizens, insisting on open, peaceful protest accepting legal consequences to awaken public conscience and force negotiation.",
+              "distractorNotes": {
+                "A": "King specifically challenged local clergymen who urged patience, arguing that delaying equality perpetuates ongoing constitutional harm.",
+                "B": "King insisted that nonviolent civil disobedience must be carried out openly, lovingly, and with full willingness to accept legal penalties.",
+                "C": "King anchored his moral and civic appeal directly in American constitutional ideals of equality and natural rights."
+              },
+              "topics": [
+                "USGOV.3.SOCIAL_MOVEMENTS_LITIGATION"
+              ]
+            },
+            {
+              "id": "usgov-u3-mc15",
+              "prompt": "Why did civil-rights advocacy organizations such as the NAACP Legal Defense Fund combine federal litigation with grassroots protest and congressional lobbying during the 1950s and 1960s?",
+              "choices": [
+                "Federal courts fielded police forces that integrated schools in 1954.",
+                "The Constitution bars interest groups from lobbying after filing briefs.",
+                "Court rulings struck down bias while protests pressured Congress to enforce.",
+                "State legislatures voluntarily ended voting barriers right after Brown."
+              ],
+              "key": "C",
+              "rationale": "Litigation set binding constitutional precedents (like Brown), while sustained nonviolent protests mobilized national opinion and pressed Congress and the president to pass enforceable statutes like the 1964 and 1965 Acts.",
+              "distractorNotes": {
+                "A": "As Hamilton noted in Federalist No. 78, courts lack independent enforcement arms; massive resistance persisted until federal statutes and executive action followed.",
+                "B": "The First Amendment protects both litigation and petitioning Congress simultaneously.",
+                "D": "Widespread voter suppression persisted for another decade until grassroots marches helped spur the Voting Rights Act of 1965."
+              },
+              "topics": [
+                "USGOV.3.SOCIAL_MOVEMENTS_LITIGATION",
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer Question 1 (SCOTUS Comparison, 4 points, ~18 minutes) and Question 2 (Argument Essay, 6 points, ~37 minutes) clearly by labeled subpart. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-u3-fr1",
+              "type": "SCOTUS",
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES",
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ],
+              "prompt": "On a Saturday afternoon at a local convenience store off school grounds, a public high school sophomore posted a frustrated social-media message using coarse language criticizing her school's cheerleading team after failing to make the varsity squad. Although the post reached classmates over the weekend, Monday classes proceeded normally with only brief hallway conversation lasting five to ten minutes. School administrators suspended the student from the junior varsity squad for a full year. In Mahanoy Area School District v. B.L. (2021), the Supreme Court ruled 8–1 in favor of the student, holding that while schools may regulate certain off-campus speech such as severe bullying or threats, the district's interest in policing polite off-campus criticism did not outweigh the student's First Amendment rights.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the constitutional provision common to both Mahanoy Area School District v. B.L. (2021) and Tinker v. Des Moines Independent Community School District (1969).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the First Amendment Free Speech Clause (applied to public school districts as state actors via the Fourteenth Amendment Due Process Clause)."
+                    }
+                  ],
+                  "answer": "Both Mahanoy Area School District v. B.L. (2021) and Tinker v. Des Moines (1969) interpret the First Amendment Free Speech Clause (incorporated against state public school districts through the Fourteenth Amendment).",
+                  "steps": [
+                    "Identify the First Amendment Free Speech Clause (and note state application via the Fourteenth Amendment)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the constitutional standard established in Tinker v. Des Moines (1969) led to a similar pro-student holding in Mahanoy Area School District v. B.L. (2021).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states Tinker's holding and standard: public school students retain First Amendment speech rights unless administrators demonstrate that the expression causes—or reasonably forecasts—a material and substantial disruption of school operations or invades others' rights."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly applies Tinker's disruption standard to Mahanoy: because B.L.'s off-campus weekend post caused only brief 5–10 minute hallway chatter without substantial classroom disruption—and occurred outside school supervision where parental responsibility dominates—the school could not punish her speech."
+                    }
+                  ],
+                  "answer": "In Tinker v. Des Moines (1969), the Supreme Court protected students who wore black protest armbands, establishing that public schools may not punish student speech unless it creates a material and substantial disruption of schoolwork or infringes on others' rights. Applying Tinker's standard in Mahanoy (2021), the Court noted that B.L. spoke off campus on a weekend and sparked only brief five-to-ten-minute conversation without disrupting classes; lacking substantial disruption, her criticism remained protected First Amendment speech.",
+                  "steps": [
+                    "State the holding and substantial-disruption standard from Tinker v. Des Moines (1969).",
+                    "Connect the lack of classroom disruption and off-campus setting in Mahanoy directly to Tinker's protective threshold."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one way a public school board could adjust its student code of conduct in response to Mahanoy v. B.L. while respecting First Amendment boundaries.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid constitutional policy adjustment—such as narrowing off-campus disciplinary rules strictly to true threats, targeted harassment/cyberbullying, academic cheating, or speech causing documented substantial disruption on campus, while removing broad bans on disrespectful off-campus criticism."
+                    }
+                  ],
+                  "answer": "A school board could revise its student handbook to remove vague penalties for rude off-campus criticism of teams or coaches while maintaining narrow, targeted rules prohibiting off-campus cyberbullying, true threats of violence, or cheating that materially disrupts school operations.",
+                  "steps": [
+                    "Describe a concrete handbook revision distinguishing protected criticism from actionable threats or severe harassment."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-u3-fr2",
+              "type": "ARG",
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS",
+                "USGOV.3.SOCIAL_MOVEMENTS_LITIGATION"
+              ],
+              "prompt": "Throughout American history, constitutional change expanding civil rights has relied on both federal court litigation and organized grassroots social movements. Develop an argument about whether federal judicial rulings or grassroots social movements have played the more decisive role in securing equal protection under the law in the United States. Use at least one piece of evidence from one of the following foundational documents: the U.S. Constitution (Fourteenth Amendment), the Declaration of Independence, Federalist No. 78, or Martin Luther King Jr.'s Letter from Birmingham Jail (analyzed conceptually), plus a second specific piece of evidence from another listed document or course knowledge.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Articulate a defensible claim or thesis that responds directly to the prompt and establishes a clear line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Presents a defensible claim taking a clear position on whether federal judicial rulings or grassroots social movements have been more decisive in securing equal protection, paired with a specific line of reasoning ('because...')."
+                    }
+                  ],
+                  "answer": "Grassroots social movements have played the more decisive role in securing equal protection under the law because sustained civic mobilization transforms abstract constitutional promises into concrete public urgency, compelling both courts to reinterpret precedent and Congress to enact enforceable civil-rights statutes.",
+                  "steps": [
+                    "Take a clear side (grassroots movements OR federal courts) and attach a 'because' line of reasoning."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Provide two specific, relevant pieces of supporting evidence—at least one grounded in a listed foundational document and a second from another listed document or course knowledge—accurately describing each.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately cites one specific piece of evidence from a listed foundational document (e.g., King's conceptual argument in Letter from Birmingham Jail explaining why nonviolent direct action creates constructive public tension to challenge unjust segregation laws, OR Federalist No. 78's defense of an independent judiciary shielding minority rights from legislative majorities)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately develops and applies that foundational-document evidence specifically to the question of advancing equal protection."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides and accurately describes a second distinct piece of specific evidence from another listed document or course knowledge (e.g., the Fourteenth Amendment Equal Protection Clause enforced via the Civil Rights Act of 1964 and Voting Rights Act of 1965, OR Brown v. Board of Education [1954] overturning separate-but-equal doctrine)."
+                    }
+                  ],
+                  "answer": "First, in Letter from Birmingham Jail, Martin Luther King Jr. argued conceptually that because privileged majorities rarely relinquish discriminatory statutes voluntarily, organized nonviolent direct action—following investigation, negotiation, self-purification, and peaceful protest—is essential to create constructive civic tension that forces communities to confront unjust laws denying equal dignity. Second, although the Fourteenth Amendment Equal Protection Clause was ratified in 1868, Jim Crow segregation persisted for nearly a century until grassroots boycotts, sit-ins, and voting-rights marches in the 1950s and 1960s pressured Congress and the president to enact the Civil Rights Act of 1964 and Voting Rights Act of 1965 with concrete federal enforcement.",
+                  "steps": [
+                    "Cite one required foundational document accurately (no verbatim copyrighted MLK quotes—analyze concepts clearly).",
+                    "Tie that document explicitly to equal protection.",
+                    "Add a second concrete historical/constitutional piece of evidence (another foundational document, statute, or landmark case)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain clearly how and why your evidence supports your thesis using an explicit line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly connects both pieces of evidence back to the thesis, demonstrating why grassroots mobilization (or alternatively independent judicial review) was the decisive catalyst rather than merely listing facts."
+                    }
+                  ],
+                  "answer": "Together, King's framework for nonviolent direct action and the ninety-year gap between ratification of the Fourteenth Amendment and the 1964–1965 civil-rights statutes demonstrate that constitutional text and judicial rulings alone cannot guarantee daily equality; grassroots movements supplied the political momentum needed to overcome state resistance and turn equal protection into federal enforcement.",
+                  "steps": [
+                    "Synthesize both pieces of evidence to show causal linkage directly supporting the claim."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Respond to an opposing or alternate perspective using refutation, concession, or rebuttal.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a credible alternate perspective (e.g., Federalist No. 78's insight that insulated lifetime federal judges in Brown v. Board of Education could strike down segregation even when local electoral majorities opposed it) and effectively refutes, rebuts, or concedes and qualifies it in support of the main claim."
+                    }
+                  ],
+                  "answer": "Admittedly, advocates of judicial primacy point to Federalist No. 78 and Brown v. Board of Education (1954), noting that life-tenured federal judges insulated from electoral backlash broke the legal barrier of 'separate but equal' when state legislatures refused to act. Yet while judicial review opened a vital legal door, courts hold neither the sword nor the purse; actual school desegregation and ballot access stalled for a full decade after Brown until grassroots movements forced Congress and the executive branch to commit federal enforcement power.",
+                  "steps": [
+                    "State the strongest competing constitutional perspective clearly.",
+                    "Rebut or qualify it with reasoning that reinforces your thesis."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

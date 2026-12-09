@@ -1,0 +1,474 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Introduction to Security",
+  "author": "cybersecurity-author",
+  "directions": "This practice test has two sections. Section I has 15 multiple-choice questions worth 1 point each (20 minutes); Section II has 1 Device Security Analysis free-response question worth 12 points (50 minutes). No calculator is allowed. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-u1-f1",
+      "alt": "Nested rectangular layers showing administrative policies on the outside, followed inward by physical controls, network firewalls, hardened endpoints, and core application and data assets at the center.",
+      "caption": "Defense-in-depth layered control model."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-u1-s1",
+      "title": "Municipal Portal Risk Summary",
+      "text": "A city transit portal serves 40,000 commuters. Its annual billing server risk review estimates a Single Loss Expectancy (SLE) of $25,000 per severe outage and an Annualized Rate of Occurrence (ARO) of 0.4 events per year. Commuters currently sign in with a reusable 4-digit PIN and email address."
+    },
+    {
+      "id": "cyb-u1-s2",
+      "title": "Unit 1 Device Security Packet: Help-Desk Workstation",
+      "text": "Device: `ws-helpdesk-04` (10.10.4.18) operated by three rotating support clerks.\n\nAuthentication Policy Excerpt:\n- Section 2.1: Every employee must use an individual account with phishing-resistant MFA.\n- Section 2.4: Support clerks may view ticket metadata and reset temporary passwords only; billing exports belong to Finance.\n\nObserved Access & Auth Summary:\n```\nAccount         Role          MFA       Shared By   Last Audit\nhelpdesk_shared Admin         Disabled  3 clerks    18 months ago\nsvc_tickets     Standard      Disabled  App daemon  2 months ago\nclerk_patel     Standard      App OTP   1 clerk     2 months ago\n```\n\nRecent Login & Ticket Log:\n```\n09:12:04 UTC  AUTH_OK   user=helpdesk_shared  src=10.10.4.18  method=password\n09:14:22 UTC  EXPORT    user=helpdesk_shared  resource=/finance/invoices.csv  status=ALLOWED\n09:15:10 UTC  EMAIL     to=clerk_patel  subject=\"Urgent IT Password Reset\"  action=REPORTED\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-u1-mc01",
+              "prompt": "A hospital billing database is modified by an unauthorized insider so patient balances appear altered while the system remains online. Which property of the CIA triad is most directly compromised?",
+              "choices": [
+                "Availability, since the billing portal went offline.",
+                "Integrity, since stored records were altered.",
+                "Confidentiality, since patient records were copied out.",
+                "Non-repudiation, since time clocks drifted across servers."
+              ],
+              "key": "B",
+              "rationale": "Unauthorized alteration of stored records directly violates data integrity rather than availability or confidentiality.",
+              "distractorNotes": {
+                "A": "The billing system stayed online for users, so service availability was not disrupted during the incident.",
+                "C": "Patient balances were modified in place rather than copied or disclosed to an outside party.",
+                "D": "Clock drift affects log correlation and accountability, not unauthorized tampering with stored balances."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc02",
+              "prompt": "Using the Municipal Portal Risk Summary, what is the Annualized Loss Expectancy (ALE) for a severe billing server outage?",
+              "choices": [
+                "$4,000",
+                "$10,000",
+                "$25,000",
+                "$62,500"
+              ],
+              "key": "B",
+              "rationale": "ALE equals single loss expectancy multiplied by annualized rate of occurrence, quantifying expected yearly exposure.",
+              "distractorNotes": {
+                "A": "Multiplying $25,000 by 0.4 yields $10,000, not $4,000; this miscalculates 40% of the single-loss figure.",
+                "C": "$25,000 is the single-incident SLE assuming ARO = 1.0 rather than scaling by the 0.4 annual rate.",
+                "D": "$62,500 comes from dividing $25,000 by 0.4 instead of multiplying SLE by ARO."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ],
+              "stimulusId": "cyb-u1-s1"
+            },
+            {
+              "id": "cyb-u1-mc03",
+              "prompt": "Based on the Municipal Portal Risk Summary, increasing the commuter PIN from 4 numeric digits to 6 numeric digits multiplies the total possible PIN combinations by what factor?",
+              "choices": [
+                "2",
+                "20",
+                "50",
+                "100"
+              ],
+              "key": "D",
+              "rationale": "Each added base-10 digit multiplies the search space by ten, so two extra digits expand it by one hundred.",
+              "distractorNotes": {
+                "A": "Adding two positions expands combinations multiplicatively by 10^2, not by simply multiplying by 2.",
+                "B": "Two extra decimal digits yield 10 × 10 = 100 times as many PINs, not 2 × 10 = 20.",
+                "C": "Base-10 digits scale by powers of ten (10^2 = 100), so a factor of 50 understates the expansion."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ],
+              "stimulusId": "cyb-u1-s1"
+            },
+            {
+              "id": "cyb-u1-mc04",
+              "prompt": "A logistics firm purchases cyber-liability insurance to offset financial damages from a major warehouse outage instead of eliminating the underlying weather hazard. Which risk-treatment strategy is the firm applying?",
+              "choices": [
+                "Risk mitigation by adding redundant cooling units.",
+                "Risk avoidance by closing regional warehouses.",
+                "Risk transference via a third-party insurance contract.",
+                "Risk acceptance with zero contingency budget set aside."
+              ],
+              "key": "C",
+              "rationale": "Purchasing insurance shifts financial loss to an external insurer without removing the threat, defining risk transference.",
+              "distractorNotes": {
+                "A": "Mitigation lowers incident likelihood or technical impact with controls like cooling, whereas insurance shifts cost.",
+                "B": "Avoidance stops the risky activity completely rather than continuing warehouse operations under an insurance policy.",
+                "D": "Acceptance retains potential losses internally without shifting financial exposure to an external insurer."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc05",
+              "prompt": "Referring to the Defense-in-Depth Control Layers diagram, why does an organization combine administrative policies, physical barriers, network firewalls, and endpoint controls rather than relying on a single perimeter firewall?",
+              "choices": [
+                "Edge firewalls cannot inspect traffic entering public web servers.",
+                "Extra layers remove the need for staff training.",
+                "Host controls replace encryption on stored records.",
+                "Overlapping layers limit impact if one safeguard fails."
+              ],
+              "key": "D",
+              "rationale": "Defense in depth layers independent safeguards so a bypass at one boundary is contained or detected by inner layers.",
+              "distractorNotes": {
+                "A": "Edge firewalls routinely inspect and filter inbound traffic bound for public-facing web servers.",
+                "B": "Technical layers complement administrative awareness training rather than eliminating human-factor risks.",
+                "C": "Endpoint access rules do not replace encryption for protecting stored records if a disk or host is compromised."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ],
+              "figureIds": [
+                "cyb-u1-f1"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc06",
+              "prompt": "An employee with valid corporate credentials intentionally copies proprietary circuit schematics to a personal drive before resigning. Which threat-actor category best describes this individual?",
+              "choices": [
+                "Malicious insider abusing legitimate internal access.",
+                "Opportunistic scanner probing public ports.",
+                "Hacktivist defacing a public landing page.",
+                "External nation-state team targeting supply-chain hardware firmware."
+              ],
+              "key": "A",
+              "rationale": "An employee who already holds legitimate internal access and abuses it intentionally is classified as a malicious insider.",
+              "distractorNotes": {
+                "B": "Opportunistic port scanners are external actors probing internet services without existing internal credentials.",
+                "C": "Hacktivists target public visibility for ideological causes rather than insiders quietly stealing trade secrets.",
+                "D": "Nation-state supply-chain campaigns involve external state actors, not an employee misusing assigned access."
+              },
+              "topics": [
+                "CYB.1.THREAT_ACTORS_SURFACES"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc07",
+              "prompt": "A software team disables three unused network daemons and removes an unmaintained legacy upload page before launch. What security goal does this action directly achieve?",
+              "choices": [
+                "Extending cryptographic key lengths for sessions.",
+                "Reducing the system's exposed attack surface.",
+                "Transferring liability to cloud providers.",
+                "Proving non-repudiation for administrative configuration edits."
+              ],
+              "key": "B",
+              "rationale": "Removing unnecessary services and endpoints shrinks the set of entry points an adversary can probe or exploit.",
+              "distractorNotes": {
+                "A": "Disabling daemons removes exposed endpoints rather than changing cryptographic session key sizes.",
+                "C": "Hardening a host reduces exposure internally instead of transferring contractual liability to a cloud vendor.",
+                "D": "Removing unused services lowers entry points rather than establishing digital-signature or log non-repudiation."
+              },
+              "topics": [
+                "CYB.1.THREAT_ACTORS_SURFACES"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc08",
+              "prompt": "A payroll manager receives an email appearing to come from the company president demanding an immediate wire transfer before a five-minute deadline and warning not to call anyone. Which social engineering tactic is primarily used?",
+              "choices": [
+                "Watering-hole compromise targeting a widely visited vendor forum.",
+                "Physical tailgating closely behind a badged employee at a doorway.",
+                "Authority paired with artificial urgency to prevent verification.",
+                "Shoulder surfing over a coworker's shoulder at an office kiosk."
+              ],
+              "key": "C",
+              "rationale": "Impersonating an executive under time pressure exploits deference to authority and urgency to short-circuit verification.",
+              "distractorNotes": {
+                "A": "Watering-hole attacks compromise websites frequented by victims rather than sending urgent executive emails.",
+                "B": "Tailgating is an in-person physical doorway bypass, whereas this scam arrives through email impersonation.",
+                "D": "Shoulder surfing observes credentials directly at a screen rather than pressuring a victim by spoofed email."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc09",
+              "prompt": "An attacker leaves several unlabeled USB flash drives labeled 'Bonus Schedule' in an office parking lot hoping staff will plug them into work laptops. Which social engineering technique does this describe?",
+              "choices": [
+                "Pretexting as a utility inspector over company email.",
+                "Vishing over spoofed voice calls.",
+                "Smishing delivered via deceptive mobile text messages.",
+                "Baiting with physical media to exploit curiosity."
+              ],
+              "key": "D",
+              "rationale": "Baiting lures targets with an enticing physical or digital item to trigger unsafe interaction on a trusted device.",
+              "distractorNotes": {
+                "A": "Pretexting fabricates an impersonated conversation or scenario rather than dropping physical media lures.",
+                "B": "Vishing relies on deceptive phone or voice calls rather than USB drives left in a parking lot.",
+                "C": "Smishing delivers fraudulent links or requests over SMS text messages instead of physical flash media."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc10",
+              "prompt": "Which pairing represents true two-factor authentication (2FA) using two distinct authentication factor categories?",
+              "choices": [
+                "A memorized passphrase and a hardware security key.",
+                "A passphrase paired with a four-digit PIN.",
+                "A fingerprint scan and a facial check.",
+                "A smart card paired with a printed one-time recovery grid."
+              ],
+              "key": "A",
+              "rationale": "True multi-factor authentication combines distinct categories—here knowledge (passphrase) with possession (hardware key).",
+              "distractorNotes": {
+                "B": "Both a passphrase and a PIN belong to the knowledge category, making this single-factor authentication.",
+                "C": "Fingerprint and facial recognition are both inherence (biometric) factors rather than two distinct categories.",
+                "D": "A smart card and a printed recovery grid are both possession items, lacking a second factor category."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc11",
+              "prompt": "A developer changes a 6-character token alphabet from lowercase letters only (26 symbols) to lowercase letters plus digits (36 symbols). Approximately how many times larger is the token search space?",
+              "choices": [
+                "7",
+                "20",
+                "36",
+                "62"
+              ],
+              "key": "A",
+              "rationale": "Expanding the alphabet from 26 to 36 across six independent positions multiplies the search space by (36/26)^6, roughly seven.",
+              "distractorNotes": {
+                "B": "20 overestimates (36/26)^6 ≈ (1.38)^6 ≈ 7 by nearly threefold (roughly approximating 1.65^6 instead of 1.38^6).",
+                "C": "36 is the new per-position alphabet size, not the ratio (36/26)^6 comparing the two 6-character spaces.",
+                "D": "62 adds the two alphabet sizes (26 + 36) instead of raising the alphabet ratio 36/26 to the sixth power."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc12",
+              "prompt": "In a university clinic, nurses are automatically granted patient-chart access solely through membership in the 'Clinical-Staff' group, and lose that access immediately when reassigned to 'Facilities'. Which access-control model is in use?",
+              "choices": [
+                "Discretionary Access Control (DAC) set by file owners.",
+                "Role-Based Access Control (RBAC).",
+                "Mandatory Access Control (MAC) using security labels.",
+                "Implicit-allow open access across internal clinic hosts."
+              ],
+              "key": "B",
+              "rationale": "RBAC binds permissions to organizational job roles rather than individual identities, simplifying onboarding and role changes.",
+              "distractorNotes": {
+                "A": "Under DAC, individual resource owners grant file permissions manually rather than binding rights to job groups.",
+                "C": "MAC enforces system-wide clearance and classification labels rather than flexible department role memberships.",
+                "D": "Implicit-allow access grants open reachability to all hosts rather than revoking chart access upon reassignment."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc13",
+              "prompt": "Which control is the strongest example of an administrative safeguard rather than a technical or physical control?",
+              "choices": [
+                "A biometric palm scanner guarding the off-site backup vault.",
+                "An automated inline intrusion-prevention appliance at the edge.",
+                "A written acceptable-use policy requiring annual employee sign-off.",
+                "Full-disk AES encryption enabled across all corporate laptops."
+              ],
+              "key": "C",
+              "rationale": "Administrative controls govern human processes through policies, procedures, and training rather than hardware or physical locks.",
+              "distractorNotes": {
+                "A": "A biometric palm scanner guarding a vault doorway is a physical access control, not an administrative policy.",
+                "B": "An inline intrusion-prevention appliance enforces automated packet inspection as a technical control.",
+                "D": "Full-disk AES encryption protects data confidentiality through software and hardware as a technical control."
+              },
+              "topics": [
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc14",
+              "prompt": "A security researcher discovers an exposed customer portal flaw on a public business site without prior written permission. What is the most ethical and lawful first step?",
+              "choices": [
+                "Modify the remote portal configuration yourself to close the exposure.",
+                "Download sample records to prove impact.",
+                "Publish technical details before alerting the owner.",
+                "Stop testing and notify the owner via disclosure contacts."
+              ],
+              "key": "D",
+              "rationale": "Coordinated disclosure avoids unauthorized data access or alteration while alerting the asset owner to remediate the weakness.",
+              "distractorNotes": {
+                "A": "Altering another organization's live server without permission is unauthorized modification and violates the law.",
+                "B": "Extracting customer records without permission crosses into unauthorized data access even to prove impact.",
+                "C": "Publicly releasing exploit details before notifying the owner exposes customers while leaving no patch window."
+              },
+              "topics": [
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "cyb-u1-mc15",
+              "prompt": "Why do organizations enforce separation of duties between the administrator who approves vendor payments and the administrator who executes bank transfers?",
+              "choices": [
+                "It removes the need for financial audit logs.",
+                "Split approvals double network speed.",
+                "No single compromised account can complete fraud alone.",
+                "It ensures passwords never need rotation on shared accounting hosts."
+              ],
+              "key": "C",
+              "rationale": "Separation of duties requires collusion or multiple compromises to complete high-impact actions, limiting insider and account-takeover damage.",
+              "distractorNotes": {
+                "A": "Audit logs remain essential for accountability even when high-risk transactions require two separate staff.",
+                "B": "Splitting approvals across two administrators adds an administrative check rather than increasing network throughput.",
+                "D": "Separation of duties reduces single-account abuse but never eliminates strong authentication or credential hygiene."
+              },
+              "topics": [
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 50,
+          "calculator": "none",
+          "directions": "Use the Unit 1 Device Security Packet to answer parts (a)–(d). Cite specific log entries, account settings, and policy rules in your analysis.",
+          "items": [
+            {
+              "id": "cyb-u1-fr1",
+              "prompt": "Review the Unit 1 Device Security Packet for workstation `ws-helpdesk-04` and complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS",
+                "CYB.1.CIA_TRIAD_RISK",
+                "CYB.1.SOCIAL_ENGINEERING",
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ],
+              "stimulusId": "cyb-u1-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify two distinct policy violations shown in the authentication summary and log for `ws-helpdesk-04`, citing the specific policy section violated by each.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the Policy Section 2.1 violation: helpdesk_shared is shared across 3 clerks with MFA disabled (password-only login at 09:12:04 UTC) rather than individual accounts with phishing-resistant MFA."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the Policy Section 2.4 violation: helpdesk_shared holds Admin privileges and exported /finance/invoices.csv at 09:14:22 UTC despite billing exports belonging exclusively to Finance."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Anchors both violations accurately to concrete entries from the Observed Access & Auth Summary and Recent Login & Ticket Log."
+                    }
+                  ],
+                  "answer": "Two clear policy violations appear in the ws-helpdesk-04 packet: (1) Policy Section 2.1 requires every employee to use an individual account with phishing-resistant MFA, yet helpdesk_shared is shared by three rotating clerks with MFA disabled and logged in with a password alone at 09:12:04 UTC (in addition, clerk_patel uses App OTP rather than phishing-resistant MFA). (2) Policy Section 2.4 restricts support clerks to viewing ticket metadata and resetting temporary passwords while reserving billing exports for Finance, yet helpdesk_shared holds an Admin role and successfully exported /finance/invoices.csv (status=ALLOWED) at 09:14:22 UTC. The account also has not been audited for 18 months.",
+                  "steps": [
+                    "Evaluating access tables against written governance baselines exposes shared credentials, missing MFA, and over-privileged roles. Comparing observed actions against role boundaries highlights accountability and authorization gaps."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain which two properties of the CIA triad or accountability (non-repudiation) are undermined by the `09:14:22 UTC` invoice export under `helpdesk_shared`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Confidentiality as compromised because restricted Finance billing data (/finance/invoices.csv) was exposed to an unauthorized support role."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Non-repudiation / individual accountability as compromised because sharing helpdesk_shared among 3 clerks prevents attributing the export to a specific person."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly ties both compromised properties to the 09:14:22 UTC log entry and shared-account evidence."
+                    }
+                  ],
+                  "answer": "The 09:14:22 UTC export of /finance/invoices.csv under helpdesk_shared undermines Confidentiality and Non-repudiation (accountability). Confidentiality is breached because restricted Finance billing records were disclosed to a help-desk session outside its permitted business scope under Policy Section 2.4. Non-repudiation is undermined because helpdesk_shared is used by three rotating support clerks, making it impossible for auditors or incident responders to tie the 09:14:22 UTC export definitively to the specific individual who executed it.",
+                  "steps": [
+                    "Unauthorized disclosure of restricted billing records compromises confidentiality, while shared accounts prevent attributing actions to an individual clerk. Individual identities are required to preserve auditability and non-repudiation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Recommend three layered hardening controls—covering authentication, authorization, and governance—to remediate the workstation's exposure without disrupting legitimate ticket support.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Authentication control: disables helpdesk_shared, assigns unique per-clerk accounts, and enforces phishing-resistant MFA per Policy Section 2.1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Authorization control: applies least-privilege RBAC restricting clerks to ticket metadata and temporary password resets while blocking /finance/ access per Policy Section 2.4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Governance control: establishes scheduled periodic access reviews (remediating the 18-month gap), individual audit logging, and separation of duties without halting ticket operations."
+                    }
+                  ],
+                  "answer": "Three layered controls remediate ws-helpdesk-04 while keeping ticket support running smoothly: (1) Authentication: retire helpdesk_shared, provision a unique user account for each of the three rotating clerks, and require phishing-resistant MFA (such as FIDO2 hardware security keys) on every login per Policy Section 2.1. (2) Authorization: enforce least-privilege RBAC granting clerks standard user roles scoped strictly to ticket metadata and temporary password resets while explicitly denying read/export access to /finance/ directories per Policy Section 2.4. (3) Governance: institute recurring access reviews (closing the 18-month audit gap), central per-user audit logging for non-repudiation, and separation of duties between Help Desk and Finance.",
+                  "steps": [
+                    "Effective remediation replaces shared logins with unique MFA-protected identities, restricts permissions via least-privilege RBAC, and enforces periodic access audits. Layering technical and administrative controls reduces single-point failures."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Evaluate `clerk_patel`'s response to the `09:15:10 UTC` email and explain one administrative and one technical control that further lower phishing risk for the help desk.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Evaluates clerk_patel's reporting action favorably, explaining that reporting without interacting prevents credential theft and triggers early defender alerting."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies a relevant administrative control (such as phishing-awareness training or out-of-band verification rules for password resets)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies a relevant technical control (such as upgrading from App OTP to phishing-resistant FIDO2 MFA or deploying SPF/DKIM/DMARC email filtering)."
+                    }
+                  ],
+                  "answer": "clerk_patel responded appropriately to the 09:15:10 UTC \"Urgent IT Password Reset\" email by reporting it rather than clicking links or revealing credentials, interrupting a pretext/phishing lure early and alerting defenders to warn coworkers. One effective administrative control is ongoing security-awareness and phishing-simulation training paired with an out-of-band verification policy requiring staff to confirm urgent IT reset requests through the internal ticketing portal rather than email links. One effective technical control is upgrading clerks from App OTP to phishing-resistant FIDO2/WebAuthn MFA (bound to the real domain origin) alongside email authentication filtering (SPF, DKIM, and DMARC) to block spoofed reset messages.",
+                  "steps": [
+                    "Reporting suspicious credential-reset prompts interrupts social engineering before credentials are disclosed. Combining ongoing phishing awareness with phishing-resistant MFA prevents harvested passwords from granting unauthorized access."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

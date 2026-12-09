@@ -1,0 +1,582 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: National Income and Price Determination",
+  "author": "mac-author",
+  "directions": "This original practice unit test reports raw points only. A four-function calculator is allowed throughout both sections, and no formula sheet is provided. Label all AD-AS axes, curves, equilibria, and shift arrows clearly.",
+  "figures": [
+    {
+      "id": "mac-u3-f1",
+      "alt": "AD-AS graph with Price Level on vertical axis and Real GDP on horizontal axis. Vertical LRAS sits at Y_f, while downward-sloping AD_1 and upward-sloping SRAS_1 intersect at equilibrium E_1 (Y_1, PL_1) located to the right of Y_f."
+    },
+    {
+      "id": "mac-u3-f2",
+      "alt": "Completed AD-AS graph showing initial equilibrium E_1 (Y_1, PL_1) to the left of vertical LRAS at Y_f, followed by AD_1 shifting rightward to dashed AD_2 to reach new equilibrium E_2 at Y_f and higher price level PL_2."
+    },
+    {
+      "id": "mac-u3-f3",
+      "alt": "Completed AD-AS graph showing initial long-run equilibrium E_1 at (Y_f, PL_1), followed by SRAS_1 shifting leftward to dashed SRAS_2 to reach new short-run equilibrium E_2 at lower output Y_2 and higher price level PL_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mac-u3-mc01",
+              "prompt": "Why does the aggregate demand (AD) curve slope downward with respect to the aggregate price level?",
+              "choices": [
+                "A higher price level lowers real wealth, raises interest rates, and cuts net exports.",
+                "A higher price level induces consumers to substitute toward cheaper domestic goods while keeping total real spending fixed.",
+                "A higher price level raises real household income automatically, reducing the marginal propensity to consume out of wages.",
+                "A higher price level reduces nominal input costs for firms, encouraging lower output prices across competitive industries.",
+                "A higher price level lowers nominal interest rates as money demand shrinks, stimulating private business investment."
+              ],
+              "key": "A",
+              "rationale": "Three macroeconomic mechanisms make AD slope downward: the real-wealth effect (higher PL lowers real value of nominal assets → C ↓), the interest-rate effect (higher PL raises money demand and interest rates → I ↓), and the exchange-rate/net-exports effect (higher domestic PL makes domestic goods costlier abroad → NX ↓).",
+              "distractorNotes": {
+                "B": "The substitution effect explains single-market demand curves, whereas AD slopes downward due to wealth, interest-rate, and exchange-rate effects.",
+                "C": "Higher price levels erode the real purchasing power of nominal wealth rather than increasing real household income.",
+                "D": "Input costs govern short-run aggregate supply (SRAS), not the downward slope of aggregate demand.",
+                "E": "A higher price level increases money demand and raises nominal interest rates, crowding out investment rather than stimulating it."
+              },
+              "topics": [
+                "MAC.3.AGGREGATE_DEMAND"
+              ]
+            },
+            {
+              "id": "mac-u3-mc02",
+              "prompt": "Which of the following changes will shift an economy's aggregate demand (AD) curve to the right?",
+              "choices": [
+                "A sharp decline in the aggregate price level caused by lower global oil prices",
+                "An increase in personal income tax rates enacted by parliament to reduce a budget deficit",
+                "A major trading partner entering a deep recession that reduces its purchases of domestic exports",
+                "A surge in business optimism that raises expected rates of return on new capital investment projects",
+                "A widespread decline in residential home values that reduces household net worth"
+              ],
+              "key": "D",
+              "rationale": "Higher expected returns on investment increase autonomous investment spending (I) at every price level, shifting AD rightward.",
+              "distractorNotes": {
+                "A": "A lower price level caused by an SRAS shift produces a downward movement along the existing AD curve, not a rightward shift of AD.",
+                "B": "Higher personal taxes cut household disposable income and consumption, shifting AD to the left.",
+                "C": "Weaker foreign income reduces domestic net exports (NX), shifting AD to the left.",
+                "E": "Lower household wealth reduces consumer spending at every price level, shifting AD leftward."
+              },
+              "topics": [
+                "MAC.3.AGGREGATE_DEMAND"
+              ]
+            },
+            {
+              "id": "mac-u3-mc03",
+              "prompt": "What happens to the aggregate demand curve when domestic household wealth falls by $500 billion due to a stock-market downturn?",
+              "choices": [
+                "The economy moves upward along a fixed aggregate demand curve as stock prices decline.",
+                "Short-run aggregate supply shifts leftward because firms lose stock-market funding for current wages.",
+                "Aggregate demand shifts leftward because households decrease consumption spending at every price level.",
+                "Long-run aggregate supply shifts leftward immediately because physical factory capacity vanishes.",
+                "Aggregate demand remains unchanged because stock purchases are excluded from expenditure GDP."
+              ],
+              "key": "C",
+              "rationale": "A decline in stock-market wealth reduces household net worth, lowering consumption spending (C) at every price level and shifting AD leftward.",
+              "distractorNotes": {
+                "A": "A change in asset wealth independent of the aggregate price level shifts the AD curve rather than moving along it.",
+                "B": "Household wealth fluctuations directly change consumer spending (C), shifting AD rather than SRAS.",
+                "D": "Stock-market valuations do not destroy physical factories, workers, or technology, so LRAS does not shift immediately.",
+                "E": "While trading stocks is not in GDP, the resulting loss of household wealth reduces consumption of final goods and services (C)."
+              },
+              "topics": [
+                "MAC.3.AGGREGATE_DEMAND"
+              ]
+            },
+            {
+              "id": "mac-u3-mc04",
+              "prompt": "In an economy with a constant aggregate price level and a marginal propensity to consume (MPC) of 0.80, the government increases spending on highway bridges by $40 billion. What is the maximum resulting increase in equilibrium real GDP?",
+              "choices": [
+                "$32 billion",
+                "$40 billion",
+                "$50 billion",
+                "$160 billion",
+                "$200 billion"
+              ],
+              "key": "E",
+              "rationale": "With MPC = 0.80, MPS = 1 − 0.80 = 0.20, so the spending multiplier is 1 / 0.20 = 5. Maximum ΔY = 5 × $40 billion = $200 billion.",
+              "distractorNotes": {
+                "A": "Multiplies $40B by MPC (0.80), which captures only the second-round consumption spending rather than the total multiplied change.",
+                "B": "Ignores the spending multiplier entirely and counts only the initial $40B injection of government purchases.",
+                "C": "Divides $40B by MPC (0.80) instead of dividing by MPS (0.20).",
+                "D": "Applies the lump-sum tax multiplier magnitude (4) instead of the government spending multiplier (5)."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-u3-mc05",
+              "prompt": "An economy with MPC = 0.75 faces a $120 billion recessionary output gap. Assuming a flat SRAS (constant price level) and no crowding out, what minimum lump-sum personal income tax cut is required to close the gap completely?",
+              "choices": [
+                "$30 billion",
+                "$40 billion",
+                "$90 billion",
+                "$120 billion",
+                "$160 billion"
+              ],
+              "key": "B",
+              "rationale": "With MPC = 0.75 and MPS = 0.25, the lump-sum tax multiplier is −MPC / MPS = −0.75 / 0.25 = −3. Closing a $120B gap requires ΔT = −$120B / 3 = −$40 billion (a $40 billion tax cut).",
+              "distractorNotes": {
+                "A": "Uses the spending multiplier (4) instead of the lump-sum tax multiplier (−3); a $30B tax cut raises AD by only $90B.",
+                "C": "Multiplies the $120B gap by MPC (0.75) instead of dividing the gap by the tax multiplier magnitude (3).",
+                "D": "Assumes a tax multiplier of −1, ignoring the secondary rounds of induced consumer spending.",
+                "E": "Divides $120B by MPC (0.75) instead of dividing by the tax multiplier magnitude (3)."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS",
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ]
+            },
+            {
+              "id": "mac-u3-mc06",
+              "prompt": "Suppose MPC = 0.90 and the price level is constant. If the government simultaneously increases government purchases by $50 billion and raises lump-sum taxes by $50 billion to keep its budget balanced, what is the maximum net change in real GDP?",
+              "choices": [
+                "$0 billion",
+                "+$45 billion",
+                "+$50 billion",
+                "+$450 billion",
+                "+$500 billion"
+              ],
+              "key": "C",
+              "rationale": "Spending multiplier = 1/0.10 = 10 → ΔG adds +$500B. Tax multiplier = −0.90/0.10 = −9 → ΔT subtracts −$450B. Net ΔY = +$500B − $450B = +$50 billion (balanced-budget multiplier = 1).",
+              "distractorNotes": {
+                "A": "Assumes equal increases in G and T cancel completely, overlooking that the initial $50B of G enters spending directly whereas households save 10% of a $50B tax change.",
+                "B": "Multiplies $50B by MPC (0.90) rather than applying the balanced-budget multiplier of 1.",
+                "D": "Computes only the tax-multiplier magnitude (9 × $50B) with the wrong sign and ignores the $500B boost from government spending.",
+                "E": "Applies the spending multiplier (10 × $50B) while forgetting to subtract the −$450B contraction caused by the $50B tax hike."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-u3-mc07",
+              "prompt": "When aggregate disposable income increases by $200 billion, household consumption rises by $150 billion. Why is the tax multiplier smaller in absolute magnitude than the government spending multiplier?",
+              "choices": [
+                "Lump-sum tax cuts automatically lower the economy's marginal propensity to consume from 0.75 to 0.25 after the first round.",
+                "Direct government purchases are automatically exempt from inflationary crowding out across private credit markets.",
+                "Lump-sum tax cuts affect short-run aggregate supply exclusively while government purchases shift only aggregate demand.",
+                "Households save 25% of a tax cut initially, whereas 100% of direct government spending enters demand at once.",
+                "Government transfer payments and lump-sum taxes always have a combined multiplier equal to zero in open economies."
+              ],
+              "key": "D",
+              "rationale": "Here MPC = 150/200 = 0.75 and MPS = 0.25. Direct government spending puts 100% of ΔG into first-round demand (multiplier = 4), whereas a $1 tax cut leaves households saving $0.25 initially and spending only $0.75 (multiplier = −3).",
+              "distractorNotes": {
+                "A": "A lump-sum tax change does not alter the economy's underlying MPC of 0.75.",
+                "B": "Both deficit-financed spending and deficit-financed tax cuts can raise real interest rates; the multiplier gap exists even without crowding out.",
+                "C": "Lump-sum tax cuts change disposable income and consumption, directly shifting AD, just with a smaller initial spending kick.",
+                "E": "Taxes and transfers have multipliers of −MPC/MPS and +MPC/MPS, not zero."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-u3-mc08",
+              "prompt": "Why does the short-run aggregate supply (SRAS) curve slope upward, whereas the long-run aggregate supply (LRAS) curve is vertical at full-employment output Y_f?",
+              "choices": [
+                "Firms face diminishing marginal returns only in the long run, whereas resources are perfectly abundant in the short run.",
+                "Nominal input prices are sticky in the short run, while all wages and prices adjust fully in the long run.",
+                "Central banks hold real GDP fixed in the long run while letting unemployment float freely in the short run.",
+                "Consumers refuse to purchase additional goods at higher prices in the long run even if nominal wages rise proportionally.",
+                "Higher price levels permanently expand the labor force in the short run but trigger emigration in the long run."
+              ],
+              "key": "B",
+              "rationale": "Because nominal wages and input contracts adjust slowly in the short run, a higher price level increases profit per unit and induces firms to produce more (upward SRAS). In the long run, nominal wages and prices adjust fully, returning real output to potential Y_f regardless of the price level (vertical LRAS).",
+              "distractorNotes": {
+                "A": "Scarcity and production limits apply in both horizons; the vertical LRAS reflects full price and wage flexibility rather than sudden resource scarcity.",
+                "C": "LRAS is vertical because real potential output is determined by resources and technology, not by central-bank targeting.",
+                "D": "When nominal wages and prices rise proportionally in the long run, real purchasing power and real output remain at Y_f.",
+                "E": "The upward slope of SRAS comes from sticky nominal input costs boosting profit margins, not from migration flows."
+              },
+              "topics": [
+                "MAC.3.SRAS_LRAS_CURVES"
+              ]
+            },
+            {
+              "id": "mac-u3-mc09",
+              "prompt": "Refer to the AD-AS diagram above. Which statement accurately characterizes the economy at equilibrium E_1?",
+              "choices": [
+                "The economy has an inflationary gap, with actual real GDP above potential output and unemployment below the natural rate.",
+                "The economy has a recessionary gap, with actual unemployment exceeding the natural rate of unemployment.",
+                "The economy is in long-run equilibrium because AD_1 and SRAS_1 intersect at a positive price level PL_1.",
+                "The economy is experiencing stagflation because both price level PL_1 and output Y_1 exceed their full-employment values.",
+                "The economy's long-run aggregate supply curve will automatically shift rightward to Y_1 as firms raise product prices."
+              ],
+              "key": "A",
+              "rationale": "Because short-run equilibrium output Y_1 lies to the right of Y_f, the economy operates in an inflationary gap where tight labor markets push actual unemployment below the natural rate.",
+              "distractorNotes": {
+                "B": "Because Y_1 lies to the right of LRAS (Y_1 > Y_f), output is above potential, not below it.",
+                "C": "Long-run equilibrium requires AD, SRAS, and LRAS to intersect at the same point (Y_1 = Y_f).",
+                "D": "Stagflation combines rising prices with falling output (recessionary gap), not output above Y_f.",
+                "E": "Higher price levels alone do not expand resources or technology; self-adjustment occurs through SRAS shifting left, not LRAS shifting right."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS"
+              ],
+              "figureIds": [
+                "mac-u3-f1"
+              ]
+            },
+            {
+              "id": "mac-u3-mc10",
+              "prompt": "Starting from equilibrium E_1 in the AD-AS diagram above, suppose policymakers take NO fiscal or monetary policy action. How will the economy self-adjust in the long run?",
+              "choices": [
+                "Aggregate demand shifts leftward spontaneously as households cut consumption, returning output to Y_f at a lower price level.",
+                "Both AD and SRAS shift rightward together, keeping the price level fixed at PL_1 while eliminating the output gap.",
+                "Nominal wages fall due to rising living costs, shifting SRAS rightward and expanding real GDP further above Y_f.",
+                "Long-run aggregate supply shifts rightward to match Y_1 so the economy permanently sustains the higher output without inflation.",
+                "Nominal wages rise, shifting SRAS leftward until output returns to Y_f at a higher price level."
+              ],
+              "key": "E",
+              "rationale": "In an inflationary gap (Y_1 > Y_f), tight labor markets and higher expected prices push nominal wages upward when contracts renew, raising production costs and shifting SRAS leftward until Y = Y_f at a higher price level.",
+              "distractorNotes": {
+                "A": "Without policy action, long-run self-adjustment works through flexible nominal wages shifting SRAS, not through AD shifting left.",
+                "B": "Higher nominal wages shift SRAS leftward, not rightward, and the adjustment raises the equilibrium price level.",
+                "C": "An inflationary gap creates labor shortages and rising inflation expectations, pushing nominal wages up rather than down.",
+                "D": "Demand-driven booms above Y_f do not permanently increase productive capacity; LRAS remains at Y_f."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS"
+              ],
+              "figureIds": [
+                "mac-u3-f1"
+              ]
+            },
+            {
+              "id": "mac-u3-mc11",
+              "prompt": "An economy is initially in long-run equilibrium when a sharp global spike in energy and shipping freight costs hits domestic producers. What are the immediate short-run effects on the price level, real GDP, and unemployment?",
+              "choices": [
+                "Price level increases, real GDP decreases, and unemployment increases.",
+                "Price level decreases, real GDP decreases, and unemployment increases.",
+                "Price level increases, real GDP increases, and unemployment decreases.",
+                "Price level decreases, real GDP increases, and unemployment decreases.",
+                "Price level increases, while real GDP and unemployment remain unchanged in the short run."
+              ],
+              "key": "A",
+              "rationale": "Higher energy and freight costs increase per-unit production costs across industries, shifting SRAS leftward. Along a downward-sloping AD curve, price level rises while real GDP falls and unemployment rises (stagflation).",
+              "distractorNotes": {
+                "B": "Describes a negative aggregate demand shock (recession with falling prices), not a negative supply shock (stagflation).",
+                "C": "Describes a positive aggregate demand shock, whereas higher energy and freight costs shift SRAS leftward.",
+                "D": "Describes a positive supply shock (lower input costs shifting SRAS rightward), the exact opposite of an energy cost spike.",
+                "E": "Because SRAS shifts left along a downward-sloping AD curve, both higher prices and lower output occur immediately."
+              },
+              "topics": [
+                "MAC.3.SRAS_LRAS_CURVES",
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-u3-mc12",
+              "prompt": "Which of the following events shifts BOTH the short-run aggregate supply (SRAS) curve and the long-run aggregate supply (LRAS) curve to the right?",
+              "choices": [
+                "A temporary drop in nominal wages negotiated during a deep recession to restore full employment",
+                "A federal stimulus check program that temporarily boosts household consumption spending",
+                "A temporary 12-month reduction in expected consumer price inflation among labor unions",
+                "A brief decline in imported crude oil prices expected to reverse within one quarter",
+                "A nationwide deployment of high-speed logistics automation that permanently raises labor productivity across industries"
+              ],
+              "key": "E",
+              "rationale": "Lasting gains in technology and labor productivity expand the economy's productive capacity at full employment, shifting both SRAS and LRAS to the right.",
+              "distractorNotes": {
+                "A": "Lower nominal wages shift SRAS rightward to restore Y_f, but do not alter physical resources or technology, so LRAS stays unchanged.",
+                "B": "Stimulus transfers shift aggregate demand rightward rather than expanding economy-wide productive capacity.",
+                "C": "Lower expected inflation moderates wage demands and shifts SRAS rightward, but does not increase long-run potential output (LRAS).",
+                "D": "Short-term commodity price dips shift SRAS rightward temporarily without expanding permanent domestic productive capacity (LRAS)."
+              },
+              "topics": [
+                "MAC.3.SRAS_LRAS_CURVES"
+              ]
+            },
+            {
+              "id": "mac-u3-mc13",
+              "prompt": "An economy is operating in a severe inflationary gap. Which discretionary fiscal policy action is most appropriate to close the inflationary gap?",
+              "choices": [
+                "Increasing federal highway spending while lowering corporate income tax rates",
+                "Reducing federal infrastructure purchases or raising personal income tax rates",
+                "Raising interest on reserve balances (IORB) at the central bank to tighten credit",
+                "Increasing government purchases and personal taxes by the exact same dollar amount",
+                "Increasing unemployment insurance benefit durations and issuing household rebate checks"
+              ],
+              "key": "B",
+              "rationale": "Closing an inflationary gap requires contractionary fiscal policy — cutting government purchases (G) or increasing taxes (T) — to shift AD leftward back toward Y_f.",
+              "distractorNotes": {
+                "A": "Both higher government spending and lower taxes are expansionary fiscal policies that would widen an inflationary gap.",
+                "C": "Changing administered reserve rates is monetary policy carried out by the central bank, not fiscal policy.",
+                "D": "Because the balanced-budget multiplier equals +1, equal increases in G and T are mildly expansionary and worsen an inflationary gap.",
+                "E": "Higher transfer payments increase disposable income and consumption, pushing AD even further rightward."
+              },
+              "topics": [
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ]
+            },
+            {
+              "id": "mac-u3-mc14",
+              "prompt": "How do automatic stabilizers such as a progressive income tax system and unemployment insurance moderate an unexpected economic recession without any new legislation?",
+              "choices": [
+                "Government infrastructure agencies immediately launch pre-funded highway projects without waiting for congressional appropriations.",
+                "Tax rates automatically increase during recessions to keep the federal budget balanced and prevent national debt growth.",
+                "Central bankers automatically lower the reserve requirement whenever quarterly real GDP drops for two straight quarters.",
+                "Tax revenue drops and transfer payouts rise automatically, cushioning disposable income.",
+                "Automatic stabilizers shift long-run aggregate supply rightward during recessions so potential output rises to absorb jobless workers."
+              ],
+              "key": "D",
+              "rationale": "During a recession, lower incomes drop households into lower tax brackets (tax revenue falls) while job losses automatically trigger unemployment benefits (transfers rise), cushioning disposable income and limiting the leftward shift of AD.",
+              "distractorNotes": {
+                "A": "Discretionary infrastructure bills require legislative action and suffer implementation lags, unlike built-in tax and transfer stabilizers.",
+                "B": "Raising taxes in a recession would be pro-cyclical and deepen the downturn; progressive taxes reduce tax burdens automatically as incomes fall.",
+                "C": "Reserve requirements are a monetary policy tool, not fiscal automatic stabilizers built into tax and transfer law.",
+                "E": "Automatic stabilizers dampen fluctuations in aggregate demand (AD) rather than shifting potential capacity (LRAS)."
+              },
+              "topics": [
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ]
+            },
+            {
+              "id": "mac-u3-mc15",
+              "prompt": "Why can recognition and implementation lags cause well-intentioned discretionary fiscal stimulus to destabilize the macroeconomy?",
+              "choices": [
+                "Legislative delays permanently reduce the economy's marginal propensity to consume all the way down to zero.",
+                "Delayed fiscal bills automatically convert expansionary spending increases into contractionary tax hikes.",
+                "Stimulus funds may arrive after recovery begins, overheating the economy into an inflationary gap.",
+                "Sticky nominal wages prevent aggregate demand from shifting at all until five years after legislation passes.",
+                "Automatic stabilizers cancel 100% of every discretionary spending bill passed during an economic expansion."
+              ],
+              "key": "C",
+              "rationale": "Discretionary fiscal policy faces recognition, legislative, and implementation lags; if stimulus arrives after recovery is already underway, it shifts AD rightward during full employment and creates excess inflation.",
+              "distractorNotes": {
+                "A": "Policy lags affect timing relative to the business cycle rather than driving household MPC to zero.",
+                "B": "Lags delay when a spending increase hits aggregate demand; they do not reverse the sign of the enacted policy.",
+                "D": "Aggregate demand responds quickly once funds are spent; sticky wages govern SRAS adjustment, not whether AD can shift.",
+                "E": "Automatic stabilizers dampen cyclical swings partially; they do not cancel 100% of discretionary stimulus."
+              },
+              "topics": [
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 42,
+          "calculator": "four-function",
+          "directions": "Answer Question 1 (Long, 10 points) and Question 2 (Short, 5 points). Show all multiplier calculations and label every graph completely.",
+          "items": [
+            {
+              "id": "mac-u3-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.MULTIPLIERS_MPC_MPS",
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ],
+              "prompt": "The economy of Veridia is currently in short-run equilibrium with actual real GDP of $820 billion and full-employment real GDP of $900 billion. Assume households in Veridia have a marginal propensity to consume (MPC) of 0.80 and no crowding out occurs during policy analysis.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled aggregate demand and aggregate supply graph for Veridia showing the current short-run equilibrium output (Y_1 = $820 billion), price level (PL_1), and full-employment output (Y_f = $900 billion). Identify the type of output gap.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph (Price Level on vertical axis, Real GDP on horizontal axis) with downward AD_1, upward SRAS_1, and vertical LRAS at Y_f."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Places equilibrium E_1 (Y_1, PL_1) strictly to the left of LRAS (Y_1 < Y_f) and identifies a recessionary gap of $80 billion."
+                    }
+                  ],
+                  "answer": "Veridia is in an $80 billion recessionary gap (Y_1 = $820 billion < Y_f = $900 billion). See completed graph (mac-u3-f2).",
+                  "steps": [
+                    "Compute output gap: $900B − $820B = $80B recessionary gap.",
+                    "Plot AD_1 and SRAS_1 intersecting at Y_1 to the left of vertical LRAS at Y_f."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u3-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming a constant price level for multiplier calculations, compute (i) the minimum increase in government spending needed to close the recessionary gap, and (ii) the minimum lump-sum tax cut needed to achieve the same full-employment output on its own. Show your work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the spending multiplier = 1 / (1 − 0.80) = 5 and the lump-sum tax multiplier = −0.80 / 0.20 = −4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates minimum required increase in government spending = $80 billion / 5 = $16 billion."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates minimum required lump-sum tax cut = $80 billion / 4 = $20 billion (ΔT = −$20 billion)."
+                    }
+                  ],
+                  "answer": "(i) Minimum government spending increase = $16 billion. (ii) Minimum lump-sum tax cut = $20 billion.",
+                  "steps": [
+                    "MPS = 1 − 0.80 = 0.20. Spending multiplier = 1 / 0.20 = 5; Tax multiplier = −0.80 / 0.20 = −4.",
+                    "Required ΔG = $80B / 5 = +$16 billion.",
+                    "Required ΔT = $80B / (−4) = −$20 billion (a $20 billion tax cut)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On your AD-AS graph from part (a), show the short-run effect of enacting the government-spending change you calculated in part (b)(i), labeling the new curve AD_2 and the new equilibrium price level PL_2. State what happens to cyclical unemployment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts AD rightward from AD_1 to AD_2 on the graph (mac-u3-f2), intersecting SRAS_1 at Y_f and a higher price level PL_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that cyclical unemployment decreases (falls to zero at Y_f)."
+                    }
+                  ],
+                  "answer": "AD_1 shifts rightward to AD_2, raising equilibrium output from Y_1 to Y_f and price level from PL_1 to PL_2. Cyclical unemployment falls to zero as real output returns to full employment.",
+                  "steps": [
+                    "Show AD_1 → AD_2 on the AD-AS diagram with directional arrow and new equilibrium (Y_f, PL_2).",
+                    "Higher output increases labor demand, eliminating cyclical unemployment."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Because the SRAS curve actually slopes upward rather than being flat, explain whether the government-spending increase from part (b)(i) will raise equilibrium real GDP by more than, less than, or exactly the size of the output gap from part (a).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States LESS than $80 billion and explains that the rising price level along an upward-sloping SRAS curve reduces real wealth, raises interest rates, and dampens spending, partially offsetting the horizontal AD shift."
+                    }
+                  ],
+                  "answer": "Less than $80 billion. Although AD shifts horizontally to the right by $80 billion, the upward-sloping SRAS causes the equilibrium price level to rise from PL_1 to PL_2, which partially crowds out real spending along AD_2 so actual real GDP rises by less than the full $80 billion.",
+                  "steps": [
+                    "Upward-sloping SRAS → higher PL → movement upward along AD_2 → actual ΔY < simple multiplier prediction ($80B)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose instead that Veridia's parliament takes NO fiscal action. Explain step by step how Veridia's economy would return to full employment Y_f in the long run, and compare the resulting long-run price level with PL_1.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that persistent cyclical unemployment and slack labor markets lead to lower nominal wages and input prices as contracts expire."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that lower production costs shift SRAS rightward until output returns to Y_f at a long-run price level strictly LOWER than PL_1."
+                    }
+                  ],
+                  "answer": "Without policy intervention, high unemployment in the recessionary gap puts downward pressure on nominal wages and resource prices as contracts adjust. Lower per-unit production costs shift SRAS rightward until the economy returns to Y_f at a long-run price level strictly lower than PL_1.",
+                  "steps": [
+                    "Recessionary slack → nominal wages and input costs fall over time.",
+                    "Lower costs → SRAS shifts right → real GDP returns to Y_f while PL drops below PL_1."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-u3-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.SRAS_LRAS_CURVES",
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ],
+              "prompt": "The economy of Solaria is initially operating at full-employment long-run equilibrium (Y_f, PL_1). A sudden regional embargo triples the price of imported industrial natural gas used by Solaria's manufacturers and power plants.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled AD-AS graph for Solaria showing the initial long-run equilibrium (Y_f, PL_1) and the immediate short-run impact of the natural gas price spike, labeling the shifted curve and new equilibrium (Y_2, PL_2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph with AD_1, SRAS_1, and vertical LRAS all intersecting at (Y_f, PL_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts SRAS leftward to SRAS_2, showing a new equilibrium at lower output Y_2 < Y_f and higher price level PL_2 > PL_1."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-u3-f3): higher energy input costs shift SRAS_1 leftward to SRAS_2, reducing real GDP from Y_f to Y_2 while pushing the price level up from PL_1 to PL_2 (stagflation).",
+                  "steps": [
+                    "Draw initial LR equilibrium at (Y_f, PL_1).",
+                    "Shift SRAS_1 left to SRAS_2 → new equilibrium E_2 at (Y_2, PL_2) with Y_2 < Y_f and PL_2 > PL_1."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u3-f3"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why discretionary demand-side fiscal policy faces a policy dilemma when responding to this shock.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that expansionary fiscal policy (shifting AD right) would restore employment/output toward Y_f but worsen inflation by pushing the price level even higher above PL_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that contractionary fiscal policy (shifting AD left) would fight inflation toward PL_1 but deepen the recession and push unemployment even higher."
+                    }
+                  ],
+                  "answer": "Fiscal policy shifts AD, which moves inflation and unemployment in opposite directions. Expansionary fiscal policy shifts AD right to reduce unemployment back toward Y_f, but drives the price level even higher above PL_2; contractionary fiscal policy shifts AD left to restrain prices, but pushes real GDP even further below Y_2 and worsens unemployment.",
+                  "steps": [
+                    "AD right → fixes output/unemployment, worsens inflation.",
+                    "AD left → eases inflation, worsens recession/unemployment."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify ONE automatic fiscal stabilizer that responds immediately as output falls from Y_f to Y_2, and state its effect on the government's budget balance.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies progressive income tax revenue falling OR unemployment insurance/transfer payments rising, and states that this moves the government budget toward a larger deficit (or smaller surplus)."
+                    }
+                  ],
+                  "answer": "Progressive income tax receipts automatically decline (or unemployment benefit payouts automatically increase) as output and employment drop, moving the government budget toward a larger deficit (or smaller surplus).",
+                  "steps": [
+                    "Output falls → tax revenues fall & transfers rise automatically → budget balance moves toward deficit."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Securing Applications and Data",
+  "author": "cybersecurity-author",
+  "directions": "This practice test has two sections. Section I has 15 multiple-choice questions worth 1 point each (20 minutes); Section II has 1 Device Security Analysis free-response question worth 12 points (50 minutes). No calculator is allowed. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-u5-f1",
+      "alt": "PKI hierarchy moving from Root CA to Intermediate CA to Leaf Server Certificate for portal.example.net, with dashed arrows pointing down to a Client Browser Validation box listing signature chain, dates, hostname, and revocation checks.",
+      "caption": "PKI certificate chain of trust and client validation checks."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-u5-s1",
+      "title": "Database Query Comparison Snippet",
+      "text": "```python\n# Implementation 1\nquery = \"SELECT name, due FROM billing WHERE acct_id = '\" + user_input + \"'\"\ndb.execute(query)\n\n# Implementation 2\nquery = \"SELECT name, due FROM billing WHERE acct_id = ?\"\ndb.execute(query, (user_input,))\n```"
+    },
+    {
+      "id": "cyb-u5-s2",
+      "title": "Unit 5 Device Security Packet: Student Portal API & Storage Bucket",
+      "text": "Service: `api-portal-01` (HTTPS web app) backed by SQL database and cloud object bucket `campus-transcripts-prod`.\n\nApplication & Data Policy Excerpt:\n- Section 6.1: All database queries must use parameterized statements; password storage must use a slow, uniquely salted cryptographic hash.\n- Section 6.4: Restricted transcripts must be encrypted at rest, deny public bucket reads, and follow a 3-2-1 backup policy including an offline or immutable copy.\n\nConfiguration & Storage Audit:\n```\nComponent              Current Configuration\nPassword Store         Unsalted SHA-1 hashes in users table\nInvoice Lookup Route   String-concatenated SQL query using URL parameter\nCloud Storage Bucket   ACL: public-read enabled; server-side encryption OFF\nBackup Schedule        Daily snapshot stored on the same writable DB volume\n```\n\nWeb Access Log Excerpt:\n```\n11:20:03 UTC  GET /api/invoice?id=1042          status=200  user=acct_1042\n11:20:19 UTC  GET /api/invoice?id=1043          status=200  user=acct_1042\n11:22:05 UTC  GET /bucket/campus-transcripts    status=200  src=203.0.113.88\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-u5-mc01",
+              "prompt": "Twelve independent branch routers must establish pairwise encrypted tunnels using purely symmetric pre-shared keys (one unique key per pair). How many distinct symmetric keys must be managed?",
+              "choices": [
+                "12",
+                "24",
+                "48",
+                "66"
+              ],
+              "key": "D",
+              "rationale": "Pairwise symmetric keying requires n(n-1)/2 unique shared keys, which grows quadratically as network size increases.",
+              "distractorNotes": {
+                "A": "12 keys provides only one key per router rather than a distinct shared key for every unique router pair.",
+                "B": "24 equals 2n, which is the linear key count for asymmetric public/private pairs rather than pairwise symmetric keys.",
+                "C": "48 miscalculates the pairwise count; n(n − 1)/2 for n = 12 equals 12 × 11 / 2 = 66."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc02",
+              "prompt": "How many total keys (public plus private) are required if those same 12 branch routers instead use asymmetric public-key cryptography?",
+              "choices": [
+                "12",
+                "24",
+                "48",
+                "66"
+              ],
+              "key": "B",
+              "rationale": "Asymmetric cryptography assigns one public-private key pair per participant, scaling linearly at 2n keys.",
+              "distractorNotes": {
+                "A": "12 counts only one key per router instead of both a public key and a private key for each of the 12 routers.",
+                "C": "48 doubles the required asymmetric total; 12 routers need only 2 × 12 = 24 keys (12 pairs).",
+                "D": "66 is the quadratic pairwise symmetric count n(n − 1)/2 rather than the linear asymmetric count 2n."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc03",
+              "prompt": "Referring to the PKI Certificate Chain of Trust Verification diagram, why does a client check revocation status (CRL or OCSP) even when the server certificate's digital signature and expiration date are valid?",
+              "choices": [
+                "Revocation replaces bulk encryption.",
+                "The private key may be compromised before expiration.",
+                "Intermediate CAs omit hash signatures.",
+                "Certificate validity periods are stored only inside local browser bookmarks."
+              ],
+              "key": "B",
+              "rationale": "Revocation lists invalidate compromised certificates early so clients stop trusting stolen keys prior to their printed expiry.",
+              "distractorNotes": {
+                "A": "CRL and OCSP verify certificate trustworthiness and do not perform bulk symmetric session encryption.",
+                "C": "Intermediate CAs sign leaf certificates cryptographically as part of normal chain-of-trust validation.",
+                "D": "Certificate validity start and expiry dates are embedded inside the signed X.509 certificate itself, not bookmarks."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ],
+              "figureIds": [
+                "cyb-u5-f1"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc04",
+              "prompt": "Why should a web application store passwords with a unique random salt and a slow key-derivation hash rather than an unsalted fast hash?",
+              "choices": [
+                "Fast hashes fail past eight characters.",
+                "Salts let staff decrypt lost passwords.",
+                "Salts block rainbow tables and slow hashes impede cracking.",
+                "Random salts compress credential tables to shrink database storage usage."
+              ],
+              "key": "C",
+              "rationale": "Per-user salts ensure identical passwords yield distinct hashes, and computationally slow algorithms raise brute-force cost.",
+              "distractorNotes": {
+                "A": "Fast cryptographic hashes like SHA-256 accept arbitrary-length inputs well beyond eight characters.",
+                "B": "Salting protects one-way hashes against precomputation and never makes hashes reversible or decryptable.",
+                "D": "Storing a unique random salt alongside each digest slightly increases row size rather than compressing tables."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc05",
+              "prompt": "A sender hashes a contract and encrypts the digest with the sender's own private key to create a digital signature. Which two security properties does the recipient verify using the sender's public key?",
+              "choices": [
+                "Credential salting and automatic session idle expiration.",
+                "Confidentiality and availability.",
+                "VLAN isolation and anonymization.",
+                "Data integrity and sender non-repudiation."
+              ],
+              "key": "D",
+              "rationale": "Verifying a signature with the sender's public key confirms the message was unaltered and originated from the private-key holder.",
+              "distractorNotes": {
+                "A": "Digital signatures verify message authenticity and integrity rather than salting passwords or expiring sessions.",
+                "B": "Signing with the sender's private key leaves the message readable by anyone with the public key, providing no confidentiality.",
+                "C": "VLAN isolation and anonymization are network-layer properties unrelated to asymmetric digital signatures."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc06",
+              "prompt": "Comparing Implementation 1 and Implementation 2 in the Database Query Comparison Snippet, why does Implementation 2 prevent SQL injection?",
+              "choices": [
+                "Bound parameters keep input as data, not SQL syntax.",
+                "It encrypts the full table on disk.",
+                "Question marks close network sockets.",
+                "Implementation 2 relies solely on client-side browser input filtering."
+              ],
+              "key": "A",
+              "rationale": "Parameterized queries compile SQL structure separately from bound parameters, ensuring supplied input cannot alter query logic.",
+              "distractorNotes": {
+                "B": "Parameterized queries protect query parsing in the SQL driver and do not encrypt database tables on disk.",
+                "C": "The question-mark parameter marker binds a value inside the prepared statement rather than closing sockets.",
+                "D": "Implementation 2 enforces safe parameter binding on the server database interface, not inside the user's browser."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES",
+                "CYB.5.SECURE_CODING_SDLC"
+              ],
+              "stimulusId": "cyb-u5-s1"
+            },
+            {
+              "id": "cyb-u5-mc07",
+              "prompt": "A community forum renders user-submitted comments verbatim into HTML pages viewed by other members without output encoding. Which vulnerability class does this create?",
+              "choices": [
+                "Local ARP cache spoofing.",
+                "Stored Cross-Site Scripting (XSS).",
+                "Volumetric SYN flooding.",
+                "Unpurged physical solid-state media remanence."
+              ],
+              "key": "B",
+              "rationale": "Persisting untrusted input and rendering it without context-aware output encoding allows unintended script execution in victims' browsers.",
+              "distractorNotes": {
+                "A": "ARP cache spoofing attacks local Layer 2 LAN switching rather than HTML rendering inside a web forum.",
+                "C": "SYN flooding exhausts TCP handshake queues at the transport layer rather than injecting browser scripts.",
+                "D": "Media remanence concerns unpurged physical storage drives rather than unencoded web forum comments."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc08",
+              "prompt": "A logged-in customer can view another customer's private order simply by changing the order number in the URL because the server never checks ownership. Which web flaw is present?",
+              "choices": [
+                "Weak TLS cipher suite downgrade.",
+                "Missing SameSite CSRF protection.",
+                "Broken access control (IDOR).",
+                "Unpatched firmware on a branch wireless access point."
+              ],
+              "key": "C",
+              "rationale": "Failing to verify server-side authorization for each requested object identifier allows horizontal privilege escalation.",
+              "distractorNotes": {
+                "A": "TLS cipher downgrade weakens transport encryption rather than allowing one user to view another's order ID.",
+                "B": "CSRF tricks a victim's browser into forging state changes rather than letting a user alter URL IDs directly.",
+                "D": "Wireless access-point firmware flaws affect network devices rather than server-side web object authorization."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc09",
+              "prompt": "Which pairing of controls most effectively defends an authenticated web application against Cross-Site Request Forgery (CSRF)?",
+              "choices": [
+                "Removing password complexity standards on internal admin portals.",
+                "Longer integer primary keys.",
+                "Client alerts over plain HTTP.",
+                "Anti-CSRF tokens paired with SameSite cookies."
+              ],
+              "key": "D",
+              "rationale": "Anti-CSRF tokens and SameSite cookies ensure state-changing requests originate intentionally from the trusted application rather than a third-party page.",
+              "distractorNotes": {
+                "A": "Weakening admin password standards increases account-takeover risk and offers zero protection against CSRF.",
+                "B": "Longer database primary keys do not stop a cross-site page from submitting a forged authenticated browser request.",
+                "C": "Client alerts over cleartext HTTP are easily bypassed and worsen transit exposure instead of validating request origin."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc10",
+              "prompt": "Why must input validation always be enforced on the server even when a web form already validates fields in the browser?",
+              "choices": [
+                "Clients can bypass browser checks and send raw requests.",
+                "Browsers cannot validate numeric digits.",
+                "Server checks replace TLS certificates.",
+                "Browser validation slows down relational database index lookups."
+              ],
+              "key": "A",
+              "rationale": "Because the client environment is untrusted and easily bypassed, authoritative validation must occur on the server.",
+              "distractorNotes": {
+                "B": "Browsers can easily check numeric patterns in JavaScript, yet attackers can still bypass the browser altogether.",
+                "C": "Server-side input validation checks request payloads and never replaces TLS certificates authenticating the host.",
+                "D": "Client-side form validation runs locally in the user's browser and has no effect on server SQL index lookups."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc11",
+              "prompt": "During a secure Software Development Life Cycle (SDLC), what distinguishes Static Application Security Testing (SAST) from Dynamic Application Security Testing (DAST)?",
+              "choices": [
+                "SAST replaces peer code reviews.",
+                "SAST checks source code; DAST probes a running app.",
+                "SAST inspects physical doors.",
+                "SAST runs only after deployment while DAST runs during hardware assembly."
+              ],
+              "key": "B",
+              "rationale": "Static testing analyzes source code without running it, while dynamic testing evaluates a live application's runtime behavior.",
+              "distractorNotes": {
+                "A": "Automated SAST tools complement human peer code review rather than replacing architectural judgment.",
+                "C": "Both SAST and DAST evaluate software security rather than inspecting physical facility doorways.",
+                "D": "SAST runs early in coding and CI builds before deployment, whereas DAST probes running applications."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc12",
+              "prompt": "Under the 3-2-1 backup resilience rule, why is keeping at least one copy off-site and immutable (or offline) critical against ransomware?",
+              "choices": [
+                "Immutable copies speed up SQL reads.",
+                "Off-site vaults filter phishing emails.",
+                "Networked ransomware cannot encrypt or erase an immutable copy.",
+                "Keeping three copies on one local disk prevents every hardware failure."
+              ],
+              "key": "C",
+              "rationale": "Geographic separation and immutability ensure clean recovery data survives both site disasters and active ransomware encryption.",
+              "distractorNotes": {
+                "A": "Immutable off-site backups serve disaster recovery and have no effect on live SQL query performance.",
+                "B": "Off-site backup vaults preserve recovery copies and do not inspect or filter inbound phishing emails.",
+                "D": "Placing three copies on one local disk leaves every copy exposed to a single disk failure or ransomware pass."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc13",
+              "prompt": "A financial startup classifies files into Public, Internal, and Restricted tiers before selecting encryption and retention rules. Why does data classification come first?",
+              "choices": [
+                "It converts relational SQL records into unstructured plain-text logs.",
+                "It moves brochures to cold storage.",
+                "It removes RBAC from internal hosts.",
+                "It matches safeguard strength and cost to sensitivity."
+              ],
+              "key": "D",
+              "rationale": "Classifying assets by sensitivity ensures strict safeguards focus on high-impact data without over-restricting public resources.",
+              "distractorNotes": {
+                "A": "Data classification assigns sensitivity tiers rather than converting structured SQL records into plain-text logs.",
+                "B": "Public brochures typically need open availability rather than cold archival storage meant for long-term retention.",
+                "C": "Classification guides which roles receive access under RBAC rather than removing role-based access controls."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc14",
+              "prompt": "Under the cloud Infrastructure-as-a-Service (IaaS) shared responsibility model, which security task normally remains the customer's responsibility rather than the cloud provider's?",
+              "choices": [
+                "Guest OS patches, IAM policies, and storage bucket ACLs.",
+                "Data-center perimeter fencing.",
+                "Failed rack power supplies.",
+                "Managing environmental cooling for the provider's availability zones."
+              ],
+              "key": "A",
+              "rationale": "In IaaS, the provider secures underlying physical infrastructure while the customer secures operating systems, identities, and data configurations.",
+              "distractorNotes": {
+                "B": "Physical data-center perimeter fencing is managed by the cloud provider under IaaS shared responsibility.",
+                "C": "Replacing failed physical rack power supplies inside cloud facilities is the cloud provider's operational duty.",
+                "D": "HVAC and environmental cooling across availability zones belong to the cloud provider, not the IaaS customer."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            },
+            {
+              "id": "cyb-u5-mc15",
+              "prompt": "A healthcare app collects only the exact patient fields needed to schedule appointments and purges records once the legal retention period ends. Which privacy principle is being applied?",
+              "choices": [
+                "Security through obscurity.",
+                "Key escrow for public code.",
+                "Data minimization and retention limits.",
+                "Implicit-allow permissions across cloud user accounts."
+              ],
+              "key": "C",
+              "rationale": "Minimizing collected personal data and purging expired records reduces privacy exposure and breach impact.",
+              "distractorNotes": {
+                "A": "Security through obscurity hides design details rather than limiting personal data collection and retention.",
+                "B": "Key escrow stores cryptographic recovery keys with a third party and is unrelated to limiting patient data fields.",
+                "D": "Implicit-allow cloud permissions widen access rather than minimizing personal data collection and retention."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 50,
+          "calculator": "none",
+          "directions": "Use the Unit 5 Device Security Packet to answer parts (a)–(d). Cite specific audit rows, log timestamps, and policy rules.",
+          "items": [
+            {
+              "id": "cyb-u5-fr1",
+              "prompt": "Review the Unit 5 Device Security Packet for `api-portal-01` and bucket `campus-transcripts-prod`, and complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI",
+                "CYB.5.WEB_INPUT_VULNERABILITIES",
+                "CYB.5.SECURE_CODING_SDLC",
+                "CYB.5.DATA_LIFECYCLE_BACKUPS",
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ],
+              "stimulusId": "cyb-u5-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify two application-layer vulnerabilities evidenced by the audit table and the `11:20:03`–`11:20:19 UTC` API logs, explaining the mechanism of each.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies SQL injection from the string-concatenated Invoice Lookup Route and explains how mixing untrusted URL input with SQL syntax allows query manipulation (violating Policy 6.1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies broken access control / IDOR from the 11:20:03–11:20:19 UTC logs where acct_1042 fetched invoice id=1043 with HTTP 200 due to missing server-side ownership checks."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the correct primary server-side defense for each flaw (parameterized queries for SQL injection; object-level ownership verification for IDOR)."
+                    }
+                  ],
+                  "answer": "Two distinct application-layer vulnerabilities are evidenced in the packet: (1) SQL Injection on the Invoice Lookup Route, which builds queries via string concatenation with the URL parameter; because untrusted user input is combined directly with SQL syntax, an attacker can inject SQL payloads to bypass logic or dump database tables, violating Policy Section 6.1 (fix with parameterized queries/prepared statements). (2) Broken Object-Level Access Control (Insecure Direct Object Reference / IDOR), evidenced between 11:20:03 and 11:20:19 UTC when authenticated user acct_1042 changed id=1042 to id=1043 and received HTTP 200; the API trusts the URL identifier without verifying server-side that the logged-in account owns invoice 1043 (fix by enforcing server-side ownership checks and returning HTTP 403 on mismatch).",
+                  "steps": [
+                    "Concatenated SQL statements expose the database to injection, while serving another user's invoice ID without ownership verification demonstrates broken access control. Both flaws stem from trusting untrusted request inputs without structural separation or authorization checks."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why the current password storage configuration violates Policy Section 6.1 and describe the cryptographic design needed to remediate it.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains why omitting per-user salts violates Policy Section 6.1 (identical passwords share hashes and remain vulnerable to precomputed rainbow tables)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains why SHA-1 is unsuitable for password storage (it is a fast, broken hash enabling high-speed offline brute-force cracking)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies migrating to a slow, memory-hard key-derivation hash (e.g., Argon2id, bcrypt, or scrypt) paired with unique random per-user salts."
+                    }
+                  ],
+                  "answer": "Storing passwords as unsalted SHA-1 hashes directly violates Policy Section 6.1, which requires a slow, uniquely salted cryptographic hash. Without a unique random salt per user, identical passwords produce identical digests—exposing shared passwords and allowing attackers to crack credentials instantly with precomputed rainbow tables. Furthermore, SHA-1 is a fast, cryptographically broken general-purpose hash function, allowing offline attackers who dump the users table to test billions of password guesses per second. Remediation requires migrating the password store to a slow, memory-hard password-hashing function (such as Argon2id, bcrypt, or scrypt) with a unique cryptographically random salt per account and forcing password resets or progressive re-hashing upon login.",
+                  "steps": [
+                    "Unsalted legacy hashes allow fast offline guessing and identical-hash correlation across accounts. Migrating to a slow, uniquely salted password hashing function protects stored credentials even if database records leak."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Analyze the cloud bucket configuration and the `11:22:05 UTC` log entry under the cloud shared responsibility model, citing Policy Section 6.4.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Links the 11:22:05 UTC log (HTTP 200 to 203.0.113.88) to the bucket's public-read ACL and disabled server-side encryption, citing the Policy Section 6.4 confidentiality breach."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Applies the cloud shared responsibility model accurately, explaining that bucket permissions, IAM controls, and encryption-at-rest configuration are customer responsibilities."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies concrete fixes: disable public-read access, apply private least-privilege IAM bucket policies, enable server-side encryption at rest, and audit access logs."
+                    }
+                  ],
+                  "answer": "At 11:22:05 UTC, external IP 203.0.113.88 retrieved /bucket/campus-transcripts with HTTP 200 because the cloud storage bucket had public-read ACLs enabled and server-side encryption turned off—directly violating Policy Section 6.4 and leaking restricted student transcripts. Under the cloud shared responsibility model, while the cloud provider secures the physical servers and underlying storage platform, the university remains fully responsible for customer data classification, bucket access policies, IAM permissions, and encryption-at-rest settings. Remediation requires immediately blocking public bucket access, enforcing least-privilege private IAM policies, enabling KMS-backed server-side encryption at rest (with TLS in transit), and auditing bucket logs to assess the scope of disclosure.",
+                  "steps": [
+                    "Public-read storage ACLs and disabled encryption at rest are customer configuration errors that directly expose confidential transcripts to unauthenticated callers. Enforcing private IAM policies and server-side encryption restores data confidentiality."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Evaluate the current backup schedule against ransomware risk and specify a compliant 3-2-1 recovery architecture.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains why storing snapshots on the same writable database volume fails against ransomware (ransomware or disk failure destroys live data and backups simultaneously)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly defines the 3-2-1 architecture (3 total copies, 2 distinct media types, at least 1 off-site copy) in compliance with Policy Section 6.4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies making the off-site copy immutable/offline with separate credentials, encrypted at rest, and verified through periodic restore testing."
+                    }
+                  ],
+                  "answer": "Saving daily snapshots on the same writable database volume fails Policy Section 6.4 and leaves the portal completely exposed to ransomware and volume failure: malware or an attacker compromising the database host can encrypt or delete both production tables and all local snapshots in one pass. A compliant 3-2-1 backup architecture stores at least 3 total copies of critical data across at least 2 distinct storage media types, with at least 1 encrypted copy kept off-site in logically isolated, immutable (WORM/object-lock) or offline storage controlled by separate credentials. Pairing immutable off-site snapshots with regular restore drills ensures reliable data integrity and availability within target RPO and RTO windows.",
+                  "steps": [
+                    "Storing daily snapshots on the same writable volume leaves backups vulnerable to simultaneous ransomware encryption or hardware loss. A 3-2-1 design maintains multiple copies across distinct media with an isolated, immutable off-site copy."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

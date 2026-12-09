@@ -1,0 +1,536 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Conflict, Crisis, and Reaction in the Late 18th Century (c. 1648–1815)",
+  "author": "eh-units-author",
+  "directions": "Unit 5 practice test covering global eighteenth-century wars, the French Revolution, Napoleon's Empire, the Congress of Vienna, and Romanticism: 15 stimulus-based multiple-choice questions (18 minutes) and 2 Short-Answer Questions (27 minutes; 45 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-u5-f1",
+      "alt": "Horizontal bar chart titled Estimated French Royal Budget Expenditures (1788) showing annual crown expenditure shares prior to the Estates-General: Interest on National Debt 50%, Military and Foreign Affairs 25%, Civil Administration and Public Works 19%, and Royal Court (Versailles) 6%.",
+      "caption": "Estimated breakdown of French royal crown expenditures in 1788 on the eve of the French Revolution."
+    },
+    {
+      "id": "eh-u5-f2",
+      "alt": "Schematic map titled Napoleonic Hegemony and the Continental System (1812) showing the French Empire, dependent kingdoms (Spain with Peninsular Revolt, Confederation of the Rhine, Kingdom of Italy, Duchy of Warsaw), reluctant allies (Prussia, Austrian Empire), Great Britain enforcing a naval blockade, and the 1812 invasion arrow into the Russian Empire.",
+      "caption": "Schematic political geography of Napoleonic Europe and the Continental System in 1812."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-u5-s1",
+      "title": "Visual Data: Estimated French Royal Budget Expenditures (1788)",
+      "text": "Note: Illustrative fiscal breakdown reflecting Controller-General estimates presented prior to Louis XVI's convocation of the Estates-General in May 1789.",
+      "figureIds": [
+        "eh-u5-f1"
+      ]
+    },
+    {
+      "id": "eh-u5-s2",
+      "title": "Public-Domain Excerpt: Declaration of the Rights of Man and of the Citizen (August 1789) & Olympe de Gouges, Declaration of the Rights of Woman (1791)",
+      "text": "Context: Issued by France's National Assembly in August 1789 and answered two years later by playwright and activist Olympe de Gouges.\n\nNational Assembly (1789): \"Article 1: Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good.\nArticle 3: The principle of all sovereignty resides essentially in the nation.\"\n\nOlympe de Gouges (1791): \"Article 1: Woman is born free and remains equal to man in rights... Article 10: Woman has the right to mount the scaffold; she must equally have the right to mount the rostrum.\""
+    },
+    {
+      "id": "eh-u5-s3",
+      "title": "Public-Domain Excerpt: Maximilien Robespierre, On the Principles of Political Morality (February 1794)",
+      "text": "Context: Maximilien Robespierre, member of the Committee of Public Safety, addressing the National Convention in Paris, February 1794.\n\n\"If the spring of popular government in time of peace is virtue, the springs of popular government in revolution are at once virtue and terror: virtue, without which terror is fatal; terror, without which virtue is powerless. Terror is nothing other than justice, prompt, severe, inflexible; it is therefore an emanation of virtue.\""
+    },
+    {
+      "id": "eh-u5-s4",
+      "title": "Public-Domain Excerpt: The Napoleonic Civil Code (Code Napoleon, 1804)",
+      "text": "Context: Promulgated across France and later introduced into French-controlled German, Italian, and Dutch territories.\n\n\"Article 8: Every Frenchman shall enjoy civil rights.\nArticle 213: The husband owes protection to his wife, the wife obedience to her husband.\nArticle 217: A wife, even when not holding property in common, cannot give, alienate, mortgage, or acquire property without the concurrence of her husband.\nArticle 544: Property is the right of enjoying and disposing of things in the most absolute manner.\""
+    },
+    {
+      "id": "eh-u5-s5",
+      "title": "Public-Domain Excerpt: Edmund Burke, Reflections on the Revolution in France (1790) & Klemens von Metternich, Political Confession of Faith (1820)",
+      "text": "Context: Edmund Burke, British statesman (London, 1790), and Klemens von Metternich, Austrian Foreign Minister (Vienna, 1820).\n\nBurke (1790): \"The science of constructing a commonwealth, or renovating it, or reforming it, is, like every other experimental science, not to be taught a priori... A state without the means of some change is without the means of its conservation.\"\n\nMetternich (1820): \"Kings have to calculate the chances of their very existence in the immediate future; passions are let loose and league together to overthrow everything which society respects as the basis of its existence: religion, public morality, laws, customs, rights, and duties.\""
+    },
+    {
+      "id": "eh-u5-s6",
+      "title": "Public-Domain Excerpt: William Wordsworth, Preface to Lyrical Ballads (1800) & Caspar David Friedrich Aesthetic Note",
+      "text": "Context: Reacting against eighteenth-century mechanistic rationalism and the disillusionment of revolutionary warfare, Romantic writers and painters transformed European culture.\n\nWordsworth (1800): \"Poetry is the spontaneous overflow of powerful feelings: it takes its origin from emotion recollected in tranquility... Low and rustic life was generally chosen, because in that condition the essential passions of the heart find a better soil in which they can attain their maturity.\"\n\nLiminal historical note: Across Europe, Romantic painters such as Caspar David Friedrich, Eugene Delacroix, and J. M. W. Turner similarly depicted awe-inspiring Alpine storms, medieval ruins, and heroic national struggles to celebrate subjective imagination and deep emotion."
+    },
+    {
+      "id": "eh-u5-s7",
+      "title": "Visual Map: Napoleonic Hegemony and the Continental System (1812)",
+      "text": "Note: Schematic political map depicting the French Empire, dependent client states, reluctant continental allies, Britain's naval blockade, and the 1812 Russian campaign.",
+      "figureIds": [
+        "eh-u5-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u5-mc01",
+              "prompt": "Based on the 1788 budget chart, what primary fiscal reality crippled the French monarchy on the eve of the Revolution?",
+              "choices": [
+                "Royal luxury spending at Versailles consumed over 50% of annual outlays.",
+                "Debt interest consumed half the budget, far exceeding Versailles court spending.",
+                "France had zero foreign debt and collapsed from excessive civil works.",
+                "Military spending had been sharply eliminated after the Seven Years' War."
+              ],
+              "key": "B",
+              "rationale": "Interest payments alone absorbed 50% of royal spending—plus 25% for military/diplomacy—whereas court spending at Versailles was just 6%, disproving the popular myth that palace luxury alone bankrupted France.",
+              "distractorNotes": {
+                "A": "The chart shows Versailles court outlays at just 6%, dwarfed by the 50% share consumed by national debt interest.",
+                "C": "Debt service (50%) was more than two-and-a-half times larger than civil administration and public works (19%).",
+                "D": "Military and foreign affairs remained the second-largest expenditure category at 25% in 1788."
+              },
+              "topics": [
+                "EH.5.GLOBAL_MARKETS_SEVEN_YEARS"
+              ],
+              "stimulusId": "eh-u5-s1"
+            },
+            {
+              "id": "eh-u5-mc02",
+              "prompt": "Which two eighteenth-century global conflicts were primarily responsible for accumulating the massive French crown debt shown in the chart?",
+              "choices": [
+                "The Crimean War and the Franco-Prussian War",
+                "The War of the Roses and the Iberian Reconquista",
+                "The English Civil War and the Thirty Years' War",
+                "The Seven Years' War and American Revolution intervention"
+              ],
+              "key": "D",
+              "rationale": "Defeat in the Seven Years' War (1756–1763) followed by heavy borrowing to bankroll American rebels against Britain (1778–1783) pushed Bourbon finances past the brink of bankruptcy.",
+              "distractorNotes": {
+                "A": "The Crimean War (1853–1856) and Franco-Prussian War (1870–1871) took place in the nineteenth century.",
+                "B": "The War of the Roses and Reconquista were fifteenth-century conflicts predating the Bourbon dynasty.",
+                "C": "The English Civil War and Thirty Years' War ended more than a century before Louis XVI's reign."
+              },
+              "topics": [
+                "EH.5.GLOBAL_MARKETS_SEVEN_YEARS"
+              ],
+              "stimulusId": "eh-u5-s1"
+            },
+            {
+              "id": "eh-u5-mc03",
+              "prompt": "Why was King Louis XVI forced to summon the Estates-General in 1789 rather than simply levying a uniform land tax to pay off the debt?",
+              "choices": [
+                "Peasants in the Third Estate refused to pay any direct taille taxes.",
+                "Noble parlements and the Assembly of Notables blocked universal land taxes.",
+                "The British Parliament held legal veto power over French domestic taxes.",
+                "The First and Second Estates held zero taxable agricultural land in France."
+              ],
+              "key": "B",
+              "rationale": "When royal ministers like Calonne and Brienne proposed taxing all landed property equally, the aristocratic Assembly of Notables and regional parlements insisted only the Estates-General could consent to new taxes.",
+              "distractorNotes": {
+                "A": "The Third Estate already bore the overwhelming majority of French direct and indirect taxation.",
+                "C": "Britain had no legal authority over French domestic taxation; the impasse was strictly internal to French estates.",
+                "D": "The clergy and nobility owned roughly one-third of French land yet enjoyed traditional exemptions from the taille."
+              },
+              "topics": [
+                "EH.5.GLOBAL_MARKETS_SEVEN_YEARS",
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-u5-s1"
+            },
+            {
+              "id": "eh-u5-mc04",
+              "prompt": "Which core principle of France's pre-1789 Old Regime was directly dismantled by Articles 1 and 3 of the 1789 Declaration?",
+              "choices": [
+                "State taxation funded by adult citizens according to ability to pay",
+                "Hereditary estate privilege and divine-right royal sovereignty",
+                "Legal recognition of secular civil marriage outside noble titles",
+                "Private property ownership and commercial market contracts"
+              ],
+              "key": "B",
+              "rationale": "Declaring citizens equal in rights and locating sovereignty in the nation abolished legal aristocratic privilege and transformed subjects of an absolute king into citizens of a constitutional nation.",
+              "distractorNotes": {
+                "A": "Proportional taxation based on ability to pay was actually a reform demand championed by the National Assembly.",
+                "C": "Civil marriage and secular registry reforms were introduced BY the Revolution rather than dismantled by it.",
+                "D": "The 1789 Declaration explicitly affirmed private property as an 'inviolable and sacred right.'"
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-u5-s2"
+            },
+            {
+              "id": "eh-u5-mc05",
+              "prompt": "What contradiction within the liberal phase of the French Revolution did Olympe de Gouges expose in 1791?",
+              "choices": [
+                "Revolutionaries invoked universal rights while denying women full citizenship.",
+                "Revolutionaries granted women voting seats while stripping male artisans of ballots.",
+                "The National Assembly abolished slavery across French Caribbean islands in 1789.",
+                "Jacobins outlawed women from attending street bread marches in October 1789."
+              ],
+              "key": "A",
+              "rationale": "De Gouges mirrored the 1789 text article by article to highlight that revolutionary leaders excluded women from suffrage, public office, and equal property rights—and she was later guillotined during the Terror.",
+              "distractorNotes": {
+                "B": "Active citizenship and voting rights under the 1791 Constitution were restricted to tax-paying men.",
+                "C": "The National Assembly initially preserved colonial slavery; abolition came only in 1794 under pressure from the Haitian Revolution.",
+                "D": "Parisian market women actually led the decisive October 1789 Women's March on Versailles bringing the royal family to Paris."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-u5-s2"
+            },
+            {
+              "id": "eh-u5-mc06",
+              "prompt": "How did the 1789 Declaration of the Rights of Man reverberate across the French Atlantic empire during the 1790s?",
+              "choices": [
+                "Enslaved people in Saint-Domingue launched the Haitian Revolution.",
+                "Spain dissolved its Latin American viceroyalties in 1792 to copy Paris.",
+                "Planters in Saint-Domingue voluntarily freed enslaved laborers in September 1789.",
+                "Britain ceded Jamaica to revolutionary France to spread universal citizenship."
+              ],
+              "key": "A",
+              "rationale": "Free people of color and enslaved Africans in France's wealthiest sugar colony, Saint-Domingue, seized upon revolutionary rights rhetoric, launching the 1791 rebellion led by Toussaint Louverture that compelled abolition in 1794 and independence in 1804.",
+              "distractorNotes": {
+                "B": "Spanish American independence wars erupted only after Napoleon invaded Spain in 1808.",
+                "C": "White colonial planters fiercely resisted extending rights even to free people of color, let alone enslaved laborers.",
+                "D": "Britain fought France in the Caribbean and invaded Saint-Domingue to restore slavery rather than ceding Jamaica."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-u5-s2"
+            },
+            {
+              "id": "eh-u5-mc07",
+              "prompt": "Which immediate convergence of crises enabled Robespierre and the Committee of Public Safety to justify the Reign of Terror (1793–1794)?",
+              "choices": [
+                "A conservative alliance between Robespierre and Pope Pius VI",
+                "Peaceful diplomatic recognition of the Republic by Austria and Britain",
+                "Foreign coalition invasion, internal civil war, and urban food shortages",
+                "Economic prosperity after repealing royal wartime emergency taxes"
+              ],
+              "key": "C",
+              "rationale": "With Austrian and Prussian armies invading, royalist peasants rebelling in the Vendee, and Parisian sans-culottes demanding bread, the Committee centralized emergency dictatorship, price controls, and the levee en masse.",
+              "distractorNotes": {
+                "A": "The Revolution had clashed sharply with Rome over the Civil Constitution of the Clergy and radical de-Christianization.",
+                "B": "Austria, Prussia, Britain, Spain, and the Dutch Republic were actively at war against revolutionary France in the First Coalition.",
+                "D": "Assignat paper currency inflation and wartime shortages forced the Convention to pass the Law of the Maximum."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-u5-s3"
+            },
+            {
+              "id": "eh-u5-mc08",
+              "prompt": "Which military innovation enacted by the Committee of Public Safety in August 1793 transformed European warfare?",
+              "choices": [
+                "Hiring foreign Swiss mercenaries financed by royal aristocrats",
+                "The levee en masse mobilizing the entire nation into a citizen army",
+                "Dismantling French artillery corps to focus on coastal galleys",
+                "Restricting military officer commissions to hereditary landed nobles"
+              ],
+              "key": "B",
+              "rationale": "The levee en masse drafted unmarried men into an army of over 800,000 while harnessing civilian workshops, women, and elderly citizens to total national defense—creating Europe's first mass national citizen army.",
+              "distractorNotes": {
+                "A": "The Republic replaced aristocratic and mercenary armies with patriotic national conscription.",
+                "C": "Revolutionary armies expanded mobile field artillery—a branch in which young Napoleon Bonaparte excelled.",
+                "D": "Officer promotion shifted from aristocratic birth to battlefield merit after emigre nobles fled France."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-u5-s3"
+            },
+            {
+              "id": "eh-u5-mc09",
+              "prompt": "What political shift occurred in France immediately after the Thermidorian Reaction toppled and executed Robespierre in July 1794?",
+              "choices": [
+                "King Louis XVI was restored to absolute authority at Versailles.",
+                "Urban sans-culottes established a permanent egalitarian socialist commune.",
+                "Moderate leaders formed the Directory and curbed radical controls.",
+                "France withdrew from European wars and surrendered Belgium to Austria."
+              ],
+              "key": "C",
+              "rationale": "Weary of executions and price controls, Thermidorian deputies repealed the Law of the Maximum, closed the Jacobin Club, and instituted the corrupt, unstable Directory (1795–1799), which Napoleon later overthrew.",
+              "distractorNotes": {
+                "A": "Louis XVI had already been guillotined in January 1793; Bourbon restoration occurred only after Napoleon's defeat in 1814–1815.",
+                "B": "The Thermidorian Reaction crushed sans-culotte uprisings and restricted suffrage back to wealthier property holders.",
+                "D": "French armies actually continued expanding under the Directory, winning major victories in Italy and the Rhineland."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-u5-s3"
+            },
+            {
+              "id": "eh-u5-mc10",
+              "prompt": "How does the 1804 Napoleonic Civil Code excerpt illustrate Napoleon's dual legacy toward the French Revolution?",
+              "choices": [
+                "It restored hereditary noble serfdom while granting women full suffrage.",
+                "It abolished private property rights to appease radical Paris workers.",
+                "It codified male legal equality while restoring strict patriarchy.",
+                "It dismantled uniform national law in favor of local feudal customs."
+              ],
+              "key": "C",
+              "rationale": "The Civil Code preserved key bourgeois gains—equality of male citizens before the law, abolition of feudal dues, and secure property—while rolling back revolutionary divorce and property rights for women.",
+              "distractorNotes": {
+                "A": "Napoleon kept feudalism abolished across France and satellite states while subordinating wives to husbands' legal authority.",
+                "B": "Article 544 explicitly protected absolute private property ownership, reassuring bourgeois purchasers of former church lands.",
+                "D": "The Civil Code replaced hundreds of overlapping regional customs with one uniform secular legal system."
+              },
+              "topics": [
+                "EH.5.NAPOLEON_EMPIRE_REFORMS"
+              ],
+              "stimulusId": "eh-u5-s4"
+            },
+            {
+              "id": "eh-u5-mc11",
+              "prompt": "How did Napoleon's Concordat of 1801 with Pope Pius VII parallel his pragmatic balancing strategy in the Civil Code?",
+              "choices": [
+                "It subordinated French civil courts to papal canon-law tribunals.",
+                "It outlawed Protestant and Jewish worship throughout the French Empire.",
+                "It returned confiscated monastery estates to Catholic bishops.",
+                "It acknowledged Catholicism yet kept church lands and state oversight."
+              ],
+              "key": "D",
+              "rationale": "The Concordat healed the bitter religious schism created by the 1790 Civil Constitution of the Clergy without surrendering state nomination of bishops, religious toleration, or former church land sales.",
+              "distractorNotes": {
+                "A": "Napoleon kept civil supremacy firmly intact through the Organic Articles attached unilaterally to the Concordat.",
+                "B": "Napoleon maintained legal toleration and civil rights for Protestants and Jews throughout France and occupied territories.",
+                "C": "Peasants and bourgeois buyers retained the former ecclesiastical estates purchased during the Revolution."
+              },
+              "topics": [
+                "EH.5.NAPOLEON_EMPIRE_REFORMS"
+              ],
+              "stimulusId": "eh-u5-s4"
+            },
+            {
+              "id": "eh-u5-mc12",
+              "prompt": "What unintended political force did Napoleon's spread of French rule, conscription, and taxation awaken in Spain and the German states?",
+              "choices": [
+                "Complete abandonment of vernacular languages in favor of Parisian French",
+                "Enthusiastic demands across Madrid and Berlin for permanent French annexation",
+                "Anti-French cultural and political nationalism seeking self-determination",
+                "Peaceful acceptance of the Continental System by Russian merchants"
+              ],
+              "key": "C",
+              "rationale": "French occupation, military drafts, and economic exploitation sparked guerrilla war in Spain (Peninsular War) and German nationalist awakening—exemplified by Johann Gottlieb Fichte's Addresses to the German Nation.",
+              "distractorNotes": {
+                "A": "German Romantic and nationalist thinkers celebrated German folk language and traditions explicitly against French hegemony.",
+                "B": "Spanish guerrillas and Prussian reformers fiercely resisted French imperial domination rather than welcoming annexation.",
+                "D": "Russia broke with the Continental System in 1810 because banning British trade devastated Russian grain and timber exports."
+              },
+              "topics": [
+                "EH.5.NAPOLEON_EMPIRE_REFORMS"
+              ],
+              "stimulusId": "eh-u5-s4"
+            },
+            {
+              "id": "eh-u5-mc13",
+              "prompt": "Which foundational principle of early nineteenth-century European conservatism is shared by Edmund Burke and Klemens von Metternich?",
+              "choices": [
+                "Nationalist self-determination should dissolve multi-ethnic empires promptly.",
+                "Drafting rational constitutions overnight eliminates historical conflict.",
+                "Universal adult suffrage is the safest foundation for continental peace.",
+                "Inherited monarchies, churches, and historical customs ensure social order."
+              ],
+              "key": "D",
+              "rationale": "Both Burke and Metternich distrusted abstract revolutionary blueprints, defending legitimate monarchies, established churches, aristocracy, and organic historical continuity as vital safeguards against chaos.",
+              "distractorNotes": {
+                "A": "As Austrian Foreign Minister, Metternich viewed nationalism as a mortal threat to the multi-ethnic Habsburg Empire.",
+                "B": "Burke specifically warned against abstract 'a priori' constitutional schemes tearing up inherited institutions.",
+                "C": "Nineteenth-century conservatives opposed universal suffrage and mass democratic upheaval."
+              },
+              "topics": [
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM"
+              ],
+              "stimulusId": "eh-u5-s5"
+            },
+            {
+              "id": "eh-u5-mc14",
+              "prompt": "How did Metternich and the Great Powers operationalize conservative stability at the Congress of Vienna (1814–1815)?",
+              "choices": [
+                "They restored dynasties, built buffers, and balanced power.",
+                "They granted Polish revolutionaries an independent constitutional kingdom.",
+                "They unified Italy and Germany into constitutional liberal nation-states.",
+                "They split France into twelve tiny republics and executed Bourbon heirs."
+              ],
+              "key": "A",
+              "rationale": "Guided by legitimacy and balance of power, Vienna restored Louis XVIII without vengeful dismemberment, strengthened buffer states (Netherlands, Piedmont, Prussia on the Rhine), and launched the Concert of Europe.",
+              "distractorNotes": {
+                "B": "Most of Poland became 'Congress Poland' under the Russian Tsar rather than an independent constitutional republic.",
+                "C": "Vienna kept Italy fragmented under Austrian influence and organized Germany into a loose 39-state German Confederation.",
+                "D": "Vienna treated defeated France leniently after restoring the Bourbons, bringing France back into the five-power concert to keep equilibrium."
+              },
+              "topics": [
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM"
+              ],
+              "stimulusId": "eh-u5-s5"
+            },
+            {
+              "id": "eh-u5-mc15",
+              "prompt": "Why did Great Britain gradually diverge from Austria, Prussia, and Russia inside the post-1815 Concert of Europe?",
+              "choices": [
+                "Britain opposed intervention to crush liberal constitutional revolts abroad.",
+                "Britain demanded that Austria suppress Greek independence fighters in 1827.",
+                "Britain joined Metternich's Carlsbad Decrees censoring German universities.",
+                "Britain sought to restore absolute monarchy in Spain's Latin American colonies."
+              ],
+              "key": "A",
+              "rationale": "While the conservative Holy Alliance powers intervened in Spain and Naples to crush liberal constitutions, Britain prioritized open Latin American trade and refused continental policing of domestic politics.",
+              "distractorNotes": {
+                "B": "Britain actually joined France and Russia in backing Greek independence against the Ottoman Empire in 1827.",
+                "C": "The 1819 Carlsbad Decrees were Metternich's repressive censorship measures inside the German Confederation, not British policy.",
+                "D": "Britain actively opposed Franco-Spanish intervention in Latin America because independent republics opened lucrative trade for British goods."
+              },
+              "topics": [
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM"
+              ],
+              "stimulusId": "eh-u5-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions (parts a, b, and c for each). Write concise, historically specific responses using complete sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u5-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM"
+              ],
+              "prompt": "Using William Wordsworth's excerpt, the historical note on Romantic visual art, and your knowledge of late eighteenth- and early nineteenth-century European culture, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE way Romanticism rejected or departed from core assumptions of the eighteenth-century Enlightenment.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Romanticism elevated deep emotion, intuition, subjective imagination, wild untamed nature, and rural/medieval heritage over Enlightenment mechanistic rationalism, neoclassical order, and universal abstract rules."
+                    }
+                  ],
+                  "answer": "Whereas the Enlightenment prized cool reason, mathematical order, and classical balance, Romanticism exalted intense personal emotion, intuitive imagination, and the untamed sublimity of nature.",
+                  "steps": [
+                    "Name the Enlightenment trait (reason/neoclassicism/mechanistic order).",
+                    "Directly contrast it with the Romantic shift (emotion, imagination, wild nature)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how Romanticism connected to political nationalism or liberalism in Europe between 1800 and 1848, using one specific cultural or historical example.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains a concrete example—such as the Brothers Grimm collecting German folktales (Volksgeist), Eugene Delacroix's Liberty Leading the People (1830), Lord Byron supporting Greek independence, Chopin's Polish nationalist compositions, or Francisco Goya's The Third of May 1808 depicting Spanish resistance to Napoleon."
+                    }
+                  ],
+                  "answer": "Romantic fascination with unique vernacular heritage fueled European nationalism: in the German lands, the Brothers Grimm collected traditional folktales to uncover a distinct German national spirit (Volksgeist), while in France, Eugene Delacroix's Liberty Leading the People (1830) romanticized heroic popular revolution.",
+                  "steps": [
+                    "Cite one concrete Romantic figure/work (Brothers Grimm, Delacroix, Byron, Goya, or Chopin).",
+                    "Explain explicitly how it mobilized nationalist identity or liberal revolutionary passion."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way Romanticism also reflected or inspired religious revival or critiques of early industrialization.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid link—such as John Wesley's Methodism / Chateaubriand's Genius of Christianity reviving heartfelt faith against cold deism, OR Mary Shelley's Frankenstein (1818) / William Blake's 'dark Satanic Mills' warning against unchecked scientific hubris and industrial dehumanization."
+                    }
+                  ],
+                  "answer": "Romanticism fostered both heartfelt religious renewal—seen in Chateaubriand's defense of Catholic mystery and Methodist emotional piety—and sharp anxiety over industrial mechanization, captured in Mary Shelley's Frankenstein (1818) warning against unchecked scientific ambition.",
+                  "steps": [
+                    "Cite a specific religious revival or industrial critique (Methodism, Chateaubriand, Mary Shelley, or William Blake).",
+                    "Explain how it countered cold Enlightenment rationalism or industrial mechanization.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u5-s6"
+            },
+            {
+              "id": "eh-u5-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.5.NAPOLEON_EMPIRE_REFORMS",
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM"
+              ],
+              "prompt": "Using the schematic map of Napoleonic Europe and the Continental System (1812) and your knowledge of early nineteenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain the strategic goal of Napoleon's Continental System shown on the map.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that after the 1805 British naval victory at Trafalgar prevented a direct invasion of Britain, Napoleon sought to wage economic warfare by banning all continental European ports from importing British manufactured goods, hoping to bankrupt Britain's war effort."
+                    }
+                  ],
+                  "answer": "Blocked from invading Britain after the Battle of Trafalgar (1805), Napoleon instituted the Continental System to close all continental European ports to British goods, aiming to cripple Britain's industrial economy and force London to sue for peace.",
+                  "steps": [
+                    "Connect the blockade to Britain's naval dominance after Trafalgar.",
+                    "State the economic objective (starve British exports and credit)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE reason why Napoleon's efforts to enforce the Continental System and imperial rule in Spain OR Russia directly hastened his empire's collapse.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains either: (1) invading Portugal/Spain in 1808 to seal Iberian ports ignited the costly Peninsular guerrilla war draining hundreds of thousands of French troops (the 'Spanish ulcer') backed by Wellington's British army, OR (2) invading Russia in 1812 after Tsar Alexander I resumed British trade led to scorched-earth retreat and winter destruction of the Grande Armee."
+                    }
+                  ],
+                  "answer": "When Tsar Alexander I exited the Continental System to rescue Russia's timber and grain exports, Napoleon invaded Russia in 1812 with roughly 600,000 troops; Russian scorched-earth tactics, logistics failure, and winter decimated the Grande Armee, emboldening Austria and Prussia to join the final coalition.",
+                  "steps": [
+                    "Tie enforcement of the Continental System directly to either Spain (1808) or Russia (1812).",
+                    "Explain causally why that campaign fatally weakened Napoleonic power."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE lasting institutional or legal change that persisted inside territories formerly under Napoleonic control even after the 1815 Congress of Vienna.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a durable legacy—such as consolidation of over 300 Holy Roman Empire states into 39 German Confederation states (never restoring the HRE), retention of Napoleonic Civil Code principles (abolition of serfdom/feudal dues, legal equality of male citizens, metric system) in the Rhineland/Belgium/parts of Italy, or Prussia's defensive military/agrarian reforms (Stein-Hardenberg abolishing serfdom)."
+                    }
+                  ],
+                  "answer": "Even after Vienna's conservative restoration, the Holy Roman Empire was never revived—Napoleon's consolidation of hundreds of tiny German states into the Confederation of the Rhine paved the way for the 39-state German Confederation, while abolition of feudal serfdom and Napoleonic legal codes endured across the Rhineland and western Germany.",
+                  "steps": [
+                    "Name a concrete Napoleonic structural change (German territorial consolidation, abolition of serfdom, or Civil Code).",
+                    "Explain why conservative powers could not fully turn back the clock after 1815.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u5-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

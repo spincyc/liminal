@@ -1,0 +1,235 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the May 2027 AP® U.S. History Exam runs and how to pace it",
+  "author": "ush-strategy-author",
+  "summary": "Complete May 2027 AP® United States History exam architecture: 55 stimulus-based multiple-choice questions (55 min, 40%), 3 mandatory SAQs (40 min, 20%), 1 seven-document DBQ (60 min, 25%), and 1 mandatory broad-scope LEQ (40 min, 15%), with realistic clock checkpoints and raw-point tracking.",
+  "minutes": 20,
+  "figures": [
+    {
+      "id": "ush-exam-format-g1",
+      "alt": "Horizontal proportional timeline of the 195-minute May 2027 AP U.S. History Exam: Section I Part A 55 multiple-choice questions in 55 minutes (40% weight); Section II Part A 3 mandatory SAQs in 40 minutes (20% weight); Section II Part B 1 seven-document DBQ in 60 minutes (25% weight) and 1 broad LEQ in 40 minutes (15% weight).",
+      "caption": "May 2027 AP® U.S. History time and weight breakdown across Sections I and II (195 minutes total)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The May 2027 exam blueprint",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The May 2027 AP® United States History Exam runs 3 hours 15 minutes (195 minutes total) digitally in the Bluebook app. Unlike older exam administrations that offered prompt choice on SAQ 3/4 and across three LEQ options, the May 2027 format makes all five Section II tasks mandatory: three distinct Short-Answer Questions (secondary text, primary text, and non-text visual source), one seven-document DBQ, and one broad-scope Long Essay spanning multiple periods."
+        },
+        {
+          "type": "figure",
+          "id": "ush-exam-format-g1"
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® United States History Exam structure. Source: College Board AP® U.S. History exam overview pages, checked 2026-12-09.",
+          "head": [
+            "Section & Part",
+            "Tasks",
+            "Minutes",
+            "Exam weight",
+            "Liminal raw points"
+          ],
+          "rows": [
+            [
+              "Section I, Part A",
+              "55 stimulus-based four-choice (A–D) MC questions",
+              "55",
+              "40%",
+              "55 raw pts"
+            ],
+            [
+              "Section II, Part A",
+              "3 mandatory SAQs (secondary text, primary text, non-text visual)",
+              "40",
+              "20%",
+              "9 raw pts (3 × 3)"
+            ],
+            [
+              "Section II, Part B (Q4)",
+              "1 seven-document Document-Based Question (DBQ)",
+              "60 (incl. 15m reading)",
+              "25%",
+              "7 raw pts"
+            ],
+            [
+              "Section II, Part B (Q5)",
+              "1 mandatory broad-scope Long Essay Question (LEQ)",
+              "40",
+              "15%",
+              "6 raw pts"
+            ],
+            [
+              "Full Exam",
+              "55 MC + 5 mandatory FR tasks",
+              "195 (3 hr 15 min)",
+              "100%",
+              "77 raw pts total"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published multiple-choice period weighting and Liminal practice-exam allocation (55 MC total).",
+          "head": [
+            "Period",
+            "Chronological Span",
+            "Published MC weight",
+            "Liminal practice exam count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Period 1: 1491–1607",
+              "4–6%",
+              "3 of 55 (5.5%)"
+            ],
+            [
+              "Unit 2",
+              "Period 2: 1607–1754",
+              "6–8%",
+              "4 of 55 (7.3%)"
+            ],
+            [
+              "Unit 3",
+              "Period 3: 1754–1800",
+              "10–17%",
+              "7 of 55 (12.7%)"
+            ],
+            [
+              "Unit 4",
+              "Period 4: 1800–1848",
+              "10–17%",
+              "8 of 55 (14.5%)"
+            ],
+            [
+              "Unit 5",
+              "Period 5: 1844–1877",
+              "10–17%",
+              "8 of 55 (14.5%)"
+            ],
+            [
+              "Unit 6",
+              "Period 6: 1865–1898",
+              "10–17%",
+              "7 of 55 (12.7%)"
+            ],
+            [
+              "Unit 7",
+              "Period 7: 1890–1945",
+              "10–17%",
+              "8 of 55 (14.5%)"
+            ],
+            [
+              "Unit 8",
+              "Period 8: 1945–1980",
+              "10–17%",
+              "7 of 55 (12.7%)"
+            ],
+            [
+              "Unit 9",
+              "Period 9: 1980–Present",
+              "4–6%",
+              "3 of 55 (5.5%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "No calculator and no reference sheet: every chronological anchor, turning point, constitutional amendment, and historical reasoning framework must be recalled from memory.",
+            "Raw points only: Liminal records raw practice tallies by section and period without converting them to 1–5 AP® scores.",
+            "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Clock checkpoints and pacing discipline",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Working clock checkpoints for a 195-minute timed sitting.",
+          "head": [
+            "Part",
+            "Target pace",
+            "Midpoint check",
+            "Hard stop"
+          ],
+          "rows": [
+            [
+              "Section I-A (55 MC, 55m)",
+              "1.0 min per question (~3–4 min per stimulus set)",
+              "Question 28 by 27 min",
+              "Question 55 by 52 min (3m flag check)"
+            ],
+            [
+              "Section II-A (3 SAQs, 40m)",
+              "~13 min per SAQ (3m read/plan + 9m write + 1m check)",
+              "Finish SAQ 1 by 13m; SAQ 2 by 26m",
+              "Finish SAQ 3 cleanly at 40m"
+            ],
+            [
+              "Section II-B DBQ (60m)",
+              "15m reading/HIPP grouping + 42m write + 3m audit",
+              "Intro + Body 1 done by 33 min",
+              "Move directly to LEQ at 60 min"
+            ],
+            [
+              "Section II-B LEQ (40m)",
+              "7m multi-period outline + 29m write + 4m check",
+              "Context + Thesis + Body 1 by 22 min",
+              "Complete complexity & proofread at 40m"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 75 minutes perfecting the DBQ and leaving only 25 minutes for the mandatory broad-scope LEQ.",
+          "fix": "Respect the 60-minute hard cutoff on Question 4. The final 10 minutes on a finished DBQ rarely adds more than 1 point, whereas starving the LEQ easily costs 3 to 4 points."
+        },
+        {
+          "type": "trap",
+          "text": "Treating Section I MC as a slow reading-comprehension test and running out of time on the last two stimulus sets.",
+          "fix": "Check the clock every 15 questions (15m, 30m, 45m). Read the attribution line first, answer decisively, flag stubborn items, and never leave any bubble blank."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to take and log a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Historical thinking skills and rubrics",
+              "ref": "guide:historical-thinking-and-rubrics"
+            },
+            {
+              "label": "Multiple-choice methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

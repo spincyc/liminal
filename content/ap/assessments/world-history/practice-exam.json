@@ -1,0 +1,1643 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A: AP® World History: Modern",
+  "author": "wh-exam-author",
+  "directions": "Full-length practice examination aligned with the May 2027 AP® World History: Modern format (195 minutes total): Section I Part A contains 55 stimulus-based four-choice (A–D) multiple-choice questions (55 minutes, 40% exam weight); Section II Part A contains 3 required Short-Answer Questions (40 minutes, 20% exam weight; 3 raw points each); Section II Part B contains 1 seven-document Document-Based Question (60 minutes including a 15-minute reading period, 25% exam weight; 7 raw points) and 1 broad mandatory Long Essay Question (40 minutes, 15% exam weight; 6 raw points). No calculator or external reference sheet is permitted. Record raw points by section and unit only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-pe-f1",
+      "alt": "Schematic diagram of Indian Ocean seasonal monsoon winds and trade hubs from c. 1200 to 1500 showing East Africa (Kilwa, Sofala), Arabia and Persia (Aden, Hormuz), South Asia (Cambay, Calicut), and Southeast and East Asia (Malacca, Quanzhou), linked by solid April-September southwest winds and dashed November-February northeast return winds.",
+      "caption": "Indian Ocean monsoon wind reversals and maritime trade entrepots (c. 1200–1500)."
+    },
+    {
+      "id": "wh-pe-f2",
+      "alt": "Bar chart of estimated transatlantic slave trade embarkations by historical period in millions of captives: 1501–1600 = 0.3M, 1601–1700 = 1.9M, 1701–1800 = 6.5M, and 1801–1866 = 3.8M.",
+      "caption": "Estimated transatlantic slave trade embarkations by period, 1501–1866 (illustrative synthesis)."
+    },
+    {
+      "id": "wh-pe-f3",
+      "alt": "Multi-series line graph of estimated urban population share (towns and cities of 5,000+ residents) from 1800 to 1910: Britain climbs from 28% to 78%, Germany from 12% to 57%, Japan from 14% to 29%, and India remains steady around 9% to 11%.",
+      "caption": "SAQ Question 3: Estimated urban share of total population across four societies, 1800–1910."
+    },
+    {
+      "id": "wh-pe-f4",
+      "alt": "Grouped bar chart labeled Document 7 showing estimated regional shares of interregional cotton textile export value across four benchmark years: South Asia falls from 68% (1750) to 34% (1820), 11% (1850), and 5% (1880); Britain and Western Europe climb from 14% to 52%, 74%, and 72%; East Asia and Other shift from 18% to 14%, 15%, and 23%.",
+      "caption": "Document 7 (DBQ): Regional shares of interregional cotton textile export value, 1750–1880."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-pe-s1",
+      "title": "Adapted Historical Primary-Source Summary: Song Magistrate on Iron, Coal, and Urban Markets in Kaifeng (c. 1100–1250)",
+      "text": "Context: Observers in Song Dynasty capitals Kaifeng and Hangzhou recorded unprecedented commercial scale driven by canals, private workshops, and state monetary reforms.\n\n\"Along the Grand Canal arrive barges laden with southern rice, Sichuan tea, and Jiangxi porcelain. Outside the northern cities, smelting furnaces burning coal produce tens of thousands of tons of iron for plows, bridge chains, and armor, while guilds accept printed promissory notes across provincial markets.\""
+    },
+    {
+      "id": "wh-pe-s2",
+      "title": "Adapted Historical Primary-Source Summary: Chronicles of Kilwa, Ethiopia, and Tenochtitlan (c. 1250–1450)",
+      "text": "Context: Independent states across Africa and the Americas constructed monumental architecture and organized trade networks reflecting distinct geographic environments.\n\n\"At Lalibela in highland Ethiopia, Christian kings carved monolithic stone churches directly out of volcanic bedrock. Along East Africa's coast, Swahili sultans in Kilwa built coral-stone mosques funded by gold and ivory shipments. Across the Atlantic, Mexica engineers connected their island capital of Tenochtitlan to lake shores with stone causeways and floating garden beds.\""
+    },
+    {
+      "id": "wh-pe-s3",
+      "title": "Indian Ocean Seasonal Monsoon Winds & Maritime Hubs (c. 1200–1500)",
+      "text": "Examine the schematic diagram illustrating seasonal southwest and northeast monsoon wind patterns linking East Africa, Arabia, South Asia, and Southeast/East Asia.",
+      "figureIds": [
+        "wh-pe-f1"
+      ]
+    },
+    {
+      "id": "wh-pe-s4",
+      "title": "Public-Domain Excerpt: Francesco Balducci Pegolotti, La Pratica della Mercatura (c. 1340; Henry Yule Translation, 1866)",
+      "text": "Context: Florentine banking agent Francesco Pegolotti compiled a commercial handbook advising Italian merchants traveling overland across Mongol-governed Eurasia toward Cathay (China).\n\n\"The road you travel from Tana [on the Black Sea] to Cathay is perfectly safe, whether by day or by night, according to what the merchants say who have used it... Whatever silver the merchants may carry with them as far as Cathay the lord of Cathay will take from them and put into his treasury. And to merchants who thus bring silver they give that paper money of theirs in exchange.\""
+    },
+    {
+      "id": "wh-pe-s5",
+      "title": "Public-Domain Excerpt: Jahangir, Tuzuk-i-Jahangiri / Memoirs of Jahangir (c. 1615; Rogers & Beveridge Translation, 1909)",
+      "text": "Context: Mughal Emperor Jahangir described imperial decrees upholding administrative order and religious continuity inherited from his father Akbar across northern India.\n\n\"I ordered that the tolls and road imposts collected by provincial jagirdars on merchants be abolished across the realm. Throughout my dominions followers of every creed live in security under the shadow of imperial justice, while royal workshops patronize master painters blending Persian miniature brushwork with Indian realism.\""
+    },
+    {
+      "id": "wh-pe-s6",
+      "title": "Adapted Historical Primary-Source Summary: Peter the Great's Modernization Decrees in Russia (1698–1722)",
+      "text": "Context: After touring Dutch and English shipyards incognito, Russian Tsar Peter I imposed sweeping administrative, military, and cultural reforms to rival Western European states.\n\n\"Boyar nobles were ordered to shave traditional beards, wear Western court dress, and earn rank through the Table of Ranks based on military or civil service rather than noble birth alone. Simultaneously, the Tsar constructed a Baltic port capital at Saint Petersburg using coerced serf labor and expanded state-run Ural iron foundries to arm his navy.\""
+    },
+    {
+      "id": "wh-pe-s7",
+      "title": "Estimated Transatlantic Slave Trade Embarkations by Period (1501–1866)",
+      "text": "Study the bar chart displaying estimated numbers of enslaved Africans embarked aboard Atlantic vessels across four historical periods from 1501 through 1866.",
+      "figureIds": [
+        "wh-pe-f2"
+      ]
+    },
+    {
+      "id": "wh-pe-s8",
+      "title": "Public-Domain Excerpt: Qianlong Emperor's Edict to King George III of Britain (1793; Adapted from G.T. Staunton, 1810)",
+      "text": "Context: Responding to Britain's Macartney diplomatic embassy requesting permanent envoys in Beijing and wider trading access beyond Guangzhou (Canton), Qing Emperor Qianlong reaffirmed China's Canton System.\n\n\"Our Celestial Empire possesses all things in prolific abundance and lacks no product within its own borders. There is therefore no need to import the manufactures of outside barbarians in exchange for our own produce. But as the tea, silk, and porcelain which the Celestial Empire produces are absolute necessities to European nations, we have permitted foreign merchants to trade under strict regulation at Canton.\""
+    },
+    {
+      "id": "wh-pe-s9",
+      "title": "Adapted Historical Primary-Source Summary: Bernal Diaz del Castillo and Andean Silver Chroniclers (16th Century)",
+      "text": "Context: European conquests across the Americas fused maritime expansion with intense competition for bullion, land grants, and indigenous conversion.\n\n\"Within decades of Spanish conquest, silver discovered in Zacatecas and Potosi transformed transoceanic commerce, while European wheat, sugarcane, cattle, and horses remade colonial landscapes alongside widespread missionary campaigns and persistent Indigenous survival strategies.\""
+    },
+    {
+      "id": "wh-pe-s10",
+      "title": "Public-Domain Excerpt: Declaration of the Rights of Man and of the Citizen (French National Assembly, August 1789)",
+      "text": "Context: Adopted during the early phase of the French Revolution as delegates dismantled feudal noble privileges, this charter codified Enlightenment political principles.\n\n\"Article 1: Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good... Article 3: The principle of all sovereignty resides essentially in the nation. No body nor individual may exercise any authority which does not proceed directly from the nation.\""
+    },
+    {
+      "id": "wh-pe-s11",
+      "title": "Public-Domain Excerpt: British Parliamentary Sadler Committee Testimony on Textile Mill Labor (1832)",
+      "text": "Context: Investigating industrial working conditions in Yorkshire and Lancashire textile mills, a British parliamentary committee interviewed adult workers who had entered factories as young children.\n\n\"Question: At what time in the morning did you go to the mill? Answer: At five o'clock in the morning, and worked until nine at night during brisk trade, with forty minutes allowed at noon for dinner. Question: Were children beaten to keep them awake at the spindles? Answer: Frequently strapped toward evening when exhaustion slowed our hands.\""
+    },
+    {
+      "id": "wh-pe-s12",
+      "title": "Public-Domain Excerpt: Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776)",
+      "text": "Context: Challenging state-backed mercantilist monopolies and guild controls in eighteenth-century Britain, Scottish economist Adam Smith argued for division of labor and open commercial competition.\n\n\"Every individual is continually exerting himself to find out the most advantageous employment for whatever capital he can command... By directing that industry in such a manner as its produce may be of the greatest value, he intends only his own gain, and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention.\""
+    },
+    {
+      "id": "wh-pe-s13",
+      "title": "Public-Domain Excerpt: E.D. Morel, King Leopold's Rule in Africa (1904)",
+      "text": "Context: British shipping clerk and humanitarian journalist Edmund Dene Morel uncovered customs discrepancies showing vast rubber and ivory exports leaving the Congo Free State while almost only rifles and ammunition were shipped inward.\n\n\"The native is deprived of his land and the natural produce of his forests. Armed sentries enforce rubber quotas village by village under threat of mutilation, hostage-taking, and village burning—not legitimate trade, but ruthless forced extraction masquerading as philanthropy.\""
+    },
+    {
+      "id": "wh-pe-s14",
+      "title": "Public-Domain Excerpt: Dadabhai Naoroji, Poverty and Un-British Rule in India (1901)",
+      "text": "Context: Indian economist and co-founder of the Indian National Congress Dadabhai Naoroji documented how British fiscal policy drained Indian capital to London.\n\n\"Year after year, millions of pounds leave India without commercial return—in home charges, guaranteed railway interest paid to British investors, pensions for retired European administrators, and military expenditures for imperial wars outside India's borders. This relentless economic drain impoverishes India while enriching the metropole.\""
+    },
+    {
+      "id": "wh-pe-s15",
+      "title": "Public-Domain Excerpt: Woodrow Wilson's Fourteen Points Address to Congress (January 1918) & Treaty of Versailles Reactions (1919)",
+      "text": "Context: As World War I neared its climax, U.S. President Woodrow Wilson proposed principles for postwar peace that stirred worldwide nationalist hopes.\n\n\"Point V: A free, open-minded, and absolutely impartial adjustment of all colonial claims, based upon a strict observance of the principle that in determining all such questions of sovereignty the interests of the populations concerned must have equal weight with the equitable claims of the government whose title is to be determined.\""
+    },
+    {
+      "id": "wh-pe-s16",
+      "title": "Liminal Illustrative Historical Document Summary: Cold War Superpower Doctrines (1947–1968)",
+      "text": "Note: Original Liminal historical summary of competing Cold War foreign-policy doctrines.\n\n\"In 1947, U.S. President Harry Truman pledged American economic and military backing for nations resisting communist subversion—defining the containment strategy in Greece, Turkey, and Western Europe. Two decades later, after Warsaw Pact troops crushed Czechoslovakia's 1968 Prague Spring reforms, Soviet leader Leonid Brezhnev asserted the USSR's right to intervene militarily whenever socialist single-party rule appeared threatened inside Eastern Europe.\""
+    },
+    {
+      "id": "wh-pe-s17",
+      "title": "Liminal Illustrative Historical Document Summary: Multinational Supply Chains, Public Health, and Climate Treaties (1980–2020)",
+      "text": "Note: Original Liminal historical summary of contemporary globalization trends.\n\n\"Between 1980 and 2020, multinational electronics and apparel firms split design, component fabrication, and assembly across dozens of nations linked by container ships and fiber-optic networks. Over the same decades, coordinated global vaccination eradicated smallpox and lowered infant mortality, yet fossil-fuel industrialization pushed global carbon emissions to record highs, prompting international summits from Rio (1992) to Paris (2015).\""
+    },
+    {
+      "id": "wh-pe-s18",
+      "title": "SAQ Question 1 — Liminal Practice Secondary Source: Silver, Trade Imbalances, and Early Modern Globalization",
+      "text": "Note: Original Liminal practice historiographical excerpt.\n\n\"Many world historians argue that genuine global economic integration began not in 1492 alone, but in 1571 with the founding of Spanish Manila as a trans-Pacific entrepot. By linking Potosi and Mexican silver directly to Ming China's silver-based fiscal economy, the Manila galleons joined the Americas, Europe, Africa, and Asia into a single commercial circuit—yet this circuit depended heavily on coerced Andean mining and Atlantic slave labor while eventually exposing Ming finances to volatile international bullion flows.\""
+    },
+    {
+      "id": "wh-pe-s19",
+      "title": "SAQ Question 2 — Public-Domain Primary Source: Treaty of Nanjing Provisions (August 1842)",
+      "text": "Context: Signed aboard HMS Cornwallis after British steam gunboats defeated Qing coastal defenses in the First Opium War, the Treaty of Nanjing reshaped East Asian diplomacy.\n\n\"Article II: British subjects shall be allowed to reside for the purpose of carrying on their mercantile pursuits without molestation at the cities of Canton, Amoy, Foochow, Ningpo, and Shanghai... Article III: His Majesty the Emperor of China cedes to Her Majesty the Queen of Great Britain the Island of Hong Kong, to be possessed in perpetuity... Article X: A fair and regular tariff of export and import customs shall be established and published, replacing former monopoly guild charges.\""
+    },
+    {
+      "id": "wh-pe-s20",
+      "title": "SAQ Question 3 — Non-Text Visual Source: Urban Population Share Across Four Societies (1800–1910)",
+      "text": "Examine the multi-series line graph comparing the estimated share of total population living in towns and cities (5,000+ inhabitants) in Britain, Germany, Japan, and India from 1800 to 1910.",
+      "figureIds": [
+        "wh-pe-f3"
+      ]
+    },
+    {
+      "id": "wh-pe-s21",
+      "title": "DBQ Document Packet (Question 4): Industrialization and Global Economic Relationships (1750–1900)",
+      "text": "Carefully analyze Documents 1 through 7 below, including the quantitative chart in Document 7, before planning your essay.\n\nDocument 1 — Public-Domain Excerpt: Petition of Manchester Cotton Merchants to Parliament (1820s, adapted summary of British free-trade memorials). \"Our steam-driven spinning mills and power looms now produce fine calico and muslin at a fraction of handicraft cost. Removing antiquated East India Company trade monopolies and domestic tariffs will allow British machinery to clothe every continent while purchasing raw cotton from America, Egypt, and India at competitive market prices.\"\n\nDocument 2 — Public-Domain Excerpt: Petition of Bengal Cotton Weavers to the British East India Company Governor-General (c. 1823, adapted from Parliamentary Papers). \"For generations our families wove fine Dhaka muslins prized in royal courts from Delhi to Lisbon. Now duty-free machine-woven cloth from Britain floods our bazaars while heavy British import duties bar our handloom fabrics from London. Thousands of looms stand silent, forcing skilled weavers back onto overcrowded peasant plots.\"\n\nDocument 3 — Adapted Historical Primary-Source Summary: Anglo-Ottoman Treaty of Balta Liman (1838). \"In exchange for British diplomatic backing against Muhammad Ali of Egypt, the Ottoman Sultan agreed to abolish domestic state trade monopolies and cap import duties on British manufactured goods at five percent—enabling European factory cloth and hardware to enter Ottoman markets cheaply while Ottoman guilds struggled to compete.\"\n\nDocument 4 — Adapted Historical Primary-Source Summary: Prince Gong and Qing Self-Strengthening Memorial to the Throne (1861). \"To safeguard the dynasty after recent humiliations by Western steamships and rifles, China must establish translation bureaus, shipyards, and arsenals at Jiangnan and Fuzhou to master Western steam machinery and telegraphy, while preserving Confucian moral ethics as the unbroken foundation of Chinese governance.\"\n\nDocument 5 — Adapted Historical Primary-Source Summary: Okubo Toshimichi, Meiji Minister of Home Affairs, Proposal on Industrial Encouragement (1874). \"A nation's strength depends directly upon the productive industry of its people. Britain rose from a small island to global dominance through state-backed shipping, steam factories, and technical education. Japan must therefore build model silk and cotton mills, rail lines, and merchant steamships swiftly lest we fall into permanent economic dependency.\"\n\nDocument 6 — Liminal Illustrative Historical Document Summary: Argentine Rural Society Export Bulletin (Buenos Aires, 1888). This summary reports that British-financed railways across the Pampas and refrigerated steamships tripled frozen beef, wool, and wheat exports to London within a decade, generating major profits for estate owners while tying Argentine public budgets closely to European credit markets and imported British locomotives and coal.\n\nDocument 7 — Quantitative Chart (Visual Document): Examine the grouped bar chart below tracking estimated regional shares of interregional cotton textile export value across South Asia (India), Britain & Western Europe, and East Asia & Other from 1750 to 1880.",
+      "figureIds": [
+        "wh-pe-f4"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer all 55 stimulus-based multiple-choice questions (A–D). No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-pe-mc01",
+              "prompt": "What economic development in Song China between 1100 and 1279 is most clearly reflected in the passage?",
+              "choices": [
+                "Proto-industrial iron production and commercialized urban markets",
+                "Complete reliance on self-sufficient feudal manors without currency",
+                "State bans prohibiting private artisans from trading outside village borders",
+                "Factory mechanization driven by British-built steam engines"
+              ],
+              "key": "A",
+              "rationale": "Song China achieved remarkable commercialization, producing huge coal-smelted iron output, textiles, and porcelain moved along the Grand Canal using early paper money and credit notes.",
+              "distractorNotes": {
+                "B": "Song China used copper coins, printed promissory notes, and thriving interprovincial canal markets.",
+                "C": "Private workshops and merchant guilds expanded rapidly throughout Song Kaifeng and Hangzhou.",
+                "D": "British steam engines appeared in the eighteenth century, more than five hundred years later."
+              },
+              "topics": [
+                "WH.1.EAST_ASIA_SONG_STATE"
+              ],
+              "stimulusId": "wh-pe-s1"
+            },
+            {
+              "id": "wh-pe-mc02",
+              "prompt": "Which social practice became more widespread among elite Song households alongside Neo-Confucian emphasis on patriarchal hierarchy?",
+              "choices": [
+                "Matrilineal inheritance granting daughters exclusive ownership of noble estates",
+                "Foot binding restricting elite women's physical mobility",
+                "Mandatory military conscription of aristocratic women into imperial cavalry",
+                "Admitting women to imperial civil service exams"
+              ],
+              "key": "B",
+              "rationale": "As Neo-Confucianism reinforced gender hierarchy and urban wealth expanded, foot binding spread among upper-class Song women as a marker of aristocratic status and domestic seclusion.",
+              "distractorNotes": {
+                "A": "Neo-Confucian legal norms favored patrilineal male inheritance and filial subordination.",
+                "C": "Foot binding symbolized elite domestic status and leisure rather than military conscription.",
+                "D": "Women were legally excluded from sitting for China's Confucian civil service exams."
+              },
+              "topics": [
+                "WH.1.EAST_ASIA_SONG_STATE"
+              ],
+              "stimulusId": "wh-pe-s1"
+            },
+            {
+              "id": "wh-pe-mc03",
+              "prompt": "How did Song China's urban scholarship compare with intellectual life in contemporaneous Dar al-Islam (c. 1200–1450)?",
+              "choices": [
+                "Song China forbade woodblock printing to prevent literacy among merchants",
+                "Only Western European monasteries possessed papermaking technology before 1450",
+                "Both sustained paper-based book cultures and scholarly academies",
+                "Islamic sultanates outlawed mathematics and astronomy across Baghdad and Cairo"
+              ],
+              "key": "C",
+              "rationale": "Both Song China (via woodblock printing and Confucian academies) and Dar al-Islam (via paper mills, libraries, and endowed madrasas) fostered rich manuscript and book scholarship.",
+              "distractorNotes": {
+                "A": "Woodblock printing flourished in Song China, lowering book costs and expanding literacy.",
+                "B": "Papermaking originated in China and spread across Dar al-Islam centuries before reaching Western Europe.",
+                "D": "Madrasas and observatories across Dar al-Islam pioneered major advances in algebra, optics, and astronomy."
+              },
+              "topics": [
+                "WH.1.DAR_AL_ISLAM_SCHOLARSHIP",
+                "WH.1.EAST_ASIA_SONG_STATE"
+              ],
+              "stimulusId": "wh-pe-s1"
+            },
+            {
+              "id": "wh-pe-mc04",
+              "prompt": "What shared feature of state-building between 1200 and 1450 is illustrated by Lalibela, Kilwa, and Tenochtitlan?",
+              "choices": [
+                "All three states derived their architecture directly from Roman imperial blueprints",
+                "Rulers adapted local ecology to build religious monuments showing legitimacy",
+                "All three regions depended on trans-Pacific silver imports to finance temple stone",
+                "None of the three societies practiced long-distance regional trade"
+              ],
+              "key": "B",
+              "rationale": "Whether carving Ethiopian rock churches, constructing Swahili coral-stone mosques, or engineering Mexica lake causeways and temples, rulers linked environmental mastery with sacred legitimacy.",
+              "distractorNotes": {
+                "A": "Tenochtitlan in Mesoamerica developed completely independently of Afro-Eurasian Rome.",
+                "C": "Trans-Pacific silver trade began only in 1571, long after these pre-1450 monuments.",
+                "D": "Kilwa anchored Indian Ocean gold/ivory commerce, Ethiopia traded across the Red Sea, and Tenochtitlan maintained vast Mesoamerican tribute and pochteca merchant routes."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING",
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-pe-s2"
+            },
+            {
+              "id": "wh-pe-mc05",
+              "prompt": "How did Ethiopia's religious and political development between 1200 and 1450 differ from most neighboring East African Swahili city-states like Kilwa?",
+              "choices": [
+                "Ethiopia remained an independent Orthodox Christian monarchy unlike Islamic Swahili ports",
+                "Swahili city-states were landlocked mountain empires isolated from sea commerce",
+                "Ethiopia adopted European manorial feudalism imposed by French crusaders",
+                "Ethiopia converted uniformly to Sunni Islam under Mali's military governors"
+              ],
+              "key": "A",
+              "rationale": "Surrounded by expanding Islamic networks along the Red Sea and Indian Ocean, highland Ethiopia maintained a distinctive Orthodox Christian monarchy while coastal Swahili cities blended Bantu and Arabic-Islamic maritime culture.",
+              "distractorNotes": {
+                "B": "Swahili cities like Kilwa and Mombasa were cosmopolitan Indian Ocean maritime entrepots.",
+                "C": "Ethiopian Christianity evolved indigenously from fourth-century Aksumite roots rather than French crusades.",
+                "D": "Ethiopia maintained an ancient Solomonic Christian monarchy distinct from both West African Mali and Swahili Islam."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-pe-s2"
+            },
+            {
+              "id": "wh-pe-mc06",
+              "prompt": "How did the seasonal wind reversal shown in the diagram directly structure commerce across the Indian Ocean basin between 1200 and 1500?",
+              "choices": [
+                "Only oar-rowed ships lacking sails could cross between Calicut and Aden",
+                "Constant one-way winds trapped East African ships inside Chinese harbors",
+                "Unpredictable hurricanes prevented maritime trade across the Arabian Sea until steamships",
+                "Merchants sailed reliably northeast in summer and returned southwest in winter"
+              ],
+              "key": "D",
+              "rationale": "Sailors timed departures precisely to the April–September southwest monsoon heading toward India and Malacca and the November–February northeast monsoon blowing back toward Arabia and East Africa.",
+              "distractorNotes": {
+                "A": "Arab dhows and Asian junks relied primarily on triangular lateen and battened sails catching monsoon winds.",
+                "B": "Seasonal reversals guaranteed predictable round-trip voyages between East Africa, India, and Southeast Asia.",
+                "C": "Monsoon reliability made Indian Ocean sea trade one of the busiest pre-modern commercial basins on Earth."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-pe-s3"
+            },
+            {
+              "id": "wh-pe-mc07",
+              "prompt": "Which cultural development along East Africa's coast emerged directly from the interactions mapped between Kilwa, Arabia, and South Asia?",
+              "choices": [
+                "Adopting Chinese Confucian exams across Sofala",
+                "Conversion of all Indian Ocean ports to Spanish Catholicism before 1450",
+                "Swahili language and coastal Islamic-Bantu urban culture",
+                "Replacement of maritime merchants by nomadic Mongol steppe cavalry in Calicut"
+              ],
+              "key": "C",
+              "rationale": "Sustained monsoon exchanges between Bantu-speaking coastal communities and Arab and Persian merchants produced the syncretic Swahili language (Bantu grammar enriched with Arabic loanwords) and Islamic port sultanates.",
+              "distractorNotes": {
+                "A": "East African port cities integrated Islamic Sharia and Arabic vocabulary into Bantu culture rather than Confucian bureaucracy.",
+                "B": "Spanish fleets sailed westward to the Americas after 1492 and never converted pre-1450 Indian Ocean hubs.",
+                "D": "Mongol cavalry ruled interior Eurasia and never established horse empires across coastal southern India or East Africa."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE",
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-pe-s3"
+            },
+            {
+              "id": "wh-pe-mc08",
+              "prompt": "Why did the Sultanate of Malacca (founded c. 1400) become one of the wealthiest maritime states shown on the diagram?",
+              "choices": [
+                "It conquered all overland Silk Road caravanserai stretching from Kashgar to Venice",
+                "Its strategic strait chokepoint let sultans police piracy and tax India-China shipping",
+                "It outlawed foreign Arab, Gujarati, and Chinese merchant diasporas from docking",
+                "It mined vast deposits of silver across the Andes Mountains for Ming taxes"
+              ],
+              "key": "B",
+              "rationale": "Positioned along the narrow Strait of Malacca where southwest and northeast monsoons met, Malacca policed piracy, offered fair port rules, and collected customs revenue from merchants trading spices, textiles, and porcelain.",
+              "distractorNotes": {
+                "A": "Malacca's power rested on maritime strait tolls and spice entrepot security, not Central Asian land routes.",
+                "C": "Malacca flourished precisely by welcoming diverse Gujarati, Tamil, Arab, Javanese, and Chinese merchant quarters.",
+                "D": "Malacca sat on the Malay Peninsula in Southeast Asia, thousands of miles from Andean silver mines."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-pe-s3"
+            },
+            {
+              "id": "wh-pe-mc09",
+              "prompt": "What historical condition during the early fourteenth century best explains why Pegolotti could describe the overland road from the Black Sea to China as 'perfectly safe'?",
+              "choices": [
+                "Unified Mongol khanate policing under the Pax Mongolica",
+                "Complete absence of political states across Eurasia allowing ungoverned travel",
+                "British Royal Navy patrols guarding Central Asian mountain passes",
+                "Abbasid Caliphs maintaining uninterrupted control from Baghdad to Beijing"
+              ],
+              "key": "A",
+              "rationale": "Despite earlier conquest devastation, Mongol rule across the Golden Horde, Chagatai, Ilkhanate, and Yuan domains suppressed banditry and protected long-distance merchants under the Pax Mongolica.",
+              "distractorNotes": {
+                "B": "Caravan safety resulted directly from strict Mongol imperial policing, passports, and postal stations.",
+                "C": "The British Empire did not exist in the 1340s, and the Black Sea-to-China highway was an overland caravan corridor.",
+                "D": "Mongol armies destroyed the Abbasid Caliphate in Baghdad in 1258, decades before Pegolotti wrote."
+              },
+              "topics": [
+                "WH.2.MONGOL_EMPIRE_EURASIA",
+                "WH.2.SILK_ROADS_COMMERCE"
+              ],
+              "stimulusId": "wh-pe-s4"
+            },
+            {
+              "id": "wh-pe-mc10",
+              "prompt": "Within a decade of Pegolotti's handbook (c. 1340), which sudden catastrophe disrupted the safe Black Sea-to-China caravan routes he described?",
+              "choices": [
+                "Completion of the Suez Canal diverting all Silk Road camels onto steamships",
+                "Portuguese blockade closing Hangzhou in 1350",
+                "Discovery of California gold causing Italian merchants to abandon Asian silk",
+                "The Black Death and fracturing of the Mongol khanates"
+              ],
+              "key": "D",
+              "rationale": "In the late 1340s, bubonic plague spread right along Tana and Black Sea caravan corridors while the Ilkhanate collapsed and the Yuan Dynasty faced rebellions leading to Ming takeover in 1368.",
+              "distractorNotes": {
+                "A": "The Suez Canal opened in 1869, more than five hundred years after Pegolotti's handbook.",
+                "B": "Portuguese fleets did not reach East Asia until the early sixteenth century.",
+                "C": "The California Gold Rush occurred in 1849, half a millennium after the fourteenth century."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE",
+                "WH.2.MONGOL_EMPIRE_EURASIA"
+              ],
+              "stimulusId": "wh-pe-s4"
+            },
+            {
+              "id": "wh-pe-mc11",
+              "prompt": "What hallmark of early modern Mughal imperial governance is demonstrated in Jahangir's memoirs?",
+              "choices": [
+                "Enforcing mandatory conversion of all Hindu subjects to Twelver Shi'a Islam",
+                "Replacing imperial monarchy with elected peasant assemblies in provincial towns",
+                "Supporting commercial stability, religious accommodation, and Persian-Indian court art",
+                "Expelling all Persian artists and outlawing merchant travel across northern India"
+              ],
+              "key": "C",
+              "rationale": "Like Akbar, Jahangir maintained religious accommodation over India's diverse population, eased merchant transit dues, and funded celebrated Mughal miniature paintings fusing Persian and Indian traditions.",
+              "distractorNotes": {
+                "A": "Mandatory Twelver Shi'a conversion characterized Safavid Persia, not early Mughal kingship under Akbar and Jahangir.",
+                "B": "Mughal emperors governed as autocratic monarchs relying on court nobles (mansabdars) and zamindars.",
+                "D": "Jahangir explicitly abolished road imposts on merchants and patronized Persian-Indian miniature workshops."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY",
+                "WH.3.BELIEF_SYSTEMS_REFORMATION"
+              ],
+              "stimulusId": "wh-pe-s5"
+            },
+            {
+              "id": "wh-pe-mc12",
+              "prompt": "Which military advantage allowed Babur, founder of the Mughal Empire, to defeat the far larger army of the Delhi Sultanate at the Battle of Panipat (1526)?",
+              "choices": [
+                "War elephants armored in bronze plates unmatched by gunpowder weapons",
+                "Field cannons and matchlocks deployed behind wagon barricades",
+                "Naval bombardments fired from English warships anchored near Delhi",
+                "Armored steam tanks imported from Ming China"
+              ],
+              "key": "B",
+              "rationale": "Deploying Ottoman-style wagon barricades, field cannons, and disciplined matchlock gunners, Babur routed the Delhi Sultanate's elephant and cavalry army to launch Mughal rule.",
+              "distractorNotes": {
+                "A": "Ibrahim Lodi's Delhi forces relied on war elephants, which panicked under Babur's cannon fire.",
+                "C": "Delhi is hundreds of miles inland, and English ships had not yet reached India in 1526.",
+                "D": "Armored motor tanks were twentieth-century World War I weapons."
+              },
+              "topics": [
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "stimulusId": "wh-pe-s5"
+            },
+            {
+              "id": "wh-pe-mc13",
+              "prompt": "Which monumental architectural project commissioned by Jahangir's successor, Shah Jahan, similarly displayed Mughal imperial wealth and Islamic-Indian artistic synthesis?",
+              "choices": [
+                "The Taj Mahal mausoleum at Agra",
+                "The Forbidden City imperial palace in Beijing",
+                "The Palace of Versailles outside Paris",
+                "The Great Mosque of Djenne in West Africa"
+              ],
+              "key": "A",
+              "rationale": "Built in white marble inlaid with semi-precious stones, Shah Jahan's Taj Mahal blended Persian domes and gardens with Indian craftsmanship to project Mughal imperial grandeur.",
+              "distractorNotes": {
+                "B": "The Forbidden City was constructed by the Ming Dynasty in early fifteenth-century China.",
+                "C": "Versailles was built by French King Louis XIV in the seventeenth century.",
+                "D": "The mud-brick Great Mosque of Djenne stood in Mali, West Africa, not South Asia."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-pe-s5"
+            },
+            {
+              "id": "wh-pe-mc14",
+              "prompt": "Which domestic structural pressure contributed heavily to Mughal imperial fragmentation after 1707?",
+              "choices": [
+                "Tokugawa Japan's annexation of northern India",
+                "Abolition of agrarian taxation left the Mughal treasury empty by 1600",
+                "Complete collapse of Indian cotton textile demand across Afro-Eurasian markets",
+                "Deccan wars, Maratha and Sikh revolts, and autonomous governors"
+              ],
+              "key": "D",
+              "rationale": "Aurangzeb's expensive Deccan campaigns, harsher religious taxes, Maratha Confederacy uprisings, and regional nawabs asserting independence fractured central Mughal power during the eighteenth century.",
+              "distractorNotes": {
+                "A": "Tokugawa Japan remained closed to overseas conquest throughout the seventeenth and eighteenth centuries.",
+                "B": "Mughal tax extraction actually became harsher under Aurangzeb's long wars, sparking agrarian rebellions.",
+                "C": "Indian cotton cloth remained globally prized throughout the eighteenth century until British mechanization."
+              },
+              "topics": [
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-pe-s5"
+            },
+            {
+              "id": "wh-pe-mc15",
+              "prompt": "What primary goal guided Peter the Great's introduction of the Table of Ranks and the construction of Saint Petersburg?",
+              "choices": [
+                "Halting Russian military expansion to avoid wars with Sweden and the Ottomans",
+                "Abolishing Russian serfdom to establish an egalitarian peasant republic",
+                "Subordinating hereditary nobles to state service and gaining Baltic sea access",
+                "Converting Russia from Eastern Orthodoxy to Roman Catholicism under papal control"
+              ],
+              "key": "C",
+              "rationale": "Peter I modernized Russia defensively along Western lines—tying noble status to state service via the Table of Ranks and opening a 'window to the West' on the Baltic Sea.",
+              "distractorNotes": {
+                "A": "Peter fought the Great Northern War against Sweden precisely to secure Baltic ports and imperial power.",
+                "B": "Peter actually tightened serfdom, drafting tens of thousands of serfs to build Saint Petersburg and work state foundries.",
+                "D": "Peter subordinated the Russian Orthodox Church to a state-controlled Holy Synod rather than joining Rome."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY",
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "stimulusId": "wh-pe-s6"
+            },
+            {
+              "id": "wh-pe-mc16",
+              "prompt": "How did Peter the Great's state-building relationship with Russian boyars resemble Tokugawa shoguns' management of Japanese daimyo lords between 1600 and 1750?",
+              "choices": [
+                "Both invited English parliamentary deputies to audit provincial estate taxes",
+                "Both curbed autonomous feudal lords by binding noble rank to central state service",
+                "Both dissolved standing military forces to curb domestic noble warfare",
+                "Both relied heavily on Christian Jesuit advisors to draft civil legal codes"
+              ],
+              "key": "B",
+              "rationale": "Like Louis XIV at Versailles and Tokugawa shoguns requiring daimyo alternate attendance (sankin-kotai) in Edo, Peter I forced hereditary boyars to serve the central state rather than rival the crown.",
+              "distractorNotes": {
+                "A": "Neither Tsarist Russia nor Tokugawa Japan established British-style parliamentary oversight.",
+                "C": "Peter built a massive modern standing army and navy, while Tokugawa shoguns retained central military supremacy over samurai.",
+                "D": "Tokugawa Japan outlawed Christianity and expelled Jesuits, while Peter placed the Orthodox Church under state authority."
+              },
+              "topics": [
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-pe-s6"
+            },
+            {
+              "id": "wh-pe-mc17",
+              "prompt": "How did Russia's reliance on coerced serfdom between 1450 and 1750 contrast with long-term peasant labor trends in Western Europe during the same era?",
+              "choices": [
+                "Serfdom deepened legally in Russia while steadily fading across Western Europe",
+                "Neither Russia nor Western Europe employed agricultural peasant labor after 1500",
+                "Both regions replaced domestic grain farming with transatlantic sugar plantations",
+                "Western Europe expanded legal serfdom sharply while Russia abolished it in 1649"
+              ],
+              "key": "A",
+              "rationale": "While post-Black Death labor scarcity and commercialization eroded serfdom in Western Europe, Russian tsars legally bound serfs tightly to noble estates and state projects to fund military expansion.",
+              "distractorNotes": {
+                "B": "Agrarian peasant labor remained the economic backbone of both Eastern and Western Europe.",
+                "C": "Sugar plantations operated in tropical Americas, not temperate northern Europe or Russia.",
+                "D": "The Russian Law Code of 1649 locked peasants permanently into serfdom, whereas serfdom had largely declined in Western Europe."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION",
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-pe-s6"
+            },
+            {
+              "id": "wh-pe-mc18",
+              "prompt": "Based on the transatlantic embarkation chart, during which century did forced African migration across the Atlantic reach its highest volume?",
+              "choices": [
+                "1801–1866 (3.8 million captives), exceeding eighteenth-century levels despite bans",
+                "1501–1600 (0.3 million captives), before European empires reached Brazil",
+                "1601–1700 (1.9 million captives), surpassing every subsequent period",
+                "1701–1800 (6.5M captives), led by sugar and coffee estates"
+              ],
+              "key": "D",
+              "rationale": "The eighteenth-century explosion of British, French, and Portuguese sugar and coffee plantations in Saint-Domingue, Jamaica, Barbados, and Brazil pushed embarkations to 6.5 million—over half of the entire trade.",
+              "distractorNotes": {
+                "A": "Although illegal trading to Brazil and Cuba kept 1801–1866 high at 3.8M, it was well below the 6.5M peak in 1701–1800.",
+                "B": "Only 0.3 million captives were embarked in the sixteenth century, less than 5% of the eighteenth-century volume.",
+                "C": "Embarkations more than tripled from 1.9M in the seventeenth century to 6.5M in the eighteenth century."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "stimulusId": "wh-pe-s7"
+            },
+            {
+              "id": "wh-pe-mc19",
+              "prompt": "Why did nearly 3.8 million captives still cross the Atlantic between 1801 and 1866 even after Britain and the United States outlawed the oceanic slave trade in 1807–1808?",
+              "choices": [
+                "African empires required European vessels to transport captives under diplomatic treaties",
+                "Britain repealed its 1807 abolition statute in 1815 to reopen Jamaican slave markets",
+                "Expanding sugar estates in Spanish Cuba and coffee plantations in Brazil sustained illegal demand",
+                "United States cotton growers imported three million African captives legally after 1830"
+              ],
+              "key": "C",
+              "rationale": "After Saint-Domingue's revolution destroyed French Caribbean sugar output, soaring sugar production in Spanish Cuba and coffee expansion in independent Brazil drove massive illegal nineteenth-century slave imports.",
+              "distractorNotes": {
+                "A": "European and Brazilian/Cuban traffickers actively fueled clandestine slaving to supply booming plantations.",
+                "B": "Britain actually deployed Royal Navy anti-slavery patrols off West Africa after 1807 and abolished colonial slavery in 1833.",
+                "D": "The vast majority of post-1808 Atlantic captives went to Brazil and Spanish Cuba, not the United States."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "stimulusId": "wh-pe-s7"
+            },
+            {
+              "id": "wh-pe-mc20",
+              "prompt": "Alongside immense human suffering, what lasting cultural and agricultural legacy did the African diaspora carry to the Americas?",
+              "choices": [
+                "Andean potato terraces and knotted quipu",
+                "Okra, rice-farming skills, polyrhythms, and Vodun",
+                "Chinese woodblock printing and Confucian clan genealogies",
+                "Wheat plows, sheep herding, and Lutheran church architecture"
+              ],
+              "key": "B",
+              "rationale": "Enslaved Africans carried agricultural knowledge (West African rice cultivation, okra, yams), musical traditions, creole languages, and syncretic spiritual practices (Vodun, Santeria, Candomble) that profoundly shaped American societies.",
+              "distractorNotes": {
+                "A": "Potato terraces and quipus were indigenous Andean innovations of the Inca Empire.",
+                "C": "Those were East Asian traditions unrelated to the transatlantic African diaspora.",
+                "D": "Wheat, sheep, and Lutheranism came from Europe rather than West and Central African societies."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY",
+                "WH.4.COLUMBIAN_EXCHANGE_ECOLOGY"
+              ],
+              "stimulusId": "wh-pe-s7"
+            },
+            {
+              "id": "wh-pe-mc21",
+              "prompt": "What does Emperor Qianlong's 1793 response to King George III reveal about China's economic standing in the late eighteenth-century global economy?",
+              "choices": [
+                "Qing China ran a trade surplus with little demand for European goods",
+                "Britain already ruled Hong Kong and Shanghai in 1793",
+                "Qing China was already an impoverished colony dependent on British grain imports",
+                "Qing emperors welcomed unregulated foreign trade across all interior Chinese cities"
+              ],
+              "key": "A",
+              "rationale": "Before British steam mechanization and Indian opium reversed trade balances in the nineteenth century, Qing China exported coveted tea, porcelain, and silk while finding few British manufactured goods competitive in Chinese markets.",
+              "distractorNotes": {
+                "B": "Britain did not acquire Hong Kong or Shanghai treaty rights until after the 1842 Treaty of Nanjing.",
+                "C": "In 1793, China remained the world's largest manufacturing economy with strong demand for silver rather than British woolens.",
+                "D": "Qianlong firmly restricted Western maritime trade to the supervised Guangzhou (Canton) Hong guild system."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-pe-s8"
+            },
+            {
+              "id": "wh-pe-mc22",
+              "prompt": "How did Qing China's Canton System resemble Tokugawa Japan's foreign-trade policy at Nagasaki during the seventeenth and eighteenth centuries?",
+              "choices": [
+                "Both states eagerly granted territorial provinces to European joint-stock armies",
+                "Both states suspended maritime commerce, barring both Asian and European vessels",
+                "Both states converted their imperial courts to Protestant Christianity to attract Dutch gold",
+                "Both states confined European traders to one supervised port to guard stability"
+              ],
+              "key": "D",
+              "rationale": "Both East Asian states kept European maritime traders contained in single tightly regulated enclaves—Guangzhou (Canton) in Qing China and Dejima island in Nagasaki—limiting foreign political disruption.",
+              "distractorNotes": {
+                "A": "Both Qing China and Tokugawa Japan strictly guarded sovereignty and restricted European residential movement.",
+                "B": "Both maintained extensive intra-Asian trade with regional merchants while confining Europeans to Canton or Dejima.",
+                "C": "Neither court adopted Christianity; Tokugawa Japan actively outlawed it while Qing China later curtailed Catholic missions."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-pe-s8"
+            },
+            {
+              "id": "wh-pe-mc23",
+              "prompt": "What initial economic goal motivated Iberian monarchs in Portugal and Spain to fund Atlantic voyages of exploration in the late fifteenth century?",
+              "choices": [
+                "Importing African industrial steel to modernize medieval Spanish guilds",
+                "Escaping a Mongol naval siege of Lisbon and Seville in 1492",
+                "Bypassing Ottoman and Venetian Mediterranean middlemen to reach Asian spice markets directly",
+                "Securing coal seams in North America to fuel eighteenth-century steam locomotives"
+              ],
+              "key": "C",
+              "rationale": "After Ottoman expansion raised Mediterranean trade costs and Venice controlled Levant spice routes, Portugal sailed around Africa while Spain funded Columbus's westward voyage seeking direct maritime access to Asia.",
+              "distractorNotes": {
+                "A": "Iberians sought gold, spices, silk, and Christian allies rather than industrial steel.",
+                "B": "Mongol armies never invaded Iberia or mounted Atlantic naval sieges.",
+                "D": "Steam locomotives were invented over three centuries later during the Industrial Revolution."
+              },
+              "topics": [
+                "WH.4.MARITIME_TECH_EXPLORATION"
+              ],
+              "stimulusId": "wh-pe-s9"
+            },
+            {
+              "id": "wh-pe-mc24",
+              "prompt": "How did the introduction of European horses and cattle transform societies across parts of the Americas between 1500 and 1750?",
+              "choices": [
+                "European livestock prevented plantations in Brazil",
+                "Horses aided Plains hunting while grazing herds altered colonial land",
+                "Horses disappeared quickly across North America due to incompatible prairie grass",
+                "Cattle displaced maize and potatoes as the main food eaten in Mexico and Peru"
+              ],
+              "key": "B",
+              "rationale": "Introduced horses gave Indigenous Plains peoples unmatched mobility and military power, while cattle, pigs, and sheep provided meat, hides, and draft labor even as overgrazing altered native ecosystems.",
+              "distractorNotes": {
+                "A": "Cattle ranches actually expanded alongside Brazilian and Caribbean sugar estates to supply hides and beef.",
+                "C": "Horses thrived on Great Plains grasslands, revolutionizing bison hunting and warfare for Lakota, Comanche, and other Plains nations.",
+                "D": "Indigenous maize, beans, squash, and potatoes remained core dietary staples alongside introduced livestock."
+              },
+              "topics": [
+                "WH.4.COLUMBIAN_EXCHANGE_ECOLOGY"
+              ],
+              "stimulusId": "wh-pe-s9"
+            },
+            {
+              "id": "wh-pe-mc25",
+              "prompt": "How did the 1494 Treaty of Tordesillas reflect early modern European assumptions about overseas expansion?",
+              "choices": [
+                "Spain and Portugal divided non-European lands without local consent",
+                "It recognized permanent sovereign borders for the Inca, Mexica, and Ming Empires",
+                "It prohibited European settlement anywhere west of the Canary Islands",
+                "It created an international court granting enslaved Africans immediate freedom"
+              ],
+              "key": "A",
+              "rationale": "Brokered with papal support, Tordesillas partitioned newly charted oceanic spheres between Portugal (Brazil, Africa, Indian Ocean) and Spain (most of the Americas), ignoring Indigenous sovereignty entirely.",
+              "distractorNotes": {
+                "B": "The treaty drew a papal meridian dividing the Americas and Asia strictly between Spain and Portugal without consulting Indigenous rulers.",
+                "C": "It granted Spain claim to most of the Americas while granting Portugal Brazil and routes around Africa to Asia.",
+                "D": "Both signatories became major participants in coerced Indigenous labor and the transatlantic slave trade."
+              },
+              "topics": [
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "stimulusId": "wh-pe-s9"
+            },
+            {
+              "id": "wh-pe-mc26",
+              "prompt": "Which pre-1789 European political system did Articles 1 and 3 of the French Declaration directly repudiate?",
+              "choices": [
+                "Decentralized parliamentary federalism modeled on the United States Constitution",
+                "Free-market corporate capitalism advocated by Scottish economists",
+                "Industrial Marxist socialism organized around urban worker soviets",
+                "Divine-right absolute monarchy and legally entrenched aristocratic estates"
+              ],
+              "key": "D",
+              "rationale": "Declaring that all men are equal in rights and sovereignty resides in the nation dismantled Bourbon divine-right absolutism and the legal tax privileges of France's First (clergy) and Second (nobility) Estates.",
+              "distractorNotes": {
+                "A": "Many early French revolutionaries actually admired American constitutional limits on royal power.",
+                "B": "Revolutionary delegates abolished feudal guild monopolies and largely protected private property rights.",
+                "C": "Marxist socialism emerged decades later in the mid-nineteenth century."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "stimulusId": "wh-pe-s10"
+            },
+            {
+              "id": "wh-pe-mc27",
+              "prompt": "How did French playwright Olympe de Gouges challenge the limits of the 1789 Declaration of the Rights of Man?",
+              "choices": [
+                "By petitioning Napoleon to reimpose plantation slavery across Saint-Domingue",
+                "Leading Austrian royalist armies into Paris",
+                "Publishing the Declaration of the Rights of Woman demanding equality",
+                "By arguing that only landed noblewomen should vote while excluding working men"
+              ],
+              "key": "C",
+              "rationale": "In 1791, Olympe de Gouges mirrored the 1789 charter clause-by-clause in her Declaration of the Rights of Woman and of the Female Citizen, exposing how male revolutionaries withheld citizenship from women.",
+              "distractorNotes": {
+                "A": "She was an outspoken abolitionist who opposed slavery alongside gender inequality.",
+                "B": "Olympe de Gouges supported revolutionary equality principles while criticizing their exclusion of women.",
+                "D": "She advocated universal gender equality in citizenship, property, and public offices."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS",
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-pe-s10"
+            },
+            {
+              "id": "wh-pe-mc28",
+              "prompt": "How did the factory work rhythm described in the 1832 Sadler testimony differ fundamentally from earlier rural cottage-industry weaving?",
+              "choices": [
+                "Factory spinning ended child employment across British textile counties",
+                "Clock-timed mill shifts and rigid overseers replaced flexible household-paced work",
+                "Workers set their own schedules freely by keeping looms in rural cottages",
+                "Parliament shut down Yorkshire textile mills following the 1832 inquiry"
+              ],
+              "key": "B",
+              "rationale": "Before industrialization, rural artisans paced cottage spinning alongside seasonal farm chores; steam-powered mills imposed continuous fourteen-to-sixteen-hour days dictated by factory bells and overseers.",
+              "distractorNotes": {
+                "A": "Early cotton and wool mills heavily employed young children to crawl beneath looms and tie broken threads.",
+                "C": "Mechanized steam mills centralized expensive machinery inside urban factories away from family homes.",
+                "D": "Parliament passed incremental Factory Acts (starting in 1833) regulating child hours rather than closing mills."
+              },
+              "topics": [
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS",
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS"
+              ],
+              "stimulusId": "wh-pe-s11"
+            },
+            {
+              "id": "wh-pe-mc29",
+              "prompt": "What major urban public-health problem accompanied the rapid growth of industrial mill cities such as Manchester during the early nineteenth century?",
+              "choices": [
+                "Overcrowded tenements, polluted water, and recurring cholera and typhus outbreaks",
+                "Immediate eradication of infectious diseases through universal urban sewer grids in 1800",
+                "Complete disappearance of coal smoke due to solar-powered cotton looms",
+                "Sudden depopulation of English towns as mill workers moved back to rural commons"
+              ],
+              "key": "A",
+              "rationale": "Rapid, unplanned industrial urbanization crammed families into unventilated tenements lacking clean drinking water or sewers, fueling deadly cholera outbreaks until mid-century sanitary reforms.",
+              "distractorNotes": {
+                "B": "Modern underground sewer networks and clean-water sanitation were constructed only mid-to-late nineteenth century after public-health crises.",
+                "C": "Coal-fired steam boilers choked industrial cities with dense soot and respiratory illness.",
+                "D": "Industrial cities swelled dramatically, overwhelming housing, sanitation, and sewage infrastructure."
+              },
+              "topics": [
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-pe-s11"
+            },
+            {
+              "id": "wh-pe-mc30",
+              "prompt": "Which key eighteenth-century technological breakthrough liberated British factories from needing to sit beside fast-flowing rural streams?",
+              "choices": [
+                "Eli Whitney's hand-cranked cotton gin",
+                "Guglielmo Marconi's wireless radio transmitter",
+                "Henry Bessemer's high-temperature steel converter",
+                "James Watt's improved coal-fired steam engine"
+              ],
+              "key": "D",
+              "rationale": "Watt's separate-condenser steam engine converted coal energy reliably into rotary motion, letting entrepreneurs build factories near urban labor pools, ports, and rail depots rather than riverbanks.",
+              "distractorNotes": {
+                "A": "The cotton gin separated raw cotton seeds on plantations rather than powering urban spinning mills.",
+                "B": "Wireless radio was developed in the 1890s for communication, not mechanical factory power.",
+                "C": "The Bessemer process (1856) revolutionized mass steelmaking during the Second Industrial Revolution."
+              },
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS"
+              ],
+              "stimulusId": "wh-pe-s11"
+            },
+            {
+              "id": "wh-pe-mc31",
+              "prompt": "Which older state economic policy was Adam Smith directly attacking when arguing for an 'invisible hand' in 1776?",
+              "choices": [
+                "Twentieth-century Soviet central planning under Five-Year Plans",
+                "Free-market corporate stock exchanges operating across London and Amsterdam",
+                "Mercantilist trade monopolies, colonial tariffs, export bounties, and guild restrictions",
+                "Labor union collective bargaining laws enacted in late Victorian Britain"
+              ],
+              "key": "C",
+              "rationale": "Smith contended that mercantilist monopolies, export bounties, and colonial trade restrictions enriched privileged insiders at society's expense, advocating open competition and specialization instead.",
+              "distractorNotes": {
+                "A": "Soviet Five-Year Plans began in 1928, more than 150 years after The Wealth of Nations.",
+                "B": "Smith generally supported voluntary market exchange while attacking state-backed monopolies like the East India Company.",
+                "D": "Industrial trade unions were not legalized in Britain until decades after 1776."
+              },
+              "topics": [
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "stimulusId": "wh-pe-s12"
+            },
+            {
+              "id": "wh-pe-mc32",
+              "prompt": "How did major late-nineteenth-century industrial businesses adapt organizational structures beyond Adam Smith's world of small individual workshops?",
+              "choices": [
+                "By refusing to invest in overseas telegraph lines, steamships, or raw-material mines",
+                "Forming limited-liability global corporations like HSBC and Unilever",
+                "Letting feudal guilds fix prices across Europe",
+                "By dissolving all banks and returning to bilateral barter between village farms"
+              ],
+              "key": "B",
+              "rationale": "Capital-intensive railways, steelworks, banks (like HSBC), and global consumer firms (like Unilever) expanded through limited-liability stock corporations mobilizing capital across national borders.",
+              "distractorNotes": {
+                "A": "Transnational firms aggressively integrated global raw-material extraction, shipping, and consumer marketing.",
+                "C": "Medieval craft guilds lost legal control as modern industrial corporations and cartels rose.",
+                "D": "Industrial scale required huge investment banks, stock markets, and limited-liability corporate finance."
+              },
+              "topics": [
+                "WH.5.ECONOMIC_THEORIES_REFORM",
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "wh-pe-s12"
+            },
+            {
+              "id": "wh-pe-mc33",
+              "prompt": "Which communication and transport breakthroughs of the mid-to-late nineteenth century drastically shrank commercial distance across continents and oceans?",
+              "choices": [
+                "Steamships, railroads, and undersea electric telegraph cables",
+                "Internal-combustion interstate highways and fiber-optic internet cables",
+                "Commercial jetliners, container cranes, and GPS satellites",
+                "Camel caravanserai, lateen sails, and wooden canal locks"
+              ],
+              "key": "A",
+              "rationale": "Steamships (aided by the 1869 Suez Canal), steel rail networks, and submarine telegraph cables let imperial governments and global firms coordinate markets, troops, and prices in minutes rather than months.",
+              "distractorNotes": {
+                "B": "Interstate auto networks and fiber-optic internet emerged in the twentieth century.",
+                "C": "Jet aircraft, intermodal containers, and satellites were mid-to-late twentieth-century technologies.",
+                "D": "Those were pre-industrial medieval and early modern transport systems."
+              },
+              "topics": [
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "wh-pe-s12"
+            },
+            {
+              "id": "wh-pe-mc34",
+              "prompt": "What global industrial shift during the late nineteenth century triggered the sudden, violent extraction of wild rubber in the Congo Free State exposed by E.D. Morel?",
+              "choices": [
+                "Use of tropical rubber to replace European coal inside Manchester steam boilers",
+                "Qing imperial decrees requiring Chinese soldiers to wear Congolese rubber armor",
+                "Belgian gold depletion ending African farming",
+                "Western demand for bicycle and auto tires and industrial rubber belts"
+              ],
+              "key": "D",
+              "rationale": "John Dunlop's pneumatic tire (1888) and booming bicycle, automotive, and electrical industries caused rubber prices to soar, driving horrific forced-quota extraction in King Leopold II's Congo Free State and the Amazon.",
+              "distractorNotes": {
+                "A": "Coal powered steam engines; rubber was prized for tires, waterproof seals, machine belts, and electrical insulation.",
+                "B": "Industrial Europe and North America drove the global rubber boom in both the Congo and the Amazon.",
+                "C": "Leopold's regime targeted wild forest rubber vines specifically because industrial tire demand skyrocketed after 1888."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION",
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-pe-s13"
+            },
+            {
+              "id": "wh-pe-mc35",
+              "prompt": "What political shift occurred in 1908 after international humanitarian outrage sparked by reports from E.D. Morel, Roger Casement, and missionary photographs?",
+              "choices": [
+                "Britain and Germany dismantled their African colonial territories in 1909",
+                "The League of Nations transferred Congo to Meiji Japan's administration",
+                "Belgium's parliament stripped Congo from King Leopold II personally",
+                "The Congo gained immediate sovereign democratic independence in 1908"
+              ],
+              "key": "C",
+              "rationale": "Exposed by humanitarian reformers and journalists, Leopold II was forced in 1908 to transfer the territory to the Belgian state—ending personal royal atrocities while retaining colonial extraction.",
+              "distractorNotes": {
+                "A": "European colonial rule across Africa actually persisted for another half century.",
+                "B": "The League of Nations was not created until 1919, and Japan held no African colonies.",
+                "D": "Congo remained a Belgian colony (the Belgian Congo) until gaining independence in 1960."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION"
+              ],
+              "stimulusId": "wh-pe-s13"
+            },
+            {
+              "id": "wh-pe-mc36",
+              "prompt": "How did the 1899–1901 Boxer Uprising in China and the 1857 Rebellion in India share a common anti-imperial root?",
+              "choices": [
+                "Both sought to invite United States industrial corporations to annex Beijing and Delhi",
+                "Both fused local cultural and economic grievances against intrusive foreign power",
+                "Both were organized jointly by Soviet Communist advisors dispatched from Moscow",
+                "Both drove foreign European powers out of East and South Asia by 1901"
+              ],
+              "key": "B",
+              "rationale": "Both the 1857 Indian Rebellion and China's Boxer Uprising channeled deep anger over foreign economic disruption, cultural disrespect, and loss of sovereignty—and both provoked harsh imperial military reprisals.",
+              "distractorNotes": {
+                "A": "Both movements resisted foreign commercial, military, and missionary intrusion fiercely.",
+                "C": "The Soviet Union did not exist until 1922, decades after both 1857 and 1900.",
+                "D": "Foreign military coalitions suppressed both uprisings, tightening British Crown rule in India and foreign indemnities on Qing China."
+              },
+              "topics": [
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE"
+              ],
+              "stimulusId": "wh-pe-s13"
+            },
+            {
+              "id": "wh-pe-mc37",
+              "prompt": "Which structural pattern of nineteenth-century imperial economics is Dadabhai Naoroji criticizing in his 1901 'drain theory'?",
+              "choices": [
+                "Colonial fiscal systems transferred Indian tax wealth and raw surpluses to Britain",
+                "Britain paid annual tribute subsidies to Indian princely states without trade",
+                "India imposed high protective tariffs blocking British factory cloth from entering Calcutta",
+                "Indian railways were owned wholly by local peasant cooperatives keeping all profits"
+              ],
+              "key": "A",
+              "rationale": "Naoroji argued that colonial 'home charges,' guaranteed railway payouts to London investors, and Indian-funded British imperial expeditions systematically drained capital needed for India's own industrial growth.",
+              "distractorNotes": {
+                "B": "Naoroji documented net capital outflows from India to London in administrative charges, debt interest, and imperial wars.",
+                "C": "British colonial authorities kept Indian import duties minimal so Lancashire textiles flooded Indian markets.",
+                "D": "British investors held guaranteed returns on Indian railway stock paid out of Indian tax revenues."
+              },
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-pe-s14"
+            },
+            {
+              "id": "wh-pe-mc38",
+              "prompt": "Which other colonial or semi-colonial export commodities similarly integrated tropical and Southern Hemisphere economies into European industrial supply chains between 1850 and 1914?",
+              "choices": [
+                "Silk Road paper currency and Song Dynasty iron plows",
+                "Medieval Baltic amber and Venetian glass beads",
+                "Microchips, commercial airplanes, and pharmaceutical insulin",
+                "Palm oil, Peruvian guano, Indian cotton, and diamonds"
+              ],
+              "key": "D",
+              "rationale": "Industrial Europe demanded West African palm oil to lubricate factory machines and make soap, Peruvian guano for fertilizer, Egyptian/Indian cotton for looms, and South African diamonds and gold.",
+              "distractorNotes": {
+                "A": "Those belonged to post-classical East Asian commerce prior to 1450.",
+                "B": "Nineteenth-century industrial imperialism focused on bulk industrial lubricants (palm oil), fertilizers (guano), fibers (cotton), metals, and rubber.",
+                "C": "Those are late-twentieth-century high-tech industrial products."
+              },
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "stimulusId": "wh-pe-s14"
+            },
+            {
+              "id": "wh-pe-mc39",
+              "prompt": "How did British colonial policies like those Naoroji critiqued directly stimulate large-scale Indian labor migration across the British Empire between 1834 and 1917?",
+              "choices": [
+                "India's population dropped 75% in the 1800s",
+                "British law prohibited any Indian resident from boarding ocean steamships",
+                "Rural taxes and deindustrialization drove workers into indenture",
+                "Surging handloom weaving profits drew millions of British farmers to move to Bengal"
+              ],
+              "key": "C",
+              "rationale": "Land-tax pressures, displacement of traditional artisans, and famine pushed rural Indians into colonial indenture contracts supplying labor across Caribbean, Indian Ocean, African, and Pacific plantations.",
+              "distractorNotes": {
+                "A": "India's population grew steadily alongside periodic famines and rural landlessness that fed labor migration.",
+                "B": "Colonial emigration agents actively recruited over one million Indian indentured workers for Mauritius, Guyana, Trinidad, Natal, and Fiji.",
+                "D": "British factory cloth undermined Indian handloom weavers while migration flowed largely out of India to tropical sugar colonies."
+              },
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR"
+              ],
+              "stimulusId": "wh-pe-s14"
+            },
+            {
+              "id": "wh-pe-mc40",
+              "prompt": "Which major European migration flow during the late nineteenth century differed from Asian indentured migration because migrants moved primarily as free wage earners or family settlers?",
+              "choices": [
+                "British convicts transported involuntarily to penal settlements in Australia",
+                "Irish, Italian, and Eastern European emigrants settling the Americas",
+                "Enslaved West Africans transported across the Middle Passage in the 1700s",
+                "Chinese contract workers bound to Peruvian guano islands in the 1850s"
+              ],
+              "key": "B",
+              "rationale": "Pushed by famine (Ireland), rural poverty (southern Italy), and anti-Semitic pogroms (Russian Empire), over fifty million Europeans migrated to the United States, Argentina, Canada, and Brazil as free laborers and farmers.",
+              "distractorNotes": {
+                "A": "Australian convict transportation was coerced penal labor rather than voluntary wage migration.",
+                "C": "Transatlantic chattel slavery was forced permanent bondage, ending decades before late-1800s European waves.",
+                "D": "Chinese guano-island labor operated under harsh coercive contract bondage rather than free settler status."
+              },
+              "topics": [
+                "WH.6.DIASPORAS_ETHNIC_ENCLAVES",
+                "WH.6.CAUSES_MIGRATION_LABOR"
+              ],
+              "stimulusId": "wh-pe-s14"
+            },
+            {
+              "id": "wh-pe-mc41",
+              "prompt": "Which anti-colonial leaders drew direct inspiration from Woodrow Wilson's 1918 self-determination rhetoric—only to feel betrayed at the 1919 Paris Peace Conference?",
+              "choices": [
+                "Nationalists in Vietnam, Korea, Egypt, China, and India",
+                "British and French colonial governors demanding immediate annexation of Japan",
+                "Russian nobles trying to restore serfdom in 1919",
+                "Conservative German generals seeking to keep Belgium as a Prussian province"
+              ],
+              "key": "A",
+              "rationale": "Young Ho Chi Minh petitioned Paris for Vietnamese autonomy, Korean marchers launched the March First Movement, Egyptian Wafd activists protested, and Chinese students led the May Fourth Movement after Western powers applied self-determination strictly inside Europe.",
+              "distractorNotes": {
+                "B": "Japan sat at Paris as a victorious Allied power gaining former German Pacific islands and Shandong claims.",
+                "C": "The 1917 Bolshevik Revolution had already toppled the Romanov monarchy and pulled Russia out of the war.",
+                "D": "Wilson's Fourteen Points explicitly demanded German withdrawal from occupied Belgium and France."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-pe-s15"
+            },
+            {
+              "id": "wh-pe-mc42",
+              "prompt": "Which structural flaw most fatally crippled the League of Nations created after Wilson's 1918 proposals during the 1930s crises in Manchuria and Ethiopia?",
+              "choices": [
+                "Unanimous support from Adolf Hitler and Benito Mussolini for disarmament",
+                "Excessive use of League nuclear weapons during minor Balkan border disputes",
+                "Britain and France refusing to join the League",
+                "U.S. absence and no independent military enforcement power"
+              ],
+              "key": "D",
+              "rationale": "Without U.S. participation or an independent standing force—and requiring unanimous Council votes—the League could only issue symbolic condemnations when Japan invaded Manchuria (1931) and Italy invaded Ethiopia (1935).",
+              "distractorNotes": {
+                "A": "Both Hitler and Mussolini withdrew from the League and defied collective security openly.",
+                "B": "Nuclear weapons were not invented until 1945, and the League lacked its own armed force entirely.",
+                "C": "Britain and France were the League's chief leading members, while the U.S. Senate rejected membership."
+              },
+              "topics": [
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-pe-s15"
+            },
+            {
+              "id": "wh-pe-mc43",
+              "prompt": "How did Mohandas Gandhi's interwar strategy inside British India respond to Britain's refusal to grant immediate self-rule after World War I?",
+              "choices": [
+                "By allying militarily with Fascist Italy to invade London by sea",
+                "By urging Indian consumers to purchase British factory-woven textiles",
+                "Nonviolent civil disobedience like the Salt March and cloth boycotts",
+                "By abandoning all political activism until Britain voluntarily dissolved its navy"
+              ],
+              "key": "C",
+              "rationale": "Transforming the Indian National Congress into a mass movement, Gandhi deployed nonviolent noncooperation, British-goods boycotts, and the iconic 1930 Salt March to delegitimize colonial authority.",
+              "distractorNotes": {
+                "A": "Gandhi championed satyagraha (nonviolent truth-force), rejecting violent alliances.",
+                "B": "Gandhi promoted khadi homespun cloth and boycotts of British manufactured imports to undercut colonial profits.",
+                "D": "Gandhi mobilized millions of rural peasants, women, and urban workers into sustained mass civil disobedience."
+              },
+              "topics": [
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-pe-s15"
+            },
+            {
+              "id": "wh-pe-mc44",
+              "prompt": "How did World War II (1939–1945) differ geographically from World War I (1914–1918) in scale and theaters of combat?",
+              "choices": [
+                "Japan fighting beside the Allies against Germany",
+                "Mobile combat spanned Europe, North Africa, China, and the Pacific",
+                "Civilian cities stayed untouched by strategic aerial warfare in World War II",
+                "World War II combat stayed confined within French and Belgian trenches"
+              ],
+              "key": "B",
+              "rationale": "World War II expanded into a truly multi-continental mobile conflict spanning Eastern and Western Europe, North Africa, mainland China, Southeast Asia, and Pacific island chains.",
+              "distractorNotes": {
+                "A": "Japan fought alongside the Allies in WWI, but joined Germany and Italy as an Axis power in WWII.",
+                "C": "Strategic bombing of London, Coventry, Dresden, Chongqing, Tokyo, Hiroshima, and Nagasaki inflicted massive civilian devastation.",
+                "D": "Unlike WWI's static Western Front, WWII featured rapid mechanized Blitzkrieg, massive Eastern Front clashes, and vast Pacific carrier battles."
+              },
+              "topics": [
+                "WH.7.WORLD_WAR_II_TOTAL_WAR"
+              ],
+              "stimulusId": "wh-pe-s15"
+            },
+            {
+              "id": "wh-pe-mc45",
+              "prompt": "What major international legal precedent emerged from the Nuremberg Trials (1945–1946) following World War II and the Holocaust?",
+              "choices": [
+                "Individual state leaders could be prosecuted for war crimes and crimes against humanity",
+                "Defeated wartime bankers, rather than senior commanders, faced prosecution",
+                "Sovereign officials kept legal immunity when following superior orders",
+                "Interstate warfare was formally abolished among UN member nations"
+              ],
+              "key": "A",
+              "rationale": "The Nuremberg and Tokyo tribunals established that state sovereignty and obedience to superior orders do not shield individuals from international prosecution for crimes against humanity and genocide.",
+              "distractorNotes": {
+                "B": "Senior Nazi political, military, and SS leaders were tried directly for aggressive war and genocide.",
+                "C": "The Nuremberg Principles explicitly rejected 'just following orders' as an absolute legal defense for atrocities.",
+                "D": "While Nuremberg established vital human-rights law, interstate and civil conflicts persisted throughout the Cold War and beyond."
+              },
+              "topics": [
+                "WH.7.MASS_ATROCITIES_GENOCIDE"
+              ],
+              "stimulusId": "wh-pe-s15"
+            },
+            {
+              "id": "wh-pe-mc46",
+              "prompt": "How did the U.S. Truman Doctrine and Soviet Brezhnev Doctrine described in the passage reflect the fundamental logic of the Cold War?",
+              "choices": [
+                "Both doctrines pledged complete diplomatic neutrality toward European political regimes",
+                "Both doctrines united Washington and Moscow to defend British colonial rule in India",
+                "Both doctrines halted nuclear weapons development following 1947",
+                "Both superpowers justified intervening abroad to protect rival ideological spheres"
+              ],
+              "key": "D",
+              "rationale": "The Truman Doctrine committed Washington to global communist containment, while the Brezhnev Doctrine asserted Moscow's right to crush reform inside Warsaw Pact satellites—defining bipolar ideological interventionism.",
+              "distractorNotes": {
+                "A": "Both doctrines explicitly committed superpower money, arms, or troops to prevent rival ideological shifts.",
+                "B": "Both superpowers actually criticized traditional European colonialism while competing for influence over new nations.",
+                "C": "Both superpowers expanded massive thermonuclear arsenals and intercontinental ballistic missiles during these decades."
+              },
+              "topics": [
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES"
+              ],
+              "stimulusId": "wh-pe-s16"
+            },
+            {
+              "id": "wh-pe-mc47",
+              "prompt": "Which 1962 Cold War confrontation brought the United States and Soviet Union closest to direct nuclear war before negotiated mutual concessions defused the standoff?",
+              "choices": [
+                "The 1955 Bandung Afro-Asian Conference",
+                "The 1979 Iranian Islamic Revolution",
+                "The Cuban Missile Crisis",
+                "The Berlin Airlift of 1948–1949"
+              ],
+              "key": "C",
+              "rationale": "After Soviet nuclear missiles were discovered in Fidel Castro's Cuba, a tense 13-day U.S. naval quarantine ended when Moscow withdrew the missiles in return for a U.S. pledge not to invade Cuba and secret removal of U.S. missiles in Turkey.",
+              "distractorNotes": {
+                "A": "Bandung was a diplomatic gathering of newly independent Asian and African nations seeking non-alignment.",
+                "B": "The Iranian Revolution overthrew the U.S.-backed Shah and established an Islamic Republic rather than a U.S.–Soviet nuclear standoff.",
+                "D": "The Berlin Airlift peacefully broke a Soviet land blockade of West Berlin through cargo flights without missile brinkmanship."
+              },
+              "topics": [
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES"
+              ],
+              "stimulusId": "wh-pe-s16"
+            },
+            {
+              "id": "wh-pe-mc48",
+              "prompt": "Why did a major ideological and geopolitical split emerge between Communist China under Mao Zedong and the Soviet Union during the late 1950s and 1960s?",
+              "choices": [
+                "China refused to accept Soviet territorial borders in North America",
+                "Mao opposed Khrushchev's peaceful coexistence and Soviet primacy",
+                "China abandoned communism in 1958 to join the NATO alliance alongside Britain",
+                "The Soviet Union backed Nationalist Taiwan to overthrow Mao in Beijing in 1960"
+              ],
+              "key": "B",
+              "rationale": "Mao denounced Nikita Khrushchev's de-Stalinization and 'peaceful coexistence' with the U.S. as betrayals of Marxism-Leninism, splitting the communist world and later opening the door for U.S.–China diplomatic rapprochement in 1972.",
+              "distractorNotes": {
+                "A": "The Sino-Soviet border clashes occurred along the Amur and Ussuri rivers in Manchuria and Central Asia.",
+                "C": "Mao's China actually moved leftward with the Great Leap Forward and Cultural Revolution, accusing Moscow of 'revisionism.'",
+                "D": "Moscow continued recognizing Beijing diplomatically while withdrawing technical advisors over ideological and border disputes."
+              },
+              "topics": [
+                "WH.8.COMMUNISM_CHINA_LAND_REFORM"
+              ],
+              "stimulusId": "wh-pe-s16"
+            },
+            {
+              "id": "wh-pe-mc49",
+              "prompt": "How did Ho Chi Minh's leadership of the Viet Minh in French Indochina illustrate the intersection of anti-colonial nationalism and the Cold War?",
+              "choices": [
+                "What began as an anti-French nationalist struggle became a major Cold War proxy conflict",
+                "Vietnam stayed a peaceful French colony until the Soviet collapse in 1991",
+                "Ho Chi Minh opposed Vietnamese independence in favor of permanent U.S. trusteeship",
+                "Britain mediated a quick union joining Vietnam and India into one republic in 1955"
+              ],
+              "key": "A",
+              "rationale": "Although Ho Chi Minh framed Vietnamese independence in nationalist terms, Cold War domino-theory fears led the United States to fund France and later intervene directly in South Vietnam while China and the USSR aided North Vietnam.",
+              "distractorNotes": {
+                "B": "Viet Minh forces defeated France decisively at Dien Bien Phu in 1954, leading to the Geneva Accords and later U.S. intervention.",
+                "C": "Ho Chi Minh invoked both the U.S. Declaration of Independence and Marxism to fight relentlessly for unified Vietnamese sovereignty.",
+                "D": "The 1954 Geneva Accords temporarily divided Vietnam at the 17th parallel, setting the stage for the Vietnam War."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-pe-s16"
+            },
+            {
+              "id": "wh-pe-mc50",
+              "prompt": "What contrast emerged between the political trajectory of the Soviet bloc in 1989 and China's response to pro-democracy demonstrations that same year?",
+              "choices": [
+                "Soviet tanks occupied Paris while China adopted a Western multiparty constitution",
+                "Neither Moscow nor Beijing saw civic protests",
+                "Both Moscow and Beijing abolished single-party communist rule simultaneously in 1989",
+                "Eastern European regimes fell peacefully while China crushed Tiananmen"
+              ],
+              "key": "D",
+              "rationale": "In 1989, Gorbachev refused to use force as Eastern Europeans tore down the Berlin Wall, whereas Deng Xiaoping combined market economic reforms with forceful military suppression of political dissent at Tiananmen Square.",
+              "distractorNotes": {
+                "A": "Gorbachev deliberately refused to deploy tanks in Eastern Europe in 1989, whereas Beijing deployed troops at Tiananmen Square.",
+                "B": "Both faced surging demands for political openness—producing vastly different state responses in 1989.",
+                "C": "While Soviet Eastern European regimes fell in 1989 and the USSR dissolved in 1991, the Chinese Communist Party retained strict political monopoly."
+              },
+              "topics": [
+                "WH.8.GLOBAL_RESISTANCE_END_COLD_WAR"
+              ],
+              "stimulusId": "wh-pe-s16"
+            },
+            {
+              "id": "wh-pe-mc51",
+              "prompt": "Why did multinational corporations increasingly relocate apparel, toy, and electronics assembly to East Asia, Mexico, and Southeast Asia after 1980?",
+              "choices": [
+                "Ocean shipping costs tripled after 1970, making long-distance exports unprofitable",
+                "United Nations law prohibited manufacturing factories inside Europe or North America",
+                "Lower wages, export zones, and cheap container shipping boosted profits",
+                "Asian states barred foreign investment after 1980"
+              ],
+              "key": "C",
+              "rationale": "Containerization, digital supply-chain tracking, lowered tariffs under WTO/NAFTA frameworks, and abundant lower-wage industrial labor made transnational offshoring highly profitable.",
+              "distractorNotes": {
+                "A": "Containerization and deregulated logistics dramatically slashed per-unit ocean transport costs.",
+                "B": "Relocation resulted from corporate cost competition and tariff reductions, not a UN manufacturing ban.",
+                "D": "Export-oriented zones in China, Vietnam, Mexico (maquiladoras), and Bangladesh actively courted foreign manufacturing investment."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-pe-s17"
+            },
+            {
+              "id": "wh-pe-mc52",
+              "prompt": "Which persistent global tension complicated international climate negotiations at Kyoto (1997) and Paris (2015)?",
+              "choices": [
+                "Scientists worldwide concluded fossil-fuel combustion had zero effect on atmospheric carbon",
+                "Industrializing nations argued wealthy states caused most historic emissions and owed climate aid",
+                "Developing nations proposed carbon taxes targeting poor agrarian villages",
+                "Wealthy industrial countries had already switched 100% to solar electricity by 1990"
+              ],
+              "key": "B",
+              "rationale": "Climate diplomacy struggled over 'common but differentiated responsibilities': developing economies pointed out wealthy Western powers built prosperity on centuries of coal and oil, demanding climate finance and equitable transition timelines.",
+              "distractorNotes": {
+                "A": "Overwhelming scientific consensus tied greenhouse-gas emissions directly to accelerating climate warming.",
+                "C": "Developing economies like India and China stressed their need for affordable energy to lift citizens out of poverty.",
+                "D": "Oil, coal, and natural gas continued supplying the vast majority of global energy well into the twenty-first century."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-pe-s17"
+            },
+            {
+              "id": "wh-pe-mc53",
+              "prompt": "How have global disease patterns diverged between wealthier and lower-income regions in the late twentieth and early twenty-first centuries?",
+              "choices": [
+                "Malaria persisted in poorer areas while chronic diseases rose with longer lives",
+                "Global life expectancy fell steadily worldwide between 1950 and 2020",
+                "Non-communicable diseases like diabetes and heart disease appeared mainly in rural villages",
+                "Vaccines eliminated every infectious disease in low-income nations while smallpox returned to Europe"
+              ],
+              "key": "A",
+              "rationale": "While antibiotics and vaccines sharply extended global lifespans (making heart disease, cancer, and Alzheimer's major causes of death), unequal medical access left malaria, cholera, and HIV/AIDS disproportionately heavy in poorer areas.",
+              "distractorNotes": {
+                "B": "Average global life expectancy rose dramatically from under 50 years in 1950 to over 70 years thanks to vaccines, antibiotics, and sanitation.",
+                "C": "Heart disease, cancer, and diabetes rose sharply alongside longer lifespans and urban lifestyle changes worldwide.",
+                "D": "Smallpox was eradicated worldwide in 1980, whereas malaria, tuberculosis, and waterborne illness remained concentrated in poorer regions."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-pe-s17"
+            },
+            {
+              "id": "wh-pe-mc54",
+              "prompt": "How did international sporting events such as the FIFA World Cup and the modern Olympic Games reflect twentieth-century globalization?",
+              "choices": [
+                "Events stayed confined inside Western Europe",
+                "They barred newly independent African and Asian nations from participating",
+                "They eliminated national flags and anthems in favor of corporate team uniforms only",
+                "Global broadcasts linked viewers while showcasing nations and brands"
+              ],
+              "key": "D",
+              "rationale": "Satellite media and multinational sponsors turned international sports into shared global cultural events that paradoxically celebrated both global consumer connectivity and fierce national identity.",
+              "distractorNotes": {
+                "A": "Satellite television and digital streaming turned World Cups and Olympics hosted across Asia, Latin America, and Africa into planetary spectacles.",
+                "B": "Post-colonial Asian and African nations became enthusiastic competitors and hosts on the global athletic stage.",
+                "C": "Both events fused intense national symbolism with global television audiences and multinational sponsorships."
+              },
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-pe-s17"
+            },
+            {
+              "id": "wh-pe-mc55",
+              "prompt": "What role have non-governmental organizations (NGOs) such as Amnesty International, Doctors Without Borders, and Greenpeace played since 1960?",
+              "choices": [
+                "Commanding standing armies empowered to annex nations violating UN treaties",
+                "Serving as divisions of the Soviet Politburo to enforce Five-Year Plans globally",
+                "Monitoring human rights, delivering aid, and lobbying across borders",
+                "Replacing national central banks in issuing domestic paper currencies"
+              ],
+              "key": "C",
+              "rationale": "Transnational NGOs broadened global governance beyond states alone—documenting rights abuses, supplying emergency medical care in war zones, and organizing international environmental advocacy.",
+              "distractorNotes": {
+                "A": "NGOs are independent civic advocacy and relief organizations without sovereign military forces.",
+                "B": "NGOs arose as independent transnational civil-society groups often critiquing state abuses across all ideological blocs.",
+                "D": "Central banking remained a sovereign state or monetary-union function (like the European Central Bank)."
+              },
+              "topics": [
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-pe-s17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer all 3 required Short-Answer Questions in 40 minutes: Question 1 analyzes a secondary-source historical interpretation, Question 2 analyzes a primary-source text, and Question 3 analyzes a non-text visual source. Write in complete sentences with specific historical evidence. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-pe-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on silver and early modern global integration (c. 1571–1750) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM",
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE historical argument the author makes about the significance of Manila's founding in 1571.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the author's claim that Manila's founding launched genuine global commercial integration by linking American silver mines (Potosi/Mexico) directly across the Pacific to Ming China's silver-based fiscal economy, joining four continents in one trade circuit."
+                    }
+                  ],
+                  "answer": "The author argues that founding Spanish Manila in 1571 marked the true start of global economic integration because trans-Pacific galleons connected American silver mines directly to Ming China's silver-tax economy, linking the Americas, Europe, Africa, and Asia in a single circuit.",
+                  "steps": [
+                    "Paraphrase the historian's central claim accurately without copying blindly."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE specific piece of historical evidence from the period 1500–1750 that supports the author's reference to coerced labor sustaining this global silver circuit.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides specific historical evidence of coerced labor (e.g., Spanish colonial adaptation of the Inca mit'a draft forcing Andean communities to mine Potosi silver and Huancavelica mercury, OR enslaved African labor in colonial estates/mines supplying provisions and auxiliary work)."
+                    }
+                  ],
+                  "answer": "To extract massive silver ore from Potosi in Upper Peru, Spanish colonial authorities repurposed the pre-colonial Inca mit'a obligation into a brutal draft requiring Indigenous Andean villages to send male laborers into dangerous underground mine shafts and mercury amalgamation refineries.",
+                  "steps": [
+                    "Cite a named coerced labor institution (Spanish colonial mit'a at Potosi or enslaved African labor) and tie it to silver output."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE economic OR political consequence of this global silver flow for EITHER Spain OR Ming China between 1550 and 1700.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete consequence accurately (e.g., for Spain: severe price inflation [the Price Revolution], overspending on European religious wars, royal bankruptcies, and failure to build domestic industry; OR for Ming China: commercialization under the Single Whip tax followed by severe fiscal crisis when silver imports fluctuated in the 1630s–1640s, contributing to peasant revolts and the Ming collapse in 1644)."
+                    }
+                  ],
+                  "answer": "In Spain, the massive influx of American silver fueled sharp price inflation across Europe (the Price Revolution) and encouraged Habsburg monarchs to overextend on costly religious wars, eroding Spanish manufacturing competitiveness and triggering repeated royal bankruptcies.",
+                  "steps": [
+                    "Pick either Spain or Ming China and trace a concrete causal chain from silver inflows/volatility to fiscal or political fallout.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-pe-s18"
+            },
+            {
+              "id": "wh-pe-fr2",
+              "type": "SAQ",
+              "prompt": "Use the Treaty of Nanjing excerpt (1842) above to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM",
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain ONE historical development immediately preceding 1842 that led to the signing of the Treaty of Nanjing.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete pre-1842 cause (e.g., Britain smuggling Indian opium into Guangzhou to offset its silver trade deficit from Chinese tea imports; Qing Commissioner Lin Zexu confiscating and destroying opium chests in 1839; and British steam-powered gunboats defeating Qing naval forces in the First Opium War)."
+                    }
+                  ],
+                  "answer": "To reverse a massive silver deficit caused by British demand for Chinese tea, British merchants smuggled Bengal opium into southern China; when Qing Commissioner Lin Zexu seized and destroyed the contraband opium in 1839, Britain deployed steam gunboats to win the First Opium War.",
+                  "steps": [
+                    "Connect British tea-silver imbalances, Indian opium smuggling, Lin Zexu's crackdown, and British industrial naval victory."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way the treaty provisions shown above undermined Qing Chinese sovereignty during the nineteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how ceding Hong Kong Island permanently, forcing open five treaty ports (Canton, Shanghai, etc.) beyond the old Canton System, or stripping China's autonomous tariff-setting power opened the door to Western economic imperialism, extraterritoriality, and spheres of influence."
+                    }
+                  ],
+                  "answer": "By forcing Qing China to cede Hong Kong permanently, open five major coastal treaty ports including Shanghai, and relinquish independent control over its own import-export tariffs, the treaty broke China's Canton regulations and set the precedent for Western spheres of influence.",
+                  "steps": [
+                    "Quote or reference a specific Article from the treaty and connect it directly to eroding Qing political or economic sovereignty."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE similarity OR difference between how Qing China and Meiji Japan responded to Western imperial treaty pressure between 1842 and 1900.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a clear, accurate comparison: e.g., DIFFERENCE—Meiji Japan overthrew the Tokugawa Shogunate in 1868 to pursue rapid state-led industrialization and renegotiated unequal treaties by the 1890s, whereas Qing Self-Strengthening faced conservative court resistance and lost the 1894–1895 Sino-Japanese War; OR SIMILARITY—both initially signed unequal treaties conceding ports and extraterritoriality and subsequently sent missions/students to adopt Western steamships and military technology."
+                    }
+                  ],
+                  "answer": "Unlike Qing China, where conservative court elites limited Self-Strengthening reforms and left China vulnerable to foreign spheres of influence, Meiji Japan overthrew the feudal shogunate in 1868, systematically industrialized its economy and military, and successfully abolished unequal Western treaties by the late 1890s.",
+                  "steps": [
+                    "Name both Qing China and Meiji Japan explicitly and contrast or compare their institutional outcomes accurately.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-pe-s19"
+            },
+            {
+              "id": "wh-pe-fr3",
+              "type": "SAQ",
+              "prompt": "Use the line graph showing estimated urban population share across Britain, Germany, Japan, and India (1800–1910) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION",
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS",
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major trend shown in the graph between 1800 and 1910, citing specific numerical data from the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes a clear trend supported by exact chart numbers (e.g., Britain urbanized earliest and highest, jumping from 28% in 1800 to 78% in 1910; Germany accelerated steeply after 1850 from 18% to 57% in 1910; Japan surged after 1880 from 16% to 29% in 1910; OR India remained essentially flat at 9%–11% across the entire century)."
+                    }
+                  ],
+                  "answer": "While industrializing European powers urbanized rapidly—Britain rising from 28% urban in 1800 to 78% in 1910 and Germany accelerating from 18% in 1850 to 57% in 1910—colonial India's urban share remained stagnant between 9% and 11% across the entire 110-year span.",
+                  "steps": [
+                    "State the comparative trend clearly and embed at least two exact percentages and years from the graph."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE historical cause for the timing of the upward bend in EITHER Germany's curve (after 1850) OR Japan's curve (after 1880).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects exact historical timing to the plotted bend: Germany's steep post-1850 jump reflects railway expansion, Zollverein tariff union, 1871 national unification, and Second Industrial Revolution coal/steel/chemical boom; OR Japan's post-1880 rise reflects 1868 Meiji Restoration state-led factories, railroads, and rapid textile/shipbuilding growth in Tokyo and Osaka."
+                    }
+                  ],
+                  "answer": "Japan's urban share remained flat around 14%–16% through 1880 before climbing to 29% by 1910 because the 1868 Meiji Restoration dismantled feudal domains and invested heavily in railways, textile mills, and shipyards that pulled rural workers into industrial cities like Osaka and Tokyo.",
+                  "steps": [
+                    "Match the specific year of inflection on the graph to the exact historical transformation in Germany or Japan."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE historical reason why India's urban share stayed flat around 9%–11% in the graph between 1800 and 1910.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how British colonial economic policies and British mechanized cotton imports undercut traditional Indian urban textile craft centers (deindustrialization), reorienting colonial India toward exporting raw agricultural commodities (cotton, jute, tea, wheat) rather than building mass urban factory cities."
+                    }
+                  ],
+                  "answer": "Under British East India Company and Crown rule, cheap British machine-woven textiles flooded Indian markets and devastated historic urban handloom centers like Dhaka, pushing artisans back to rural agriculture while colonial trade policy prioritized raw-commodity exports over Indian factory industrialization.",
+                  "steps": [
+                    "Link British industrial competition and colonial export policy causally to Indian deindustrialization and stagnant urban share.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-pe-s20"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Document-Based & Long Essay",
+          "minutes": 100,
+          "calculator": "none",
+          "directions": "Section II Part B lasts 100 minutes total. Suggested pacing: 60 minutes for Question 4 (Document-Based Question, including a 15-minute reading period to examine all seven documents) and 40 minutes for Question 5 (one broad mandatory Long Essay Question spanning multiple regions and developments). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-pe-fr4",
+              "type": "DBQ",
+              "prompt": "Question 4 (Document-Based Question — suggested time: 60 minutes, including a 15-minute reading period). Examine Documents 1 through 7 in the packet above carefully. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS",
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION",
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which industrialization transformed global economic relationships between 1750 and 1900.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible thesis evaluating the extent of global economic transformation with a clear line of reasoning (e.g., arguing industrialization profoundly inverted global manufacturing dominance in favor of Western powers and coerced raw-material specialization across colonies and Latin America, while selectively provoking state-led industrial catch-up in places like Meiji Japan)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates the argument accurately within broader developments before or during 1750–1900 (such as pre-1750 Asian handicraft supremacy in cotton/silk/porcelain, Atlantic colonial capital accumulation, British coal/enclosure advantages, or European naval expansion)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Description (1 pt): Accurately describes the content of at least THREE documents in relation to industrialization and global economic ties (without relying solely on bare quotations)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Argumentative Support (1 pt): Uses specific content from at least FOUR documents effectively to substantiate an analytical argument evaluating how global economic ties shifted."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Introduces at least ONE specific piece of relevant outside historical evidence not found in the seven documents (such as the Opium Wars/Treaty of Nanjing, Suez Canal opening [1869], Muhammad Ali's cotton mills in Egypt, Dadabhai Naoroji's drain theory, Sergei Witte's Trans-Siberian Railway, or Peruvian guano/Congo rubber)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Sourcing / HIPP (1 pt): Explicitly explains how Historical Situation, Intended Audience, Purpose, or Point of View shapes the content or reliability of at least TWO documents (e.g., Manchester merchants' profit-driven lobbying for free trade in Doc 1; Bengal weavers' desperate plea exposing colonial tariff asymmetry in Doc 2; Prince Gong's conservative Confucian framing in Doc 4; Okubo's urgent state-building warning in Doc 5; or Argentine estate owners' elite pro-export perspective in Doc 6)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Demonstrates nuanced historical complexity across the essay—such as corroborating quantitative trade reversal (Doc 7) with qualitative regional testimonies across Asia, the Middle East, and Latin America, distinguishing formal colonial deindustrialization (India) from informal economic imperialism (Ottoman/Argentina) and sovereign industrial catch-up (Meiji Japan), or evaluating both economic integration gains and stark global asymmetries."
+                    }
+                  ],
+                  "answer": "Model High-Scoring Thesis: Between 1750 and 1900, industrialization fundamentally inverted global economic relationships by transferring manufacturing supremacy from Asia to Western Europe, binding colonized and formally independent societies into asymmetric raw-material export roles—though state-directed modernizers such as Meiji Japan proved that selective industrial catch-up remained possible where states preserved political sovereignty.\n\nModel Contextualization: Prior to 1750, Asian empires dominated global handicraft manufacturing, exporting prized Indian cotton calicoes and Chinese silk and porcelain in exchange for American and Japanese silver. Britain's late-eighteenth-century fusion of abundant coal, enclosure-freed labor, steam power, and Atlantic colonial markets triggered a technological discontinuity that overturned centuries of Asian commercial leadership.\n\nModel Argument & Document Grouping Plan:\n1. Reversal of Asian Manufacturing Dominance & Colonial Deindustrialization (Docs 1, 2, 7 + Outside Evidence): Pair Doc 7's quantitative collapse of South Asian cotton export share (from 68% in 1750 to 5% by 1880 as Britain/Western Europe surged from 14% to 72%–74%) with Doc 1 (Manchester merchants pressing Parliament to end monopolies and open global markets for steam-woven calico) and Doc 2 (Bengal weavers mourning silent looms under asymmetric tariffs). HIPP sourcing: highlight Manchester merchants' self-interested free-trade rhetoric (Purpose/POV in Doc 1) directly against Bengal weavers' lived petition exposing protectionist double standards (Doc 2). Outside evidence: link to Dadabhai Naoroji's 'drain of wealth' critique or British Crown Raj railway freight patterns.\n2. Informal Economic Imperialism & Commodity Dependency (Docs 3, 6 + Outside Evidence): Analyze how industrial dominance reshaped non-colonized regions too—citing Doc 3 (1838 Treaty of Balta Liman forcing the Ottoman Empire to cap import duties at 5% and abolish domestic monopolies, undermining urban guilds) and Doc 6 (Argentine landowners profiting from British-funded Pampas railroads and refrigerated beef ships while deepening dependence on London credit and British locomotives). HIPP sourcing: note Doc 6's elite Rural Society POV celebrating export profits while masking vulnerability to European credit shocks. Outside evidence: compare with China's unequal Treaty of Nanjing (1842) or Peruvian guano and Chilean nitrates.\n3. Divergent Asian State Responses — Partial Reform vs. Rapid Catch-Up (Docs 4, 5): Contrast Qing China's cautious Self-Strengthening (Doc 4: Prince Gong importing Western steamships and arsenals strictly within Confucian institutional walls after Opium War defeats) with Meiji Japan's systemic industrial mobilization (Doc 5: Okubo Toshimichi citing Britain's rise to demand state model factories, merchant shipping, and railways to escape dependency). HIPP sourcing: explain how Prince Gong's need to reassure conservative Manchu court officials (Audience in Doc 4) constrained structural reform compared with Meiji Japan's post-1868 centralized overhaul (Doc 5).",
+                  "steps": [
+                    "Thesis check: Does your claim evaluate the EXTENT of transformation with a clear line of reasoning rather than merely saying 'industrialization changed trade a lot'?",
+                    "Document threshold check: Did you describe at least 3 documents accurately and deploy at least 4 (ideally 6–7, including Doc 7's exact percentages) to prove claims?",
+                    "HIPP check: Did you explicitly explain WHY author role, audience, purpose, or historical situation shaped at least 2 documents?",
+                    "Outside evidence check: Did you bring in concrete historical evidence outside Docs 1–7 (such as Opium Wars, Suez Canal, Egypt's cotton mills, or Naoroji)?",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-pe-s21"
+            },
+            {
+              "id": "wh-pe-fr5",
+              "type": "LEQ",
+              "prompt": "Question 5 (Long Essay Question — suggested time: 40 minutes). In the period 1450 to 1750, both land-based empires and maritime empires expanded their territorial reach and economic influence across the globe. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION",
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY",
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Develop an argument that evaluates the extent to which state rulers relied on religious institutions and belief systems to legitimize and consolidate imperial authority during the period 1450 to 1750.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): States a historically defensible, evaluative thesis with a clear line of reasoning assessing the extent to which 1450–1750 rulers relied on religion versus secular bureaucratic, military, or economic tools to consolidate power."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Connects the prompt to broader 1450–1750 developments (such as post-Mongol state rebuilding, spread of gunpowder weaponry, Protestant/Catholic Reformation, or Iberian overseas voyages)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Specific Historical Evidence (1 pt): Provides at least TWO specific, accurately described examples of rulers, states, and religious/political institutions across multiple regions (e.g., Safavid Twelver Shi'ism, Ottoman Caliphate/millet system, Spanish Catholic patronage and missionaries in the Americas, European divine right of kings, Mughal Akbar/Aurangzeb, Qing Confucian patronage, or Inca sun-god legitimacy)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Argumentative Support (1 pt): Actively uses specific historical examples from multiple regions to support and qualify the thesis rather than listing disconnected facts."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Historical Reasoning Process (1 pt): Uses clear historical reasoning (comparison across regions, causation explaining how religious legitimacy operated, or continuity/change) to structure body paragraphs."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Sustains nuanced multi-regional analysis—for instance, contrasting strict confessional enforcement (Safavid Persia, Spanish America, Philip II) against pragmatic religious accommodation (Akbar's Mughal India, Ottoman millet system, Qing Manchu-Confucian synthesis) AND weighing religion alongside gunpowder armies and tax systems."
+                    }
+                  ],
+                  "answer": "Model High-Scoring Thesis: Between 1450 and 1750, imperial rulers across Afro-Eurasia and the Americas relied heavily on religious institutions and sacred ideologies to justify sovereignty and enforce social cohesion—whether through strict confessional orthodoxy in Safavid Persia and Spanish America or pragmatic multi-faith patronage in the Ottoman and Mughal Empires—yet religious legitimacy proved durable only when backed by gunpowder military power and effective revenue bureaucracies.\n\nModel Contextualization: Following the fragmentation of the Mongol Empire and rising global connectivity after 1450, ambitious land-based and maritime dynasties conquered vast, religiously diverse populations. Because pre-modern states lacked modern mass communications or police surveillance, rulers turned to sacred authority, clerical hierarchies, and monumental religious architecture to command loyalty across distant provinces.\n\nModel Multi-Regional Outline:\n1. Enforcing Confessional Uniformity to Forge Imperial Identity (Safavid Persia & Spanish Empire): Analyze Shah Ismail establishing Twelver Shi'a Islam as Safavid Persia's state creed—recruiting Shi'a clerics to differentiate Persian subjects sharply from Sunni Ottoman rivals—alongside Spain's 'Patronato Real' pairing conquistadors with Catholic Franciscans, Dominicans, and Jesuits across New Spain and Peru to legitimize conquest and build colonial churches over former Indigenous sacred sites.\n2. Pragmatic Religious Pluralism & Ritual Accommodation in Multi-Faith Realms (Ottoman, Mughal, and Qing Empires): Show how rulers governing massive non-co-religionist majorities adapted religion flexibly. Sultan Suleyman invoked Sunni Caliphate prestige and built the Suleymaniye Mosque while granting Christian and Jewish communities autonomous millet governance; Mughal Emperor Akbar abolished the jizya poll tax and integrated Hindu Rajputs (whereas Aurangzeb's later turn back to strict orthodoxy sparked Maratha and Sikh revolts); and Manchu Qing emperors patronized Confucian civil exams and Tibetan Buddhism to win both Han and steppe loyalty.\n3. Evaluating Extent — Secular Military and Fiscal Foundations Alongside Belief: Qualify the thesis cleanly by proving religion alone never held empires together. Ottoman Janissaries recruited via the devshirme, Mughal mansabdars and zamindar land taxes, Louis XIV's royal intendants and Versailles court surveillance, and Spanish colonial silver/joint-stock naval power formed indispensable material pillars working alongside religious legitimacy.",
+                  "steps": [
+                    "Check Thesis: Did you evaluate the EXTENT (how much and under what conditions) rulers relied on religion rather than merely asserting 'rulers used religion'?",
+                    "Check Global Breadth: Did you compare concrete cases from at least two distinct world regions (e.g., Middle East/South Asia, East Asia, Europe, and the Americas)?",
+                    "Check Qualification / Complexity: Did you weigh confessional enforcement against pragmatic tolerance AND against secular military/fiscal consolidation?",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

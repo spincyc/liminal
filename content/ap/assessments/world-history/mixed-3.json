@@ -1,0 +1,496 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Migration, Labor, and Economic Divergence (Units 1–9)",
+  "author": "wh-mixed-author",
+  "directions": "Timed cumulative multiple-choice drill (20 stimulus-based four-choice questions in 20 minutes) spanning multiple units of AP® World History: Modern (c. 1200–Present). No calculator is permitted. Record raw points by unit to identify gaps.",
+  "figures": [
+    {
+      "id": "wh-mixed-3-f1",
+      "alt": "Bar chart of major global long-distance migration streams from 1840 to 1914 in millions of migrants: Europe to Americas 52M, India and South China to Southeast Asia 48M, North China and Russia to Manchuria and Siberia 42M, and Asia to Caribbean and Pacific Islands 3M.",
+      "caption": "Major global long-distance migration streams, 1840–1914 (illustrative synthesis in millions)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-mixed-3-s1",
+      "title": "Major Global Long-Distance Migration Streams (1840–1914)",
+      "text": "Study the bar chart comparing total migrant volume across four major global migration corridors between 1840 and 1914.",
+      "figureIds": [
+        "wh-mixed-3-f1"
+      ]
+    },
+    {
+      "id": "wh-mixed-3-s2",
+      "title": "Adapted Historical Primary-Source Summary: Venetian Trade Treaties & Hanseatic League Towns (13th–14th Centuries)",
+      "text": "Context: Alongside Asian and African networks, commercial leagues reshaped maritime trade across Mediterranean and Northern European seas.\n\n\"In the Baltic and North Seas, merchant cities of the Hanseatic League pooled ships, standardized weights, and enforced joint commercial privileges from London to Novgorod. Meanwhile, Venice and Genoa linked European wool and silver to Egyptian and Black Sea spice hubs.\""
+    },
+    {
+      "id": "wh-mixed-3-s3",
+      "title": "Adapted Historical Primary-Source Summary: Ming Single Whip Reform & Tokugawa Commercial Urbanization (16th–17th Centuries)",
+      "text": "Context: Long peace and monetization transformed urban life across both late Ming China and Tokugawa Japan.\n\n\"Because Tokugawa shoguns required regional daimyo lords to maintain grand residences in Edo every second year, paved highways bustled with samurai retinues, inns, rice brokers, and kabuki theaters—enriching urban merchants even though formal Neo-Confucian rank placed merchants beneath peasants.\""
+    },
+    {
+      "id": "wh-mixed-3-s4",
+      "title": "Public-Domain Excerpt: Samuel Smiles & British Railway Age Accounts (Mid-19th Century, Adapted Summary)",
+      "text": "Context: Steam locomotives and standard railway timetables reordered space, time, and industrial supply chains across Britain, continental Europe, and North America.\n\n\"Before iron tracks linked Manchester to Liverpool in 1830, every town kept its own local solar noon. Within decades, railway companies enforced uniform national standard time, hauled cheap coal to inland mills, and brought fresh milk, daily newspapers, and affordable excursions to working families.\""
+    },
+    {
+      "id": "wh-mixed-3-s5",
+      "title": "Liminal Illustrative Historical Document Summary: World War II Global Resource Mobilization & Decolonization Momentum (1940–1947)",
+      "text": "Note: Original Liminal historical summary of World War II's colonial impact.\n\n\"To sustain Allied war efforts from North Africa to Burma, Britain and France drafted over two million Indian soldiers and hundreds of thousands of West and East African troops while requisitioning colonial food and rubber. Wartime inflation—and tragedies such as the 1943 Bengal Famine—deepened colonial disillusionment and left European empires unable to hold Asia after 1945.\""
+    },
+    {
+      "id": "wh-mixed-3-s6",
+      "title": "Liminal Illustrative Historical Document Summary: Post-1970 Energy Crises, Renewable Transitions, and Global Inequality",
+      "text": "Note: Original Liminal historical summary of contemporary economic and ecological shifts.\n\n\"The 1973 OPEC oil embargo demonstrated how heavily global industrial economies depended on Middle Eastern petroleum, sparking inflation across Western nations and prompting investment in nuclear power, fuel efficiency, and later solar and wind grids. Despite unprecedented aggregate world GDP growth since 1980, sharp wealth gaps persisted both between nations and within major industrial democracies.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions at exam pace (1 minute per item). No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-mixed-3-mc01",
+              "prompt": "What common misconception about nineteenth-century global migration is directly corrected by the data shown in the chart?",
+              "choices": [
+                "Global migration declined sharply after steamships and railroads expanded in 1840",
+                "Asian and Eurasian migration corridors nearly matched European transatlantic emigration in total scale",
+                "Almost all global migration between 1840 and 1914 consisted of Europeans sailing to the Americas",
+                "Asian migrants traveled mainly to Caribbean sugar islands rather than moving within Asia"
+              ],
+              "key": "B",
+              "rationale": "While European migration to the Americas (52M) is widely known, the chart proves that South/East Asian migration to Southeast Asia (48M) and northern Asian migration into Manchuria and Siberia (42M) were nearly identical in scale.",
+              "distractorNotes": {
+                "A": "Over 145 million people relocated long-distance across just these four industrial-era corridors.",
+                "C": "India/South China to Southeast Asia (48M) and North China/Russia to Manchuria/Siberia (42M) each rivaled Europe-to-Americas (52M).",
+                "D": "Over 90 million migrants moved along intra-Asian and Eurasian corridors versus 3M to the Caribbean/Pacific."
+              },
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR"
+              ],
+              "stimulusId": "wh-mixed-3-s1"
+            },
+            {
+              "id": "wh-mixed-3-mc02",
+              "prompt": "Which major economic and political development pulled tens of millions of Indian and southern Chinese migrants into Southeast Asia (the 48M bar) between 1840 and 1914?",
+              "choices": [
+                "Colonial tin mines, rubber estates, rice deltas, and Singapore",
+                "League of Nations postwar relocations",
+                "Gold discoveries inside Antarctica requiring tropical plantation laborers",
+                "Abolition of maritime shipping across the Indian Ocean and South China Sea"
+              ],
+              "key": "A",
+              "rationale": "British Malaya's tin mines and rubber plantations, Burma's Irrawaddy rice frontier, Dutch Sumatra's estates, and booming entrepots like Singapore drew massive streams of Indian and southern Chinese laborers and merchants.",
+              "distractorNotes": {
+                "B": "The chart ends in 1914—five years before the League of Nations existed.",
+                "C": "Migrants went to British Malaya, Burma, the Dutch East Indies, and French Indochina for tin, rubber, sugar, and commerce.",
+                "D": "Steamship networks linking Madras, Hong Kong, Singapore, and Rangoon actively carried these millions of workers."
+              },
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR"
+              ],
+              "stimulusId": "wh-mixed-3-s1"
+            },
+            {
+              "id": "wh-mixed-3-mc03",
+              "prompt": "Which major nineteenth-century infrastructure and policy shifts accelerated the 42-million movement of Russian peasants into Siberia and Han Chinese farmers into Manchuria?",
+              "choices": [
+                "Discovery of Caribbean sugarcane plantations along the Arctic Circle",
+                "Enactment of the 1882 U.S. Chinese Exclusion Act forcing Europeans into Russia",
+                "Opening of the Panama Canal across Central America in 1914",
+                "Russian serf emancipation, Siberian rails, and opening Manchuria"
+              ],
+              "key": "D",
+              "rationale": "After Russia freed serfs in 1861 and built the Trans-Siberian Railway—and late-Qing China opened Manchuria to Han farming to check Russian encroachment—tens of millions settled northern Eurasia.",
+              "distractorNotes": {
+                "A": "Sugarcane is a tropical crop; Siberia and Manchuria drew grain farmers, miners, and railway workers.",
+                "B": "Russian serf emancipation, state rail incentives, and late-Qing relaxation of Han settlement bans in Manchuria drove Eurasian migration.",
+                "C": "The Panama Canal linked the Atlantic and Pacific Oceans far from northern Eurasia."
+              },
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR"
+              ],
+              "stimulusId": "wh-mixed-3-s1"
+            },
+            {
+              "id": "wh-mixed-3-mc04",
+              "prompt": "Which common cultural institution emerged across receiving cities from San Francisco and Lima to Singapore and Buenos Aires as these massive migration waves settled?",
+              "choices": [
+                "Complete end of home remittances",
+                "Mandatory elimination of all immigrant cuisines and music within host nations",
+                "Ethnic enclaves with aid societies, presses, and religious halls",
+                "Immediate grant of autonomous sovereign nationhood to every immigrant neighborhood"
+              ],
+              "key": "C",
+              "rationale": "Migrants buffered hardship and discrimination by building Chinatowns, Little Italys, and Indian quarters complete with benevolent associations, temples or churches, credit clubs, and homeland newspapers.",
+              "distractorNotes": {
+                "A": "Remittances sent home by overseas workers became a vital financial lifeline for families in Italy, China, India, and Ireland.",
+                "B": "Migrant enclaves profoundly enriched host-country cuisines, festivals, and neighborhoods—from Little Italy to Chinatowns.",
+                "D": "Ethnic enclaves provided social solidarity and economic networks inside host states rather than sovereign secession."
+              },
+              "topics": [
+                "WH.6.DIASPORAS_ETHNIC_ENCLAVES"
+              ],
+              "stimulusId": "wh-mixed-3-s1"
+            },
+            {
+              "id": "wh-mixed-3-mc05",
+              "prompt": "What key commercial function did the Hanseatic League in northern Europe share with merchant guilds and caravanserai networks across Afro-Eurasia between 1200 and 1450?",
+              "choices": [
+                "Establishing global steamship lines carrying American cotton to Baltic ports",
+                "Standardizing rules and protecting traders across fragmented states",
+                "Enforcing a single continental empire uniting England, Russia, and China under one king",
+                "Banning banking, credit bills, and coinage in favor of monastic isolation"
+              ],
+              "key": "B",
+              "rationale": "In politically fragmented medieval Europe, the Hanseatic League negotiated uniform tariffs, suppressed piracy, and enforced shared commercial rules across Baltic and North Sea ports.",
+              "distractorNotes": {
+                "A": "Steamships and American cotton trade did not exist between 1200 and 1450.",
+                "C": "The Hanseatic League was a commercial confederation of autonomous trading towns rather than a territorial empire.",
+                "D": "Venice, Genoa, and Hanseatic hubs pioneered banking, marine insurance, and standardized commercial contracts."
+              },
+              "topics": [
+                "WH.2.SILK_ROADS_COMMERCE",
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-mixed-3-s2"
+            },
+            {
+              "id": "wh-mixed-3-mc06",
+              "prompt": "How did Venetian and Genoese control over Mediterranean spice distribution inadvertently help trigger the fifteenth-century Age of Exploration?",
+              "choices": [
+                "High spice markups pushed Iberia to seek direct sea routes to Asia",
+                "Genoa curbed European demand for black pepper, cloves, and Asian silk",
+                "Venetian merchants already mapped the entire Pacific Ocean by 1350",
+                "Venice invited Portuguese caravels to take over all Egyptian Red Sea ports freely"
+              ],
+              "key": "A",
+              "rationale": "Because Ottoman expansion and Venetian middlemen inflated Asian spice prices entering Western Europe, Atlantic kingdoms Portugal and Spain financed maritime exploration around Africa and westward across the Atlantic.",
+              "distractorNotes": {
+                "B": "High European elite demand for spices and silk made bypassing Venetian-Ottoman middlemen hugely profitable.",
+                "C": "Europeans knew nothing of the Americas or Pacific routes until after 1492–1522.",
+                "D": "Venice and Mamluk Egypt fiercely guarded their lucrative Mediterranean spice monopoly against Iberian rivals."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-mixed-3-s2"
+            },
+            {
+              "id": "wh-mixed-3-mc07",
+              "prompt": "What broader socioeconomic change inside late medieval Europe (c. 1200–1450) was accelerated by the rise of independent chartered trading towns like Venice and Lubeck?",
+              "choices": [
+                "Immediate abolition of European monarchs in favor of industrial workers' soviets",
+                "Complete replacement of Christianity with Hindu temple governance across northern Italy",
+                "Disappearance of European literacy as merchant accounting banned written books",
+                "Growth of urban merchant bourgeoisies, craft guilds, banking houses, and secular law schools"
+              ],
+              "key": "D",
+              "rationale": "Expanding commercial towns nurtured craft guilds, merchant bankers, secular law schools, and urban middle classes that gradually chipped away at purely rural feudal manorialism.",
+              "distractorNotes": {
+                "A": "Monarchs frequently allied with urban burghers and bankers to raise tax revenue and curb feudal nobles.",
+                "B": "Italian and Hanseatic towns remained Christian even as civic humanism and secular commerce grew.",
+                "C": "Commercial accounting, law, and municipal governance actually boosted lay literacy and university enrollments."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-mixed-3-s2"
+            },
+            {
+              "id": "wh-mixed-3-mc08",
+              "prompt": "What primary political goal did Tokugawa shoguns achieve through the alternate-attendance (sankin-kotai) policy described in the passage?",
+              "choices": [
+                "Encouraging daimyo lords to build independent overseas colonies in Australia",
+                "Promoting hereditary merchant guilds to replace the samurai as Japan's legal ruling caste",
+                "Draining regional daimyo treasuries and holding their families in Edo to prevent rebellion",
+                "Inviting Spanish Catholic missionaries to preach inside Edo Castle"
+              ],
+              "key": "C",
+              "rationale": "Forcing every daimyo lord to maintain costly double households and leave his wife and heir as hostages in Edo prevented regional lords from amassing funds or coalitions to overthrow the shogunate.",
+              "distractorNotes": {
+                "A": "Tokugawa policy strictly prohibited large ocean-going vessels and overseas travel to preserve domestic peace.",
+                "B": "Although merchants grew wealthy economically, formal Neo-Confucian hierarchy kept samurai legally supreme.",
+                "D": "Tokugawa shoguns violently suppressed Christianity following fears of foreign political interference."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-mixed-3-s3"
+            },
+            {
+              "id": "wh-mixed-3-mc09",
+              "prompt": "What unintended social tension emerged inside peaceful seventeenth- and eighteenth-century Tokugawa Japan as described in the excerpt?",
+              "choices": [
+                "Edo shrank into a tiny abandoned village once highways opened",
+                "Urban merchants grew rich while indebted samurai lost military roles",
+                "Peasants were legally elevated above shoguns to direct national diplomacy",
+                "Samurai armies conquered Beijing and Manila during continuous foreign wars"
+              ],
+              "key": "B",
+              "rationale": "Two centuries of peace turned samurai into salaried bureaucrats often indebted to Osaka rice brokers, creating vibrant urban merchant culture (kabuki, woodblock prints) that strained formal Confucian rank.",
+              "distractorNotes": {
+                "A": "Edo (modern Tokyo) grew past one million residents—becoming one of the largest commercial cities on Earth.",
+                "C": "Tokugawa society remained strictly stratified with the shogun and daimyo holding political monopoly.",
+                "D": "Tokugawa Japan enjoyed over two centuries of internal peace without overseas conquest."
+              },
+              "topics": [
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-mixed-3-s3"
+            },
+            {
+              "id": "wh-mixed-3-mc10",
+              "prompt": "How did shifting elite status in Tokugawa Japan compare with changing social hierarchies across early modern Europe and Qing China (1450–1750)?",
+              "choices": [
+                "Commerce enriched merchants even where elites guarded formal rank",
+                "None of these societies experienced urban population growth between 1500 and 1750",
+                "All three abolished monarchs before 1700",
+                "Merchants won formal legal rank above monarchs and scholars across East Asia"
+              ],
+              "key": "A",
+              "rationale": "Across early modern Eurasia, growing commerce elevated merchant wealth (European bourgeoisie, Chinese salt/silk traders, Japanese chonin) while state elites adjusted or defended traditional status orders.",
+              "distractorNotes": {
+                "B": "London, Paris, Amsterdam, Beijing, Hangzhou, and Edo all swelled into huge commercial metropolises.",
+                "C": "Monarchs, emperors, and shoguns remained firmly entrenched across Europe, Qing China, and Japan through 1750.",
+                "D": "Neo-Confucian ideology formally ranked scholars and farmers above merchants even as commercial wealth surged."
+              },
+              "topics": [
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE",
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-mixed-3-s3"
+            },
+            {
+              "id": "wh-mixed-3-mc11",
+              "prompt": "What broader cultural and economic transformation is symbolized by railroads replacing local solar noon with uniform standard time?",
+              "choices": [
+                "Railroads forced industrial nations to abandon mechanical clocks for sundials",
+                "Steam travel isolated rural counties from urban news and national commerce",
+                "Standard railway time was decreed by medieval Catholic popes in 1350",
+                "Industrial tech synchronized daily work and markets to clock time"
+              ],
+              "key": "D",
+              "rationale": "Railroad scheduling eliminated chaotic local town times, embedding standardized clock discipline across transport, factory shifts, telegraph communications, and eventually global time zones.",
+              "distractorNotes": {
+                "A": "Exact railway timetables actually required widespread adoption of standardized pocket watches and national time zones.",
+                "B": "Railways integrated rural districts rapidly into national markets for fresh produce, coal, and daily newspapers.",
+                "C": "Standard railway time (and global time zones in 1884) emerged directly from nineteenth-century rail and telegraph synchronization."
+              },
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS",
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-mixed-3-s4"
+            },
+            {
+              "id": "wh-mixed-3-mc12",
+              "prompt": "How did the Second Industrial Revolution (c. 1870–1914) expand beyond the early coal-and-textile rail era described in 1830 Britain?",
+              "choices": [
+                "Factories returned to wooden waterwheels",
+                "Industrial production broke away from academic chemistry and lab engineering",
+                "Steel, electricity, chemicals, oil engines, and radio expanded power",
+                "Industrialization stalled outside Great Britain until after World War II"
+              ],
+              "key": "C",
+              "rationale": "Post-1870 breakthroughs in cheap steel (Bessemer process), organic chemistry, electrical grids, petroleum, and wireless telegraphy propelled Germany and the U.S. alongside Britain.",
+              "distractorNotes": {
+                "A": "Steel alloys, electrical grids, and internal-combustion engines multiplied industrial output dramatically.",
+                "B": "Research laboratories in German chemical and American electrical firms fused theoretical science directly with mass manufacturing.",
+                "D": "Germany, the United States, France, Belgium, Russia, and Meiji Japan industrialized rapidly in the late 1800s."
+              },
+              "topics": [
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "wh-mixed-3-s4"
+            },
+            {
+              "id": "wh-mixed-3-mc13",
+              "prompt": "How did falling consumer costs and rail travel alter urban working- and middle-class leisure across industrializing Europe by 1900?",
+              "choices": [
+                "Consumer advertising vanished because mechanized factories stopped making household goods",
+                "Department stores, penny press, sports, and rail trips built mass culture",
+                "Only titled kings were legally allowed to ride steam passenger trains or read newspapers",
+                "Workweeks grew to 120 hours by 1900"
+              ],
+              "key": "B",
+              "rationale": "Rising real wages in the late nineteenth century, rail excursions, mass-printed dailies, music halls, soccer leagues, and department stores created modern urban consumer culture.",
+              "distractorNotes": {
+                "A": "Mass production of soap, bicycles, packaged foods, and clothing birthed modern department stores and advertising.",
+                "C": "Third-class passenger carriages and mass-circulation papers opened travel and reading to millions of ordinary citizens.",
+                "D": "Union campaigns and factory laws actually began shortening workweeks and establishing Sunday or weekend leisure."
+              },
+              "topics": [
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-mixed-3-s4"
+            },
+            {
+              "id": "wh-mixed-3-mc14",
+              "prompt": "How did wartime crises such as the 1943 Bengal Famine and massive colonial troop recruitment accelerate decolonization after 1945?",
+              "choices": [
+                "They exposed imperial neglect and shattered European claims of benevolent colonial guardianship",
+                "They convinced Indian and African soldiers to petition London for permanent colonial status",
+                "They enriched Britain and France financially so both doubled overseas military garrisons",
+                "They weakened anti-colonial parties across South Asia and West Africa"
+              ],
+              "key": "A",
+              "rationale": "Wartime food diversions contributing to the Bengal Famine, alongside millions of colonial troops fighting fascist aggression under the Atlantic Charter's freedom promises, shattered imperial legitimacy across Asia and Africa.",
+              "distractorNotes": {
+                "B": "Wartime sacrifice and economic misery discredited colonial rule deeply and strengthened demands for immediate sovereignty.",
+                "C": "Britain and France emerged from World War II deeply indebted to the United States and unable to fund sprawling empires.",
+                "D": "Parties like the Indian National Congress and West African youth leagues surged in mass membership after 1945."
+              },
+              "topics": [
+                "WH.7.WORLD_WAR_II_TOTAL_WAR",
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-mixed-3-s5"
+            },
+            {
+              "id": "wh-mixed-3-mc15",
+              "prompt": "How did Japan's rapid 1941–1942 conquest of British Malaya, Singapore, Burma, and the Dutch East Indies ironically affect post-1945 Southeast Asian nationalism?",
+              "choices": [
+                "Dutch and French forces effortlessly restored uncontested colonial rule until 1990",
+                "Britain absorbed Japan into the British Commonwealth after 1945",
+                "Southeast Asian peoples welcomed permanent Japanese imperial rule without resistance",
+                "Shattering Western invincibility aided Indonesian and Vietnamese independence"
+              ],
+              "key": "D",
+              "rationale": "Japan's humiliating defeat of European colonial garrisons destroyed the aura of Western superiority forever, enabling nationalist leaders like Sukarno in Indonesia and Ho Chi Minh in Vietnam to proclaim independence in 1945.",
+              "distractorNotes": {
+                "A": "Sukarno declared Indonesian independence in August 1945 and Ho Chi Minh in September 1945, resisting Dutch and French return.",
+                "B": "The United States led Allied occupation of Japan (1945–1952), overseeing demilitarization and a democratic constitution.",
+                "C": "Brutal Japanese forced labor and requisitioning sparked anti-Japanese resistance while still fatally breaking European colonial authority."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-mixed-3-s5"
+            },
+            {
+              "id": "wh-mixed-3-mc16",
+              "prompt": "Which striking continuity linked colonial participation in World War I (1914–1918) and World War II (1939–1945)?",
+              "choices": [
+                "Neither war affected commodity prices or inflation inside African or Asian colonies",
+                "European powers refused to deploy any non-European soldiers outside Europe in either conflict",
+                "Empires mobilized millions of Asian, African, and Dominion troops in both",
+                "Colonies received full sovereign independence upon the armistice of both wars"
+              ],
+              "key": "C",
+              "rationale": "In both global wars, imperial metropoles mobilized millions of colonial combatants and laborers plus vital food, rubber, and minerals—turning European wars into truly global conflicts.",
+              "distractorNotes": {
+                "A": "Wartime requisitioning and supply disruptions triggered sharp inflation and hardship across colonial economies in both wars.",
+                "B": "Over a million Indian troops and vast African, Australian, and Canadian forces fought across multiple global theaters in both wars.",
+                "D": "After WWI empires actually expanded via mandates, whereas WWII finally broke European imperial hold."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI",
+                "WH.7.WORLD_WAR_II_TOTAL_WAR"
+              ],
+              "stimulusId": "wh-mixed-3-s5"
+            },
+            {
+              "id": "wh-mixed-3-mc17",
+              "prompt": "What immediate geopolitical event triggered the 1973 OPEC oil embargo described in the summary?",
+              "choices": [
+                "The collapse of the Soviet Union disrupting Siberian natural-gas pipelines",
+                "Arab oil producers protested Western backing for Israel in 1973",
+                "Britain's 1882 occupation of the Suez Canal in Egypt",
+                "China's entry into the World Trade Organization in 2001"
+              ],
+              "key": "B",
+              "rationale": "During the October 1973 Yom Kippur War, Arab OPEC members cut petroleum output and embargoed nations backing Israel, quadrupling global oil prices and exposing Western industrial vulnerability.",
+              "distractorNotes": {
+                "A": "The Soviet Union dissolved eighteen years later in 1991.",
+                "C": "That nineteenth-century colonial intervention took place nearly a century before OPEC's creation (1960).",
+                "D": "China joined the WTO twenty-eight years after the 1973 oil shock."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY",
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-mixed-3-s6"
+            },
+            {
+              "id": "wh-mixed-3-mc18",
+              "prompt": "How did petroleum and natural gas reshape twentieth-century industrial society compared with nineteenth-century reliance on coal?",
+              "choices": [
+                "Oil powered cars, aircraft, plastics, and mechanized armies",
+                "Petroleum displaced electricity across modern homes and digital grids",
+                "Only Middle Eastern nations used oil",
+                "Oil curtailed global greenhouse-gas emissions from transport and industry"
+              ],
+              "key": "A",
+              "rationale": "High energy density made petroleum the premier fuel for internal-combustion vehicles, diesel shipping, aviation, synthetic fertilizers, and plastics—making oil-producing regions vital strategic prizes.",
+              "distractorNotes": {
+                "B": "Oil powered transport and petrochemicals while coal, gas, hydro, nuclear, and renewables generated electricity.",
+                "C": "Automobiles, trucks, diesel ships, and jet aircraft made oil the lifeblood of global mobility everywhere.",
+                "D": "Burning oil and natural gas—alongside continued coal—greatly accelerated atmospheric carbon dioxide accumulation."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-mixed-3-s6"
+            },
+            {
+              "id": "wh-mixed-3-mc19",
+              "prompt": "Which major economic pattern has fueled growing political debates over inequality inside wealthy industrial democracies since 1980?",
+              "choices": [
+                "Universal return to small medieval craft guilds across North America and Europe",
+                "Disappearance of global corporations",
+                "Uniform wage equality eliminating income gaps across all global regions by 1995",
+                "Stagnant factory wages alongside surging corporate and finance gains"
+              ],
+              "key": "D",
+              "rationale": "Factory automation, offshoring to lower-wage hubs, financial deregulation, and weakening private-sector unions widened income divides inside deindustrializing Western regions even as global GDP surged.",
+              "distractorNotes": {
+                "A": "Deindustrialization shifted employment into high-skill tech/finance and lower-wage local services.",
+                "B": "Multinational corporations and global financial flows grew to record scale after 1980.",
+                "C": "While hundreds of millions exited extreme poverty in Asia, within-country income gaps widened sharply across many nations."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-mixed-3-s6"
+            },
+            {
+              "id": "wh-mixed-3-mc20",
+              "prompt": "Which global initiative launched by the United Nations in 2000 (Millennium Development Goals) and expanded in 2015 (Sustainable Development Goals) reflects evolving international governance?",
+              "choices": [
+                "Binding treaties requiring every UN nation to restore colonial mercantilist monopolies",
+                "A global ban prohibiting developing countries from using solar panels or cell phones",
+                "Targets uniting poverty reduction, schooling, water, and climate",
+                "Military alliances replacing NATO and national constitutions worldwide"
+              ],
+              "key": "C",
+              "rationale": "Linking public health, universal schooling, gender equality, clean energy, and poverty eradication, the UN's MDGs and SDGs framed collaborative global development benchmarks across member states and NGOs.",
+              "distractorNotes": {
+                "A": "UN development frameworks aim to eradicate extreme poverty and expand sustainable inclusive growth.",
+                "B": "Clean renewable energy and mobile connectivity are central pillars of sustainable development efforts.",
+                "D": "The SDGs are non-binding international socioeconomic and ecological benchmarks rather than military pacts."
+              },
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-3-s6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

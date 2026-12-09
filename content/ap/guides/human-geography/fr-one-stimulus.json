@@ -1,0 +1,83 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "fr-one-stimulus",
+  "kind": "fr-archetype",
+  "title": "One-Stimulus Free Response (Q2)",
+  "author": "hg-author",
+  "summary": "How to extract every quantitative and spatial cue from Section II Question 2 (One Stimulus: map, population pyramid, chart, or table, 7 points in 25 minutes) and tie data explicitly into subparts a–g.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "stimulus-audit",
+      "title": "The 3-minute stimulus audit before writing a word",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 2 supplies ONE visual or quantitative stimulus—such as a thematic map, population pyramid, redistricting grid, UNCLOS maritime map, or land-cover bar chart—followed by seven subparts (a–g) worth 7 points in 25 minutes. Early subparts (a–c) typically test accurate data extraction or calculation from the stimulus, while later subparts (d–g) extend the pattern into broader geographic causes, impacts, and policy trade-offs. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the title, subtitle, legend, and units carefully: check whether a chart shows percentages, millions, per-1,000 rates, or nautical miles.",
+            "Locate the exact numerical extreme, crossover, or anomaly (e.g., a sharp cohort indent on a pyramid, a 4× primate ratio, or an 18 nm strait overlap).",
+            "When a subpart asks you to 'cite data' or 'describe the pattern shown,' quote exact numbers and units directly from the stimulus.",
+            "Check whether the stimulus shows a local, regional, national, or global scale so your later explanations match the prompt's scale."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Using a bar chart showing Low-Density Suburbs growing from 160 km² to 460 km² (+187.5%) while metro population grew +50%, describe the urban land-use pattern.",
+          "text": "Between 1990 and 2025, low-density suburban land area nearly tripled from 160 km² to 460 km² (+187.5%)—expanding almost four times faster than metropolitan population (+50%)—which demonstrates rapid low-density urban sprawl consuming surrounding farmland and wetlands."
+        },
+        {
+          "type": "trap",
+          "text": "Describing a stimulus vaguely ('the population got older' or 'the city grew') without citing concrete numbers or geographic features directly visible in the graphic.",
+          "fix": "Anchor every stimulus-based Describe or Identify sentence to exact values, cohorts, zones, or borders shown in the figure before moving into broader explanation."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A redistricting grid has 25 equal precincts (15 Party X, 10 Party Y). Under Plan B, Columns 1 and 2 each hold 5 Party X precincts, while three irregular districts across Columns 3–5 hold (1X, 4Y), (2X, 3Y), and (2X, 3Y). State the seat outcome and identify BOTH gerrymandering tactics.",
+          "answer": "Party X wins 2 seats (Columns 1–2) and Party Y wins 3 seats across the three right-hand districts despite holding only 40% of precincts. Columns 1–2 illustrate packing (trapping 10 of 15 Party X precincts in unanimous 5–0 seats), while Column 3 illustrates cracking (splitting the remaining 5 Party X precincts thinly into minority pieces across three Party Y wins).",
+          "steps": [
+            "Tally each district's majority: 5-0 X, 5-0 X, 1-4 Y, 2-3 Y, 2-3 Y -> 2 X, 3 Y.",
+            "Name packing on the two 5–0 X districts and cracking on the split Column 3 X precincts."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-fr-one-stimulus-c1",
+          "see": "stimulus-audit",
+          "prompt": "If a single-stimulus UNCLOS map depicts two opposing states separated by a 20-nautical-mile international strait, what exact boundary rule and shipping-rights principle must you cite?",
+          "hint": "Compare 20 nm against two 12 nm territorial seas (24 nm).",
+          "answer": "Because 20 nm < 24 nm, their 12 nm territorial seas overlap, so UNCLOS divides sovereignty along an equidistant median line at 10 nm from each coast while protecting foreign ships' right of unimpeded transit passage through the international strait.",
+          "steps": [
+            "Check overlap: 12 + 12 = 24 nm > 20 nm.",
+            "Apply median line (20 / 2 = 10 nm each) + UNCLOS transit passage right."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the One-Stimulus FR practice set (3 Qs, 75 min)",
+              "ref": "test:fr-one-stimulus"
+            },
+            {
+              "label": "Review geographic models and formulas",
+              "ref": "guide:geographic-models-and-formulas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

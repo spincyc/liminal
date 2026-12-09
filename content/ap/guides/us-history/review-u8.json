@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 review: Period 8: 1945–1980",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 8 (1945–1980): Cold War containment from Truman through Korea, Cuba, Vietnam, and détente; postwar suburban prosperity and redlining; Civil Rights Movement milestones; Great Society, Warren Court, and 1960s–70s rights movements; and 1970s stagflation, Watergate, and the New Right.",
+  "minutes": 50,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 8 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u8-c1",
+          "see": "what-to-know",
+          "prompt": "Trace U.S. Cold War containment across four turning points between 1947 and 1973: Europe (1947–49), Korea (1950–53), Cuba (1962), and Vietnam (1964–73).",
+          "hint": "Truman Doctrine/Marshall Plan/NATO -> UN Korean defense -> Cuban quarantine -> Gulf of Tonkin, Tet, War Powers Resolution.",
+          "answer": "Europe: Truman Doctrine aid, Marshall Plan reconstruction, Berlin Airlift, and NATO (1949) anchored Western Europe. Korea: U.S./UN forces repelled North Korea's invasion to an armistice at the 38th parallel while NSC-68 tripled defense budgets. Cuba: JFK's 1962 naval quarantine removed Soviet missiles without nuclear war. Vietnam: 1964 Gulf of Tonkin escalation stalled by the 1968 Tet Offensive, fueling antiwar protests, Nixon's détente, and Congress's 1973 War Powers Resolution.",
+          "steps": [
+            "Cover Europe, Korea, Cuba, and Vietnam with specific named policies.",
+            "Connect Vietnam backlash to 1970s détente and War Powers limits."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u8-c2",
+          "see": "what-to-know",
+          "prompt": "Explain how federal policies drove the postwar suburban boom—AND why those same policies widened the racial wealth gap.",
+          "hint": "GI Bill, FHA loans, 1956 Interstate Highway Act vs. redlining maps, restrictive covenants, and urban highway displacement.",
+          "answer": "The 1944 GI Bill, low-interest FHA/VA mortgages, and the 1956 Interstate Highway Act subsidized mass suburban homeownership (Levittown) and college degrees for millions of white veterans. Simultaneously, FHA redlining refused insured mortgages in Black neighborhoods, restrictive covenants excluded Black buyers from new suburbs, and urban renewal highways often demolished Black commercial districts—creating lasting racial wealth gaps.",
+          "steps": [
+            "Name federal suburban catalysts cleanly.",
+            "Explain exact discriminatory housing mechanisms (FHA redlining, local GI Bill bias)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u8-c3",
+          "see": "what-to-know",
+          "prompt": "Sequence how grassroots African American activism and federal branches interacted from Brown v. Board (1954) through the Fair Housing Act (1968) and Black Power debates.",
+          "hint": "Brown -> Montgomery -> Sit-ins/Freedom Rides -> Birmingham/March on Washington -> CRA 1964 -> Selma -> VRA 1965 -> urban uprisings/Black Power.",
+          "answer": "NAACP litigation won Brown v. Board (1954), yet 'Massive Resistance' stalled integration until grassroots nonviolent campaigns—Montgomery Bus Boycott, 1960 sit-ins (SNCC), Freedom Rides (CORE), Birmingham, and Selma—exposed segregationist violence on national TV, compelling Congress and LBJ to pass the Civil Rights Act of 1964, Voting Rights Act of 1965, and Fair Housing Act of 1968. Persistent northern urban segregation and poverty then sparked urban uprisings and Black Power calls for self-determination.",
+          "steps": [
+            "Pair grassroots campaigns directly with matching federal milestones.",
+            "Explain why Black Power grew after 1965 despite major laws."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u8-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain how economic stagflation, Watergate, and cultural disputes fractured New Deal/Great Society liberalism and assembled the New Right coalition by 1980.",
+          "hint": "OPEC oil shocks + inflation/unemployment + Watergate distrust + conservative backlash over busing, Roe v. Wade, and ERA.",
+          "answer": "Twin OPEC oil embargoes (1973, 1979) and Vietnam/Great Society inflation produced 'stagflation' (simultaneous double-digit inflation and high unemployment), shattering confidence in Keynesian management. Paired with the Pentagon Papers, Watergate (1974), and the Iran hostage crisis, economic pain united tax-revolt suburbanites (Prop 13), free-market conservatives, Cold War hawks, and evangelical Christians (Moral Majority, Phyllis Schlafly) behind Ronald Reagan in 1980.",
+          "steps": [
+            "Define stagflation clearly.",
+            "Name the distinct constituencies forming the 1980 New Right coalition."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 8 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u8-c5",
+          "see": "worked-examples",
+          "prompt": "Identify one major goal and concrete outcome for THREE distinct 1960s–1970s rights or reform movements beyond African American civil rights (feminism, Chicano, Indigenous, environmental, or LGBTQ).",
+          "hint": "NOW/Title IX (1972), Cesar Chavez/UFW grape boycott, AIM/1975 Indian Self-Determination Act, Rachel Carson/EPA (1970), Stonewall (1969).",
+          "answer": "Second-wave feminism (NOW, Friedan) secured Title IX (1972) barring sex bias in federally funded schools. Chicano farmworkers (Cesar Chavez, Dolores Huerta, UFW) won union contracts via the Delano grape strike and boycott. Environmentalists inspired by Rachel Carson's Silent Spring (1962) and Earth Day (1970) won the Clean Air/Water Acts and EPA (1970).",
+          "steps": [
+            "Pick three distinct groups.",
+            "Pair each with a named leader/event and concrete policy or cultural outcome."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u8-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain how the Immigration and Nationality Act of 1965 (Hart-Celler Act) reversed 1920s immigration policy and transformed postwar American demographics.",
+          "hint": "Abolished 1924 national-origins racial quotas in favor of family reunification and skilled preferences.",
+          "answer": "Enacted alongside Great Society civil-rights statutes, the 1965 Hart-Celler Act abolished the discriminatory 1924 national-origins quotas that favored Northern/Western Europe and excluded Asians, prioritizing family reunification and skills instead—triggering decades of diverse migration predominantly from Latin America, Asia, and Africa.",
+          "steps": [
+            "Contrast 1924 quotas directly against the 1965 repeal.",
+            "State the resulting shift in immigrant origins."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 8: 1945–1980)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 8 (1945–1980) Cold War, postwar prosperity, civil rights, and conservative rise.",
+          "head": [
+            "Milestone",
+            "Date",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Truman Doctrine, Marshall Plan, NATO & Korea",
+              "1947–1953",
+              "Permanent European military alliance; containment militarized; McCarthyism at home"
+            ],
+            [
+              "GI Bill, Levittown & Interstate Highway Act",
+              "1944–1956",
+              "Baby Boom & white suburban middle-class surge alongside FHA redlining disparities"
+            ],
+            [
+              "Brown v. Board -> Civil Rights & Voting Rights Acts",
+              "1954–1965",
+              "Grassroots protest and federal enforcement dismantled de jure Jim Crow segregation"
+            ],
+            [
+              "Great Society, Warren Court & 1965 Immigration Act",
+              "1964–1968",
+              "Medicare/Medicaid, expanded rights rulings (Miranda/Gideon), ended 1924 quotas"
+            ],
+            [
+              "Gulf of Tonkin, Tet, Détente & War Powers Act",
+              "1964–1973",
+              "Vietnam split liberal coalition; Nixon opened China/SALT I; Congress checked war power"
+            ],
+            [
+              "Watergate, OPEC Stagflation & New Right Rise",
+              "1972–1980",
+              "Eroded trust in federal liberalism; fueled evangelical/tax-revolt conservative realignment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 8 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Attributing the Environmental Protection Agency (EPA) strictly to Lyndon Johnson's Great Society rather than noting Richard Nixon signed it.",
+          "fix": "Although Rachel Carson's Silent Spring (1962) and 1960s grassroots activism built momentum, Republican President Richard Nixon actually established the EPA by executive order in 1970 and signed the Clean Air Act and Endangered Species Act."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming white Southern voters switched from Democrats to Republicans instantaneously in 1948.",
+          "fix": "Southern realignment unfolded over several decades—starting with Strom Thurmond's 1948 Dixiecrat bolt, accelerating at the presidential level in 1964 (Goldwater) and 1968–1972 (Nixon's Southern Strategy), and finishing in congressional races by the 1990s."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 8 causation sentence linking Vietnam and the Great Society:",
+          "text": "Escalating military outlays in Vietnam simultaneously drained funding from Lyndon Johnson's Great Society antipoverty initiatives, widened the executive credibility gap after the 1968 Tet Offensive, and fueled inflationary pressures that deepened 1970s economic stagflation."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 8 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why 1968 is widely treated by historians as a decisive turning point in modern American politics.",
+          "answer": "In one turbulent year, the January Tet Offensive shattered confidence in Vietnam victory, the assassinations of Martin Luther King Jr. and Robert F. Kennedy sparked urban unrest and grief, and televised clashes outside Chicago's Democratic Convention split liberals—enabling Richard Nixon's 'Silent Majority' victory and inaugurating a conservative turn in national politics.",
+          "steps": [
+            "Integrate foreign crisis (Tet), civil-rights tragedy (MLK/RFK), and electoral fracture (Chicago/Nixon).",
+            "Connect explicitly to the decline of New Deal/Great Society consensus."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 course plan",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Take Unit 8 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Practice Mixed set 3",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

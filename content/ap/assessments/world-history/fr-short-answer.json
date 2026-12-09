@@ -1,0 +1,229 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "fr-short-answer",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Short-Answer Questions (SAQ)",
+  "author": "wh-fr-author",
+  "directions": "Timed Short-Answer Question workshop (3 required SAQs in 39 minutes—13 minutes per SAQ, matching May 2027 exam pace): Question 1 analyzes a secondary-source historical interpretation, Question 2 analyzes a primary-source text, and Question 3 analyzes a non-text visual chart. Answer parts (a), (b), and (c) in complete sentences using concrete historical evidence. No calculator is permitted. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-fr-short-answer-f1",
+      "alt": "Grouped bar chart of estimated annual coal output in millions of metric tons in 1850 versus 1900 across four industrializing powers: Britain rises from 50 to 229, Germany from 6 to 149, France from 4 to 33, and Russia from 1 to 16.",
+      "caption": "Estimated annual coal output across four European powers, 1850 versus 1900 (illustrative synthesis)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-fr-short-answer-s1",
+      "title": "Question 1 — Liminal Practice Secondary Source: Debating Causes of the Islamic Gunpowder Empires' Rise (c. 1450–1750)",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Historian A argues that the explosive expansion of the Ottoman, Safavid, and Mughal Empires stemmed chiefly from technological military superiority—particularly bronze siege cannons, disciplined matchlock infantry, and mobile artillery wagons that overpowered medieval stone fortifications and rival cavalry. Historian B counters that military technology alone cannot explain centuries of imperial durability; rather, flexible tax administration, religious patronage, and strategic incorporation of diverse regional elites sustained these multi-ethnic empires long after battlefield victories ended.\""
+    },
+    {
+      "id": "wh-fr-short-answer-s2",
+      "title": "Question 2 — Public-Domain Primary Source: Simon Bolivar, Address to the Congress of Angostura (1819, Adapted Public-Domain Excerpt)",
+      "text": "Context: Addressing the Congress of Angostura in Venezuela in February 1819 after liberating northern South America from Spanish royal rule, Simon Bolivar warned delegates about the legacy of colonial rule.\n\n\"Subject to the threefold yoke of ignorance, tyranny, and vice, the American people have been unable to acquire knowledge, power, or civic virtue... Many ancient and modern nations have shaken off oppression, yet very few have known how to enjoy even a few precious moments of liberty; they quickly relapse into their old political vices. Therefore our republican institutions must balance strong executive stability with constitutional law suited to our diverse society.\""
+    },
+    {
+      "id": "wh-fr-short-answer-s3",
+      "title": "Question 3 — Non-Text Visual Source: Estimated Annual Coal Output Across Four Powers (1850 vs. 1900)",
+      "text": "Examine the grouped bar chart showing estimated annual coal production in millions of metric tons for Britain, Germany, France, and Russia in 1850 versus 1900.",
+      "figureIds": [
+        "wh-fr-short-answer-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short-Answer Practice Set (3 Required SAQs)",
+          "minutes": 39,
+          "calculator": "none",
+          "directions": "Answer all three SAQs completely (parts a, b, and c for each; 3 raw points per SAQ, 9 raw points total). Pace yourself at 13 minutes per question. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-fr-short-answer-fr1",
+              "type": "SAQ",
+              "prompt": "Use the paired secondary-source interpretations (Historian A and Historian B) on the Ottoman, Safavid, and Mughal Empires (c. 1450–1750) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION",
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY",
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major difference between Historian A's interpretation and Historian B's interpretation of the rise and durability of the Islamic Gunpowder Empires.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Clearly contrasts Historian A's emphasis on battlefield gunpowder weaponry/technology (cannons, matchlock infantry) against Historian B's emphasis on durable non-military institutions (tax systems, religious patronage, and co-opting diverse local elites)."
+                    }
+                  ],
+                  "answer": "Historian A attributes Ottoman, Safavid, and Mughal success primarily to superior gunpowder technology such as siege cannons and matchlock infantry, whereas Historian B argues durable imperial power depended chiefly on adaptable taxation, religious legitimacy, and integrating diverse regional elites.",
+                  "steps": [
+                    "State both historians' central claims explicitly in a direct contrast."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Provide ONE specific piece of historical evidence from 1450 to 1750 (not explicitly named in the excerpt) that supports Historian A's argument.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites a concrete gunpowder military victory accurately (e.g., Ottoman Sultan Mehmed II breaching Constantinople's walls with massive bronze cannons in 1453; Ottoman artillery defeating Safavid cavalry at Chaldiran in 1514; or Babur using cannons and matchlocks behind wagon barricades at Panipat in 1526)."
+                    }
+                  ],
+                  "answer": "Supporting Historian A, Ottoman Sultan Mehmed II deployed colossal bronze siege cannons in 1453 to shatter Constantinople's ancient walls, capturing the Byzantine capital and securing imperial control over the Bosporus.",
+                  "steps": [
+                    "Name a concrete battle, ruler, and gunpowder weapon from 1450–1750 backing Historian A."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Provide ONE specific piece of historical evidence from 1450 to 1750 (not explicitly named in the excerpt) that supports Historian B's argument.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites a concrete administrative, fiscal, or elite-integration policy accurately (e.g., Mughal Emperor Akbar abolishing the jizya tax and marrying/appointing Hindu Rajput nobles as mansabdars; Ottoman millet autonomy and devshirme palace administration; or Safavid Shah Abbas resettling Armenian silk merchants in New Julfa)."
+                    }
+                  ],
+                  "answer": "Supporting Historian B, Mughal Emperor Akbar abolished the jizya poll tax on non-Muslims and integrated Hindu Rajput warrior nobles directly into the mansabdar administrative and military corps, stabilizing Mughal governance across a Hindu-majority subcontinent.",
+                  "steps": [
+                    "Name a concrete administrative, tax, or religious accommodation policy from 1450–1750 backing Historian B.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-fr-short-answer-s1"
+            },
+            {
+              "id": "wh-fr-short-answer-fr2",
+              "type": "SAQ",
+              "prompt": "Use the excerpt from Simon Bolivar's 1819 Address to the Congress of Angostura above to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how Simon Bolivar's historical situation in 1819 shaped the political caution expressed in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects Bolivar's warning directly to 1810s revolutionary setbacks—early Venezuelan republics collapsing amid royalist counterattacks, fierce regional rivalries among caudillos, and stark racial/class divisions left by three centuries of Spanish colonial rule."
+                    }
+                  ],
+                  "answer": "Writing in 1819 after two earlier Venezuelan republics had already collapsed under Spanish royalist offensives and deep internal class and racial fractures, Bolivar feared that copying decentralized constitutional models blindly would invite anarchy or military dictatorship.",
+                  "steps": [
+                    "Link the specific 1810s revolutionary turbulence in Spanish America directly to Bolivar's call for strong executive stability."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way Bolivar's vision of political independence in Spanish America reflected Enlightenment ideals.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects Bolivar's speech or career to concrete Enlightenment concepts (e.g., constitutional law limiting tyranny, popular sovereignty replacing Spanish hereditary monarchy, ending colonial mercantilist subordination, or legal abolition of slavery/casta barriers)."
+                    }
+                  ],
+                  "answer": "Bolivar embraced Enlightenment constitutionalism by insisting that Spanish American states must break free from hereditary royal tyranny and govern under written constitutional law protecting civic liberty rather than colonial subjection.",
+                  "steps": [
+                    "Tie a concrete Enlightenment concept directly to Bolivar's political program."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE continuity in Latin American social OR economic hierarchies that persisted AFTER political independence was achieved in the 1820s.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete post-independence continuity (e.g., wealthy creole landowning elites monopolized political power and haciendas while Indigenous peasants, mestizos, and enslaved Africans remained largely marginalized; Catholic Church wealth stayed influential; military caudillos dominated politics; or Latin American economies shifted from Spanish mercantilism into raw-commodity export dependency on Britain and the U.S.)."
+                    }
+                  ],
+                  "answer": "Despite winning political independence from Spain in the 1820s, wealthy creole landowners retained control over vast hacienda estates and political offices while Indigenous communities, Afro-descendants, and rural laborers remained economically marginalized under regional military strongmen (caudillos).",
+                  "steps": [
+                    "Identify a concrete social or economic hierarchy that endured across the 1820s political transition.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-fr-short-answer-s2"
+            },
+            {
+              "id": "wh-fr-short-answer-fr3",
+              "type": "SAQ",
+              "prompt": "Use the grouped bar chart comparing estimated annual coal output in Britain, Germany, France, and Russia (1850 vs. 1900) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS",
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE major comparative pattern shown in the chart between 1850 and 1900, citing exact numerical values.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes a key comparative shift using exact chart figures (e.g., in 1850 Britain produced 50 million tons—more than four times Germany [6], France [4], and Russia [1] combined—yet by 1900 Germany surged nearly twenty-five-fold to 149 million tons, narrowing Britain's [229] lead dramatically while Russia lagged at 16 million tons)."
+                    }
+                  ],
+                  "answer": "In 1850 Britain dominated European coal output at 50 million tons versus only 6 million tons in Germany, 4 million in France, and 1 million in Russia; by 1900 Germany had surged nearly twenty-five-fold to 149 million tons, emerging as Britain's (229 million tons) main European industrial rival.",
+                  "steps": [
+                    "State the comparative shift across 1850 and 1900 using exact tonnage numbers from the bars."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE historical factor that drove Germany's extraordinary coal expansion from 6 million tons in 1850 to 149 million tons in 1900.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete German industrial catalyst (e.g., 1871 political unification under Bismarck creating an integrated national market; rich Ruhr and Silesian coalfields linked by dense railway networks; Zollverein customs union; annexation of iron-rich Alsace-Lorraine; or state-backed technical universities and Second Industrial Revolution steel/chemical firms)."
+                    }
+                  ],
+                  "answer": "Following national unification in 1871, Germany linked rich Ruhr and Silesian coalfields with Alsace-Lorraine iron ore via dense state-backed railroads and major banks, fueling rapid Bessemer steel, chemical, and electrical expansion.",
+                  "steps": [
+                    "Connect German unification, Ruhr coal/railways, or Second Industrial Revolution steel/chemicals to the 149M-ton jump."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE historical reason why Russia's coal production remained much smaller (16 million tons in 1900) than Britain's or Germany's despite Russia's vast geographic size.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains concrete Russian structural obstacles (e.g., persistence of serfdom until 1861 delaying free urban industrial labor; autocratic agrarian aristocracy wary of urban workers; vast distances and underdeveloped transport infrastructure prior to Sergei Witte's 1890s Trans-Siberian Railway; or dependence on foreign capital loans)."
+                    }
+                  ],
+                  "answer": "Tsarist Russia industrialized decades later than Western Europe because legal serfdom persisted until 1861, restricting urban factory labor mobility, while vast continental distances and limited domestic capital delayed heavy rail and coal development until Finance Minister Sergei Witte's state-directed push in the 1890s.",
+                  "steps": [
+                    "Link late serf emancipation (1861), weak domestic capital, or geographic transport hurdles to Russia's 16M-ton output.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-fr-short-answer-s3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

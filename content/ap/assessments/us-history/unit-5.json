@@ -1,0 +1,528 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Period 5: 1844–1877",
+  "author": "ush-units-author",
+  "directions": "This Unit 5 practice test covers Period 5: 1844–1877 with 15 stimulus-based multiple-choice questions (19 minutes) and 2 Short-Answer Questions (26 minutes; 45 minutes total). No calculator is permitted. Record raw points by section only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-u5-f1",
+      "alt": "Grouped bar chart of Union versus Confederate share of U.S. resources in 1860 from the Eighth Census: Total Population 71% Union vs 29% Confederacy; Manufacturing Output 92% vs 8%; Railroad Mileage 71% vs 29%; Bank Deposits 81% vs 19%.",
+      "caption": "Distribution of national demographic, industrial, transport, and financial resources between Union and Confederate states, 1860."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-u5-s1",
+      "title": "Primary Source: John L. O'Sullivan, 'Annexation,' United States Magazine and Democratic Review (July 1845)",
+      "text": "Context: Writing in support of annexing the Republic of Texas, Democratic editor John L. O'Sullivan coined a famous phrase that came to define 1840s expansionism.\n\n\"Why, were other reasoning wanting, in favor of now elevating this question of the reception of Texas into the Union, out of the lower region of our past party dissensions... [it is] the fulfillment of our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions... California will, probably, next fall away from the loose adhesion which, in such a country as Mexico, holds a remote province in a slight equivocal kind of dependence on the metropolis.\""
+    },
+    {
+      "id": "ush-u5-s2",
+      "title": "Primary Source: Chief Justice Roger B. Taney, Dred Scott v. Sandford (1857)",
+      "text": "Context: Writing for a 7–2 Supreme Court majority, Chief Justice Roger B. Taney rejected enslaved petitioner Dred Scott's claim to freedom based on residence in Illinois and the Wisconsin Territory.\n\n\"The question is simply this: Can a negro, whose ancestors were imported into this country, and sold as slaves, become a member of the political community formed and brought into existence by the Constitution of the United States?... We think they are not, and that they are not included, and were not intended to be included, under the word 'citizens' in the Constitution... Upon these considerations, it is the opinion of the court that the act of Congress which prohibited a citizen from holding and owning property of this kind in the territory of the United States north of the line therein mentioned, is not warranted by the Constitution, and is therefore void.\""
+    },
+    {
+      "id": "ush-u5-s3",
+      "title": "Union vs. Confederate Share of National Resources (1860 U.S. Census)",
+      "text": "Examine the grouped bar chart comparing Union (free and loyal border states) and Confederate (eleven seceding states) shares of key economic and demographic capacities on the eve of the Civil War.",
+      "figureIds": [
+        "ush-u5-f1"
+      ]
+    },
+    {
+      "id": "ush-u5-s4",
+      "title": "Primary Source: Fourteenth Amendment to the U.S. Constitution, Section 1 (Ratified 1868)",
+      "text": "Context: Enacted by Congressional Republicans over President Andrew Johnson's objections and ratified in July 1868, the Fourteenth Amendment permanently altered federal-state constitutional relations.\n\n\"All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.\""
+    },
+    {
+      "id": "ush-u5-s5",
+      "title": "Primary Source: Mississippi Vagrancy and Apprentice Provisions ('Black Codes,' November 1865)",
+      "text": "Context: Convened under President Andrew Johnson's lenient Presidential Reconstruction, former Confederate state legislatures passed laws regulating the labor and mobility of newly emancipated African Americans.\n\n\"All freedmen, free negroes and mulattoes in this State, over the age of eighteen years, found on the second Monday in January, 1866, or thereafter, with no lawful employment or business... shall be deemed vagrants, and on conviction thereof shall be fined... and in case any freedman shall fail for five days to pay any fine or forfeiture, it shall be the duty of the sheriff of the proper county to hire out said freedman to any person who will, for the shortest period of service, pay said fine and forfeiture and all costs.\""
+    },
+    {
+      "id": "ush-u5-s6",
+      "title": "Primary Source: South Carolina Declaration of the Immediate Causes of Secession (December 24, 1860)",
+      "text": "Context: Four days after voting to secede from the Union following Abraham Lincoln's election, the South Carolina Convention published its formal justification.\n\n\"Those [Northern] States have assumed the right of deciding upon the propriety of our domestic institutions; and have denied the rights of property established in fifteen of the States and recognized by the Constitution... A geographical line has been drawn across the Union, and all the States north of that line have united in the election of a man to the high office of President of the United States, whose opinions and purposes are hostile to slavery... On the 4th day of March next, this party will take possession of the Government.\""
+    },
+    {
+      "id": "ush-u5-s7",
+      "title": "Liminal Practice Secondary Sources: Assessing the Legacy of Reconstruction (1865–1877)",
+      "text": "Note: Original Liminal practice secondary interpretations illustrating contrasting historical assessments of Reconstruction.\n\nInterpretation A: \"Despite its abrupt end in 1877, Reconstruction represented a transformative constitutional revolution. The Thirteenth, Fourteenth, and Fifteenth Amendments abolished chattel slavery forever, established birthright citizenship and equal protection in the Constitution, created the South's first public school systems, and elected hundreds of Black legislators—forging the legal foundation for the twentieth-century Civil Rights Movement.\"\n\nInterpretation B: \"Judged by the daily lives of four million freedpeople, Reconstruction was an unfinished counterrevolution that fell far short of genuine freedom. Because Congress refused large-scale land redistribution, most Black families were trapped in debt-ridden sharecropping; meanwhile, Ku Klux Klan terror, Supreme Court narrowing of federal enforcement, and the Compromise of 1877 restored white-supremacist 'Redeemer' control across the South.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 19,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-u5-mc01",
+              "stimulusId": "ush-u5-s1",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR"
+              ],
+              "prompt": "Which territorial settlement following the Mexican-American War realized O'Sullivan's prediction regarding California?",
+              "choices": [
+                "The Treaty of Guadalupe Hidalgo (1848) ceding the Mexican Cession",
+                "The Adams-Onís Treaty (1819) purchasing Spanish Florida",
+                "The Oregon Treaty (1846) dividing the Pacific Northwest with Britain at the 49th parallel",
+                "The Purchase of Alaska (1867) negotiated with Imperial Russia"
+              ],
+              "key": "A",
+              "rationale": "Under the Treaty of Guadalupe Hidalgo (1848), Mexico ceded California and the American Southwest to the United States for $15 million, completing continental expansion to the Pacific.",
+              "distractorNotes": {
+                "B": "The 1819 Adams-Onís Treaty transferred Florida from Spain while leaving California and Texas in Spanish Mexico.",
+                "C": "The 1846 Oregon Treaty settled the northern boundary with Great Britain, not California with Mexico.",
+                "D": "Secretary Seward's purchase of Alaska occurred nearly twenty years after the Mexican-American War."
+              }
+            },
+            {
+              "id": "ush-u5-mc02",
+              "stimulusId": "ush-u5-s1",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR",
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "Why did victory in the Mexican-American War immediately shatter the sectional truce over slavery?",
+              "choices": [
+                "Mexico retained sovereignty over New Mexico while ceding only northern Maine.",
+                "Northern proposals like the Wilmot Proviso sought to ban slavery in new lands.",
+                "President Polk emancipated all enslaved people living in Texas as a condition of peace.",
+                "Northern Whigs broadly backed expanding plantation slavery into California's goldfields."
+              ],
+              "key": "B",
+              "rationale": "Acquiring vast western territories reopened the explosive question of slavery's expansion; David Wilmot's 1846 proviso passed the House along strictly sectional lines before failing in the Senate.",
+              "distractorNotes": {
+                "A": "Mexico ceded the entire Southwest including New Mexico and California; Maine's border was settled with Britain in 1842.",
+                "C": "Texas entered the Union as a slave state, and Polk defended Southern expansion rather than emancipating enslaved Texans.",
+                "D": "Northern Whigs and Free-Soilers opposed extending slavery into the Mexican Cession, sparking intense congressional battles."
+              }
+            },
+            {
+              "id": "ush-u5-mc03",
+              "stimulusId": "ush-u5-s1",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR"
+              ],
+              "prompt": "How did the 1848–1849 California Gold Rush and Pacific expansion affect demographics in the American West?",
+              "choices": [
+                "They persuaded Congress to halt all western immigration from Asia and Europe until 1900.",
+                "They left California too sparsely populated to apply for statehood until the 1890s.",
+                "They produced immediate full citizenship rights and bilingual land protection for Californios.",
+                "They drew global migrants—including Chinese laborers—and triggered violent dispossession."
+              ],
+              "key": "D",
+              "rationale": "The Gold Rush attracted hundreds of thousands of Easterners, Europeans, Latin Americans, and Chinese miners while inflicting devastating violence on California Indigenous populations and eroding Californio landholdings.",
+              "distractorNotes": {
+                "A": "Chinese immigration expanded substantially during the Gold Rush and railroad building before the 1882 Chinese Exclusion Act.",
+                "B": "Rapid Gold Rush population growth led California to apply for free-state admission almost immediately in 1849–1850.",
+                "C": "Many Mexican-origin Californio landholders lost estates through costly U.S. land-title courts, taxes, and squatters."
+              }
+            },
+            {
+              "id": "ush-u5-mc04",
+              "stimulusId": "ush-u5-s2",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "Which prior congressional compromise did Chief Justice Taney declare unconstitutional in the closing sentence of the Dred Scott excerpt?",
+              "choices": [
+                "The Fugitive Slave Act of 1850 compelling federal marshals to return runaways",
+                "The Homestead Act of 1862 opening western farm tracts to Union settlers",
+                "The Three-Fifths Clause of the original 1787 Constitution",
+                "The Missouri Compromise's 36°30' geographic ban on territorial slavery"
+              ],
+              "key": "D",
+              "rationale": "Holding that enslaved people were constitutional property protected by Fifth Amendment due process, Taney ruled Congress lacked authority to exclude slavery from any federal territory—nullifying the Missouri Compromise line.",
+              "distractorNotes": {
+                "A": "Taney's pro-slavery decision strengthened slaveholders' constitutional property claims rather than striking down the Fugitive Slave Act.",
+                "B": "The Homestead Act passed five years after Dred Scott during the Civil War.",
+                "C": "The Supreme Court cannot strike down provisions of the Constitution itself, and Taney invoked the original Constitution to support slavery."
+              }
+            },
+            {
+              "id": "ush-u5-mc05",
+              "stimulusId": "ush-u5-s2",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "How did the Dred Scott decision directly threaten the core platform of the newly formed Republican Party?",
+              "choices": [
+                "It mandated early emancipation in Southern states, alienating moderate Republicans.",
+                "It barred Northern states from backing protective tariffs or rail land subsidies.",
+                "It ruled that Congress lacked constitutional power to bar slavery in any territory.",
+                "It upheld Stephen Douglas's popular sovereignty doctrine for all western territories."
+              ],
+              "key": "C",
+              "rationale": "Formed in 1854 after the Kansas-Nebraska Act repealed the 36°30' line, Republicans united around preventing slavery's expansion into western territories—the exact policy Taney branded unconstitutional.",
+              "distractorNotes": {
+                "A": "Dred Scott expanded legal protection for slavery nationwide rather than ordering abolition.",
+                "B": "Dred Scott dealt strictly with Black citizenship and congressional authority over territorial slavery, not tariffs.",
+                "D": "Dred Scott actually undermined Douglas's popular sovereignty too, since territorial legislatures created by Congress could not ban slavery either."
+              }
+            },
+            {
+              "id": "ush-u5-mc06",
+              "stimulusId": "ush-u5-s2",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "Which 1850s sequence of events illustrates the steady collapse of political compromise before Lincoln's 1860 election?",
+              "choices": [
+                "Hartford Convention, Era of Good Feelings, Monroe Doctrine, and Bank War",
+                "Fugitive Slave clashes, 'Bleeding Kansas,' Dred Scott, and John Brown's raid",
+                "Stamp Act Congress, Boston Tea Party, Saratoga, and Northwest Ordinance",
+                "Black Codes, Tenure of Office Act, Enforcement Acts, and Compromise of 1877"
+              ],
+              "key": "B",
+              "rationale": "Harsh enforcement of the 1850 Fugitive Slave Act, violent Kansas warfare after the 1854 Kansas-Nebraska Act, Taney's 1857 Dred Scott ruling, and John Brown's 1859 Harpers Ferry raid polarized North and South past compromise.",
+              "distractorNotes": {
+                "A": "Those events belong to the 1814–1836 era of Period 4, decades before the 1850s crisis.",
+                "C": "Those events belong to the Revolutionary era of Period 3 (1765–1787).",
+                "D": "Those events took place during postwar Reconstruction (1865–1877), after the Civil War."
+              }
+            },
+            {
+              "id": "ush-u5-mc07",
+              "stimulusId": "ush-u5-s3",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Based on the 1860 resource comparison chart, which Union strategic advantage proved most decisive in sustaining a prolonged war of attrition?",
+              "choices": [
+                "Overwhelming superiority in industrial factories, rail lines, finance, and manpower",
+                "Defending familiar home territory along shorter interior supply lines throughout the war",
+                "A larger share of global raw cotton exports funding British military intervention",
+                "Having fewer miles of railroad track to guard against cavalry sabotage"
+              ],
+              "key": "A",
+              "rationale": "Holding 92% of manufacturing output, 81% of bank deposits, and 71% of both population and rail lines allowed the Union to enforce the Anaconda naval blockade and outproduce the Confederacy.",
+              "distractorNotes": {
+                "B": "Fighting a defensive war on familiar home soil was an early Confederate advantage, not a Union resource edge.",
+                "C": "The Confederacy held the cotton advantage and hoped 'King Cotton' diplomacy would win British aid, which failed.",
+                "D": "The Union held 71% of rail mileage, which functioned as a vital logistical strength for moving troops and supplies."
+              }
+            },
+            {
+              "id": "ush-u5-mc08",
+              "stimulusId": "ush-u5-s3",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "How did the Emancipation Proclamation (effective January 1, 1863) alter both the military and diplomatic dynamics of the Civil War?",
+              "choices": [
+                "It removed the need for a constitutional amendment ending slavery after surrender.",
+                "It freed enslaved laborers inside loyal Union border states like Kentucky and Maryland.",
+                "It deterred European intervention for the Confederacy and opened Union ranks to Black troops.",
+                "It moved Britain and France to recognize Confederate independence to protect cotton."
+              ],
+              "key": "C",
+              "rationale": "Following the Union strategic check at Antietam, Lincoln's proclamation turned Union armies into agents of liberation, spurred nearly 200,000 Black men to serve, and blocked British/French diplomatic recognition of the Confederacy.",
+              "distractorNotes": {
+                "A": "Because the Proclamation was a wartime executive measure, Republicans passed the Thirteenth Amendment (1865) to end slavery permanently.",
+                "B": "Issued as a war measure under commander-in-chief authority, it applied only to areas in active rebellion, sparing loyal border states.",
+                "D": "Reframing the war as a moral struggle against slavery made intervention on the Confederacy's behalf politically toxic in antislavery Britain."
+              }
+            },
+            {
+              "id": "ush-u5-mc09",
+              "stimulusId": "ush-u5-s3",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Which wartime Republican legislation enacted by Congress in 1862 accelerated Northern and Western economic transformation during the Civil War?",
+              "choices": [
+                "The Indian Removal Act, Specie Circular, and Tariff of Abominations",
+                "The Wagner Act, Social Security Act, and Tennessee Valley Authority Act",
+                "The Pendleton Civil Service Act, Interstate Commerce Act, and Sherman Antitrust Act",
+                "The Homestead Act, Pacific Railway Act, and Morrill Land-Grant Act"
+              ],
+              "key": "D",
+              "rationale": "With Southern Democrats absent from Congress, Republicans enacted long-sought national development laws financing western family farms, transcontinental railroads, land-grant colleges, and a national banking system.",
+              "distractorNotes": {
+                "A": "Those antebellum measures belonged to the Jacksonian era of 1828–1836.",
+                "B": "Those laws were core components of Franklin Roosevelt's 1930s New Deal.",
+                "C": "Those regulatory statutes were enacted in the Gilded Age (1883–1890), decades after the Civil War."
+              }
+            },
+            {
+              "id": "ush-u5-mc10",
+              "stimulusId": "ush-u5-s4",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS"
+              ],
+              "prompt": "Which earlier Supreme Court decision was directly overturned by the opening Citizenship Clause of the Fourteenth Amendment?",
+              "choices": [
+                "Gibbons v. Ogden (1824)",
+                "Dred Scott v. Sandford (1857)",
+                "Marbury v. Madison (1803)",
+                "McCulloch v. Maryland (1819)"
+              ],
+              "key": "B",
+              "rationale": "Guaranteeing national and state citizenship to 'all persons born or naturalized in the United States' permanently repudiated Chief Justice Taney's Dred Scott ruling excluding African Americans from citizenship.",
+              "distractorNotes": {
+                "A": "Gibbons interpreted congressional commerce authority over interstate navigation.",
+                "C": "Marbury established judicial review and was left untouched by the Fourteenth Amendment.",
+                "D": "McCulloch affirmed implied federal powers and federal supremacy rather than denying Black citizenship."
+              }
+            },
+            {
+              "id": "ush-u5-mc11",
+              "stimulusId": "ush-u5-s4",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS"
+              ],
+              "prompt": "Why did women's suffrage leaders such as Elizabeth Cady Stanton and Susan B. Anthony split bitterly over the Fourteenth and Fifteenth Amendments?",
+              "choices": [
+                "The amendments protected Black male voting rights while omitting women's suffrage.",
+                "The amendments stripped women of all property ownership rights gained since 1848.",
+                "Frederick Douglass broke with women's suffrage advocates and joined Southern Redeemers.",
+                "Congressional Republicans refused to abolish slavery unless women abandoned Seneca Falls."
+              ],
+              "key": "A",
+              "rationale": "Inserting the word 'male' into the Fourteenth Amendment and banning voting discrimination based on race—but not sex—in the Fifteenth split women's activists between groups prioritizing Black male suffrage (AWSA) and those demanding universal suffrage immediately (NWSA).",
+              "distractorNotes": {
+                "B": "The amendments did not revoke state married-women's property statutes; the dispute centered on adding 'male' to Section 2 and omitting sex from the Fifteenth Amendment.",
+                "C": "Douglass remained a lifelong advocate for women's suffrage while arguing Black men's ballot was an urgent life-or-death priority during Reconstruction.",
+                "D": "The Thirteenth Amendment had already abolished slavery in 1865 with full support from women abolitionists."
+              }
+            },
+            {
+              "id": "ush-u5-mc12",
+              "stimulusId": "ush-u5-s4",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS"
+              ],
+              "prompt": "What triggered the decisive break between President Andrew Johnson and Congressional Republicans in 1866?",
+              "choices": [
+                "Johnson sent federal troops to seize former Confederate plantations for freedpeople.",
+                "Johnson resigned voluntarily after winning the 1866 midterm elections by a landslide.",
+                "Congressional Republicans opposed ratifying the Thirteenth Amendment ending slavery.",
+                "Johnson vetoed the Freedmen's Bureau renewal and Civil Rights Act of 1866."
+              ],
+              "key": "D",
+              "rationale": "Alarmed by Johnson's mass pardons, Southern Black Codes, and vetoes of the 1866 Civil Rights Act, Republicans overrode his vetoes, drafted the Fourteenth Amendment, and enacted Military Reconstruction in 1867.",
+              "distractorNotes": {
+                "A": "Johnson actually ordered lands previously assigned to freedpeople under Sherman's Field Order No. 15 returned to pardoned Confederates.",
+                "B": "Johnson served out his full term, surviving a 1868 Senate impeachment conviction vote by a single vote after Republicans swept the 1866 midterms.",
+                "C": "Republicans championed the Thirteenth Amendment and pushed further to secure civil and voting rights."
+              }
+            },
+            {
+              "id": "ush-u5-mc13",
+              "stimulusId": "ush-u5-s5",
+              "topics": [
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "What primary economic objective underlay the 1865 Mississippi vagrancy statute excerpted above?",
+              "choices": [
+                "Encouraging Black Southerners to migrate freely to Northern industrial factories",
+                "Distributing forty-acre tracts of confiscated planter estates to landless freedmen",
+                "Compelling newly freed African Americans back into subordinate plantation labor",
+                "Funding racially integrated public universities across rural Mississippi counties"
+              ],
+              "key": "C",
+              "rationale": "By criminalizing unemployment and letting sheriffs auction fined freedpeople's labor to planters, Black Codes attempted to recreate plantation subordination immediately after emancipation.",
+              "distractorNotes": {
+                "A": "Vagrancy fines and strict contract rules were designed to immobilize Black workers on Southern farms, not aid migration.",
+                "B": "Black Codes barred or restricted Black landownership and forced freedpeople into annual labor contracts rather than granting land.",
+                "D": "Redeemer and Presidential Reconstruction legislatures resisted integrated public funding; Black Codes sought labor control."
+              }
+            },
+            {
+              "id": "ush-u5-mc14",
+              "stimulusId": "ush-u5-s5",
+              "topics": [
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "How did the postwar sharecropping system lock many Southern Black families—and poor white farmers—into long-term economic dependency?",
+              "choices": [
+                "Southern states outlawed cotton planting in favor of unionized steel manufacturing.",
+                "Sharecroppers received guaranteed federal salaries paid in gold regardless of harvest.",
+                "High crop-lien interest rates kept tenant families indebted to landlords and merchants.",
+                "Federal Freedmen's Bureau officers confiscated half of every sharecropper's cash savings."
+              ],
+              "key": "C",
+              "rationale": "Lacking land and capital, sharecroppers farmed plots for a share of the harvest while buying tools and food on steep merchant credit, often ending each year deeper in debt.",
+              "distractorNotes": {
+                "A": "Crop-lien merchants actually insisted sharecroppers plant cash-crop cotton over food crops, deepening regional reliance on cotton.",
+                "B": "Sharecroppers received no fixed salary; they split fluctuating harvests while owing high-interest debts for seed and supplies.",
+                "D": "The Freedmen's Bureau assisted freedpeople with schools and contracts before expiring, rather than confiscating savings."
+              }
+            },
+            {
+              "id": "ush-u5-mc15",
+              "stimulusId": "ush-u5-s5",
+              "topics": [
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "Which combination of developments brought Congressional Reconstruction to an effective close by 1877?",
+              "choices": [
+                "Voluntary compliance with the Fifteenth Amendment across every former Confederate state",
+                "White-supremacist terror, Panic of 1873 fatigue, narrow Court rulings, and the 1877 deal",
+                "The Supreme Court's Brown v. Board ruling enforcing federal school integration statewide",
+                "Passage of a federal land-redistribution law giving every freed family eighty acres in 1876"
+              ],
+              "key": "B",
+              "rationale": "Economic depression after 1873 eroded Northern political will, violent paramilitaries (KKK, Red Shirts) terrorized voters, Supreme Court decisions limited federal prosecution, and the disputed 1876 election deal ended federal military backing.",
+              "distractorNotes": {
+                "A": "Southern Redeemers used intimidation, fraud, and later poll taxes and literacy tests to suppress Black voting.",
+                "C": "Brown v. Board of Education was decided in 1954; Reconstruction-era rulings like Slaughter-House and Cruikshank narrowed federal protection.",
+                "D": "No federal land-redistribution program passed in 1876; the Compromise of 1877 withdrew remaining federal troops from Southern capitals."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely by labeled parts (a), (b), and (c). Suggested pace: 13 minutes per SAQ. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-u5-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-u5-s6",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES",
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Use the December 1860 South Carolina Secession Declaration excerpt to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe the primary grievance South Carolina delegates cite in the excerpt to justify leaving the Union.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Northern hostility to slavery—specifically Northern resistance to enforcing slaveholders' property rights (such as personal liberty laws blocking the Fugitive Slave Act) and the election of Republican Abraham Lincoln, whose party opposed slavery's expansion."
+                    }
+                  ],
+                  "answer": "South Carolina delegates cite Northern states' refusal to uphold slaveholders' constitutional property claims and the purely sectional election of Republican President Abraham Lincoln, whom they viewed as hostile to the survival of slavery.",
+                  "steps": [
+                    "Anchor directly to the excerpt ('denied the rights of property', 'hostile to slavery').",
+                    "Connect explicitly to Lincoln's 1860 election."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain ONE specific event or policy from 1844 to 1859 that contributed directly to the sectional polarization described in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a specific 1844–1859 catalyst—such as the Mexican-American War / Wilmot Proviso (1846), Compromise of 1850 and Northern defiance of the Fugitive Slave Act, Kansas-Nebraska Act and Bleeding Kansas (1854–56), Dred Scott v. Sandford (1857), or John Brown's raid on Harpers Ferry (1859)."
+                    }
+                  ],
+                  "answer": "The Kansas-Nebraska Act of 1854 repealed the Missouri Compromise line and triggered violent guerrilla warfare ('Bleeding Kansas'), which shattered the Whig Party and forged the purely Northern Republican Party whose 1860 victory prompted South Carolina to secede.",
+                  "steps": [
+                    "Name a concrete 1844–1859 sectional turning point.",
+                    "Explain how it drove North and South toward the 1860 rupture."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how Abraham Lincoln's stated Union war aims evolved between 1861 and 1865.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the shift from initially fighting primarily to preserve the constitutional Union without interfering with slavery in existing states (1861) to explicitly linking Union victory with ending slavery via the Emancipation Proclamation (1863), the Gettysburg Address ('new birth of freedom'), and backing the Thirteenth Amendment (1865)."
+                    }
+                  ],
+                  "answer": "In 1861 Lincoln insisted the Union fought solely to restore federal authority and keep loyal border states inside the Union, but by 1863–1865 military necessity and enslaved people's self-emancipation led him to issue the Emancipation Proclamation, dedicate the nation to a 'new birth of freedom' at Gettysburg, and champion the Thirteenth Amendment.",
+                  "steps": [
+                    "State the initial 1861 war aim (preserving the Union).",
+                    "Explain the 1863–1865 expansion to permanent emancipation.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-u5-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-u5-s7",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS",
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "Use the two Liminal practice secondary interpretations of Reconstruction (1865–1877) to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe one major difference between Interpretation A and Interpretation B regarding the outcome of Reconstruction.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately contrasts Interpretation A (viewing Reconstruction as a lasting constitutional and civic revolution that embedded equal citizenship and birthed Black political/educational institutions) with Interpretation B (viewing Reconstruction as a failed economic and racial project undermined by landlessness, sharecropping, terror, and Redeemer restoration)."
+                    }
+                  ],
+                  "answer": "Interpretation A emphasizes Reconstruction's enduring constitutional breakthroughs and civic gains—such as equal protection amendments, public schools, and Black officeholding—whereas Interpretation B stresses its economic and political failure to secure landownership or protect freedpeople from violent Redeemer backlash.",
+                  "steps": [
+                    "Summarize Interpretation A's central argument.",
+                    "Contrast it explicitly with Interpretation B's central argument."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how ONE specific historical development from 1865 to 1877 not explicitly named in the excerpts supports Interpretation A.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete supportive fact not named in the excerpt—such as the Freedmen's Bureau establishing thousands of schools and historically Black colleges (Howard, Fisk), the Civil Rights Act of 1866 or 1875, Hiram Revels / Blanche Bruce entering the U.S. Senate, or the Enforcement Acts (1870–71) suppressing the first Ku Klux Klan under President Grant."
+                    }
+                  ],
+                  "answer": "Congress's passage of the Enforcement Acts of 1870–1871 under President Ulysses S. Grant supports Interpretation A because federal troops and prosecutors actively dismantled the first Ku Klux Klan in states like South Carolina, briefly enabling high Black voter turnout and electing U.S. Senators Hiram Revels and Blanche Bruce.",
+                  "steps": [
+                    "Pick a concrete 1865–1877 achievement not named in the excerpt.",
+                    "Connect it directly to Reconstruction's transformative gains."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how ONE specific historical development from 1865 to 1877 not explicitly named in the excerpts supports Interpretation B.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete supportive fact not named in the excerpt—such as President Johnson reversing Sherman's Field Order No. 15 ('forty acres and a mule'), the 1873 Colfax Massacre and United States v. Cruikshank (1876) stripping federal prosecution power, the Slaughter-House Cases (1873), or the Mississippi Plan of 1875 intimidating voters."
+                    }
+                  ],
+                  "answer": "The Supreme Court's ruling in United States v. Cruikshank (1876)—which overturned federal convictions of white militiamen responsible for the 1873 Colfax Massacre—supports Interpretation B by showing how narrow judicial readings of the Fourteenth Amendment left Black citizens vulnerable to local racial violence.",
+                  "steps": [
+                    "Pick a concrete 1865–1877 setback not named in the excerpt.",
+                    "Connect it directly to Reconstruction's breakdown.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

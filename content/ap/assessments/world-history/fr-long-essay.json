@@ -1,0 +1,130 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "fr-long-essay",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Long Essay Question (LEQ)",
+  "author": "wh-fr-author",
+  "directions": "Two full broad-scope Long Essay Question exercises (80 minutes total—40 minutes per essay, matching May 2027 single-mandatory broad LEQ format). Each LEQ spans multiple regions and historical periods with no multi-prompt choice and scores out of 6 atomic 1-point rubric criteria: Thesis (1), Contextualization (1), Specific Evidence (1), Argumentative Support (1), Historical Reasoning Process (1), and Complexity (1). No calculator is permitted. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Long Essay Practice Set (2 Broad Mandatory LEQs)",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Write two complete essays (40 minutes each) responding directly to each broad prompt using concrete evidence across at least two distinct world regions and multiple eras. Self-score strictly against the 6 atomic criteria. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-fr-long-essay-fr1",
+              "type": "LEQ",
+              "prompt": "LEQ 1 (Suggested time: 40 minutes). In the period 1200 to 1750, expanding overland and maritime networks linked distant societies across Afro-Eurasia and the Americas. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.2.SILK_ROADS_COMMERCE",
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN",
+                "WH.4.MARITIME_TECH_EXPLORATION",
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Develop an argument that evaluates the extent to which technological and commercial innovations drove the expansion of long-distance trade networks during the period 1200 to 1750.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): States a historically defensible, evaluative thesis with a clear line of reasoning weighing technological and commercial innovations against political, environmental, or imperial drivers of trade expansion between 1200 and 1750."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Connects the essay to broader 1200–1750 historical context (such as post-classical Song commercialization, Afro-Eurasian monsoon/Saharan corridors, Mongol unification, or post-1450 European voyages bypassing Ottoman/Venetian middlemen)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Specific Historical Evidence (1 pt): Names and accurately describes concrete technological and commercial innovations across multiple regions and eras (e.g., caravanserai, camel saddles, flying cash/bills of exchange, magnetic compass, astrolabe, lateen sails, Chinese junks, Portuguese caravels, Dutch fluyts, joint-stock companies [VOC/EIC], or Manila silver galleons)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Argumentative Support (1 pt): Deploys specific evidence across both 1200–1450 and 1450–1750 analytically to evaluate extent rather than listing inventions without causal analysis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Historical Reasoning Process (1 pt): Explicitly structures the essay around causation, continuity and change over time (CCOT), or cross-regional comparison."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Demonstrates nuanced global evaluation—for instance, showing how post-1450 European oceanic breakthroughs built directly upon earlier Afro-Eurasian navigation tech (continuity + change) AND weighing technical/financial tools directly against state security (Pax Mongolica, Ming Single Whip silver tax, mercantilist navies) and geographic wind patterns (monsoons vs. Atlantic gyres)."
+                    }
+                  ],
+                  "answer": "Model High-Scoring Thesis: Between 1200 and 1750, technological and commercial innovations—from camel saddles, caravanserai, compasses, and credit notes to oceanic caravels and joint-stock corporations—were decisive engines expanding long-distance trade across Afro-Eurasia and ultimately linking both hemispheres, yet these tools transformed global commerce only when combined with state protection, imperial fiscal demands, and natural wind systems.\n\nModel Contextualization: Around 1200, Afro-Eurasian trade operated primarily inside three regional zones—the overland Silk Roads, Indian Ocean monsoon seas, and Trans-Saharan tracks—while the Americas remained ecologically isolated. Over the next five and a half centuries, incremental Asian, Islamic, African, and European innovations steadily lowered transport costs and financial risk, knitting disconnected basins into a single planetary market.\n\nModel Multi-Period & Multi-Regional Outline (CCOT & Causation):\n1. Post-Classical Commercial & Transport Foundations (1200–1450): Trace how specialized camel saddles scaled up Trans-Saharan gold-salt caravans linking Mali (Timbuktu) to Cairo, while roadside caravanserai, Chinese paper currency, and bills of exchange ('flying cash') cut robbery risk along Silk Road oases like Samarkand. Along the Indian Ocean, Chinese magnetic compasses, sternpost rudders, and massive junks paired with Arab lateen sails and astrolabes to harness seasonal monsoon winds across Kilwa, Calicut, and Malacca.\n2. Early Modern Oceanic & Financial Acceleration (1450–1750): Demonstrate major change built directly on earlier Afro-Eurasian tech: Iberian shipwrights merged lateen and square rigging into ocean-going caravels and carracks guided by wind-gyre charts (volta do mar) to bypass Ottoman-Venetian spice middlemen and link the Americas directly into global commerce. Commercially, Dutch and English limited-liability joint-stock corporations (VOC, EIC) pooled vast private investor capital—dwarfing medieval partnerships—while Manila galleons connected American silver mines straight to Asia.\n3. Evaluating Extent — Non-Technological Political & Ecological Drivers: Qualify pure technological determinism squarely. Technologies alone did not expand trade: Mongol policing and paiza safe-conduct passports created the Pax Mongolica (while Mongol collapse and plague briefly contracted Silk Road traffic); Ming China's Single Whip silver tax policy—not ship design alone—generated China's huge demand for global silver; and European mercantilist naval power and coerced African/Indigenous plantation labor drove Atlantic commerce.",
+                  "steps": [
+                    "Check Period Span: Did you cover BOTH 1200–1450 (Unit 2) AND 1450–1750 (Unit 4) smoothly?",
+                    "Check Concrete Evidence: Did you explain at least 4–6 specific named innovations (both technological and commercial/financial)?",
+                    "Check Evaluation of Extent: Did you weigh tech/commercial innovations against political security, state fiscal demand, or ecology?",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "wh-fr-long-essay-fr2",
+              "type": "LEQ",
+              "prompt": "LEQ 2 (Suggested time: 40 minutes). In the period 1900 to 2000, global conflicts, ideological competition, and technological breakthroughs reshaped human societies worldwide. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI",
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES",
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Develop an argument that evaluates the extent to which international institutions and economic integration transformed relationships among nations during the period 1900 to 2000.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible, evaluative thesis with a clear line of reasoning assessing how far international institutions and economic integration transformed interstate relations between 1900 and 2000 (e.g., arguing post-1945 diplomatic, financial, and trade bodies dramatically deepened global interdependence and curbed direct great-power war compared with the catastrophic first half of the century, yet sovereign rivalry, Cold War vetoes, economic inequality, and nationalist backlash sharply limited supranational authority)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates the argument accurately within broader twentieth-century history (such as pre-1914 imperial alliance rivalries, devastation of World Wars I and II, the Great Depression's tariff collapse, and rapid communication/container-shipping revolutions)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Specific Historical Evidence (1 pt): Names and accurately describes concrete twentieth-century institutions and economic structures across multiple regions (e.g., League of Nations, United Nations, Bretton Woods IMF/World Bank, GATT/WTO, NATO/Warsaw Pact, European Economic Community/European Union, Non-Aligned Movement/OAU, ASEAN, NAFTA, OPEC, or multinational corporations/Deng Xiaoping's China)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Argumentative Support (1 pt): Actively deploys specific historical examples across the full century to substantiate claims and evaluate extent rather than writing a textbook glossary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Historical Reasoning Process (1 pt): Organizes the essay clearly using continuity and change over time (CCOT) across the 1945 and 1991 turning points, or causation/comparison across regions."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Sustains sophisticated historical nuance—contrasting interwar institutional breakdown (League of Nations, 1930s tariffs) against post-1945 multilateral resilience (UN, EU, WTO), AND weighing genuine integration/human-rights gains (WHO smallpox eradication, EU peace, Asian export poverty reduction) against persistent sovereign power asymmetries (UN Security Council vetoes, IMF structural-adjustment backlash, 1999 Seattle WTO protests, Rwanda/Bosnia inaction)."
+                    }
+                  ],
+                  "answer": "Model High-Scoring Thesis: Between 1900 and 2000, international institutions and economic integration transformed interstate relationships substantially—shifting much of the world from catastrophic imperial competition and interwar protectionism toward dense multilateral diplomacy, regional common markets like the European Union, and border-crossing supply chains—yet sovereign self-interest, Cold War ideological blocs, and unequal economic power consistently constrained how far global governance could override national rivalries.\n\nModel Contextualization: At the dawn of the twentieth century, great powers conducted diplomacy through secret military alliances and rival colonial empires that plunged humanity into World War I (1914–1918), the Great Depression's beggar-thy-neighbor tariff walls, and World War II (1939–1945). Determined to prevent a third global war and economic collapse, postwar architects built unprecedented permanent international institutions.\n\nModel Chronological & Global Outline (CCOT & Complexity):\n1. Interwar Institutional Fragility vs. Post-1945 Multilateral Architecture (1919–1975): Contrast the weak League of Nations—crippled by U.S. absence and helpless against Japanese expansion in Manchuria (1931) and Italian conquest of Ethiopia (1935)—with the post-1945 United Nations and Bretton Woods system (IMF, World Bank, GATT). Show how the UN General Assembly amplified newly independent Asian and African states (Resolution 1514, 1960), WHO vaccination campaigns eradicated smallpox across Cold War divides, and Western Europe's coal-and-steel cooperation evolved into the European Union (1993), making war between France and Germany unthinkable.\n2. Accelerating Global Economic Integration After 1970 (Global South & Post-Cold War): Analyze how container shipping, fiber-optic communications, free-market deregulation, and institutions like the World Trade Organization (1995), ASEAN, and NAFTA bound national economies tightly together. Export-oriented integration propelled Japan, the Asian Tigers (South Korea, Taiwan, Singapore), and post-1978 Deng Xiaoping's China into global manufacturing hubs while multinational firms dispersed production across continents.\n3. Evaluating Extent — Persistent Sovereignty, Bipolar Conflict, and Backlash: Qualify narratives of seamless global harmony squarely. During 1945–1991, Cold War military blocs (NATO vs. Warsaw Pact) and Security Council vetoes turned regions like Korea, Vietnam, and Angola into bloody proxy arenas while the Non-Aligned Movement protested superpower interference. Even after 1991, UN peacekeeping failed to halt genocide in Rwanda (1994), OPEC leveraged oil geopolitically, and anti-globalization protesters (e.g., 1999 Seattle WTO demonstrations) and developing nations challenged IMF austerity and unequal trade terms—proving sovereign states and inequality remained stubborn continuities alongside integration.",
+                  "steps": [
+                    "Check Century Span: Did you analyze changes across BOTH the 1900–1945 era (League/Depression/World Wars) AND the 1945–2000 era (UN/Cold War/WTO/EU)?",
+                    "Check Global Scope: Did you include Europe, North America, Asia, and Africa/Global South institutions (not just Western Europe)?",
+                    "Check Evaluation of Extent: Did you balance transformative institutional/trade breakthroughs directly against persistent Cold War rivalries, UN veto limits, and economic backlash?",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

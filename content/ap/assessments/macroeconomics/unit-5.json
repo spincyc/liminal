@@ -1,0 +1,580 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Long-Run Consequences of Stabilization Policies",
+  "author": "mac-author",
+  "directions": "This original practice unit test reports raw points only. A four-function calculator is allowed throughout both sections, and no formula sheet is provided. Distinguish movements along SRPC from shifts of SRPC, and show all work for quantity-theory calculations.",
+  "figures": [
+    {
+      "id": "mac-u5-f1",
+      "alt": "Phillips curve graph for Taldor with Inflation Rate (%) on vertical axis and Unemployment Rate (%) on horizontal axis, both scaled 0 to 10. Vertical LRPC sits at 5% unemployment. Downward-sloping SRPC_1 passes through point B at (3, 6), point A at (5, 4) on LRPC, and point C at (7, 2)."
+    },
+    {
+      "id": "mac-u5-f2",
+      "alt": "Completed side-by-side graphs. Left panel: Loanable funds market with D_{LF1} shifting rightward to dashed D_{LF2}, raising real interest rate from r_1 to r_2 and quantity from Q_1 to Q_2. Right panel: Phillips curve with vertical LRPC at u_n, point A on SRPC_1 at (u_n, π_1), movement up-left along SRPC_1 to point B (u_2, π_2), and rightward shift to dashed SRPC_2 reaching long-run point C at (u_n, π_3)."
+    },
+    {
+      "id": "mac-u5-f3",
+      "alt": "Completed AD-AS graph showing long-run growth: vertical LRAS_1 at Y_{f1} shifts rightward to dashed LRAS_2 at Y_{f2} and SRAS_1 shifts rightward to dashed SRAS_2 along AD_1, increasing output while lowering price level from PL_1 to PL_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mac-u5-mc01",
+              "prompt": "Suppose a government enacts expansionary fiscal policy (cutting personal income taxes) at the exact same time its central bank enacts contractionary monetary policy (raising IORB and the discount rate). What are the unambiguous and indeterminate short-run effects on interest rates and aggregate demand?",
+              "choices": [
+                "Both interest rates and aggregate demand definitely decrease as tighter monetary policy always overrides fiscal cuts.",
+                "Aggregate demand definitely increases, while the net change in equilibrium interest rates is indeterminate.",
+                "Interest rates definitely increase, while the net change in aggregate demand and real output is indeterminate.",
+                "Interest rates definitely decrease, while aggregate demand definitely increases toward full employment.",
+                "Both interest rates and real output remain completely unchanged because fiscal and monetary shocks always cancel."
+              ],
+              "key": "C",
+              "rationale": "Expansionary fiscal policy shifts AD right and raises borrowing/interest rates; contractionary monetary policy raises interest rates and shifts AD left. Thus interest rates unambiguously rise, while the net effect on AD and real GDP is indeterminate.",
+              "distractorNotes": {
+                "A": "Neither policy automatically overrides the other without magnitudes; moreover, both policies push interest rates upward.",
+                "B": "Expansionary fiscal policy raises interest rates via deficit borrowing and contractionary monetary policy also raises rates, while they pull AD in opposite directions.",
+                "D": "Higher deficit borrowing and tighter monetary policy both raise interest rates rather than lowering them.",
+                "E": "The two policies reinforce each other on interest rates (both ↑) and only offset each other to an unknown degree on AD."
+              },
+              "topics": [
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS"
+              ]
+            },
+            {
+              "id": "mac-u5-mc02",
+              "prompt": "An economy faces a severe recessionary gap. If parliament increases infrastructure spending while the central bank simultaneously lowers IORB to stimulate lending, what are the certain and uncertain short-run outcomes?",
+              "choices": [
+                "Interest rates definitely increase, while the net change in real GDP and employment is indeterminate.",
+                "Aggregate demand increases while the aggregate price level definitely falls due to lower policy interest rates.",
+                "Both real GDP and nominal interest rates definitely decrease as consumer spending rebounds slowly.",
+                "Aggregate demand and real GDP definitely increase, while the net change in interest rates is indeterminate.",
+                "Interest rates definitely fall to zero while real GDP stays fixed at its recessionary level."
+              ],
+              "key": "D",
+              "rationale": "Both expansionary fiscal policy and expansionary monetary policy shift AD rightward, so real GDP definitely rises (and unemployment falls). Because deficit spending pushes interest rates up while monetary easing pushes rates down, the net interest-rate change is indeterminate.",
+              "distractorNotes": {
+                "A": "Both policies expand AD (real GDP ↑ unambiguously), whereas deficit borrowing pushes rates up and monetary easing pushes rates down.",
+                "B": "A rightward AD shift along an upward-sloping SRAS curve pushes the price level upward, not downward.",
+                "C": "Coordinated expansionary fiscal and monetary policy definitely boosts AD and real GDP.",
+                "E": "Deficit-financed spending exerts upward pressure on rates, and coordinated stimulus unambiguously lifts real GDP."
+              },
+              "topics": [
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS"
+              ]
+            },
+            {
+              "id": "mac-u5-mc03",
+              "prompt": "Which policy combination is best suited to reduce a budget deficit while keeping aggregate demand near full employment and encouraging higher private capital investment?",
+              "choices": [
+                "Expansionary fiscal policy paired with contractionary monetary policy to raise real interest rates",
+                "Expansionary fiscal policy paired with expansionary monetary policy to accelerate aggregate demand",
+                "Contractionary fiscal policy paired with expansionary monetary policy to lower interest rates",
+                "Contractionary fiscal policy paired with contractionary monetary policy to push output into recession",
+                "Higher government transfer payments paired with an increase in the required reserve ratio"
+              ],
+              "key": "C",
+              "rationale": "Contractionary fiscal policy shrinks the budget deficit and lowers borrowing pressure, while expansionary monetary policy lowers interest rates to offset the drop in AD and spur private investment (I).",
+              "distractorNotes": {
+                "A": "This mix widens the budget deficit and drives real interest rates sharply upward, crowding out private investment.",
+                "B": "Widens the deficit and pushes an economy already near full employment into an inflationary boom.",
+                "D": "Double contraction reduces the deficit but pulls aggregate demand well below full employment.",
+                "E": "Higher transfers enlarge the budget deficit while tighter reserves raise interest rates and discourage private investment."
+              },
+              "topics": [
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS",
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT"
+              ]
+            },
+            {
+              "id": "mac-u5-mc04",
+              "prompt": "Refer to Taldor's Phillips curve diagram above, where Taldor begins at point A. If Taldor's government enacts expansionary fiscal policy that boosts aggregate demand, how does Taldor's short-run position change?",
+              "choices": [
+                "Taldor moves down and right along SRPC_1 from point A to point C (lower inflation, higher unemployment).",
+                "SRPC_1 shifts rightward so that both inflation and unemployment rise above point A immediately.",
+                "LRPC shifts leftward from 5% to 3% permanently because fiscal spending eliminates structural unemployment.",
+                "SRPC_1 shifts leftward so that both inflation and unemployment decline simultaneously below point A.",
+                "Taldor moves up and left along SRPC_1 from point A to point B (higher inflation, lower unemployment)."
+              ],
+              "key": "E",
+              "rationale": "A rightward shift of AD raises the price level (inflation ↑) and real GDP (unemployment ↓), which corresponds to an upward-leftward movement along the existing SRPC_1 from point A (5%, 4%) to point B (3%, 6%).",
+              "distractorNotes": {
+                "A": "Moving from A to C corresponds to a leftward shift of AD (contraction), not an expansionary fiscal boost.",
+                "B": "A rightward shift of SRPC comes from a negative supply shock (SRAS left) or higher inflation expectations, not an initial AD shift.",
+                "C": "Demand-side fiscal stimulus does not lower the natural rate of unemployment; vertical LRPC stays at 5%.",
+                "D": "A leftward shift of SRPC comes from a positive supply shock (SRAS right) or lower expected inflation, not higher AD."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ],
+              "figureIds": [
+                "mac-u5-f1"
+              ]
+            },
+            {
+              "id": "mac-u5-mc05",
+              "prompt": "Starting from point A on Taldor's Phillips curve above, suppose a sharp spike in imported energy costs creates stagflation (SRAS shifts leftward). How is this shock represented on Taldor's Phillips curve graph?",
+              "choices": [
+                "The economy moves down along SRPC_1 from point A to point C with lower inflation and higher unemployment.",
+                "SRPC_1 shifts upward and to the right, producing higher inflation and higher unemployment simultaneously.",
+                "SRPC_1 shifts downward and to the left so Taldor enjoys both lower inflation and lower unemployment.",
+                "LRPC shifts rightward permanently while SRPC_1 remains completely stationary through point A.",
+                "The economy moves up along SRPC_1 from point A to point B with higher inflation and lower unemployment."
+              ],
+              "key": "B",
+              "rationale": "A negative supply shock (leftward SRAS shift) raises both inflation and unemployment at the same time, which shifts the entire SRPC upward and rightward.",
+              "distractorNotes": {
+                "A": "Movement along SRPC reflects an AD shift; an SRAS leftward shift moves the entire SRPC outward.",
+                "C": "Lower input costs (SRAS right) shift SRPC leftward; an energy price spike shifts SRPC rightward.",
+                "D": "A short-run supply shock shifts SRPC rightward rather than leaving SRPC fixed and shifting LRPC.",
+                "E": "Point B has lower unemployment (3%), whereas stagflation combines higher inflation with higher unemployment."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ],
+              "figureIds": [
+                "mac-u5-f1"
+              ]
+            },
+            {
+              "id": "mac-u5-mc06",
+              "prompt": "Why is the long-run Phillips curve (LRPC) vertical at the natural rate of unemployment?",
+              "choices": [
+                "In the long run, fiscal spending multipliers expand infinitely and hold actual unemployment below the natural rate.",
+                "In the long run, inflation always drops automatically to 0% regardless of how fast central banks grow the money supply.",
+                "In the long run, structural and frictional unemployment fall to zero whenever real GDP grows steadily.",
+                "In the long run, wages and inflation expectations adjust fully, so there is no permanent trade-off between inflation and unemployment.",
+                "In the long run, labor unions fix real wages above equilibrium so employment cannot respond to any supply improvement."
+              ],
+              "key": "D",
+              "rationale": "Once households and firms adjust expected inflation and nominal wages to match actual inflation, real output returns to Y_f and unemployment returns to the natural rate at any inflation rate — yielding a vertical LRPC.",
+              "distractorNotes": {
+                "A": "Sustained demand stimulus above potential output raises inflation expectations and shifts SRPC up, returning unemployment to the natural rate.",
+                "B": "Long-run inflation can settle at any rate determined by money growth; unemployment, not inflation, returns to its natural rate.",
+                "C": "Frictional and structural unemployment remain positive at the natural rate, placing vertical LRPC above 0%.",
+                "E": "Improvements in job matching or worker training can shift vertical LRPC leftward; its vertical shape reflects wage/price flexibility."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mac-u5-mc07",
+              "prompt": "According to the quantity equation of exchange (M × V = P × Y), suppose the money supply is $400 billion, the velocity of money is 5, and real GDP is 1,000 billion units. What is the aggregate price level P?",
+              "choices": [
+                "2.0",
+                "2.5",
+                "4.0",
+                "5.0",
+                "8.0"
+              ],
+              "key": "A",
+              "rationale": "From M × V = P × Y, P = (M × V) / Y = (400 × 5) / 1,000 = 2,000 / 1,000 = 2.0.",
+              "distractorNotes": {
+                "B": "Divides real GDP (1,000) by money supply (400) while omitting velocity of money (5).",
+                "C": "Doubles the correct price level by miscomputing (400 × 5) / 500 instead of dividing by 1,000.",
+                "D": "Reports the velocity of money directly rather than solving P = (M × V) / Y.",
+                "E": "Divides M × V by 250 instead of by real GDP (1,000 billion units)."
+              },
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION"
+              ]
+            },
+            {
+              "id": "mac-u5-mc08",
+              "prompt": "In the long run, velocity of money is stable (0% growth) and real GDP grows at 3% per year. If the central bank increases the money supply by 9% per year, what is the approximate long-run annual inflation rate according to the quantity theory of money?",
+              "choices": [
+                "3%",
+                "6%",
+                "9%",
+                "12%",
+                "27%"
+              ],
+              "key": "B",
+              "rationale": "Using the percentage-change form of the quantity equation, %ΔM + %ΔV ≈ %ΔP + %ΔY → 9% + 0% ≈ %ΔP + 3% → %ΔP ≈ 6%.",
+              "distractorNotes": {
+                "A": "Confuses real GDP growth (3%) with the inflation rate or divides 9% by 3% instead of subtracting.",
+                "C": "Assumes real GDP growth is 0% so all 9% of money growth translates directly into price inflation.",
+                "D": "Adds money growth and real output growth (9% + 3%) instead of subtracting real output growth from money growth.",
+                "E": "Multiplies money growth by real output growth instead of using the additive percentage form %ΔM + %ΔV ≈ %ΔP + %ΔY."
+              },
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION"
+              ]
+            },
+            {
+              "id": "mac-u5-mc09",
+              "prompt": "What does the classical principle of long-run money neutrality state about a permanent 10% increase in the money supply once all prices and wages have adjusted?",
+              "choices": [
+                "The price level and nominal wages rise by 10%, while real GDP and the natural rate of unemployment remain unchanged.",
+                "Real GDP rises permanently by 10% while the aggregate price level stays anchored at its pre-expansion level.",
+                "The real interest rate falls permanently to zero while nominal wages remain rigid below equilibrium.",
+                "Both real GDP and the velocity of money rise by 10%, leaving the aggregate price level completely unchanged.",
+                "The natural rate of unemployment falls permanently by half as firms enjoy permanently wider profit margins."
+              ],
+              "key": "A",
+              "rationale": "Long-run neutrality of money means changes in the money supply alter nominal variables (price level, nominal GDP, nominal wages) proportionally in the long run without changing real variables (real GDP, real wages, natural unemployment).",
+              "distractorNotes": {
+                "B": "Money growth affects nominal variables in the long run, not real potential output (LRAS).",
+                "C": "Nominal wages adjust fully in the long run, and real interest rates return to levels set by real saving and investment.",
+                "D": "Long-run neutrality holds that velocity and real GDP do not permanently respond to money supply changes; prices adjust instead.",
+                "E": "When nominal wages rise by 10% alongside prices, temporary profit-margin gains vanish and unemployment returns to NRU."
+              },
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION"
+              ]
+            },
+            {
+              "id": "mac-u5-mc10",
+              "prompt": "When a national government finances a large expansionary budget deficit by issuing Treasury bonds in the domestic loanable funds market, how does crowding out occur?",
+              "choices": [
+                "Higher government spending directly lowers real interest rates, discouraging households from saving in commercial banks.",
+                "Higher personal tax rates shrink disposable income immediately, preventing consumers from purchasing imported goods.",
+                "Higher government borrowing shifts the demand for loanable funds leftward, eliminating private credit availability.",
+                "The central bank buys every newly issued government bond, pushing inflation to zero and halting factory output.",
+                "Higher government borrowing raises real interest rates, which reduces interest-sensitive private business investment."
+              ],
+              "key": "E",
+              "rationale": "Government deficit borrowing increases demand for loanable funds (or lowers public saving, shifting S_{LF} left), driving up the real interest rate r and reducing ('crowding out') private capital investment I.",
+              "distractorNotes": {
+                "A": "Deficit borrowing pushes real interest rates UP, not down; private investment falls because borrowing becomes more expensive.",
+                "B": "Crowding out results from deficit borrowing pushing up real interest rates in loanable funds, not from higher personal tax rates.",
+                "C": "Government deficit borrowing increases total credit demand (D_{LF} shifts right) or reduces national saving (S_{LF} shifts left).",
+                "D": "Central-bank bond purchases expand the money supply (monetizing debt) and raise inflation, the opposite of market crowding out."
+              },
+              "topics": [
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT"
+              ]
+            },
+            {
+              "id": "mac-u5-mc11",
+              "prompt": "At the start of Year 1, a country's cumulative national debt is $2,400 billion. Over the next three fiscal years, the government runs a $180 billion budget deficit in Year 1, a $60 billion budget surplus in Year 2, and a $120 billion budget deficit in Year 3. What is the national debt at the end of Year 3?",
+              "choices": [
+                "$2,160 billion",
+                "$2,400 billion",
+                "$2,520 billion",
+                "$2,580 billion",
+                "$2,640 billion"
+              ],
+              "key": "E",
+              "rationale": "National debt is a stock equal to accumulated deficits minus surpluses: $2,400B + $180B − $60B + $120B = $2,640 billion.",
+              "distractorNotes": {
+                "A": "Subtracts deficits and adds the surplus instead of adding deficits and subtracting the surplus from national debt.",
+                "B": "Assumes annual deficits and surpluses have no cumulative effect on the outstanding stock of national debt.",
+                "C": "Omits the Year 3 deficit of $120 billion, stopping after Year 2 ($2,400B + $180B − $60B).",
+                "D": "Adds only the Year 1 deficit ($180B) while miscalculating the Year 2 surplus and Year 3 deficit."
+              },
+              "topics": [
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT"
+              ]
+            },
+            {
+              "id": "mac-u5-mc12",
+              "prompt": "Why can persistent deficit-driven crowding out reduce an economy's long-run rate of economic growth?",
+              "choices": [
+                "Higher real interest rates immediately reduce the natural rate of unemployment by forcing discouraged workers into jobs.",
+                "Budget deficits permanently shrink the central bank's money supply every year, causing continuous price deflation.",
+                "Higher government deficits shift the short-run aggregate supply curve rightward indefinitely without raising output.",
+                "Higher real interest rates cut private capital investment, slowing physical capital accumulation and future LRAS growth.",
+                "Persistent deficits force households to reduce their marginal propensity to save to zero across all income brackets."
+              ],
+              "key": "D",
+              "rationale": "Private investment builds factories, equipment, and productive technology. When deficit financing pushes real interest rates higher and crowds out private investment, the capital stock grows more slowly, slowing future rightward shifts of LRAS.",
+              "distractorNotes": {
+                "A": "Crowding out operates through slower private investment and capital formation, not by lowering the natural rate of unemployment.",
+                "B": "Fiscal deficits do not automatically shrink the money supply or produce deflation; they raise real interest rates in loanable funds.",
+                "C": "Crowding out dampens future LRAS growth by reducing capital investment rather than shifting SRAS rightward.",
+                "E": "Private saving responds positively to higher real interest rates along S_{LF}, yet total private investment still declines."
+              },
+              "topics": [
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT",
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            },
+            {
+              "id": "mac-u5-mc13",
+              "prompt": "Which government policy is most likely to promote long-run economic growth by shifting the long-run aggregate supply (LRAS) curve rightward?",
+              "choices": [
+                "Funding STEM job-training grants and offering investment tax credits for new industrial automation equipment",
+                "Increasing personal income taxes on household savings interest while reducing public bridge maintenance",
+                "Issuing one-time cash rebates solely for immediate restaurant dining during an inflationary boom",
+                "Imposing strict import quotas on foreign industrial machinery and semiconductor manufacturing tools",
+                "Raising interest on reserve balances (IORB) sharply to cool short-run household consumption spending"
+              ],
+              "key": "A",
+              "rationale": "Job-training grants build human capital and investment tax credits stimulate physical capital accumulation — both expand labor productivity and shift LRAS rightward (and PPC outward).",
+              "distractorNotes": {
+                "B": "Taxing saving discourages capital formation and neglecting public infrastructure erodes productivity, hindering LRAS growth.",
+                "C": "One-time consumption rebates temporarily boost short-run AD without expanding capital, human capital, or technology.",
+                "D": "Restricting access to productive capital goods raises business costs and slows productivity growth.",
+                "E": "Raising IORB is contractionary monetary policy aimed at short-run AD inflation control, not expanding long-run capacity."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            },
+            {
+              "id": "mac-u5-mc14",
+              "prompt": "Economists measure sustained improvement in a nation's average living standards over decades primarily by tracking growth in which indicator?",
+              "choices": [
+                "The annual federal budget surplus measured as a percentage of total consumer imports",
+                "Nominal GDP driven primarily by rising aggregate price levels and rapid M1 growth",
+                "Real GDP per capita driven by rising output per worker (labor productivity)",
+                "The Consumer Price Index measured against a fixed 1980 market basket of household goods",
+                "The velocity of money circulating through commercial bank reserve accounts each quarter"
+              ],
+              "key": "C",
+              "rationale": "Sustained gains in living standards require growth in real GDP per capita, which in the long run depends fundamentally on labor productivity (real output per hour worked).",
+              "distractorNotes": {
+                "A": "A budget surplus alone does not measure average output or consumption available per resident.",
+                "B": "Nominal GDP rises with pure inflation without increasing actual goods and services per person.",
+                "D": "CPI tracks consumer inflation rather than real production or living standards per person.",
+                "E": "Velocity reflects payment habits and money turnover rather than real living standards."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            },
+            {
+              "id": "mac-u5-mc15",
+              "prompt": "If a nation's workforce stays constant in size while firms invest heavily in robotics and workers complete advanced technical certifications, how do both the production possibilities curve (PPC) and the AD-AS model depict this long-run change?",
+              "choices": [
+                "The economy moves from inside the PPC to the frontier while AD shifts rightward along fixed LRAS.",
+                "The PPC shifts outward and the LRAS curve shifts rightward.",
+                "The PPC shifts inward while SRAS shifts leftward due to temporary training absences from factories.",
+                "Only AD shifts rightward while both the PPC and LRAS remain fixed because total labor hours did not rise.",
+                "The PPC rotates inward along the consumer-goods axis while LRAS becomes horizontal at full employment."
+              ],
+              "key": "B",
+              "rationale": "Accumulating physical capital (robotics) and human capital (technical certifications) increases output per worker, expanding potential real GDP — represented by an outward shift of the PPC and a rightward shift of vertical LRAS.",
+              "distractorNotes": {
+                "A": "Moving to the frontier eliminates cyclical unemployment in the short run, whereas higher physical and human capital expand potential capacity itself.",
+                "C": "Gains in physical capital (robotics) and human capital (certifications) expand long-run capacity outward.",
+                "D": "Even with constant labor hours, more physical capital per worker and higher human capital raise productivity and shift PPC/LRAS outward.",
+                "E": "LRAS remains vertical at the new higher potential output Y_{f2}, and the PPC shifts outward."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 42,
+          "calculator": "four-function",
+          "directions": "Answer Question 1 (Long, 10 points) and Question 2 (Short, 5 points). Label all loanable funds, Phillips curve, and AD-AS graphs completely.",
+          "items": [
+            {
+              "id": "mac-u5-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT",
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG",
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS"
+              ],
+              "prompt": "The economy of Nordland is initially operating at full-employment long-run equilibrium with a balanced government budget, actual unemployment equal to its natural rate u_n, and actual inflation equal to expected inflation π_1. Parliament now enacts a large, deficit-financed increase in government purchases with no change in tax rates.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw correctly labeled side-by-side graphs of (i) the market for loanable funds and (ii) the short-run and long-run Phillips curves for Nordland. Show the initial equilibria: (Q_1, r_1) in loanable funds, and point A (u_n, π_1) on SRPC_1 and LRPC.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled loanable funds graph (Real Interest Rate vs. Quantity of Loanable Funds) with upward S_{LF}, downward D_{LF1}, and equilibrium (Q_1, r_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled Phillips curve graph (Inflation Rate vs. Unemployment Rate) with vertical LRPC at u_n, downward SRPC_1, and initial point A at their intersection (u_n, π_1)."
+                    }
+                  ],
+                  "answer": "See initial curves in completed side-by-side graph (mac-u5-f2): loanable funds at (Q_1, r_1) and Phillips curve at point A (u_n, π_1) on SRPC_1 and LRPC.",
+                  "steps": [
+                    "Left panel: label Real Interest Rate and Quantity of Loanable Funds; plot S_{LF} and D_{LF1} intersecting at (Q_1, r_1).",
+                    "Right panel: label Inflation Rate and Unemployment Rate; plot vertical LRPC at u_n and downward SRPC_1 intersecting at point A (u_n, π_1)."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u5-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "On your loanable funds graph, show the effect of Nordland's deficit-financed government spending on the equilibrium real interest rate (labeling the new rate r_2). Explain how this change causes crowding out of private investment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts demand for loanable funds rightward from D_{LF1} to D_{LF2} (or equivalently shifts S_{LF} leftward due to lower public saving), raising the equilibrium real interest rate from r_1 to r_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the higher real interest rate increases the cost of borrowing for businesses, causing firms to cancel or scale back private capital investment projects (crowding out)."
+                    }
+                  ],
+                  "answer": "Government deficit borrowing shifts D_{LF1} rightward to D_{LF2} (or lowers national saving, shifting S_{LF} left), raising the equilibrium real interest rate from r_1 to r_2. The higher real interest rate raises borrowing costs, crowding out private business investment.",
+                  "steps": [
+                    "Deficit borrowing → D_{LF} shifts right (mac-u5-f2) → real interest rate rises (r_1 → r_2).",
+                    "Higher real interest rate → lower private investment spending I (crowding out)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Assume the net aggregate demand increase from the fiscal stimulus outweighs crowding out in the short run. On your Phillips curve graph, label point B to show the short-run effect of the stimulus on inflation and unemployment, and state how actual unemployment compares with u_n.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Plots point B up and to the left along SRPC_1 relative to point A, showing higher inflation (π_2 > π_1) and lower unemployment (u_2 < u_n)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that actual unemployment u_2 is now strictly below the natural rate u_n."
+                    }
+                  ],
+                  "answer": "Net rightward AD shift moves Nordland up and left along SRPC_1 from point A to point B (u_2, π_2), where inflation rises above π_1 and actual unemployment u_2 falls below the natural rate u_n.",
+                  "steps": [
+                    "Rightward AD shift → higher PL (inflation ↑) and higher real GDP (unemployment ↓) → movement up-left along SRPC_1 to point B."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose Nordland's policymakers take no further action. On your Phillips curve graph, show how Nordland returns to long-run equilibrium at point C, labeling any shifted curve SRPC_2, and explain the mechanism driving this shift.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts SRPC_1 upward/rightward to SRPC_2, intersecting vertical LRPC at point C (u_n, π_3) with higher inflation π_3 > π_1 and unemployment back at u_n."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that workers and firms revise expected inflation upward (and bid up nominal wages in tight labor markets), shifting SRAS left and SRPC rightward until unemployment returns to u_n at a permanently higher inflation rate."
+                    }
+                  ],
+                  "answer": "Tight labor markets and higher realized inflation cause households and firms to raise expected inflation and negotiate higher nominal wages. Higher expected inflation shifts SRPC_1 rightward to SRPC_2 until Nordland reaches long-run equilibrium at point C on LRPC (unemployment back at u_n, inflation permanently higher at π_3).",
+                  "steps": [
+                    "Expected inflation rises & nominal wages climb → SRAS shifts left → SRPC shifts right (SRPC_1 → SRPC_2).",
+                    "Long-run equilibrium moves to point C on LRPC at (u_n, π_3)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose instead that right after Parliament passed the deficit-financed spending increase, Nordland's central bank acted to prevent inflation from rising above π_1 by raising its policy interest rate. State the combined effect of both policies on (i) Nordland's real interest rate and (ii) long-run capital formation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the real interest rate unambiguously increases (even more strongly), since both fiscal deficit borrowing and contractionary monetary policy push interest rates upward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that long-run capital formation decreases (slows down) because sharply higher real interest rates strongly crowd out private business investment."
+                    }
+                  ],
+                  "answer": "(i) Real interest rates unambiguously increase sharply because both deficit borrowing and contractionary monetary policy push rates upward. (ii) Long-run physical capital formation slows because the sharply higher real interest rate heavily crowds out private capital investment.",
+                  "steps": [
+                    "Expansionary fiscal + contractionary monetary → double upward push on r.",
+                    "Higher r → lower I → slower capital accumulation and slower LRAS growth."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-u5-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION",
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ],
+              "prompt": "The economy of Solaria is operating in long-run full-employment equilibrium with money supply M = $500 billion, velocity of money V = 4, and aggregate price level P = 2.0.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the quantity equation of exchange (M × V = P × Y), calculate Solaria's nominal GDP and real GDP (Y). Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates nominal GDP = M × V = $500 billion × 4 = $2,000 billion."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates real GDP Y = $2,000 billion / 2.0 = 1,000 billion units (or $1,000 billion in base-year dollars)."
+                    }
+                  ],
+                  "answer": "Nominal GDP = $2,000 billion; real GDP Y = 1,000 billion (in base-year dollars).",
+                  "steps": [
+                    "Nominal GDP = P × Y = M × V = $500B × 4 = $2,000 billion.",
+                    "Real GDP Y = Nominal GDP / P = $2,000B / 2.0 = 1,000 billion."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose Solaria's central bank increases the money supply by 10% (to $550 billion) while velocity remains constant at 4 and real GDP remains fixed at its full-employment level in the long run. Calculate the new long-run aggregate price level and the percentage rate of inflation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates new price level P_2 = ($550B × 4) / 1,000B = 2.20 and states the inflation rate is 10%."
+                    }
+                  ],
+                  "answer": "New price level P_2 = ($550B × 4) / 1,000B = 2.20, representing a 10% increase in the price level (10% inflation).",
+                  "steps": [
+                    "P_2 = (550 × 4) / 1,000 = 2.20; %ΔP = (2.20 − 2.00)/2.00 = 10% (matching %ΔM)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Now assume instead that Solaria holds its money supply constant while adopting a nationwide investment tax credit and expanding vocational engineering schools. Draw a correctly labeled AD-AS graph showing the long-run effect of these supply-side policies on potential output (labeling LRAS_1, LRAS_2, Y_{f1}, Y_{f2}) and explain why real GDP per capita rises.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph shifting vertical LRAS rightward from LRAS_1 (Y_{f1}) to LRAS_2 (Y_{f2}) (and SRAS_1 rightward to SRAS_2), showing higher full-employment real GDP."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the investment tax credit builds physical capital and vocational schools build human capital, raising labor productivity (output per worker) and expanding real GDP per capita."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-u5-f3): LRAS_1 shifts rightward to LRAS_2 (and SRAS_1 shifts right to SRAS_2), increasing full-employment output from Y_{f1} to Y_{f2}. Greater physical capital per worker and higher human capital raise labor productivity, increasing real GDP per capita.",
+                  "steps": [
+                    "Draw AD-AS with LRAS_1 → LRAS_2 and SRAS_1 → SRAS_2.",
+                    "Connect physical capital + human capital → higher output per worker → higher real GDP per capita."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u5-f3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

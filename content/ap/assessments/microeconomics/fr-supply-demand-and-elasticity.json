@@ -1,0 +1,257 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "fr-supply-demand-and-elasticity",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Supply, Demand, Elasticity, and Welfare",
+  "author": "mic-fr-author",
+  "directions": "This workshop pairs 1 Long free-response question (10 points, 30 minutes) and 2 Short free-response questions (5 points, 15 minutes each) for 20 raw points in 60 minutes, matching AP® Microeconomics Section II pacing. A four-function calculator is permitted; no formula sheet is provided. Totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "mic-fr-supply-demand-and-elasticity-f1",
+      "alt": "Domestic solar water heater market under free trade with Quantity from 0 to 100 units and Price from $0 to $65. Domestic demand runs from (0, 60) through (50, 35) and (80, 20). Domestic supply runs from (0, 10) through (20, 20) and (50, 35). A dashed horizontal world price line P_w = $20 sits below autarky equilibrium.",
+      "caption": "Domestic solar water heater market at world price P_w = $20"
+    },
+    {
+      "id": "mic-fr-supply-demand-and-elasticity-f2",
+      "alt": "Completed answer graph for the domestic solar water heater market after a $5 import tariff raising price to P_t = $25: domestic supply increases to 30, domestic demand falls to 70, shaded Tariff rectangle spans Q = 30 to 70 between $20 and $25, and two shaded DWL triangles span [20, 30] and [70, 80].",
+      "caption": "Answer model for Question 1: post-tariff price, tariff revenue, and deadweight loss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 60,
+          "calculator": "four-function",
+          "directions": "Answer all 3 free-response questions (1 Long, 2 Short). Show every welfare-geometry and midpoint calculation clearly.",
+          "items": [
+            {
+              "id": "mic-fr-supply-demand-and-elasticity-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.2.INTERNATIONAL_TRADE_TARIFFS",
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ],
+              "prompt": "The figure above shows the small open domestic market for solar water heaters, where domestic demand is P = 60 − 0.5Q and domestic supply is P = 10 + 0.5Q (quantity in units per month, price in dollars per unit). Autarky equilibrium sits at Q* = 50 and P* = $35. Under free trade, the country takes the world price P_w = $20 as given.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Under free trade at P_w = $20, calculate: (i) the quantity of imports, (ii) domestic consumer surplus, and (iii) domestic producer surplus. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates free-trade imports as Q_d − Q_s = 80 − 20 = 60 units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates free-trade domestic CS = 0.5 × ($60 − $20) × 80 = $1,600 and PS = 0.5 × ($20 − $10) × 20 = $100."
+                    }
+                  ],
+                  "answer": "(i) Imports = 60 units (80 − 20). (ii) Free-trade CS = $1,600. (iii) Free-trade PS = $100.",
+                  "steps": [
+                    "At P_w = $20: Q_d = (60 − 20)/0.5 = 80, Q_s = (20 − 10)/0.5 = 20 → imports = 60.",
+                    "CS = 0.5 × ($60 − $20) × 80 = $1,600; PS = 0.5 × ($20 − $10) × 20 = $100."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Now suppose the government enacts a $5 per-unit import tariff, raising the domestic price to P_t = $25. Draw a correctly labeled graph showing P_w = $20, P_t = $25, the new domestic supply and demand quantities, and shaded regions for Tariff Revenue and both Deadweight Loss (DWL) triangles.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws P_t = $25 above P_w = $20 and identifies Q_s = 30 and Q_d = 70 at $25."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly shades the Tariff Revenue rectangle on [30, 70] × [$20, $25]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly shades both DWL triangles on [20, 30] and [70, 80] between $20 and $25."
+                    }
+                  ],
+                  "answer": "Graph showing P_t = $25 intersecting S_dom at 30 and D_dom at 70, shaded Tariff rectangle [30, 70] × [$20, $25], and two shaded DWL triangles on [20, 30] and [70, 80] (see answer figure).",
+                  "steps": [
+                    "At P_t = $25: Q_s = (25 − 10)/0.5 = 30 and Q_d = (60 − 25)/0.5 = 70.",
+                    "Shade Tariff rectangle (width 40, height $5) and both side DWL triangles."
+                  ],
+                  "answerFigureIds": [
+                    "mic-fr-supply-demand-and-elasticity-f2"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate each of the following under the $5 tariff: (i) government tariff revenue, (ii) the change in domestic producer surplus, and (iii) total deadweight loss. Show your work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates tariff revenue as $5 × (70 − 30) = $200."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates new PS = 0.5 × ($25 − $10) × 30 = $225, an increase of $225 − $100 = +$125."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates total DWL = 0.5 × $5 × (30 − 20) + 0.5 × $5 × (80 − 70) = $25 + $25 = $50."
+                    }
+                  ],
+                  "answer": "(i) Tariff revenue = $200. (ii) Domestic producer surplus rises by $125 (from $100 to $225). (iii) Total deadweight loss = $50.",
+                  "steps": [
+                    "Post-tariff imports = 70 − 30 = 40 → tariff revenue = $5 × 40 = $200.",
+                    "PS rises from $100 to 0.5 × $15 × 30 = $225 (gain = +$125).",
+                    "DWL = 0.5 × $5 × 10 (production) + 0.5 × $5 × 10 (consumption) = $50."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose instead of a $5 tariff, the government imposed an import quota strictly capping imports at 40 units per month and gave import licenses away free to foreign exporters. Compare domestic price, domestic producer surplus, and domestic national welfare under this quota versus the $5 tariff.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that domestic price ($25) and domestic producer surplus ($225) are identical under both policies because both restrict imports to 40 units."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that domestic national welfare is $200 LOWER under the free foreign-allocated quota because the $200 quota rent flows to foreign license holders rather than domestic government tariff revenue."
+                    }
+                  ],
+                  "answer": "Domestic price ($25) and domestic producer surplus ($225) are identical because imports are 40 units in both cases. However, domestic total welfare is $200 lower under the free foreign-held quota because the $200 rectangle becomes foreign quota rent instead of domestic government revenue.",
+                  "steps": [
+                    "Same import volume (40) → identical domestic P = $25, Q_s = 30, Q_d = 70, CS = $1,225, PS = $225.",
+                    "Tariff keeps $200 at home as government revenue; free foreign quota transfers that $200 abroad."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "mic-fr-supply-demand-and-elasticity-f1"
+              ]
+            },
+            {
+              "id": "mic-fr-supply-demand-and-elasticity-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS",
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ],
+              "prompt": "Answer both parts below concerning demand elasticity and consumer marginal optimization.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "A science museum raises adult admission from $16 to $24, and daily attendance drops from 125 visitors to 75 visitors. Using the midpoint formula, calculate |E_d| and determine whether total admission revenue increased or decreased. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes midpoint %ΔQ = −50/100 = −50% and %ΔP = +8/20 = +40%, yielding |E_d| = 1.25."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows total revenue decreased by $200 (from $2,000 to $1,800), confirming elastic demand (|E_d| > 1)."
+                    }
+                  ],
+                  "answer": "|E_d| = 1.25 (elastic). Total revenue falls by $200, from $2,000 ($16 × 125) to $1,800 ($24 × 75).",
+                  "steps": [
+                    "Midpoint %ΔQ = −50/100 = −0.50; midpoint %ΔP = +8/20 = +0.40 → |E_d| = 0.50/0.40 = 1.25.",
+                    "TR falls from $16 × 125 = $2,000 to $24 × 75 = $1,800 (−$200)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Inside the museum, Aria has a $20 budget to spend on IMAX films ($5 each) and café snacks ($2.50 each) with marginal utilities: IMAX films = [50, 35, 20, 10] and café snacks = [30, 20, 15, 10]. Determine Aria's utility-maximizing bundle and maximum total utility. Show your MU/P table.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes MU/P values correctly: films = [10, 7, 4, 2] and snacks = [12, 8, 6, 4]."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies optimal bundle as 2 IMAX films ($10) and 4 café snacks ($10), exhausting $20."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates maximum total utility as (50 + 35) + (30 + 20 + 15 + 10) = 85 + 75 = 160 utils."
+                    }
+                  ],
+                  "answer": "Optimal bundle: 2 IMAX films and 4 café snacks ($10 + $10 = $20). Maximum total utility = 85 + 75 = 160 utils.",
+                  "steps": [
+                    "MU/P: Films ($5) = 10, 7, 4, 2; Snacks ($2.50) = 12, 8, 6, 4.",
+                    "Pick sequentially until $20 is exhausted: snack 1 ($2.50), film 1 ($7.50), snack 2 ($10), film 2 ($15), snack 3 ($17.50), snack 4 ($20).",
+                    "Sum utilities: (50 + 35) + (30 + 20 + 15 + 10) = 160 utils."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-fr-supply-demand-and-elasticity-fr3",
+              "type": "SHORT",
+              "topics": [
+                "MIC.1.COMPARATIVE_ADVANTAGE_TRADE",
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL"
+              ],
+              "prompt": "Answer both parts below concerning trade specialization and price ceilings.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Aurelia requires 6 labor hours to craft 1 camera lens and 3 hours to build 1 tripod; Boreal requires 8 labor hours per lens and 8 hours per tripod. Identify which country has comparative advantage in camera lenses and propose one mutually beneficial terms of trade for 1 lens. Show opportunity costs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Aurelia's OC of 1 lens = 6/3 = 2 tripods and Boreal's OC of 1 lens = 8/8 = 1 tripod, identifying Boreal as holding comparative advantage in lenses."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes any terms of trade strictly between 1 and 2 tripods per lens (for example, 1.5 tripods per lens)."
+                    }
+                  ],
+                  "answer": "Boreal holds comparative advantage in lenses (OC = 1 tripod < Aurelia's 2 tripods). Any trade strictly between 1 and 2 tripods per lens (e.g., 1 lens for 1.5 tripods) benefits both.",
+                  "steps": [
+                    "Input rule: OC(lens) = hours(lens) ÷ hours(tripod) → Aurelia = 6/3 = 2 tripods; Boreal = 8/8 = 1 tripod.",
+                    "Acceptable range for 1 lens is (1, 2) tripods."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Separately, in a competitive rental-bike market with demand P = 50 − 0.5Q and supply P = 10 + 0.5Q (equilibrium Q* = 40, P* = $30), the city enacts a binding price ceiling of $20. Calculate the resulting shortage, the marginal buyer valuation at the traded quantity, and deadweight loss.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Q_s = 20 and Q_d = 60 at $20, giving a shortage of 40 bikes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates buyer willingness to pay on demand at Q = 20 as P_D(20) = 50 − 0.5(20) = $40."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates DWL = 0.5 × ($40 − $20) × (40 − 20) = $200."
+                    }
+                  ],
+                  "answer": "Shortage = 40 bikes (Q_d = 60, Q_s = 20). Marginal buyer valuation at Q = 20 is $40. Deadweight loss = 0.5 × ($40 − $20) × (40 − 20) = $200.",
+                  "steps": [
+                    "At P = $20: Q_s = (20 − 10)/0.5 = 20; Q_d = (50 − 20)/0.5 = 60 → shortage = 40.",
+                    "At Q = 20: P_D(20) = $40 → DWL = 0.5 × ($40 − $20) × (40 − 20) = $200."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

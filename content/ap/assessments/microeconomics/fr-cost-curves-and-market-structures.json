@@ -1,0 +1,276 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "fr-cost-curves-and-market-structures",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Cost Curves and Market Structures",
+  "author": "mic-fr-author",
+  "directions": "This workshop pairs 1 Long free-response question (10 points, 30 minutes) and 2 Short free-response questions (5 points, 15 minutes each) for 20 raw points in 60 minutes, matching AP® Microeconomics Section II pacing. A four-function calculator is permitted; no formula sheet is provided. Totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "mic-fr-cost-curves-and-market-structures-f1",
+      "alt": "Completed answer side-by-side perfect competition diagram for Almond Milk. Left panel shows market D intersecting S_1 at (80, $24) and dashed leftward-shifted S_2 at (50, $39). Right panel shows dairy MC cutting AVC at (3, $15) and ATC at (5, $39), horizontal MR_1 at $24 with shaded SR Loss box up to ATC = $41 at q = 4, and dashed MR_2 shifted up to $39.",
+      "caption": "Answer model for Question 1: Almond Milk short-run loss and long-run exit"
+    },
+    {
+      "id": "mic-fr-cost-curves-and-market-structures-f2",
+      "alt": "Completed answer natural monopoly graph for Regional Electric Grid showing D from (0, 90), dashed MR to (45, 0), horizontal MC at $10, declining ATC passing through (40, 40), (60, 30), and (80, 25), unregulated output (40, $50), fair-return (60, $30), socially optimal (80, $10), and shaded unregulated DWL triangle.",
+      "caption": "Answer model for Question 2: unregulated, fair-return, and socially optimal natural monopoly pricing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 60,
+          "calculator": "four-function",
+          "directions": "Answer all 3 free-response questions (1 Long, 2 Short). Label every axis, cost curve, profit/loss rectangle, and payoff comparison clearly.",
+          "items": [
+            {
+              "id": "mic-fr-cost-curves-and-market-structures-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG",
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ],
+              "prompt": "The market for unsweetened almond milk is perfectly competitive and constant-cost. Currently the market is in short-run equilibrium at P_1 = $24 per case and market quantity Q_1 = 80 thousand cases. At $24, a typical dairy maximizes profit (minimizes loss) at q_1 = 4 thousand cases, where AVC = $16 and ATC = $41. Minimum AVC is $15 (at q = 3), and minimum ATC is $39 (at q = 5).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw correctly labeled side-by-side graphs for the almond milk market and a typical dairy showing initial equilibrium P_1 = $24, Q_1 = 80, the dairy's MR_1, MC, ATC, AVC, output q_1 = 4, and the shaded short-run economic loss rectangle.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws market graph with D and S_1 intersecting at (80, $24)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws firm graph with horizontal MR_1 = $24 linked from market, rising MC cutting min AVC at (3, $15) and min ATC at (5, $39), and q_1 = 4 where MR_1 = MC."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shades the short-run loss rectangle between P_1 = $24 and ATC = $41 across q = 0 to q = 4."
+                    }
+                  ],
+                  "answer": "Side-by-side market (D, S_1 at Q_1 = 80, P_1 = $24) and dairy (horizontal MR_1 = $24, MC cutting min AVC at (3, $15) and min ATC at (5, $39), shaded loss box from $24 to $41 over q = 0 to 4; see answer figure).",
+                  "steps": [
+                    "Plot market equilibrium at (80, $24) and project horizontal MR_1 = $24 to the firm panel.",
+                    "Draw U-shaped AVC and ATC cut by MC at their minimums; shade loss box between $24 and $41."
+                  ],
+                  "answerFigureIds": [
+                    "mic-fr-cost-curves-and-market-structures-f1"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the dairy's short-run operating loss and total fixed cost (in thousands of dollars), and verify whether the dairy should operate or shut down at P_1 = $24.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates operating loss as ($24 − $41) × 4 = −$68 thousand and total fixed cost as ($41 − $16) × 4 = $100 thousand."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes the dairy should operate in the short run because $68 thousand < $100 thousand (equivalently, P = $24 > AVC = $16)."
+                    }
+                  ],
+                  "answer": "Operating loss = $68 thousand; fixed cost = $100 thousand. The dairy should continue operating in the short run because P ($24) > AVC ($16), losing $68 thousand instead of $100 thousand.",
+                  "steps": [
+                    "Loss = ($24 − $41) × 4 = −$68 thousand; FC = ($41 − $16) × 4 = $100 thousand.",
+                    "Since −$68k beats −$100k, keep operating in the short run."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Show and explain the complete long-run transition on your side-by-side graphs (labeling S_2, Q_2, P_2, MR_2, and q_2).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that losses trigger exit, shifting market supply leftward from S_1 to S_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows market price rising from $24 to P_2 = $39 and market quantity falling from Q_1 = 80 to a lower quantity Q_2 < 80."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows firm MR shifting upward to MR_2 = $39, intersecting MC at minimum ATC (q_2 = 5 thousand cases) for $0 economic profit."
+                    }
+                  ],
+                  "answer": "Losses cause dairies to exit, shifting S_1 leftward to S_2. Market quantity falls from Q_1 = 80 thousand cases to a lower long-run quantity Q_2 < 80, and market price rises to P_2 = $39. Each surviving dairy shifts MR up to MR_2 = $39 and expands to q_2 = 5 thousand cases at minimum ATC ($39), earning $0 economic profit.",
+                  "steps": [
+                    "Exit shifts S_1 → S_2 left, raising P to $39 and lowering market Q.",
+                    "Firm MR rises to $39, reaching min ATC at q_2 = 5 with zero economic profit."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose instead that almond milk had been an INCREASING-cost industry rather than a constant-cost industry. Explain how the new long-run equilibrium price after exit would compare with $39.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States the new long-run price would be strictly LOWER than $39."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that firm exit reduces industry demand for specialized almond inputs, lowering input prices and shifting every surviving dairy's minimum ATC below $39."
+                    }
+                  ],
+                  "answer": "In an increasing-cost industry, exit reduces demand for specialized inputs (such as raw almonds), lowering input prices and shifting surviving dairies' ATC curves downward so the new long-run zero-profit price sits strictly below $39.",
+                  "steps": [
+                    "Increasing-cost industry: contraction lowers input prices → ATC shifts down → long-run P < $39."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-fr-cost-curves-and-market-structures-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.4.NATURAL_MONOPOLY_REGULATION",
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ],
+              "prompt": "Regional Electric Grid is a natural monopoly facing demand P = 90 − Q (MR = 90 − 2Q), constant marginal cost MC = $10, and fixed cost FC = $1,200 (so ATC = 1,200/Q + 10), where Q is megawatt-hours.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled graph showing D, MR, MC, and ATC, and identify the price and quantity under: (i) unregulated monopoly, (ii) fair-return regulation (P = ATC), and (iii) socially optimal regulation (P = MC). Shade the unregulated deadweight loss.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws D, MR, horizontal MC = $10, and declining ATC above MC, shading the unregulated DWL triangle between Q = 40 and Q = 80."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates unregulated (Q_m = 40, P_m = $50), fair-return (Q_fr = 60, P_fr = $30), and socially optimal (Q_so = 80, P_so = $10)."
+                    }
+                  ],
+                  "answer": "Unregulated: Q = 40, P = $50; Fair-return: Q = 60, P = $30; Socially optimal: Q = 80, P = $10 (see answer figure).",
+                  "steps": [
+                    "Unregulated MR = MC: 90 − 2Q = 10 → Q = 40, P = $50.",
+                    "Fair-return P = ATC: 90 − Q = 1,200/Q + 10 → Q^2 − 80Q + 1,200 = 0 → Q = 60, P = $30.",
+                    "Socially optimal P = MC: 90 − Q = 10 → Q = 80, P = $10."
+                  ],
+                  "answerFigureIds": [
+                    "mic-fr-cost-curves-and-market-structures-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the unregulated deadweight loss and the minimum lump-sum subsidy required if regulators enforce the socially optimal pricing equilibrium you identified in part (a)(iii).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates unregulated DWL = 0.5 × ($50 − $10) × (80 − 40) = $800."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ATC(80) = $25 and minimum lump-sum subsidy = ($25 − $10) × 80 = $1,200."
+                    }
+                  ],
+                  "answer": "Unregulated DWL = $800. At Q = 80, ATC = $25 and P = $10, so the utility needs a $1,200 lump-sum subsidy to cover its loss.",
+                  "steps": [
+                    "DWL = 0.5 × ($50 − $10) × (80 − 40) = $800.",
+                    "ATC(80) = 1,200/80 + 10 = $25 → loss = ($25 − $10) × 80 = $1,200."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "State whether the fair-return pricing equilibrium you identified in part (a)(ii) achieves allocative efficiency, and justify your answer.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States NO because at Q = 60, P = $30 strictly exceeds MC = $10, leaving residual deadweight loss of $200."
+                    }
+                  ],
+                  "answer": "No. At fair-return output Q = 60, price ($30) still exceeds marginal cost ($10), leaving a deadweight loss of 0.5 × ($30 − $10) × (80 − 60) = $200.",
+                  "steps": [
+                    "Allocative efficiency requires P = MC; at Q = 60, $30 > $10 so DWL remains."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-fr-cost-curves-and-market-structures-fr3",
+              "type": "SHORT",
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ],
+              "prompt": "Two competing EV-battery manufacturers, BatteryCo and VoltTech, simultaneously choose between launching a Fast-Charge platform or a Standard platform. Annual profit payoffs in millions of dollars appear below as (BatteryCo, VoltTech).\n\n| BatteryCo \\ VoltTech | VoltTech: Fast-Charge | VoltTech: Standard |\n| --- | --- | --- |\n| BatteryCo: Fast-Charge | ($40M, $36M) | ($18M, $44M) |\n| BatteryCo: Standard | ($48M, $14M) | ($24M, $22M) |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine each firm's dominant strategy and the Nash equilibrium, citing exact payoffs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proves Standard dominates for BatteryCo ($48M > $40M vs. Fast-Charge; $24M > $18M vs. Standard)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proves Standard dominates for VoltTech ($44M > $36M vs. Fast-Charge; $22M > $14M vs. Standard) and identifies (Standard, Standard) at ($24M, $22M) as the Nash equilibrium."
+                    }
+                  ],
+                  "answer": "Standard is dominant for both BatteryCo (48 > 40; 24 > 18) and VoltTech (44 > 36; 22 > 14), giving Nash equilibrium (Standard, Standard) at ($24M, $22M).",
+                  "steps": [
+                    "Check rows and columns: Standard strictly beats Fast-Charge for both firms in every scenario.",
+                    "Unique Nash equilibrium is (Standard, Standard) paying ($24M, $22M)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose an emissions standard imposes a $12 million annual penalty exclusively on any firm producing a Standard platform (reducing every Standard payoff for that firm by $12M). Show the revised payoff matrix and find the new Nash equilibrium.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Writes revised payoffs accurately: (Fast, Fast) = ($40M, $36M); (Fast, Std) = ($18M, $32M); (Std, Fast) = ($36M, $14M); (Std, Std) = ($12M, $10M)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Fast-Charge as dominant for both firms (BatteryCo: 40 > 36, 18 > 12; VoltTech: 36 > 32, 14 > 10) and (Fast-Charge, Fast-Charge) as the new Nash equilibrium."
+                    }
+                  ],
+                  "answer": "Revised payoffs: (Fast, Fast) = ($40M, $36M), (Fast, Std) = ($18M, $32M), (Std, Fast) = ($36M, $14M), (Std, Std) = ($12M, $10M). Fast-Charge dominates for both, shifting Nash equilibrium to (Fast-Charge, Fast-Charge).",
+                  "steps": [
+                    "Subtract $12M from BatteryCo's Standard row (48→36, 24→12) and VoltTech's Standard column (44→32, 22→10).",
+                    "Verify Fast-Charge dominates for both → new Nash equilibrium (Fast-Charge, Fast-Charge)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why a flat $12 million lump-sum tax applied to BOTH strategies instead of only Standard would NOT change the original Nash equilibrium.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that subtracting $12M from every cell leaves every payoff comparison unchanged ($36M > $28M and $12M > $6M), so Standard remains dominant for both firms."
+                    }
+                  ],
+                  "answer": "Subtracting $12M from every cell shifts all payoffs down uniformly without changing any best-response ranking, so Standard remains dominant and (Standard, Standard) remains the Nash equilibrium.",
+                  "steps": [
+                    "Constant shift across all payoffs leaves every inequality unchanged."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

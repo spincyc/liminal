@@ -1,0 +1,496 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Trade, Tariffs, Fiscal Policy, and Economic Change",
+  "author": "ush-mixed-author",
+  "directions": "This timed mixed set contains 20 stimulus-based multiple-choice questions spanning multiple AP® U.S. History periods in 20 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ush-mixed-2-f1",
+      "alt": "Line graph of average U.S. tariff rates on dutiable imports from 1820 to 1932 (U.S. Census and ITC records): 1820 = 45%, 1830 = 62%, 1850 = 26%, 1870 = 47%, 1890 = 49%, 1915 = 27%, 1932 = 53%.",
+      "caption": "Average U.S. tariff rates on dutiable imports across major statutory turning points, 1820–1932."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-mixed-2-s1",
+      "title": "Average U.S. Tariff Rates on Dutiable Imports (1820–1932)",
+      "text": "Examine the line chart illustrating major nineteenth- and early-twentieth-century shifts in U.S. protective tariff policy.",
+      "figureIds": [
+        "ush-mixed-2-f1"
+      ]
+    },
+    {
+      "id": "ush-mixed-2-s2",
+      "title": "Liminal Practice Secondary Source: From British Mercantilism to National Finance",
+      "text": "Note: Original Liminal practice summary spanning Periods 2 and 3.\n\n\"Under British mercantilism, Parliament sought to bind colonial exports tightly to metropolitan shipping and customs revenue. After winning independence, Americans found themselves excluded from protected British West Indian ports while burdened by Revolutionary debt—convincing nationalist statesmen that the new federal Constitution needed exclusive authority to levy tariffs, coin money, and negotiate commercial treaties.\""
+    },
+    {
+      "id": "ush-mixed-2-s3",
+      "title": "Liminal Practice Secondary Source: Free Labor vs. Plantation Capitalism (1844–1865)",
+      "text": "Note: Original Liminal practice summary on Period 5 political economy.\n\n\"On the eve of the Civil War, Northern Republicans argued that a mobile 'free labor' economy allowed diligent wage-earners to save capital and become independent farmers or shopkeepers—an opportunity they feared Southern slavery degraded. Once Southern lawmakers withdrew from Congress in 1861, Republicans swiftly enacted a sweeping national-development agenda linking western farmers, eastern banks, and industrial manufacturers.\""
+    },
+    {
+      "id": "ush-mixed-2-s4",
+      "title": "Liminal Practice Secondary Source: Gold Standard Deflation and Agrarian Revolt (1873–1896)",
+      "text": "Note: Original Liminal practice summary on Period 6 monetary politics.\n\n\"Following the Coinage Act of 1873—which farmers denounced as the 'Crime of '73'—the United States anchored its currency closely to gold reserves. While stable gold dollars reassured European bondholders and eastern financiers, steady price deflation squeezed mortgaged western grain growers and southern cotton tenants, energizing third-party movements demanding flexible paper or silver currency.\""
+    },
+    {
+      "id": "ush-mixed-2-s5",
+      "title": "Data Summary: Major New Deal Economic Agencies and Statutes (1933–1938)",
+      "text": "Selected federal initiatives illustrating the three pillars of Franklin D. Roosevelt's New Deal:\n\n| Year | Agency / Law | Primary Function |\n| --- | --- | --- |\n| 1933 | FDIC (Glass-Steagall Act) | Insured personal bank deposits and separated commercial/investment banking |\n| 1933 | AAA (Agricultural Adjustment Act) | Paid farmers to reduce crop surpluses to lift farm prices |\n| 1934 | SEC (Securities Exchange Act) | Policed Wall Street stock disclosures and curbed margin abuse |\n| 1935 | WPA (Works Progress Administration) | Hired millions directly on public roads, schools, bridges, and arts |\n| 1935 | Wagner Act (NLRA) | Protected workers' right to unionize and bargain collectively |"
+    },
+    {
+      "id": "ush-mixed-2-s6",
+      "title": "Liminal Practice Secondary Source: Postwar Boom and the 1970s Economic Squeeze",
+      "text": "Note: Original Liminal practice summary on Period 8 macroeconomic shifts.\n\n\"Between 1945 and 1970, strong union wages, global dollar dominance under Bretton Woods, and pent-up consumer savings doubled median American family income. During the 1970s, however, rising industrial competition from West Germany and Japan, the end of dollar-gold convertibility in 1971, and twin OPEC oil shocks shattered postwar assumptions and opened the door to conservative market critiques.\""
+    },
+    {
+      "id": "ush-mixed-2-s7",
+      "title": "Liminal Practice Secondary Source: Supply-Side Policies and Global Trade (1980–2010s)",
+      "text": "Note: Original Liminal practice summary on Period 9 economic realignment.\n\n\"From the 1980s onward, bipartisan shifts toward deregulation, free-trade accords, and digitized supply chains lowered consumer prices on imported electronics and clothing while boosting U.S. finance, software, and energy output. Yet recurring financial bubbles—including the 2008 housing crisis—and Rust Belt job losses fueled fierce populist debates over trade and inequality.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-mixed-2-mc01",
+              "stimulusId": "ush-mixed-2-s1",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "Which antebellum constitutional confrontation was directly triggered by the 62% peak duty rate shown for 1830 on the tariff graph?",
+              "choices": [
+                "Shays' Rebellion protesting Massachusetts property foreclosures",
+                "The Whiskey Rebellion challenging federal excise taxes on grain spirits",
+                "South Carolina's Nullification Crisis challenging the 1828 and 1832 tariffs",
+                "The Boston Tea Party protesting British customs duties on East India tea"
+              ],
+              "key": "C",
+              "rationale": "Southern planters labeled the 1828 tariff the 'Tariff of Abominations'; South Carolina declared the 1828 and 1832 tariffs null and void until Jackson's Force Bill and Henry Clay's 1833 Compromise Tariff defused the standoff.",
+              "distractorNotes": {
+                "A": "Shays' Rebellion took place in 1786–1787 under the Articles of Confederation.",
+                "B": "The Whiskey Rebellion occurred in 1794 in western Pennsylvania under George Washington.",
+                "D": "The Boston Tea Party occurred nearly sixty years earlier in 1773 during Period 3."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc02",
+              "stimulusId": "ush-mixed-2-s1",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT"
+              ],
+              "prompt": "Why did average tariff duties drop sharply from 62% in 1830 to 26% in 1850 on the chart?",
+              "choices": [
+                "Compromise and Democratic reductions like the 1846 Walker Tariff lowered duties.",
+                "Whig President Henry Clay repealed federal import taxes to aid British textile mills.",
+                "The Supreme Court declared protective tariffs unconstitutional in Gibbons v. Ogden.",
+                "Northern manufacturers no longer competed with imported European cloth by 1846."
+              ],
+              "key": "A",
+              "rationale": "Clay's 1833 Compromise Tariff stepped rates down gradually, and Democratic President James K. Polk signed the low-duty Walker Tariff (1846) reflecting agrarian export interests.",
+              "distractorNotes": {
+                "B": "Clay never won the presidency, and Whigs consistently supported high protective tariffs rather than low duties.",
+                "C": "Congress retained full constitutional taxing and tariff power; lower duties reflected Southern/Western Democratic majorities.",
+                "D": "Northern textile and iron producers strongly opposed the low Walker Tariff and pressed for higher rates."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc03",
+              "stimulusId": "ush-mixed-2-s1",
+              "topics": [
+                "USH.6.GILDED_AGE_POPULISM",
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR"
+              ],
+              "prompt": "What political alignment explains why average tariff duties stayed near 47%–49% from 1870 through the 1890 McKinley Tariff?",
+              "choices": [
+                "Gilded Age Republicans tied protective tariffs to Northern industry and worker wages.",
+                "Congress abolished the federal income tax in 1890 and needed duties to fund the New Deal.",
+                "European powers forced the U.S. to adopt high tariffs as reparations for the Civil War.",
+                "Southern Populist Democrats raised tariffs to protect rural cotton sharecroppers."
+              ],
+              "key": "A",
+              "rationale": "From the wartime 1861 Morrill Tariff through the 1890 McKinley Tariff, Republicans championed protectionism to shield U.S. factories and finance federal Civil War veterans' pensions.",
+              "distractorNotes": {
+                "B": "The New Deal began forty-three years later in 1933.",
+                "C": "High tariffs were enacted voluntarily by U.S. Republican majorities to nurture domestic manufacturing.",
+                "D": "Southern Democrats and western Populists generally criticized high protective tariffs as a subsidy to eastern 'trusts.'"
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc04",
+              "stimulusId": "ush-mixed-2-s1",
+              "topics": [
+                "USH.7.GREAT_DEPRESSION_NEW_DEAL",
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "How did the sharp dip to 27% in 1915 (Underwood Tariff) and subsequent jump to 53% in 1932 (Smoot-Hawley Tariff) reflect changing federal fiscal priorities?",
+              "choices": [
+                "The 16th Amendment allowed Wilson to cut duties, while Smoot-Hawley hurt global trade.",
+                "Underwood repealed the federal income tax in order to rely on customs duties.",
+                "Wilson raised duties for World War I, while Hoover cut rates to end the Depression.",
+                "Smoot-Hawley prompted a rapid doubling of U.S. agricultural exports to Europe."
+              ],
+              "key": "A",
+              "rationale": "With the Sixteenth Amendment replacing customs reliance, Wilson cut duties in 1913; in 1930, Republican protectionists passed Smoot-Hawley, triggering global retaliatory tariffs that worsened the Depression.",
+              "distractorNotes": {
+                "B": "Underwood cut customs tariffs specifically because the new Sixteenth Amendment supplied income-tax revenue.",
+                "C": "The chart shows the exact opposite: Wilson cut tariffs sharply in 1913–1915 while the 1930 Smoot-Hawley Tariff drove rates back up to 53%.",
+                "D": "Foreign nations swiftly levied retaliatory tariffs against U.S. farm and factory exports, deepening the global Depression."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc05",
+              "stimulusId": "ush-mixed-2-s2",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "Under British mercantilist theory referenced in the summary, what primary economic role were North American colonies expected to play?",
+              "choices": [
+                "Maintaining balanced trade deficits funded by annual gold grants from Parliament",
+                "Developing independent steel mills and banking houses to outcompete English merchants",
+                "Supplying raw staples and buying British manufactured goods to enrich London",
+                "Trading freely with French, Dutch, and Spanish ports without paying British customs"
+              ],
+              "key": "C",
+              "rationale": "Mercantilist statesmen treated colonies as suppliers of timber, tobacco, and naval stores and captive buyers for English woolens and hardware.",
+              "distractorNotes": {
+                "A": "Mercantilism sought a favorable balance of trade channeling bullion toward the mother country.",
+                "B": "Mercantilism discouraged colonial manufacturing competitors (such as the Wool, Hat, and Iron Acts).",
+                "D": "Navigation Acts required enumerated colonial goods to route through England on British or colonial ships."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc06",
+              "stimulusId": "ush-mixed-2-s2",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "Why did Britain's post-1783 closure of West Indian ports expose a fatal commercial flaw in the Articles of Confederation?",
+              "choices": [
+                "The Articles prohibited individual states from printing paper money or passing local duties.",
+                "Congress lacked power to levy retaliatory national tariffs or regulate interstate trade.",
+                "President Washington refused to sign commercial treaties until Spain opened New Orleans.",
+                "France blockaded Boston Harbor to force repayment of Revolutionary War loans."
+              ],
+              "key": "B",
+              "rationale": "Unable to speak with one commercial voice against British exclusions or stop interstate trade wars, delegates met at Annapolis (1786) and Philadelphia (1787) to grant Congress interstate and foreign commerce powers.",
+              "distractorNotes": {
+                "A": "States actively issued conflicting paper currencies and levied tariffs against neighboring states under the Articles.",
+                "C": "Washington did not take office until 1789 under the new U.S. Constitution.",
+                "D": "The commercial crisis came from British imperial trade exclusions and domestic interstate tariff rivalry, not a French blockade."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc07",
+              "stimulusId": "ush-mixed-2-s2",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Which component of Alexander Hamilton's 1791 Report on Manufactures was REJECTED by Congress even though his debt and bank proposals passed?",
+              "choices": [
+                "High protective tariffs and direct federal bounties subsidizing domestic factories",
+                "Chartering the First Bank of the United States for twenty years",
+                "Creating a federal mint and decimal dollar currency system",
+                "Funding existing national war bonds at full face value"
+              ],
+              "key": "A",
+              "rationale": "Agrarian lawmakers and coastal import merchants rejected high protective tariffs and industrial subsidies in 1791, adopting only modest revenue tariffs until after the War of 1812.",
+              "distractorNotes": {
+                "B": "President Washington signed the twenty-year First Bank charter in February 1791.",
+                "C": "Congress enacted the Coinage Act of 1792 creating the U.S. Mint and dollar currency.",
+                "D": "Hamilton's funding-at-par and state-debt assumption passed in 1790."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc08",
+              "stimulusId": "ush-mixed-2-s3",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "Why did Northern 'free-labor' ideology appeal strongly to white Midwestern farmers and urban artisans in the 1850s?",
+              "choices": [
+                "It guaranteed equal civil and voting rights for Black residents in every Northern state.",
+                "It called for ending all western railroad building to preserve small Atlantic port towns.",
+                "It promised immediate redistribution of Northern factories to wage-worker syndicates.",
+                "It promised upward social mobility and warned western slavery would depress free wages."
+              ],
+              "key": "D",
+              "rationale": "Linking personal dignity to independent property and free wages allowed Republicans to oppose western slavery expansion as a defense of ordinary Northern workingmen's future.",
+              "distractorNotes": {
+                "A": "Many Northern free-soilers opposed slavery's spread largely to reserve western lands for white settlers while backing racial restrictions at home.",
+                "B": "Republicans enthusiastically supported a northern transcontinental railroad and internal improvements.",
+                "C": "Free-labor Republicans celebrated capitalist property ownership and upward mobility, not factory syndicalism."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc09",
+              "stimulusId": "ush-mixed-2-s3",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Which 1862 statute reflected Republican free-labor ideals by granting 160 acres of western public land to settlers who farmed it for five years?",
+              "choices": [
+                "The Indian Removal Act",
+                "The Homestead Act",
+                "The Dawes Severalty Act",
+                "The Land Ordinance of 1785"
+              ],
+              "key": "B",
+              "rationale": "Long blocked by Southern lawmakers fearing new free states, the Homestead Act (1862) opened millions of western acres to small family farmers (while accelerating Indigenous dispossession).",
+              "distractorNotes": {
+                "A": "The Indian Removal Act (1830) forced southeastern tribes west under Andrew Jackson.",
+                "C": "The Dawes Act (1887) broke up communal Native American reservations twenty-five years later.",
+                "D": "The 1785 Land Ordinance sold Ohio Valley tracts at auction rather than awarding free 160-acre homesteads."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc10",
+              "stimulusId": "ush-mixed-2-s3",
+              "topics": [
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "How did the postwar Southern crop-lien and sharecropping economy contrast with Northern 'free-labor' expectations after 1865?",
+              "choices": [
+                "Planters abandoned cotton farming in favor of unionized steelworks in Mississippi.",
+                "Federal land grants gave nearly every freed family eighty debt-free cotton acres.",
+                "Landlessness and merchant debt trapped most freedpeople without upward mobility.",
+                "Southern wages soon topped Northern factory pay, pulling Irish workers south."
+              ],
+              "key": "C",
+              "rationale": "Without land reform or fair credit, freedpeople and poor whites entered annual sharecropping contracts that left them perennially indebted to local furnishing merchants.",
+              "distractorNotes": {
+                "A": "Merchant credit contracts actually required sharecroppers to plant cash-crop cotton over subsistence food.",
+                "B": "Congress declined to confiscate planter estates, leaving most freedpeople without land or startup credit.",
+                "D": "Southern agricultural earnings lagged far behind Northern industrial wages for decades."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc11",
+              "stimulusId": "ush-mixed-2-s4",
+              "topics": [
+                "USH.6.GILDED_AGE_POPULISM"
+              ],
+              "prompt": "Which agrarian proposal in the 1890s sought to let farmers store nonperishable crops in federal warehouses for low-interest loans until market prices rose?",
+              "choices": [
+                "The New Deal Federal Deposit Insurance Corporation",
+                "Henry Clay's 1824 protective manufacturing tariff",
+                "The Populist federal subtreasury credit plan",
+                "Andrew Carnegie's Gospel of Wealth library endowment"
+              ],
+              "key": "C",
+              "rationale": "Proposed by the Farmers' Alliance and Populists, the subtreasury system aimed to break seasonal harvest price collapses and high private bank interest rates—anticipating 1930s federal crop-loan programs.",
+              "distractorNotes": {
+                "A": "The FDIC insured commercial bank depositors starting in 1933, not grain storage loans.",
+                "B": "Clay's American System focused on tariffs, banks, and canals seventy years earlier.",
+                "D": "Carnegie advocated private philanthropy rather than federal farm-credit warehouses."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc12",
+              "stimulusId": "ush-mixed-2-s4",
+              "topics": [
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR"
+              ],
+              "prompt": "How did severe Gilded Age depressions—such as the Panics of 1873 and 1893—reshape relations between industrial capital and labor?",
+              "choices": [
+                "Congress passed the National Labor Relations Act protecting union organizing in 1878.",
+                "Severe wage cuts sparked mass strikes like 1877 and 1894, met by federal troops.",
+                "Presidents Grant and Cleveland launched WPA-style federal jobs programs to hire strikers.",
+                "Corporate trusts dissolved voluntarily into small craft guilds during recessions."
+              ],
+              "key": "B",
+              "rationale": "During severe downturns, wage slashes ignited nationwide conflicts (Great Railroad Strike of 1877, Pullman 1894), while financiers like J. P. Morgan reorganized failing railroads into even larger consolidations.",
+              "distractorNotes": {
+                "A": "The Wagner Act (NLRA) was enacted fifty-seven years later in 1935.",
+                "C": "Both Gilded Age administrations rejected direct federal job relief (e.g., arresting Coxey's Army in 1894) and backed corporate property rights.",
+                "D": "Bankruptcies actually allowed stronger firms like J. P. Morgan's syndicates and Rockefeller to absorb weaker rivals, deepening consolidation."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc13",
+              "stimulusId": "ush-mixed-2-s4",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Which 1913 Progressive banking law finally addressed nineteenth-century complaints about an inelastic money supply and recurring bank panics?",
+              "choices": [
+                "The Federal Reserve Act creating a decentralized national central bank",
+                "The Taft-Hartley Act of 1947 curbing closed-shop union agreements",
+                "The Sherman Antitrust Act of 1890 outlawing corporate combinations",
+                "The Gold Standard Act of 1900 tying paper dollars directly to mined bullion"
+              ],
+              "key": "A",
+              "rationale": "Prompted by the Panic of 1907, Woodrow Wilson signed the Federal Reserve Act (1913), establishing twelve regional reserve banks and a national board able to expand credit and stabilize banks.",
+              "distractorNotes": {
+                "B": "Taft-Hartley was a postwar labor law passed thirty-four years after 1913.",
+                "C": "The Sherman Act addressed monopoly restraint of trade rather than central-bank monetary supply.",
+                "D": "The 1900 Gold Standard Act cemented rigid gold backing rather than creating an elastic central reserve currency."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc14",
+              "stimulusId": "ush-mixed-2-s5",
+              "topics": [
+                "USH.7.GREAT_DEPRESSION_NEW_DEAL"
+              ],
+              "prompt": "In the table of New Deal programs, which two measures focused specifically on long-term structural 'Reform' of American finance to prevent future crashes?",
+              "choices": [
+                "The Agricultural Adjustment Act (AAA) and the Works Progress Administration (WPA)",
+                "The FDIC (Glass-Steagall) and the Securities and Exchange Commission (SEC)",
+                "The Works Progress Administration (WPA) and the Wagner Act (NLRA)",
+                "The Agricultural Adjustment Act (AAA) and the Wagner Act (NLRA)"
+              ],
+              "key": "B",
+              "rationale": "Insuring personal deposits (FDIC), separating commercial from speculative investment banking (Glass-Steagall), and policing stock disclosures (SEC) rebuilt lasting public trust in U.S. finance.",
+              "distractorNotes": {
+                "A": "The AAA focused on short-term farm price recovery and the WPA on direct public-works employment rather than banking and securities reform.",
+                "C": "The WPA funded emergency public-works jobs and the Wagner Act protected labor unions rather than regulating banks and Wall Street.",
+                "D": "The AAA targeted agricultural crop surpluses and the Wagner Act governed labor-management bargaining rather than financial markets."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc15",
+              "stimulusId": "ush-mixed-2-s5",
+              "topics": [
+                "USH.7.GREAT_DEPRESSION_NEW_DEAL"
+              ],
+              "prompt": "How did the 1935 Wagner Act (National Labor Relations Act) listed in the table transform American industrial labor relations?",
+              "choices": [
+                "It required every factory worker to join the Knights of Labor rather than craft unions.",
+                "It ended unionization in Detroit by outlawing sit-down negotiations.",
+                "It outlawed labor strikes across steel and auto plants until 1950.",
+                "It safeguarded union elections, fueling CIO mass-production organizing."
+              ],
+              "key": "D",
+              "rationale": "Outlawing company unions and unfair anti-union firings under the National Labor Relations Board helped triple union membership between 1935 and 1945.",
+              "distractorNotes": {
+                "A": "The Knights of Labor had vanished decades earlier; the Wagner Act catalyzed the new Congress of Industrial Organizations (CIO).",
+                "B": "Backed by Wagner Act protections, the UAW won recognition at General Motors after the 1936–1937 Flint Sit-Down Strike.",
+                "C": "The Wagner Act protected collective bargaining and workers' concerted activity; wartime no-strike pledges came voluntarily in WWII."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc16",
+              "stimulusId": "ush-mixed-2-s5",
+              "topics": [
+                "USH.8.POSTWAR_PROSPERITY_SUBURBS"
+              ],
+              "prompt": "Which postwar Republican-backed 1947 federal statute curbed several labor powers originally granted under the 1935 Wagner Act?",
+              "choices": [
+                "The Fair Labor Standards Act raising the federal minimum wage",
+                "The GI Bill funding veterans' college tuition and home mortgages",
+                "The Clayton Antitrust Act declaring labor unions exempt from monopoly suits",
+                "The Taft-Hartley Act enabling state 'right-to-work' laws and union limits"
+              ],
+              "key": "D",
+              "rationale": "Passed over President Truman's veto amid a 1945–1946 postwar strike wave, Taft-Hartley banned closed shops, allowed state right-to-work statutes, and hindered union expansion into the Sun Belt South.",
+              "distractorNotes": {
+                "A": "The Fair Labor Standards Act (1938) expanded worker wage and overtime protections during the New Deal.",
+                "B": "The 1944 Servicemen's Readjustment Act expanded veteran education and housing without restricting unions.",
+                "C": "The Clayton Act was passed in 1914 during the Progressive Era to aid unions."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc17",
+              "stimulusId": "ush-mixed-2-s6",
+              "topics": [
+                "USH.8.POSTWAR_PROSPERITY_SUBURBS"
+              ],
+              "prompt": "What international monetary framework created in 1944 anchored the postwar American economic boom described in the summary?",
+              "choices": [
+                "The Smoot-Hawley Tariff shielding postwar America from all foreign imports",
+                "The Treaty of Versailles imposing heavy reparations on Great Britain",
+                "The Bretton Woods system linking world currencies to the U.S. dollar",
+                "The North American Free Trade Agreement eliminating tariffs with Mexico"
+              ],
+              "key": "C",
+              "rationale": "Creating the IMF, World Bank, and dollar-pegged exchange rates made the U.S. dollar the anchor of global trade until President Nixon ended direct gold convertibility in 1971.",
+              "distractorNotes": {
+                "A": "Postwar U.S. trade policy moved steadily toward lower tariffs under GATT (1947) rather than Smoot-Hawley protectionism.",
+                "B": "Versailles followed WWI in 1919 and imposed reparations on Germany, not Britain.",
+                "D": "NAFTA took effect fifty years later in January 1994."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc18",
+              "stimulusId": "ush-mixed-2-s6",
+              "topics": [
+                "USH.8.SEVENTIES_STAGFLATION_CONSERVATISM"
+              ],
+              "prompt": "What triggered the 1973–1974 OPEC oil embargo that dramatically deepened 1970s U.S. inflation and energy anxiety?",
+              "choices": [
+                "Congress banned domestic gasoline sales to speed electric-vehicle adoption.",
+                "Iraq invaded Kuwait, sparking the Persian Gulf War during Nixon's presidency.",
+                "The Soviet Union captured Saudi oil fields during its invasion of Afghanistan.",
+                "Arab oil states retaliated against U.S. military support for Israel in 1973."
+              ],
+              "key": "D",
+              "rationale": "Quadrupling crude oil prices overnight produced long gas-station lines, crippled energy-hungry U.S. automakers, and drove inflation above 11% in 1974.",
+              "distractorNotes": {
+                "A": "President Nixon and later Carter introduced 55 mph speed limits and fuel-efficiency rules in response to OPEC price spikes.",
+                "B": "Iraq's invasion of Kuwait happened seventeen years later in 1990 under George H. W. Bush.",
+                "C": "The Soviet invasion of Afghanistan occurred six years later in December 1979, not 1973."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc19",
+              "stimulusId": "ush-mixed-2-s7",
+              "topics": [
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "What core premise of 'supply-side economics' guided the 1981 Reagan tax cuts described in the summary?",
+              "choices": [
+                "Raising corporate taxes to 80% would fund immediate federal factory ownership.",
+                "Eliminating global trade treaties would double domestic manufacturing tariffs.",
+                "Expanding federal wage controls would eliminate double-digit inflation without Fed action.",
+                "Cutting marginal tax rates would spur private investment and economic growth."
+              ],
+              "key": "D",
+              "rationale": "Popularized via Arthur Laffer's curve, supply-siders argued lower top rates encouraged capital investment—though steep tax cuts paired with defense growth also expanded federal deficits sharply.",
+              "distractorNotes": {
+                "A": "Supply-side theory sought lower tax burdens on investors and earners rather than higher corporate taxes.",
+                "B": "Reagan championed free markets and laid the groundwork for the U.S.-Canada Free Trade Agreement (1988).",
+                "C": "Reagan opposed wage controls and supported Federal Reserve Chair Paul Volcker's tight-money interest hikes to crush inflation."
+              }
+            },
+            {
+              "id": "ush-mixed-2-mc20",
+              "stimulusId": "ush-mixed-2-s7",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Which 1999 deregulatory milestone repealed a core 1933 Glass-Steagall safeguard—later drawing sharp scrutiny after the 2008 financial crisis?",
+              "choices": [
+                "The Sherman Antitrust Act breaking up Wall Street stock exchanges",
+                "The Gramm-Leach-Bliley Act allowing commercial and investment banks to merge",
+                "The Dodd-Frank Wall Street Reform Act creating consumer financial oversight",
+                "The USA PATRIOT Act nationalizing subprime mortgage lenders"
+              ],
+              "key": "B",
+              "rationale": "Removing the 1933 Glass-Steagall firewall let mega-banks combine commercial deposits with high-risk securities trading—a trend critics linked to 'too big to fail' failures in 2008.",
+              "distractorNotes": {
+                "A": "The Sherman Act was passed in 1890 during the Gilded Age.",
+                "C": "Dodd-Frank was passed in 2010 AFTER the 2008 crisis to tighten banking rules, not deregulate them.",
+                "D": "The 2001 PATRIOT Act dealt with counterterrorism surveillance rather than bank-merger rules."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

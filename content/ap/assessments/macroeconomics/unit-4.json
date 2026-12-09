@@ -1,0 +1,579 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Financial Sector",
+  "author": "mac-author",
+  "directions": "This original practice unit test reports raw points only. A four-function calculator is allowed throughout both sections, and no formula sheet is provided. Pay careful attention to whether a question specifies limited reserves or ample reserves.",
+  "figures": [
+    {
+      "id": "mac-u4-f1",
+      "alt": "Reserve-market diagram with Policy Rate on vertical axis and Quantity of Reserves on horizontal axis. Demand curve D_R has a horizontal ceiling at DR (5.5%), a downward middle segment, and a horizontal floor at IORB (4.5%). Vertical reserve supply S_R at Q_1 intersects D_R on its flat lower floor at equilibrium E_1."
+    },
+    {
+      "id": "mac-u4-f2",
+      "alt": "Money-market diagram with Nominal Interest Rate on vertical axis and Quantity of Money on horizontal axis. Vertical MS_1 shifts rightward to dashed MS_2 along downward-sloping MD_1, lowering equilibrium nominal interest rate from i_1 to i_2 as quantity increases from Q_1 to Q_2."
+    },
+    {
+      "id": "mac-u4-f3",
+      "alt": "Completed side-by-side graphs. Left panel: Ample-reserves reserve market with vertical S_R on the flat floor and demand curve shifting downward from D_{R1} (IORB_1, DR_1) to dashed D_{R2} (IORB_2, DR_2), moving equilibrium down from E_1 to E_2. Right panel: AD-AS graph initially in a recessionary gap (Y_1 < Y_f) with AD_1 shifting right to dashed AD_2, moving equilibrium from E_1 (Y_1, PL_1) to E_2 (Y_2, PL_2)."
+    },
+    {
+      "id": "mac-u4-f4",
+      "alt": "Completed market for loanable funds graph with Real Interest Rate on vertical axis and Quantity of Loanable Funds on horizontal axis. Upward S_{LF} intersects D_{LF1} at (Q_1, r_1); demand shifts rightward to dashed D_{LF2}, raising real interest rate to r_2 and quantity to Q_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mac-u4-mc01",
+              "prompt": "An investor holds a previously issued $1,000 corporate bond paying a fixed annual coupon of $40 (4%). If market nominal interest rates on newly issued comparable bonds rise to 6%, what happens to the resale price of this existing bond?",
+              "choices": [
+                "The resale price of the existing bond rises above $1,000 because all fixed-income returns climb alongside market rates.",
+                "The resale price of the existing bond falls below $1,000 because buyers demand a discount for its lower coupon.",
+                "The resale price stays fixed at $1,000 because the corporate issuer promises full face value upon immediate resale.",
+                "The annual coupon payment automatically rises from $40 to $60 to match newly issued securities in the market.",
+                "The resale price drops immediately to zero because no rational investor will hold a bond paying less than 6%."
+              ],
+              "key": "B",
+              "rationale": "Existing fixed-coupon bond prices move inversely with nominal interest rates. When new bonds yield 6%, a bond paying only $40 per year must sell at a discount below $1,000 to compete.",
+              "distractorNotes": {
+                "A": "Bond prices and market interest rates move inversely; higher market yields make older lower-coupon bonds less attractive.",
+                "C": "Face value is repaid only at maturity; prior to maturity, secondary-market prices adjust inversely with prevailing rates.",
+                "D": "A fixed-rate bond's coupon remains locked at $40; the bond's market price adjusts downward instead to raise its effective yield.",
+                "E": "Investors willingly buy a 4% coupon bond once its price discounts sufficiently to deliver a 6% market yield."
+              },
+              "topics": [
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ]
+            },
+            {
+              "id": "mac-u4-mc02",
+              "prompt": "A bank issues one-year business loans at a nominal interest rate of 7.5% when both borrowers and lenders expect annual inflation to be 2.8%. Using the Fisher equation, what is the expected real interest rate on these loans?",
+              "choices": [
+                "4.7%",
+                "5.2%",
+                "7.5%",
+                "10.3%",
+                "12.2%"
+              ],
+              "key": "A",
+              "rationale": "By the Fisher equation, expected real interest rate r = nominal interest rate i − expected inflation π^e = 7.5% − 2.8% = 4.7%.",
+              "distractorNotes": {
+                "B": "Subtracts a rounded 2.3% instead of subtracting the full 2.8% expected inflation rate from 7.5%.",
+                "C": "Reports the nominal interest rate without subtracting expected inflation to measure purchasing-power return.",
+                "D": "Adds expected inflation to the nominal interest rate (7.5% + 2.8%) instead of subtracting expected inflation.",
+                "E": "Adds expected inflation and an arbitrary risk spread rather than applying r = i − expected inflation."
+              },
+              "topics": [
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ]
+            },
+            {
+              "id": "mac-u4-mc03",
+              "prompt": "A bookstore prints dollar prices on every shelf tag so shoppers can directly compare the cost of a paperback novel with a hardcover atlas. Which function of money is illustrated primarily by these shelf price tags?",
+              "choices": [
+                "Medium of exchange used to settle debts immediately at the checkout counter",
+                "Store of value preserving household purchasing power safely across several decades",
+                "Unit of account",
+                "Commodity backing tying paper notes to a fixed weight of gold held in bank vaults",
+                "Liquid financial collateral pledged by commercial banks at the central-bank discount window"
+              ],
+              "key": "C",
+              "rationale": "Money serves as a unit of account when it provides a standard numerical yardstick for quoting prices and comparing the relative values of different goods and services.",
+              "distractorNotes": {
+                "A": "Medium of exchange refers to handing over money to complete purchases, whereas price tags serve as a common yardstick of value.",
+                "B": "Store of value describes holding wealth over time, not quoting comparative prices on retail tags.",
+                "D": "Modern fiat currencies serve as a unit of account without being backed by gold or silver commodities.",
+                "E": "Collateral for central-bank lending is a banking arrangement rather than one of the three core functions of money."
+              },
+              "topics": [
+                "MAC.4.MONEY_FUNCTIONS_MEASURES"
+              ]
+            },
+            {
+              "id": "mac-u4-mc04",
+              "prompt": "Which transaction leaves the M1 money supply completely unchanged at the moment it occurs?",
+              "choices": [
+                "A commercial bank issues a brand-new $300 checking-account loan drawn from its excess reserves.",
+                "The central bank buys $300 in Treasury securities directly from a private household and credits its checking account.",
+                "A depositor closes a long-term $300 certificate of deposit (small time deposit) and moves the funds into checking.",
+                "A shopper withdraws $300 in paper currency from her personal checking account using an ATM.",
+                "A consumer uses a bank credit card to purchase $300 worth of groceries, expanding M1 permanently by $300."
+              ],
+              "key": "D",
+              "rationale": "Both currency in circulation and checkable deposits are inside M1. Withdrawing $300 cash from a checking account converts one M1 component (+$300 cash) into another (−$300 checking), leaving total M1 unchanged.",
+              "distractorNotes": {
+                "A": "Creating a new checking deposit through bank lending increases the M1 money supply immediately.",
+                "B": "An open-market purchase from the public injects new money into checkable deposits, directly increasing M1.",
+                "C": "Small time deposits sit in M2 outside M1, so shifting them into a checking account increases M1.",
+                "E": "Credit cards represent short-term loans rather than money in M1; they neither enter nor permanently expand M1."
+              },
+              "topics": [
+                "MAC.4.MONEY_FUNCTIONS_MEASURES"
+              ]
+            },
+            {
+              "id": "mac-u4-mc05",
+              "prompt": "In a fractional-reserve banking system with a 20% required reserve ratio, banks hold zero excess reserves and households hold no additional cash outside banks. If a household deposits $4,000 of cash from home into a checking account, what is the maximum resulting increase in the total M1 money supply across the banking system?",
+              "choices": [
+                "$800",
+                "$3,200",
+                "$4,000",
+                "$12,800",
+                "$16,000"
+              ],
+              "key": "E",
+              "rationale": "Because the $4,000 cash was already part of M1, the initial deposit adds $0 to M1. Required reserves are 0.20 × $4,000 = $800, leaving $3,200 in excess reserves. With money multiplier 1/0.20 = 5, maximum new loans and maximum ΔM1 = $3,200 × 5 = $16,000 (while total checkable deposits rise by $20,000).",
+              "distractorNotes": {
+                "A": "Calculates only the initial required reserves (20% × $4,000) rather than the multiplied creation of new loans and deposits.",
+                "B": "Calculates only the initial bank's excess reserves (first round of lending) instead of the full system-wide expansion.",
+                "C": "Reports the initial cash deposit itself, which merely changed form from currency to checkable deposit without altering M1.",
+                "D": "Multiplies $3,200 by 4 instead of by the money multiplier (1 / 0.20 = 5), omitting one full round of credit creation."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-u4-mc06",
+              "prompt": "Under a limited-reserves regime with a 10% required reserve ratio, zero excess reserves, and no currency drains, the central bank purchases $500 million of government bonds directly from commercial banks. What is the maximum possible increase in the money supply?",
+              "choices": [
+                "$50 million",
+                "$450 million",
+                "$500 million",
+                "$4,500 million",
+                "$5,000 million"
+              ],
+              "key": "E",
+              "rationale": "When the central bank buys $500M of bonds directly from banks, banks trade bonds for $500M of brand-new reserves with zero change in initial deposits, so all $500M is excess reserves. Maximum ΔM1 = $500M × (1 / 0.10) = $5,000 million.",
+              "distractorNotes": {
+                "A": "Multiplies $500 million by the reserve ratio (0.10) instead of dividing by the reserve ratio.",
+                "B": "Treats the bank bond sale like a household deposit and deducts 10% required reserves before omitting the multiplier.",
+                "C": "Counts only the initial reserve injection from the open-market purchase without applying the money multiplier of 10.",
+                "D": "Deducts 10% required reserves on the bond sale; when the central bank buys bonds from a bank, no checking liability rises yet, so all $500M becomes excess reserves."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-u4-mc07",
+              "prompt": "Civic Trust Bank holds $100,000 in demand deposits, $25,000 in total reserves, $65,000 in customer loans, and $10,000 in government bonds. If the legally required reserve ratio is 15%, what is the maximum amount Civic Trust Bank can immediately lend out on its own?",
+              "choices": [
+                "$10,000",
+                "$15,000",
+                "$25,000",
+                "$66,667",
+                "$85,000"
+              ],
+              "key": "A",
+              "rationale": "Required reserves = 0.15 × $100,000 = $15,000. Excess reserves = Total reserves − Required reserves = $25,000 − $15,000 = $10,000, which is the maximum single-bank immediate loan.",
+              "distractorNotes": {
+                "B": "Calculates required reserves (15% × $100,000 = $15,000), which the bank must keep rather than lend out.",
+                "C": "Treats all total reserves as lendable without setting aside the $15,000 in legally required reserves.",
+                "D": "Computes the system-wide money multiplier expansion ($10,000 / 0.15) rather than what one individual bank can lend immediately.",
+                "E": "Subtracts required reserves from total deposits without accounting for the $65,000 in loans and $10,000 in bonds already held."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-u4-mc08",
+              "prompt": "In practice, why is the actual real-world money multiplier typically smaller than the simple textbook multiplier 1 / rr?",
+              "choices": [
+                "Commercial banks are legally prohibited from issuing loans backed by government Treasury securities.",
+                "Central banks automatically raise the required reserve ratio after every single round of commercial lending.",
+                "Households hold part of loans as cash and banks often keep extra excess reserves instead of lending every dollar.",
+                "Borrowers deposit 100% of every loan check into foreign banks, eliminating domestic checking liabilities instantly.",
+                "Higher nominal interest rates force the simple formula 1 / rr to turn negative during economic expansions."
+              ],
+              "key": "C",
+              "rationale": "The simple multiplier 1 / rr assumes banks lend 100% of excess reserves and households redeposit 100% of funds. Whenever banks hold excess reserves or people hold cash (currency drain), fewer reserves re-enter lending rounds.",
+              "distractorNotes": {
+                "A": "Banks routinely hold Treasury securities and lend against excess reserves; real-world leakage comes from cash drains and voluntary excess reserves.",
+                "B": "Required reserve ratios remain fixed over long periods rather than adjusting after each lending cycle.",
+                "D": "Currency held outside banks and banks holding excess reserves shrink the domestic multiplier without requiring 100% foreign flight.",
+                "E": "The simple multiplier 1 / rr is always positive; cash drains and voluntary excess reserves simply reduce its actual size."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-u4-mc09",
+              "prompt": "Refer to the reserve-market graph above for an economy operating with ample reserves. Why does the demand for reserves curve (D_R) become flat at the Interest on Reserve Balances (IORB) rate?",
+              "choices": [
+                "Commercial banks are barred by statute from charging any interest rate above the central bank's discount rate.",
+                "No bank lends reserves overnight below IORB when it can earn IORB risk-free at the central bank.",
+                "The central bank fixes the real GDP level directly along the horizontal portion of the reserve-demand curve.",
+                "Households deposit paper currency directly into the central bank's reserve facility whenever market rates fall.",
+                "Open-market purchases eliminate all bank deposits once reserve balances cross into the ample-reserves region."
+              ],
+              "key": "B",
+              "rationale": "Because commercial banks can leave reserves parked at the central bank to earn the risk-free IORB rate, they refuse to lend overnight funds in the interbank market below IORB, creating a horizontal lower floor.",
+              "distractorNotes": {
+                "A": "The discount rate acts as a ceiling because banks can borrow from the central bank there, not because of a statutory cap on private rates.",
+                "C": "IORB sets a floor under the short-term nominal policy rate in the reserve market, not a fixed level of real GDP.",
+                "D": "Only eligible depository institutions hold reserve balances at the central bank and earn IORB, not individual households.",
+                "E": "Ample reserves coexist with large bank deposits; the flat floor exists because IORB sets a risk-free reservation rate for banks."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ],
+              "figureIds": [
+                "mac-u4-f1"
+              ]
+            },
+            {
+              "id": "mac-u4-mc10",
+              "prompt": "In the ample-reserves banking system shown above, inflation rises above the central bank's target. Which monetary policy action will effectively raise the policy interest rate to slow aggregate demand?",
+              "choices": [
+                "Conduct a large open-market purchase of Treasury bills to expand reserve supply further along the horizontal floor.",
+                "Conduct a small open-market sale of bonds that shifts S_R slightly left while remaining on the flat floor of D_R.",
+                "Lower the IORB rate while simultaneously cutting the discount rate to encourage interbank borrowing.",
+                "Increase administered rates by raising the IORB rate and the discount rate.",
+                "Lower personal income tax rates so households deposit more currency into commercial checking accounts."
+              ],
+              "key": "D",
+              "rationale": "In an ample-reserves regime where S_R intersects the flat floor of D_R, small open-market operations do not alter the policy rate. To tighten policy, the central bank raises administered rates (IORB and the discount rate), lifting the equilibrium policy rate.",
+              "distractorNotes": {
+                "A": "Expanding reserves further into the ample region cannot raise the policy rate and is never a contractionary tool.",
+                "B": "Along the horizontal ample-reserves floor, small shifts in reserve supply S_R leave the equilibrium policy rate unchanged at IORB.",
+                "C": "Lowering administered rates shifts the reserve-demand curve downward, reducing the policy rate and stimulating rather than slowing AD.",
+                "E": "Personal income tax rates are fiscal policy set by legislatures, not monetary policy set by the central bank."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ],
+              "figureIds": [
+                "mac-u4-f1"
+              ]
+            },
+            {
+              "id": "mac-u4-mc11",
+              "prompt": "Which change will shift the money demand (MD) curve to the right in the money market, raising the equilibrium nominal interest rate when the money supply is held constant?",
+              "choices": [
+                "An increase in the aggregate price level or real GDP that raises the dollar value of everyday transactions",
+                "A central-bank open-market purchase of government bonds that injects reserves into commercial banks",
+                "A decrease in the nominal interest rate that reduces the opportunity cost of holding cash balances",
+                "Widespread adoption of instant mobile payment apps that let households hold smaller cash balances",
+                "A sharp drop in consumer prices that lowers the nominal dollar total needed for weekly grocery shopping"
+              ],
+              "key": "A",
+              "rationale": "Money demand shifts rightward when higher aggregate prices or higher real income (real GDP) increase the nominal dollar volume of transactions households and firms must finance.",
+              "distractorNotes": {
+                "B": "An open-market purchase shifts the vertical money supply curve (MS) rightward, lowering the nominal interest rate.",
+                "C": "A lower nominal interest rate causes a downward movement along a fixed MD curve, not a rightward shift of MD.",
+                "D": "Financial innovations that economize on cash reduce transactions demand for money, shifting MD leftward.",
+                "E": "A lower aggregate price level reduces transactions demand for money, shifting MD to the left."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ]
+            },
+            {
+              "id": "mac-u4-mc12",
+              "prompt": "Refer to the limited-reserves money market graph above showing MS_1 shifting right to MS_2. Which central-bank action caused this shift, and what is the resulting short-run effect on aggregate demand?",
+              "choices": [
+                "An open-market sale of bonds, which lowers nominal interest rates and shifts aggregate demand to the right.",
+                "An increase in the required reserve ratio, which expands bank lending and shifts aggregate demand rightward.",
+                "An increase in the discount rate, which lowers borrowing costs for firms and shifts short-run aggregate supply right.",
+                "An open-market purchase of bonds, which raises bond yields and reduces business capital spending, shifting AD left.",
+                "An open-market bond purchase, lowering nominal rates, boosting I and C, and shifting AD right."
+              ],
+              "key": "E",
+              "rationale": "Buying bonds on the open market injects reserves, shifting MS right from MS_1 to MS_2, lowering the nominal interest rate from i_1 to i_2, stimulating interest-sensitive I and C, and shifting AD rightward.",
+              "distractorNotes": {
+                "A": "Selling bonds drains reserves from banks and shifts MS leftward, raising nominal interest rates rather than lowering them.",
+                "B": "Raising the required reserve ratio reduces excess reserves and contracts the money supply (MS shifts left).",
+                "C": "Raising the discount rate discourages bank borrowing and contracts MS, and monetary policy transmits primarily through AD.",
+                "D": "An open-market purchase lowers nominal interest rates (raising bond prices), which stimulates rather than curtails investment."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ],
+              "figureIds": [
+                "mac-u4-f2"
+              ]
+            },
+            {
+              "id": "mac-u4-mc13",
+              "prompt": "In the market for loanable funds, what happens to the equilibrium real interest rate and quantity of loanable funds if households across the economy decide to save a larger fraction of their disposable income at every real interest rate?",
+              "choices": [
+                "Demand for loanable funds shifts right, raising both the real interest rate and equilibrium quantity of loanable funds.",
+                "Supply of loanable funds shifts right, lowering the real interest rate and increasing equilibrium quantity of loanable funds.",
+                "Demand for loanable funds shifts left, lowering both the real interest rate and the equilibrium quantity of funds borrowed.",
+                "Supply of loanable funds shifts left, raising the real interest rate and reducing equilibrium business investment.",
+                "Neither curve shifts because private saving changes only affect the nominal money market, never real credit."
+              ],
+              "key": "B",
+              "rationale": "Higher private saving increases the supply of loanable funds (S_{LF} shifts right), pushing down the equilibrium real interest rate and increasing the equilibrium quantity of funds channeled into investment.",
+              "distractorNotes": {
+                "A": "Household saving is a source of loanable funds supply, not borrowing demand.",
+                "C": "Higher household saving shifts S_{LF} right along D_{LF}, increasing rather than decreasing quantity borrowed for investment.",
+                "D": "Higher household thrift expands rather than shrinks the pool of savings supplied to borrowers.",
+                "E": "Private saving is the core component of national saving supplying the market for loanable funds."
+              },
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            },
+            {
+              "id": "mac-u4-mc14",
+              "prompt": "Suppose a major wave of breakthroughs in green manufacturing software increases firms' expected rate of return on new plant equipment. How does this affect the market for loanable funds?",
+              "choices": [
+                "Supply of loanable funds shifts right, lowering the real interest rate while boosting equipment purchases.",
+                "Demand for loanable funds shifts left because higher future profits let firms eliminate all capital borrowing.",
+                "Supply of loanable funds shifts left, pushing the real interest rate higher while shrinking quantity borrowed.",
+                "Demand for loanable funds shifts right, raising both the real interest rate and the quantity of loanable funds.",
+                "Real interest rates fall immediately because technology improvements automatically expand the central bank's money supply."
+              ],
+              "key": "D",
+              "rationale": "Higher expected returns on capital induce businesses to undertake more investment projects at every real interest rate, shifting D_{LF} right and raising both equilibrium r and Q_{LF}.",
+              "distractorNotes": {
+                "A": "Higher expected business returns motivate firms to borrow more, shifting demand for loanable funds rather than supply.",
+                "B": "Higher expected returns on new capital projects expand profitable investment opportunities and raise borrowing demand.",
+                "C": "Stronger business investment demand shifts D_{LF} right, which raises equilibrium quantity rather than shrinking it.",
+                "E": "Private technological optimism increases investment demand in loanable funds; it does not expand central-bank money supply."
+              },
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            },
+            {
+              "id": "mac-u4-mc15",
+              "prompt": "How does the market for loanable funds differ fundamentally from the short-run money market?",
+              "choices": [
+                "Loanable funds models central-bank IORB ceilings, whereas the money market tracks government infrastructure deficits.",
+                "The loanable funds supply curve is strictly vertical, whereas the money supply curve slopes upward with interest rates.",
+                "Loanable funds set the real rate via saving and investment; the money market sets the nominal rate.",
+                "Loanable funds determine short-run currency exchange rates directly, whereas the money market sets long-run potential GDP.",
+                "The money market includes only corporate stocks, whereas loanable funds includes only physical coins and paper bills."
+              ],
+              "key": "C",
+              "rationale": "The money market balances liquid money supply and demand to set the short-run nominal interest rate (i), whereas the market for loanable funds balances saving and investment borrowing to determine the real interest rate (r).",
+              "distractorNotes": {
+                "A": "IORB belongs to the reserve market, and government deficits shift loanable funds rather than money demand.",
+                "B": "Reverses curve shapes: money supply MS is vertical (set by the central bank), whereas loanable funds supply slopes upward.",
+                "D": "Neither market sets potential GDP directly; loanable funds determines the real interest rate r, while the money market determines the nominal rate i.",
+                "E": "The money market tracks liquid M1 money balances, while loanable funds tracks real saving and borrowing for capital investment."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 42,
+          "calculator": "four-function",
+          "directions": "Answer Question 1 (Long, 10 points) and Question 2 (Short, 5 points). Label all axes, administered rates, curves, and shift arrows clearly.",
+          "items": [
+            {
+              "id": "mac-u4-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER",
+                "MAC.4.MONEY_MARKET_RESERVES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ],
+              "prompt": "Part A uses a limited-reserves banking balance sheet; Part B examines a central bank operating in an ample-reserves regime.\n\nFirst Harbor Bank has the following simplified balance sheet when the required reserve ratio is 10%:\n\n| Assets | Amount | Liabilities | Amount |\n| --- | --- | --- | --- |\n| Reserves | $30,000 | Demand Deposits | $200,000 |\n| Loans | $120,000 | | |\n| Treasury Bonds | $50,000 | | |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate First Harbor Bank's required reserves and excess reserves. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates required reserves = 0.10 × $200,000 = $20,000."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates excess reserves = $30,000 − $20,000 = $10,000."
+                    }
+                  ],
+                  "answer": "Required reserves = $20,000; excess reserves = $10,000.",
+                  "steps": [
+                    "Required reserves = 0.10 × $200,000 = $20,000.",
+                    "Excess reserves = Total reserves − Required reserves = $30,000 − $20,000 = $10,000."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming banks hold no excess reserves after lending and the public holds no additional cash, calculate the maximum increase in loans across the entire banking system that can arise from First Harbor Bank's current excess reserves.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the simple money multiplier = 1 / 0.10 = 10."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates maximum system-wide expansion in loans = $10,000 × 10 = $100,000."
+                    }
+                  ],
+                  "answer": "$100,000 in maximum new loans across the banking system.",
+                  "steps": [
+                    "Money multiplier = 1 / 0.10 = 10.",
+                    "Maximum new loans = Excess reserves × Money multiplier = $10,000 × 10 = $100,000."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose instead that the central bank buys $5,000 of Treasury bonds directly from First Harbor Bank. Calculate the maximum resulting increase in the total money supply from this bond purchase alone, and explain why the entire $5,000 becomes excess reserves immediately.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates maximum money-supply increase = $5,000 × 10 = $50,000."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that selling bonds to the central bank swaps one bank asset (Treasury bonds) for reserves without increasing demand deposit liabilities, so required reserves do not rise initially and all $5,000 is excess reserves."
+                    }
+                  ],
+                  "answer": "Maximum increase in the money supply = $50,000. Because the bank swaps $5,000 of Treasury bonds for $5,000 of reserves without any immediate change in demand deposits, required reserves remain unchanged and the entire $5,000 enters excess reserves.",
+                  "steps": [
+                    "Bond sale from bank to central bank: −$5,000 Treasury bonds, +$5,000 Reserves; Demand Deposits unchanged → +$5,000 excess reserves.",
+                    "Max ΔM1 = $5,000 × (1 / 0.10) = $50,000."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Now consider a separate economy operating in a recessionary gap under an AMPLE-RESERVES monetary regime. State the specific monetary policy action the central bank should take to close the recessionary gap, and draw correctly labeled side-by-side graphs of (i) the reserve market and (ii) the AD-AS model showing the effect of this action on the policy rate, real GDP, and the price level.",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the central bank should lower administered rates — specifically decrease Interest on Reserve Balances (IORB) (and the discount rate)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled reserve-market graph (Policy Rate on vertical axis, Quantity of Reserves on horizontal axis) with vertical S_R intersecting the flat lower floor of D_{R1} at IORB_1, shifting D_{R1} downward to D_{R2} (IORB_2) so the equilibrium policy rate falls."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph initially in a recessionary gap (Y_1 < Y_f) and shifts AD rightward from AD_1 to AD_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Clearly shows equilibrium real GDP increasing from Y_1 toward Y_f (Y_2) and price level rising from PL_1 to PL_2, and links the lower policy rate to higher investment/interest-sensitive consumption."
+                    }
+                  ],
+                  "answer": "Under ample reserves, the central bank lowers administered rates (reducing IORB and the discount rate). On the reserve-market graph (mac-u4-f3), D_{R1} shifts down to D_{R2}, lowering the equilibrium policy rate from IORB_1 to IORB_2. Lower borrowing rates stimulate investment and interest-sensitive consumption, shifting AD_1 right to AD_2 on the AD-AS graph, raising real GDP from Y_1 to Y_2 (toward Y_f) and price level from PL_1 to PL_2.",
+                  "steps": [
+                    "Identify ample-reserves expansionary tool: reduce IORB (and discount rate).",
+                    "Graph 1 (Reserve Market): vertical S_R intersects flat floor of D_{R1}; downward shift to D_{R2} cuts policy rate.",
+                    "Transmission: lower policy rate → lower borrowing rates → I ↑, C ↑ → AD shifts right.",
+                    "Graph 2 (AD-AS): start at Y_1 < Y_f; shift AD_1 → AD_2 → real GDP rises (Y_1 → Y_2) and PL rises (PL_1 → PL_2)."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u4-f3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-u4-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS",
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ],
+              "prompt": "The economy of Kestrelia is initially in equilibrium in the market for loanable funds at real interest rate r_1 and quantity Q_1. Suddenly, a major breakthrough in industrial battery technology substantially raises businesses' expected rate of return on new factory construction.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled graph of the market for loanable funds showing the initial equilibrium (Q_1, r_1) and the effect of the higher expected return on investment, labeling the shifted curve and new equilibrium (Q_2, r_2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled loanable funds graph (Real Interest Rate on vertical axis, Quantity of Loanable Funds on horizontal axis) with upward S_{LF}, downward D_{LF1}, and equilibrium (Q_1, r_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts demand for loanable funds rightward from D_{LF1} to D_{LF2}, showing both equilibrium real interest rate rising (r_1 → r_2) and equilibrium quantity increasing (Q_1 → Q_2)."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-u4-f4): higher expected returns raise firms' borrowing demand, shifting D_{LF1} right to D_{LF2}, raising the real interest rate from r_1 to r_2 and quantity of loanable funds from Q_1 to Q_2.",
+                  "steps": [
+                    "Label axes Real Interest Rate and Quantity of Loanable Funds.",
+                    "Shift D_{LF1} right to D_{LF2} → r rises (r_1 → r_2) and Q rises (Q_1 → Q_2)."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u4-f4"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming expected inflation remains constant at 2.5%, explain what happens to the nominal interest rate and to the market price of previously issued fixed-rate bonds in Kestrelia.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the nominal interest rate increases because by the Fisher equation (i = r + expected inflation), a higher real interest rate r with constant expected inflation raises i."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the market price of previously issued fixed-rate bonds decreases because bond prices move inversely with nominal interest rates."
+                    }
+                  ],
+                  "answer": "Because i = r + expected inflation and expected inflation is unchanged at 2.5%, the rise in r pushes the nominal interest rate i higher. Because existing fixed-coupon bond prices move inversely with nominal interest rates, the resale price of previously issued bonds falls.",
+                  "steps": [
+                    "Fisher equation: r ↑ with constant π^e → nominal interest rate i ↑.",
+                    "Inverse bond-price relation: i ↑ → existing bond prices ↓."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Based on the higher equilibrium quantity of loanable funds Q_2 devoted to private factory construction, state the long-run effect on Kestrelia's production possibilities curve.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that greater private capital investment accelerates physical capital accumulation, shifting Kestrelia's PPC outward (rightward) over time."
+                    }
+                  ],
+                  "answer": "Higher equilibrium business investment expands Kestrelia's stock of physical capital, shifting its PPC outward (and LRAS rightward) in the long run.",
+                  "steps": [
+                    "More private capital formation → larger capital stock → outward PPC shift."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

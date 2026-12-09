@@ -1,0 +1,531 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Period 4: 1800–1848",
+  "author": "ush-units-author",
+  "directions": "This Unit 4 practice test covers Period 4: 1800–1848 with 15 stimulus-based multiple-choice questions (19 minutes) and 2 Short-Answer Questions (26 minutes; 45 minutes total). No calculator is permitted. Record raw points by section only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-u4-f1",
+      "alt": "Line graph of voter turnout among eligible adult white males in U.S. presidential elections from 1824 to 1848: 1824 = 26.9%, 1828 = 57.6%, 1832 = 55.4%, 1836 = 57.8%, 1840 = 80.2%, 1844 = 78.9%, 1848 = 72.7%.",
+      "caption": "Estimated presidential election voter turnout among eligible adult white males, 1824–1848."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-u4-s1",
+      "title": "Presidential Voter Turnout Among Eligible White Males (1824–1848)",
+      "text": "Examine the line graph tracking voter participation across seven consecutive U.S. presidential elections during the antebellum era.",
+      "figureIds": [
+        "ush-u4-f1"
+      ]
+    },
+    {
+      "id": "ush-u4-s2",
+      "title": "Primary Source: Henry Clay, Speech in the U.S. House of Representatives (March 1824)",
+      "text": "Context: Championing what he called the 'American System,' Speaker of the House Henry Clay urged Congress to adopt protective tariffs and internal improvements.\n\n\"We must speedily adopt a genuine American policy. Still cherishing the foreign market, let us create also a home market, to give further scope to the consumption of the produce of American industry... The creation of a home market is not only necessary to procure for our agriculture a just reward of its labors, but it is indispensable to obtain a supply of our necessary wants... A judicious tariff, combined with roads and canals uniting the distant portions of our country, will bind the Union in enduring bonds of mutual interest.\""
+    },
+    {
+      "id": "ush-u4-s3",
+      "title": "Adapted Public-Domain Excerpt: Massachusetts Legislative Hearing on Lowell Textile Workers (1845)",
+      "text": "Context: Female textile operatives organized through the Lowell Female Labor Reform Association petitioned the Massachusetts legislature for a ten-hour workday.\n\n\"We work from five o'clock in the morning until seven in the evening, with thirty minutes for breakfast and forty-five for dinner... The air in the weaving rooms is thick with cotton lint and the lamps burn long before sunrise in winter. When we first entered the mills, wages were higher and the speed of the looms was slower; now each operative must tend more looms for lower piece-rates, leaving neither health nor leisure for mental improvement.\""
+    },
+    {
+      "id": "ush-u4-s4",
+      "title": "Primary Source: Declaration of Sentiments, Seneca Falls Convention (July 1848)",
+      "text": "Context: Drafted chiefly by Elizabeth Cady Stanton and adopted by women and men—including Frederick Douglass—at Seneca Falls, New York, this manifesto launched the organized U.S. women's rights movement.\n\n\"We hold these truths to be self-evident: that all men and women are created equal... The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman, having in direct object the establishment of an absolute tyranny over her... He has never permitted her to exercise her inalienable right to the elective franchise. He has made her, if married, in the eye of the law, civilly dead.\""
+    },
+    {
+      "id": "ush-u4-s5",
+      "title": "Primary Source: President Andrew Jackson, Second Annual Message to Congress (December 1830)",
+      "text": "Context: Defending the Indian Removal Act passed by Congress in May 1830, President Andrew Jackson argued for relocating southeastern Indigenous nations west of the Mississippi River.\n\n\"It will separate the Indians from immediate contact with settlements of whites; free them from the power of the States; enable them to pursue happiness in their own way and under their own rude institutions... Doubtless it will be painful to leave the graves of their fathers; but what do they more than our ancestors did or than our children are now doing? To better their condition in an unknown land our forefathers left all that was dear in earthly objects.\""
+    },
+    {
+      "id": "ush-u4-s6",
+      "title": "Primary Source: Frederick Douglass, Narrative of the Life of Frederick Douglass (1845)",
+      "text": "Context: Recalling his childhood in Baltimore after Hugh Auld forbade his wife from teaching Douglass to read, Frederick Douglass describes how he secretly achieved literacy.\n\n\"The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. As many of these as I could, I converted into teachers. With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read. When I was sent of errands, I always took my book with me, and by going one part of my errand quickly, I found time to get a lesson before my return. I used also to carry bread with me, enough of which was always in the house, and to which I was always welcome; for I was much better off in this regard than many of the poor white children in our neighborhood. This bread I used to bestow upon the hungry little urchins, who, in return, would give me that more valuable bread of knowledge.\""
+    },
+    {
+      "id": "ush-u4-s7",
+      "title": "Liminal Practice Secondary Source: The Market Revolution and Regional Divergence (1800–1848)",
+      "text": "Note: Original Liminal practice secondary summary examining economic transformation during Period 4.\n\n\"Between 1815 and 1848, steamboats, canals, telegraphs, and early railroads knit the United States into an unprecedented commercial network. Northern factories processed Southern cotton into cloth, while Midwestern grain fed urban workers along the Atlantic seaboard. Paradoxically, however, this same Market Revolution sharpened sectional divergence: the North and Midwest built dense wage-labor towns, credit networks, and rail links oriented east-west, whereas the Deep South invested capital overwhelmingly in land and enslaved labor tied to cotton exports.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 19,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-u4-mc01",
+              "stimulusId": "ush-u4-s1",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "Which institutional development best accounts for the sharp jump in turnout between 1824 (26.9%) and 1828 (57.6%)?",
+              "choices": [
+                "Federal courts abolished state political parties and mandated compulsory voting fines.",
+                "Congress ratified a federal amendment granting suffrage to women and Black citizens.",
+                "The War of 1812 temporarily suspended presidential elections across the Northeast.",
+                "Most states dropped property rules for white men and adopted popular elector votes."
+              ],
+              "key": "D",
+              "rationale": "Most states eliminated property qualifications for white male suffrage during the 1810s–1820s and shifted from legislative selection to popular ballots for presidential electors.",
+              "distractorNotes": {
+                "A": "No compulsory voting law existed; instead, vibrant mass party campaigning expanded voluntary turnout.",
+                "B": "Neither the Fifteenth Amendment (1870) nor the Nineteenth Amendment (1920) existed in the 1820s.",
+                "C": "Presidential elections took place without interruption in 1812, 1816, 1820, and 1824."
+              }
+            },
+            {
+              "id": "ush-u4-mc02",
+              "stimulusId": "ush-u4-s1",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "What political shift explains why turnout surged even higher to 80.2% in the 1840 presidential election?",
+              "choices": [
+                "Passage of the Homestead Act mobilizing frontier farmers to vote for Abraham Lincoln",
+                "Fierce two-party mass campaigning by Whigs and Democrats using rallies and slogans",
+                "Ratification of the Seventeenth Amendment introducing direct popular Senate elections",
+                "The collapse of the Whig Party, leaving Andrew Jackson unopposed on the 1840 ballot"
+              ],
+              "key": "B",
+              "rationale": "In the 'Log Cabin and Hard Cider' campaign of 1840, Whigs matched Democratic grassroots organization with parades, songs, and partisan newspapers, driving record Second Party System turnout.",
+              "distractorNotes": {
+                "A": "Both Lincoln's election (1860) and the Homestead Act (1862) occurred twenty years later.",
+                "C": "The Seventeenth Amendment was ratified in 1913 during the Progressive Era.",
+                "D": "Jackson left office in 1837, and Whig William Henry Harrison defeated Democrat Martin Van Buren in 1840."
+              }
+            },
+            {
+              "id": "ush-u4-mc03",
+              "stimulusId": "ush-u4-s1",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "Even as voting expanded dramatically among white men between 1824 and 1848, what trend occurred regarding political rights for free African Americans and women?",
+              "choices": [
+                "The Marshall Court struck down all gender-based voting limits under the Tenth Amendment.",
+                "Southern states enfranchised free Black property owners to strengthen Democratic majorities.",
+                "Women remained barred from the ballot and several states curbed free Black male suffrage.",
+                "Every Northern state guaranteed equal jury service and suffrage to women and free Black men by 1836."
+              ],
+              "key": "C",
+              "rationale": "Jacksonian democratization was explicitly racialized and gendered: as property tests fell for white men, states tightened racial barriers against free Black men and excluded women from the franchise.",
+              "distractorNotes": {
+                "A": "Voting qualifications remained under state control; the Marshall Court never struck down gender suffrage limits.",
+                "B": "Southern states barred free Black people from voting and tightened restrictions after uprisings like Nat Turner's.",
+                "D": "States such as Pennsylvania (1838) and New York (1821 property test) narrowed free Black voting while barring women."
+              }
+            },
+            {
+              "id": "ush-u4-mc04",
+              "stimulusId": "ush-u4-s2",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "Which third institutional pillar completed Henry Clay's 'American System' alongside the protective tariff and internal improvements cited in the speech?",
+              "choices": [
+                "Immediate free-trade treaties abolishing all import duties with Great Britain",
+                "A national bank providing stable credit and uniform currency",
+                "State-run silver coinage replacing gold reserves across western territories",
+                "A graduated federal income tax on urban manufacturing profits"
+              ],
+              "key": "B",
+              "rationale": "Clay's American System rested on three linked pillars: the Second Bank of the United States, protective tariffs, and federally funded roads and canals.",
+              "distractorNotes": {
+                "A": "Clay championed protective tariffs—the opposite of free trade—to shield young U.S. industries.",
+                "C": "Free silver became a Populist demand in the late nineteenth century, not part of Clay's 1824 program.",
+                "D": "Permanent federal income taxation arrived only with the Sixteenth Amendment in 1913."
+              }
+            },
+            {
+              "id": "ush-u4-mc05",
+              "stimulusId": "ush-u4-s2",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "Why did Southern cotton planters led by John C. Calhoun strongly oppose the protective tariff pillar of Clay's program?",
+              "choices": [
+                "High tariffs raised prices on imports and risked European retaliation against cotton.",
+                "Tariff revenues were reserved for funding abolitionist newspapers in New England.",
+                "The tariff abolished the transatlantic slave trade twenty years ahead of schedule.",
+                "Southern textile factories feared tariffs would lower the price of imported British cloth."
+              ],
+              "key": "A",
+              "rationale": "Exporting raw cotton abroad while buying manufactured tools and clothing, Southern planters viewed the 1828 'Tariff of Abominations' as an unfair subsidy to Northern industry, sparking South Carolina's Nullification Crisis.",
+              "distractorNotes": {
+                "B": "Tariff revenues funded general federal operations and drew opposition because they burdened export-oriented agricultural consumers.",
+                "C": "Congress had already ended legal U.S. participation in the international slave trade in 1808.",
+                "D": "Protective tariffs raised—not lowered—the price of imported British cloth, and the South had relatively few mills."
+              }
+            },
+            {
+              "id": "ush-u4-mc06",
+              "stimulusId": "ush-u4-s2",
+              "topics": [
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "How did Chief Justice John Marshall's Supreme Court reinforce economic nationalism similar to Clay's vision during the early nineteenth century?",
+              "choices": [
+                "Rulings such as McCulloch v. Maryland and Gibbons v. Ogden upheld federal economic supremacy.",
+                "The Court invalidated the Second Bank of the United States and barred interstate steamboats.",
+                "The Court surrendered judicial review over acts of Congress following Marbury v. Madison.",
+                "Marshall ruled that state legislatures could freely cancel private corporate charters."
+              ],
+              "key": "A",
+              "rationale": "Through McCulloch v. Maryland (1819), Dartmouth College (1819), and Gibbons v. Ogden (1824), the Marshall Court affirmed federal supremacy, contract security, and national interstate commerce.",
+              "distractorNotes": {
+                "B": "McCulloch upheld the national bank, and Gibbons struck down New York's steamboat monopoly under the Commerce Clause.",
+                "C": "Marbury v. Madison (1803) firmly established federal judicial review over congressional statutes.",
+                "D": "In Dartmouth College v. Woodward (1819), the Marshall Court protected private charters under the Contract Clause."
+              }
+            },
+            {
+              "id": "ush-u4-mc07",
+              "stimulusId": "ush-u4-s3",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT"
+              ],
+              "prompt": "What broader shift in Northern labor systems is reflected in the 1845 Lowell testimony?",
+              "choices": [
+                "A shift from artisanal household production to clock-driven mechanized wage work",
+                "Replacement of wage factory labor with hereditary indentured servitude across New England",
+                "Enactment of federal minimum-wage and forty-hour work rules during the 1840s",
+                "Closure of urban textile mills as workers returned to self-sufficient colonial subsistence farms"
+              ],
+              "key": "A",
+              "rationale": "Mechanized factories separated home from workplace, subjected workers to strict bell schedules and loom speedups, and sparked early labor organizing for a ten-hour day.",
+              "distractorNotes": {
+                "B": "European indentured servitude had largely disappeared in New England well before the 1840s.",
+                "C": "Federal wage-and-hour protections waited nearly a century until the Fair Labor Standards Act of 1938.",
+                "D": "Industrial textile output expanded steadily throughout the 1840s and 1850s."
+              }
+            },
+            {
+              "id": "ush-u4-mc08",
+              "stimulusId": "ush-u4-s3",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT"
+              ],
+              "prompt": "How did the workforce in New England textile mills like Lowell change noticeably during the late 1840s and 1850s?",
+              "choices": [
+                "Mill owners increasingly replaced New England farm daughters with Irish immigrants.",
+                "Federal immigration bans ended European arrivals to Massachusetts ports in 1846.",
+                "Mill owners shifted factory work heavily toward enslaved laborers leased from Carolina.",
+                "Factory managers transferred ownership of spinning mills to female labor cooperatives."
+              ],
+              "key": "A",
+              "rationale": "As New England farm women protested speedups and wage cuts, mill corporations turned to impoverished Irish immigrants fleeing the potato famine, who worked for lower pay and helped trigger antebellum nativism (Know-Nothing Party).",
+              "distractorNotes": {
+                "B": "No general European immigration quotas existed until the 1920s; Irish famine migration peaked in the late 1840s.",
+                "C": "Northern textile mills relied on free wage labor—especially immigrant families—rather than leased enslaved workers.",
+                "D": "Boston investors tightened managerial control and cut wages rather than handing mills to worker cooperatives."
+              }
+            },
+            {
+              "id": "ush-u4-mc09",
+              "stimulusId": "ush-u4-s3",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "How did the Market Revolution reshape gender ideology among the emerging Northern urban middle class?",
+              "choices": [
+                "It ended women's involvement in churches, temperance societies, and reform clubs.",
+                "It promoted an ideology of separate spheres casting the home as women's moral refuge.",
+                "It ended legal coverture nationwide so married women controlled factory shares.",
+                "It encouraged middle-class mothers to leave home duties for industrial weaving."
+              ],
+              "key": "B",
+              "rationale": "As paid work moved from household workshops into offices and factories, the 'cult of domesticity' assigned men the commercial sphere and middle-class women domestic moral nurture.",
+              "distractorNotes": {
+                "A": "Ironically, claims of female moral guardianship inspired many middle-class women to join public reform crusades.",
+                "C": "Married women's property laws changed only gradually state by state, and coverture remained widespread in 1845.",
+                "D": "The 'cult of domesticity' idealized middle-class women remaining outside paid industrial wage work, unlike working-class women."
+              }
+            },
+            {
+              "id": "ush-u4-mc10",
+              "stimulusId": "ush-u4-s4",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Why did the authors of the 1848 Declaration of Sentiments deliberately model their opening wording on the 1776 Declaration of Independence?",
+              "choices": [
+                "To argue that King George III's colonial statutes still governed American marriage courts",
+                "To propose violent armed secession of New York State from the federal Union",
+                "To anchor women's equality in America's foundational natural-rights creed",
+                "To reject religious and abolitionist activism in favor of partisan Whig campaigning"
+              ],
+              "key": "C",
+              "rationale": "Borrowing Jefferson's familiar cadence ('all men and women are created equal') exposed the contradiction between America's founding natural-rights principles and women's legal disfranchisement.",
+              "distractorNotes": {
+                "A": "The grievances targeted contemporary American laws written by men, not eighteenth-century British royal edicts.",
+                "B": "Seneca Falls reformers sought peaceful legal, civic, and voting inclusion within the United States.",
+                "D": "Many Seneca Falls leaders—including Stanton, Mott, and Douglass—emerged directly out of abolitionist and religious reform."
+              }
+            },
+            {
+              "id": "ush-u4-mc11",
+              "stimulusId": "ush-u4-s4",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Which broader cultural and religious movement of the early 1800s energized abolitionism, temperance, prison reform, and women's activism?",
+              "choices": [
+                "The Social Gospel movement of late-nineteenth-century industrial slums",
+                "The Second Great Awakening's belief in moral perfection and social reform",
+                "The Scopes Trial modernist-fundamentalist controversies of the 1920s",
+                "Puritan predestination teachings from seventeenth-century Massachusetts Bay"
+              ],
+              "key": "B",
+              "rationale": "Revivalists like Charles Grandison Finney preached that individuals possessed free will to overcome sin and perfect society, inspiring volunteers—especially women—to join reform movements.",
+              "distractorNotes": {
+                "A": "The Social Gospel emerged in the Gilded Age and Progressive Era (1880s–1910s), decades after Seneca Falls.",
+                "C": "The Scopes Trial occurred in 1925 over evolutionary biology in Tennessee public schools.",
+                "D": "Second Great Awakening revivals led by Charles Finney rejected strict Calvinist fatalism in favor of human free will."
+              }
+            },
+            {
+              "id": "ush-u4-mc12",
+              "stimulusId": "ush-u4-s4",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "How did William Lloyd Garrison's newspaper The Liberator (1831) mark a turning point in the antebellum antislavery movement?",
+              "choices": [
+                "It backed sending all free African Americans to Liberia through the American Colonization Society.",
+                "It urged Southern states to pass gradual emancipation laws taking effect only after 1900.",
+                "It demanded immediate, uncompensated emancipation rather than gradual colonization abroad.",
+                "It advocated extending slavery into western territories to keep Southern Democrats in the Union."
+              ],
+              "key": "C",
+              "rationale": "Inspired by Black abolitionists like David Walker, Garrison shifted northern antislavery activism from gradualism and colonization toward uncompromising immediate abolition.",
+              "distractorNotes": {
+                "A": "Garrison and Black abolitionists strongly condemned colonization as racist and demanded full immediate emancipation.",
+                "B": "Garrison explicitly rejected gradualist timetables, declaring he would not compromise or retreat an inch.",
+                "D": "Garrison rejected territorial compromises outright and branded the Constitution's slavery clauses immoral."
+              }
+            },
+            {
+              "id": "ush-u4-mc13",
+              "stimulusId": "ush-u4-s5",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL"
+              ],
+              "prompt": "How did the Cherokee Nation challenge state land seizures prior to the forced Trail of Tears (1838–1839)?",
+              "choices": [
+                "They purchased New Orleans from France to establish an independent Gulf port.",
+                "They voluntarily accepted Jackson's 1830 offer and relocated peacefully to Oklahoma by 1831.",
+                "They abandoned settled agriculture and signed an alliance with British forces in Canada.",
+                "They adopted a written constitution and won sovereign recognition in Worcester v. Georgia."
+              ],
+              "key": "D",
+              "rationale": "Despite developing a written syllabary, constitutional government, and winning Chief Justice Marshall's ruling in Worcester v. Georgia (1832) that Georgia laws lacked force inside Cherokee territory, federal enforcement failed and troops marched thousands west.",
+              "distractorNotes": {
+                "A": "The United States had already purchased New Orleans from France in the 1803 Louisiana Purchase.",
+                "B": "The vast majority of Cherokees led by Principal Chief John Ross opposed removal fiercely until federal troops forced them west in 1838.",
+                "C": "The Cherokee maintained settled farms, plantations, schools, and a newspaper while pursuing U.S. legal and diplomatic remedies."
+              }
+            },
+            {
+              "id": "ush-u4-mc14",
+              "stimulusId": "ush-u4-s5",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL"
+              ],
+              "prompt": "What economic factor most powerfully motivated Georgia and neighboring Southern states to demand the removal of the Five Civilized Tribes in the 1830s?",
+              "choices": [
+                "Efforts to open textile mills staffed by Lowell operatives in rural Alabama",
+                "Plans to build transcontinental steel railroads across the Rocky Mountains",
+                "White settler and planter demand for fertile cotton soil and newly discovered gold",
+                "Federal plans to turn southeastern river valleys into national wilderness parks"
+              ],
+              "key": "C",
+              "rationale": "Booming global demand for short-staple cotton—alongside the 1829 gold rush in Cherokee northern Georgia—fueled intense state and settler pressure to seize southeastern Indigenous lands.",
+              "distractorNotes": {
+                "A": "Deep South expansion centered on plantation cotton agriculture, not New England-style textile mill towns.",
+                "B": "Transcontinental rail lines across the Rockies were built after the Civil War, far west of Georgia.",
+                "D": "State officials immediately distributed seized Indigenous lands to white settlers and cotton planters through lotteries."
+              }
+            },
+            {
+              "id": "ush-u4-mc15",
+              "stimulusId": "ush-u4-s5",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL",
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE"
+              ],
+              "prompt": "Earlier in Period 4, how did the Missouri Compromise of 1820 attempt to manage conflicts over expanding slavery into the Louisiana Purchase?",
+              "choices": [
+                "It outlawed slavery across all lands west of the Mississippi River in 1820.",
+                "It permitted territorial voters in every western territory to decide slavery via popular sovereignty.",
+                "It annexed Texas and California simultaneously to preserve an equal Senate balance.",
+                "It paired slave Missouri with free Maine and barred slavery north of 36°30'."
+              ],
+              "key": "D",
+              "rationale": "Brokered by Henry Clay, the Missouri Compromise preserved Senate parity by admitting slave Missouri alongside free Maine while barring slavery in the remainder of the Louisiana Purchase north of 36°30'.",
+              "distractorNotes": {
+                "A": "Missouri entered as a slave state and slavery remained permitted south of the 36°30' line (such as Arkansas).",
+                "B": "Popular sovereignty in the Louisiana Purchase replaced the 36°30' line only with the Kansas-Nebraska Act of 1854.",
+                "C": "Texas was annexed in 1845 and California admitted in 1850—both decades after 1820."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely by labeled parts (a), (b), and (c). Suggested pace: 13 minutes per SAQ. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-u4-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-u4-s6",
+              "topics": [
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE",
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "Use the 1845 excerpt from Frederick Douglass's Narrative to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly explain why Hugh Auld's ban on teaching Douglass to read—which forced Douglass to learn secretly as described in the excerpt—reflected broader Southern planter anxieties during the period 1800–1848.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Southern slaveholders feared literacy would expose enslaved people to abolitionist print (e.g., David Walker's Appeal, The Liberator), forge passes to escape, and coordinate revolts—leading states to pass strict anti-literacy laws after uprisings such as Nat Turner's Rebellion (1831)."
+                    }
+                  ],
+                  "answer": "Slaveholders feared literacy enabled enslaved people to read abolitionist newspapers, write forged travel passes, and organize collective rebellions; after Nat Turner's 1831 uprising, Southern legislatures tightened slave codes barring anyone from teaching enslaved people to read.",
+                  "steps": [
+                    "Link literacy directly to escape, abolitionist print, or rebellion fears.",
+                    "Reference Southern tightening of slave codes in the 1830s."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly describe one form of covert OR overt resistance practiced by enslaved African Americans in the South between 1800 and 1848 (other than seeking literacy).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete, historically accurate form of resistance—such as overt uprisings (Gabriel Prosser 1800, Denmark Vesey 1822, Nat Turner 1831), running away via the Underground Railroad, OR everyday covert resistance (work slowdowns, breaking tools, feigning illness, preserving autonomous families and spirituals)."
+                    }
+                  ],
+                  "answer": "Enslaved people practiced both everyday covert resistance—such as slowing work pace, breaking farm tools, and sustaining secret religious gatherings and extended kinship ties—and overt acts like escaping north along the Underground Railroad or joining uprisings such as Nat Turner's 1831 revolt in Virginia.",
+                  "steps": [
+                    "Name a specific form of covert or overt resistance.",
+                    "Anchor it cleanly to Southern plantation life between 1800 and 1848."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how white Southern defenses of slavery shifted between the Revolutionary era and the 1830s–1840s.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the ideological shift from describing slavery reluctantly as a 'necessary evil' (Jeffersonian era) to defending it aggressively as a 'positive good' (led by figures such as John C. Calhoun and George Fitzhugh using racial pseudoscience, biblical appeals, and claims that slavery provided paternalistic security superior to Northern wage labor)."
+                    }
+                  ],
+                  "answer": "Whereas many Revolutionary-era planters called slavery a regrettable 'necessary evil,' by the 1830s–1840s cotton-boom spokesmen like John C. Calhoun defended slavery as a 'positive good,' invoking racial hierarchy, scripture, and paternalistic claims contrasting enslaved subsistence against Northern factory poverty.",
+                  "steps": [
+                    "State the shift from 'necessary evil' to 'positive good.'",
+                    "Give one specific rationale pro-slavery theorists used in the 1830s–1840s.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-u4-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-u4-s7",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE"
+              ],
+              "prompt": "Use the Liminal practice secondary summary on the Market Revolution to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly explain how ONE specific transportation or communication innovation between 1800 and 1848 integrated regional markets as described in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete innovation—such as the Erie Canal (1825) linking Great Lakes Midwestern grain to New York City, Robert Fulton's steamboat (1807) enabling two-way river commerce on the Mississippi/Ohio, early railroads, or Samuel Morse's telegraph (1844) transmitting market prices rapidly."
+                    }
+                  ],
+                  "answer": "Completed in 1825, the Erie Canal linked Lake Erie to the Hudson River, slashing freight costs between the Midwest and New York City by roughly ninety percent and channeling Midwestern wheat and pork directly into Atlantic commercial markets.",
+                  "steps": [
+                    "Name one concrete Market Revolution technology (Erie Canal, steamboat, railroad, or telegraph).",
+                    "Explain how it physically linked two American regions."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain ONE economic factor that tied the Deep South increasingly to plantation slavery rather than industrial manufacturing between 1800 and 1848.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains Eli Whitney's cotton gin (1793) making short-staple cotton hugely profitable, surging textile demand in Britain and New England, high returns on fertile southwestern lands (Alabama/Mississippi), and heavy capital investment in enslaved labor (domestic slave trade) leaving less capital for factories and railroads."
+                    }
+                  ],
+                  "answer": "After the cotton gin made short-staple cotton highly profitable for British and New England textile mills, planters poured capital into fertile southwestern lands and the domestic slave trade, earning high agricultural returns that discouraged investment in Southern urban factories.",
+                  "steps": [
+                    "Identify the cotton gin and British/Northern textile demand.",
+                    "Explain why capital stayed concentrated in land and enslaved labor."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain ONE social or political consequence of the regional divergence described in the excerpt between 1815 and 1848.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete consequence—such as clashes over tariffs (Nullification Crisis) and internal improvements between industrializing North/Midwest and export-focused South, rapid Northern urbanization and immigration shifting House representation northward, or rising sectional hostility over expanding slavery into western territories."
+                    }
+                  ],
+                  "answer": "Regional divergence fueled intense political clashes over federal economic policy—such as South Carolina's Nullification Crisis protesting protective tariffs that aided Northern mills—while faster population and immigrant growth in free-labor cities steadily eroded the South's share of seats in the U.S. House of Representatives.",
+                  "steps": [
+                    "Identify a specific social or political fallout of North-South economic divergence.",
+                    "Anchor it to an actual 1815–1848 policy conflict or demographic trend.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

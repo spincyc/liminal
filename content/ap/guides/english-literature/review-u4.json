@@ -1,0 +1,189 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Short Fiction II",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 4: protagonist-foil contrasts, settings embodying conflicting values, narrative distance and unreliability, and sustaining analytical commentary around embedded textual evidence. Answer all five checks cold first.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold retrieval checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each check cold before looking at the solution. Every missed check points directly to the summary section below."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u4-c1",
+          "see": "core-concepts",
+          "prompt": "Define a literary 'foil' precisely, and explain how a foil sharpens characterization without necessarily being a villain.",
+          "hint": "Think about contrast in temperament, confidence, values, or response to the exact same pressure.",
+          "answer": "A foil is any character whose traits, choices, or values contrast sharply with another character's, throwing the protagonist's qualities into clearer relief. A foil need not be an enemy—for example, a calm, pragmatic friend urging submission ('We have to submit') highlights a narrator's fierce determination to resist.",
+          "steps": [
+            "Place both characters side-by-side inside the exact same setting or crisis.",
+            "Explain WHAT specific trait of the protagonist becomes visible solely through that contrast."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u4-c2",
+          "see": "core-concepts",
+          "prompt": "List three concrete textual clues that signal an unreliable or biased narrator in short fiction.",
+          "hint": "Watch for contradictions, defensive rationalizations, and gaps between reported facts and the narrator's claims.",
+          "answer": "(1) Direct contradictions between events the narrator reports and conclusions they draw; (2) defensive asides, evasions, or exaggerated self-praise ('Everyone was so fond of...'); and (3) telling omissions, abrupt self-interruptions, or euphemisms softening harsh realities.",
+          "steps": [
+            "Read a narrator's judgments skeptically whenever concrete details seem to push the opposite way.",
+            "Distinguish intentional deception (a trickster manipulating a listener) from unconscious self-deception."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u4-c3",
+          "see": "traps-and-models",
+          "prompt": "Why does dropping a four-sentence block quotation into a 40-minute Q2 essay usually weaken your Row B commentary score compared with weaving three 3-word phrases into your own sentences?",
+          "hint": "Compare how much time and analytical precision each technique produces.",
+          "answer": "Block quotes eat precious writing time, leave raw text unexplained, and invite summary. Embedding short 2-to-6-word phrases directly inside your own sentences forces you to unpack exact diction, rhythm, and connotation immediately.",
+          "steps": [
+            "Trim every quote down to the exact charged words doing the literary work.",
+            "Follow every embedded phrase with at least two sentences explaining HOW it supports your claim."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u4-c4",
+          "see": "worked-examples",
+          "prompt": "Read this original practice snippet: '\"I am merely being practical,\" Arthur declared, snapping the shutters tight against the courtyard music. \"Sentimental noise never paid a grocer's bill.\" Upstairs, Elena propped her window wider with a dictionary.' Identify how BOTH foil contrast and setting-value tension work here.",
+          "hint": "Contrast Arthur's closed shutter and financial maxim against Elena's propped window and use of a dictionary.",
+          "answer": "Arthur acts as a rigid utilitarian foil to Elena's openness: snapping shutters shut embodies narrow materialism shutting out joy, while Elena's quiet gesture—using a dictionary (knowledge/language) to hold her window open to courtyard music—turns windows and shutters into competing value systems.",
+          "steps": [
+            "Note the exact paired physical actions (snapping shutters closed vs. propping a window open).",
+            "Analyze the symbolic irony of propping the window with a dictionary (intellect welcoming art/community)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u4-c5",
+          "see": "core-concepts",
+          "prompt": "What does 'narrative distance' mean, and how does wry satirical distance differ from close empathetic immersion?",
+          "hint": "Think about how far above or inside the character's mind the narrator hovers.",
+          "answer": "Narrative distance measures how closely the narrator aligns emotionally and intellectually with a character. Close immersion pulls readers inside a character's immediate fear or longing, while satirical distance steps back with dry, witty phrasing that exposes pretension or social awkwardness.",
+          "steps": [
+            "Watch whether the narrator's vocabulary sounds loftier or more playful than the character's own panic.",
+            "Note shifts in distance within a single passage—they frequently mark ironic reveals."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 4 rules: Foils, reliability, and embedded commentary",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Diagnosing Unit 4 Short Fiction II craft layers.",
+          "head": [
+            "Craft Layer",
+            "Key Diagnostic Question",
+            "Strong Analytical Move"
+          ],
+          "rows": [
+            [
+              "Protagonist vs. Foil",
+              "How do two characters react differently to the same room, rule, or conversation?",
+              "Show how the foil's poise, cynicism, or compliance illuminates the protagonist's hidden vulnerability or courage"
+            ],
+            [
+              "Setting-Value Tension",
+              "What competing cultural or moral codes clash inside this physical space?",
+              "Link concrete objects (shoes vs. moccasins, clinical mansion vs. private diary) to rival worldviews"
+            ],
+            [
+              "Narrative Reliability & Distance",
+              "Where do reported facts quietly undercut what the narrator insists is true?",
+              "Pinpoint the exact ironic gap between surface statement and textual evidence"
+            ],
+            [
+              "Sustained Commentary",
+              "Does my paragraph unpack exact words rather than retell actions?",
+              "Maintain roughly a 1:3 ratio of embedded textual evidence to analytical explanation"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Setting is ideological, not merely atmospheric",
+          "text": "In Unit 4 short fiction, rooms, estates, and institutions carry competing moral values—a colonial summer estate enforcing a physician-husband's 'rest cure,' or a boarding-school hallway demanding forced assimilation. Always ask whose power structures the room.",
+          "conditions": [
+            "Check who controls thresholds, doors, light, and silence inside a scene.",
+            "Compare how different characters name or interpret the exact same space."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 4 traps and model commentary rewrites",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Calling a narrator 'unreliable' simply because they speak in first person or hold strong emotions.",
+          "fix": "Prove unreliability or bias with specific textual friction—contradictions, evasions, parenthetical secrecy, or self-serving rationalizations contradicted by concrete details."
+        },
+        {
+          "type": "model",
+          "prompt": "Rewriting a summary-heavy paragraph into sustained Unit 4 commentary.",
+          "text": "Summary-Heavy: 'The narrator hides under a bed in squeaking shoes because her moccasins were taken away. Then people pull her out and cut her braids off.' Sustained Commentary: 'Even before her pursuers lift the curtain, the institution's objects betray her: forced out of silent moccasins into \"squeaking shoes,\" her own footsteps become an instrument of surveillance, turning the dimly lit dormitory into a trap that strips bodily dignity even before the \"cold blades\" gnaw through her braids.'"
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked commentary-ratio audit",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Audit how an essay can weave three micro-quotations ('practical in the extreme', 'dead paper', 'what is one to do?') into a single tightly argued paragraph analyzing marital authority and reliability.",
+          "answer": "Embed each micro-quote inside your own claim-driven syntax so every word immediately feeds commentary on repression.",
+          "steps": [
+            "Topic Claim: Marital and medical authority converge so completely that the narrator can voice genuine dissent only in covert isolation.",
+            "Weave Quotes 1 & 2: Casting John as 'practical in the extreme' while confiding her doubt exclusively to 'dead paper' contrasts his loud empirical certainty against her silenced interior life.",
+            "Weave Quote 3 & Synthesize: Punctuating her complaints with the refrain 'what is one to do?' signals internalized helplessness—warning readers that her outward meekness conceals intensifying psychological strain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Prose Fiction Analysis (Q2) workshop guide",
+              "ref": "guide:fr-prose-fiction-analysis"
+            },
+            {
+              "label": "Unit 7 review: Short Fiction III",
+              "ref": "guide:review-u7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

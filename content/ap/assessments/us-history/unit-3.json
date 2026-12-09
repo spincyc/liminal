@@ -1,0 +1,527 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Period 3: 1754–1800",
+  "author": "ush-units-author",
+  "directions": "This Unit 3 practice test covers Period 3: 1754–1800 with 15 stimulus-based multiple-choice questions (19 minutes) and 2 Short-Answer Questions (26 minutes; 45 minutes total). No calculator is permitted. Record raw points by section only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-u3-f1",
+      "alt": "Bar chart of estimated British national debt before and after the Seven Years' War in millions of pounds sterling: 1755 = £74M, 1757 = £78M, 1759 = £92M, 1761 = £114M, 1763 = £133M, 1764 = £135M.",
+      "caption": "Estimated British national debt across the Seven Years' War era, 1755–1764 (British Treasury accounts)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-u3-s1",
+      "title": "British National Debt Before and After the Seven Years' War (1755–1764)",
+      "text": "Examine the bar chart tracking Britain's national debt during and immediately after the Seven Years' War (French and Indian War).",
+      "figureIds": [
+        "ush-u3-f1"
+      ]
+    },
+    {
+      "id": "ush-u3-s2",
+      "title": "Primary Source: Thomas Paine, Common Sense (January 1776)",
+      "text": "Context: Published anonymously in Philadelphia as fighting raged in Massachusetts, Thomas Paine's pamphlet argued directly for American independence and republican government.\n\n\"There is something absurd, in supposing a Continent to be perpetually governed by an island. In no instance hath nature made the satellite larger than its primary planet... Small islands not capable of protecting themselves, are the proper objects for kingdoms to take under their care; but there is something very absurd, in supposing a continent to be perpetually governed by an island... For as in absolute governments the King is law, so in free countries the law ought to be King; and there ought to be no other.\""
+    },
+    {
+      "id": "ush-u3-s3",
+      "title": "Primary Source: The Northwest Ordinance (July 13, 1787)",
+      "text": "Context: Enacted by the Confederation Congress governing lands northwest of the Ohio River, the Northwest Ordinance established procedures for territorial government and statehood.\n\n\"Article 3: Religion, morality, and knowledge, being necessary to good government and the happiness of mankind, schools and the means of education shall forever be encouraged. The utmost good faith shall always be observed towards the Indians; their lands and property shall never be taken from them without their consent...\nArticle 6: There shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes whereof the party shall have been duly convicted.\""
+    },
+    {
+      "id": "ush-u3-s4",
+      "title": "Primary Source: Patrick Henry at the Virginia Ratifying Convention (June 1788)",
+      "text": "Context: Opposing unconditional ratification of the proposed U.S. Constitution, Anti-Federalist leader Patrick Henry warned Virginia delegates against unchecked national authority.\n\n\"What right had they to say, We, the People?... Who permitted them to speak the language of, We, the People, instead of, We, the States? States are the characteristics and the soul of a confederation... The rights of conscience, trial by jury, liberty of the press, all your immunities and franchises, all pretensions to human rights and privileges, are rendered insecure, if not lost, by this change so loudly talked of by some.\""
+    },
+    {
+      "id": "ush-u3-s5",
+      "title": "Primary Source: George Washington, Farewell Address (September 1796)",
+      "text": "Context: Stepping down after two presidential terms amid sharp partisan clashes and European war, George Washington published a valedictory warning to American citizens.\n\n\"Let me now take a more comprehensive view, and warn you in the most solemn manner against the baneful effects of the spirit of party generally... The great rule of conduct for us in regard to foreign nations is in extending our commercial relations, to have with them as little political connection as possible... It is our true policy to steer clear of permanent alliances with any portion of the foreign world.\""
+    },
+    {
+      "id": "ush-u3-s6",
+      "title": "Primary Source: Abigail Adams, Letter to John Adams (March 31, 1776)",
+      "text": "Context: While John Adams served in the Second Continental Congress debating independence in Philadelphia, Abigail Adams wrote to him from Braintree, Massachusetts.\n\n\"I long to hear that you have declared an independency—and by the way in the new Code of Laws which I suppose it will be necessary for you to make I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands. Remember all Men would be tyrants if they could. If particular care and attention is not paid to the Ladies we are determined to foment a Rebelion, and will not hold ourselves bound by any Laws in which we have no voice, or Representation.\""
+    },
+    {
+      "id": "ush-u3-s7",
+      "title": "Liminal Practice Secondary Source: Fiscal Statecraft and the First Party System (1790s)",
+      "text": "Note: Original Liminal practice secondary summary comparing rival visions of the early American republic.\n\n\"The partisan rupture of the 1790s was not a trivial clash of personalities between Alexander Hamilton and Thomas Jefferson; it reflected competing blueprints for the young republic's political economy. Federalists sought a solvent national credit system, a chartered central bank, protective manufactures, and commercial stability linked to Britain. Democratic-Republicans feared that consolidated debt and financial speculation would breed European-style corruption, championing strict constitutional limits, independent yeoman farmers, and sympathy for republican upheaval in France.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 19,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-u3-mc01",
+              "stimulusId": "ush-u3-s1",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "How did the fiscal trend shown in the bar chart directly alter British policy toward the North American colonies after 1763?",
+              "choices": [
+                "Parliament ended salutary neglect and imposed direct revenue taxes on the colonies.",
+                "King George III granted colonial assemblies voting seats inside the House of Commons.",
+                "Britain sold the Ohio Valley back to France to pay down its wartime bonds.",
+                "Parliament forgave wartime loans and repealed customs duties across colonial ports."
+              ],
+              "key": "A",
+              "rationale": "With national debt nearly doubling from £74M (1755) to £135M (1764), Parliament enacted the Sugar Act, Stamp Act, and Townshend Duties to make colonists share imperial defense costs.",
+              "distractorNotes": {
+                "B": "British ministries insisted colonists enjoyed 'virtual representation' and refused actual colonial seats in Parliament.",
+                "C": "Under the 1763 Treaty of Paris, Britain kept Canada and lands east of the Mississippi rather than returning them to France.",
+                "D": "Swelling debt pushed Britain to raise—not waive—colonial customs enforcement and direct internal taxes."
+              }
+            },
+            {
+              "id": "ush-u3-mc02",
+              "stimulusId": "ush-u3-s1",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "Which British measure of 1763 aimed to hold down post-war military expenses by curbing frontier conflicts such as Pontiac's Rebellion?",
+              "choices": [
+                "The Land Ordinance of 1785 surveying western townships for public school sales",
+                "The Jay Treaty evacuating British forts from the Great Lakes in exchange for debt collection",
+                "The Royal Proclamation forbidding colonial settlement west of the Appalachians",
+                "The Olive Branch Petition extending self-rule to the Continental Congress"
+              ],
+              "key": "C",
+              "rationale": "Following Pontiac's Rebellion, Britain issued the Proclamation of 1763 to separate settlers from Indigenous lands and avoid another expensive frontier war—angering land-hungry colonists.",
+              "distractorNotes": {
+                "A": "The Land Ordinance of 1785 was passed by the U.S. Confederation Congress after independence.",
+                "B": "Jay's Treaty was negotiated between the United States and Britain in 1794–1795, thirty years later.",
+                "D": "The 1775 Olive Branch Petition was sent by American colonists to George III, not issued by Britain in 1763."
+              }
+            },
+            {
+              "id": "ush-u3-mc03",
+              "stimulusId": "ush-u3-s1",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "Why did colonists object so fiercely to the Stamp Act of 1765 compared with earlier imperial trade regulations?",
+              "choices": [
+                "It forced colonial planters to free enslaved laborers on estates larger than fifty acres.",
+                "It was an internal tax levied by a Parliament lacking colonial representatives.",
+                "It levied customs duties on French and Spanish luxury goods entering New Orleans.",
+                "It closed every colonial church that refused to adopt Puritan governance."
+              ],
+              "key": "B",
+              "rationale": "Colonists distinguished external trade regulation from internal revenue taxation, insisting only their own elected colonial assemblies could constitutionally tax their property.",
+              "distractorNotes": {
+                "A": "The Stamp Act taxed printed paper goods (legal documents, newspapers, almanacs) and did not address slavery.",
+                "C": "The Stamp Act taxed everyday domestic paper items inside British North America rather than foreign luxuries in New Orleans.",
+                "D": "The Stamp Act was a fiscal measure affecting paper documents, not an ecclesiastical regulation."
+              }
+            },
+            {
+              "id": "ush-u3-mc04",
+              "stimulusId": "ush-u3-s2",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE"
+              ],
+              "prompt": "What major shift in Patriot argumentation did Thomas Paine's Common Sense accomplish in early 1776?",
+              "choices": [
+                "It urged delegates to seek reconciliation with King George III over Parliament.",
+                "It attacked hereditary monarchy itself and rallied broad support for independence.",
+                "It urged colonists to delay independence until Britain repealed the Tea Act.",
+                "It proposed joining the colonies with Spanish Mexico under a constitutional duke."
+              ],
+              "key": "B",
+              "rationale": "Written in plain, vivid language read aloud in taverns and workshops, Common Sense discredited hereditary kingship ('the law ought to be King') and built momentum for the July 1776 Declaration.",
+              "distractorNotes": {
+                "A": "Before Common Sense many colonists blamed only Parliament; Paine attacked King George III and hereditary monarchy directly.",
+                "C": "Paine insisted reconciliation was dead after Lexington and Concord and demanded immediate separation.",
+                "D": "Paine championed an independent American republic governed solely by law, rejecting monarchy of any kind."
+              }
+            },
+            {
+              "id": "ush-u3-mc05",
+              "stimulusId": "ush-u3-s2",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE"
+              ],
+              "prompt": "Which military turning point convinced France to sign formal diplomatic and military treaties of alliance with the United States in 1778?",
+              "choices": [
+                "The suppression of Shays' Rebellion in western Massachusetts (1787)",
+                "The American victory at the Battle of Saratoga (1777)",
+                "The British evacuation of Fort Necessity in western Pennsylvania (1754)",
+                "The Continental Army's defeat at the Battle of Long Island (1776)"
+              ],
+              "key": "B",
+              "rationale": "General Horatio Gates's capture of Burgoyne's British army at Saratoga persuaded France that the United States could win, bringing vital French troops, money, and naval power.",
+              "distractorNotes": {
+                "A": "Shays' Rebellion occurred four years after the Revolutionary War ended.",
+                "C": "Fort Necessity was an opening skirmish of the Seven Years' War twenty-four years earlier.",
+                "D": "Major defeats in New York in 1776 made European powers hesitant; Saratoga proved the Americans could defeat a British field army."
+              }
+            },
+            {
+              "id": "ush-u3-mc06",
+              "stimulusId": "ush-u3-s2",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE"
+              ],
+              "prompt": "Which group remained most consistently loyal to the British Crown—or allied with British forces—during the Revolutionary War?",
+              "choices": [
+                "New England urban artisans who organized the Sons of Liberty boycotts",
+                "Many Indigenous nations fearing settler expansion and enslaved people promised freedom",
+                "Virginia tobacco planters who authored the Declaration of Independence and county resolves",
+                "French royal ministers seeking to expand British maritime control of the Caribbean"
+              ],
+              "key": "B",
+              "rationale": "Many Indigenous confederacies (like the Mohawk under Joseph Brant) backed Britain to curb frontier encroachment, while thousands of enslaved African Americans sought freedom through British offers like Lord Dunmore's Proclamation.",
+              "distractorNotes": {
+                "A": "Boston and Philadelphia artisans formed the backbone of Patriot resistance and nonimportation.",
+                "C": "Leading Virginia planters such as Washington, Jefferson, and Madison spearheaded the Patriot cause.",
+                "D": "France intervened against Britain specifically to weaken its imperial rival after 1763."
+              }
+            },
+            {
+              "id": "ush-u3-mc07",
+              "stimulusId": "ush-u3-s3",
+              "topics": [
+                "USH.3.MIGRATION_IDENTITY_NORTHWEST",
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "Why do historians regard the Northwest Ordinance of 1787 as the most enduring legislative achievement of the Articles of Confederation?",
+              "choices": [
+                "It ended frontier warfare by returning Ohio lands to the Miami Confederacy.",
+                "It extended plantation slavery across the Great Lakes region to boost land sales.",
+                "It set an orderly path to equal statehood and barred slavery in the territory.",
+                "It created a permanent federal income tax and an independent Supreme Court."
+              ],
+              "key": "C",
+              "rationale": "Rather than keeping western territories as subordinate colonies, the Northwest Ordinance established a blueprint for admitting equal new states while setting the first federal regional ban on slavery.",
+              "distractorNotes": {
+                "A": "Despite Article 3's pledge of good faith, rapid white migration soon sparked violent Northwest Indian Wars.",
+                "B": "Article 6 explicitly prohibited slavery and involuntary servitude throughout the Northwest Territory.",
+                "D": "Neither federal taxation nor a national judiciary existed under the Articles of Confederation."
+              }
+            },
+            {
+              "id": "ush-u3-mc08",
+              "stimulusId": "ush-u3-s3",
+              "topics": [
+                "USH.3.MIGRATION_IDENTITY_NORTHWEST"
+              ],
+              "prompt": "How did actual U.S. frontier relations in the Ohio Valley during the 1790s compare with Article 3's promise of 'utmost good faith' toward Indigenous lands?",
+              "choices": [
+                "Settler expansion sparked warfare ending in Ohio land cessions under the Treaty of Greenville.",
+                "Federal leaders invited the Western Confederacy to enter the Union as a fourteenth state.",
+                "Congress enforced a federal ban keeping white settlers east of the Appalachians until 1840.",
+                "Spain purchased the Northwest Territory in 1795 and closed the Mississippi River."
+              ],
+              "key": "A",
+              "rationale": "After early defeats, U.S. forces won the Battle of Fallen Timbers (1794) and forced the Treaty of Greenville (1795), compelling Indigenous nations to cede most of present-day Ohio.",
+              "distractorNotes": {
+                "B": "No Indigenous nation was admitted as a state; U.S. armies fought the Western Confederacy directly.",
+                "C": "Tens of thousands of settlers poured rapidly into Ohio, Kentucky, and Tennessee during the 1780s–1790s.",
+                "D": "In Pinckney's Treaty (1795), Spain actually opened the Mississippi River and New Orleans deposit rights to U.S. trade."
+              }
+            },
+            {
+              "id": "ush-u3-mc09",
+              "stimulusId": "ush-u3-s3",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "Which structural limitation of the Articles of Confederation—exposed starkly by Shays' Rebellion (1786–1787)—convinced delegates to draft a new Constitution in Philadelphia?",
+              "choices": [
+                "Two-thirds of the states voted to restore British royal governors unless a Senate was created.",
+                "A strong national bank taxed small New England farmers directly in gold coin.",
+                "The Confederation president used lifetime federal judges to abolish elected state legislatures.",
+                "Congress lacked taxing power, trade authority, and an executive to restore order."
+              ],
+              "key": "D",
+              "rationale": "Unable to levy taxes, regulate interstate commerce, or field troops cleanly against domestic unrest, Confederation leaders convened in Philadelphia in 1787 and drafted the U.S. Constitution.",
+              "distractorNotes": {
+                "A": "No state moved to restore British rule; leaders sought a stronger national republic to manage debt, trade, and stability.",
+                "B": "The First Bank of the United States was not chartered until 1791 under the new Constitution.",
+                "C": "The Articles of Confederation had neither a national president nor a federal court system."
+              }
+            },
+            {
+              "id": "ush-u3-mc10",
+              "stimulusId": "ush-u3-s4",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "What central concern about the 1787 Constitution did Patrick Henry and other Anti-Federalists highlight in the excerpt?",
+              "choices": [
+                "The proposed Constitution left state governments too strong to cooperate in foreign wars.",
+                "The document abolished slavery in Virginia in 1787 without compensating planters.",
+                "The framers had failed to include a lifetime hereditary monarch to check Congress.",
+                "A powerful national government lacked an explicit Bill of Rights protecting liberties."
+              ],
+              "key": "D",
+              "rationale": "Henry warned that consolidating power under 'We, the People' without enumerated safeguards left trial by jury, press liberty, and conscience vulnerable—prompting Federalists to pledge the Bill of Rights.",
+              "distractorNotes": {
+                "A": "Anti-Federalists argued the exact opposite—that the Constitution weakened state sovereignty excessively.",
+                "B": "The 1787 Constitution contained key compromises protecting slavery, including the Three-Fifths and Fugitive Slave clauses.",
+                "C": "Anti-Federalists feared the new presidency could become too monarch-like, not that it lacked a king."
+              }
+            },
+            {
+              "id": "ush-u3-mc11",
+              "stimulusId": "ush-u3-s4",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "How did James Madison and Alexander Hamilton respond to Anti-Federalist critiques in The Federalist Papers?",
+              "choices": [
+                "They conceded that only tiny city-states could sustain republican liberty safely.",
+                "They proposed replacing the federal judiciary with popular referendums on every statute.",
+                "They promised Congress would repeal the Supremacy Clause right after ratification.",
+                "They argued separation of powers and an extended republic checked factional tyranny."
+              ],
+              "key": "D",
+              "rationale": "Federalist Nos. 10 and 51 contended that dividing power across branches and federalism—within a large diverse republic—protected liberty better than a loose confederation, while Federalists also agreed to add the first ten amendments.",
+              "distractorNotes": {
+                "A": "In Federalist No. 10, Madison directly rejected the small-republic doctrine, arguing a large republic diluted factions.",
+                "B": "In Federalist No. 78, Hamilton defended an independent federal judiciary with tenure during good behavior.",
+                "C": "Federalists defended national constitutional supremacy as vital for overcoming Confederation paralysis."
+              }
+            },
+            {
+              "id": "ush-u3-mc12",
+              "stimulusId": "ush-u3-s4",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "How did the Constitutional Convention of 1787 resolve the contentious dispute over how enslaved populations would count toward Congressional representation and direct taxes?",
+              "choices": [
+                "The Great Compromise granted every southern state double Senate representation indefinitely.",
+                "The Convention outlawed the international slave trade in September 1787.",
+                "The Three-Fifths Compromise counted three-fifths of enslaved residents.",
+                "The Missouri Compromise drew a geographic line at 36°30' across the Louisiana Territory."
+              ],
+              "key": "C",
+              "rationale": "Counting three-fifths of enslaved persons for apportionment boosted Southern House seats and Electoral College clout without granting enslaved people citizenship or votes.",
+              "distractorNotes": {
+                "A": "The Great Compromise gave every state two equal Senate seats and proportional House seats regardless of region.",
+                "B": "The Slave Trade Compromise barred Congress from outlawing the international slave trade until 1808.",
+                "D": "The Missouri Compromise occurred in 1820, thirty-three years after the Constitutional Convention."
+              }
+            },
+            {
+              "id": "ush-u3-mc13",
+              "stimulusId": "ush-u3-s5",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Which 1790s foreign-policy crisis formed the immediate backdrop for Washington's warning against 'permanent alliances'?",
+              "choices": [
+                "Border skirmishes with Mexico over the annexation of Texas",
+                "Negotiations to join Napoleon's Continental System after the War of 1812",
+                "Disputes over joining the League of Nations following World War I",
+                "Partisan clashes over neutrality during war between Revolutionary France and Britain"
+              ],
+              "key": "D",
+              "rationale": "Britain's impressment of sailors, Jay's Treaty (1794), and Democratic-Republican sympathy for the French Revolution threatened to drag the fragile republic into European war, prompting Washington's Neutrality Proclamation and Farewell Address.",
+              "distractorNotes": {
+                "A": "Texas annexation and the Mexican-American War occurred in the 1840s.",
+                "B": "Washington published his Farewell Address in 1796, well before the War of 1812.",
+                "C": "League of Nations debates took place in 1919–1920, over a century after Washington's presidency."
+              }
+            },
+            {
+              "id": "ush-u3-mc14",
+              "stimulusId": "ush-u3-s5",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Which legislative clash during John Adams's presidency intensified the very 'spirit of party' Washington had warned against?",
+              "choices": [
+                "The Alien and Sedition Acts and the Virginia and Kentucky Resolutions",
+                "The passage of the Interstate Commerce Act regulating western railroads",
+                "The Nullification Crisis over the 1828 protective tariff in South Carolina",
+                "The Kansas-Nebraska Act and the founding of the modern Republican Party"
+              ],
+              "key": "A",
+              "rationale": "During the Quasi-War with France (1798), Federalists enacted the Alien and Sedition Acts to curb immigrant voters and partisan critics; Jefferson and Madison countered in the Virginia and Kentucky Resolutions asserting state compact theory.",
+              "distractorNotes": {
+                "B": "Railroad regulation under the Interstate Commerce Act occurred in 1887 during the Gilded Age.",
+                "C": "South Carolina's Nullification Crisis took place under Andrew Jackson in 1832–1833.",
+                "D": "The Kansas-Nebraska Act passed in 1854 over western slavery expansion, not during Adams's presidency."
+              }
+            },
+            {
+              "id": "ush-u3-mc15",
+              "stimulusId": "ush-u3-s5",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Why was the presidential election of 1800 widely described as a landmark moment in early American constitutional development?",
+              "choices": [
+                "It achieved the first peaceful transfer of power between rival political parties.",
+                "It reversed the Louisiana Purchase and returned western lands to British Canada.",
+                "It eliminated the Electoral College in favor of direct national popular voting.",
+                "It ended political parties across the nation by forming a nonpartisan national cabinet."
+              ],
+              "key": "A",
+              "rationale": "Despite bitter rhetoric and an electoral tie resolved in the House, Federalists yielded the presidency and Congress peacefully to Jefferson's Democratic-Republicans.",
+              "distractorNotes": {
+                "B": "Thomas Jefferson negotiated the Louisiana Purchase in 1803, expanding U.S. territory dramatically.",
+                "C": "The Twelfth Amendment (1804) separated presidential and vice-presidential electoral ballots but retained the Electoral College.",
+                "D": "Two-party competition continued vigorously after 1800 rather than disappearing."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely by labeled parts (a), (b), and (c). Suggested pace: 13 minutes per SAQ. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-u3-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-u3-s6",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE",
+                "USH.3.MIGRATION_IDENTITY_NORTHWEST"
+              ],
+              "prompt": "Use the 1776 excerpt from Abigail Adams's letter to John Adams to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe how Abigail Adams uses Revolutionary political language to advance her argument in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that she applies Patriot concepts—consent of the governed, opposition to tyranny ('all Men would be tyrants'), and 'no voice, or Representation'—directly to women's legal subordination under coverture and male authority."
+                    }
+                  ],
+                  "answer": "Abigail Adams appropriates core Patriot slogans—warning against 'unlimited power' and 'tyrants' and threatening rebellion against laws enacted without 'voice, or Representation'—to challenge husbands' absolute legal authority over women.",
+                  "steps": [
+                    "Quote or paraphrase Revolutionary ideas in the letter (tyranny, representation, rebellion).",
+                    "Show how she redirects them toward women's legal rights."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how the post-Revolutionary ideal of 'Republican Motherhood' both expanded and limited women's roles between 1776 and 1800.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains BOTH expansion (elevating women's civic duty to educate virtuous republican citizens, which expanded female academies and literacy) AND limitation (confining women's political influence largely to the domestic sphere rather than granting suffrage or ending coverture)."
+                    }
+                  ],
+                  "answer": "Republican Motherhood expanded women's access to formal schooling and civic prestige by making mothers responsible for cultivating virtuous citizens, yet it limited women's equality by keeping their influence inside the home rather than extending voting or legal autonomy.",
+                  "steps": [
+                    "Identify one expansion (female education / civic respect).",
+                    "Identify one clear limitation (excluded from suffrage, public office, or full property rights)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how Revolutionary ideals affected ONE other group—either enslaved African Americans or northern state laws regarding slavery—between 1776 and 1800.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete impact—such as northern states (Vermont, Pennsylvania, Massachusetts, etc.) enacting gradual or immediate emancipation statutes and growth of free Black communities, OR conversely the persistence and expansion of slavery in southern states despite natural-rights rhetoric."
+                    }
+                  ],
+                  "answer": "Inspired by natural-rights rhetoric and Black petitions, northern states from Vermont (1777) and Pennsylvania (1780) to New York (1799) enacted immediate or gradual emancipation laws, even as southern planters preserved slavery and embedded compromises like the Three-Fifths Clause into the Constitution.",
+                  "steps": [
+                    "Name a concrete development (northern gradual emancipation laws, Black freedom petitions, or southern entrenchment).",
+                    "Link it directly to Revolutionary ideals between 1776 and 1800.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-u3-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-u3-s7",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Use the Liminal practice secondary summary on the 1790s First Party System to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly explain ONE specific element of Alexander Hamilton's financial program and the economic goal it was designed to achieve.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately explains a concrete element—such as federal assumption of state debts and funding at par (to establish national credit and bind wealthy creditors to the federal government), chartering the First Bank of the United States (to stabilize currency and supply commercial credit), or whiskey excise taxes/tariffs (to raise revenue and nurture domestic manufactures)."
+                    }
+                  ],
+                  "answer": "Hamilton proposed federal assumption of Revolutionary state debts and repaying national bonds at face value to establish rock-solid international credit and tie wealthy domestic investors directly to the survival of the new federal government.",
+                  "steps": [
+                    "Name one concrete pillar of Hamilton's financial plan.",
+                    "Explain its economic or political purpose."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain the constitutional argument Thomas Jefferson and James Madison used to oppose a major component of Hamilton's program.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains strict construction of the Constitution: Jefferson argued that because Article I did not explicitly enumerate authority to charter a national bank, doing so exceeded federal power under the Tenth Amendment, rejecting Hamilton's loose reading of the Necessary and Proper Clause."
+                    }
+                  ],
+                  "answer": "Advocating strict construction, Jefferson argued that the Constitution nowhere expressly delegated authority to charter a national bank and that the Necessary and Proper Clause covered only strictly indispensable means, not merely convenient financial corporations.",
+                  "steps": [
+                    "Identify strict construction versus Hamilton's loose construction.",
+                    "Connect directly to the First Bank of the United States and Necessary and Proper / Tenth Amendment."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how ONE domestic or foreign-policy event of the 1790s deepened the partisan divide described in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a specific 1790s flashpoint—such as the Whiskey Rebellion (1794), Jay's Treaty (1794–95), Citizen Genêt / Neutrality Proclamation (1793), or the XYZ Affair and Alien & Sedition Acts (1798)—showing why Federalists and Democratic-Republicans clashed over it."
+                    }
+                  ],
+                  "answer": "Jay's Treaty (1794) deepened the split because Federalists welcomed restored commercial peace with Britain to sustain tariff revenues, whereas Democratic-Republicans denounced the pact as a humiliating surrender on British impressment and a betrayal of revolutionary France.",
+                  "steps": [
+                    "Name a concrete 1790s event (Jay's Treaty, Whiskey Rebellion, XYZ Affair, etc.).",
+                    "Contrast the Federalist and Democratic-Republican reactions.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

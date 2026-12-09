@@ -1,0 +1,254 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® English Language Exam runs and how to pace it",
+  "author": "elang-strategy-author",
+  "summary": "How the AP® English Language and Composition Exam is structured in its May 2027 format (45 reading and writing multiple-choice questions and 3 essays in 195 minutes), pacing checkpoints with explicit failure modes, 6-point essay rubric totals, and how to sequence Liminal's practice exams and workshops.",
+  "minutes": 20,
+  "figures": [
+    {
+      "id": "elang-exam-format-g1",
+      "alt": "Horizontal 195-minute timeline dividing the May 2027 AP English Language exam into Section I (60 minutes, 45 percent weight, split into 23 to 25 Reading questions and 20 to 22 Writing questions) and Section II (135 minutes, 55 percent weight, split into a 15-minute reading period followed by 40 minutes each for Q1 Synthesis, Q2 Rhetorical Analysis, and Q3 Argument).",
+      "caption": "May 2027 exam timeline: 60 minutes for Section I multiple choice and 135 minutes (including the 15-minute reading period) for three 6-point essays."
+    }
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The exam's May 2027 structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The AP® English Language and Composition Exam, in its May 2027 format, runs 3 hours 15 minutes (195 minutes total) and assesses four spiraling rhetorical skill categories: Rhetorical Situation, Claims and Evidence, Reasoning and Organization, and Style and Conventions. Unlike content-memorization courses, the exam evaluates how you read nonfiction rhetorically, revise drafts like an editor, and build defensible essays under time pressure."
+        },
+        {
+          "type": "figure",
+          "id": "elang-exam-format-g1"
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® English Language Exam structure. Source: College Board's AP® English Language exam overview pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Weight",
+            "Tools & materials"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "45 questions across 5 sets (23–25 Reading questions on 2 nonfiction passages; 20–22 Writing questions on 3 numbered-sentence drafts)",
+              "60",
+              "45%",
+              "No calculator; no reference sheet; four choices (A–D)"
+            ],
+            [
+              "Section II: Free response",
+              "3 essays: Q1 Synthesis (6-source packet), Q2 Rhetorical Analysis (1 nonfiction passage), Q3 Argument (open prompt)",
+              "135 (includes 15-minute reading period)",
+              "55%",
+              "No calculator; 6-source packet supplied inside Q1 only"
+            ],
+            [
+              "Whole exam",
+              "45 multiple choice, 3 essays",
+              "195 (3 h 15 m)",
+              "100%",
+              "Fully digital in College Board's Bluebook app (Liminal practice sets are printable)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Liminal's four-unit alignment with the published AP® skill categories and Practice Exam multiple-choice counts.",
+          "head": [
+            "Liminal Unit",
+            "Published skill category",
+            "Target weight",
+            "Liminal practice exam MC count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Rhetorical Situation",
+              "20–30%",
+              "11 of 45 questions (24.4%)"
+            ],
+            [
+              "Unit 2",
+              "Claims and Evidence",
+              "25–35%",
+              "13 of 45 questions (28.9%)"
+            ],
+            [
+              "Unit 3",
+              "Reasoning and Organization",
+              "20–30%",
+              "11 of 45 questions (24.4%)"
+            ],
+            [
+              "Unit 4",
+              "Style and Conventions",
+              "20–25%",
+              "10 of 45 questions (22.2%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Digital delivery: College Board administers the May 2027 exam digitally in Bluebook for both multiple choice and typed essays. Liminal's practice exams are formatted for clean printing or side-by-side digital practice.",
+            "Raw points and self-scoring notice: Each Liminal essay carries 6 raw points (1 Thesis, 4 Evidence and Commentary, 1 Sophistication), totaling 18 raw free-response points plus 45 multiple-choice points. Essay rubrics are for self- or teacher-guided practice only, are not scored by official College Board readers, and give no score conversion or prediction.",
+            "No reference sheet: Unlike math or science exams, no formula sheet is supplied. Only Question 1 (Synthesis) provides a six-source packet including at least one visual or quantitative source."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-exam-format-c1",
+          "prompt": "Determine whether each claim about the May 2027 AP® English Language Exam is accurate, and repair any error: (a) Section I and Section II each count for 50% of the exam score. (b) Section I includes both nonfiction Reading sets and draft-revision Writing sets. (c) The 15-minute reading period is added on top of 135 writing minutes, making Section II 150 minutes long.",
+          "hint": "Check the exact weights and verify whether the 15-minute reading period sits inside or outside the 135-minute total.",
+          "answer": "(a) Inaccurate — Section I is 45% and Section II is 55%. (b) Accurate — 23–25 Reading questions and 20–22 Writing questions across 5 sets. (c) Inaccurate — the 15-minute reading period is included inside the 135-minute total (15 reading + 120 writing).",
+          "steps": [
+            "Essays outweigh multiple choice (55% vs. 45%), so essay endurance and commentary depth carry decisive weight.",
+            "All three essays share one 135-minute clock: plan 55 minutes total for Q1 Synthesis (15 reading plus 40 writing), 40 minutes for Q2 Rhetorical Analysis, and 40 minutes for Q3 Argument."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and where pacing breaks down",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I gives 60 minutes for 45 questions (1.33 minutes per question including passage reading). Section II gives 135 minutes for three full essays. Because every question in Section I is worth 1 raw point and every essay in Section II is worth 6 raw points, leaving the final writing set or Q3 Argument half-finished costs far more than polishing an already solid paragraph."
+        },
+        {
+          "type": "table",
+          "caption": "Clock checkpoints for a full 195-minute timed practice sitting.",
+          "head": [
+            "Segment",
+            "Time budget",
+            "Clock checkpoint",
+            "Recovery rule if behind"
+          ],
+          "rows": [
+            [
+              "Section I: Reading Sets 1–2 (24 Q)",
+              "32 minutes (~16 min per passage)",
+              "Finish Set 1 by 16 min; finish Set 2 by 32 min",
+              "If a single dense inference item stalls past 90 seconds, eliminate two options, choose your best remaining letter, flag it, and move on."
+            ],
+            [
+              "Section I: Writing Sets 3–5 (21 Q)",
+              "28 minutes (~9 min per draft)",
+              "Set 3 by 41 min; Set 4 by 50 min; Set 5 by 58 min (2 min check)",
+              "Skim numbered sentences once for argument arc, then jump straight to sentence-targeted questions rather than rereading the whole draft for every item."
+            ],
+            [
+              "Section II: Reading & Q1 Synthesis",
+              "55 minutes (15m read + 40m write)",
+              "Thesis & source map locked by 15 min; finish Q1 by 55 min",
+              "Stop drafting Q1 at minute 57 even if the conclusion is brief; a 3-sentence conclusion protects a full Q2 and Q3."
+            ],
+            [
+              "Section II: Q2 Rhetorical Analysis",
+              "40 minutes (8m annotate + 32m write)",
+              "Finish Q2 by 95 min",
+              "Analyze 2–3 chronologically grouped rhetorical moves deeply rather than hunting for six minor terms."
+            ],
+            [
+              "Section II: Q3 Argument",
+              "40 minutes (6m plan + 34m write)",
+              "Finish Q3 by 135 min",
+              "Commit immediately to two concrete, distinct historical or civic cases plus one focused concession-rebuttal paragraph."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Recognize when uniform pacing fails",
+          "text": "A flat 80-second-per-question pace breaks down on Section I because Reading passages require 3 to 4 minutes of upfront reading before Question 1, whereas Writing sets allow rapid sentence-level lookups once you grasp the draft's thesis.",
+          "conditions": [
+            "Pacing collapses when you reread an entire 19th-century passage from scratch for every individual multiple-choice question instead of tagging paragraph functions on your first read.",
+            "In Section II, spending 25 minutes reading the Synthesis packet leaves only 30 minutes to draft Q1 or steals 10 minutes from Q3 Argument."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Treating the 15-minute reading period as passive highlighting time and starting minute 16 without a written thesis or source grouping.",
+          "fix": "Use minutes 1–12 to read all six sources with margin symbols (+, −, nuance, data) and minutes 13–15 to write a working thesis and cluster at least three sources by claim before drafting begins."
+        },
+        {
+          "type": "check",
+          "id": "elang-exam-format-c2",
+          "prompt": "You reach minute 98 of Section II while still finishing your final body paragraph on Q2 Rhetorical Analysis, leaving 37 minutes for Q3 Argument. What is the strongest tactical move?",
+          "hint": "Compare the marginal value of one extra paragraph on Q2 against protecting thesis, evidence, and commentary across Q3.",
+          "answer": "Write a brisk 2-sentence concluding wrap on Q2 by minute 100 and start Q3 immediately with 35 minutes left (5 minutes planning, 30 minutes drafting two specific evidence paragraphs plus a brief concession).",
+          "steps": [
+            "Over-writing Q2 past minute 100 risks gaining 0 extra points while starving Q3 of the time needed to earn 4 to 5 raw points.",
+            "A focused 35-minute Q3 with a clear thesis and two concrete historical or civic examples still scores strongly on Row A and Row B."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequence",
+      "title": "Sequencing Liminal's prep materials",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Establish a diagnostic baseline with Practice exam A under full 195-minute timing, logging Reading vs. Writing MC accuracy separately and self-scoring all three essays honestly.",
+            "Complete Unit reviews 1 through 4 retrieval-first: attempt every cold check before reading rules, traps, and model wording.",
+            "Interleave Mixed sets 1 through 4 (18 MC in 24 minutes each) to practice switching swiftly between historical nonfiction analysis and draft editing.",
+            "Work the three Free-response workshops (Synthesis, Rhetorical Analysis, Argument) paired with their archetype guides, revising at least one completed essay for stronger commentary.",
+            "Take Practice exam B two to three weeks before exam day, then taper to short retrieval drills rather than full timed sittings in the final four days."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-exam-format-c3",
+          "prompt": "Why does Liminal pair each full practice exam with separate tallies for Reading vs. Writing multiple choice and individual essay rows instead of a single combined number?",
+          "hint": "Think about what different errors require completely different practice fixes.",
+          "answer": "A single raw sum hides whether points were lost to archaic-syntax reading comprehension, draft-transition traps, vague essay theses, or shallow commentary; separating components routes your study time directly to the weak skill.",
+          "steps": [
+            "Missing Reading inference items calls for rhetorical-situation mapping (Unit 1 and Unit 4 reviews).",
+            "Missing Writing revision items calls for cohesion, concision, and sentence-placement drills (Unit 3 and Unit 4 reviews).",
+            "Dropping Row B points on essays calls for targeted commentary rewrites in the relevant FR workshop."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice methods for Reading and Writing sets",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response writing and timing guide",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Rhetorical choices and the 6-point essay rubrics",
+              "ref": "guide:rhetorical-choices-and-rubrics"
+            },
+            {
+              "label": "Practice exam scoring and error-analysis method",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

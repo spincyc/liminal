@@ -1,0 +1,73 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "fr-hardening-and-policies",
+  "kind": "fr-archetype",
+  "title": "Device Hardening and Security Policies (DSA)",
+  "author": "cybersecurity-author",
+  "summary": "Workshop guide for Device Security Analysis prompts emphasizing architecture segmentation, least-privilege permissions, physical/cloud hardening, and policy compliance.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "Focus of hardening and policy scenarios",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hardening-focused Device Security Analysis tasks present an audited device or branch architecture alongside a written security policy. Strong responses map every audit gap directly to a policy section and justify layered preventive, detective, and corrective upgrades."
+        },
+        {
+          "type": "rule",
+          "title": "Cover all affected layers without breaking operations",
+          "text": "Propose concrete, feasible changes across physical, network, endpoint, and data layers—preserving legitimate staff workflows while closing unnecessary services, broad permissions, and unprotected backups."
+        },
+        {
+          "type": "model",
+          "prompt": "Concise response pattern for policy-driven hardening.",
+          "text": "Current setting [misconfiguration] violates Policy [Section] by enabling [threat]. Replace with [specific least-privilege/segmented/encrypted control] to maintain [legitimate workflow] while protecting [CIA property]."
+        },
+        {
+          "type": "trap",
+          "text": "Recommending a single blanket control (such as turning off all network access) that breaks required business operations.",
+          "fix": "Apply least privilege cleanly—keep essential HTTPS or staff workflows operating through segmented VLANs, MFA, and scoped IAM roles."
+        },
+        {
+          "type": "example",
+          "prompt": "An audit flags default IoT credentials on a shared finance VLAN, hardcoded cloud admin keys in a script, and a public storage bucket. Outline the layered hardening strategy.",
+          "answer": "Network layer: move the IoT devices onto an isolated VLAN separated from finance traffic by default-deny ACLs, and replace default credentials with unique strong passwords or per-device certificates. Identity and code layer: revoke and rotate the exposed cloud keys immediately, remove hardcoded credentials from the script, and bind a least-privilege IAM role using temporary tokens or a secrets manager. Data layer: disable public bucket access, restrict reads and writes via private bucket policies, enforce encryption at rest and in transit, and enable access logging.",
+          "steps": [
+            "Isolate IoT devices onto a dedicated VLAN with unique credentials, rotate and replace hardcoded secrets with scoped IAM roles, and enforce private encrypted storage with lifecycle policies under shared responsibility."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-fr-hardening-and-policies-c1",
+          "prompt": "Why must a hardening plan for a compromised branch network address backup isolation alongside firewall and file-permission fixes?",
+          "hint": "Compare preventive controls against corrective resilience under ransomware.",
+          "answer": "Firewall rules and least-privilege file permissions are preventive controls that reduce the chance of initial entry or lateral spread, but no preventive barrier eliminates compromise risk completely. If ransomware or an intruder still executes on an endpoint, network-accessible backups can be encrypted or deleted as well; maintaining isolated, immutable 3-2-1 backups provides the corrective control needed to restore data integrity and operational availability.",
+          "steps": [
+            "Preventive ACLs and least-privilege permissions lower breach likelihood, whereas isolated immutable 3-2-1 backups guarantee recovery availability if an attacker still gains endpoint execution."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Device Hardening and Policies practice set",
+              "ref": "test:fr-hardening-and-policies"
+            },
+            {
+              "label": "Device Hardening and Policies key",
+              "ref": "key:fr-hardening-and-policies"
+            },
+            {
+              "label": "Free-response writing guide",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

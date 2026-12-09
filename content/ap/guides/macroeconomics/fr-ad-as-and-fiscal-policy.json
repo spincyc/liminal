@@ -1,0 +1,108 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "fr-ad-as-and-fiscal-policy",
+  "kind": "fr-archetype",
+  "title": "AD-AS Equilibrium and Fiscal Policy",
+  "author": "mac-author",
+  "summary": "How to earn full raw points on AD-AS equilibrium, spending/tax multiplier, stagflation, and fiscal-policy free-response questions: exact AD-AS graph conventions, multiplier arithmetic, self-adjustment via sticky wages, and avoiding common causal-chain omissions.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "mac-fr-ad-as-and-fiscal-policy-g1",
+      "alt": "Template AD-AS graph with Price Level on vertical axis and Real GDP on horizontal axis. Vertical LRAS sits at Y_f, initial recessionary equilibrium E_1 (Y_1, PL_1) lies left of Y_f, and dashed AD_2 shifts right with an arrow to reach E_2 (Y_f, PL_2)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "What this FR archetype asks and what earns points",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "AD-AS and Fiscal Policy free-response prompts are the backbone of Section II, appearing frequently as the 10-point Long FR (paced at 30 minutes in workshops) and as 5-point Short FRs (15 minutes). Prompts typically place an economy in a recessionary gap, inflationary gap, or stagflation shock, then ask you to draw the initial equilibrium, compute exact spending or tax changes from MPC, graph the fiscal shift, and contrast fiscal policy with long-run self-adjustment."
+        },
+        {
+          "type": "figure",
+          "id": "mac-fr-ad-as-and-fiscal-policy-g1"
+        },
+        {
+          "type": "rule",
+          "title": "The five non-negotiable labels on every AD-AS graph",
+          "text": "Every AD-AS graph must carry: (1) Price Level (or PL) on the vertical axis and Real GDP (or Y) on the horizontal axis, (2) downward-sloping AD_1, upward-sloping SRAS_1, and vertical LRAS labeled at Y_f, (3) dashed lines to both axes showing Y_1 and PL_1, (4) clearly labeled shifted curve (AD_2 or SRAS_2) with a directional arrow, and (5) new equilibrium values (Y_2 or Y_f, PL_2).",
+          "conditions": [
+            "Never label AD-AS axes 'Price' and 'Quantity' (single-market micro labels lose the graph point).",
+            "Check gap position before drawing: recessionary gap puts Y_1 strictly LEFT of Y_f; inflationary gap puts Y_1 strictly RIGHT of Y_f."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a $20 billion increase in government purchases closes a $100 billion recessionary gap when MPC = 0.80, whereas a lump-sum tax cut requires $25 billion.",
+          "text": "With MPC = 0.80 (MPS = 0.20), the spending multiplier is 1 / 0.20 = 5, so ΔG = +$20 billion directly enters spending on round one and expands AD by 5 × $20B = $100 billion. Because households save 20% of any lump-sum tax cut on round one, the tax multiplier is −0.80 / 0.20 = −4, requiring a $25 billion tax cut (−$25B × −4 = +$100B) to match the same round-one $20 billion spending injection."
+        },
+        {
+          "type": "trap",
+          "text": "Shifting AD instead of SRAS when asked how the economy returns to full employment with 'no fiscal or monetary policy action.'",
+          "fix": "Long-run self-adjustment without policy ALWAYS operates through flexible nominal wages and input prices shifting SRAS (rightward from a recessionary gap; leftward from an inflationary gap)."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An economy with MPC = 0.80 has actual real GDP of $600 billion and full-employment output of $700 billion. Compute the minimum government spending change and the minimum lump-sum tax change needed to close the gap (assuming fixed prices).",
+          "answer": "Minimum ΔG = +$20 billion; minimum ΔT = −$25 billion (a $25 billion tax cut).",
+          "steps": [
+            "Output gap = $700B − $600B = $100 billion recessionary gap.",
+            "MPS = 1 − 0.80 = 0.20 → spending multiplier = 5; tax multiplier = −4.",
+            "ΔG = $100B / 5 = +$20B; ΔT = $100B / (−4) = −$25B."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-fr-ad-as-and-fiscal-policy-c1",
+          "see": "anatomy",
+          "prompt": "An economy begins in long-run equilibrium and experiences a sharp jump in imported industrial oil prices. Identify which curve shifts, the short-run effect on PL and Y, and why expansionary fiscal policy worsens one half of the problem.",
+          "hint": "Distinguish a cost-push SRAS shock from an AD shift.",
+          "answer": "SRAS shifts leftward, raising PL and lowering real GDP (stagflation). Expansionary fiscal policy shifts AD rightward to lower unemployment back toward Y_f, but pushes the price level even higher.",
+          "steps": [
+            "Higher energy costs → SRAS left → PL ↑, Y ↓.",
+            "Expansionary fiscal policy → AD right → Y ↑ (helps jobs), PL ↑↑ (worsens inflation)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-fr-ad-as-and-fiscal-policy-c2",
+          "see": "anatomy",
+          "prompt": "Explain why an upward-sloping SRAS curve causes a $20 billion increase in government spending (with MPC = 0.80) to raise equilibrium real GDP by LESS than $100 billion even without loanable-funds crowding out.",
+          "hint": "What happens to the aggregate price level as AD shifts right along upward-sloping SRAS?",
+          "answer": "Although AD shifts horizontally right by $100 billion, the upward-sloping SRAS causes the equilibrium price level to rise; the higher price level erodes real wealth, raises interest rates, and cuts net exports along AD_2, leaving equilibrium real GDP gain strictly below $100 billion.",
+          "steps": [
+            "AD shifts right → upward SRAS raises PL → movement up along AD_2 → actual ΔY < simple multiplier prediction."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the AD-AS & Fiscal Policy FR practice set (60 min)",
+              "ref": "test:fr-ad-as-and-fiscal-policy"
+            },
+            {
+              "label": "Unit 3 review: National Income & Price Determination",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Core graphs and formulas reference",
+              "ref": "guide:key-graphs-and-formulas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

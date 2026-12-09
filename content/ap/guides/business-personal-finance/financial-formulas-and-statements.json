@@ -1,0 +1,311 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "financial-formulas-and-statements",
+  "kind": "strategy",
+  "title": "Financial formulas, ratios, and three-statement connections",
+  "author": "bpf-author",
+  "summary": "Complete Units 1–4 formula and accounting-statement memory guide for AP® Business with Personal Finance (since no formula sheet is supplied on the exam): break-even, marketing unit economics, personal saving/borrowing, three-statement identities, financial ratios, and operations metrics.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "bpf-financial-formulas-and-statements-g1",
+      "alt": "Break-even reference graph for Price $40, Variable Cost $20, and Fixed Cost $10,000 across 0 to 1,000 Units Sold and $0 to $40k Dollars. Solid Total Revenue intersects dashed Total Cost at break-even point (500, $20,000), with the profit zone shaded to the right and dashed Fixed Cost line at $10,000.",
+      "caption": "Anatomy of a break-even chart: Fixed Cost intercept, Total Cost slope (VC), Total Revenue slope (P), and break-even intersection."
+    }
+  ],
+  "sections": [
+    {
+      "id": "venture-marketing-formulas",
+      "title": "Units 1 & 2: Break-even, pricing, and customer economics",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No external formula sheet is provided on the AP® Business with Personal Finance Exam. Drill these core equations until you can write every formula and verify its units without hesitation."
+        },
+        {
+          "type": "figure",
+          "id": "bpf-financial-formulas-and-statements-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Units 1–2 quantitative formulas to memorize.",
+          "head": [
+            "Metric",
+            "Formula",
+            "Units / Watch-out"
+          ],
+          "rows": [
+            [
+              "Unit Contribution Margin (CM)",
+              "Price − Variable Cost per Unit (P − VC)",
+              "$/unit; dollars available to cover Fixed Costs"
+            ],
+            [
+              "Break-Even Quantity (BEQ)",
+              "Fixed Costs / (P − VC)",
+              "Units (round up if fractional whole unit needed)"
+            ],
+            [
+              "Break-Even Dollars (BE$)",
+              "Fixed Costs / ((P − VC) / P)  =  BEQ × P",
+              "Revenue dollars at zero operating profit"
+            ],
+            [
+              "Target-Profit Quantity",
+              "(Fixed Costs + Target Operating Profit) / (P − VC)",
+              "Units required to earn target profit"
+            ],
+            [
+              "Gross Profit Margin (%)",
+              "(Selling Price − Cost) / Selling Price",
+              "% of selling price (always < 100%)"
+            ],
+            [
+              "Markup on Cost (%)",
+              "(Selling Price − Cost) / Cost",
+              "% of unit cost (can exceed 100%)"
+            ],
+            [
+              "Customer Acquisition Cost (CAC)",
+              "Total Marketing & Sales Spend / New Paying Customers",
+              "$/new buyer (use paying buyers, not clicks)"
+            ],
+            [
+              "Lifetime Value (LTV)",
+              "Average Gross Profit per Order × Lifetime Orders  (or Monthly Gross Profit × Avg Months)",
+              "$ gross profit per customer (not raw revenue)"
+            ],
+            [
+              "CAC Payback Period",
+              "CAC / Monthly Gross Profit per Customer",
+              "Months to recoup acquisition outlay"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personal-accounting-formulas",
+      "title": "Unit 3: Personal finance, three statements, and financial ratios",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 3 personal saving/borrowing and corporate accounting formulas.",
+          "head": [
+            "Metric",
+            "Formula",
+            "Key Interpretation"
+          ],
+          "rows": [
+            [
+              "Simple Interest Ending Value",
+              "A = P(1 + r · t)",
+              "Linear interest on original principal only"
+            ],
+            [
+              "Compound Interest Ending Value",
+              "A = P(1 + r/n)^(n·t)",
+              "Exponential growth; r = annual APR, n = periods/yr"
+            ],
+            [
+              "Annual Percentage Yield (APY)",
+              "APY = (1 + r/n)^n − 1",
+              "Effective annual rate accounting for intra-year compounding"
+            ],
+            [
+              "Monthly Credit Card Interest",
+              "Carried Balance × (APR / 12)",
+              "Portion of monthly payment consumed before principal"
+            ],
+            [
+              "Debt-to-Income Ratio (DTI)",
+              "Total Monthly Debt Payments / Gross Monthly Income",
+              "Lower is healthier; uses GROSS monthly income"
+            ],
+            [
+              "Savings Rate",
+              "Monthly Savings / Monthly Net (or Gross, as stated) Income",
+              "Share of paycheck retained for goals"
+            ],
+            [
+              "Balance Sheet Identity",
+              "Assets = Liabilities + Owner's Equity",
+              "Must hold after every single transaction"
+            ],
+            [
+              "Gross / Net Profit Margin",
+              "Gross Profit / Revenue  ;  Net Income / Revenue",
+              "Profitability per dollar of sales"
+            ],
+            [
+              "Net Working Capital / Current Ratio",
+              "CA − CL  ;  Current Assets / Current Liabilities",
+              "Short-term liquidity ($ and multiple)"
+            ],
+            [
+              "Debt-to-Equity Ratio",
+              "Total Liabilities / Owner's Equity",
+              "Financial leverage / solvency risk"
+            ],
+            [
+              "ROA / ROE",
+              "Net Income / Total Assets  ;  Net Income / Owner's Equity",
+              "Return on total asset base vs. owner capital"
+            ],
+            [
+              "Operating Cash Flow (Indirect)",
+              "Net Income + Depreciation − ΔAR − ΔInventory + ΔAP",
+              "Reconciles accrual profit to bank cash"
+            ],
+            [
+              "Return on Investment (ROI)",
+              "(Total Gain or Net Inflows − Cost) / Cost",
+              "Percentage return above original outlay"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "How the three financial statements interlock",
+          "text": "Net Income from the bottom of the Income Statement flows into Retained Earnings inside Owner's Equity on the Balance Sheet AND serves as the starting line of Operating Cash Flow on the Statement of Cash Flows.",
+          "conditions": [
+            "Accrual accounting records revenue when earned (creating Accounts Receivable if unpaid) and expenses when incurred (creating Accounts Payable if unpaid), regardless of when cash moves.",
+            "A growing company can report high Net Income while running low on Cash if Accounts Receivable and Inventory expand faster than Accounts Payable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations-formulas",
+      "title": "Unit 4: Operations capacity, inventory, and risk formulas",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 4 operations, supply-chain, and HR formulas.",
+          "head": [
+            "Metric",
+            "Formula",
+            "Key Interpretation"
+          ],
+          "rows": [
+            [
+              "Sequential Line Capacity",
+              "min(all workstation hourly rates) × Shift Hours",
+              "Bottleneck dictates entire system output"
+            ],
+            [
+              "Capacity Utilization (%)",
+              "Actual Output / Maximum Workstation Capacity",
+              "Non-bottlenecks run below 100% in lean flow"
+            ],
+            [
+              "Reorder Point (ROP)",
+              "(Daily Demand × Supplier Lead Time) + Safety Stock",
+              "Inventory level triggering a new purchase order"
+            ],
+            [
+              "Inventory Turnover",
+              "Annual COGS / Average Inventory",
+              "How many times stock sells and replaces per year"
+            ],
+            [
+              "Employee Turnover Rate",
+              "Annual Departures / Average Headcount",
+              "Multiply departures × replacement cost for $ impact"
+            ],
+            [
+              "Expected Annual Risk Loss",
+              "Annual Probability of Disruption × Outage Cost",
+              "Compare directly against annual backup/dual-source premium"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked multi-formula examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A saver puts $3,000 into a 4-year savings certificate paying 6.0% APR compounded monthly. Find (a) the APY and (b) the ending balance after 4 years.",
+          "answer": "(a) APY = 6.17%. (b) Ending balance = $3,811.47.",
+          "steps": [
+            "Monthly rate r/n = 0.06 / 12 = 0.005; total periods n·t = 12 × 4 = 48 months.",
+            "(a) APY = (1.005)^12 − 1 = 0.061678 = 6.17%.",
+            "(b) A = $3,000 × (1.005)^48 = $3,811.47."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "A firm reports $240,000 Revenue, $132,000 COGS, $72,000 Operating Expenses (including $10,000 depreciation), $6,000 Interest, and $6,000 Taxes. Year-end Balance Sheet shows $180,000 Total Assets ($70,000 Current Assets) and $100,000 Total Liabilities ($35,000 Current Liabilities). During the year AR rose $12,000 and AP rose $4,000 (Inventory flat). Compute Net Income, ROE, Current Ratio, and Operating Cash Flow.",
+          "answer": "Net Income = $24,000; ROE = 30.0%; Current Ratio = 2.00; Operating Cash Flow = $26,000.",
+          "steps": [
+            "Gross Profit = $240k − $132k = $108k; Net Income = $108k − $72k − $6k − $6k = $24,000.",
+            "Owner's Equity = $180k − $100k = $80,000 → ROE = $24k / $80k = 30.0%.",
+            "Current Ratio = $70k / $35k = 2.00.",
+            "OCF = $24k NI + $10k Depr − $12k ΔAR + $4k ΔAP = $26,000."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-checks",
+      "title": "Quick formula checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "bpf-financial-formulas-and-statements-c1",
+          "prompt": "A lamp sells for $50 with $30 variable cost and $16,000 monthly fixed costs. Calculate both Break-Even Quantity (units) and Break-Even Revenue ($).",
+          "hint": "Compute unit contribution margin ($50 − $30) first.",
+          "answer": "Break-Even Quantity = 800 units; Break-Even Revenue = $40,000.",
+          "steps": [
+            "CM = $50 − $30 = $20/unit → BEQ = $16,000 / $20 = 800 units.",
+            "BE$ = 800 × $50 = $40,000 (or $16,000 / 0.40 CM ratio = $40,000)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-financial-formulas-and-statements-c2",
+          "prompt": "A cardholder carries a $2,400 balance at 18.0% APR compounded monthly. How much interest is charged in Month 1?",
+          "hint": "Divide annual APR by 12 to find the monthly periodic rate.",
+          "answer": "$36.00.",
+          "steps": [
+            "Monthly periodic rate = 18.0% / 12 = 1.5% = 0.015.",
+            "Month 1 interest = $2,400 × 0.015 = $36.00."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-financial-formulas-and-statements-c3",
+          "prompt": "An assembly shop uses 35 aluminum brackets per day with a 4-day supplier lead time and 50 brackets of safety stock. Find the Reorder Point (ROP).",
+          "hint": "ROP = (Daily Demand × Lead Time) + Safety Stock.",
+          "answer": "190 brackets.",
+          "steps": [
+            "Lead-time demand = 35 × 4 = 140 brackets.",
+            "ROP = 140 + 50 safety stock = 190 brackets."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 retrieval review (Finance & Accounting)",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 4 retrieval review (Operations & Supply Chain)",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Practice Exam Form A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

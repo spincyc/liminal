@@ -1,0 +1,421 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "fr-article-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Article Analysis Question (AAQ)",
+  "author": "psy-fr-author",
+  "directions": "This workshop contains 3 Article Analysis Questions (AAQ; 7 raw points each, 25 minutes per question, 75 minutes total). No calculator is permitted. Score each response row by row against the 7-point Liminal rubric; totals are practice tallies, not AP® scores. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-fr-article-analysis-f1",
+      "alt": "Bar chart of simulated working-memory task accuracy in percent (mean plus or minus 1 SD, n = 40 per group): Phone on Desk (Face Down) 68 plus or minus 8%, Phone in Backpack 75 plus or minus 7%, and Phone in Other Room 84 plus or minus 6%.",
+      "caption": "Simulated lab experiment: mean working-memory accuracy (±1 SD) across three smartphone locations."
+    },
+    {
+      "id": "psy-fr-article-analysis-f2",
+      "alt": "Scatterplot of simulated community health survey plotting Neighborhood Green-Space Access Index (0 to 100) on the x-axis against Perceived Stress Score (0 to 40) on the y-axis across 12 representative neighborhoods, sloping downward around a dashed trend line and labeled r = −0.69.",
+      "caption": "Simulated community health survey: green-space access index versus perceived stress score (r = −0.69)."
+    },
+    {
+      "id": "psy-fr-article-analysis-f3",
+      "alt": "Bar chart of simulated mean charitable donation in US dollars (mean plus or minus 1 SD out of a $20 endowment): Statistical Summary Only $6.40 plus or minus $2.60, Neutral Biography $7.20 plus or minus $2.80, and Perspective-Taking Story $12.80 plus or minus $3.10.",
+      "caption": "Simulated quasi-experiment: mean donation out of $20 (±1 SD) across three pre-decision reading conditions."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-fr-article-analysis-s1",
+      "title": "Simulated Study 1: Mere Smartphone Presence and Working-Memory Capacity",
+      "text": "Note: This is an original simulated peer-reviewed study summary created for practice.\n\nBackground: Cognitive psychologists tested whether the mere visible presence of a student's own silenced smartphone drains limited working-memory capacity even when the phone never rings or vibrates.\n\nParticipants and Sampling: One hundred twenty undergraduates (ages 18–22, recruited from a single state university psychology subject pool for extra credit) volunteered after reading and signing Institutional Review Board (IRB)-reviewed informed consent forms. All participants owned smartphones and reported checking them at least 30 times daily.\n\nProcedure and Measures: Upon arrival, every student switched their smartphone completely to 'Do Not Disturb' silent mode (no vibration, no chimes). Using a random number table, researchers assigned 40 students each to one of three placement conditions: (1) Phone on Desk (face down within arm's reach), (2) Phone in Backpack (zipped inside the student's bag by the chair), or (3) Phone in Other Room (locked securely in an adjacent lobby locker). Students then completed a 20-minute computerized Operation Span (OSPAN) task requiring them to verify simple mental equations while memorizing sequences of unrelated letters. Working-memory capacity was operationally defined as the percentage of target letter sequences recalled in exact serial order (0–100%). No student touched or looked at a phone during testing. Afterward, every participant received an oral and written debriefing.\n\nResults: Mean OSPAN accuracy was 68% (SD = 8%) for Phone on Desk, 75% (SD = 7%) for Phone in Backpack, and 84% (SD = 6%) for Phone in Other Room. The Phone in Other Room group significantly outperformed both Phone on Desk (p = 0.002) and Phone in Backpack (p = 0.018), while Phone in Backpack also edged above Phone on Desk (p = 0.041). Researchers concluded that keeping one's own smartphone visibly on the desk taxes available cognitive bandwidth for everyone.",
+      "figureIds": [
+        "psy-fr-article-analysis-f1"
+      ]
+    },
+    {
+      "id": "psy-fr-article-analysis-s2",
+      "title": "Simulated Study 2: Neighborhood Green-Space Access and Adult Perceived Stress",
+      "text": "Note: This is an original simulated peer-reviewed study summary created for practice.\n\nBackground: Health psychologists investigated whether living near public parks, tree-lined walkways, and green space is associated with lower chronic perceived stress among urban residents.\n\nParticipants and Sampling: Researchers mailed invitations to 1,000 households selected via stratified random sampling across 24 census tracts in one midwestern metropolitan city; 312 adult residents (ages 24–78, 54% female) returned signed informed consent forms and completed the study online in exchange for a $10 grocery card. An IRB reviewed the protocol, and home street addresses were converted into tract-level green-space scores before deleting identifying addresses to protect privacy.\n\nProcedure and Measures: Satellite vegetation maps yielded a Neighborhood Green-Space Access Index (0–100 scale, operationally defined as the percentage of land area within a 500-meter walking radius of the resident's census tract covered by public parks, trees, or vegetated trails). Residents completed the 10-item Perceived Stress Scale (0–40 scale, operationally defined as the summed rating of how unpredictable, uncontrollable, and overloaded respondents felt over the past 30 days; higher scores reflect greater perceived stress).\n\nResults: Across all 312 respondents (with 12 representative neighborhood means plotted in the scatterplot), Neighborhood Green-Space Access correlated negatively with Perceived Stress, r = −0.69, p < 0.001. Mean Perceived Stress was 21.8 (SD = 6.4). A city blog headline summarizing the study declared, 'Planting More Neighborhood Trees Proves Direct Cure for Chronic Stress.'",
+      "figureIds": [
+        "psy-fr-article-analysis-f2"
+      ]
+    },
+    {
+      "id": "psy-fr-article-analysis-s3",
+      "title": "Simulated Study 3: Perspective-Taking Narratives and Prosocial Charitable Donations",
+      "text": "Note: This is an original simulated peer-reviewed study summary created for practice.\n\nBackground: Social psychologists compared whether reading an individual perspective-taking story prompts larger charitable donations than reading broad statistical need data or a neutral biography.\n\nParticipants and Sampling: Researchers partnered with three intact adult evening-education classes (total n = 105, ages 25–62) at a community college. Because school administrators requested keeping existing classroom rosters together, Class A (n = 35) was assigned to Statistical Summary Only, Class B (n = 35) to Neutral Biography, and Class C (n = 35) to Perspective-Taking Story. Students were NOT told beforehand that the session was a research study on generosity; instead, instructors presented the reading as a routine class exercise and gave each student a $20 envelope to split privately between themselves and a local food pantry in sealed envelopes. Two weeks later, researchers returned to debrief the classes, reveal the study purpose, and allow any student to withdraw their data anonymously (no student withdrew).\n\nProcedure and Measures: Class A read a 400-word statistical table showing regional food-insecurity rates. Class B read a 400-word neutral biography of an architect. Class C read a 400-word story asking readers to vividly imagine one parent's emotional perspective trying to feed two children during winter. Prosocial generosity was operationally defined as the exact dollar amount ($0.00 to $20.00) sealed inside the food-pantry envelope.\n\nResults: Mean donations were $6.40 (SD = $2.60) in Statistical Summary Only, $7.20 (SD = $2.80) in Neutral Biography, and $12.80 (SD = $3.10) in Perspective-Taking Story. Class C donated significantly more than both Class A (p < 0.001) and Class B (p < 0.001), whereas Class A and Class B did not differ significantly (p = 0.28).",
+      "figureIds": [
+        "psy-fr-article-analysis-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 75,
+          "calculator": "none",
+          "directions": "Answer all parts (a)–(g) of each Article Analysis Question clearly in complete sentences. Suggested pace: 25 minutes per question. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-fr-article-analysis-fr1",
+              "type": "AAQ",
+              "stimulusId": "psy-fr-article-analysis-s1",
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE",
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ],
+              "prompt": "Refer to Simulated Study 1 and the working-memory bar chart on smartphone location to answer parts (a)–(g).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the research method used in this study and explain why placing every phone on silent 'Do Not Disturb' mode improved internal validity.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a randomized laboratory experiment AND explains that silencing every phone eliminated audible rings or vibrations as a confounding variable, isolating mere physical/visual presence."
+                    }
+                  ],
+                  "answer": "This is a randomized laboratory experiment. Placing every phone on silent Do Not Disturb mode controlled for audible rings and vibration alerts, isolating the effect of the phone's physical proximity alone.",
+                  "steps": [
+                    "Name experiment + explain how silencing removes sound/vibration confounds."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the operational definition of working-memory capacity used in this experiment.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that working-memory capacity was operationally defined as the percentage of target letter sequences recalled in exact serial order (0–100%) during a 20-minute computerized Operation Span (OSPAN) task."
+                    }
+                  ],
+                  "answer": "Working-memory capacity was operationally defined as the percentage of target letter sequences recalled in exact serial order (0–100%) on the 20-minute computerized Operation Span task.",
+                  "steps": [
+                    "Quote the exact scoring metric from Procedure and Measures."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Quantify the accuracy difference between Phone in Other Room and Phone on Desk (in percentage points and approximate relative percent increase) and interpret p = 0.002.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reports 84% − 68% = 16 percentage points higher (a 23.5% relative increase over 68%) AND explains that p = 0.002 (< 0.05) indicates a statistically significant gain unlikely due to random chance."
+                    }
+                  ],
+                  "answer": "Phone in Other Room averaged 84% compared with 68% for Phone on Desk—16 percentage points higher, or a 23.5% relative increase. Because p = 0.002 is well below 0.05, this gain is statistically significant.",
+                  "steps": [
+                    "Compute 84 − 68 = 16 pct pts (16/68 = 23.5%) and interpret p = 0.002 < 0.05."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one APA ethical guideline explicitly upheld in this study and cite the supporting procedure.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies informed consent, IRB review, or oral/written debriefing and cites the matching procedural action."
+                    }
+                  ],
+                  "answer": "The researchers upheld informed consent and IRB oversight by requiring volunteers to read and sign IRB-reviewed consent forms beforehand, and upheld debriefing through oral and written post-study explanations.",
+                  "steps": [
+                    "Link a named APA guideline to its exact procedural detail."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain why the researchers' claim that visible smartphones drain bandwidth 'for everyone' has limited generalizability.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the convenience sample was restricted to 120 heavy-phone-using undergraduates (ages 18–22, checking phones ≥30 times/day) from one state university psychology pool, so results may not generalize to older adults, non-college workers, or infrequent smartphone users."
+                    }
+                  ],
+                  "answer": "Generalizability to everyone is limited because the convenience sample consisted exclusively of 120 undergraduates aged 18–22 at one state university who reported checking smartphones at least 30 times daily; older adults or light phone users may show far smaller attentional capture.",
+                  "steps": [
+                    "Cite convenience sampling, age band (18–22), single campus, and heavy phone-use eligibility."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain whether the results support a statistically significant benefit of putting a phone in a backpack compared with leaving it face down on the desk.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the data DO support a statistically significant advantage for Phone in Backpack (75%) over Phone on Desk (68%) because p = 0.041 is below 0.05, though Phone in Other Room (84%) yielded an even larger advantage (p = 0.018 vs. Backpack)."
+                    }
+                  ],
+                  "answer": "Yes, the results support a statistically significant benefit of keeping the phone in a backpack (75%) rather than on the desk (68%) because p = 0.041 is below 0.05; however, moving the phone to another room (84%) outperformed even the backpack significantly (p = 0.018).",
+                  "steps": [
+                    "Compare 75% vs. 68% with p = 0.041 < 0.05, and note the additional gain of Another Room."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Apply selective attention and Baddeley's central executive to explain why an untouched silent phone on the desk impaired OSPAN serial letter recall.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a personally salient phone captures bottom-up/automatic attention so Baddeley's central executive must continuously expend limited attentional resources inhibiting the urge to check it, leaving fewer resources for rehearsing OSPAN letters and verifying equations."
+                    }
+                  ],
+                  "answer": "Because a student's own smartphone is highly salient, keeping it in sight forces Baddeley's central executive to continuously spend limited selective-attention resources inhibiting the impulse to check it, reducing capacity available for equation verification and phonological letter rehearsal.",
+                  "steps": [
+                    "Connect automatic attentional salience → central executive inhibition load → lower OSPAN accuracy."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "psy-fr-article-analysis-fr2",
+              "type": "AAQ",
+              "stimulusId": "psy-fr-article-analysis-s2",
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH",
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ],
+              "prompt": "Refer to Simulated Study 2 and the scatterplot on neighborhood green space and perceived stress to answer parts (a)–(g).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the research method used in this study.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a correlational survey study (combining archival satellite geographic mapping with a self-report questionnaire) with no experimental manipulation."
+                    }
+                  ],
+                  "answer": "This is a correlational study combining a self-report survey with archival satellite mapping data, because researchers measured green space and perceived stress naturally without manipulating either variable.",
+                  "steps": [
+                    "Identify correlational survey design (no IV manipulation or random assignment)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the operational definition of BOTH Neighborhood Green-Space Access and Perceived Stress used in this study.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States green-space access as the percentage of land area within a 500-meter walking radius of the resident's census tract covered by parks/trees/vegetated trails (0–100) AND perceived stress as total score (0–40) on the 10-item Perceived Stress Scale over the past 30 days."
+                    }
+                  ],
+                  "answer": "Green-Space Access was operationally defined as the percentage of land area (0–100) within a 500-meter walking radius of the resident's census tract covered by parks, trees, or vegetated trails. Perceived Stress was operationally defined as the total score (0–40) on the 10-item Perceived Stress Scale reflecting the past 30 days.",
+                  "steps": [
+                    "Provide exact measurable definitions for both variables."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Interpret the direction, strength, and statistical significance of r = −0.69, p < 0.001.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that r = −0.69 indicates a moderately strong to strong negative correlation (neighborhoods with greater green-space access tended to report lower perceived stress) AND notes p < 0.001 (< 0.05) shows the correlation is statistically significant."
+                    }
+                  ],
+                  "answer": "The coefficient r = −0.69 indicates a moderately strong negative correlation: residents living in tracts with more green space tended to report lower perceived stress. Because p < 0.001 (< 0.05), this inverse association is statistically significant.",
+                  "steps": [
+                    "Specify sign (negative), strength (moderately strong), real-world meaning, and significance."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one APA ethical safeguard applied to protect participant privacy and explain why it was necessary in a neighborhood mapping study.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies confidentiality/anonymity (converting home street addresses into tract-level indices and deleting identifying addresses, alongside IRB review and informed consent) and explains why deleting home addresses prevents linking sensitive mental-health stress ratings to specific households."
+                    }
+                  ],
+                  "answer": "The researchers safeguarded confidentiality by converting home street addresses into aggregate tract-level green-space indices and deleting identifying addresses, preventing private mental-health stress ratings from being traced back to individual households.",
+                  "steps": [
+                    "Connect deleting street addresses directly to APA confidentiality protection."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Evaluate both a strength AND a limitation of the sampling procedure for generalizing to all urban residents.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes stratified random sampling across 24 census tracts and broad adult age span (24–78) as a strength, AND notes nonresponse/volunteer bias (only 312 of 1,000 responded online) or restriction to a single midwestern city as a generalizability limitation."
+                    }
+                  ],
+                  "answer": "A strength is using stratified random sampling across 24 census tracts with a wide age range (24–78). However, generalizability is still limited by volunteer/nonresponse bias (only 312 of 1,000 invited residents completed the online survey, potentially underrepresenting residents without internet access) and sampling only one midwestern city.",
+                  "steps": [
+                    "Balance one clear strength (stratified random invitation) against one concrete limitation (nonresponse bias / single city)."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain why the city blog headline ('Planting More Neighborhood Trees Proves Direct Cure for Chronic Stress') is NOT supported by this study, naming one concrete confounding third variable.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that correlational data cannot prove causation AND identifies a concrete third variable (e.g., household income/wealth, neighborhood safety, housing stability, or noise pollution) that could simultaneously explain both living near leafy parks and reporting lower daily stress."
+                    }
+                  ],
+                  "answer": "Because this study is correlational rather than an experiment, it cannot prove planting trees directly cures stress. A major third-variable confound is household income: wealthier residents can afford homes in quieter, safer, park-rich neighborhoods while simultaneously experiencing less financial stress.",
+                  "steps": [
+                    "State correlation ≠ causation and provide a realistic third variable like income or neighborhood safety."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Apply one Unit 5 stress or positive-psychology concept (such as parasympathetic recovery, emotion-focused coping, or cognitive reappraisal) to explain how regular access to neighborhood green space could plausibly lower stress.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately links a Unit 5 health/stress concept (e.g., restorative nature walks activating parasympathetic calm and buffering HPA cortisol reactivity, exercise-based emotion-focused coping, or fostering positive emotions/broaden-and-build well-being) to lower perceived stress."
+                    }
+                  ],
+                  "answer": "Regular walking in peaceful green spaces supports healthy emotion-focused coping and aerobic exercise, activating parasympathetic recovery that dampens chronic HPA-axis cortisol reactivity and lowers feelings of overload.",
+                  "steps": [
+                    "Connect a concrete Unit 5 physiological or coping mechanism to perceived stress reduction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "psy-fr-article-analysis-fr3",
+              "type": "AAQ",
+              "stimulusId": "psy-fr-article-analysis-s3",
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR",
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ],
+              "prompt": "Refer to Simulated Study 3 and the charitable-donation bar chart to answer parts (a)–(g).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify why this study is classified as a quasi-experiment rather than a true randomized experiment.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that although researchers manipulated the pre-decision reading condition (IV), they assigned three pre-existing intact classrooms rather than randomly assigning individual participants to conditions—making it a quasi-experiment."
+                    }
+                  ],
+                  "answer": "This study is a quasi-experiment because although researchers manipulated the reading passage (independent variable), participants were kept inside three preexisting intact evening classes rather than individually randomly assigned to conditions.",
+                  "steps": [
+                    "Distinguish active IV manipulation WITHOUT individual random assignment → quasi-experiment."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the operational definition of prosocial generosity used by the researchers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that prosocial generosity was operationally defined as the exact dollar amount ($0.00 to $20.00) each participant sealed inside the food-pantry donation envelope out of their $20 endowment."
+                    }
+                  ],
+                  "answer": "Prosocial generosity was operationally defined as the exact dollar amount ($0.00 to $20.00) sealed inside the food-pantry envelope out of the $20 provided.",
+                  "steps": [
+                    "Cite exact dollar scale and envelope procedure."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Quantify the donation increase from Statistical Summary Only to Perspective-Taking Story (in dollars and percent increase) and interpret p < 0.001.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates $12.80 − $6.40 = $6.40 higher—exactly a 100% increase (doubling donations)—AND explains that p < 0.001 (< 0.05) indicates a statistically significant difference unlikely due to chance."
+                    }
+                  ],
+                  "answer": "Perspective-Taking Story averaged $12.80 compared with $6.40 for Statistical Summary Only—$6.40 more, representing an exact 100% increase (double the donation). Because p < 0.001 (< 0.05), the difference is statistically significant.",
+                  "steps": [
+                    "Compute $12.80 − $6.40 = $6.40 ($6.40 / $6.40 = 100% increase) and interpret p < 0.001."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one APA ethical concern raised by the procedure AND explain how the researchers attempted to mitigate it afterward.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies deception / lack of prior informed consent (students were not told the exercise was a generosity study beforehand) AND notes researchers mitigated this via delayed debriefing two weeks later with an anonymous right to withdraw data (while noting waiting two weeks is less ideal than immediate debriefing)."
+                    }
+                  ],
+                  "answer": "The procedure used passive deception and omitted prior informed consent because students believed the reading was a routine class exercise rather than a research study. Researchers mitigated this through debriefing two weeks later and allowing anonymous data withdrawal, though immediate debriefing is ethically preferable.",
+                  "steps": [
+                    "Identify missing prior informed consent / deception + evaluate the two-week debriefing and opt-out."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one sampling or situational factor that limits the generalizability of these donation findings.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the convenience sample came from three evening-education classes at a single community college (n = 105) donating 'house money' ($20 handed out by researchers) rather than their own earned wages, limiting generalization to real-world charitable giving or wider populations."
+                    }
+                  ],
+                  "answer": "Generalizability is limited because participants were a convenience sample of 105 adult evening students at one community college donating windfall money ($20 given by researchers) rather than their own personal income.",
+                  "steps": [
+                    "Cite convenience sample of 3 classes at one college and artificial windfall '$20 endowment'."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Identify one concrete confounding variable created by assigning intact classrooms that prevents firmly concluding the Perspective-Taking Story alone caused Class C's higher donations.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a plausible class-level confound—such as Class C being a social-work or ethics course with more charitable students, a warmer/more inspiring instructor, different average student income, or class time/group norms—that could differ systematically across intact classes."
+                    }
+                  ],
+                  "answer": "Because intact classes were not randomly assigned, preexisting group differences confound the results: for example, Class C might have been a social-services or healthcare class enrolling more altruistic students or taught by a particularly empathetic instructor compared with Classes A and B.",
+                  "steps": [
+                    "Link non-random intact classrooms to a concrete class-level confounding difference."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Apply one Unit 4 prosocial or persuasion concept (such as empathy-altruism hypothesis, social responsibility norm, or identifiable-victim/availability effect) to explain why Class C donated far more than Class A.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately applies the empathy-altruism hypothesis (imagining one parent's emotional struggle elicits empathic concern motivating genuine helping) OR social responsibility norm / vivid availability heuristic over abstract statistics."
+                    }
+                  ],
+                  "answer": "Under Batson's empathy-altruism hypothesis, imagining a single parent's vivid winter struggle evokes genuine empathic concern that motivates selfless prosocial giving, whereas abstract statistical tables fail to activate the same emotional perspective-taking or social responsibility norm.",
+                  "steps": [
+                    "Connect perspective-taking narrative → empathy-altruism hypothesis (or social responsibility norm)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

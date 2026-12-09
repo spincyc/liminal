@@ -1,0 +1,498 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Subnational Inequality, Models, and Synthesis",
+  "author": "hg-author",
+  "directions": "This interleaved mixed set contains 20 five-choice (A–E) multiple-choice questions spanning all seven AP® Human Geography units in 20 minutes (exam pace: 1 minute per question). Integrates regional HDI choropleth reading, dependency calculations, cultural identity, urban models, and sustainable development. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores.",
+  "figures": [
+    {
+      "id": "hg-mixed-4-f1",
+      "alt": "Three-by-two choropleth grid of subnational Human Development Index (HDI) across six provinces of Country Z averaging 0.72 nationally. Top row: P1 0.90, P2 0.84, P3 0.72. Bottom row: P4 0.70, P5 0.62, P6 0.54. Subtitle notes P1–P2 form the Coastal Port Core and P5–P6 form the Mountain Interior.",
+      "caption": "Subnational HDI variation across Provinces P1–P6 of Country Z."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-mixed-4-s1",
+      "title": "Subnational Human Development Index (HDI) Across Country Z",
+      "text": "The choropleth grid below displays 2025 Human Development Index (HDI) scores across all six provinces of Country Z (national average = 0.72).",
+      "figureIds": [
+        "hg-mixed-4-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each of the 20 questions in 20 minutes. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-mixed-4-mc01",
+              "prompt": "Refer to Country Z's subnational HDI grid above. What geographic pattern emerges when switching from Country Z's national HDI (0.72) to the provincial scale of analysis?",
+              "choices": [
+                "Every province of Country Z achieves uniform high human development above 0.80.",
+                "The mountain interior (P5–P6) significantly outperforms the coastal port core (P1–P2) on health and schooling.",
+                "National scale analysis exaggerates the gap between P1 and P6 compared with provincial data.",
+                "A sharp internal core–periphery gap separates coastal ports from mountain provinces.",
+                "Provinces P1 through P6 prove Wallerstein's core–periphery pattern occurs exclusively between separate countries."
+              ],
+              "key": "D",
+              "rationale": "Disaggregating Country Z's 0.72 national mean to the provincial scale exposes an internal core–periphery gap spanning 0.36 HDI points between its connected coastal ports and isolated mountain interior.",
+              "distractorNotes": {
+                "A": "Only P1 (0.90) and P2 (0.84) exceed 0.80, whereas P5 (0.62) and P6 (0.54) lag far behind.",
+                "B": "Coastal P1–P2 average 0.87 compared with just 0.58 in Mountain Interior P5–P6.",
+                "C": "A single national average (0.72) hides the 0.36-point spread rather than exaggerating it.",
+                "E": "Core–periphery uneven development operates simultaneously at global, national, and local scales."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS",
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ],
+              "stimulusId": "hg-mixed-4-s1"
+            },
+            {
+              "id": "hg-mixed-4-mc02",
+              "prompt": "Which combined demographic and political tension is most likely to emerge inside Country Z given the 0.36-point HDI disparity between P1–P2 and P5–P6?",
+              "choices": [
+                "Heavy youth migration from P5–P6 to P1–P2 plus regional funding resentment.",
+                "Coastal engineers relocating to low-HDI mountain villages.",
+                "Complete disappearance of regional economic inequality without any public infrastructure spending.",
+                "Balkanization of Province P1 into six landlocked microstates.",
+                "Uniform total fertility rates across P1 and P6 regardless of schooling or urbanization gaps."
+              ],
+              "key": "A",
+              "rationale": "Sharp subnational core–periphery disparities drive heavy interior-to-coast labor migration (straining coastal cities) while breeding regional resentment—a major economic centrifugal force.",
+              "distractorNotes": {
+                "B": "Internal economic migrants move predominantly from lagging low-opportunity interiors toward high-HDI coastal hubs.",
+                "C": "Cumulative causation often widens core–periphery disparities unless deliberate regional investment intervenes.",
+                "D": "P1 is the wealthy coastal port core; devolutionary resentment typically brews from regional fiscal or neglect disputes.",
+                "E": "Higher coastal schooling and urbanization (HDI 0.90) typically accompany lower fertility than rural low-HDI interiors (0.54)."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ],
+              "stimulusId": "hg-mixed-4-s1"
+            },
+            {
+              "id": "hg-mixed-4-mc03",
+              "prompt": "Why do airline planners plotting the shortest nonstop polar flight between Toronto and Tokyo use an azimuthal (polar) projection rather than a standard cylindrical Mercator map?",
+              "choices": [
+                "Mercator maps delete Asia entirely north of 40 degrees latitude.",
+                "Azimuthal projections preserve exact equal continental areas across the equator.",
+                "Radial lines from a polar center follow shortest great-circle polar routes.",
+                "Commercial jetliners are physically unable to fly along straight compass bearings across oceans.",
+                "Polar projections shrink the Arctic Ocean to zero area so pilots avoid refueling."
+              ],
+              "key": "C",
+              "rationale": "On a sphere, the shortest distance between two northern cities arcs near the North Pole (a great-circle route); polar azimuthal projections map radial great-circle distances and directions accurately.",
+              "distractorNotes": {
+                "A": "Mercator displays northern Asia, yet distorts polar distances severely so straight lines curve away from shortest great-circle paths.",
+                "B": "Polar azimuthal equidistant maps prioritize true radial distances and directions from the center pole, not equatorial equal area.",
+                "D": "Jets fly curved great-circle arcs over the Arctic because those paths are thousands of kilometers shorter than Mercator rhumb lines.",
+                "E": "Polar azimuthal projections accurately show how close North America and Eurasia sit across the Arctic."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc04",
+              "prompt": "When a coastal Dutch municipality drains shallow coastal seabed marshes behind engineered sea dikes and wind-powered pumps to create fertile farmland (polders), which human-environment relationship is demonstrated?",
+              "choices": [
+                "Environmental determinism, proving low-lying marshes permanently prohibit human settlement.",
+                "Distance decay, reducing rail shipments between coastal farms and nearby ports.",
+                "Relocation diffusion, exporting Dutch soil physically across the Atlantic Ocean.",
+                "Desertification, drying out arid rangelands through excessive cattle grazing.",
+                "Possibilism, using hydraulic engineering to turn seabed into farmland."
+              ],
+              "key": "E",
+              "rationale": "Dutch polders are a classic textbook example of environmental possibilism—deploying engineering technology to transform coastal wetlands into densely farmed and settled land, while also facing long-term sea-level sustainability challenges.",
+              "distractorNotes": {
+                "A": "The Netherlands directly disproves strict determinism by reclaiming vast below-sea-level land for farms and cities.",
+                "B": "Polder reclamation modifies physical land availability rather than describing distance-decay interaction decline.",
+                "C": "Polders reclaim local seabed in place behind dikes rather than relocating soil abroad.",
+                "D": "Polders reclaim humid coastal lowlands rather than degrading dryland savanna."
+              },
+              "topics": [
+                "HG.1.REGIONS_HUMAN_ENVIRONMENT",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc05",
+              "prompt": "In an aging Stage 5 country, 15 percent of residents are ages 0–14, 60 percent are ages 15–64, and 25 percent are ages 65 and older. What is the country's ELDERLY dependency ratio (residents 65+ per 100 working-age residents 15–64, rounded to one decimal)?",
+              "choices": [
+                "15.0",
+                "25.0",
+                "33.3",
+                "40.0",
+                "41.7"
+              ],
+              "key": "E",
+              "rationale": "Elderly dependency ratio = (25 / 60) × 100 = 41.667 ≈ 41.7 elderly dependents per 100 working-age adults.",
+              "distractorNotes": {
+                "A": "Reports the raw youth share (15%) rather than dividing elderly share by working-age share.",
+                "B": "Reports the raw 65+ share (25%) without dividing by the 60% working-age population.",
+                "C": "Divides 20 by 60 instead of using the given 25% elderly share.",
+                "D": "Sums youth and elderly shares (15 + 25 = 40%) without dividing by the 60% working-age denominator."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc06",
+              "prompt": "Why do Neo-Malthusians update Thomas Malthus's original 1798 warning for the twenty-first century even though global grain harvests have outpaced population growth so far?",
+              "choices": [
+                "They claim world population fell below one billion from famine.",
+                "Rising consumption strains finite aquifers, soil, biodiversity, and climate.",
+                "They insist technological fertilizers never existed and grain yields stayed unchanged since 1800.",
+                "They urge banning renewables and clearing tropical forests.",
+                "They believe Earth has infinite groundwater and limitless arable land on every continent."
+              ],
+              "key": "B",
+              "rationale": "Neo-Malthusians expand resource-scarcity concerns beyond calories to freshwater depletion, climate change, energy, and ecosystem degradation—contrasting with Ester Boserup's argument that population pressure spurs agricultural innovation.",
+              "distractorNotes": {
+                "A": "Global population surpassed eight billion; Neo-Malthusians focus on ecological carrying limits under rising per-capita consumption.",
+                "C": "Neo-Malthusians recognize Green Revolution yields while warning about the ecological limits of fossil-input farming.",
+                "D": "Neo-Malthusians strongly emphasize conservation, sustainability, and curbing resource overshoot.",
+                "E": "Belief in boundless human ingenuity overcoming resource limits describes Cornucopians (Ester Boserup), not Neo-Malthusians."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc07",
+              "prompt": "When strict national visa caps, expensive transit fees, and physical desert barriers halt a family attempting to migrate from a low-wage country to a wealthier country, how does Everett Lee's migration model classify those barriers?",
+              "choices": [
+                "Intervening obstacles blocking or complicating movement between origin and destination.",
+                "Intervening opportunities offering attractive high-wage jobs midway along the journey.",
+                "Pull factors drawing retirees toward pleasant coastal climates.",
+                "Chain migration links subsidizing relatives' airfare into established ethnic enclaves.",
+                "Demographic momentum increasing birth rates inside the destination metropolis."
+              ],
+              "key": "A",
+              "rationale": "Intervening obstacles are physical (deserts, oceans, mountains), legal (visas, quotas, border walls), or financial barriers that hinder or block migrants from reaching an intended destination.",
+              "distractorNotes": {
+                "B": "Opportunities pull migrants positively into an intermediate stop; walls, visas, and deserts are negative obstacles.",
+                "C": "Visa caps and desert hazards deter movement rather than pulling migrants forward.",
+                "D": "Kin networks lower migration barriers rather than erecting legal or physical obstacles.",
+                "E": "Migration barriers govern spatial mobility rather than age-cohort birth momentum."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc08",
+              "prompt": "Why do geographers note that popular culture tends to create a more uniform global built environment—and larger ecological footprints—than traditional folk culture?",
+              "choices": [
+                "Folk culture requires shipping steel skyscrapers and synthetic plastics across oceans to every hamlet.",
+                "Popular culture spreads strictly on foot without digital media.",
+                "Folk culture standardizes identical glass shopping malls across every rural mountain valley.",
+                "Popular culture spreads fast via global media, standardizing landscapes.",
+                "Popular culture ends demand for fast fashion and private cars."
+              ],
+              "key": "D",
+              "rationale": "Popular culture spreads rapidly across large heterogeneous populations via global commerce, standardizing landscapes (placelessness) and increasing material/energy consumption compared with localized folk traditions.",
+              "distractorNotes": {
+                "A": "Folk culture relies predominantly on local materials and localized practices with smaller supply-chain footprints.",
+                "B": "Popular culture diffuses instantaneously via global media, corporations, and hierarchical urban networks.",
+                "C": "Standardized glass malls exemplify popular culture and placelessness, not localized folk culture.",
+                "E": "High-turnover consumer trends in popular culture amplify resource use, waste, and landscape homogenization."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION",
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc09",
+              "prompt": "How does a country's designation of a 'statutory state language' differ from everyday spoken linguistic geography in multilingual states such as India or Nigeria?",
+              "choices": [
+                "Naming a state language makes all citizens monolingual in a year.",
+                "India and Nigeria ban regional tongues from homes and radio.",
+                "States use one or two administrative lingua francas while regional tongues thrive.",
+                "UN law requires state languages to be Afro-Asiatic tongues.",
+                "Multilingual states lack regional dialects or spatial isoglosses."
+              ],
+              "key": "C",
+              "rationale": "Multilingual states frequently retain a colonial or widely spoken lingua franca (e.g., English in Nigeria and India) for federal courts and higher education while protecting vibrant regional languages in everyday life.",
+              "distractorNotes": {
+                "A": "Multilingual citizens routinely speak home, regional, and administrative state languages simultaneously.",
+                "B": "India recognizes 22 scheduled regional languages constitutionally alongside Hindi and English.",
+                "D": "Sovereign states choose their own state languages freely across every global language family.",
+                "E": "Multilingual countries display rich layered dialectal and linguistic geography across regions."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc10",
+              "prompt": "When a religious minority builds neighborhood places of worship using local bricks and local languages while retaining distinctive domes, script calligraphy, and community food pantries, which cultural process is visible on the urban landscape?",
+              "choices": [
+                "Total cultural erasure eliminating all religious expression from public metropolitan blocks.",
+                "Acculturation blending heritage architecture into the host urban landscape.",
+                "Environmental determinism forcing local bricks to shape identical shrines globally.",
+                "Balkanization splitting the neighborhood into an independent coastal microstate.",
+                "Relic boundary demarcation sealing off the neighborhood behind barbed-wire customs walls."
+              ],
+              "key": "B",
+              "rationale": "Diaspora communities reshape urban cultural landscapes by fusing traditional sacred architecture and calligraphy with local building codes, materials, and neighborhood civic life.",
+              "distractorNotes": {
+                "A": "Distinctive domes, calligraphy, and active houses of worship visibly affirm living cultural heritage.",
+                "C": "Adapting local materials to heritage sacred styles reflects human cultural agency and acculturation.",
+                "D": "Building community centers inside a city strengthens multicultural neighborhoods rather than breaking up the state.",
+                "E": "Community pantries and local-language outreach welcome neighbors rather than fortifying borders."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY",
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc11",
+              "prompt": "Why do political geographers view the Arctic Ocean's rapid summer sea-ice melt as an emerging geopolitical flashpoint under UNCLOS?",
+              "choices": [
+                "Melting ice turns the Arctic Ocean into freshwater farmland.",
+                "UNCLOS assigns the entire Arctic seabed to equatorial states.",
+                "Arctic shipping lanes add 10,000 km between Asia and Europe.",
+                "All five Arctic coastal states disbanded their navies in 2010.",
+                "Melting Arctic ice opens shipping routes and seabed claims among coastal states."
+              ],
+              "key": "E",
+              "rationale": "Retreating Arctic sea ice creates shorter global shipping lanes and unlocks previously inaccessible hydrocarbons and minerals, spurring competing UNCLOS extended-continental-shelf submissions among Arctic powers.",
+              "distractorNotes": {
+                "A": "Melting sea ice opens maritime shipping passages and seabed drilling access rather than dry farmland.",
+                "B": "Five Arctic coastal states (Russia, Canada, Denmark/Greenland, Norway, US) assert competing EEZ and extended continental shelf claims.",
+                "C": "Trans-Arctic routes substantially SHORTEN voyages between East Asia and Europe compared with the Suez Canal.",
+                "D": "Arctic states have expanded icebreakers, polar radar, and seabed mapping to substantiate territorial claims."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS",
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc12",
+              "prompt": "Which constitutional change shifts a country from a strictly unitary state toward greater devolution?",
+              "choices": [
+                "Abolishing provincial governors so the national president directly appoints every municipal clerk.",
+                "Redrawing national parliamentary seats to pack opposition voters into two lopsided districts.",
+                "Establishing elected regional parliaments with local tax powers in Scotland.",
+                "Raising uniform import tariffs on foreign steel at seaports.",
+                "Joining a global maritime treaty for open-ocean sea rescue."
+              ],
+              "key": "C",
+              "rationale": "Establishing elected regional legislatures with fiscal and policy authority (such as the UK's devolution to Scotland, Wales, and Northern Ireland) transfers power downward from the central unitary state.",
+              "distractorNotes": {
+                "A": "Eliminating local elected leaders centralizes power—moving AWAY from devolution.",
+                "B": "Partisan packing manipulates electoral representation rather than devolving governing authority to regions.",
+                "D": "National trade tariffs are a central foreign-commerce policy, not subnational devolution.",
+                "E": "Signing international maritime conventions operates upward at the supranational scale, not downward."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.4.GERRYMANDERING_INTERNAL_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc13",
+              "prompt": "Which pairing correctly identifies an intensive commercial system alongside an extensive subsistence system?",
+              "choices": [
+                "Greenhouse horticulture (intensive commercial) vs. pastoralism (extensive).",
+                "Cattle ranching (intensive commercial) versus wet-rice terracing (extensive subsistence).",
+                "Shifting cultivation (intensive commercial) versus plantation rubber (extensive subsistence).",
+                "Commercial wheat (intensive subsistence) versus dairy farming (extensive subsistence).",
+                "Pastoral nomadism (intensive commercial) versus Mediterranean olives (extensive subsistence)."
+              ],
+              "key": "A",
+              "rationale": "Categorizing agriculture along both axes—intensity (inputs per hectare) and purpose (commercial vs. subsistence)—places high-input greenhouses as intensive commercial and dryland herding as extensive subsistence.",
+              "distractorNotes": {
+                "B": "This reverses intensity on both: cattle ranching is extensive commercial, while wet-rice terracing is intensive subsistence.",
+                "C": "Shifting cultivation is extensive subsistence, whereas rubber plantations are commercial export estates.",
+                "D": "Both mechanized wheat and modern dairy are commercial systems—and dairy is intensive while wheat is extensive.",
+                "E": "Pastoral nomadism is extensive subsistence, while Mediterranean olive orchards are commercial specialty crops."
+              },
+              "topics": [
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc14",
+              "prompt": "Why do agroecologists encourage farmers to adopt no-till planting, cover crops, and contour plowing along rolling hillsides?",
+              "choices": [
+                "They increase downhill water velocity so topsoil washes rapidly into coastal estuaries.",
+                "They require burning down surrounding native forests before every single planting season.",
+                "They double synthetic pesticide runoff into rural drinking-water aquifers.",
+                "They anchor topsoil, retain soil moisture, and curb wind and water erosion.",
+                "They convert commercial farms exclusively into uncultivated paved suburban subdivisions."
+              ],
+              "key": "D",
+              "rationale": "Contour plowing, cover crops, and no-till farming shield bare soil from wind and raindrop impact, improving soil carbon, water infiltration, and long-term agricultural sustainability.",
+              "distractorNotes": {
+                "A": "Contour plowing runs perpendicular to slopes specifically to SLOW runoff and trap precious topsoil.",
+                "B": "Cover cropping and no-till maintain living root networks on existing fields without clearing forests.",
+                "C": "Healthier soils with cover crops reduce erosion and curb agrochemical leaching into waterways.",
+                "E": "Conservation tillage protects long-term arable soil productivity rather than paving farmland."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc15",
+              "prompt": "Why did global food prices spike sharply across import-dependent Middle Eastern and African cities whenever major grain-exporting regions suffered severe drought or port blockades?",
+              "choices": [
+                "Every developing city produces 100 percent of its staple grain inside downtown rooftop gardens.",
+                "Global food supply chains rely heavily on a few concentrated breadbaskets.",
+                "Global agricultural trade flows exclusively from arid deserts into North American plains.",
+                "Exporter droughts drop ocean shipping insurance rates to zero.",
+                "Urban shoppers immediately quit buying bread or flour."
+              ],
+              "key": "B",
+              "rationale": "Global food security relies heavily on a handful of major export breadbaskets and maritime chokepoints; climate shocks or conflicts in one breadbasket transmit price spikes worldwide immediately.",
+              "distractorNotes": {
+                "A": "Many arid and densely populated countries import a large share of staple wheat, cooking oil, and fertilizer.",
+                "C": "Major staple grain exports flow predominantly from temperate breadbaskets (US, Canada, Ukraine, Russia, Argentina, Australia).",
+                "D": "Harvest shortfalls and maritime blockades simultaneously tighten grain supply and raise shipping insurance costs.",
+                "E": "Staple grain demand is highly inelastic, so supply shocks trigger steep retail food-price inflation."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc16",
+              "prompt": "How do urban 'food swamps' differ from classic urban 'food deserts' in contemporary metropolitan health geography?",
+              "choices": [
+                "Food swamps are flooded rural wetlands where farmers cultivate wild rice commercially.",
+                "Food swamps contain abundant organic farmers' markets and zero fast-food drive-throughs.",
+                "Food swamps occur strictly inside uninhabited national parks far from paved roads.",
+                "Food swamps guarantee lower obesity and diabetes rates than walkable fresh-produce districts.",
+                "Food swamps are packed with cheap fast-food outlets crowding out fresh food."
+              ],
+              "key": "E",
+              "rationale": "While food deserts emphasize physical distance from full-service supermarkets, food swamps highlight an overabundance of cheap, calorie-dense fast-food and convenience outlets overpowering healthier options.",
+              "distractorNotes": {
+                "A": "The term describes an urban retail environment flooded with low-nutrition fast food, not a physical marsh.",
+                "B": "Food swamps feature a high ratio of unhealthy fast-food and convenience stores relative to fresh produce grocers.",
+                "C": "Food swamps are dense low-income urban neighborhoods characterized by unhealthy commercial food clustering.",
+                "D": "Research associates food swamps strongly with elevated diet-related chronic illness rates."
+              },
+              "topics": [
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc17",
+              "prompt": "Why do municipal planners inspect urban census maps alongside remote-sensing thermal satellite maps when targeting new street-tree planting budgets?",
+              "choices": [
+                "Thermal imagery counts voters' party registrations accurately.",
+                "Shaded suburbs stay hotter than dense asphalt factory blocks.",
+                "Overlaying census vulnerability and thermal heat targets cooling trees equitably.",
+                "Street trees raise midday concrete heat by trapping roof warmth.",
+                "GIS overlays bar combining census tables with thermal layers."
+              ],
+              "key": "C",
+              "rationale": "Overlaying census income/age vulnerability layers with satellite surface-temperature raster layers lets cities direct urban forestry funds equitably to the hottest, most vulnerable blocks.",
+              "distractorNotes": {
+                "A": "Thermal remote sensing measures surface temperature radiation, not individual voter registrations.",
+                "B": "Lower-income formerly redlined blocks typically have far less tree canopy and significantly hotter summer surface temperatures.",
+                "D": "Tree canopies shade asphalt and release cooling evapotranspiration, lowering local air temperatures.",
+                "E": "Integrating social census layers with physical remote-sensing layers is a core strength of GIS."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION",
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc18",
+              "prompt": "Which transition characterizes a country climbing from Rostow's Stage 2 (Preconditions for Take-Off) into Stage 3 (Take-Off) and Stage 4 (Drive to Maturity)?",
+              "choices": [
+                "Workers shift from subsistence farms into factories and diversified industry.",
+                "Secondary manufacturing vanishes entirely while 85 percent of citizens return to nomadic herding.",
+                "Urbanization drops from 75 percent down to 10 percent as factories relocate into deserts.",
+                "National literacy falls below 20 percent because industrial machinery replaces all schools.",
+                "All international trade ceases permanently under medieval barter guild rules."
+              ],
+              "key": "A",
+              "rationale": "Rostow's modernization pathway links infrastructure investment (Stage 2) → rapid leading-sector manufacturing takeoff (Stage 3) → broad technological diversification and rising urbanization (Stage 4).",
+              "distractorNotes": {
+                "B": "Stages 3 and 4 expand secondary manufacturing dramatically while agriculture mechanizes and shrinks in labor share.",
+                "C": "Industrial takeoff drives rapid rural-to-urban migration and rising urbanization rates.",
+                "D": "Stages 3–4 demand expanding technical education, rising literacy, and urban infrastructure.",
+                "E": "Rostow emphasized commercial trade, capital investment, and technological diffusion during Take-Off and Maturity."
+              },
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc19",
+              "prompt": "Why do multinational logistics companies build vast intermodal rail-and-truck distribution hubs near highway beltways outside major inland cities like Memphis, Louisville, or Chicago?",
+              "choices": [
+                "Inland hubs mine heavy copper ore beneath airport runways.",
+                "Federal laws forbid ocean seaports from unloading standardized international shipping containers.",
+                "Inland airports require zero highway connectivity because all packages move by horse cart.",
+                "Central situation and air-rail-truck transfer minimize overnight delivery cost.",
+                "Inland cities sit outside state borders as tax-free high seas."
+              ],
+              "key": "D",
+              "rationale": "Central continental situation combined with intermodal air-rail-highway break-of-bulk infrastructure lets global couriers reach the majority of a country's population overnight at minimum cost.",
+              "distractorNotes": {
+                "A": "Distribution hubs process finished parcels and consumer freight rather than mining raw ore.",
+                "B": "Seaports unload containers onto double-stack trains that connect seamlessly into inland intermodal rail hubs.",
+                "C": "Intermodal hubs succeed precisely by integrating air cargo, rail freight, and interstate trucking.",
+                "E": "Inland hubs operate inside domestic freight networks (sometimes paired with Foreign Trade Zones)."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION",
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-mixed-4-mc20",
+              "prompt": "How can community-led ecotourism in a biodiversity-rich developing region simultaneously advance economic development AND environmental conservation?",
+              "choices": [
+                "Replacing coral reefs with oil rigs doubles snorkeling revenue.",
+                "Local guide wages and lodge profits create strong incentives to protect habitats.",
+                "Leaking ninety percent of resort revenue to foreign cruise lines enriches local indigenous villages.",
+                "Dropping park limits lets heavy traffic pave forest trails.",
+                "Forbidding local residents from working as rangers or lodge managers guarantees conservation."
+              ],
+              "key": "B",
+              "rationale": "When local households earn steady livelihoods as guides, lodge owners, and conservation rangers, intact forests and wildlife become more economically valuable standing than cleared.",
+              "distractorNotes": {
+                "A": "Industrial habitat destruction destroys the natural biodiversity that sustains ecotourism.",
+                "C": "Economic leakage undermines local buy-in; genuine ecotourism prioritizes local ownership and wage retention.",
+                "D": "Unregulated mass tourism degrades fragile ecosystems and fails ecotourism sustainability standards.",
+                "E": "Excluding host communities breeds resentment and poaching; local employment aligns conservation with livelihoods."
+              },
+              "topics": [
+                "HG.7.SUSTAINABLE_DEVELOPMENT_ECOTOURISM"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

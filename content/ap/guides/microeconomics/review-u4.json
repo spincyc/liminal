@@ -1,0 +1,181 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Imperfect Competition",
+  "author": "mic-review-author",
+  "summary": "Retrieval-first review of Unit 4 for AP® Microeconomics: single-price monopoly (MR < D, elastic operating region, profit and DWL), perfect price discrimination, natural monopoly fair-return vs. socially optimal regulation, monopolistic competition excess capacity, and 2×2 oligopoly game theory.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "mic-review-u4-g1",
+      "alt": "Monopolistic competition long-run equilibrium diagram showing downward-sloping D tangent to U-shaped ATC at (8, $22), dashed MR intersecting MC at (8, $6), MC cutting minimum ATC at (10, $20), and double arrow from q = 8 to q = 10 labeled Excess capacity.",
+      "caption": "Monopolistic competition in long-run equilibrium: P = ATC, P > MC, and excess capacity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check cold from memory before viewing answers."
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Explain why a single-price monopolist always has MR < P after the first unit, why it never operates in the inelastic range of demand (assuming MC > 0), and where total revenue is maximized.",
+          "hint": "Separate the output effect (+P) from the price effect on earlier units, and check the sign of MR in the inelastic zone.",
+          "answer": "Cutting price to sell another unit reduces price on all earlier units too, making MR < P. In the inelastic range, MR < 0 while MC > 0, so reducing output raises TR and cuts TC simultaneously—meaning a profit-maximizing monopolist always operates in the elastic range (MR > 0). Total revenue is maximized where MR = 0.",
+          "steps": [
+            "Uniform pricing creates a negative price effect → MR < P.",
+            "Inelastic demand ⇒ MR < 0 ⇒ cutting Q raises profit.",
+            "TR peaks at MR = 0 (midpoint of linear demand)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Compare an unregulated single-price monopoly with (a) first-degree (perfect) price discrimination and (b) natural-monopoly fair-return vs. socially optimal regulation on output, consumer surplus, economic profit, and DWL.",
+          "hint": "Under perfect price discrimination, D becomes MR; under natural monopoly, MC < ATC everywhere.",
+          "answer": "(a) Perfect price discrimination expands output to P = MC (Q_so), cuts DWL to $0, cuts CS to $0, and maximizes profit. (b) Fair-return (P = ATC) gives $0 economic profit and smaller positive DWL; socially optimal (P = MC) cuts DWL to $0 but forces an economic loss requiring a lump-sum subsidy.",
+          "steps": [
+            "First-degree PD: D = MR → Q = Q_so, CS = 0, DWL = 0.",
+            "Natural monopoly: P = ATC (normal profit, residual DWL) vs. P = MC (zero DWL, loss requiring subsidy)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "Explain how monopolistic competition compares with perfect competition in long-run equilibrium with respect to economic profit, productive efficiency, allocative efficiency, and excess capacity.",
+          "hint": "Free entry drives profit to zero in both, while downward-sloping demand prevents tangency at minimum ATC.",
+          "answer": "Both earn $0 economic profit in long-run equilibrium. However, monopolistic competition fails productive efficiency (produces left of min ATC, creating excess capacity q_minATC − q_LR) and fails allocative efficiency (P > MC), whereas perfect competition achieves both (P = MC = min ATC).",
+          "steps": [
+            "Zero economic profit in both (free entry/exit).",
+            "Downward-sloping D forces tangency on the falling part of ATC → excess capacity and P > MC."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u4-c4",
+          "see": "worked-examples",
+          "prompt": "In a 2×2 payoff matrix, define (a) a strictly dominant strategy, (b) a Nash equilibrium, and (c) how an action-specific penalty differs from a uniform lump-sum tax applied to every cell.",
+          "hint": "Check whether payoff differences across a player's rows or columns change.",
+          "answer": "(a) A strategy yielding a strictly higher payoff regardless of the rival's choice. (b) A cell where neither player can increase profit by deviating unilaterally. (c) A uniform lump-sum tax subtracts the same amount from every cell and never changes dominant strategies or Nash equilibria, whereas an action-specific penalty/subsidy alters relative payoffs and can flip the equilibrium.",
+          "steps": [
+            "Dominant = beats alternative in EVERY rival column/row.",
+            "Nash = mutual best response.",
+            "Uniform shift preserves all inequalities; targeted penalty changes them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-checks",
+      "title": "Applied Unit 4 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "mic-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "A single-price monopolist faces P = 80 − Q (MR = 80 − 2Q) and constant MC = $20 with FC = $300. Find Q_m, P_m, economic profit, socially optimal Q_so, and DWL.",
+          "hint": "Equate MR = MC first, then read P off demand and compute ATC(Q_m) = FC/Q_m + MC.",
+          "answer": "Q_m = 30, P_m = $50, economic profit = $600, Q_so = 60, and DWL = $450.",
+          "steps": [
+            "MR = MC: 80 − 2Q = 20 → Q_m = 30, P_m = $50.",
+            "TR = $1,500; TC = $300 + $20(30) = $900 → Profit = $600.",
+            "P = MC: 80 − Q = 20 → Q_so = 60 → DWL = 0.5 × ($50 − $20) × (60 − 30) = $450."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u4-c6",
+          "see": "model-wording-and-traps",
+          "prompt": "Two cafés, Bean and Roast, pick {Open Late, Close Early} with payoffs (Bean, Roast): (Late, Late) = ($12, $12); (Late, Early) = ($20, $9); (Early, Late) = ($9, $20); (Early, Early) = ($16, $16). Find dominant strategies and the Nash equilibrium.",
+          "hint": "Check Bean's two choices under each Roast column, then check Roast's choices under each Bean row.",
+          "answer": "Both have a dominant strategy of Open Late (20 > 16 and 12 > 9), yielding prisoner's-dilemma Nash equilibrium (Open Late, Open Late) at ($12, $12).",
+          "steps": [
+            "Bean vs. Late: 12 > 9 (Late); vs. Early: 20 > 16 (Late) → Late dominates.",
+            "By symmetry, Late dominates for Roast → unique Nash = (Open Late, Open Late)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mic-review-u4-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Four market structures side by side",
+          "text": "Compare market structures on four traits: number of firms, product differentiation, entry barriers, and long-run efficiency. Only perfect competition achieves both P = MC and P = min ATC; monopoly and oligopoly can sustain positive long-run profits due to entry barriers."
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Reading the monopoly price horizontally from the MR = MC intersection instead of going straight up to the demand curve.",
+          "fix": "Always follow a two-step arrow: (1) locate Q_m at MR = MC, then (2) travel vertically up to D to read P_m (and to ATC to read unit cost)."
+        },
+        {
+          "type": "trap",
+          "text": "Drawing a monopolistic competitor's long-run demand curve tangent at the minimum point of ATC.",
+          "fix": "A downward-sloping line can ONLY be tangent to a U-shaped curve on its downward-sloping left side—strictly left of minimum ATC."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a natural monopoly regulated at the socially optimal price (P = MC) requires a government subsidy to stay open in the long run.",
+          "text": "Because a natural monopoly experiences economies of scale throughout market demand, its ATC curve declines continuously, keeping MC strictly below ATC at every quantity. Enforcing socially optimal pricing (P = MC) forces P < ATC, creating an economic loss equal to (ATC − P) × Q_so that must be covered by a lump-sum subsidy to prevent long-run exit."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In an asymmetric 2×2 game, Firm X chooses {A, B} and Firm Y chooses {C, D}: (A,C)=($5,$8), (A,D)=($14,$6), (B,C)=($9,$10), (B,D)=($11,$7). Find dominant strategies and the Nash equilibrium.",
+          "answer": "Only Firm Y has a dominant strategy (C); unique Nash equilibrium is (B, C) at ($9, $10).",
+          "steps": [
+            "Check Firm Y (columns): if X=A, $8 > $6 (C); if X=B, $10 > $7 (C) → C strictly dominates for Y.",
+            "Check Firm X (rows): if Y=C, $9 > $5 (B); if Y=D, $14 > $11 (A) → X has NO dominant strategy.",
+            "Since Y plays dominant C, X best-responds with B → unique Nash equilibrium is (B, C)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "FR workshop: Cost Curves and Market Structures",
+              "ref": "guide:fr-cost-curves-and-market-structures"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

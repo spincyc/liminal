@@ -1,0 +1,160 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "fr-article-analysis",
+  "kind": "fr-archetype",
+  "title": "Article Analysis Question (AAQ) workshop guide",
+  "author": "psy-fr-author",
+  "summary": "Step-by-step blueprint for the 25-minute Article Analysis Question (AAQ): dissecting a summarized peer-reviewed study across all 7 rubric dimensions—research method, operational definition, statistical interpretation, APA ethics, generalizability, hypothesis evaluation, and concept application.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "psy-fr-article-analysis-g1",
+      "alt": "Bar chart of model practice dataset showing 48-hour recall score out of 30 (mean plus or minus 1 SD, p = 0.008): Massed Rereading 16.4 plus or minus 3.2 and Guided Retrieval 23.6 plus or minus 2.9.",
+      "caption": "Model AAQ dataset: 48-hour recall accuracy (±1 SD) comparing Massed Rereading and Guided Retrieval."
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "What the AAQ asks and the 7-point rubric map",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the May 2027 AP® Psychology Exam (checked 2026-12-09), Question 1 of Section II is the Article Analysis Question (AAQ, suggested 25 minutes, no calculator). You receive a concise summary of a psychological study—often accompanied by a bar chart, line graph, or scatterplot—and evaluate its scientific methodology. Liminal's 7-point rubric maps one atomic point to each core scientific-reasoning task."
+        },
+        {
+          "type": "text",
+          "text": "Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Seven atomic rubric rows practiced across Liminal AAQ items.",
+          "head": [
+            "Subpart",
+            "Skill tested",
+            "What earns the 1 point"
+          ],
+          "rows": [
+            [
+              "(a) Research method",
+              "Classify design & controls",
+              "Correctly name experiment, quasi-experiment, correlational study, naturalistic observation, or longitudinal design—grounded in manipulation/assignment clues."
+            ],
+            [
+              "(b) Operational definition",
+              "Specify exact measurement",
+              "State the exact scale, instrument, unit, or behavioral count used to measure the target variable in the study."
+            ],
+            [
+              "(c) Statistical interpretation",
+              "Read numbers & significance",
+              "Report accurate direction/magnitude (means, gap, percent difference, or r) AND interpret p < 0.05 (or p > 0.05) accurately."
+            ],
+            [
+              "(d) APA ethical guideline",
+              "Audit ethics in context",
+              "Name an authentic APA guideline (IRB, informed consent, right to withdraw, confidentiality, protection from harm, deception/debriefing) and link it to a concrete procedural fact."
+            ],
+            [
+              "(e) Generalizability",
+              "Evaluate external validity",
+              "Judge sample scope (convenience vs. random sampling, age/location homogeneity, lab realism) and explain how it limits or supports generalizing to the broader target group."
+            ],
+            [
+              "(f) Support or refute conclusion",
+              "Weigh evidence & confounds",
+              "Evaluate whether p-values, control groups, or confounding third variables support or weaken a stated claim."
+            ],
+            [
+              "(g) Psychological application",
+              "Connect study to theory",
+              "Apply a named course concept accurately to explain why the empirical finding occurred or predict a modified outcome."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-worked",
+      "title": "Worked model, sentences, and traps",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-fr-article-analysis-g1"
+        },
+        {
+          "type": "example",
+          "prompt": "In the model practice study plotted above (n = 60 tenth-graders at one suburban high school randomly assigned to 30 min of Massed Rereading vs. Guided Retrieval on a history chapter, tested 48 hours later on a 30-item quiz, p = 0.008), draft concise credit-earning answers for statistical interpretation and generalizability.",
+          "answer": "Statistical interpretation: Guided Retrieval averaged 23.6/30 (SD = 2.9) versus 16.4/30 (SD = 3.2) for Massed Rereading—7.2 items higher (+43.9% relative gain). Because p = 0.008 (< 0.05), the advantage is statistically significant and unlikely due to random chance. Generalizability: Generalizability to all learners is limited because researchers used a convenience sample of 60 tenth-graders from a single suburban high school rather than randomly sampling diverse grades, subjects, and school communities.",
+          "steps": [
+            "Subtract exact means (23.6 − 16.4 = 7.2 pts; 7.2 / 16.4 = 43.9%) and cite p = 0.008 < 0.05.",
+            "Tie generalizability explicitly to convenience sampling, n = 60, Grade 10, and one suburban school."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Model operational definition phrasing:",
+          "text": "Retention accuracy was operationally defined as the student's total number of correct answers (0–30 scale) on a 30-item history comprehension quiz administered 48 hours after study."
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'Generalizability is low because the sample size is small' without mentioning WHO was sampled or HOW they were recruited.",
+          "fix": "Always identify the specific sampling method (convenience vs. random) AND the concrete demographic restriction (e.g., 'college freshmen aged 18–19 at one private campus') that narrows external validity."
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Quick AAQ self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "psy-fr-article-analysis-c1",
+          "see": "anatomy",
+          "prompt": "A study reports Group A averaged 18.4 points and Group B averaged 17.1 points with p = 0.24. Does this finding support claiming Group A outperformed Group B? Explain briefly.",
+          "hint": "Compare p = 0.24 against the standard 0.05 significance criterion.",
+          "answer": "No. Although Group A's raw sample mean is 1.3 points higher, p = 0.24 exceeds 0.05, meaning the difference is not statistically significant and could plausibly reflect random sampling variation.",
+          "steps": [
+            "State clearly p = 0.24 > 0.05 → nonsignificant → does not support a reliable difference."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-fr-article-analysis-c2",
+          "see": "models-and-worked",
+          "prompt": "A sleep researcher tracks 80 nurses working night shifts and finds hours of daylight exposure correlate r = −0.62 (p < 0.001) with insomnia severity. Identify one concrete reason the study cannot prove daylight exposure causes lower insomnia.",
+          "hint": "Think about correlational design limits: directionality or third variables.",
+          "answer": "Because this is a correlational observational study with no experimental manipulation or random assignment, a third variable—such as rotating shift tenure, age, or family caregiving hours—could influence both outdoor daylight time and insomnia severity.",
+          "steps": [
+            "Identify correlational design (no manipulation) + name a specific third variable or reverse directionality."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Start the timed AAQ workshop set (3 AAQs, 75 min)",
+              "ref": "test:fr-article-analysis"
+            },
+            {
+              "label": "Review research methods and APA ethics",
+              "ref": "guide:research-methods-and-ethics"
+            },
+            {
+              "label": "Evidence-Based Question (EBQ) workshop guide",
+              "ref": "guide:fr-evidence-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

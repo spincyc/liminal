@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Social Satire & Elegiac Poetry",
+  "author": "elit-mixed-author",
+  "directions": "This timed mixed multiple-choice set contains 18 questions across one nineteenth-century novel excerpt and one lyric poem (20 minutes total, spanning Units 2, 3, 5, 6, 8, and 9). No calculator is allowed. Score raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elit-mixed-4-s1",
+      "title": "Passage 1: Elizabeth Gaskell, Cranford (1853), Chapter 1",
+      "text": "Context: In this opening excerpt from Cranford, the narrator introduces the genteel social habits and strict codes of a small English town.\n\nIN the first place, Cranford is in possession of the Amazons; all the holders of houses above a certain rent are women. If a married couple come to settle in the town, somehow the gentleman disappears; he is either fairly frightened to death by being the only man in the Cranford evening parties, or he is accounted for by being with his regiment, his ship, or closely engaged in business all the week in the great neighbouring commercial town of Drumble, distant only twenty miles on a railroad. In short, whatever does become of the gentlemen, they are not at Cranford. What could they do if they were there? The surgeon has his round of thirty miles, and sleeps at Cranford; but every man cannot be a surgeon. For keeping the trim gardens full of choice flowers without a weed to speck them; for frightening away little boys who look wistfully at the said flowers through the railings; for rushing out at the geese that occasionally venture in to the gardens if the gates are left open; for deciding all questions of literature and politics without troubling themselves with unnecessary reasons or arguments; for obtaining clear and correct knowledge of everybody’s affairs in the parish; for keeping their neat maid-servants in admirable order; for kindness (somewhat dictatorial) to the poor, and real tender good offices to each other whenever they are in distress, the ladies of Cranford are quite sufficient. “A man,” as one of them observed to me once, “is so in the way in the house!” Although the ladies of Cranford know all each other’s proceedings, they are exceedingly indifferent to each other’s opinions. Indeed, as each has her own individuality, not to say eccentricity, pretty strongly developed, nothing is so easy as verbal retaliation; but, somehow, good-will reigns among them to a considerable degree.\n\nThe Cranford ladies have only an occasional little quarrel, spirited out in a few peppery words and angry jerks of the head; just enough to prevent the even tenor of their lives from becoming too flat. Their dress is very independent of fashion; as they observe, “What does it signify how we dress here at Cranford, where everybody knows us?” And if they go from home, their reason is equally cogent, “What does it signify how we dress here, where nobody knows us?” The materials of their clothes are, in general, good and plain, and most of them are nearly as scrupulous as Miss Tyler, of cleanly memory; but I will answer for it, the last gigot, the last tight and scanty petticoat in wear in England, was seen in Cranford—and seen without a smile.\n\nI can testify to a magnificent family red silk umbrella, under which a gentle little spinster, left alone of many brothers and sisters, used to patter to church on rainy days. Have you any red silk umbrellas in London? We had a tradition of the first that had ever been seen in Cranford; and the little boys mobbed it, and called it “a stick in petticoats.” It might have been the very red silk one I have described, held by a strong father over a troop of little ones; the poor little lady—the survivor of all—could scarcely carry it."
+    },
+    {
+      "id": "elit-mixed-4-s2",
+      "title": "Poem 1: Claude McKay, 'The Tropics in New York' (1922)",
+      "text": "Context: Read the following poem from Harlem Shadows carefully before answering the questions.\n\n[1] Bananas ripe and green, and ginger-root,\nCocoa in pods and alligator pears,\nAnd tangerines and mangoes and grape fruit,\nFit for the highest prize at parish fairs,\n\n[5] Set in the window, bringing memories\nOf fruit-trees laden by low-singing rills,\nAnd dewy dawns, and mystical blue skies\nIn benediction over nun-like hills.\n\nMy eyes grew dim, and I could no more gaze;\n[10] A wave of longing through my body swept,\nAnd, hungry for the old, familiar ways,\nI turned aside and bowed my head and wept."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Read each literary selection carefully and choose the best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elit-mixed-4-mc01",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.3.SETTING_SOCIAL_CONTEXT"
+              ],
+              "prompt": "Opening Passage 1 by announcing that 'Cranford is in possession of the Amazons' immediately frames the town's female-dominated society with a tone of",
+              "choices": [
+                "playful mock-heroic irony mingling affectionate amusement with mild satire",
+                "anxious political outrage warning against women owning leased houses",
+                "grim tragic foreboding predicting violent conflict inside the town",
+                "dry statistical neutrality compiling a formal Victorian property census"
+              ],
+              "key": "A",
+              "rationale": "Comparing genteel small-town ladies who chase away geese and little boys to mythic warrior 'Amazons' creates warm, gently humorous mock-heroic wit.",
+              "distractorNotes": {
+                "B": "The narrator notes with fondness that 'good-will reigns among them' and praises their 'real tender good offices.'",
+                "C": "Cranford's worst clashes are 'occasional little quarrel[s]' of 'peppery words' that keep life lively, not violent conflict.",
+                "D": "Personal interjections ('What could they do if they were there?', 'I can testify') are conversational, not statistical."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc02",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.3.CHARACTER_DEVELOPMENT_MOTIVES"
+              ],
+              "prompt": "In paragraph one, the narrator's long parallel catalogue ('for keeping the trim gardens... for rushing out at the geese... for deciding all questions of literature and politics without troubling themselves with unnecessary reasons...') characterizes the Cranford ladies as",
+              "choices": [
+                "timid recluses afraid to express opinions about neighborhood events",
+                "self-sufficient yet comically opinionated guardians of town order",
+                "reckless spendthrifts neglecting tidy homes in favor of London salons",
+                "bitter rivals whose constant feuds destroy community generosity"
+              ],
+              "key": "B",
+              "rationale": "Mixing genuine competence (trim gardens, tender aid in distress) with wry jabs ('deciding all questions... without troubling themselves with unnecessary reasons', 'somewhat dictatorial') builds affectionate yet sharp characterization.",
+              "distractorNotes": {
+                "A": "They boldly decide literature and politics and know 'everybody's affairs in the parish,' never shrinking timidly.",
+                "C": "Their clothing is 'good and plain' and wholly independent of metropolitan fashion.",
+                "D": "The narrator stresses that despite strong eccentricities and occasional 'peppery words,' 'good-will reigns among them.'"
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc03",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.9.MULTIPLE_PERSPECTIVES_VOICES"
+              ],
+              "prompt": "How does the narrator's parenthetical qualifier in paragraph one—'for kindness (somewhat dictatorial) to the poor, and real tender good offices to each other'—reveal her dual stance toward Cranford?",
+              "choices": [
+                "She conceals Cranford's flaws completely out of blind hometown loyalty.",
+                "She despises the residents as cold hypocrites incapable of genuine care.",
+                "She pairs wry comic realism with warm affection for their hearts.",
+                "She complains directly to London readers hoping to move to Drumble."
+              ],
+              "key": "C",
+              "rationale": "Tucking '(somewhat dictatorial)' right beside 'real tender good offices' shows an insider-outsider narrator who spots every bossy eccentricity without diminishing the town's authentic kindness.",
+              "distractorNotes": {
+                "A": "Noting bossy charity and unfounded literary verdicts shows candid satire rather than blind flattery.",
+                "B": "Crediting 'real tender good offices to each other whenever they are in distress' affirms genuine warmth.",
+                "D": "She mentions industrial Drumble only as the place where absent men disappear for business."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc04",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.6.FOILS_CHARACTER_COMPLEXITY"
+              ],
+              "prompt": "How does the brief mention of the bustling 'great neighbouring commercial town of Drumble, distant only twenty miles on a railroad' function structurally beside Cranford?",
+              "choices": [
+                "It establishes Drumble as the main setting where the ladies attend parties.",
+                "It proves Cranford's women run major railroad companies from their parlors.",
+                "It explains why Cranford imports cutting-edge fashionable dresses weekly.",
+                "It serves as a modern commercial foil highlighting Cranford's charm."
+              ],
+              "key": "D",
+              "rationale": "Placing male commerce and railroads just twenty miles away in Drumble accentuates Cranford's deliberate insulation as a self-contained pocket of old-fashioned female gentility.",
+              "distractorNotes": {
+                "A": "Men disappear to Drumble for business while the women remain firmly rooted in Cranford.",
+                "B": "The women manage gardens, servants, and parish life at home rather than running Drumble railroads.",
+                "C": "Paragraph two emphasizes that Cranford wore 'the last gigot, the last tight and scanty petticoat in wear in England.'"
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc05",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.9.SUSPENSE_TRAGIC_COMIC_ARCS"
+              ],
+              "prompt": "In paragraph two, what comic irony drives the Cranford ladies' twin justifications for ignoring fashion—'here at Cranford, where everybody knows us' versus away from home, 'where nobody knows us'?",
+              "choices": [
+                "Opposing pretexts serve the identical aim of defending frugal habits.",
+                "The ladies contradict themselves by mistake because they forget where they travel.",
+                "London tailors refuse to sew plain clothing for visitors from small towns.",
+                "The ladies secretly wear expensive silk gowns whenever they leave Cranford."
+              ],
+              "key": "A",
+              "rationale": "Calling both mutually opposite excuses 'equally cogent' pokes gentle fun at how resourcefully Cranford ladies rationalize proud economy under every possible circumstance.",
+              "distractorNotes": {
+                "B": "Their logic is slyly convenient rather than forgetful—either everybody knows them or nobody does, so fashion never matters.",
+                "C": "No London tailors refusing service appear anywhere in the passage.",
+                "D": "The narrator testifies that their garments remain uniformly 'good and plain' and delightfully outdated."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc06",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.6.SYMBOL_MOTIF_PATTERNS"
+              ],
+              "prompt": "How does the tone shift subtly in the final paragraph when the narrator turns to the 'magnificent family red silk umbrella'?",
+              "choices": [
+                "Playful mockery hardens into bitter condemnation of spoiled spinsters.",
+                "Light comedy softens into quiet pathos honoring endurance and loss.",
+                "Nostalgic warmth gives way to dry satire about umbrella craftsmanship.",
+                "Gentle humor erupts into melodramatic fear over violent town boys."
+              ],
+              "key": "B",
+              "rationale": "What begins as a whimsical anecdote ('a stick in petticoats') deepens suddenly into tender grief when we learn the 'gentle little spinster—the survivor of all—could scarcely carry' the umbrella once held by her strong father over her siblings.",
+              "distractorNotes": {
+                "A": "The narrator calls her a 'gentle little spinster' and 'poor little lady' with unmistakable tenderness.",
+                "C": "The closing sentence shifts away from comic quirks directly toward poignant family survival.",
+                "D": "The boys' teasing ('a stick in petticoats') is an affectionate village legend, not menacing violence."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc07",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.6.SYMBOL_MOTIF_PATTERNS"
+              ],
+              "prompt": "Within the closing paragraph, the oversized 'family red silk umbrella' functions symbolically as",
+              "choices": [
+                "a boastful emblem of aristocratic wealth imported from London shops",
+                "a comical warning against walking to church during unpredictable storms",
+                "a family heirloom whose weight the lone survivor still bears",
+                "a political banner uniting Cranford's residents against neighboring Drumble"
+              ],
+              "key": "C",
+              "rationale": "Built originally for 'a strong father over a troop of little ones,' the heavy umbrella carried bravely by 'the survivor of all' embodies both cherished family memory and solitary endurance.",
+              "distractorNotes": {
+                "A": "The narrator explicitly asks 'Have you any red silk umbrellas in London?' marking it as quaintly local rather than London chic.",
+                "B": "Walking steadily to church beneath it illustrates quiet dignity, not foolishness in weather.",
+                "D": "The umbrella carries intimate domestic history rather than civic rivalry with Drumble."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc08",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.9.MINOR_CHARACTERS_RESOLUTION"
+              ],
+              "prompt": "Why does introducing the minor vignette of the 'gentle little spinster' at the close of this introductory excerpt enrich Gaskell's social portrait?",
+              "choices": [
+                "It establishes her as the villain driving men out of Cranford society.",
+                "It proves that Cranford ladies rarely attend church or honor family ties.",
+                "It shifts the entire novel permanently to urban life in London.",
+                "It shows that quaint local habits often shelter deep vulnerability."
+              ],
+              "key": "D",
+              "rationale": "Following two paragraphs of wry jokes about Amazons and outdated petticoats, glimpsing one lonely survivor struggling beneath her father's umbrella prevents Cranford's ladies from becoming mere comic caricatures.",
+              "distractorNotes": {
+                "A": "She is portrayed tenderly as a 'gentle... poor little lady,' never a villain.",
+                "B": "She specifically patters 'to church on rainy days' beneath her family heirloom.",
+                "C": "The question 'Have you any red silk umbrellas in London?' simply addresses metropolitan readers from inside Cranford."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc09",
+              "stimulusId": "elit-mixed-4-s1",
+              "topics": [
+                "ELIT.3.SETTING_SOCIAL_CONTEXT"
+              ],
+              "prompt": "When the narrator remarks that 'the last gigot, the last tight and scanty petticoat in wear in England, was seen in Cranford—and seen without a smile,' the closing dash phrase highlights",
+              "choices": [
+                "the community's dignified solidarity protecting members from ridicule",
+                "the town's grim inability to enjoy humor or cheerful evening conversation",
+                "the ladies' strict legal fines punishing anyone who laughs in public",
+                "the narrator's harsh scorn for outdated provincial dress styles"
+              ],
+              "key": "A",
+              "rationale": "Wearing vanished fashions 'without a smile' shows unspoken mutual respect: in Cranford, dignity and modest thrift shield eccentric neighbors from snobbish derision.",
+              "distractorNotes": {
+                "B": "Cranford features lively evening parties, spirited little quarrels, and warm 'good-will.'",
+                "C": "No legal fines exist; courtesy stems from shared social code and affection.",
+                "D": "The narrator celebrates their independence from fashion with admiring, gentle warmth."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc10",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In stanza 1 of Poem 1, listing 'Bananas ripe and green, and ginger-root, / Cocoa in pods and alligator pears, / And tangerines and mangoes and grape fruit' creates an opening effect of",
+              "choices": [
+                "arid commercial monotony stressing how dull city groceries feel",
+                "lush sensory abundance overflowing a single New York shop window",
+                "scientific detachment cataloging imported tropical produce prices",
+                "angry protest demanding boycott of urban fruit merchants"
+              ],
+              "key": "B",
+              "rationale": "Polysyndeton ('and... and... and...') heaps vibrant color, texture, and aroma across three dense lines, immersing the reader in tropical richness before revealing the glass barrier.",
+              "distractorNotes": {
+                "A": "The exuberant list overflows with vivid color and bounty ('Fit for the highest prize at parish fairs'), never dull monotony.",
+                "C": "No prices or commercial metrics appear; the catalogue brims with affectionate memory.",
+                "D": "The sight triggers intense homesickness and weeping rather than political boycott."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc11",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.5.PERSONIFICATION_ALLUSION"
+              ],
+              "prompt": "In stanza 2 of Poem 1, the religious diction of 'mystical blue skies / In benediction over nun-like hills' elevates the speaker's remembered homeland by portraying it as",
+              "choices": [
+                "a strict monastic school that restricted the speaker's childhood freedom",
+                "a wealthy tourist resort praised in popular New York travel pamphlets",
+                "a sacred, blessed sanctuary radiating spiritual peace and reverence",
+                "a shadowy wasteland haunted by tragic colonial battles"
+              ],
+              "key": "C",
+              "rationale": "Calling blue skies a 'benediction' (blessing) over 'nun-like' hills consecrates the speaker's Jamaican homeland as holy, serene, and deeply cherished.",
+              "distractorNotes": {
+                "A": "The hills and 'low-singing rills' evoke lush, comforting serenity rather than strict confinement.",
+                "B": "These are deeply personal 'memories' of 'the old, familiar ways,' not commercial brochure copy.",
+                "D": "'Dewy dawns' and 'mystical blue skies' radiate luminous peace rather than haunted gloom."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc12",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "Where does the poem's decisive emotional and structural turn occur, and what changes across it?",
+              "choices": [
+                "At line 4, shifting from anger at city prices to pride in parish fairs.",
+                "At line 7, shifting from nighttime memories to a sunny morning walk.",
+                "At line 2, shifting from green bananas to bitter regret over travel.",
+                "At line 9, turning from lush sight to private grief."
+              ],
+              "key": "D",
+              "rationale": "Stanzas 1–2 form a single sweeping eight-line sentence suspended in visual memory; stanza 3 breaks open in first-person immediacy ('My eyes grew dim... I turned aside and bowed my head and wept').",
+              "distractorNotes": {
+                "A": "Line 4 continues praising the fruit warmly without any mention of city prices or anger.",
+                "B": "Lines 5–8 flow continuously through 'dewy dawns' and 'mystical blue skies' inside one unbroken memory.",
+                "C": "Line 2 simply continues the rich catalogue of tropical fruits without emotional reversal."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc13",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.5.SOUND_RHYTHM_SYNTAX"
+              ],
+              "prompt": "How does McKay's syntax across stanzas 1–2 (one continuous eight-line sentence) contrast with stanza 3 (short, heavily paused clauses ending in 'turned aside and bowed my head and wept')?",
+              "choices": [
+                "Flowing opening syntax builds reverie; clipped lines enact grief.",
+                "The long opening shows confusion; stanza 3 restores cheerful confidence.",
+                "Both halves use identical brief sentences to preserve emotional distance.",
+                "Stanza 3 introduces longer clauses to stretch out the speaker's pride."
+              ],
+              "key": "A",
+              "rationale": "Suspending the subject across eight breathless lines lets memory swell effortlessly—until 'My eyes grew dim' halts the gaze and shorter, solemn verbs ('turned aside and bowed my head and wept') collapse into sorrow.",
+              "distractorNotes": {
+                "B": "Stanza 3 ends in weeping and longing, the opposite of cheerful confidence.",
+                "C": "Stanzas 1–2 span one single sweeping sentence, starkly different from stanza 3's broken clauses.",
+                "D": "Stanza 3 breaks cleanly across a semicolon and compact, monosyllabic phrases enacting grief."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc14",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION"
+              ],
+              "prompt": "What subtle contrast is embedded in the title 'The Tropics in New York' paired with the phrase 'Set in the window' (line 5)?",
+              "choices": [
+                "The speaker delights in discovering that New York has an identical climate.",
+                "Displaced island fruit behind glass mirrors the speaker's own urban exile.",
+                "The shopkeeper invites the speaker indoors to share memories of home.",
+                "The speaker regrets buying expensive mangoes that spoiled overnight."
+              ],
+              "key": "B",
+              "rationale": "Just as tropical fruits sit uprooted and framed behind cold New York shop glass, the migrant speaker stands separated by distance and pane from 'the old, familiar ways.'",
+              "distractorNotes": {
+                "A": "The contrast between 'The Tropics' and 'New York' highlights stark displacement rather than matching climates.",
+                "C": "The speaker gazes alone from the street, turns aside, and weeps without speaking to any shopkeeper.",
+                "D": "He never buys the fruit; looking at it through the window overwhelms him with longing."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc15",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.2.SIMILE_METAPHOR_FIGURATION"
+              ],
+              "prompt": "In lines 10–11 ('A wave of longing through my body swept, / And, hungry for the old, familiar ways'), how does the word 'hungry' deepen the poem's figurative unity?",
+              "choices": [
+                "It shows the speaker skipped lunch before walking past the market.",
+                "It proves parish fairs offered larger feasts than urban restaurants.",
+                "It converts physical fruit into an emblem of spiritual ache for home.",
+                "It criticizes city residents for wasting fresh imported produce."
+              ],
+              "key": "C",
+              "rationale": "Transforming literal edible fruit (bananas, mangoes, cocoa) into emotional 'hunger' for 'the old, familiar ways' unites sensory detail and homesick grief into one seamless metaphor.",
+              "distractorNotes": {
+                "A": "The text specifies 'hungry for the old, familiar ways,' making the hunger explicitly emotional and nostalgic.",
+                "B": "No comparison of meal sizes between fairs and restaurants appears.",
+                "D": "Nothing accuses city shoppers of wasting food; the fruit triggers purely personal longing."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc16",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.5.CLOSED_OPEN_FORMS"
+              ],
+              "prompt": "How does Poem 1's compact twelve-line structure—three iambic pentameter ABAB quatrains—reinforce its elegiac mood?",
+              "choices": [
+                "Frequent exclamation marks and choppy meter convey sudden public outrage.",
+                "Irregular unrhymed lines mirror the chaotic traffic noise of New York streets.",
+                "Alternating refrains turn the final stanza into a triumphant marching song.",
+                "Restrained, musical symmetry holds intense private sorrow in quiet dignity."
+              ],
+              "key": "D",
+              "rationale": "Steady iambic cadence and soft alternating rhymes ('gaze / swept / ways / wept') frame the speaker's sudden tears with tender poise rather than melodrama.",
+              "distractorNotes": {
+                "A": "The poem uses zero exclamation marks and ends in hushed, bowed weeping.",
+                "B": "The poem follows strict ABAB rhyming quatrains in regular iambic pentameter, and city noise is never heard.",
+                "C": "No refrains or triumphant marching rhythms occur anywhere in the lyric."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc17",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "Why does the speaker's final gesture—'I turned aside and bowed my head and wept'—echo the religious diction of stanza 2 ('benediction', 'nun-like hills')?",
+              "choices": [
+                "Bowing his head turns private homesickness into an act of quiet reverence.",
+                "He realizes he is standing directly outside an unfamiliar city cathedral.",
+                "He feels ashamed of crying in front of parish fair judges watching him.",
+                "He prays aloud for winter snow to vanish from the New York sidewalk."
+              ],
+              "key": "A",
+              "rationale": "Following 'benediction' and 'nun-like hills,' bowing his head carries prayerful stillness—elevating an exile's grief into solemn devotion to the homeland he carries within.",
+              "distractorNotes": {
+                "B": "He stands before a grocery window displaying tropical fruit, not outside a cathedral.",
+                "C": "Parish fairs belong to his distant homeland memories, not onlookers in New York.",
+                "D": "No winter snow or spoken prayer appears in the final stanza."
+              }
+            },
+            {
+              "id": "elit-mixed-4-mc18",
+              "stimulusId": "elit-mixed-4-s2",
+              "topics": [
+                "ELIT.2.POETIC_STRUCTURE_CONTRASTS"
+              ],
+              "prompt": "In line 9 ('My eyes grew dim, and I could no more gaze'), why does the speaker's inability to keep looking mark the climax of his alienation?",
+              "choices": [
+                "Evening darkness closed the store curtains before he finished counting fruit.",
+                "The sensory trigger of home becomes too vivid to bear from exile.",
+                "He grows disgusted by how bruised the imported fruit appears up close.",
+                "A passing crowd blocks his view of the grocery display window."
+              ],
+              "key": "B",
+              "rationale": "Tears blur his sight precisely because seeing the radiant fruits behind glass makes the distance from his cherished homeland unbearably acute.",
+              "distractorNotes": {
+                "A": "His eyes grow dim from rising tears ('wept'), not from store curtains closing.",
+                "C": "Line 4 praises the fruit as 'Fit for the highest prize at parish fairs,' never bruised or spoiled.",
+                "D": "No passing crowd is mentioned; he turns aside solely under the weight of longing."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

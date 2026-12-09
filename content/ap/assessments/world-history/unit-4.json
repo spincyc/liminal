@@ -1,0 +1,520 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Transoceanic Interconnections (c. 1450–1750)",
+  "author": "wh-unit-author",
+  "directions": "Unit 4 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u4-f1",
+      "alt": "Grouped bar chart of estimated Spanish-American silver output in metric tons per year across four fifty-year periods from 1551 to 1750, showing Upper Peru (Potosi) at 215, 255, 195, and 160 tons/year versus New Spain (Mexico) rising from 85 to 115, 145, and 275 tons/year.",
+      "caption": "Estimated Spanish-American silver production in Upper Peru (Potosi) and New Spain (Mexico), 1551–1750."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u4-s1",
+      "title": "Adapted Historical Primary-Source Summary: King Afonso I of Kongo to King Joao III of Portugal (1526)",
+      "text": "Context: After converting to Christianity and establishing diplomatic ties with Portugal, Manikongo Afonso I wrote urgent letters to Lisbon protesting the uncontrolled actions of Portuguese merchants inside Kongo.\n\n\"Each day European traders seize our people—children of this land, sons of our nobles and vassals—and carry them off to sell beyond the sea, driven by thirst for luxury wares and goods that corrupt our kingdom. So vast is this depopulation that our country is being ruined. We ask Your Highness to send us only priests, teachers, and apothecaries, and to forbid merchants from carrying off our subjects.\""
+    },
+    {
+      "id": "wh-u4-s2",
+      "title": "Public-Domain Excerpt: Bartolome de las Casas, Brief Account of the Destruction of the Indies (1552; 1656 English Edition Adapted)",
+      "text": "Context: Dominican friar Bartolome de las Casas petitioned the Spanish crown to end abuses committed against Indigenous peoples under colonial labor grants across the Caribbean and Mesoamerica.\n\n\"The native inhabitants were apportioned among Spanish settlers under the pretext of Christian instruction, yet in truth they were driven to relentless labor in gold mines and estates until whole valleys stood emptied. Only crown laws abolishing forced personal service can preserve the surviving populations.\""
+    },
+    {
+      "id": "wh-u4-s3",
+      "title": "Estimated Spanish-American Silver Output by Period (1551–1750)",
+      "text": "Examine the grouped bar chart comparing estimated annual silver production in Upper Peru (Potosi) and New Spain (Mexico) between 1551 and 1750.",
+      "figureIds": [
+        "wh-u4-f1"
+      ]
+    },
+    {
+      "id": "wh-u4-s4",
+      "title": "Public-Domain Excerpt: Charter of the Dutch East India Company / VOC (1602, Summary of Provisions)",
+      "text": "Context: The States-General of the Dutch Republic granted a twenty-one-year trading monopoly east of the Cape of Good Hope to the Vereenigde Oostindische Compagnie (VOC).\n\n\"The Company shall raise capital from public investors through tradable shares, hold sole Dutch trading rights across Asia, negotiate commercial treaties with foreign princes, construct stone forts, enlist armed fleets, and mint coinage to secure spice monopolies in the Moluccas and Batavia.\""
+    },
+    {
+      "id": "wh-u4-s5",
+      "title": "Adapted Historical Primary-Source Summary: Queen Nzinga of Ndongo-Matamba and Andean Resistance (17th Century)",
+      "text": "Context: Across Africa and the Americas, Indigenous and African rulers confronted European expansion through diplomacy, military alliances, and armed insurrection.\n\n\"In West-Central Africa, Queen Nzinga forged strategic alliances with neighboring Dutch rivals and escaped captives to resist Portuguese slave-raiding expeditions for decades. Across the Atlantic in Jamaica and Brazil, escaped enslaved Africans formed fortified Maroon and Palmares communities defending autonomy in rugged interiors.\""
+    },
+    {
+      "id": "wh-u4-s6",
+      "title": "Liminal Practice Secondary Source: Ecological and Economic Revolutions of the Columbian Exchange",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Historians view the sustained linking of the Eastern and Western Hemispheres after 1492 as an unmatched biological turning point. While Eurasian pathogens devastated immunologically isolated Indigenous societies across the Americas, the transfer of calorie-dense American crops—potatoes, maize, and cassava—reshaped agriculture and sparked long-term population growth across China, Europe, and Africa.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u4-mc01",
+              "prompt": "What historical reality of early Atlantic commerce is revealed by King Afonso I's 1526 letter to Portugal?",
+              "choices": [
+                "European demand for plantation captives strained African royal sovereignty",
+                "West-Central African kingdoms rejected all diplomatic or religious ties with Europe",
+                "African monarchs lacked written correspondence with European royal courts before 1800",
+                "Portuguese ships arrived in Kongo primarily to dismantle domestic African slavery"
+              ],
+              "key": "A",
+              "rationale": "Afonso I's protest shows that while Kongo initially sought equal Christian diplomatic and commercial ties, surging European demand for enslaved labor undermined royal authority and depopulated African communities.",
+              "distractorNotes": {
+                "B": "Afonso I had converted to Christianity and requested priests and medical teachers even while protesting slaving abuses.",
+                "C": "Afonso I corresponded directly in Portuguese with the royal court in Lisbon in the 1520s.",
+                "D": "Portuguese merchants aggressively expanded slave trading to supply Atlantic sugar islands and Brazil."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY",
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u4-s1"
+            },
+            {
+              "id": "wh-u4-mc02",
+              "prompt": "How did the expansion of the transatlantic slave trade transform gender ratios and political competition across parts of West and Central Africa between 1500 and 1750?",
+              "choices": [
+                "European armies conquered most of the West African interior before 1600",
+                "Male captive exports skewed gender ratios while gun imports strengthened rival states",
+                "Heavy male migration ended commercial farming across coastal West Africa",
+                "African states such as Asante and Dahomey disbanded their armies due to trade peace"
+              ],
+              "key": "B",
+              "rationale": "Because American plantations disproportionately demanded young male laborers, many West African societies experienced female demographic majorities alongside intensified state warfare driven by firearm imports.",
+              "distractorNotes": {
+                "A": "Tropical disease and strong African states confined Europeans mostly to coastal trading forts until the late nineteenth century.",
+                "C": "Women increasingly assumed expanded agricultural and market roles while polygyny rose in affected regions.",
+                "D": "Kingdoms like Asante and Dahomey grew militarily stronger by trading war captives for European firearms."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "stimulusId": "wh-u4-s1"
+            },
+            {
+              "id": "wh-u4-mc03",
+              "prompt": "Which crop's rapid plantation expansion in Brazil and the Caribbean most directly drove the surge in enslaved African imports during the sixteenth and seventeenth centuries?",
+              "choices": [
+                "Soybeans",
+                "Rubber",
+                "Sugarcane",
+                "Wheat"
+              ],
+              "key": "C",
+              "rationale": "Labor-intensive tropical sugar plantations and boiling houses in northeastern Brazil and Caribbean islands generated enormous demand for enslaved African labor via the Middle Passage.",
+              "distractorNotes": {
+                "A": "Soybeans were an East Asian staple crop that never anchored early modern Atlantic slave plantations.",
+                "B": "Commercial rubber extraction surged in the Amazon and Congo during the late nineteenth-century Second Industrial Revolution.",
+                "D": "Wheat was grown mostly on European-style family farms or haciendas rather than tropical sugar-mill slave estates."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "stimulusId": "wh-u4-s1"
+            },
+            {
+              "id": "wh-u4-mc04",
+              "prompt": "Which Spanish colonial labor institution is Bartolome de las Casas specifically condemning in the excerpt?",
+              "choices": [
+                "The Russian mir peasant commune redistributing Siberian wheat strips",
+                "The encomienda system granting Indigenous labor to colonial settlers",
+                "The British factory apprenticeship system operating in Manchester cotton mills",
+                "The Ottoman devshirme recruiting youths for palace infantry corps"
+              ],
+              "key": "B",
+              "rationale": "Under the encomienda system, the Spanish crown granted settlers the right to extract tribute and coerced labor from Indigenous communities in exchange for nominal Catholic instruction.",
+              "distractorNotes": {
+                "A": "The mir was a Russian agrarian village commune unrelated to Spanish colonial mines.",
+                "C": "Manchester steam textile mills appeared in the late eighteenth century, over 200 years after Las Casas.",
+                "D": "The devshirme was an Ottoman imperial military levy in the Balkans, not Spanish America."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "stimulusId": "wh-u4-s2"
+            },
+            {
+              "id": "wh-u4-mc05",
+              "prompt": "What biological factor compounded the brutal labor conditions described by Las Casas to produce catastrophic Indigenous population loss across the Americas?",
+              "choices": [
+                "Lack of prior immunity to Afro-Eurasian diseases like smallpox and measles",
+                "Mass volcanic eruptions submerging Caribbean islands throughout the 1520s",
+                "Severe nutrient deficiencies triggered by introducing horses and cattle to Mexico",
+                "Sudden exhaustion of maize and potato seed varieties across Peru"
+              ],
+              "key": "A",
+              "rationale": "Isolated from Afro-Eurasian herd pathogens for millennia, Indigenous American populations lacked acquired immunity to smallpox, measles, and influenza, suffering devastating mortality.",
+              "distractorNotes": {
+                "B": "Demographic collapse across the Caribbean and mainland resulted from epidemic diseases combined with colonial violence.",
+                "C": "Livestock damaged some native crops, but epidemic pathogens—not meat deficiency—caused 50–90% mortality.",
+                "D": "Maize and potatoes remained highly productive staples that even spread globally afterward."
+              },
+              "topics": [
+                "WH.4.COLUMBIAN_EXCHANGE_ECOLOGY"
+              ],
+              "stimulusId": "wh-u4-s2"
+            },
+            {
+              "id": "wh-u4-mc06",
+              "prompt": "How did Spanish colonial society organize social rank across its American viceroyalties as Europeans, Indigenous peoples, and Africans intermixed?",
+              "choices": [
+                "Through a color-blind civil service exam modeled directly on Ming China",
+                "Through abolishing racial distinctions legally in the New Laws of 1542",
+                "Through reserving major land estates and offices for mestizo and mulatto artisans",
+                "Through the casta hierarchy ranking peninsulares and creoles above mixed groups"
+              ],
+              "key": "D",
+              "rationale": "Spanish America developed the casta system—placing European-born peninsulares at the top, followed by American-born creoles, mixed-ancestry mestizos and mulattoes, and Indigenous and enslaved African peoples.",
+              "distractorNotes": {
+                "A": "Spanish colonial administration reserved highest royal offices for European-born peninsulares rather than merit exams.",
+                "B": "While the New Laws curbed encomienda abuses, colonial society remained stratified by racialized casta categories.",
+                "C": "Peninsulares and American-born creoles dominated major estates, mines, and royal offices."
+              },
+              "topics": [
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u4-s2"
+            },
+            {
+              "id": "wh-u4-mc07",
+              "prompt": "Based on the silver production chart, what major regional shift occurred in Spanish-American silver mining between 1601–1650 and 1701–1750?",
+              "choices": [
+                "Potosi output tripled continuously across every fifty-year period shown",
+                "Mexican silver mines produced more bullion than Potosi during the late 1500s",
+                "Mexican output surpassed declining Potosi production to lead total supply",
+                "Total Spanish-American silver mining collapsed to near zero after 1650"
+              ],
+              "key": "C",
+              "rationale": "The chart shows Upper Peru (Potosi) falling from its 1601–1650 peak of 255 tons/year to 160 tons/year in 1701–1750, while New Spain (Mexico) surged from 115 to 275 tons/year.",
+              "distractorNotes": {
+                "A": "Potosi peaked at 255 tons/year in 1601–1650 and declined steadily to 160 tons/year by 1701–1750.",
+                "B": "In 1551–1600, Upper Peru produced 215 tons/year versus only 85 tons/year in Mexico.",
+                "D": "Combined annual silver production actually rose from 370 tons (1601–1650) to 435 tons (1701–1750)."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM",
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "stimulusId": "wh-u4-s3"
+            },
+            {
+              "id": "wh-u4-mc08",
+              "prompt": "How did Spanish colonial authorities mobilize Indigenous Andean laborers to extract the massive silver output at Potosi shown in the chart?",
+              "choices": [
+                "By granting every Andean village permanent exemption from colonial taxes",
+                "By adapting the pre-colonial Inca mit'a draft into coerced mining quotas",
+                "By importing steam-powered mining pumps operated by Dutch engineers",
+                "By recruiting salaried Chinese merchants migrating eastward across Manila"
+              ],
+              "key": "B",
+              "rationale": "Viceroy Francisco de Toledo repurposed the Inca rotational mit'a labor obligation into a harsh colonial draft compelling Andean communities to supply miners for Potosi's silver shafts and mercury refineries.",
+              "distractorNotes": {
+                "A": "Spanish colonial mit'a forced male villagers to work grueling mine shifts for meager wages while still paying tribute.",
+                "C": "Steam mining pumps were eighteenth-century British inventions, not used at sixteenth-century Potosi.",
+                "D": "Chinese merchants traded silk for silver in Manila rather than mining Potosi ore."
+              },
+              "topics": [
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "stimulusId": "wh-u4-s3"
+            },
+            {
+              "id": "wh-u4-mc09",
+              "prompt": "Why did a large share of the American silver depicted in the chart flow steadily across the Pacific via Manila galleons and around Africa into Ming and Qing China?",
+              "choices": [
+                "China's Single Whip tax policy required silver while exporting prized silk and porcelain",
+                "Ming emperors abolished domestic farming and imported European wheat using silver",
+                "Spanish rulers paid annual tribute to Beijing to prevent Ming naval invasion",
+                "European merchants refused to accept silver coins in Amsterdam or Seville"
+              ],
+              "key": "A",
+              "rationale": "When the Ming Single Whip reform consolidated taxes into silver payments, Chinese demand turned China into the primary global sink for American and Japanese silver in exchange for silk, tea, and porcelain.",
+              "distractorNotes": {
+                "B": "China remained agriculturally self-sufficient and held an enormous export surplus rather than importing European grain.",
+                "C": "Spain shipped silver to Manila strictly to purchase high-demand Asian luxury exports, not as military tribute.",
+                "D": "Silver served as global money, but Asian markets valued silver even more highly relative to gold and luxury goods."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-u4-s3"
+            },
+            {
+              "id": "wh-u4-mc10",
+              "prompt": "How did joint-stock companies like the Dutch East India Company (VOC) differ financially from earlier fifteenth-century Iberian royal expeditions?",
+              "choices": [
+                "They avoided armed fleets and coastal forts in favor of open free-trade agreements",
+                "They confined their trading voyages within the Mediterranean basin and Europe",
+                "They drew their commercial capital from Catholic Church tithes rather than investors",
+                "They pooled private investor capital and spread maritime risk via tradable shares"
+              ],
+              "key": "D",
+              "rationale": "Joint-stock corporations allowed ordinary merchants and wealthy citizens to buy limited-liability shares on exchanges like Amsterdam's, mobilizing vast capital for armed oceanic commerce without bankrupting a single crown.",
+              "distractorNotes": {
+                "A": "The VOC charter explicitly granted monopoly power, armed fleets, fort building, and coercive spice control.",
+                "B": "The VOC charter covered Asian trade east of the Cape of Good Hope, centering on Batavia in Indonesia.",
+                "C": "The VOC was funded by private shareholders across the Protestant Dutch Republic, not papal tithes."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-u4-s4"
+            },
+            {
+              "id": "wh-u4-mc11",
+              "prompt": "Which combination of maritime innovations enabled Portuguese, Spanish, and later Dutch vessels to navigate reliably across open oceans between 1450 and 1750?",
+              "choices": [
+                "Shallow reed barges guided along coastlines by nightly shore bonfires",
+                "Coal-burning paddle steamers, Suez Canal locks, and marine telegraph cables",
+                "Caravels, carracks, fluyts, astrolabes, magnetic compasses, and wind-gyre charts",
+                "Ironclad steam frigates, steel turbines, and diesel refrigeration holds"
+              ],
+              "key": "C",
+              "rationale": "Europeans fused Afro-Eurasian navigation tools (compass, astrolabe, lateen sail) with Iberian caravels, Dutch cargo fluyts, and knowledge of Atlantic volta do mar wind gyres.",
+              "distractorNotes": {
+                "A": "Transoceanic voyages depended on deep-water sailing hulls, astronomical instruments, and mapped Atlantic wind patterns.",
+                "B": "Steamships, the Suez Canal (1869), and submarine cables were nineteenth-century technologies.",
+                "D": "Steel steam warships and refrigerated shipping emerged during the Second Industrial Revolution."
+              },
+              "topics": [
+                "WH.4.MARITIME_TECH_EXPLORATION"
+              ],
+              "stimulusId": "wh-u4-s4"
+            },
+            {
+              "id": "wh-u4-mc12",
+              "prompt": "Which core economic doctrine guided European maritime empires in chartering monopolies like the VOC and restricting colonial trade to the mother country?",
+              "choices": [
+                "Laissez-faire free trade, eliminating tariffs and state trading charters",
+                "Mercantilism, seeking trade surpluses and state bullion reserves",
+                "Marxist state socialism, placing factories under industrial workers' councils",
+                "Physiocratic isolationism, halting all oceanic commerce to preserve village crafts"
+              ],
+              "key": "B",
+              "rationale": "Mercantilist policymakers viewed global wealth as finite bullion, prompting states to charter monopolies, maximize exports, restrict imports, and bind colonies to supply raw commodities.",
+              "distractorNotes": {
+                "A": "Adam Smith's laissez-faire critique of mercantilism did not appear until 1776 in The Wealth of Nations.",
+                "C": "Marxist socialism arose in mid-nineteenth-century industrial Europe, centuries after 1602.",
+                "D": "Maritime empires aggressively expanded overseas commerce and colonies under mercantilist rivalry."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-u4-s4"
+            },
+            {
+              "id": "wh-u4-mc13",
+              "prompt": "What broader historical pattern between 1450 and 1750 is illustrated by Queen Nzinga's diplomacy and Maroon communities in Jamaica and Brazil?",
+              "choices": [
+                "African and enslaved peoples actively resisted imperial domination through varied strategies",
+                "Enslaved peoples gained immediate legal abolition across Brazil and Jamaica by 1650",
+                "Dutch and Portuguese merchants cooperated peacefully to end all colonial rivalries",
+                "European maritime empires encountered zero organized resistance across Africa or the Americas"
+              ],
+              "key": "A",
+              "rationale": "From Queen Nzinga's military-diplomatic coalitions in Angola to fortified Maroon settlements (Palmares in Brazil, Cockpit Country in Jamaica) and the Pueblo Revolt (1680), subject peoples actively contested imperial power.",
+              "distractorNotes": {
+                "B": "Slavery lasted until 1834 in British Jamaica and 1888 in Brazil despite persistent Maroon resistance.",
+                "C": "Queen Nzinga exploited fierce Dutch-Portuguese rivalry in Angola to negotiate leverage against Lisbon.",
+                "D": "Indigenous, African, and enslaved communities resisted persistently through diplomacy, rebellions, and flight."
+              },
+              "topics": [
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u4-s5"
+            },
+            {
+              "id": "wh-u4-mc14",
+              "prompt": "Which seventeenth-century Indigenous uprising in North America successfully expelled Spanish colonial authorities from New Mexico for twelve years?",
+              "choices": [
+                "The Pugachev Rebellion of Russian serfs and Cossacks",
+                "The Taiping Rebellion led by Hong Xiuquan",
+                "The Indian Rebellion of 1857 against British East India Company rule",
+                "The Pueblo Revolt (1680) led by Pope"
+              ],
+              "key": "D",
+              "rationale": "Coordinated across Pueblo villages under religious leader Pope in 1680, the Pueblo Revolt drove Spanish colonists out of Santa Fe for over a decade and forced lasting colonial concessions after reconquest.",
+              "distractorNotes": {
+                "A": "Emelian Pugachev led a peasant-Cossack revolt against Catherine the Great in Russia in 1773–1775.",
+                "B": "The Taiping Rebellion was a massive nineteenth-century civil war against Qing China (1850–1864).",
+                "C": "The 1857 uprising occurred in nineteenth-century British India, nearly two centuries after 1680."
+              },
+              "topics": [
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u4-s5"
+            },
+            {
+              "id": "wh-u4-mc15",
+              "prompt": "How did the Tokugawa Shogunate in Japan respond to expanding European missionary and commercial activity during the early seventeenth century?",
+              "choices": [
+                "By inviting Spanish conquistadors to administer silver mines across Honshu",
+                "By abandoning Japanese sovereignty to become a British East India Company colony",
+                "By expelling Iberian missionaries and restricting Dutch trade to Nagasaki",
+                "By launching immediate industrial railroads linking Edo to Lisbon"
+              ],
+              "key": "C",
+              "rationale": "Fearing Catholic conversion would destabilize feudal loyalty, Tokugawa shoguns outlawed Christianity, expelled Portuguese and Spanish traders, and confined limited European commerce to Dutch merchants at Dejima island in Nagasaki.",
+              "distractorNotes": {
+                "A": "Tokugawa rulers strictly barred Spanish and Portuguese presence to protect domestic political stability.",
+                "B": "Japan remained completely independent under Tokugawa rule through 1868.",
+                "D": "Industrial railroads did not exist in the seventeenth century; Japan industrialized during the late-nineteenth-century Meiji era."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM",
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "stimulusId": "wh-u4-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u4-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on the Columbian Exchange (c. 1450–1750) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.4.COLUMBIAN_EXCHANGE_ECOLOGY",
+                "WH.4.COERCED_LABOR_ATLANTIC_SLAVERY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE specific Afro-Eurasian disease OR domesticated animal introduced to the Americas and explain its demographic or ecological impact between 1492 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete pathogen (e.g., smallpox, measles, influenza) causing 50–90% Indigenous mortality and state collapse, OR domesticated livestock (horses, cattle, pigs, sheep) transforming Plains hunting societies or overgrazing Mesoamerican croplands."
+                    }
+                  ],
+                  "answer": "Smallpox introduced from Afro-Eurasia devastated immunologically unexposed Indigenous populations across Mesoamerica and the Andes, killing half to ninety percent of local communities and weakening Mexica and Inca resistance to Spanish conquest.",
+                  "steps": [
+                    "Name a specific disease or animal and trace its concrete demographic or ecological consequence in the Americas."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way an American food crop reshaped population growth or agriculture in EITHER Africa, Europe, OR Asia between 1500 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete Old World crop impact (e.g., cassava/maize diversifying West and Central African calories; potatoes thriving in cool European soils; or sweet potatoes and maize allowing Qing China to farm upland hills and surge in population)."
+                    }
+                  ],
+                  "answer": "American crops such as sweet potatoes and maize thrived on dry upland hillsides in China where wet rice could not grow, expanding arable land and fueling rapid Ming and Qing population growth.",
+                  "steps": [
+                    "Name the specific American crop, the target Eastern Hemisphere region, and the agricultural/demographic mechanism."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way the demographic crisis in the Americas directly affected coerced labor systems across the Atlantic world between 1500 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how catastrophic Indigenous mortality reduced the native labor pool for sugar plantations and colonial estates, leading European empires to expand the transatlantic slave trade dramatically to import millions of enslaved Africans into Brazil, the Caribbean, and North America."
+                    }
+                  ],
+                  "answer": "Because epidemic disease decimated Indigenous Caribbean and Brazilian labor forces, Portuguese, Spanish, British, and French planters sharply expanded the transatlantic slave trade, forcibly transporting millions of enslaved Africans to sustain sugar, tobacco, and mining economies.",
+                  "steps": [
+                    "Link Indigenous demographic collapse causally to the expansion of African chattel slavery in Atlantic plantations.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u4-s6"
+            },
+            {
+              "id": "wh-u4-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) analyzing European maritime expansion and Asian responses between 1450 and 1750. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM",
+                "WH.4.MARITIME_TECH_EXPLORATION",
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE maritime or navigational technology that facilitated European oceanic voyages between 1450 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific ship design or navigational instrument (e.g., Portuguese caravel with lateen sails, Dutch fluyt cargo vessel, magnetic compass, astrolabe, or astronomical/wind charts)."
+                    }
+                  ],
+                  "answer": "The Portuguese caravel combined sturdy ocean-going hulls with triangular lateen sails that enabled mariners to tack against headwinds while sailing around Africa and across the Atlantic.",
+                  "steps": [
+                    "Name one specific vessel or instrument and explain how it aided open-ocean travel."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE difference between the Portuguese/Dutch 'trading-post empire' strategy in the Indian Ocean and the Spanish territorial empire in the Americas between 1500 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Contrasts Portuguese/Dutch fortified coastal chokepoints and maritime spice passes (cartaz, Goa, Malacca, Batavia) confronting powerful Asian land states against Spanish conquest of vast continental interior viceroyalties (New Spain, Peru) with settler estates and direct colonial governance."
+                    }
+                  ],
+                  "answer": "Whereas Spain conquered vast continental interiors across Mesoamerica and the Andes to build settler viceroyalties extracting land tribute and silver, Portugal and the Dutch VOC lacked the land armies to conquer Asian empires and instead seized strategic coastal forts like Goa, Malacca, and Batavia to tax or monopolize sea lanes.",
+                  "steps": [
+                    "Contrast coastal trading-post control in Asia directly against continental territorial conquest in the Americas."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way a cultural syncretism emerged in the Americas as a result of transoceanic interactions between 1500 and 1750.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete syncretic faith or cultural blend (e.g., Vodun in Saint-Domingue/Haiti, Santeria in Cuba, Candomble in Brazil blending West African Yoruba/Fon spirits with Catholic saints, or Our Lady of Guadalupe blending Catholic Marian devotion with Indigenous Mexican symbolism)."
+                    }
+                  ],
+                  "answer": "In Caribbean and Brazilian plantation societies, enslaved West Africans preserved Yoruba and Fon spiritual traditions by blending African deities (orishas/lwa) with Catholic saints and rituals, creating syncretic faiths such as Vodun, Santeria, and Candomble.",
+                  "steps": [
+                    "Name one concrete syncretic tradition and specify which cultural/religious elements merged.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

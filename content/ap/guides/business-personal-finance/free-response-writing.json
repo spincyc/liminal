@@ -1,0 +1,101 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing and rubric conventions",
+  "author": "bpf-author",
+  "summary": "How to earn full points across Business Canvas Validation (BCV) and Case Analysis (CASE) prompts: decoding task verbs, showing explicit formula setups, anchoring qualitative recommendations in exhibit numbers, and weighing opposing trade-offs.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "task-verbs",
+      "title": "Decoding task verbs and showing your work",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II awards 40% of exam weight across 4 free-response questions in 90 minutes: 1 Business Canvas Validation (BCV) question and 3 Business and Personal Finance Case Analysis (CASE) questions. Liminal's sample Business Canvas briefs and rubrics are for independent self- or teacher-guided practice only and do not replace completing your own Business Canvas Project or represent official College Board grading."
+        },
+        {
+          "type": "table",
+          "caption": "Core free-response task verbs and what Liminal rubrics expect for full credit.",
+          "head": [
+            "Task verb",
+            "What it requires",
+            "Common point-losing shortcut"
+          ],
+          "rows": [
+            [
+              "Identify / State",
+              "Name the exact bottleneck, Canvas block, legal entity, or risk clearly",
+              "Writing a vague hint without naming the exact block or workstation"
+            ],
+            [
+              "Calculate / Compute",
+              "Write the formula setup, substitute exhibit numbers, and label units ($, %, units, months)",
+              "Writing only a final rounded number with no setup"
+            ],
+            [
+              "Explain / Diagnose",
+              "Trace cause and effect directly to exhibit data (e.g., why OCF lagged NI)",
+              "Restating the question without naming the mechanism (e.g., +$22k AR)"
+            ],
+            [
+              "Compare / Evaluate",
+              "Quantify BOTH options side by side and name a concrete trade-off",
+              "Discussing only the favored option while ignoring its downside risk"
+            ],
+            [
+              "Recommend / Justify",
+              "Commit to one clear decision backed by exhibit math AND acknowledge one opposing risk",
+              "Hedging ('both options are good') without taking a supported position"
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Model recommendation justifying dual-sourcing with expected-cost math and operational risk.",
+          "text": "Recommend dual-sourcing. Paying a $0.30/kit blended premium across 20,000 kits costs $6,000/year, which is $3,750 less than the $9,750 expected annual outage loss (15% × $65,000) under single-sourcing. Although dual-sourcing trims unit gross margin slightly during normal years, keeping a backup supplier active protects clinic delivery contracts if the primary factory shuts down."
+        },
+        {
+          "type": "trap",
+          "text": "Giving generic textbook advice ('they should do more marketing and cut costs') disconnected from the exhibit's actual numbers.",
+          "fix": "Cite at least two specific figures from the exhibit or your earlier calculations (such as $4,060 interest difference, 1.25 Current Ratio, or 160-hour midday pod shortfall) inside every recommendation paragraph."
+        },
+        {
+          "type": "check",
+          "id": "bpf-free-response-writing-c1",
+          "prompt": "A student answers a 2-point financing recommendation by writing: 'The company should take the bank loan because loans let owners keep control.' What two elements are missing to earn full credit on a Case Analysis rubric?",
+          "hint": "Think about quantitative grounding from the exhibit and acknowledging the loan's downside trade-off.",
+          "answer": "Missing (1) quantitative justification tied to exhibit metrics (such as post-loan Debt-to-Equity, Operating Cash Flow coverage, or comparing annual interest cost against giving up 20% of Net Income), and (2) explicit acknowledgment of the loan's opposing trade-off (mandatory fixed principal/interest payments raising insolvency pressure during slow seasons).",
+          "steps": [
+            "Every recommendation requires exhibit numbers showing why Option A beats Option B.",
+            "Evaluating trade-offs requires naming the core risk accepted by choosing that option."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Business Canvas Validation (BCV) workshop guide",
+              "ref": "guide:fr-business-canvas-validation"
+            },
+            {
+              "label": "Case Analysis (CASE) workshop guide",
+              "ref": "guide:fr-case-and-financial-analysis"
+            },
+            {
+              "label": "Try the BCV practice workshop",
+              "ref": "test:fr-business-canvas-validation"
+            },
+            {
+              "label": "Try the CASE practice workshop",
+              "ref": "test:fr-case-and-financial-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "fr-short-answer",
+  "kind": "fr-archetype",
+  "title": "Short-Answer Questions (SAQ): precision evidence in 13 minutes",
+  "author": "eh-fr-author",
+  "summary": "How to earn 3 of 3 points on every May 2027 required SAQ—secondary-source interpretation (SAQ 1), primary-source text (SAQ 2), and non-text visual chart/map (SAQ 3)—using the disciplined ACE method.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "eh-fr-short-answer-g1",
+      "alt": "Architecture diagram titled May 2027 Short-Answer Section: Three Required SAQs and ACE Method showing SAQ 1 (Secondary Source), SAQ 2 (Primary Text), and SAQ 3 (Non-Text Visual) flowing into a three-step horizontal ACE box: A Answer directly, C Cite 1 concrete fact/date, E Explain link to prompt.",
+      "caption": "May 2027 required SAQ formats and the 3-step ACE response structure."
+    }
+  ],
+  "sections": [
+    {
+      "id": "format-and-ace",
+      "title": "Three required SAQs and the ACE discipline",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In May 2027, Section II Part A requires all three Short-Answer Questions in 40 minutes (20% of exam weight; Liminal's 3-SAQ workshop paces them at 13 minutes each = 39 minutes). SAQ 1 presents a secondary-source historiographical argument; SAQ 2 presents a primary-source text; SAQ 3 presents a non-text visual source such as a chart, schematic map, or artwork. Each SAQ has parts (a), (b), and (c) worth 1 atomic point each. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "figure",
+          "id": "eh-fr-short-answer-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Decode the task verb before writing one word",
+          "text": "'Identify' requires naming a specific valid development or pattern concisely; 'Describe' requires characterizing its key features accurately; 'Explain' requires showing HOW or WHY a cause produced an effect or how specific evidence proves a historian's claim.",
+          "conditions": [
+            "Write in complete sentences—bulleted sentence fragments do not earn credit.",
+            "Keep each part to 2–4 crisp sentences (roughly 40–75 words) so you never run out of time on SAQ 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model SAQ phrasing, traps, and worked example",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Model ACE answer for an SAQ part asking for specific evidence supporting a historian's view of Renaissance continuity:",
+          "text": "Even in High Renaissance Florence and Rome, major commissions such as Michelangelo's Sistine Chapel ceiling and guild-funded monastery chapels served intensely Catholic liturgical and family-lineage goals rather than secular individualism, demonstrating that traditional Christian and communal loyalties persisted strongly alongside classical humanism."
+        },
+        {
+          "type": "trap",
+          "text": "On SAQ 1 (secondary sources), quoting Historian A's passage back verbatim when asked for 'one piece of specific historical evidence' supporting Historian A.",
+          "fix": "Evidence supporting a historian must come from YOUR historical knowledge outside the quotation (a named treaty, reformer, law, uprising, or statistic)—never just a paraphrase of what the historian already said."
+        },
+        {
+          "type": "trap",
+          "text": "On SAQ 3 (visual chart/map), saying 'steel went up a lot' without citing exact countries, years, or figures from the graphic.",
+          "fix": "Always anchor visual descriptions with exact labels and values from the chart or map before moving into historical causation or consequence."
+        },
+        {
+          "type": "example",
+          "prompt": "A visual chart shows British merchant tonnage climbing from 260k tons (1670) to 820k tons (1780) while Dutch tonnage falls from 568k to 400k. Draft a concise ACE response explaining ONE cause of Britain's maritime overtaking of the Dutch Republic.",
+          "answer": "Britain surpassed the Dutch Republic through mercantilist Navigation Acts paired with superior fiscal-military institutions: Parliament's Navigation Acts barred Dutch shippers from English colonial trade while the Bank of England (1694) funded a dominant Royal Navy as the smaller Dutch Republic drained its treasury fighting Louis XIV's land invasions.",
+          "steps": [
+            "Answer directly: mercantilist Navigation Acts + superior public credit/Royal Navy.",
+            "Cite concrete specifics: Navigation Acts, Bank of England (1694), Louis XIV's wars.",
+            "Explain explicitly why those factors transferred carrying trade from Amsterdam to London."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Workshop self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-fr-short-answer-c1",
+          "see": "format-and-ace",
+          "prompt": "On a secondary-source SAQ comparing two historians' views of the 1848 Revolutions, a student writes an excellent paragraph summarizing Historian A's emphasis on harvest failures and urban hunger for part (a) but forgets to state how Historian B differs. Does part (a) earn the point?",
+          "hint": "Check what 'Describe ONE major difference between Historian A and Historian B' requires.",
+          "answer": "No. A difference prompt requires explicitly addressing BOTH historians' positions in direct contrast (Historian A's short-term 1845–1847 subsistence and credit crisis vs. Historian B's long-term liberal constitutional and ethnic-nationalist grievances against Metternich's Vienna settlement). Summarizing only one side misses the comparison.",
+          "steps": [
+            "Check every comparison/difference prompt for an explicit contrast word ('whereas', 'by contrast').",
+            "Name both sides accurately before moving to parts (b) and (c)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-fr-short-answer-c2",
+          "see": "models-and-traps",
+          "prompt": "Rewrite this vague SAQ sentence into a scoring ACE response explaining one consequence of the Peace of Westphalia (1648): 'Westphalia changed Europe politically and religiously and made countries more independent.'",
+          "hint": "Name specific political entities (300+ HRE states, Dutch/Swiss independence) and the added legal faith (Calvinism).",
+          "answer": "The Peace of Westphalia (1648) recognized the sovereignty of over 300 German principalities to conduct independent diplomacy, formally confirmed Dutch and Swiss independence, and legalized Calvinism alongside Catholicism and Lutheranism—permanently checking Habsburg imperial centralization.",
+          "steps": [
+            "Replace 'changed politically/religiously' with concrete 1648 terms (300+ German states, Calvinism, Dutch/Swiss recognition).",
+            "Add the causal payoff (checked Habsburg authority and shifted Europe toward sovereign-state diplomacy)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise SAQ workshop set (3 timed SAQs, 39 min)",
+              "ref": "test:fr-short-answer"
+            },
+            {
+              "label": "SAQ workshop answer key & rubrics",
+              "ref": "key:fr-short-answer"
+            },
+            {
+              "label": "DBQ workshop guide",
+              "ref": "guide:fr-document-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

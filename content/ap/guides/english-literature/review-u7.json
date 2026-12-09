@@ -1,0 +1,189 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u7",
+  "kind": "unit-review",
+  "unitId": "u7",
+  "title": "Unit 7 review: Short Fiction III",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 7: epiphany, character stasis, and unresolved ambiguity; narrative pacing, foreshadowing, and situational/verbal irony; symbolic settings and objects; and sustaining nuanced Q2 prose analysis under exam timing. Answer all five checks cold first.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold retrieval checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check cold before opening the solutions. Each check points to the section below if you need reinforcement."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u7-c1",
+          "see": "core-concepts",
+          "prompt": "Define literary 'epiphany' in modern short fiction (such as Joyce's Dubliners), and explain how an epiphany differs from a neat happy ending.",
+          "hint": "Think of Gabriel watching snow fall in 'The Dead' or a sudden painful recognition of personal limits.",
+          "answer": "An epiphany is a sudden, illuminating moment of psychological or spiritual recognition triggered by an ordinary detail—often stripping away a character's illusions. Far from promising easy happiness or total transformation, modern epiphanies frequently leave the character humbled, haunted, or suspended in unresolved ambiguity.",
+          "steps": [
+            "Look for the small sensory trigger (taps of snow on glass, a newspaper clipping, an overheard remark).",
+            "Distinguish true insight from temporary emotion—and check whether the character actually changes or stays trapped in stasis."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u7-c2",
+          "see": "core-concepts",
+          "prompt": "Distinguish situational irony, verbal irony, and dramatic irony in prose fiction with one concise example of each.",
+          "hint": "Focus on WHAT two elements clash in each form of irony.",
+          "answer": "Situational irony clashes expectation against actual outcome (a soldier fleeing battle into a woodland 'chapel' expecting peace, only to confront a rotting corpse). Verbal irony clashes spoken words against intended meaning (calling occasional Mozart concerts 'the only dissipations of his life'). Dramatic irony clashes what the reader knows against what a character overlooks (Maria assuming 'Everyone was so fond of Maria' while clues hint at quiet pity).",
+          "steps": [
+            "Name the exact type of irony and identify BOTH halves of the mismatch.",
+            "Explain what emotional or satirical effect the mismatch achieves."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u7-c3",
+          "see": "traps-and-models",
+          "prompt": "How does sentence pacing—contrasting rapid staccato catalogues against slow, musical, repetitive clauses—communicate character psychology in prose fiction?",
+          "hint": "Compare Mr. Duffy's crisp daily timetable against Gabriel Conroy's swooning, flowing closing sentence.",
+          "answer": "Short, clipped declarative sentences enact mechanical routine, emotional rigidity, or sudden shock ('Nothing happened. I did not expect anything to happen.'). Long, flowing, cadenced clauses with chiasmus or repetition slow reading tempo to mirror meditative surrender, lyric longing, or encroaching dread.",
+          "steps": [
+            "Measure sentence length wherever the excerpt's emotional temperature shifts.",
+            "Connect fast/slow syntactic tempo directly to what the character is experiencing inside."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u7-c4",
+          "see": "worked-examples",
+          "prompt": "Read this original micro-ending: 'When the town council unveiled the brass plaque bearing his grandfather's misspelled name, Julian applauded louder than anyone on the lawn, tucked his speech back into his coat, and drove home with the heater off.' Why is leaving Julian's feelings implicit and ambiguous more powerful than stating 'Julian felt bitter'?",
+          "hint": "Unpack the contrast between his loud public applause, unspoken speech, and cold drive home.",
+          "answer": "Leaving his grief unspoken lets concrete gestures carry layered ambiguity: applauding loudest preserves polite appearances, pocketing his speech signals silent withdrawal, and driving with the heater off embodies quiet, self-inflicted chill—inviting readers to sense bruised pride and loyalty simultaneously without heavy-handed explanation.",
+          "steps": [
+            "Read physical gestures (applause vs. pocketed speech vs. unheated car) as competing public and private impulses.",
+            "Preserve productive ambiguity in your commentary instead of forcing one flat label."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u7-c5",
+          "see": "core-concepts",
+          "prompt": "Why do subtle objects—such as a forgotten overripe apple inside an immaculate desk or a worn 'Present from Belfast' purse—often carry disproportionate interpretive weight in short fiction?",
+          "hint": "Ask what hidden contradiction or buried need the small object exposes.",
+          "answer": "Because short stories compress lives into a few pages, an inconspicuous physical object acts as an objective correlative—exposing inner decay beneath meticulous order (the forgotten rotting apple) or desperate attachment to scarce affection (the five-year-old souvenir purse).",
+          "steps": [
+            "Flag any seemingly 'extra' concrete object the author lingers over for more than one clause.",
+            "Link its sensory condition (rotting, yellowing, dusty, gleaming) directly to the protagonist's hidden inner life."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 7 rules: Irony, pacing, symbolism, and ambiguity",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 7 Short Fiction III advanced analytical signals.",
+          "head": [
+            "Device / Feature",
+            "How to Spot It Under Timing",
+            "Row B 4 / Row C Commentary Angle"
+          ],
+          "rows": [
+            [
+              "Epiphany vs. Stasis",
+              "Quiet late-passage realization or subtle shift in gaze/thought",
+              "Weigh what the character truly grasps against what remains painfully unchanged"
+            ],
+            [
+              "Pacing & Syntax",
+              "Sudden sentence shortening, rhythmic chiasmus, delayed reveals",
+              "Show how sentence speed mirrors either rigid self-control or emotional unraveling"
+            ],
+            [
+              "Symbolic Objects & Dusk Settings",
+              "Liminal times (dusk, snow, twilight) and lingering personal objects",
+              "Trace how connotations shift from literal utility to spiritual or ironic emblem"
+            ],
+            [
+              "Productive Ambiguity",
+              "Open endings, double-edged metaphors ('journey westward', 'germs of empires')",
+              "Articulate BOTH plausible layers explicitly rather than erasing tension"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Never flatten an ambiguous ending into a tidy moral",
+          "text": "On Unit 7 prose passages and Q2 essays, resolving an intentionally haunting or ironic scene into 'and so he learned his lesson' destroys sophistication. Honor unresolved tension explicitly ('both haunting and consoling', 'simultaneously bruised and condescending').",
+          "conditions": [
+            "Watch qualifying clauses ('except', 'only', 'as if', 'yet') tucked quietly into final paragraphs—authors often hide the passage's sharpest irony in the final two sentences.",
+            "Under 40-minute exam timing, spend 2 minutes scanning the opening AND closing paragraphs side-by-side before drafting your thesis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 7 traps and model nuanced commentary",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming a protagonist's self-assessment ('He was in the mood to count himself among the defeated') is affirmed uncritically by the narrator.",
+          "fix": "Check immediately for narrative pushback ('Money troubles did not press on him... cynical pleasure in observing and labelling') that exposes self-indulgence or blind spots."
+        },
+        {
+          "type": "model",
+          "prompt": "Capturing syntactic pacing and symbolic resonance in one cohesive Q2 analytical move.",
+          "text": "Through hypnotic chiasmus ('falling softly... softly falling'; 'falling faintly... faintly falling'), Joyce slows Gabriel Conroy's closing meditation into a lulling cadence that enacts the dissolution of his ego—transforming chilled window snow into a universal emblem uniting 'all the living and the dead.'"
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked irony-and-symbol analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Analyze how Joyce pairs Mr. Duffy's books shelved 'according to bulk,' his forgotten 'overripe apple,' and Mozart concerts labeled 'the only dissipations of his life' to achieve ironic characterization.",
+          "answer": "Three subtle details converge to expose sterile self-estrangement masquerading as rational order.",
+          "steps": [
+            "Symbolic Order: Arranging Wordsworth and the Maynooth Catechism strictly by physical size strips art and faith of meaning, reducing life to geometry.",
+            "Ironic Decay: The faint odor of an 'overripe apple... left there and forgotten' punctures his boasted abhorrence of disorder—hinting that repressed vitality quietly rots inside his airtight desk.",
+            "Verbal Irony: Calling restrained Mozart concerts his sole 'dissipations' uses sardonic hyperbole to reveal a joylessly guarded existence ripe for delayed regret."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 7 course plan",
+              "ref": "unit:u7"
+            },
+            {
+              "label": "Take Unit 7 test",
+              "ref": "test:unit-7"
+            },
+            {
+              "label": "Practise Mixed set 3",
+              "ref": "test:mixed-3"
+            },
+            {
+              "label": "Prose Fiction Analysis (Q2) workshop set",
+              "ref": "test:fr-prose-fiction-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

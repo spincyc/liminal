@@ -1,0 +1,189 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Longer Fiction or Drama II",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 6: character complexity and foils in longer works, flashbacks and frame narratives, evolving symbols and motifs, and organizing multi-scene Literary Arguments by logical progression. Answer all five checks cold first.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold retrieval checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all five checks cold before reviewing the summary below. Missed checks route straight to the corresponding section."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u6-c1",
+          "see": "core-concepts",
+          "prompt": "Distinguish a 'symbol' from a 'motif' in a full-length novel or play, and explain why tracking how a symbol's meaning SHIFTS earns stronger commentary than naming one static definition.",
+          "hint": "Compare a concrete recurring element/pattern across chapters with a single static object equation.",
+          "answer": "A symbol is a concrete object, place, or action representing a larger abstract idea; a motif is a recurring image, phrase, contrast, or pattern woven across the work (such as light/darkness, winter cold, or confined rooms). Tracing how a symbol evolves—for example, fire shifting from Promethean ambition to domestic comfort to retaliatory ruin in Frankenstein—reveals character growth and thematic nuance.",
+          "steps": [
+            "Spot three appearances of one recurring object or landscape (early, middle, late).",
+            "Ask what NEW connotation or ironic twist attaches to it at each stage."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u6-c2",
+          "see": "core-concepts",
+          "prompt": "Why do authors such as Mary Shelley (Frankenstein), Edith Wharton (Ethan Frome), and Joseph Conrad (Heart of Darkness) embed their central tragedy inside an outer frame narrative?",
+          "hint": "Consider how seeing an aftermath or hearing a tale secondhand reshapes suspense and reliability.",
+          "answer": "Frame narratives manipulate chronology and perspective simultaneously: showing the scarred outcome upfront (broken Ethan at the post-office; dying Victor aboard Walton's ship) shifts reader attention from 'what happens next?' to 'why did this tragedy unfold?', while reminding readers that memory and rumor filter every reported truth.",
+          "steps": [
+            "Ask how the outer narrator's assumptions compare with the inner character's lived catastrophe.",
+            "Analyze how starting at the end infuses earlier flashbacks with tragic fatality."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u6-c3",
+          "see": "traps-and-models",
+          "prompt": "Why does organizing a Q3 Literary Argument around 'Beginning / Middle / End of the book' often trap students in plot summary, and what organizational alternative builds a stronger line of reasoning?",
+          "hint": "Compare chapter-by-chapter chronology against claim-driven conceptual progression.",
+          "answer": "Chapter-order outlines tempt writers into 'First this happens... Next this happens...' Instead, organize around evolving interpretive claims (for example: how an illusion begins -> how a foil exposes its moral cost -> how the resolution transforms or leaves its tension unresolved), choosing the sharpest concrete scene to prove each claim.",
+          "steps": [
+            "Write 3 distinct analytical claims FIRST on scratch paper, each advancing the thesis rather than repeating it.",
+            "Slot concrete scenes beneath each claim only as targeted proof."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u6-c4",
+          "see": "worked-examples",
+          "prompt": "Explain how Victor Frankenstein and the Creature operate as psychological doubles (foils) in Mary Shelley's novel—even though Victor insists they are utter opposites.",
+          "hint": "Compare their parallel hunger for companionship, exile, obsession, and vengeance across the novel.",
+          "answer": "While Victor condemns the Creature as a 'demoniacal' Other, both figures share solitary estrangement, obsessive passion, and escalating pursuit of revenge until pursuer and pursued become mirror images across the Arctic ice—exposing that monstrosity lies in abandoned responsibility rather than physical appearance.",
+          "steps": [
+            "Look beyond surface differences (handsome aristocrat vs. stitched giant) to parallel psychological arcs.",
+            "Show how doubling complicates easy 'hero versus monster' readings."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u6-c5",
+          "see": "core-concepts",
+          "prompt": "How does a flashback or prophetic nightmare inserted right after a triumphant moment (such as Victor's dream of kissing Elizabeth right after animating the Creature) serve structural foreshadowing?",
+          "hint": "Notice how nonlinear leaps compress past grief and future ruin into one moment.",
+          "answer": "A nonlinear interruption disrupts linear cause-and-effect to tie a character's present choice directly to buried trauma and looming catastrophe—warning the reader immediately what price unchecked ambition will exact.",
+          "steps": [
+            "Identify what chronologically earlier or later moment interrupts the present scene.",
+            "Explain the exact emotional or thematic link bridging the two time layers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 6 rules: Nonlinear time, motifs, and complexity",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 6 Longer Fiction II analytical toolkit.",
+          "head": [
+            "Technique",
+            "Key Literary Examples",
+            "Analytical Function"
+          ],
+          "rows": [
+            [
+              "Frame Narrative / Nonlinear Time",
+              "Walton's letters (Frankenstein); Engineer's Starkfield prologue (Ethan Frome); Nellie on the Thames (Heart of Darkness)",
+              "Foregrounds hindsight, perspective bias, and tragic inevitability"
+            ],
+            [
+              "Character Doubling & Moral Ambiguity",
+              "Victor & Creature; Jane Eyre & Bertha Mason; Hamlet & Laertes",
+              "Refuses tidy heroes and villains by mirroring repressed desires and consequences"
+            ],
+            [
+              "Evolving Symbols & Motifs",
+              "Fire/ice, red/winter motifs, letters/manuscripts, thresholds/windows",
+              "Anchors thematic unity across hundreds of pages as connotations invert or deepen"
+            ],
+            [
+              "Logical Line of Reasoning",
+              "Claim -> Catalyst -> Complication -> Resolution",
+              "Turns multi-scene evidence into one cohesive thesis-driven argument"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Never equate one symbol with one flat synonym",
+          "text": "Weak essays reduce rich symbols into dictionary flashcards ('snow = death', 'fire = anger'). Strong essays explain BOTH what a symbol means initially AND how conflicting characters or shifting plot crises complicate its meaning.",
+          "conditions": [
+            "Notice when a single object (like Zeena's treasured red pickle-dish or Desdemona's spotted handkerchief) carries wildly different emotional meanings for two characters.",
+            "Link nonlinear time shifts directly to character psychology—memory returns when repression cracks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 6 traps and model transitions",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Connecting body paragraphs with hollow transitional labels ('Another example of a symbol is...' or 'Secondly, in Chapter 10...').",
+          "fix": "Build conceptual bridges that show progression: 'Yet once rejection turns curiosity into vengeance, the very hearth-fire that once symbolized longing for human kinship becomes the Creature's weapon of erasure.'"
+        },
+        {
+          "type": "model",
+          "prompt": "Analyzing frame narration concisely in a Q3 paragraph.",
+          "text": "By introducing Ethan Frome twenty-four years after his 'smash-up'—a 'ruin of a man' whose limp checks every step 'like the jerk of a chain'—Wharton's prologue strips away suspense over whether Ethan escapes Starkfield, redirecting our attention toward the suffocating poverty and silent duty that forged his trap."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked multi-scene motif progression",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Trace one recurring motif across Ethan Frome (winter chill vs. warm light/red) to build a logical 3-claim line of reasoning.",
+          "answer": "Thesis: Contrasting Starkfield's numbing winter against fleeting flashes of red warmth tied to Mattie Silver, Wharton depicts Ethan's tragedy not as sudden recklessness, but as a starving spirit reaching desperately for life inside an economic and marital freeze.",
+          "steps": [
+            "Claim 1 (Setting & Motif Setup): Starkfield's endless snow and Zeena's patent-medicine envelopes establish winter as emotional paralysis long before the sled run.",
+            "Claim 2 (Complicating Contrast): Mattie's red scarf, warm kitchen firelight, and Zeena's shattered red pickle-dish link brief joy directly to fragility and domestic transgression.",
+            "Claim 3 (Ironic Resolution): Choosing a fatal sled collision against the great elm turns frozen landscape into a literal twenty-four-year living prison—inverting red passion into the 'red gash' across Ethan's forehead."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 course plan",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Take Unit 6 test",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Literary Argument (Q3) workshop guide",
+              "ref": "guide:fr-literary-argument"
+            },
+            {
+              "label": "Unit 9 review: Longer Fiction or Drama III",
+              "ref": "guide:review-u9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

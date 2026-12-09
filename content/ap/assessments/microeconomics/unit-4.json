@@ -1,0 +1,589 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Imperfect Competition",
+  "author": "mic-units-author",
+  "directions": "This original practice unit test covers Unit 4 of the Course for AP® Microeconomics and reports raw points only. A four-function calculator is permitted on both sections; no formula sheet is provided. Label all monopoly and monopolistic competition diagrams completely and justify game-theory equilibria with exact payoff comparisons.",
+  "figures": [
+    {
+      "id": "mic-u4-f1",
+      "alt": "Single-price monopoly diagram for Helios Medical with Quantity Q from 0 to 65 and Price/Cost from $0 to $105. Demand slopes down from (0, 100) through (30, 70) and (45, 55). Dashed MR slopes down from (0, 100) through (30, 40) to (50, 0). Rising MC passes from (0, 10) through (30, 40) and (45, 55). U-shaped ATC passes through (30, 50). Shaded regions mark Profit from $50 to $70 over Q = 0 to 30 and DWL between Q = 30 and Q = 45.",
+      "caption": "Single-price monopoly: Helios Medical"
+    },
+    {
+      "id": "mic-u4-f2",
+      "alt": "Natural monopoly diagram for Municipal Fiber Utility with Subscribers from 0 to 100 thousand and Price/Cost from $0 to $105. Demand runs from (0, 100) to (100, 0), dashed MR runs from (0, 100) to (50, 0), flat MC lies at $20, and declining ATC passes through (40, 50), (60, 40), and (80, 35). Points on demand are labeled A at (40, 60), B at (60, 40), and C at (80, 20).",
+      "caption": "Natural monopoly regulation options for Municipal Fiber Utility"
+    },
+    {
+      "id": "mic-u4-f3",
+      "alt": "Completed answer graph for monopolistic competition long-run equilibrium showing downward-sloping D tangent to U-shaped ATC at (8, $20), dashed MR intersecting MC at (8, $4), MC cutting minimum ATC at (10, $18), and a double-headed arrow from q = 8 to q = 10 labeled Excess capacity.",
+      "caption": "Answer model for Question 1: long-run tangency and excess capacity in monopolistic competition"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "mic-u4-s1",
+      "title": "Streaming Service Pricing Matrix",
+      "text": "Questions 12 and 13 refer to the payoff matrix below for two competing regional streaming platforms, Apex and Beacon, choosing between an Ad-Free tier and an Ad-Tier plan. Annual profits are in millions of dollars, listed as (Apex, Beacon).\n\n| Apex \\ Beacon | Beacon: Ad-Free | Beacon: Ad-Tier |\n| --- | --- | --- |\n| Apex: Ad-Free | ($18M, $18M) | ($8M, $24M) |\n| Apex: Ad-Tier | ($24M, $8M) | ($12M, $12M) |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 15 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-u4-mc01",
+              "prompt": "Why does a single-price monopolist's marginal revenue curve lie strictly below its downward-sloping demand curve for every unit after the first?",
+              "choices": [
+                "Government regulators cap monopoly marginal revenue below market demand by statute.",
+                "Fixed costs absorb part of the sales price collected on every unit sold by the firm.",
+                "To sell an additional unit, the firm must cut price on all earlier units too.",
+                "Consumers refuse to pay positive prices once a single firm dominates the market.",
+                "Marginal cost rises above average total cost as soon as monopoly output expands."
+              ],
+              "key": "C",
+              "rationale": "Because a single-price monopolist charges one uniform price to all buyers, lowering price to sell one more unit creates a positive output effect (+P) offset by a negative price effect on all inframarginal units, making MR < P.",
+              "distractorNotes": {
+                "A": "The condition MR < P is a mathematical consequence of a downward-sloping demand curve with uniform pricing.",
+                "B": "Marginal revenue depends strictly on total revenue changes (ΔTR/ΔQ), completely independent of fixed costs.",
+                "D": "Demand slopes downward because lower prices attract additional buyers, not because buyers refuse to purchase.",
+                "E": "Cost curves reflect input productivity and do not determine the gap between price and marginal revenue."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "mic-u4-mc02",
+              "prompt": "Refer to the graph for the single-price monopoly Helios Medical. What are the monopolist's profit-maximizing quantity, price, and economic profit?",
+              "choices": [
+                "Q = 30, P = $70, and economic profit = $600",
+                "Q = 50, P = $50, and economic profit = $0",
+                "Q = 30, P = $70, and economic profit = $900",
+                "Q = 30, P = $40, and economic profit = −$300",
+                "Q = 45, P = $55, and economic profit = $225"
+              ],
+              "key": "A",
+              "rationale": "Profit maximization sets MR = MC at Q = 30 (where MR = MC = $40). Reading up to demand gives P = $70, and ATC(30) = $50, so profit = ($70 − $50) × 30 = $600.",
+              "distractorNotes": {
+                "B": "Producing where MR = 0 (Q = 50) maximizes total revenue rather than economic profit.",
+                "C": "Computing ($70 − $40) × 30 subtracts MC ($40) instead of ATC ($50) from price, overstating profit by $300.",
+                "D": "Setting P = $40 reads the price off the MR = MC intersection instead of going vertically up to the demand curve ($70).",
+                "E": "Producing where P = MC (Q = 45) yields the socially optimal quantity rather than the profit-maximizing monopoly output."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ],
+              "figureIds": [
+                "mic-u4-f1"
+              ]
+            },
+            {
+              "id": "mic-u4-mc03",
+              "prompt": "Using the Helios Medical monopoly graph, what is the deadweight loss generated by unregulated single-price monopoly pricing?",
+              "choices": [
+                "$225",
+                "$300",
+                "$450",
+                "$600",
+                "$900"
+              ],
+              "key": "A",
+              "rationale": "At Q_m = 30, P = $70 and MC = $40; the socially optimal output where D = MC is Q_so = 45. Deadweight loss = 0.5 × ($70 − $40) × (45 − 30) = 0.5 × 30 × 15 = $225.",
+              "distractorNotes": {
+                "B": "The value $300 omits a factor or misreads Q_so = 50 instead of Q_so = 45 where demand intersects MC.",
+                "C": "The value $450 is consumer surplus at the monopoly price (0.5 × ($100 − $70) × 30), or DWL without the 1/2 factor.",
+                "D": "The value $600 is the monopolist's economic profit rectangle, which is a transfer from consumers rather than deadweight loss.",
+                "E": "Computing ($70 − $40) × 30 multiplies the markup by monopoly output instead of taking the triangle area over lost units (45 − 30)."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ],
+              "figureIds": [
+                "mic-u4-f1"
+              ]
+            },
+            {
+              "id": "mic-u4-mc04",
+              "prompt": "On the Helios Medical monopoly graph, over which range of output is demand strictly price elastic?",
+              "choices": [
+                "From Q = 0 to Q = 30",
+                "From Q = 30 to Q = 45",
+                "From Q = 50 to Q = 100",
+                "At Q = 45 only",
+                "From Q = 0 to Q = 50"
+              ],
+              "key": "E",
+              "rationale": "On a linear demand curve, demand is price elastic everywhere marginal revenue is positive (MR > 0). Since MR = 100 − 2Q hits zero at Q = 50, demand is elastic for 0 < Q < 50.",
+              "distractorNotes": {
+                "A": "Although profit-maximizing output is Q = 30, MR remains positive all the way to Q = 50, so demand stays elastic up to Q = 50.",
+                "B": "Demand is elastic over the entire segment where MR > 0, beginning at Q = 0 and ending at Q = 50.",
+                "C": "Beyond Q = 50, marginal revenue is negative, which corresponds to the price-inelastic portion of linear demand.",
+                "D": "Demand is unit elastic at the midpoint Q = 50 (where MR = 0), not elastic solely at Q = 45."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ],
+              "figureIds": [
+                "mic-u4-f1"
+              ]
+            },
+            {
+              "id": "mic-u4-mc05",
+              "prompt": "Suppose Helios Medical can practice perfect (first-degree) price discrimination, charging each buyer their exact maximum willingness to pay along D = 100 − Q. Compared with single-price monopoly, what happens to output, consumer surplus, and deadweight loss?",
+              "choices": [
+                "Output falls below 30, consumer surplus rises, and deadweight loss increases above $225.",
+                "Output rises to 50, consumer surplus rises to $450, and deadweight loss falls to $0.",
+                "Output rises to 45, consumer surplus rises to $1,012.50, and deadweight loss falls to $0.",
+                "Output rises to 45, consumer surplus falls to $0, and deadweight loss falls to $0.",
+                "Output stays at 30, consumer surplus falls to $0, and deadweight loss stays at $225."
+              ],
+              "key": "D",
+              "rationale": "Under perfect price discrimination, each additional unit sells at its height on the demand curve without lowering prices on prior units, so MR = D. The firm produces where D = MC (Q = 45), eliminating deadweight loss while converting all consumer surplus ($0 left) into profit.",
+              "distractorNotes": {
+                "A": "Perfect price discrimination increases quantity to the allocatively efficient level and eliminates deadweight loss.",
+                "B": "A perfectly price-discriminating monopolist stops at P = MC (Q = 45), not MR = 0, and captures all consumer surplus.",
+                "C": "Charging every buyer their reservation price transfers all consumer surplus into producer profit, leaving consumer surplus at $0.",
+                "E": "Because the firm no longer cuts price on prior units, D becomes MR and the firm expands output all the way to P = MC at Q = 45."
+              },
+              "topics": [
+                "MIC.4.PRICE_DISCRIMINATION"
+              ],
+              "figureIds": [
+                "mic-u4-f1"
+              ]
+            },
+            {
+              "id": "mic-u4-mc06",
+              "prompt": "Which set of market conditions is required for a firm to practice profitable price discrimination between two groups of customers?",
+              "choices": [
+                "Market power, identical willingness to pay across buyers, and zero fixed production costs",
+                "Constant marginal cost, falling average total cost, and easy arbitrage among customers",
+                "Perfect competition, identical demand elasticities, and free entry by rival sellers",
+                "Market power, distinct price elasticities across groups, and the ability to prevent resale",
+                "Government price ceilings, identical consumer preferences, and rising marginal costs"
+              ],
+              "key": "D",
+              "rationale": "Profitable price discrimination requires (1) some price-setting market power, (2) ability to separate buyers with different price elasticities of demand, and (3) prevention of resale (arbitrage) between groups.",
+              "distractorNotes": {
+                "A": "If all buyers have identical elasticities and willingness to pay, segmented pricing yields no gain over uniform pricing.",
+                "B": "Easy arbitrage (resale) destroys price discrimination because low-price buyers resell to high-price buyers.",
+                "C": "Price-taking firms in perfect competition have no market power and cannot charge different prices above market price.",
+                "E": "Price ceilings are regulatory limits rather than conditions enabling voluntary seller price discrimination."
+              },
+              "topics": [
+                "MIC.4.PRICE_DISCRIMINATION"
+              ]
+            },
+            {
+              "id": "mic-u4-mc07",
+              "prompt": "Refer to the natural monopoly graph for the Municipal Fiber Utility. What characterizes a natural monopoly on this diagram, and which labeled point represents fair-return regulation?",
+              "choices": [
+                "MR lying above D across demand; fair-return regulation is point A.",
+                "Falling ATC across market demand; fair-return regulation is point B.",
+                "Minimum ATC attained at Q = 40; fair-return regulation is point B.",
+                "Falling ATC across relevant demand; fair-return regulation is point C.",
+                "Rising MC lying above ATC across demand; fair-return regulation is point A."
+              ],
+              "key": "B",
+              "rationale": "Economies of scale cause ATC to fall throughout market demand (MC < ATC). Fair-return (zero economic profit) regulation sets P = ATC, which occurs at point B (Q = 60 thousand subscribers, P = $40).",
+              "distractorNotes": {
+                "A": "MR always lies below downward-sloping demand, and point A yields positive economic profit ($400) rather than normal return.",
+                "C": "ATC continues falling past Q = 40 through Q = 80 because constant MC ($20) lies below ATC everywhere.",
+                "D": "Point C (P = MC) is socially optimal regulation, where the natural monopoly suffers a loss because P < ATC.",
+                "E": "A natural monopoly has economies of scale (falling ATC with MC < ATC), and point A is the unregulated monopoly outcome."
+              },
+              "topics": [
+                "MIC.4.NATURAL_MONOPOLY_REGULATION"
+              ],
+              "figureIds": [
+                "mic-u4-f2"
+              ]
+            },
+            {
+              "id": "mic-u4-mc08",
+              "prompt": "On the Municipal Fiber Utility natural monopoly graph, if regulators enforce socially optimal pricing at point C (P = MC = $20, Q = 80 thousand), what minimum lump-sum subsidy (in thousands of dollars) is needed to keep the utility operating in the long run?",
+              "choices": [
+                "$400 thousand",
+                "$600 thousand",
+                "$800 thousand",
+                "$960 thousand",
+                "$1,200 thousand"
+              ],
+              "key": "E",
+              "rationale": "At socially optimal output Q = 80 thousand, P = MC = $20 while ATC = $35. The firm loses ($35 − $20) × 80 = $1,200 thousand, so regulators must supply a $1,200 thousand lump-sum subsidy to achieve normal profit.",
+              "distractorNotes": {
+                "A": "The figure $400 thousand is the unregulated monopoly profit at point A, not the regulatory loss at point C.",
+                "B": "Using half of fixed cost ignores that ATC ($35) exceeds P ($20) by $15 across all 80 thousand subscribers.",
+                "C": "Computing ($30 − $20) × 80 misreads ATC(80) as $30 instead of $35.",
+                "D": "Computing ($32 − $20) × 80 understates ATC(80), which equals $1,200/80 + $20 = $35 rather than $32."
+              },
+              "topics": [
+                "MIC.4.NATURAL_MONOPOLY_REGULATION"
+              ],
+              "figureIds": [
+                "mic-u4-f2"
+              ]
+            },
+            {
+              "id": "mic-u4-mc09",
+              "prompt": "How does a monopolistically competitive market differ from a perfectly competitive market in long-run equilibrium?",
+              "choices": [
+                "Monopolistic competitors produce below minimum ATC with excess capacity and price above MC.",
+                "Monopolistic competitors face horizontal demand curves equal to marginal revenue at every quantity.",
+                "Monopolistic competitors sell strictly identical standardized commodities with zero advertising.",
+                "Monopolistic competitors achieve productive efficiency (P = min ATC) while failing allocative efficiency.",
+                "Monopolistic competitors earn persistent positive economic profits protected by high entry barriers."
+              ],
+              "key": "A",
+              "rationale": "Free entry drives long-run profit to zero (P = ATC), but downward-sloping demand causes tangency strictly left of minimum ATC, resulting in excess capacity (Q_LR < Q_minATC) and P > MC (allocative inefficiency).",
+              "distractorNotes": {
+                "B": "Product differentiation gives each monopolistic competitor a downward-sloping demand curve with MR < P.",
+                "C": "Differentiated products and non-price competition (branding, quality, advertising) are defining traits of monopolistic competition.",
+                "D": "Because demand slopes downward, long-run tangency (P = ATC) always occurs on the falling portion of ATC, left of minimum ATC.",
+                "E": "Free entry and exit drive long-run economic profit to zero in both monopolistic competition and perfect competition."
+              },
+              "topics": [
+                "MIC.4.MONOPOLISTIC_COMPETITION"
+              ]
+            },
+            {
+              "id": "mic-u4-mc10",
+              "prompt": "A neighborhood artisan bakery operates in a monopolistically competitive industry and is currently earning positive short-run economic profit. What happens to this bakery's demand curve and profit as the industry moves to long-run equilibrium?",
+              "choices": [
+                "The firm's demand curve stays fixed while rising fixed rent pushes ATC up to eliminate profit.",
+                "New bakeries enter, shifting the firm's demand curve leftward until P = MC = minimum ATC.",
+                "The firm merges with rivals to block entry and preserve positive economic profit permanently.",
+                "Existing bakeries exit, shifting the firm's demand curve rightward until economic profit increases.",
+                "New bakeries enter, shifting the firm's demand left until P = ATC and profit is zero."
+              ],
+              "key": "E",
+              "rationale": "Short-run profits attract new differentiated entrants, reducing the customer share of existing firms. Each incumbent's demand and MR curves shift leftward until demand is tangent to ATC and economic profit equals zero.",
+              "distractorNotes": {
+                "A": "In the standard monopolistic competition model, entry reduces each firm's market share, shifting individual D and MR leftward.",
+                "B": "With differentiated products, entry drives P down to ATC on the falling part of ATC, not down to MC or minimum ATC.",
+                "C": "Monopolistic competition assumes many small firms and low barriers to entry, preventing permanent profit protection.",
+                "D": "Positive profits attract new entrants rather than causing firms to exit the market."
+              },
+              "topics": [
+                "MIC.4.MONOPOLISTIC_COMPETITION"
+              ]
+            },
+            {
+              "id": "mic-u4-mc11",
+              "prompt": "Why do firms in an oligopoly exhibit mutual interdependence that firms in perfect competition and monopolistic competition do not?",
+              "choices": [
+                "Oligopolists cannot observe their own marginal cost curves when planning quarterly output levels.",
+                "Oligopoly demand curves are completely horizontal at the prevailing industry equilibrium price.",
+                "Few large firms hold major market shares, so one firm's choice shifts rivals' profits.",
+                "Every oligopoly produces an identical agricultural commodity with zero barriers to firm entry.",
+                "Oligopolists routinely sign legally binding government price contracts before entering a market."
+              ],
+              "key": "C",
+              "rationale": "With only a handful of dominant sellers protected by entry barriers, any single oligopolist's price cut, ad campaign, or capacity expansion meaningfully shifts rivals' demand and profits, requiring strategic game-theoretic thinking.",
+              "distractorNotes": {
+                "A": "Firms know their cost schedules; strategic uncertainty arises from anticipating rivals' reactions, not ignorance of costs.",
+                "B": "Horizontal demand describes perfectly competitive price takers, whose tiny size eliminates strategic rivalry.",
+                "D": "Oligopolies feature high barriers to entry and may sell either homogeneous or differentiated products.",
+                "E": "Explicit price-fixing cartels are illegal under antitrust law in most markets; interdependence stems from small-numbers market concentration."
+              },
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ]
+            },
+            {
+              "id": "mic-u4-mc12",
+              "prompt": "Based on the payoff matrix for Apex and Beacon, what are each firm's dominant strategy and the resulting Nash equilibrium?",
+              "choices": [
+                "Both firms have a dominant strategy to choose Ad-Free; the Nash equilibrium is (Ad-Free, Ad-Free).",
+                "Both firms have a dominant strategy to choose Ad-Tier, but the Nash equilibrium is (Ad-Free, Ad-Free).",
+                "Apex has a dominant strategy of Ad-Tier, while Beacon has no dominant strategy.",
+                "Both firms have a dominant strategy to choose Ad-Tier; the Nash equilibrium is (Ad-Tier, Ad-Tier).",
+                "Neither firm has a dominant strategy, creating two Nash equilibria along the diagonal."
+              ],
+              "key": "D",
+              "rationale": "For Apex: if Beacon picks Ad-Free, $24M > $18M (Ad-Tier); if Beacon picks Ad-Tier, $12M > $8M (Ad-Tier). By symmetry, Ad-Tier is also dominant for Beacon. Thus (Ad-Tier, Ad-Tier) paying [$12M, $12M] is the unique Nash equilibrium.",
+              "distractorNotes": {
+                "A": "Although (Ad-Free, Ad-Free) yields higher joint profits ($18M each), each firm can earn $24M instead of $18M by defecting to Ad-Tier.",
+                "B": "When both players hold dominant strategies, the unique Nash equilibrium must be the pair of dominant strategies.",
+                "C": "The payoff matrix is symmetric: Beacon earns $24M vs. $18M against Ad-Free and $12M vs. $8M against Ad-Tier, making Ad-Tier dominant for Beacon too.",
+                "E": "Every row/column comparison strictly favors Ad-Tier ($24M > $18M and $12M > $8M), leaving one unique equilibrium."
+              },
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ],
+              "stimulusId": "mic-u4-s1"
+            },
+            {
+              "id": "mic-u4-mc13",
+              "prompt": "Suppose Apex and Beacon agree informally to collude and both charge Ad-Free ($18M each). Using the payoff matrix, what is Apex's immediate gain from secretly cheating on the agreement while Beacon keeps Ad-Free?",
+              "choices": [
+                "$4 million",
+                "$6 million",
+                "$10 million",
+                "$12 million",
+                "$24 million"
+              ],
+              "key": "B",
+              "rationale": "If Beacon sticks to Ad-Free, Apex earns $18 million by cooperating (Ad-Free) versus $24 million by switching to Ad-Tier—an immediate profit gain of $24M − $18M = $6 million.",
+              "distractorNotes": {
+                "A": "The value $4 million compares Ad-Tier ($12M) to Ad-Free ($8M) when Beacon cheats, rather than Apex's gain when Beacon cooperates.",
+                "C": "Subtracting $8M from $18M measures the loss from being cheated on, not the gain from secretly cheating.",
+                "D": "The value $12 million is Apex's Nash equilibrium payoff when both firms choose Ad-Tier, not the incremental gain from cheating.",
+                "E": "The value $24 million is Apex's total payoff after cheating, rather than the $6 million increase above $18 million."
+              },
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ],
+              "stimulusId": "mic-u4-s1"
+            },
+            {
+              "id": "mic-u4-mc14",
+              "prompt": "Two competing logistics firms, Crest and Delta, simultaneously choose whether to Expand or Hold capacity. Annual payoffs in millions of dollars (Crest, Delta) are shown below.\n\n| Crest \\ Delta | Delta: Expand | Delta: Hold |\n| --- | --- | --- |\n| Crest: Expand | ($10M, $12M) | ($22M, $16M) |\n| Crest: Hold | ($14M, $11M) | ($18M, $15M) |\n\nWhich statement correctly describes the dominant strategies and Nash equilibrium of this game?",
+              "choices": [
+                "Both firms have a dominant strategy to Expand, producing the Nash equilibrium (Expand, Expand).",
+                "Only Crest has a dominant strategy (Expand), producing the Nash equilibrium (Expand, Hold).",
+                "Only Delta holds a dominant strategy (Hold); unique Nash equilibrium is (Expand, Hold).",
+                "Neither firm has a dominant strategy, and there is no pure-strategy Nash equilibrium here.",
+                "Only Delta has a dominant strategy (Hold), producing the Nash equilibrium (Hold, Hold)."
+              ],
+              "key": "C",
+              "rationale": "Checking Delta: against Expand, $16M > $12M (Hold); against Hold, $15M > $11M (Hold)—so Hold is dominant for Delta. Checking Crest: against Expand, $14M > $10M (Hold); against Hold, $22M > $18M (Expand)—no dominant strategy. Because Delta plays Hold, Crest plays Expand, giving the unique Nash equilibrium (Expand, Hold).",
+              "distractorNotes": {
+                "A": "Delta earns higher profit by choosing Hold regardless of Crest's choice ($16M > $12M and $15M > $11M).",
+                "B": "Crest prefers Hold ($14M > $10M) if Delta expands, and Expand ($22M > $18M) if Delta holds, so Crest has no dominant strategy.",
+                "D": "Delta strictly dominates with Hold, allowing Crest to best-respond with Expand at the unique Nash equilibrium ($22M, $16M).",
+                "E": "Once Delta chooses Hold, Crest maximizes profit by choosing Expand ($22M > $18M), not Hold."
+              },
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ]
+            },
+            {
+              "id": "mic-u4-mc15",
+              "prompt": "Suppose a regulator imposes a fixed lump-sum annual license fee on a profit-maximizing single-price monopolist that continues earning positive economic profit after the fee. How do the monopolist's profit-maximizing output, price, and economic profit change?",
+              "choices": [
+                "Output drops to zero immediately because fixed fees remove all monopoly market power.",
+                "Output and price remain unchanged, while economic profit drops by the fee.",
+                "Output and price stay unchanged, and economic profit also remains completely unchanged.",
+                "Output rises, price falls, and economic profit remains unchanged in the short run.",
+                "Output falls, price rises, and economic profit declines by less than the annual fee."
+              ],
+              "key": "B",
+              "rationale": "A lump-sum fee increases total fixed cost and shifts ATC upward without affecting marginal cost (MC) or marginal revenue (MR). Consequently, profit-maximizing Q and P do not change, while economic profit drops by the fee.",
+              "distractorNotes": {
+                "A": "Because the firm still earns positive economic profit after the fee, it remains open at the same optimal output.",
+                "C": "Even though MR and MC do not move, higher total fixed cost directly reduces total profit dollar for dollar.",
+                "D": "A monopolist cannot recoup a fixed lump-sum fee by selling beyond MR = MC; doing so would reduce profit further.",
+                "E": "A lump-sum fee raises fixed cost and ATC without shifting MC, so MR = MC occurs at the exact same output and price."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 45,
+          "calculator": "four-function",
+          "directions": "Answer both questions (1 Long question worth 10 raw points, 1 Short question worth 5 raw points). Show all payoff comparisons and label every curve and axis completely.",
+          "items": [
+            {
+              "id": "mic-u4-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.4.MONOPOLISTIC_COMPETITION",
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ],
+              "prompt": "RoastCraft is one of many differentiated specialty coffee roasters operating in a monopolistically competitive market with low barriers to entry. Currently, RoastCraft is in long-run equilibrium producing q = 8 thousand bags per week, where its demand curve P = 36 − 2q (MR = 36 − 4q) is tangent to its average total cost curve ATC at a price of $20 per bag. At q = 8, marginal cost equals $4. Minimum ATC is $18 per bag at q = 10 thousand bags.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled graph for RoastCraft in long-run equilibrium showing D, MR, MC, and ATC. Clearly label the long-run equilibrium quantity q_LR = 8, equilibrium price P_LR = $20, and minimum-ATC output q_ATC = 10.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws downward-sloping D and MR (with MR strictly below D) and upward-sloping MC cutting ATC at its minimum (10, $18)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies q_LR = 8 where MR = MC ($4) and plots P_LR = $20 where D is tangent to ATC directly above q_LR = 8."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly marks q_ATC = 10 at the minimum point of ATC ($18) strictly to the right of q_LR = 8."
+                    }
+                  ],
+                  "answer": "Graph showing downward-sloping D tangent to ATC at (8, $20), MR intersecting MC at (8, $4), and MC cutting minimum ATC at (10, $18) (see answer figure).",
+                  "steps": [
+                    "Draw D from (0, 36) down to (18, 0) and MR twice as steep from (0, 36) to (9, 0).",
+                    "Draw U-shaped ATC tangent to D at (8, $20) with its minimum at (10, $18), and draw MC passing through (8, $4) and (10, $18)."
+                  ],
+                  "answerFigureIds": [
+                    "mic-u4-f3"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State RoastCraft's long-run economic profit and calculate its excess capacity in thousands of bags per week. Explain whether RoastCraft is productively efficient and allocatively efficient.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States economic profit is $0 (P = ATC = $20) and calculates excess capacity as 10 − 8 = 2 thousand bags per week."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains RoastCraft is NOT productively efficient because it produces left of minimum ATC (q = 8 < 10, ATC = $20 > $18)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains RoastCraft is NOT allocatively efficient because price exceeds marginal cost ($20 > $4)."
+                    }
+                  ],
+                  "answer": "Long-run economic profit is $0. Excess capacity is 10 − 8 = 2 thousand bags per week. RoastCraft is neither productively efficient (q = 8 < q_minATC = 10, so ATC is not minimized) nor allocatively efficient (P = $20 > MC = $4).",
+                  "steps": [
+                    "At tangency, P = ATC = $20 → economic profit = ($20 − $20) × 8,000 = $0.",
+                    "Excess capacity = q_minATC − q_LR = 10 − 8 = 2 thousand bags.",
+                    "Check efficiency: productive requires P = min ATC (fails: $20 > $18); allocative requires P = MC (fails: $20 > $4)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Now suppose a sharp decline in local office commuting permanently reduces demand for specialty roasted coffee. Describe what happens to RoastCraft's short-run economic profit, how the number of competing roasters changes in the long run, and how RoastCraft's own demand curve shifts during long-run adjustment.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States RoastCraft incurs a short-run economic loss (P < ATC) after demand shifts leftward."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that losses cause some rival roasters to exit the market in the long run, reducing the number of firms."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that exit shifts remaining firms' demand and MR curves rightward (upward) until demand is tangent to ATC again at zero economic profit."
+                    }
+                  ],
+                  "answer": "In the short run, leftward demand drops price below ATC, creating an economic loss. In the long run, some roasters exit the market; their departing customers shift each surviving roaster's demand and MR curves rightward until tangency with ATC restores zero economic profit.",
+                  "steps": [
+                    "Short run: D and MR shift left → P < ATC → economic loss.",
+                    "Long run: losses induce exit → fewer firms → remaining firms capture larger shares → D and MR shift right back to zero economic profit."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose instead that while RoastCraft was initially at q = 8, the city imposed a $4 per-bag excise tax on coffee roasters. State whether RoastCraft's short-run profit-maximizing output would increase, decrease, or remain unchanged, and explain why.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States short-run output decreases because a per-unit tax shifts MC upward by $4 at every quantity, causing MC to intersect MR at a smaller quantity."
+                    }
+                  ],
+                  "answer": "Short-run output decreases. A $4 per-bag tax raises marginal cost by $4 at every output level, shifting MC upward so the new MR = MC intersection occurs at a lower quantity (and higher price).",
+                  "steps": [
+                    "Per-unit tax adds $4 to MC (unlike a lump-sum tax).",
+                    "Upward-shifted MC cuts downward-sloping MR farther to the left → lower output."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-u4-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ],
+              "prompt": "Two regional airlines, SkyLink and AeroJet, are the only carriers serving the coastal corridor. Each airline must simultaneously choose whether to set a High Fare or a Low Fare for the upcoming quarter. Daily profit payoffs (in thousands of dollars) are shown below, with SkyLink's payoff listed first and AeroJet's payoff listed second.\n\n| SkyLink \\ AeroJet | AeroJet: High Fare | AeroJet: Low Fare |\n| --- | --- | --- |\n| SkyLink: High Fare | ($30, $28) | ($12, $34) |\n| SkyLink: Low Fare | ($38, $10) | ($20, $18) |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Determine whether SkyLink has a dominant strategy and whether AeroJet has a dominant strategy. Explain using exact payoff comparisons.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shows SkyLink's dominant strategy is Low Fare because $38 > $30 when AeroJet plays High Fare AND $20 > $12 when AeroJet plays Low Fare."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows AeroJet's dominant strategy is Low Fare because $34 > $28 when SkyLink plays High Fare AND $18 > $10 when SkyLink plays Low Fare."
+                    }
+                  ],
+                  "answer": "Both airlines have a dominant strategy of Low Fare. For SkyLink: $38 > $30 (vs. High) and $20 > $12 (vs. Low). For AeroJet: $34 > $28 (vs. High) and $18 > $10 (vs. Low).",
+                  "steps": [
+                    "Check SkyLink row choices holding AeroJet fixed: 38 > 30 and 20 > 12 → Low Fare strictly dominates.",
+                    "Check AeroJet column choices holding SkyLink fixed: 34 > 28 and 18 > 10 → Low Fare strictly dominates."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the Nash equilibrium of this game and explain why it represents a prisoner's dilemma.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies (Low Fare, Low Fare) with payoffs ($20, $18) as the unique Nash equilibrium and notes both airlines would earn higher profits ($30, $28) at (High Fare, High Fare)."
+                    }
+                  ],
+                  "answer": "The unique Nash equilibrium is (Low Fare, Low Fare), yielding ($20, $18). It is a prisoner's dilemma because rational self-interest traps both airlines in a worse outcome than mutual cooperation at (High Fare, High Fare), where both would earn ($30, $28).",
+                  "steps": [
+                    "Neither airline can improve profit by unilaterally switching away from (Low Fare, Low Fare).",
+                    "Compare equilibrium ($20, $18) against cooperative outcome ($30, $28): both players lose $10 thousand."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Now suppose an airport authority levies a $10 thousand daily congestion surcharge exclusively on any airline that selects Low Fare (reducing every Low Fare payoff by $10 thousand). Identify the new dominant strategies and the new Nash equilibrium, showing the revised payoffs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes revised payoffs correctly: (High, High) = ($30, $28); (High, Low) = ($12, $24); (Low, High) = ($28, $10); (Low, Low) = ($10, $8)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies High Fare as the new dominant strategy for both airlines (SkyLink: $30 > $28 and $12 > $10; AeroJet: $28 > $24 and $10 > $8) and (High Fare, High Fare) as the new Nash equilibrium."
+                    }
+                  ],
+                  "answer": "Revised matrix: (High, High) = ($30, $28), (High, Low) = ($12, $24), (Low, High) = ($28, $10), (Low, Low) = ($10, $8). High Fare becomes dominant for both SkyLink ($30 > $28, $12 > $10) and AeroJet ($28 > $24, $10 > $8), shifting the Nash equilibrium to (High Fare, High Fare).",
+                  "steps": [
+                    "Subtract $10 from SkyLink's bottom row (38→28, 20→10) and from AeroJet's right column (34→24, 18→8).",
+                    "Verify best responses: SkyLink chooses High ($30 > $28; $12 > $10); AeroJet chooses High ($28 > $24; $10 > $8).",
+                    "New unique Nash equilibrium is (High Fare, High Fare) at ($30, $28)."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

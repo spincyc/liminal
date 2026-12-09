@@ -1,0 +1,498 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: War, Diplomacy, and Global Power Across American History",
+  "author": "ush-mixed-author",
+  "directions": "This timed mixed set contains 20 stimulus-based multiple-choice questions spanning multiple AP® U.S. History periods in 20 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "ush-mixed-4-f1",
+      "alt": "Bar chart of U.S. national defense outlays as a share of total federal spending from 1940 to 2000 (Office of Management and Budget): 1940 = 17.5%, 1945 = 89.5%, 1954 = 69.5%, 1962 = 49.0%, 1970 = 41.8%, 1980 = 22.7%, 1987 = 27.3%, 2000 = 16.5%.",
+      "caption": "U.S. national defense spending as a percentage of total federal outlays, 1940–2000 (OMB Historical Tables)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-mixed-4-s1",
+      "title": "U.S. National Defense Share of Federal Outlays (1940–2000)",
+      "text": "Examine the bar chart tracking national defense spending as a percentage of total federal government outlays from the eve of World War II through the end of the twentieth century.",
+      "figureIds": [
+        "ush-mixed-4-f1"
+      ]
+    },
+    {
+      "id": "ush-mixed-4-s2",
+      "title": "Liminal Practice Secondary Source: Imperial Wars and Early Republic Neutrality (1689–1815)",
+      "text": "Note: Original Liminal practice summary spanning Periods 2 and 3.\n\n\"From King William's War through the Seven Years' War, North American colonists were repeatedly pulled into European dynastic conflicts. After winning independence with vital French military backing, early American presidents worked urgently to keep the weak new republic out of Britain and France's Napoleonic wars—a delicate balance that finally broke down in 1812.\""
+    },
+    {
+      "id": "ush-mixed-4-s3",
+      "title": "Liminal Practice Secondary Source: Continental Expansion and Hemispheric Strategy (1803–1854)",
+      "text": "Note: Original Liminal practice summary spanning Periods 4 and 5.\n\n\"Across the first half of the nineteenth century, U.S. diplomacy blended peaceful land purchases, treaty compromises with Great Britain, and aggressive expansion against Indigenous nations and Mexico. By 1854, the United States spanned from the Atlantic to the Pacific—even as debates over slavery in those new territories drove the nation toward civil war.\""
+    },
+    {
+      "id": "ush-mixed-4-s4",
+      "title": "Liminal Practice Secondary Source: From Western Frontier to Overseas Empire (1865–1914)",
+      "text": "Note: Original Liminal practice summary spanning Periods 6 and 7.\n\n\"Once U.S. Army campaigns subdued Plains Indigenous resistance by 1890, naval theorists, missionaries, and industrial exporters urged Washington to build a modern steel fleet and project power into the Caribbean and Pacific. Victory over Spain in 1898 delivered overseas island territories and ignited fierce domestic debate over whether an empire was compatible with republican democracy.\""
+    },
+    {
+      "id": "ush-mixed-4-s5",
+      "title": "Liminal Practice Secondary Source: Global Wars and Atomic Diplomacy (1917–1945)",
+      "text": "Note: Original Liminal practice summary on Period 7 global turning points.\n\n\"Twice in thirty years, European and Asian crises drew the United States into global total war. Whereas World War I ended with Senate rejection of the League of Nations and a retreat from permanent military pacts, World War II culminated in the atomic age, the United Nations, and enduring U.S. strategic leadership across both oceans.\""
+    },
+    {
+      "id": "ush-mixed-4-s6",
+      "title": "Liminal Practice Secondary Source: Cold War Crises, Covert Action, and Détente (1947–1979)",
+      "text": "Note: Original Liminal practice summary on Period 8 Cold War strategy.\n\n\"During the Cold War, U.S. administrations applied containment globally through nuclear deterrence, regional alliances, covert CIA interventions in developing nations, and major Asian proxy wars. After the trauma of Vietnam, leaders temporarily tested diplomatic détente and arms-control treaties before renewed crises in Iran and Afghanistan revived confrontation in 1979.\""
+    },
+    {
+      "id": "ush-mixed-4-s7",
+      "title": "Liminal Practice Secondary Source: Unipolar Leadership and Twenty-First-Century Challenges (1991–Present)",
+      "text": "Note: Original Liminal practice summary on Period 9 foreign policy.\n\n\"With the Soviet collapse in 1991, the United States stood as the world's sole military superpower, anchoring global commerce and NATO expansion. Yet the September 11 attacks abruptly shifted Washington's focus toward transnational counterterrorism, protracted wars in Afghanistan and Iraq, and later rising strategic competition with China and Russia.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-mixed-4-mc01",
+              "stimulusId": "ush-mixed-4-s1",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "What explains the extraordinary leap in defense's share of federal outlays from 17.5% in 1940 to 89.5% in 1945 shown on the chart?",
+              "choices": [
+                "President Roosevelt's decision to abolish Social Security and fund NATO in 1944",
+                "The cost of purchasing Alaska and Hawaii from Imperial Japan after Midway",
+                "Total war mobilization converting the U.S. economy for two-front WWII combat",
+                "Emergency spending to deploy American armies into the Korean Peninsula in 1945"
+              ],
+              "key": "C",
+              "rationale": "Total mobilization across European and Pacific theaters pushed wartime military spending to nearly nine-tenths of the entire federal budget by 1945.",
+              "distractorNotes": {
+                "A": "NATO was not founded until 1949, and Social Security remained intact while war spending dwarfed domestic outlays.",
+                "B": "Alaska was purchased from Russia in 1867 and Hawaii annexed in 1898.",
+                "D": "The Korean War began five years later in June 1950."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc02",
+              "stimulusId": "ush-mixed-4-s1",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "Why did defense spending still account for 69.5% of federal outlays in 1954—far higher than the 17.5% prewar baseline in 1940?",
+              "choices": [
+                "Massive reparations paid by Washington to rebuild the Soviet Union after 1945",
+                "Permanent Cold War mobilization following NSC-68, NATO, and the Korean War",
+                "A 1954 congressional war declaration invading Communist China after Korea",
+                "Elimination of all non-defense federal spending including veterans' benefits"
+              ],
+              "key": "B",
+              "rationale": "Unlike earlier wars, the Cold War kept defense spending massively elevated through nuclear deterrence ('New Look'), NATO deployments, and Korean War rearmament.",
+              "distractorNotes": {
+                "A": "The Marshall Plan rebuilt Western European allies; the U.S. paid no reparations to Moscow.",
+                "C": "President Eisenhower signed the Korean Armistice in July 1953 and avoided invading mainland China.",
+                "D": "GI Bill benefits and Social Security continued; high Cold War nuclear/NATO budgets simply dominated a smaller domestic federal budget."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc03",
+              "stimulusId": "ush-mixed-4-s1",
+              "topics": [
+                "USH.8.GREAT_SOCIETY_YOUTH_MOVEMENTS",
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "Which twin developments best explain why defense's SHARE of federal outlays fell from 49.0% in 1962 to 22.7% in 1980?",
+              "choices": [
+                "Post-Vietnam cuts paired with growing Medicare and Social Security outlays",
+                "Abolition of NATO and withdrawal of all U.S. naval fleets from the Pacific",
+                "President Carter ending federal income taxes to shrink Pentagon budgets to zero",
+                "Complete nuclear disarmament signed with the Soviet Union under the SALT I treaty"
+              ],
+              "key": "A",
+              "rationale": "Ending U.S. involvement in Vietnam (1973) lowered wartime defense ratios just as Great Society entitlements (Medicare, Medicaid) and indexed Social Security dramatically grew domestic federal outlays.",
+              "distractorNotes": {
+                "B": "NATO and global naval commitments stayed intact while domestic Great Society entitlements expanded the non-defense share of the budget.",
+                "C": "Defense remained over one-fifth of federal outlays even at its 1980 trough before rising again in the 1980s.",
+                "D": "SALT I (1972) capped certain missile launchers rather than abolishing U.S. nuclear forces."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc04",
+              "stimulusId": "ush-mixed-4-s1",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY",
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "What explains BOTH the rebound in defense share to 27.3% by 1987 AND the subsequent drop to 16.5% by 2000?",
+              "choices": [
+                "The 1987 Iraq War buildup followed by full U.S. disarmament after September 11",
+                "Reagan's Cold War arms buildup followed by the post-1991 'peace dividend'",
+                "Creation of the Interstate Highway System in 1987 followed by NAFTA tariff cuts",
+                "Vietnam War spending surging in 1987 before ending under President Clinton"
+              ],
+              "key": "B",
+              "rationale": "Reagan's 1980s military modernization (including SDI research) lifted defense's budget share through 1987; once the USSR collapsed in 1991, base closures and cuts created a 1990s 'peace dividend' aiding Clinton's budget surpluses.",
+              "distractorNotes": {
+                "A": "The Persian Gulf War occurred in 1991, and September 11 (2001) sharply INCREASED defense outlays after 2000.",
+                "C": "The Interstate Highway Act passed in 1956, unrelated to the 1987 defense peak.",
+                "D": "The Vietnam War ended in 1975, twelve years before 1987."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc05",
+              "stimulusId": "ush-mixed-4-s2",
+              "topics": [
+                "USH.2.INDIGENOUS_RELATIONS_CONFLICT"
+              ],
+              "prompt": "How did Britain's decisive victory in the Seven Years' War (1754–1763) dramatically weaken the diplomatic leverage of interior Indigenous confederacies?",
+              "choices": [
+                "Expelling France from mainland North America ended playing Britain against France.",
+                "Britain returned Appalachian farmland to the Haudenosaunee Confederacy by treaty.",
+                "France retained control of the Ohio River Valley and closed British fur forts.",
+                "Spain conquered Quebec in 1763 and supplied firearms to New England tribes."
+              ],
+              "key": "A",
+              "rationale": "For over a century, groups like the Haudenosaunee had leveraged Anglo-French rivalry; France's 1763 exit left Indigenous nations facing an unchecked British empire and land-hungry colonists, sparking Pontiac's Rebellion.",
+              "distractorNotes": {
+                "B": "Although the 1763 Proclamation drew a temporary boundary, settlers kept pressing west and British officers cut traditional diplomatic gift-giving.",
+                "C": "France ceded all mainland North American territory east of the Mississippi to Britain in the 1763 Treaty of Paris.",
+                "D": "Britain gained Quebec and Florida in 1763; Spain took western Louisiana."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc06",
+              "stimulusId": "ush-mixed-4-s2",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Why did President George Washington issue the Neutrality Proclamation of 1793 despite the existing 1778 Treaty of Alliance with France?",
+              "choices": [
+                "He judged the young, indebted republic too militarily weak to survive war with Britain.",
+                "Congress had already voted overwhelmingly to join Britain's naval war against France.",
+                "Great Britain had already promised to hand over Canada in exchange for U.S. neutrality.",
+                "France had invaded Virginia in 1792, voiding all prior diplomatic ties automatically."
+              ],
+              "key": "A",
+              "rationale": "Recognizing that U.S. customs revenue depended on British trade and the republic lacked a navy, Washington stayed neutral—angering Jeffersonians who felt America owed Revolutionary France support.",
+              "distractorNotes": {
+                "B": "Democratic-Republicans strongly sympathized with revolutionary France and opposed any war alongside Britain.",
+                "C": "Britain made no offer to cede Canada and continued impressing sailors and occupying northwest forts.",
+                "D": "France had not invaded the U.S.; Citizen Genêt had instead recruited U.S. privateers to raid British ships."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc07",
+              "stimulusId": "ush-mixed-4-s2",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE",
+                "USH.4.WESTWARD_EXPANSION_REMOVAL"
+              ],
+              "prompt": "Which combination of grievances finally led Congress to declare the War of 1812 against Great Britain?",
+              "choices": [
+                "Britain's refusal to sell Louisiana and Napoleon's seizure of Boston Harbor",
+                "British opposition to the Wilmot Proviso and annexation of California",
+                "New England Federalists demanding immediate war to protect shipping insurance profits",
+                "British impressment of U.S. sailors, trade seizures, and frontier aid to Tecumseh"
+              ],
+              "key": "D",
+              "rationale": "Outraged by Royal Navy impressment, Orders in Council seizing neutral cargoes, and British backing for Tecumseh's Shawnee confederacy, Western and Southern 'War Hawks' like Henry Clay pushed Madison to declare war.",
+              "distractorNotes": {
+                "A": "France—not Britain—sold Louisiana in 1803, and Napoleon never captured Boston.",
+                "B": "The Wilmot Proviso and California acquisition occurred thirty-four years later in 1846–1848.",
+                "C": "New England Federalists overwhelmingly OPPOSED the War of 1812 (culminating in the 1814 Hartford Convention); Western/Southern War Hawks pushed for war."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc08",
+              "stimulusId": "ush-mixed-4-s3",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL"
+              ],
+              "prompt": "Which 1819 diplomatic treaty negotiated by Secretary of State John Quincy Adams acquired Florida from Spain and established a U.S. territorial claim reaching the Pacific?",
+              "choices": [
+                "The Gadsden Purchase",
+                "The Treaty of Ghent",
+                "The Adams-Onís (Transcontinental) Treaty",
+                "Pinckney's Treaty"
+              ],
+              "key": "C",
+              "rationale": "Taking advantage of Spanish weakness after Andrew Jackson's raids in Florida, Adams obtained Florida and a defined southwestern boundary stretching to the Oregon Pacific coast.",
+              "distractorNotes": {
+                "A": "The Gadsden Purchase (1853) bought southern Arizona and New Mexico from Mexico for a southern rail route.",
+                "B": "The Treaty of Ghent (1814) ended the War of 1812 with Great Britain without transferring Spanish Florida.",
+                "D": "Pinckney's Treaty (1795) secured Mississippi navigation and the 31st-parallel border without ceding Florida."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc09",
+              "stimulusId": "ush-mixed-4-s3",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR"
+              ],
+              "prompt": "How did President James K. Polk resolve the competing U.S.-British dispute over the Oregon Territory in 1846 while preparing for war with Mexico?",
+              "choices": [
+                "He transferred Oregon jointly to Russia and Mexico until the Civil War ended.",
+                "He compromised with Britain at the 49th parallel to avoid fighting two wars.",
+                "He waged a successful naval war forcing Britain to surrender Vancouver at '54°40′.'",
+                "He ceded all of Oregon south of the Columbia River to Britain in exchange for Texas."
+              ],
+              "key": "B",
+              "rationale": "Settling Oregon peacefully at the 49th parallel freed Polk's administration to concentrate military resources on the Mexican-American War.",
+              "distractorNotes": {
+                "A": "Russia had relinquished claims south of 54°40′ in 1824, and Britain and the U.S. divided Oregon cleanly in 1846.",
+                "C": "Despite the campaign slogan 'Fifty-Four Forty or Fight,' Polk wisely avoided a two-front war by compromising at 49°.",
+                "D": "The 1846 Oregon Treaty gave the United States present-day Washington, Oregon, and Idaho south of the 49th parallel."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc10",
+              "stimulusId": "ush-mixed-4-s3",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR"
+              ],
+              "prompt": "What strategic and commercial objective motivated Commodore Matthew Perry's 1853–1854 naval expedition to Tokyo Bay?",
+              "choices": [
+                "Forming a joint Japanese-American alliance to colonize British Australia",
+                "Negotiating Japan's surrender at the end of World War II",
+                "Persuading Japan to buy surplus Southern cotton after Confederate secession",
+                "Opening Japanese ports to U.S. Pacific merchant shipping and coal stations"
+              ],
+              "key": "D",
+              "rationale": "With California acquired in 1848, American merchants and whalers sought Pacific steamship coaling stations and Asian trade, prompting Perry's 'gunboat diplomacy' in Japan.",
+              "distractorNotes": {
+                "A": "Perry sought commercial access and shipwrecked-sailor protection via the Treaty of Kanagawa (1854), not invading Australia.",
+                "B": "World War II ended over ninety years later in 1945.",
+                "C": "Perry's expedition occurred seven years before Civil War secession."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc11",
+              "stimulusId": "ush-mixed-4-s4",
+              "topics": [
+                "USH.6.WESTERN_FRONTIER_INDIGENOUS_POLICY"
+              ],
+              "prompt": "Which tragic December 1890 encounter in South Dakota marked the symbolic end of armed Plains Indigenous resistance to U.S. Army confinement?",
+              "choices": [
+                "Metacom's War across colonial Massachusetts and Rhode Island",
+                "The Battle of Fallen Timbers in the Ohio River Valley",
+                "The Battle of Tippecanoe in Indiana Territory",
+                "The Wounded Knee Massacre targeting Lakota Sioux Ghost Dance adherents"
+              ],
+              "key": "D",
+              "rationale": "Alarmed by the spiritual Ghost Dance revival on Lakota reservations, the U.S. Seventh Cavalry killed over 200 Lakota men, women, and children at Wounded Knee Creek.",
+              "distractorNotes": {
+                "A": "Metacom's War occurred over two centuries earlier in 1675–1676.",
+                "B": "Fallen Timbers occurred ninety-six years earlier in 1794 under Anthony Wayne.",
+                "C": "Tippecanoe occurred in 1811 between William Henry Harrison and Tecumseh's confederacy."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc12",
+              "stimulusId": "ush-mixed-4-s4",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "In his 1890 book The Influence of Sea Power upon History, what strategic argument did Naval Captain Alfred Thayer Mahan make that shaped U.S. policy?",
+              "choices": [
+                "The United States should avoid Pacific islands and focus on domestic cotton farms.",
+                "Railroads across Siberia would render Atlantic and Pacific sea lanes obsolete.",
+                "Oceanic empires bankrupt democracies and the U.S. should dismantle its coastal fleet.",
+                "Great powers need a modern steel navy, overseas coaling bases, and a canal."
+              ],
+              "key": "D",
+              "rationale": "Mahan's naval doctrine directly inspired Theodore Roosevelt, Henry Cabot Lodge, the 1898 annexation of Hawaii and Pacific bases, and construction of the Panama Canal.",
+              "distractorNotes": {
+                "A": "Mahan specifically promoted annexing Hawaii, acquiring Caribbean naval stations, and digging a Central American canal.",
+                "B": "Mahan argued maritime commerce and sea control remained decisive for global power.",
+                "C": "Mahan was the leading intellectual architect of American naval expansion and overseas strategic bases."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc13",
+              "stimulusId": "ush-mixed-4-s4",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "What goal did Secretary of State John Hay's 1899–1900 'Open Door Notes' pursue regarding China?",
+              "choices": [
+                "Preserving equal U.S. commercial access across European and Japanese spheres in China",
+                "Partitioning mainland China into formal U.S. colonial provinces ruled by Washington",
+                "Severing all U.S. business ties with Asia to enforce hemispheric isolationism",
+                "Ending the 1882 Chinese Exclusion Act to permit unlimited Chinese immigration to California"
+              ],
+              "key": "A",
+              "rationale": "Fearing Britain, France, Germany, Russia, and Japan would carve China into closed monopolies, Hay urged powers to keep Chinese ports open equally to international commerce.",
+              "distractorNotes": {
+                "B": "Having arrived late to East Asian imperial rivalry, the U.S. sought open trading equality rather than formal territorial partition.",
+                "C": "Hay sought to expand—not sever—American commercial exports into the vast Chinese market.",
+                "D": "The Open Door policy dealt strictly with U.S. trade access inside China while keeping domestic Chinese Exclusion laws firmly intact."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc14",
+              "stimulusId": "ush-mixed-4-s5",
+              "topics": [
+                "USH.7.WORLD_WAR_I_HOMEFRONT"
+              ],
+              "prompt": "How did the U.S. Committee on Public Information (Creel Committee) support American mobilization during World War I?",
+              "choices": [
+                "By publishing bilingual German-American newspapers encouraging pacifist neutrality",
+                "By running civilian atomic-weapon laboratories across New Mexico and Tennessee",
+                "By using posters, films, and 'Four-Minute Men' speeches to rally patriotism",
+                "By negotiating directly with Kaiser Wilhelm II to draft the Fourteen Points"
+              ],
+              "key": "C",
+              "rationale": "Headed by George Creel, the nation's first major propaganda agency mobilized civic enthusiasm for war bonds and conscription while also intensifying intolerance toward dissenters and German Americans.",
+              "distractorNotes": {
+                "A": "Wartime propaganda stoked fierce anti-German sentiment alongside Liberty Bond drives.",
+                "B": "The Manhattan Project took place twenty-five years later during World War II.",
+                "D": "The CPI focused on domestic and Allied public persuasion rather than diplomatic talks with Berlin."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc15",
+              "stimulusId": "ush-mixed-4-s5",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "Which two military strategies defined Allied victory across Europe and the Pacific during World War II?",
+              "choices": [
+                "Relying on coastal naval blockades without deploying U.S. ground troops overseas",
+                "North Africa/Normandy 'Europe First' offensive and Pacific 'island hopping'",
+                "Static trench warfare across France paired with an immediate 1942 invasion of Japan",
+                "Unilateral U.S. combat without Soviet or British military coordination"
+              ],
+              "key": "B",
+              "rationale": "Coordinating with Britain and the Soviet Union to defeat Nazi Germany first (D-Day, June 1944) while leaping across strategic Pacific bases positioned Allied forces to force Axis surrender in 1945.",
+              "distractorNotes": {
+                "A": "Millions of U.S. soldiers, sailors, and Marines fought across Europe, North Africa, and the Pacific.",
+                "C": "Roosevelt and Churchill agreed on 'Europe First,' using mobile amphibious invasions (Normandy, 1944) and Pacific island-hopping (Midway, Guadalcanal, Iwo Jima, Okinawa).",
+                "D": "The Grand Alliance (U.S., Britain, USSR) coordinated strategy closely at Tehran, Yalta, and Potsdam."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc16",
+              "stimulusId": "ush-mixed-4-s5",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "Why did President Harry Truman's decision to drop atomic bombs on Hiroshima and Nagasaki in August 1945 remain a subject of intense historical debate?",
+              "choices": [
+                "Because the Manhattan Project had failed to produce a working weapon before 1946",
+                "Because historians weigh invasion casualties against signaling to Moscow",
+                "Because Nazi Germany had not yet surrendered in Europe by August 1945",
+                "Because Japan had already signed an unconditional surrender treaty in June 1945"
+              ],
+              "key": "B",
+              "rationale": "While Truman cited avoiding massive Allied and Japanese casualties in a projected mainland invasion, historians also examine whether demonstrating atomic monopoly sought to strengthen U.S. leverage against Stalin in postwar Europe and Asia.",
+              "distractorNotes": {
+                "A": "The Trinity test succeeded in New Mexico in July 1945, and bombs fell on Hiroshima (Aug 6) and Nagasaki (Aug 9).",
+                "C": "Germany surrendered unconditionally in May 1945 (V-E Day), three months before Hiroshima.",
+                "D": "Japan's military leadership rejected the July Potsdam Declaration before the bombings and Soviet entry into Manchuria."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc17",
+              "stimulusId": "ush-mixed-4-s6",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "How did U.S. covert CIA operations in Iran (1953) and Guatemala (1954) illustrate Cold War strategy under President Eisenhower?",
+              "choices": [
+                "The U.S. deployed half a million ground troops to occupy Tehran and Guatemala City.",
+                "Both operations achieved lasting democratic stability and eliminated regional resentment.",
+                "Washington toppled nationalist leaders viewed as threats to Western oil or anti-communism.",
+                "Eisenhower supported nationalizing foreign oil and banana plantations to win local popularity."
+              ],
+              "key": "C",
+              "rationale": "Preferring low-cost covert action over Korean-style ground wars, the Eisenhower administration toppled democratically elected leaders in Iran and Guatemala—sowing enduring regional instability.",
+              "distractorNotes": {
+                "A": "Eisenhower's 'New Look' relied on covert CIA coups rather than costly conventional ground occupations.",
+                "B": "Installing the Shah in Iran and military regimes in Guatemala produced decades of repression and deep long-term anti-American backlash (such as the 1979 Iranian Revolution).",
+                "D": "Mossadegh's oil nationalization in Iran and Arbenz's land reform touching United Fruit in Guatemala provoked U.S. intervention."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc18",
+              "stimulusId": "ush-mixed-4-s6",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM",
+                "USH.8.SEVENTIES_STAGFLATION_CONSERVATISM"
+              ],
+              "prompt": "How did President Richard Nixon and Henry Kissinger exploit the Sino-Soviet split during 1972?",
+              "choices": [
+                "Recognizing Taiwan as the sole legal representative of China at the United Nations",
+                "Forming a mutual defense pact with Moscow to invade mainland China jointly",
+                "Ending U.S. diplomatic ties in Asia to concentrate foreign policy on Europe",
+                "Visiting Beijing to pressure Moscow into signing the SALT I arms-control accord"
+              ],
+              "key": "D",
+              "rationale": "By shocking the world with his February 1972 visit to Beijing, Nixon alarmed Soviet leaders into negotiating détente, grain trade, and the SALT I and ABM nuclear agreements in Moscow that May.",
+              "distractorNotes": {
+                "A": "Nixon's opening moved Washington toward formal diplomatic recognition of the People's Republic of China (completed under Carter in 1979).",
+                "B": "Nixon improved relations with BOTH Communist rivals strategically ('triangular diplomacy') rather than attacking China.",
+                "C": "Opening ties with China was one of the boldest Asian diplomatic shifts of the twentieth century."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc19",
+              "stimulusId": "ush-mixed-4-s7",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Which post-Cold War conflict during President Bill Clinton's administration demonstrated U.S. use of NATO airpower for humanitarian intervention in Europe?",
+              "choices": [
+                "The Bosnian (1995) and Kosovo (1999) interventions halting ethnic cleansing",
+                "The Korean War crossing the 38th parallel under General Douglas MacArthur",
+                "The 1962 naval quarantine forcing Soviet missiles out of Cuba",
+                "The 1983 U.S. invasion of the Caribbean island of Grenada"
+              ],
+              "key": "A",
+              "rationale": "As Yugoslavia fractured violently in the 1990s, U.S.-led NATO air campaigns and the Dayton Accords halted Bosnian ethnic cleansing and later forced Serbian withdrawal from Kosovo.",
+              "distractorNotes": {
+                "B": "The Korean War took place in 1950–1953 under Presidents Truman and Eisenhower.",
+                "C": "The Cuban Missile Crisis occurred during John F. Kennedy's presidency.",
+                "D": "The Grenada intervention took place under President Ronald Reagan."
+              }
+            },
+            {
+              "id": "ush-mixed-4-mc20",
+              "stimulusId": "ush-mixed-4-s7",
+              "topics": [
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "What major strategic shift characterized U.S. foreign policy during the 2010s and 2020s following two decades of post-9/11 Middle East counterinsurgency?",
+              "choices": [
+                "Signing a formal military alliance uniting the United States, Russia, and China",
+                "Eliminating all U.S. global supply chains by halting international maritime trade",
+                "Winding down Iraq/Afghanistan wars amid rivalry with China and Russia",
+                "Dissolving all Pacific naval alliances to return to 1930s Neutrality Acts"
+              ],
+              "key": "C",
+              "rationale": "After withdrawing combat troops from Iraq (2011) and Afghanistan (2021), American strategy increasingly focused on technological, economic, and security competition with China alongside defending NATO against Russian aggression.",
+              "distractorNotes": {
+                "A": "Trade disputes, cyber competition, South China Sea tensions, and Russia's invasion of Ukraine intensified great-power rivalry.",
+                "B": "U.S. policy emphasized targeted tariffs, semiconductor reshoring, and 'de-risking' rather than halting maritime commerce.",
+                "D": "Washington strengthened Indo-Pacific partnerships (such as AUKUS and the Quad) and NATO solidarity."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

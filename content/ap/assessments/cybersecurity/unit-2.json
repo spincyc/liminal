@@ -1,0 +1,477 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Securing Spaces",
+  "author": "cybersecurity-author",
+  "directions": "This practice test has two sections. Section I has 15 multiple-choice questions worth 1 point each (20 minutes); Section II has 1 Device Security Analysis free-response question worth 12 points (50 minutes). No calculator is allowed. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-u2-f1",
+      "alt": "Horizontal facility zone map moving left to right from Zone 1 public lobby through an interlocked badge-and-PIN mantrap to Zone 2 operations floor and Zone 3 biometric server vault.",
+      "caption": "Layered physical access-control zones."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-u2-s1",
+      "title": "Server Room Entry & Sensor Log",
+      "text": "```text\n22:14:05 UTC  DOOR_NORTH  BADGE_OK    emp=m_chen    dir=IN\n22:14:11 UTC  DOOR_NORTH  DOOR_OPEN   duration=19s  alert=HELD_OPEN\n22:16:40 UTC  RACK_04     CAB_OPEN    sensor=REED_SW  badge_match=NONE\n22:19:02 UTC  ENV_HVAC    TEMP_WARN   zone=VAULT   temp=31C (limit 25C)\n```"
+    },
+    {
+      "id": "cyb-u2-s2",
+      "title": "Unit 2 Device Security Packet: Regional Records Closet",
+      "text": "Space: Branch Server Closet (`B-102`) housing one domain controller, one backup NAS, and retired workstation drives.\n\nFacility Policy Excerpt:\n- Section 4.1: Server rooms require badge-logged entry, automatic door closers, and escorted visitor sign-in.\n- Section 4.3: Retired storage media holding restricted records must be purged or physically destroyed with a chain-of-custody certificate.\n\nPhysical Inspection & Environmental Summary:\n```\nControl           Current State\nEntry Door        Prop wedge found under door; badge reader active\nRack Enclosure    Unlocked mesh door; unused USB ports enabled\nPower & Cooling   Single surge strip (no UPS); building HVAC off nights\nRetired Drives    6 unencrypted HDDs stacked in unlocked recycle bin\n```\n\nAccess & Sensor Log:\n```\n01:08:12 UTC  DOOR_B102   BADGE_NONE  motion=DETECTED  cam=OBSTRUCTED\n01:12:45 UTC  USB_EVENT   host=DC-02  event=STORAGE_MOUNT  action=ALLOWED\n01:30:00 UTC  POWER_MON   event=BROWNOUT  dc_status=UNEXPECTED_REBOOT\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-u2-mc01",
+              "prompt": "Referring to the Data Center Physical Access-Control Zones diagram, what primary physical threat does the interlocked mantrap between Zone 1 and Zone 2 mitigate?",
+              "choices": [
+                "Remote SSH scans from public internet addresses.",
+                "Electromagnetic noise from transformers.",
+                "Tailgating behind a badged employee.",
+                "Thermal shutdowns caused by obstructed server rack intake vents."
+              ],
+              "key": "C",
+              "rationale": "An interlocked mantrap requires the outer door to close and re-authenticate before opening the inner door, stopping tailgating.",
+              "distractorNotes": {
+                "A": "Remote SSH scans occur over the network layer and require firewall or ACL controls rather than a doorway vestibule.",
+                "B": "Electromagnetic interference from transformers is mitigated by shielding and power conditioning, not a mantrap.",
+                "D": "Rack thermal shutdowns stem from airflow or cooling failures rather than physical entry tailgating."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ],
+              "figureIds": [
+                "cyb-u2-f1"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc02",
+              "prompt": "Why does a facility require every external maintenance contractor to sign a visitor log, wear a high-visibility temporary badge, and remain escorted in Zone 2?",
+              "choices": [
+                "To satisfy encryption-at-rest requirements for retired magnetic backup tapes.",
+                "To remove card locks from server cabinets.",
+                "To let visitors borrow employee smart cards during repairs.",
+                "To maintain accountability and prevent unmonitored equipment access."
+              ],
+              "key": "D",
+              "rationale": "Visitor logs, distinct badges, and escorts establish physical accountability and deter unauthorized hardware tampering.",
+              "distractorNotes": {
+                "A": "Encryption at rest protects stored media cryptographically and is unrelated to visitor sign-in and escort procedures.",
+                "B": "Visitor escorts complement locked server cabinets under defense in depth rather than replacing rack locks.",
+                "C": "Lending employee smart cards breaks individual accountability and violates physical access governance."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ],
+              "figureIds": [
+                "cyb-u2-f1"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc03",
+              "prompt": "Which lock failure mode should be installed on a staffed office emergency exit door so occupants can safely evacuate if building power fails?",
+              "choices": [
+                "Fail-safe lock unlocking when power fails.",
+                "Fail-secure lock staying bolted.",
+                "Dual-custody mechanical vault wheel.",
+                "Cloud-connected magnetic latch dependent on remote authentication servers."
+              ],
+              "key": "A",
+              "rationale": "Life-safety codes require fail-safe egress doors so loss of electrical power unlocks the exit rather than trapping occupants.",
+              "distractorNotes": {
+                "B": "A fail-secure lock remains bolted during power failure, risking trapping occupants inside during an emergency.",
+                "C": "A dual-custody vault wheel slows urgent evacuation and belongs on high-value storage, not an office exit.",
+                "D": "Depending on remote cloud authentication fails when power or network drops, violating life-safety egress rules."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc04",
+              "prompt": "A branch office installs bollards along its street-facing glass lobby and perimeter fencing with lighting around its generator yard. Which control category best describes these measures?",
+              "choices": [
+                "Logical VLAN network segmentation.",
+                "Physical deterrent and preventive perimeter barriers.",
+                "Detective monitoring from host event logs.",
+                "Corrective media sanitization performed prior to hardware resale."
+              ],
+              "key": "B",
+              "rationale": "Bollards, fences, and perimeter lighting physically deter and block vehicle or intruder entry before assets are reached.",
+              "distractorNotes": {
+                "A": "VLAN segmentation isolates logical network broadcast domains rather than blocking physical vehicles or trespassers.",
+                "C": "Host event logs are technical detective controls, whereas bollards and fences physically deter and block entry.",
+                "D": "Media sanitization destroys data on retired drives rather than fortifying an exterior building perimeter."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc05",
+              "prompt": "A server rack draws a steady 1,200 W load and is backed by an Uninterruptible Power Supply (UPS) with 3,600 Wh of usable battery energy. For how many hours can the UPS sustain the rack during a utility outage before graceful shutdown?",
+              "choices": [
+                "2 hours",
+                "3 hours",
+                "4 hours",
+                "6 hours"
+              ],
+              "key": "B",
+              "rationale": "Dividing usable battery energy (watt-hours) by continuous load (watts) yields runtime in hours, supporting continuity planning.",
+              "distractorNotes": {
+                "A": "2 hours underestimates runtime by dividing improperly; 3,600 Wh divided by a 1,200 W load equals 3 hours.",
+                "C": "Sustaining 1,200 W for 4 hours would require 4,800 Wh of usable battery capacity instead of 3,600 Wh.",
+                "D": "6 hours would require either half the power load (600 W) or double the battery capacity (7,200 Wh)."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc06",
+              "prompt": "Which fire-suppression approach protects an active server vault while minimizing water damage to energized electronics and maintaining occupant safety?",
+              "choices": [
+                "Immediate manual carbon-dioxide release.",
+                "Standard wet-pipe water sprinklers.",
+                "Clean-agent gas suppression with pre-discharge alarms.",
+                "Shutting off building HVAC fans while leaving electrical feeds live."
+              ],
+              "key": "C",
+              "rationale": "Clean-agent systems extinguish electrical fires without conductive water damage while warning delays protect personnel.",
+              "distractorNotes": {
+                "A": "Unwarned immediate CO2 flooding in occupied vaults creates a severe asphyxiation hazard for staff.",
+                "B": "Wet-pipe water sprinklers conduct electricity and destroy energized server racks when discharged.",
+                "D": "Cutting HVAC while power remains live lets heat build rapidly without extinguishing an active electrical fire."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc07",
+              "prompt": "Why do enterprise data centers arrange server racks in alternating hot-aisle and cold-aisle rows rather than facing all exhaust vents into intake paths?",
+              "choices": [
+                "To eliminate the need for redundant battery backup power supplies.",
+                "To hide rack LEDs from aisle cameras.",
+                "To shorten copper patch cable runs.",
+                "To separate heated exhaust from cooled intake air."
+              ],
+              "key": "D",
+              "rationale": "Hot/cold aisle containment prevents warm exhaust recirculation, protecting hardware availability and cooling efficiency.",
+              "distractorNotes": {
+                "A": "Airflow layout manages thermal cooling efficiency and does not substitute for UPS or backup electrical feeds.",
+                "B": "Server status LEDs are helpful diagnostics and hiding them from cameras offers no thermal or security benefit.",
+                "C": "Alternating rack orientations is driven by intake/exhaust thermodynamics rather than minimizing patch cable length."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc08",
+              "prompt": "A data center hall holds 24 equipment racks, and every rack requires two independent Power Distribution Units (A-feed and B-feed) for redundancy. How many PDU feeds must the hall support?",
+              "choices": [
+                "12",
+                "24",
+                "36",
+                "48"
+              ],
+              "key": "D",
+              "rationale": "Dual-feed redundancy doubles the number of independent power paths so loss of one circuit does not take racks offline.",
+              "distractorNotes": {
+                "A": "12 divides the 24 racks in half rather than multiplying by 2 independent feeds per rack.",
+                "B": "24 supplies only a single power feed per rack, leaving every rack vulnerable to a single-circuit failure.",
+                "C": "36 provides dual power paths to only half the racks (12 racks) rather than all 24 racks."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc09",
+              "prompt": "An agency is decommissioning solid-state drives (SSDs) that previously stored sensitive citizen tax files and must ensure data cannot be recovered even with laboratory tools. Which disposal action is most dependable?",
+              "choices": [
+                "Cryptographic erase followed by physical shredding.",
+                "Running a quick OS file format.",
+                "Deleting folders and emptying the recycle bin.",
+                "Passing a single magnetic degausser wand across the solid-state flash chips."
+              ],
+              "key": "A",
+              "rationale": "SSDs resist magnetic degaussing and retain wear-leveled blocks after quick formats; cryptographic erase or physical destruction prevents recovery.",
+              "distractorNotes": {
+                "B": "A quick format removes only filesystem pointers while leaving underlying flash blocks readable with forensic tools.",
+                "C": "Deleting files and emptying the recycle bin merely unlinks directory entries without erasing stored charge cells.",
+                "D": "Magnetic degaussing affects spinning magnetic platters, not NAND flash cells that store data electronically."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc10",
+              "prompt": "Why is maintaining an accurate hardware asset inventory with serial numbers and assigned owners critical before an incident occurs?",
+              "choices": [
+                "It wipes retired drives whenever unplugged.",
+                "It encrypts traffic crossing branch switches.",
+                "It reveals missing, rogue, or unpatched physical devices.",
+                "It replaces electronic badge readers guarding equipment closets."
+              ],
+              "key": "C",
+              "rationale": "Asset tracking establishes an authoritative baseline of legitimate hardware so theft, rogue devices, and lifecycle retirement are visible.",
+              "distractorNotes": {
+                "A": "An inventory spreadsheet tracks ownership and serials passively and cannot trigger automatic drive erasure.",
+                "B": "Hardware asset records govern visibility and accountability rather than encrypting switch traffic in transit.",
+                "D": "Asset inventories cannot physically lock doors or replace badge-access controls protecting wiring closets."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc11",
+              "prompt": "A medical research lab prohibits personal USB flash drives on diagnostic workstations and enforces port blocking in device management. Which dual risk does this control directly reduce?",
+              "choices": [
+                "Password reuse across external cloud software-as-a-service portals.",
+                "Utility voltage sags and rack overheating.",
+                "Expired TLS certificates and DNS errors.",
+                "Malware introduction and unauthorized physical data theft."
+              ],
+              "key": "D",
+              "rationale": "Removable media restrictions close a direct physical bridge for both introducing untrusted code and copying sensitive data offline.",
+              "distractorNotes": {
+                "A": "Blocking physical USB ports does not prevent users from reusing passwords on cloud web portals.",
+                "B": "Electrical brownouts and rack overheating are environmental availability hazards unaffected by USB policies.",
+                "C": "TLS certificate expiration and DNS misconfigurations are network protocol issues unrelated to removable USB drives."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc12",
+              "prompt": "When transferring a server holding sensitive records to a third-party recycling vendor, what purpose does a signed chain-of-custody record serve?",
+              "choices": [
+                "Tracking continuous accountability until verified destruction.",
+                "Lowering facility electrical and cooling loads.",
+                "Revoking user accounts inside the server directory.",
+                "Providing wireless encryption while the server hardware is in transit."
+              ],
+              "key": "A",
+              "rationale": "Chain-of-custody logs trace every custody handoff so organizations can verify media was handled and sanitized without unauthorized diversion.",
+              "distractorNotes": {
+                "B": "Signed transfer paperwork documents custody accountability and has no effect on data-center power or cooling loads.",
+                "C": "Directory account revocation is an identity management action, not a physical hardware transfer record.",
+                "D": "Chain-of-custody forms track physical possession rather than supplying wireless encryption during shipping."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-u2-mc13",
+              "prompt": "In the Server Room Entry & Sensor Log, how many seconds elapsed between `m_chen`'s valid badge scan and the `DOOR_OPEN` held-open alert?",
+              "choices": [
+                "4 seconds",
+                "6 seconds",
+                "11 seconds",
+                "19 seconds"
+              ],
+              "key": "B",
+              "rationale": "Subtracting the badge timestamp from the door-alert timestamp isolates a short window consistent with a door held open behind a valid badge entry.",
+              "distractorNotes": {
+                "A": "Subtracting 22:14:05 from 22:14:11 gives 6 seconds, not 4 seconds.",
+                "C": "11 is the seconds value of the DOOR_OPEN timestamp itself rather than the difference from 22:14:05.",
+                "D": "19 seconds is the duration the door stayed open after triggering, not the gap after the 22:14:05 badge scan."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ],
+              "stimulusId": "cyb-u2-s1"
+            },
+            {
+              "id": "cyb-u2-mc14",
+              "prompt": "Based on the Server Room Entry & Sensor Log, which finding provides the clearest evidence of unauthorized physical cabinet access?",
+              "choices": [
+                "The vault `TEMP_WARN` reading of 31C.",
+                "Employee `m_chen`'s valid badge entry.",
+                "The `RACK_04` open-cabinet sensor with no matching badge.",
+                "The presence of an electronic badge reader guarding the north server doorway."
+              ],
+              "key": "C",
+              "rationale": "A cabinet reed-switch opening with no corresponding badge entry signals direct, unapproved physical access to rack hardware.",
+              "distractorNotes": {
+                "A": "The 31C reading indicates an environmental cooling alert rather than direct proof of unauthorized cabinet entry.",
+                "B": "m_chen's BADGE_OK event logs a valid doorway swipe rather than proving unauthorized cabinet tampering.",
+                "D": "Having a badge reader on the doorway is a normal preventive safeguard, not evidence of an intrusion."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ],
+              "stimulusId": "cyb-u2-s1"
+            },
+            {
+              "id": "cyb-u2-mc15",
+              "prompt": "Why should tamper-evident seals and chassis intrusion sensors be paired with centralized monitoring rather than checked only once a year?",
+              "choices": [
+                "Prompt alerts shorten dwell time before implants persist.",
+                "Sensor alerts cool overheated power units.",
+                "Tamper seals block technicians from racks.",
+                "Intrusion switches encrypt network frames leaving the server interface."
+              ],
+              "key": "A",
+              "rationale": "Detective tamper controls only reduce dwell time when events generate prompt alerts and review rather than delayed annual checks.",
+              "distractorNotes": {
+                "B": "Chassis intrusion switches detect physical opening events rather than regulating server power-supply temperatures.",
+                "C": "Tamper-evident seals detect unauthorized access after the fact rather than physically locking out technicians.",
+                "D": "Physical intrusion sensors monitor enclosure state and do not encrypt network frames on the NIC."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 50,
+          "calculator": "none",
+          "directions": "Use the Unit 2 Device Security Packet to answer parts (a)–(d). Cite specific log timestamps, inspection findings, and policy sections.",
+          "items": [
+            {
+              "id": "cyb-u2-fr1",
+              "prompt": "Review the Unit 2 Device Security Packet for Branch Server Closet `B-102` and complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS",
+                "CYB.2.ENVIRONMENTAL_RESILIENCE",
+                "CYB.2.ASSET_LIFECYCLE_MEDIA",
+                "CYB.2.FACILITY_MONITORING"
+              ],
+              "stimulusId": "cyb-u2-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify two physical-entry or monitoring failures from the inspection table and log that allowed unbadged access to `B-102` at `01:08:12 UTC`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the prop wedge defeating the active badge reader (BADGE_NONE with motion=DETECTED at 01:08:12 UTC) and violating Policy Section 4.1's automatic door-closer mandate."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the obstructed CCTV camera (cam=OBSTRUCTED at 01:08:12 UTC) as a detective monitoring failure preventing intruder identification."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how the bypassed door and blinded camera combined to defeat both preventive physical access control and detective oversight."
+                    }
+                  ],
+                  "answer": "Two physical and detective failures allowed unbadged access to B-102 at 01:08:12 UTC: first, a prop wedge was left under the entry door, holding it open so someone walked in with BADGE_NONE despite an active badge reader—directly violating Policy Section 4.1's requirement for badge-logged entry and automatic door closers. Second, the room's CCTV camera was obstructed (cam=OBSTRUCTED) when motion was detected (motion=DETECTED), blinding visual verification and leaving facility security unable to identify the unbadged intruder.",
+                  "steps": [
+                    "Bypassing an active badge reader with a propped door nullifies access control, while an obstructed camera weakens detective oversight. Physical barriers and monitoring must be enforced together to preserve perimeter integrity."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the security risks created by both the `01:12:45 UTC` USB storage event on `DC-02` and the six retired drives left in the recycle bin, referencing Policy Section 4.3.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the security risks of the 01:12:45 UTC USB mount on DC-02 (enabled USB ports in an unlocked rack permit credential/data exfiltration or malware insertion)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the data-remanence confidentiality risk of leaving 6 unencrypted retired HDDs in an unlocked recycle bin where sensitive files remain recoverable."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Cites Policy Section 4.3, noting the required purging or physical destruction paired with a documented chain-of-custody certificate."
+                    }
+                  ],
+                  "answer": "At 01:12:45 UTC, the unlocked rack enclosure and enabled unused USB ports on domain controller DC-02 permitted an unauthorized USB storage mount (STORAGE_MOUNT action=ALLOWED). Physical USB access to a domain controller creates severe confidentiality and integrity risks: an intruder can copy Active Directory credential databases or drop persistent malware directly onto the host. Separately, leaving six unencrypted retired HDDs stacked in an unlocked recycle bin violates Policy Section 4.3, which mandates purging or physically destroying retired restricted media with a chain-of-custody certificate; any intruder can remove the drives and recover confidential branch records directly from intact platters (data remanence).",
+                  "steps": [
+                    "Unrestricted physical ports on critical servers enable rapid data theft or malware insertion, while unsanitized retired drives leave confidential data recoverable. Enforcing port locks and verified media destruction protects the full hardware lifecycle."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Analyze how the power and cooling conditions contributed to the `01:30:00 UTC` outage on `DC-02` and specify two environmental controls to improve availability.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Links the 01:30:00 UTC BROWNOUT and UNEXPECTED_REBOOT on DC-02 to lacking a UPS (a surge strip cannot bridge voltage drops) alongside overnight HVAC shutdown risking overheating."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies installing an appropriately sized UPS (with voltage regulation / graceful shutdown or generator support) to maintain power availability."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies adding dedicated 24/7 closet cooling/HVAC and automated temperature/humidity monitoring alerts."
+                    }
+                  ],
+                  "answer": "At 01:30:00 UTC, a utility brownout caused DC-02 to suffer an unexpected reboot because the closet relied solely on a single surge strip with no UPS battery backup; a surge strip protects only against brief voltage spikes and cannot supply bridging power during under-voltage brownouts, risking domain outage and database corruption. Compounding this availability risk, building HVAC shuts off overnight, allowing trapped server heat to climb in the enclosed closet and risk thermal throttling or hardware failure. Two concrete environmental controls to improve availability are (1) installing a properly sized UPS with automatic voltage regulation (and automated graceful shutdown or generator tie-in) and (2) adding dedicated 24/7 server-closet HVAC cooling paired with continuous temperature and humidity alerting.",
+                  "steps": [
+                    "Without battery backup and continuous cooling, voltage drops and heat spikes trigger abrupt shutdowns and potential file corruption. Pairing a UPS with dedicated temperature monitoring and HVAC maintains hardware availability."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend a prioritized physical hardening plan for `B-102` covering perimeter access, rack/media protection, and facility monitoring.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Perimeter access remediation: removes the prop wedge, installs an automatic door closer with held-open alarms, and enforces badge entry and escorted visitor sign-in per Policy 4.1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Rack and media remediation: locks the rack enclosure, disables/locks unused USB ports on DC-02, and secures plus purges/shreds the 6 retired HDDs with chain-of-custody records per Policy 4.3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Facility monitoring remediation: hardens CCTV against obstruction with tamper alerts and correlates badge, door-sensor, and motion logs in real time."
+                    }
+                  ],
+                  "answer": "A prioritized physical hardening plan for B-102 covers three layers: (1) Perimeter access: immediately remove the door wedge, install a functioning automatic self-closing hinge with a door-held-open alarm tied to security alerts, and enforce badge-logged entry plus escorted visitor sign-in per Policy Section 4.1. (2) Rack and media protection: lock the server rack mesh door, physically plug and disable unused USB ports in OS/BIOS on DC-02, move the six retired HDDs into locked custody immediately, and degauss or physically shred them with a signed chain-of-custody certificate per Policy Section 4.3. (3) Facility monitoring and continuity: reposition CCTV cameras into tamper-resistant domes with obstruction/tamper alerting correlated against badge and motion sensors, and deploy UPS plus 24/7 environmental monitoring.",
+                  "steps": [
+                    "A complete physical plan restores self-closing badge doors with held-open alerts, locks server cabinets while disabling unused ports and sanitizing retired drives, and repositions tamper-resistant cameras with real-time alerting."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

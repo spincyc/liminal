@@ -1,0 +1,155 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "AP® English Literature exam format, timing, and pacing",
+  "author": "elit-strategy-author",
+  "summary": "Complete breakdown of the May 2027 AP® English Literature and Composition Exam: 55 four-choice multiple-choice questions across 5 literary sets in 60 minutes (45%) and 3 essays in 120 minutes (55%), plus realistic per-set and per-essay pacing benchmarks.",
+  "minutes": 20,
+  "figures": [
+    {
+      "id": "elit-exam-format-g1",
+      "alt": "Horizontal pacing map of the 180-minute May 2027 AP English Literature Exam divided into Section I (60 minutes, 45 percent, 55 multiple-choice questions across 5 literary sets at 12 minutes per set) and Section II (120 minutes, 55 percent, split into three 40-minute 6-point essays: Q1 Poetry Analysis, Q2 Prose Fiction Analysis, and Q3 Literary Argument).",
+      "caption": "May 2027 AP® English Literature exam structure and pacing across Section I (60 min) and Section II (120 min)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Structure of the May 2027 AP® English Literature Exam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Per College Board's AP® English Literature and Composition exam overview (checked 2026-12-09), the May 2027 exam runs 3 hours (180 minutes) and is administered digitally in Bluebook (Liminal practice exams are formatted for printed study). No calculator and no external reference sheet are permitted; the poems and prose passages appear directly inside the exam."
+        },
+        {
+          "type": "figure",
+          "id": "elit-exam-format-g1"
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® English Literature Exam sections, counts, timing, and weights.",
+          "head": [
+            "Section",
+            "Task & Structure",
+            "Time",
+            "Exam Weight"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple Choice",
+              "55 four-choice (A–D) questions across 5 sets (at least 2 prose fiction/drama excerpts and at least 2 poems, 8–13 questions per set)",
+              "60 minutes",
+              "45%"
+            ],
+            [
+              "Section II: Free Response",
+              "3 essays (6 points each): Q1 Poetry Analysis, Q2 Prose Fiction Analysis, Q3 Literary Argument",
+              "120 minutes",
+              "55%"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Nine spiraling genre units, not nine isolated eras",
+          "text": "Unlike history or science courses organized sequentially by chapter, AP® English Literature spirals three genres three times: Short Fiction (Units 1, 4, 7), Poetry (Units 2, 5, 8), and Longer Fiction or Drama (Units 3, 6, 9). Multiple-choice sets span multiple historical eras—from Renaissance drama and seventeenth-century lyric poetry to nineteenth-century realism and early twentieth-century modernism—while testing overlapping close-reading skills.",
+          "conditions": [
+            "Every multiple-choice question has four choices (A–D) worth 1 raw point, with zero guessing penalty.",
+            "Every free-response essay uses a 6-point analytic rubric: Row A Thesis (0–1), Row B Evidence and Commentary (0–4), and Row C Sophistication (0–1)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing-plan",
+      "title": "Realistic pacing benchmarks and when pacing fails",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Target time checkpoints for Section I (55 MC) and Section II (3 essays).",
+          "head": [
+            "Exam Block",
+            "Target Pace",
+            "Checkpoint",
+            "Recovery Adjustment"
+          ],
+          "rows": [
+            [
+              "Section I: 5 Literary Sets",
+              "12 min per set (3–4 min reading + 8–9 min questions)",
+              "Finish Set 2 by minute 24; Set 4 by minute 48",
+              "If behind by 3+ minutes, skip stubborn line-level puzzles and return after finishing the set"
+            ],
+            [
+              "Section II: Q1 Poetry (POE)",
+              "40 min (8 min reading/plan + 30 min write + 2 min check)",
+              "Complete by minute 40 of Section II",
+              "Wrap up current paragraph cleanly at minute 42 rather than starving Q2 and Q3"
+            ],
+            [
+              "Section II: Q2 Prose (PRO)",
+              "40 min (8 min reading/plan + 30 min write + 2 min check)",
+              "Complete by minute 80 of Section II",
+              "Trim introduction to 2–3 sentences if running late so commentary stays deep"
+            ],
+            [
+              "Section II: Q3 Argument (LA)",
+              "40 min (6 min outline + 32 min write + 2 min check)",
+              "Complete by minute 120",
+              "Use your pre-studied 3-work repertoire so zero minutes vanish choosing a novel"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 20 minutes deciphering a dense seventeenth-century poem in Section I Set 2 and rushing Sets 4 and 5 blindly.",
+          "fix": "Budget 12 minutes per set strictly (allowing ±2 minutes for 9-question vs. 13-question sets). One missed early puzzle costs 1 point; running out of time on a 12-question final set can cost 8–10 points."
+        },
+        {
+          "type": "trap",
+          "text": "Spending 58 minutes perfecting Q1 Poetry Analysis and leaving only 22 minutes for Q3 Literary Argument.",
+          "fix": "Because all three essays carry identical 6-point weight, diminishing returns set in sharply after 40 minutes. An extra 15 minutes rarely moves Q1 from 5 to 6, yet cutting Q3 to 22 minutes often drops Q3 from 5 down to 2."
+        },
+        {
+          "type": "text",
+          "text": "When strict 12-minute pacing fails: if a 9-question lyric set takes only 9 minutes, bank those 3 minutes explicitly for a 13-question dense prose set rather than overthinking clear answers. Remember that Liminal practice exams report raw points only (55 MC + 18 essay points) with no score conversion; for full digital interface familiarity, use College Board's official Bluebook practice."
+        },
+        {
+          "type": "check",
+          "id": "elit-exam-format-c1",
+          "prompt": "Halfway through Section I (at minute 30), you have completed Set 1 (12 questions) and Set 2 (9 questions) and are halfway through Set 3 (question 28 of 55). Are you on pace, ahead, or behind, and what should your next decision be?",
+          "hint": "Compare 28 questions completed against half of 55 questions (27.5).",
+          "answer": "You are right on pace (28 of 55 questions completed in 30 of 60 minutes, averaging 1.07 minutes per question). Maintain your current rhythm—finishing Set 3 around minute 36 and reserving 24 minutes for Sets 4 and 5 without panicking.",
+          "steps": [
+            "Halfway through 60 minutes, target roughly 27–28 questions answered.",
+            "Avoid rushing unnecessarily when on pace; steady, literal-first reading prevents careless misreads."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice close-reading methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Practice exam scoring method",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

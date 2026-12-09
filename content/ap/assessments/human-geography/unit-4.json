@@ -1,0 +1,533 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Political Patterns and Processes",
+  "author": "hg-author",
+  "directions": "This Unit 4 practice test contains 15 five-choice multiple-choice questions (20 minutes) and 1 seven-point One-Stimulus free-response question (25 minutes), totaling 45 minutes. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-u4-f1",
+      "alt": "Cross-sectional maritime diagram between Coastal State A on the left and Island State B on the right separated by 280 nautical miles. Both states claim 200-nm Exclusive Economic Zones creating a 120-nm overlap zone. A dashed vertical Median Line sits at 140 nm, and Gas Field G sits 110 nm east of State A.",
+      "caption": "Maritime boundary overlap between Coastal State A and Island State B under UNCLOS."
+    },
+    {
+      "id": "hg-u4-f2",
+      "alt": "Two five-by-five legislative redistricting maps of State R containing 25 equal-population precincts: columns 1 through 3 hold 15 Party M precincts and columns 4 through 5 hold 10 Party N precincts. Plan 1 draws five straight vertical column districts. Plan 2 draws two vertical column districts in columns 1 and 2, while columns 3 through 5 are carved into three irregular contiguous five-precinct districts.",
+      "caption": "Stimulus: Proposed five-district legislative plans for State R (25 equal-population precincts)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-u4-s1",
+      "title": "UNCLOS Maritime Claims Between State A and State B",
+      "text": "Coastal State A and Island State B lie 280 nautical miles (nm) apart across an open sea. Both states ratified the United Nations Convention on the Law of the Sea (UNCLOS). Offshore Gas Field G lies 110 nm east of State A's coastal baseline.",
+      "figureIds": [
+        "hg-u4-f1"
+      ]
+    },
+    {
+      "id": "hg-u4-s2",
+      "title": "Legislative Redistricting Proposals for State R",
+      "text": "State R elects five legislators from five single-member, contiguous, equal-population districts drawn across 25 precincts. Statewide, 15 precincts vote Party M (60%) and 10 precincts vote Party N (40%). Every district must contain exactly 5 precincts.",
+      "figureIds": [
+        "hg-u4-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-u4-mc01",
+              "prompt": "The Kurdish people share a common cultural identity, language family, and historic homeland spanning parts of Turkey, Iraq, Iran, and Syria, yet they do not control a sovereign independent country of their own. How do political geographers classify the Kurds?",
+              "choices": [
+                "A classic nation-state matching one homogeneous culture to one sovereign border.",
+                "A supranational trade bloc unifying four independent regional parliaments.",
+                "A stateless nation spread across multiple sovereign international borders.",
+                "A compact microstate completely enclosed inside a single surrounding country.",
+                "A federal autonomous province recognized by the United Nations as an independent member."
+              ],
+              "key": "C",
+              "rationale": "A stateless nation is a cultural group sharing history, language, and territorial attachment that lacks its own sovereign state; because Kurds inhabit four countries, they are also a multistate nation.",
+              "distractorNotes": {
+                "A": "A nation-state aligns one nation with its own sovereign state (e.g., Japan or Iceland), which the Kurds lack.",
+                "B": "A supranational bloc is a voluntary alliance of sovereign states like the EU, not an ethnic nation without a state.",
+                "D": "An enclosed state is an enclave like Lesotho, whereas the Kurdish homeland spans four states without sovereignty.",
+                "E": "While Iraqi Kurdistan holds federal autonomy inside Iraq, the Kurdish nation as a whole has no sovereign UN seat."
+              },
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ]
+            },
+            {
+              "id": "hg-u4-mc02",
+              "prompt": "Which pairing correctly matches a political entity type with a widely cited contemporary example?",
+              "choices": [
+                "Multinational state: Canada, uniting Anglophone, Québécois, and Indigenous nations.",
+                "Nation-state: Belgium, uniting Dutch-speaking Flanders and French-speaking Wallonia.",
+                "Stateless nation: Japan, where an island archipelago houses a single dominant nationality.",
+                "Autonomous region: Lesotho, a sovereign country fully encircled by South Africa.",
+                "Shatterbelt: Iceland, an isolated North Atlantic island free of competing rival blocs."
+              ],
+              "key": "A",
+              "rationale": "Canada contains multiple distinct national identities—including Québécois and First Nations/Inuit/Métis peoples—within one sovereign federal state, making it a multinational state.",
+              "distractorNotes": {
+                "B": "Belgium is a classic multinational (binational) state with deep linguistic federalism, not a homogeneous nation-state.",
+                "C": "Japan is a widely cited example of a sovereign nation-state, not a stateless nation.",
+                "D": "Lesotho is an independent sovereign enclave state, not a subnational autonomous region.",
+                "E": "Shatterbelts are geopolitically unstable zones squeezed between rival powers, unlike stable, isolated Iceland."
+              },
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ]
+            },
+            {
+              "id": "hg-u4-mc03",
+              "prompt": "During the nineteenth-century Berlin Conference, European imperial delegates drew straight geometric borders across Africa with minimal regard for existing ethnic homelands, trade corridors, or languages. What category of international boundary did this process create?",
+              "choices": [
+                "Antecedent boundaries drawn prior to any dense human settlement in the region.",
+                "Consequent boundaries carefully aligned to separate distinct linguistic and religious groups.",
+                "Relic boundaries whose original political divisions no longer appear on modern sovereign maps.",
+                "Demilitarized boundaries created jointly by local kingdoms to protect shared grazing plains.",
+                "Superimposed boundaries imposed by outside powers over existing cultural landscapes."
+              ],
+              "key": "E",
+              "rationale": "Superimposed boundaries are forced onto an inhabited landscape by an outside conquering or colonial power, ignoring existing cultural and ethnic geographies and fueling post-independence tensions.",
+              "distractorNotes": {
+                "A": "Africa already had dense kingdoms, languages, and trade networks; borders were imposed afterward, not beforehand.",
+                "B": "Consequent boundaries follow cultural divides; Berlin Conference lines frequently sliced straight through ethnic groups.",
+                "C": "Relic boundaries (such as the Berlin Wall) are defunct borders, whereas colonial African borders remain active.",
+                "D": "Colonial boundaries were drafted by external European empires without indigenous African diplomatic consent."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-u4-mc04",
+              "prompt": "Long after German reunification eliminated the political division between East and West Germany in 1990, differences in architectural style, tram networks, and voting behavior remain visible along the former Berlin Wall corridor. What type of boundary is the former Berlin Wall today?",
+              "choices": [
+                "An antecedent boundary established centuries before Berlin's initial medieval settlement.",
+                "A relic boundary no longer active politically yet visible on the landscape.",
+                "A geometric maritime boundary demarcating overlapping continental shelf fishing rights.",
+                "An active consequent border policed by armed checkpoints.",
+                "A natural physiographic border along a mountain ridgeline."
+              ],
+              "key": "B",
+              "rationale": "A relic boundary is a former political border that no longer holds legal authority yet continues to leave visible economic, architectural, or cultural traces on the landscape.",
+              "distractorNotes": {
+                "A": "The Berlin Wall was erected in 1961 across an already dense metropolis, making it imposed rather than antecedent.",
+                "C": "The Berlin Wall was a fortified urban land barrier, not a maritime UNCLOS boundary.",
+                "D": "The political border ceased functioning in 1990; no sovereign customs checkpoints separate East and West Berlin.",
+                "E": "The wall sliced artificially through city blocks rather than following an alpine ridgeline."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-u4-mc05",
+              "prompt": "Refer to the UNCLOS maritime diagram between State A and State B above. Under standard UNCLOS equidistance principles, which country holds exclusive economic rights to extract natural gas from Gas Field G, and why?",
+              "choices": [
+                "State B, because any resource beyond 12 nm belongs automatically to the nearest island state.",
+                "Neither state, because all waters more than 24 nm offshore are international high seas open to all.",
+                "State A only within its 12 nm territorial sea, leaving Gas Field G open to foreign drilling.",
+                "State A, because Gas Field G sits 110 nm from State A—inside its side of the 140 nm median line.",
+                "Both states equally, because UNCLOS prohibits drawing median lines across straits under 400 nm."
+              ],
+              "key": "D",
+              "rationale": "Because 280 nm < 400 nm, the two 200 nm EEZ claims overlap by 120 nm. The median line divides the sea evenly at 140 nm from each coast; at 110 nm east of State A, Gas Field G lies squarely inside State A's EEZ.",
+              "distractorNotes": {
+                "A": "EEZ resource rights extend up to 200 nm (or the median line when narrower), not exclusively to island states.",
+                "B": "The 24 nm limit marks the contiguous zone; Exclusive Economic Zones grant exclusive resource rights up to 200 nm.",
+                "C": "Beyond 12 nm, coastal states retain exclusive seabed and fishing rights throughout their EEZ up to the median line.",
+                "E": "UNCLOS specifically applies the median-line (equidistance) principle when opposing states lie less than 400 nm apart."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ],
+              "stimulusId": "hg-u4-s1"
+            },
+            {
+              "id": "hg-u4-mc06",
+              "prompt": "Under the United Nations Convention on the Law of the Sea (UNCLOS), how far seaward from a coastal state's baseline does its Territorial Sea—where it exercises full sovereign jurisdiction subject to innocent passage—extend?",
+              "choices": [
+                "12 nautical miles",
+                "24 nautical miles",
+                "100 nautical miles",
+                "200 nautical miles",
+                "350 nautical miles"
+              ],
+              "key": "A",
+              "rationale": "UNCLOS establishes full coastal sovereignty (subject to foreign ships' right of innocent passage) out to 12 nautical miles from the coastal baseline.",
+              "distractorNotes": {
+                "B": "24 nm marks the outer edge of the Contiguous Zone (limited customs, immigration, and fiscal enforcement).",
+                "C": "100 nm is not a statutory UNCLOS maritime zone boundary.",
+                "D": "200 nm defines the Exclusive Economic Zone (exclusive resource rights, not full territorial sovereignty).",
+                "E": "350 nm is the maximum extended continental shelf claim for seabed minerals under special geological criteria."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-u4-mc07",
+              "prompt": "In a boundary dispute over a shared desert oil reservoir straddling an agreed international border, both neighboring governments accept the exact line on the map but clash angrily over who owns the oil pumped from underground wells near the border. What type of boundary dispute is this?",
+              "choices": [
+                "A definitional boundary dispute arguing over the wording of an original border treaty.",
+                "A locational boundary dispute caused by a shifting river channel altering the border's position.",
+                "An allocational boundary dispute over extracting a shared transboundary natural resource.",
+                "An operational boundary dispute over passport screening rules at highway customs posts.",
+                "An irredentist boundary dispute demanding annexation of an ethnic enclave across the frontier."
+              ],
+              "key": "C",
+              "rationale": "Allocational (resource) boundary disputes arise when valuable resources—oil fields, aquifers, or fisheries—straddle an otherwise settled international boundary.",
+              "distractorNotes": {
+                "A": "Both governments agree on the treaty wording and exact mapped line; they dispute underground resource extraction.",
+                "B": "No river channel or mapped border line moved; the conflict centers on splitting a shared oil deposit.",
+                "D": "Operational disputes concern border management like immigration or tariffs, not dividing subsurface oil fields.",
+                "E": "Irredentism seeks territorial annexation of co-ethnic kin rather than contesting underground resource allocation."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-u4-mc08",
+              "prompt": "Which constitutional arrangement best distinguishes a federal state from a unitary state?",
+              "choices": [
+                "A federal state concentrates all lawmaking and tax authority strictly in one national capital.",
+                "A unitary state must be geographically larger than a federal state to manage local diversity.",
+                "A federal state forbids local municipalities from operating public schools or regional police.",
+                "A unitary state cannot belong to any supranational economic or security organization.",
+                "A federal state shares constitutional powers between central and regional governments."
+              ],
+              "key": "E",
+              "rationale": "Federalism constitutionally shares sovereignty between national and regional/state governments—helping accommodate regional diversity—whereas unitary states vest primary authority in the central government.",
+              "distractorNotes": {
+                "A": "Concentrating supreme governing authority in the central capital defines a unitary state, not a federal state.",
+                "B": "Territorially huge, diverse states (Canada, India, Brazil, US) are typically federal; smaller homogeneous states tend to be unitary.",
+                "C": "Federal systems explicitly reserve substantial local powers such as education and policing to subnational units.",
+                "D": "Many unitary states (such as France, Japan, and the United Kingdom) actively lead supranational organizations."
+              },
+              "topics": [
+                "HG.4.GERRYMANDERING_INTERNAL_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "hg-u4-mc09",
+              "prompt": "Why do political parties use the gerrymandering technique known as 'packing' during legislative redistricting?",
+              "choices": [
+                "To spread rival voters thinly so they lose every district.",
+                "To pack rival voters into a few landslide seats, wasting their surplus votes.",
+                "To draw districts strictly along existing county borders.",
+                "To equalize voter turnout using mandatory voting statutes.",
+                "To reallocate total seats among states after each census."
+              ],
+              "key": "B",
+              "rationale": "Packing clusters rival voters into a small number of landslide districts (e.g., 85–100% partisan share), wasting their excess votes so the map-drawing party wins surrounding districts narrowly.",
+              "distractorNotes": {
+                "A": "Diluting opposing voters thinly across multiple districts describes cracking, not packing.",
+                "C": "Respecting compact county boundaries is a nonpartisan redistricting criterion, not partisan packing.",
+                "D": "Packing manipulates geographic district boundaries rather than regulating individual voter turnout.",
+                "E": "Redistributing seats among states based on census population counts is reapportionment, not packing."
+              },
+              "topics": [
+                "HG.4.GERRYMANDERING_INTERNAL_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "hg-u4-mc10",
+              "prompt": "When a coastal region possessing offshore oil reserves, a distinct regional language, and higher per-capita income than the interior demands its own regional parliament and fiscal autonomy from the national capital, which political process is underway?",
+              "choices": [
+                "Supranational integration pooling sovereign currency control across neighboring countries.",
+                "Centripetal unification standardizing a single national school curriculum across all provinces.",
+                "Neocolonial extraction transferring domestic offshore wells to a former European empire.",
+                "Devolution driven by combined economic inequality and regional ethno-linguistic identity.",
+                "Reapportionment adjusting census weights after interstate highway infrastructure opens."
+              ],
+              "key": "D",
+              "rationale": "Devolution transfers governing powers from a central state to subnational regions, commonly triggered by ethnic/linguistic distinctiveness, physical separation, and economic resentment.",
+              "distractorNotes": {
+                "A": "Supranationalism shifts power upward above the nation-state, whereas devolution transfers power downward to regions.",
+                "B": "Demands for regional autonomy are centrifugal/devolutionary pressures rather than centralizing centripetal forces.",
+                "C": "The conflict is an internal center-versus-region struggle inside one state rather than external neocolonialism.",
+                "E": "Reapportionment updates seat counts arithmetically rather than transferring legislative autonomy to a restive region."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL"
+              ]
+            },
+            {
+              "id": "hg-u4-mc11",
+              "prompt": "Which development operates primarily as a centripetal force strengthening cohesion within a diverse country?",
+              "choices": [
+                "Equitable national rail links, inclusive civic institutions, and shared public schools.",
+                "Severe economic disparities leaving peripheral ethnic provinces without paved roads or clinics.",
+                "State bans outlawing minority languages in local schools.",
+                "Rugged mountain chains isolating frontier provinces from the national capital for half the year.",
+                "Sectarian political militias competing for territorial control across provincial checkpoints."
+              ],
+              "key": "A",
+              "rationale": "Centripetal forces unify a state's population and territory through inclusive governance, shared civic symbols, equitable economic opportunity, and integrating transport infrastructure.",
+              "distractorNotes": {
+                "B": "Uneven regional investment fuels resentment and separatism—a classic centrifugal force.",
+                "C": "Suppressing minority languages provokes cultural alienation and centrifugal resistance.",
+                "D": "Physical fragmentation hinders state integration and communication, acting as a centrifugal barrier.",
+                "E": "Armed sectarian factions actively fracture state sovereignty and operate as extreme centrifugal forces."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL"
+              ]
+            },
+            {
+              "id": "hg-u4-mc12",
+              "prompt": "When several sovereign countries join a supranational economic union that establishes a shared single currency, tariff-free internal borders, and binding environmental courts, what fundamental political trade-off do member states accept?",
+              "choices": [
+                "They abolish national parliaments and provincial borders.",
+                "They ban all non-member trade and cross-border commuters.",
+                "They restore separate national currencies to cut tariffs.",
+                "They transfer 12-nm territorial seas to landlocked allies.",
+                "They gain wider market scale and clout by ceding partial domestic policy autonomy."
+              ],
+              "key": "E",
+              "rationale": "Supranational organizations deliver economies of scale, trade efficiency, and collective diplomatic weight in exchange for relinquishing partial national sovereignty over tariffs, regulations, or currency.",
+              "distractorNotes": {
+                "A": "Supranational member states remain sovereign countries; they pool specific competencies without disappearing.",
+                "B": "Unions like the EU trade heavily worldwide and actively promote internal labor mobility among members.",
+                "C": "Joining a shared currency area specifically replaces independent national currencies and monetary policies.",
+                "D": "Maritime sovereignty under UNCLOS remains anchored to coastal baselines even inside trade unions."
+              },
+              "topics": [
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ]
+            },
+            {
+              "id": "hg-u4-mc13",
+              "prompt": "A narrow sea passage less than 25 nautical miles wide carries nearly one-third of global seaborne petroleum shipments and is bordered by politically rival coastal states. What geopolitical term best identifies this waterway?",
+              "choices": [
+                "An inland buffer zone demilitarized under a continental mountain treaty.",
+                "A strategic maritime chokepoint vulnerable to blockade or shipping disruption.",
+                "A landlocked exclave detached geographically from its governing mainland state.",
+                "A forward capital intentionally relocated inland to stimulate interior frontier growth.",
+                "A perceptual shatterbelt created exclusively by shifting river deltas inside one country."
+              ],
+              "key": "B",
+              "rationale": "A chokepoint is a narrow strategic waterway (strait or canal) through which high volumes of global energy, food, or naval traffic must pass, giving nearby states disproportionate geopolitical leverage.",
+              "distractorNotes": {
+                "A": "The passage is a congested maritime shipping lane rather than a terrestrial mountain buffer.",
+                "C": "An exclave is a detached land parcel, whereas a narrow vital sea corridor is a chokepoint.",
+                "D": "A forward capital (like Brasília or Abuja) is a relocated seat of government, not a shipping strait.",
+                "E": "Chokepoints are narrow strategic maritime corridors (e.g., Strait of Hormuz, Strait of Malacca) vital to global trade."
+              },
+              "topics": [
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS",
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-u4-mc14",
+              "prompt": "Which practice best illustrates neocolonialism in contemporary global political economy?",
+              "choices": [
+                "A newly independent republic joins a regional free-trade zone alongside neighboring peer states.",
+                "A coastal empire formally annexes overseas islands under direct military colonial governors.",
+                "Foreign firms and creditors sway former colonies through debt and extractive deals.",
+                "A domestic parliament devolves municipal transit funding to democratically elected mayors.",
+                "A sovereign nation nationalizes local parks to protect endangered migratory wetland birds."
+              ],
+              "key": "C",
+              "rationale": "Neocolonialism describes indirect control over politically independent (often formerly colonized) states through asymmetric trade terms, foreign debt, corporate resource extraction, and cultural or diplomatic pressure.",
+              "distractorNotes": {
+                "A": "Voluntary peer-level regional cooperation differs from asymmetric external economic dominance.",
+                "B": "Direct formal territorial conquest and colonial governors represent classical colonialism, not neocolonialism.",
+                "D": "Internal municipal decentralization is devolution rather than external economic leverage.",
+                "E": "Domestic conservation management exercises internal sovereignty rather than external neocolonial control."
+              },
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY",
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ]
+            },
+            {
+              "id": "hg-u4-mc15",
+              "prompt": "When rapid regional economic collapse and ethnic nationalism fractured Yugoslavia during the 1990s into several smaller independent countries (Slovenia, Croatia, Bosnia, Serbia, and others), which political geography term describes this breakup?",
+              "choices": [
+                "Supranationalism, as independent republics merge their parliaments into one federation.",
+                "Irredentism, as a maritime empire expands peacefully through overseas trade treaties.",
+                "Gerrymandering, as local legislatures redraw equal-population voting precincts internally.",
+                "Balkanization, as a larger multinational state fragments into smaller, often rival states.",
+                "Reapportionment, as census agencies update provincial representation every ten years."
+              ],
+              "key": "D",
+              "rationale": "Balkanization describes the fragmentation of a larger state or region into smaller, often mutually hostile political units along ethnic, linguistic, or religious fault lines.",
+              "distractorNotes": {
+                "A": "Supranationalism unites states into larger cooperative blocs—the opposite of territorial breakup.",
+                "B": "Irredentism refers to claiming co-ethnic territory across borders, not peaceful maritime trade treaties.",
+                "C": "Gerrymandering manipulates electoral district boundaries inside a state rather than breaking the state apart.",
+                "E": "Reapportionment adjusts seat counts within an intact country rather than dissolving sovereignty."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all seven parts (a–g) of the free-response question clearly using exact AP® Human Geography terminology and scale-of-analysis precision. Total: 7 raw points.",
+          "items": [
+            {
+              "id": "hg-u4-fr1",
+              "type": "FR1S",
+              "topics": [
+                "HG.4.GERRYMANDERING_INTERNAL_GOVERNANCE",
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL"
+              ],
+              "prompt": "Refer to the legislative redistricting proposals for State R (Plan 1 and Plan 2) above. Each of the 25 precincts has equal population, and every district contains exactly 5 contiguous precincts.",
+              "stimulusId": "hg-u4-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the number of legislative seats won by Party M and by Party N under Plan 1 AND under Plan 2. Show the district-by-district count for Plan 2.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly states Plan 1 yields 3 seats for Party M and 2 seats for Party N, whereas Plan 2 yields 2 seats for Party M and 3 seats for Party N (with Plan 2 districts verified: two 5M–0N districts and three N-majority districts: 1M–4N, 2M–3N, 2M–3N)."
+                    }
+                  ],
+                  "answer": "Plan 1 yields 3 seats for Party M (columns 1–3, each 5M–0N) and 2 seats for Party N (columns 4–5, each 0M–5N). Plan 2 yields 2 seats for Party M (Districts 1 and 2, each 5M–0N) and 3 seats for Party N (District 3: 1M–4N; District 4: 2M–3N; District 5: 2M–3N).",
+                  "steps": [
+                    "Plan 1: 3 pure M columns + 2 pure N columns = 3M, 2N (exact 60%/40% proportionality).",
+                    "Plan 2: Columns 1 & 2 pack 10 M voters into 2 M seats (5M–0N each). Remaining 5 M and 10 N precincts split into three contiguous districts: top-right (1M, 4N), middle (2M, 3N), bottom (2M, 3N) -> N wins 3 seats despite holding only 40% of votes."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the specific gerrymandering technique illustrated in Columns 1 and 2 of Plan 2 AND the complementary technique applied to Column 3 of Plan 2.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies packing in Columns 1 and 2 (concentrating 10 Party M precincts into two 100% M districts) AND cracking in Column 3 (splitting the remaining 5 Party M precincts across three Party N-majority districts)."
+                    }
+                  ],
+                  "answer": "Columns 1 and 2 illustrate packing (concentrating Party M voters into two lopsided 5–0 districts to waste surplus M votes), while Column 3 illustrates cracking (splitting the remaining 5 Party M precincts thinly across three districts dominated by Party N).",
+                  "steps": [
+                    "Packing = concentrating rival voters into overwhelming landslide seats (Columns 1–2).",
+                    "Cracking = dispersing remaining rival voters as helpless minorities across multiple districts (Column 3)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Distinguish between reapportionment and redistricting in a representative democracy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately distinguishes reapportionment (recalculating the number of legislative seats assigned to each state/region after a census) from redistricting (redrawing the geographic boundaries of individual voting districts to maintain equal population)."
+                    }
+                  ],
+                  "answer": "Reapportionment reallocates the total number of legislative seats among states or regions based on decennial census population changes. Redistricting is the subsequent process of redrawing the physical geographic boundaries of individual voting districts within a state so each district contains roughly equal population.",
+                  "steps": [
+                    "Reapportionment = seat count allocation across states/regions.",
+                    "Redistricting = boundary line drawing of districts inside a state."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain ONE consequence of partisan gerrymandering like Plan 2 for democratic representation or electoral competitiveness at the local scale.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid consequence such as mismatched seat-to-vote outcomes (minority party winning a legislative majority), noncompetitive 'safe' districts lowering voter turnout or incentivizing ideological polarization, or diluting minority-community voting strength."
+                    }
+                  ],
+                  "answer": "Plan 2 allows Party N to win 60% of legislative seats (3 of 5) with only 40% of statewide voters, undermining proportional representation. Additionally, creating hyper-safe packed districts reduces general-election competition and can depress voter turnout among residents whose votes are effectively wasted.",
+                  "steps": [
+                    "Cite the 60% seats vs. 40% votes distortion in Plan 2.",
+                    "Explain the impact on accountability, competitiveness, or voter efficacy."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe ONE institutional reform governments use to limit partisan gerrymandering during redistricting.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete reform such as independent nonpartisan redistricting commissions, strict compactness/contiguity and respect-for-municipal-boundaries rules, judicial oversight, or multi-member proportional representation."
+                    }
+                  ],
+                  "answer": "Several jurisdictions transfer map-drawing authority from partisan legislatures to independent citizens' redistricting commissions required to follow neutral geographic criteria—such as compactness, contiguity, and keeping existing county or city communities intact.",
+                  "steps": [
+                    "Name an institutional reform (e.g., independent commission or strict compactness/proportional rules).",
+                    "Describe how it curbs partisan line-drawing."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain how a federal system of governance can reduce centrifugal political tensions in a state with geographically clustered partisan or ethnic minorities.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that federalism grants subnational regional governments constitutional authority over local policies (education, policing, language, local budgets), allowing clustered minority groups meaningful self-rule without seceding from the national state."
+                    }
+                  ],
+                  "answer": "In a federal system, constitutional powers are shared with regional or provincial governments, allowing geographically concentrated cultural or political minorities to govern local schools, taxation, and cultural policies themselves—reducing alienation and lessening centrifugal pressure for secession.",
+                  "steps": [
+                    "Define shared national/subnational authority in federalism.",
+                    "Connect local self-governance to lower centrifugal grievance."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE potential centrifugal risk that persists even inside a federal state when regional boundaries align closely with ethnic or economic divides.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that aligning provincial borders with distinct ethnic or wealthy resource regions can strengthen regional nationalism, deepen tax-redistribution disputes between richer and poorer provinces, or supply regional institutions that organize secessionist movements."
+                    }
+                  ],
+                  "answer": "When federal provincial borders reinforce distinct ethnic identities or uneven resource wealth, regional parliaments can become institutional platforms for separatist mobilization, while wealthier provinces may resent subsidizing poorer regions—intensifying devolutionary demands.",
+                  "steps": [
+                    "Link overlapping provincial borders and ethnic/economic divides to regional identity mobilization or fiscal resentment.",
+                    "Connect to continued devolution or separatist tension."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

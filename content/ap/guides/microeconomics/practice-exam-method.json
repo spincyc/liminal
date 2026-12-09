@@ -1,0 +1,119 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "mic-guides-author",
+  "summary": "Evidence-based protocol for running full-length AP® Microeconomics practice exams A and B: simulating exam conditions with a four-function calculator, cold re-attempts before viewing keys, categorizing every missed point by unit and error mechanism, and routing each error directly to targeted reviews and workshops.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "exam-simulation",
+      "title": "Simulating exam day accurately",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A practice exam reveals genuine weak spots only when taken under realistic timing and tool constraints. Taking it open-note or with a graphing calculator masks formula-recall gaps that surface on exam day."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Block 2 hours 20 minutes in one quiet sitting: 70 minutes for Section I (60 MC), a 10-minute break, and 60 minutes for Section II (10-minute reading period + 50 minutes writing and graphing on unlined paper).",
+            "Use ONLY a four-function calculator and zero reference sheets.",
+            "While taking Section I, put a small star beside any question where you guessed between two options—even if you happen to get it right, a lucky guess belongs in your review log.",
+            "Before opening the answer key, estimate your raw score out of 60 (Section I) and out of 20 (Section II) to calibrate your self-assessment accuracy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cold-rework-and-routing",
+      "title": "Cold rework and action-oriented error routing",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Rework missed questions cold before reading the rationale",
+          "text": "When scoring Section I, mark which numbers you missed WITHOUT reading the rationale or distractor notes yet. Close the key and re-solve every missed item from scratch. Only after attempting a cold fix should you read the explanation and rubric.",
+          "conditions": [
+            "Cold rework forces active retrieval, which builds far stronger exam recall than passively nodding along to an answer key."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Routing every microeconomics error type to a specific next action",
+          "head": [
+            "Error cause",
+            "Diagnostic symptom",
+            "Immediate next task"
+          ],
+          "rows": [
+            [
+              "Formula recall gap",
+              "Forgot midpoint denominator, 1/2 triangle factor, or MRP = MP × MR",
+              "Drill the formula table cold in Key graphs and formulas, then redo 5 checks."
+            ],
+            [
+              "Graph-labeling slip",
+              "Missed dashed coordinates, swapped DWL direction, or omitted MR < D",
+              "Redraw the complete graph on blank paper 3 times from memory against the FR workshop guide."
+            ],
+            [
+              "Model confusion",
+              "Applied competitive P = MC to monopoly, or lump-sum shift to MC",
+              "Complete the matching retrieval Unit review cold before re-testing with a Mixed set."
+            ],
+            [
+              "Arithmetic / four-function error",
+              "Right setup, wrong subtraction or multiplication under time pressure",
+              "Write every intermediate total (TC, TR, Q_t) on paper before touching the four-function calculator."
+            ],
+            [
+              "Pacing stall",
+              "Ran out of time on the last 8 MC or Question 3 Short FR",
+              "Practice timed 23-minute Mixed sets and strictly enforce 25 / 12.5 / 12.5 FR splits."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Remember: Liminal practice exams report raw points only (out of 60 MC and 20 FR) by section and by unit. Never attempt to convert Liminal raw tallies into 1–5 scores; track improvement directly through higher raw point totals and fewer repeated error causes between Practice exam A and Practice exam B."
+        },
+        {
+          "type": "check",
+          "id": "mic-practice-exam-method-c1",
+          "prompt": "After scoring Practice exam A, you notice you missed 5 of 11 Unit 4 MC questions (mostly confusing natural-monopoly fair-return vs. socially optimal pricing) and lost 3 points on Question 1 because your side-by-side market and firm graphs lacked a horizontal price connector and shift arrow. What are your next two concrete study steps?",
+          "hint": "Route each error directly to the matching unit review and FR workshop guide rather than vaguely rereading notes.",
+          "answer": "(1) Work Unit 4 review cold (especially natural-monopoly checks and summary rules) before taking Mixed set 1. (2) Study the Cost Curves and Market Structures FR workshop guide and practice redrawing side-by-side market/firm graphs cleanly under timing.",
+          "steps": [
+            "Route Unit 4 conceptual/pricing misses directly to review-u4 cold checks.",
+            "Route side-by-side graphing/labeling losses directly to fr-cost-curves-and-market-structures guide + timed set."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Score Practice exam A",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Key graphs and formulas guide",
+              "ref": "guide:key-graphs-and-formulas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

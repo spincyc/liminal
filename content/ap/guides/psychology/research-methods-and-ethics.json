@@ -1,0 +1,207 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "research-methods-and-ethics",
+  "kind": "strategy",
+  "title": "Research methods, statistics, and APA ethics across all five units",
+  "author": "psy-strategy-author",
+  "summary": "Core scientific-reasoning reference for AP® Psychology: experimental vs. correlational vs. quasi-experimental designs, sampling vs. assignment, descriptive and inferential statistics, correlation scatterplots, and APA ethical safeguards.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "psy-research-methods-and-ethics-g1",
+      "alt": "Three side-by-side scatterplots on 0 to 10 axes illustrating Pearson correlation: Positive sloping strongly upward with r = +0.92, Near-Zero randomly scattered with r = −0.02, and Negative sloping strongly downward with r = −0.94.",
+      "caption": "Direction and strength of linear association across positive, near-zero, and negative scatterplots."
+    }
+  ],
+  "sections": [
+    {
+      "id": "designs",
+      "title": "Research methods and causal boundaries",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing core psychological research methods tested in Section I and AAQ/EBQ prompts.",
+          "head": [
+            "Method",
+            "Core feature",
+            "Can establish causation?",
+            "Typical limitation"
+          ],
+          "rows": [
+            [
+              "True experiment",
+              "Active IV manipulation + random assignment of individuals to conditions",
+              "Yes (with control of confounds)",
+              "Lab settings can limit real-world ecological validity"
+            ],
+            [
+              "Quasi-experiment",
+              "Active IV manipulation WITHOUT individual random assignment (intact classes/schools)",
+              "No (preexisting group confounds)",
+              "Preexisting group differences may rival the IV"
+            ],
+            [
+              "Correlational study",
+              "Measures two or more quantitative variables naturally and computes r",
+              "No (third-variable & directionality limits)",
+              "Correlation never proves causation"
+            ],
+            [
+              "Naturalistic observation",
+              "Observes behavior unobtrusively in real settings without intervention",
+              "No (descriptive only)",
+              "Observer bias or Hawthorne reactivity if noticed"
+            ],
+            [
+              "Case study",
+              "In-depth clinical or behavioral portrait of one rare individual or group",
+              "No",
+              "Extremely low generalizability to broader populations"
+            ],
+            [
+              "Cross-sectional vs. Longitudinal",
+              "Cross-sectional tests different ages once; Longitudinal follows one cohort over time",
+              "Descriptive developmental tracking",
+              "Cross-sectional risks cohort effects; longitudinal risks selective attrition"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Never confuse random sampling with random assignment",
+          "text": "Random sampling draws participants representatively from a target population so results GENERALIZE outward (external validity). Random assignment sorts already-recruited participants by chance into experimental vs. control groups so preexisting differences balance out and allow CAUSAL conclusions (internal validity).",
+          "conditions": [
+            "A psychology lab experiment using 60 college volunteers randomly assigned to two groups has strong internal validity but weak external generalizability.",
+            "A nationally stratified random telephone survey has strong external generalizability but cannot prove cause and effect."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "Descriptive statistics, normal distributions, correlation, and p-values",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-research-methods-and-ethics-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Essential statistical concepts tested without a calculator.",
+          "head": [
+            "Concept",
+            "What it tells you",
+            "Key exam interpretation"
+          ],
+          "rows": [
+            [
+              "Mean, Median, Mode",
+              "Measures of central tendency",
+              "In positively skewed distributions (right tail), Mode < Median < Mean; use Median when outliers skew the mean."
+            ],
+            [
+              "Range & Standard Deviation (SD)",
+              "Measures of variability/spread",
+              "Larger SD means individual observations scatter more widely around the mean."
+            ],
+            [
+              "Normal distribution (Empirical Rule)",
+              "Symmetric bell curve around Mean ± SD",
+              "Approximately 68% within ±1 SD, 95% within ±2 SD, and 99.7% within ±3 SD (e.g., IQ Mean 100, SD 15 → 85–115 is ~68%)."
+            ],
+            [
+              "Pearson correlation (r)",
+              "Linear direction (+/−) and strength (−1.00 to +1.00)",
+              "Strength equals |r|; r = −0.85 is stronger than r = +0.60; r near 0 means no linear relationship."
+            ],
+            [
+              "Statistical significance (p-value)",
+              "Probability of observing a difference at least this large by random chance if no true effect exists",
+              "p < 0.05 is the standard threshold for statistical significance; p > 0.05 means results are nonsignificant (not reliable evidence of an effect)."
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Seven volunteers complete a spatial puzzle in 10, 12, 12, 14, 16, 18, and 30 minutes. Compute the mean, median, mode, and range, and explain which central-tendency statistic best summarizes typical completion time.",
+          "answer": "Mean = 16 min, Median = 14 min, Mode = 12 min, Range = 20 min. The median (14 min) best summarizes typical performance because the 30-minute outlier pulls the mean upward.",
+          "steps": [
+            "Sum = 10 + 12 + 12 + 14 + 16 + 18 + 30 = 112; Mean = 112 / 7 = 16 min.",
+            "Ordered 4th value of 7 = Median = 14 min; most frequent = Mode = 12 min; Range = 30 − 10 = 20 min.",
+            "Because Mode (12) < Median (14) < Mean (16), the distribution is positively skewed by the outlier 30."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": "APA ethical guidelines for human and animal research",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Institutional Review Board (IRB) review: independent ethics committee evaluates human study protocols before recruitment begins (IACUC reviews animal welfare protocols).",
+            "Informed consent: participants (or legal guardians for minors) receive clear information about procedures, risks, and benefits before agreeing freely to participate.",
+            "Right to withdraw: volunteers must remain free to stop participating or withdraw data at any time without penalty or coercion.",
+            "Protection from physical and psychological harm: researchers minimize distress, monitor safety, and avoid unnecessary discomfort.",
+            "Confidentiality: personal identities and sensitive responses are coded anonymously and stored securely so private data cannot be traced to individuals.",
+            "Deception and debriefing: limited deception is permissible only when scientifically necessary and minimal-risk, and MUST be followed promptly by thorough debriefing explaining the true hypotheses and restoring well-being."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quick-checks",
+      "title": "Quick research and ethics self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "psy-research-methods-and-ethics-c1",
+          "see": "designs",
+          "prompt": "A principal tests a new study-hall schedule by assigning all 9th-grade homerooms on the East Hallway to silent study and all 9th-grade homerooms on the West Hallway to group study. Why is this a quasi-experiment rather than a true experiment?",
+          "hint": "Check whether individual students were sorted randomly across conditions.",
+          "answer": "Because preexisting intact hallway homerooms were assigned as whole blocks without random assignment of individual students, preexisting differences between hallways (such as honors tracking or teachers) can confound the outcome.",
+          "steps": [
+            "Active IV manipulation is present (silent vs. group study), but random assignment of individuals is absent → quasi-experiment."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-research-methods-and-ethics-c2",
+          "see": "ethics",
+          "prompt": "In a study examining stress reactivity, volunteers are falsely told their peer partner disliked their speech so researchers can measure heart-rate spikes. Which two APA guidelines are directly triggered by this procedure?",
+          "hint": "Consider honesty beforehand and restoring participant understanding and calm afterward.",
+          "answer": "Deception (which requires IRB justification and minimal risk) and mandatory prompt debriefing (immediately revealing the false peer feedback so participants leave without lasting emotional distress or harm).",
+          "steps": [
+            "Name deception + prompt debriefing + protection from psychological harm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Article Analysis Question (AAQ) workshop guide",
+              "ref": "guide:fr-article-analysis"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practise Mixed set 3",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

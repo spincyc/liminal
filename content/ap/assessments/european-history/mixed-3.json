@@ -1,0 +1,497 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Migration, Culture, and Twentieth-Century Upheaval",
+  "author": "eh-mixed-author",
+  "directions": "Timed mixed multiple-choice practice set spanning multiple AP® European History periods and themes: 20 stimulus-based four-choice questions in 20 minutes. No calculator is permitted. Record raw points by unit only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "eh-mixed-3-f1",
+      "alt": "Grouped bar chart titled European Overseas Emigration by Origin Region (1851–1910) in millions per decade: Northwestern Europe (UK, DE, IE) stays steady at 2.4M, 2.7M, 2.9M, and 3.3M; Southern and Eastern Europe (IT, AH, RU) surges from 0.2M (1851–60) and 0.5M (1871–80) to 3.0M (1891–1900) and 7.2M (1901–1910).",
+      "caption": "Illustrative historical migration estimates of European overseas emigrants by source region, 1851–1910."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-mixed-3-s1",
+      "title": "Visual Data: European Overseas Emigration by Origin Region (1851–1910)",
+      "text": "Note: Illustrative historical demographic estimates comparing overseas emigration volumes from Northwestern Europe versus Southern and Eastern Europe across four decades.",
+      "figureIds": [
+        "eh-mixed-3-f1"
+      ]
+    },
+    {
+      "id": "eh-mixed-3-s2",
+      "title": "Liminal Historical Summary: Nicolaus Copernicus, On the Revolutions of the Heavenly Spheres (1543)",
+      "text": "Context: Nicolaus Copernicus, Polish canon and astronomer, Frombork and Nuremberg, 1543.\n\nDedicated cautiously to Pope Paul III, Copernicus's treatise proposed a mathematical heliocentric model placing the Sun at the center of the planetary system—like a central lamp illuminating the entire cosmos from a royal throne while Earth and the other planets revolve around it."
+    },
+    {
+      "id": "eh-mixed-3-s3",
+      "title": "Liminal Historical Summary: Treaty of Tordesillas (1494) & Hugo Grotius, Mare Liberum (1609)",
+      "text": "Context: Iberian maritime diplomacy (1494) and Dutch legal response (1609).\n\nLiminal historical summary: Shortly after Columbus's first Atlantic voyage, Spain and Portugal negotiated the Treaty of Tordesillas (1494) to divide overseas spheres of exploration and navigation between the two Catholic crowns. By 1600, Protestant Dutch and English jurists—notably Hugo Grotius in Mare Liberum ('The Free Sea,' 1609)—challenged Iberian oceanic monopolies, asserting that the open seas belong to all nations for commerce."
+    },
+    {
+      "id": "eh-mixed-3-s4",
+      "title": "Liminal Historical Summary: Reform Act of 1832 & Repeal of the Corn Laws (1846)",
+      "text": "Context: Parliamentary legislation enacted in Westminster, Great Britain, 1832 and 1846.\n\n- Great Reform Act (1832): Eliminated 'rotten boroughs' controlled by landed patrons, awarded Commons seats to booming northern industrial cities like Manchester and Birmingham, and widened voting to roughly one in five adult men (propertied middle class).\n- Corn Laws Repeal (1846): Led by Robert Peel amid the Irish Famine and Anti-Corn Law League agitation, Parliament abolished protective tariffs on imported grain, inaugurating decades of British free trade."
+    },
+    {
+      "id": "eh-mixed-3-s5",
+      "title": "Liminal Illustrative Historical Summary: Nazi Racial Ideology, Kristallnacht (1938), and the Holocaust (1941–1945)",
+      "text": "Note: Original Liminal historical summary of the escalating stages of Nazi antisemitic persecution.\n\n- 1933–1935: Civil-service expulsions, economic boycotts, and the Nuremberg Laws (1935) stripped German Jews of citizenship and banned intermarriage.\n- November 1938 (Kristallnacht): Coordinated Nazi pogroms across Germany and annexed Austria burned synagogues, smashed thousands of Jewish shops, killed dozens, and sent 30,000 Jewish men to concentration camps.\n- 1939–1945: Wartime conquest of Poland and the USSR placed millions of Eastern European Jews under Nazi control, escalating from walled ghettos and mobile Einsatzgruppen massacres to industrialized gas chambers at Auschwitz-Birkenau, Belzec, Sobibor, and Treblinka."
+    },
+    {
+      "id": "eh-mixed-3-s6",
+      "title": "Liminal Illustrative Historical Summary: Existentialism, Vatican II, and Postwar European Culture (1945–1970)",
+      "text": "Note: Original Liminal overview of postwar philosophical, religious, and artistic trends in Western Europe.\n\n- Existentialism: Shaped by WWII occupation and moral collapse, French thinkers Jean-Paul Sartre and Albert Camus argued that 'existence precedes essence'—in an absurd universe lacking preordained meaning, individuals bear radical freedom and responsibility for their moral choices.\n- Second Vatican Council (Vatican II, 1962–1965): Convened by Pope John XXIII to renew the Catholic Church for the modern world, Vatican II replaced mandatory Latin Mass with vernacular liturgies, encouraged ecumenical dialogue with Protestants and Jews, and affirmed religious liberty."
+    },
+    {
+      "id": "eh-mixed-3-s7",
+      "title": "Liminal Historical Summary: Peace of Augsburg vs. Edict of Nantes (1555–1598)",
+      "text": "Context: Sixteenth-century Europe produced contrasting institutional frameworks for containing confessional civil war.\n\nLiminal historical comparison: In the fragmented Holy Roman Empire, the 1555 Peace of Augsburg relied on territorial uniformity decided by each prince (cuius regio, eius religio), whereas in centralized France, Henry IV's 1598 Edict of Nantes granted a minority faith (Huguenots) protected civil worship and fortified garrison towns within a single Catholic kingdom."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-mixed-3-mc01",
+              "prompt": "What dramatic regional shift in European overseas emigration is shown in the bar chart between 1851–1860 and 1901–1910?",
+              "choices": [
+                "Southern and Eastern European emigration overtook the northwest.",
+                "Northwestern European emigration fell to nearly zero after 1880.",
+                "Total European emigration shrank by half between 1891 and 1910.",
+                "Southern and Eastern Europe sent more emigrants overseas in 1851 than Britain."
+              ],
+              "key": "A",
+              "rationale": "While Northwestern European emigration stayed steady around 2.4M–3.3M per decade, emigration from Italy, Austria-Hungary, and Russia leaped from 0.2M (1851–60) to 7.2M (1901–10)—more than double Northwestern flows.",
+              "distractorNotes": {
+                "B": "Northwestern European emigration actually edged upward from 2.4M (1851–60) to 3.3M (1901–10).",
+                "C": "Combined decadal emigration surged sharply from 5.9M (1891–1900) to 10.5M (1901–1910).",
+                "D": "In 1851–1860 Northwestern Europe sent twelve times as many emigrants as Southern and Eastern Europe (2.4M vs. 0.2M)."
+              },
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES",
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-mixed-3-s1"
+            },
+            {
+              "id": "eh-mixed-3-mc02",
+              "prompt": "Which combination of economic and political pressures drove the 7.2 million emigration surge from Italy, Austria-Hungary, and Russia between 1901 and 1910?",
+              "choices": [
+                "Forced deportation of wealthy factory owners from northern Germany",
+                "Complete abolition of transatlantic passenger steamships after 1895",
+                "Rural poverty, demographic growth, Russian pogroms, and cheaper steamships",
+                "Severe labor shortages inside southern Italian industrial mega-factories"
+              ],
+              "key": "C",
+              "rationale": "Rapid population growth outpacing agrarian jobs in southern Italy and Austria-Hungary, antisemitic Russian pogroms and May Laws, and cheap steel steamship tickets propelled millions to the Americas.",
+              "distractorNotes": {
+                "A": "The surge came overwhelmingly from poor peasants, artisans, and persecuted minorities in Southern and Eastern Europe, not rich German industrialists.",
+                "B": "Cheaper, faster steel steamships and rail links made mass transatlantic migration far more affordable after 1880.",
+                "D": "Southern Italy remained overwhelmingly rural and impoverished rather than suffering industrial factory labor shortages."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES",
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-mixed-3-s1"
+            },
+            {
+              "id": "eh-mixed-3-mc03",
+              "prompt": "Why did emigration from Britain and Germany remain relatively steady (rather than exploding like Italy's) after 1890?",
+              "choices": [
+                "British and German workers lacked access to Atlantic steamship ports.",
+                "Both countries suffered catastrophic crop failures wiping out half their people.",
+                "Domestic industrial cities and rising wages absorbed more local workers.",
+                "Britain and Germany barred overseas migration for citizens after 1885."
+              ],
+              "key": "C",
+              "rationale": "As German Second Industrial factories and British urban services expanded vigorously after 1880—alongside Bismarckian social insurance—fewer workers felt forced to emigrate abroad.",
+              "distractorNotes": {
+                "A": "Liverpool, Southampton, Hamburg, and Bremen were among Europe's busiest transatlantic passenger ports.",
+                "B": "Neither Britain nor Germany suffered catastrophic population collapse in the 1890s.",
+                "D": "Both Britain and Germany permitted free overseas migration through busy ports like Liverpool, Hamburg, and Bremen."
+              },
+              "topics": [
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "eh-mixed-3-s1"
+            },
+            {
+              "id": "eh-mixed-3-mc04",
+              "prompt": "Which ancient cosmological system did Copernicus's sun-centered model directly overturn?",
+              "choices": [
+                "Albert Einstein's twentieth-century general theory of relativity",
+                "Sir Isaac Newton's mathematical law of universal gravitation",
+                "William Harvey's experimental model of blood circulation",
+                "Ptolemaic-Aristotelian geocentric crystalline spheres"
+              ],
+              "key": "D",
+              "rationale": "Copernicus replaced Ptolemy's complex earth-centered epicycles with a heliocentric system—later refined into elliptical orbits by Johannes Kepler and empirically supported by Galileo's telescope.",
+              "distractorNotes": {
+                "A": "Einstein's relativity belonged to the early twentieth century, over three centuries after 1543.",
+                "B": "Newton published Principia in 1687—nearly 150 years AFTER Copernicus—building upon and mathematically explaining Copernican heliocentrism.",
+                "C": "William Harvey worked in seventeenth-century human anatomy, not planetary astronomy."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-mixed-3-s2"
+            },
+            {
+              "id": "eh-mixed-3-mc05",
+              "prompt": "Why did Johannes Kepler's laws of planetary motion (1609–1619)—built on Tycho Brahe's meticulous data—solve a major weakness in Copernicus's original 1543 model?",
+              "choices": [
+                "Kepler proved the sun orbited a stationary Earth in twenty-four hours.",
+                "Kepler proved planets trace elliptical orbits at varying speeds.",
+                "Kepler abandoned mathematical astronomy in favor of literary poetry.",
+                "Kepler argued that planets remained motionless relative to distant stars."
+              ],
+              "key": "B",
+              "rationale": "Copernicus had clung to ancient Greek assumptions of uniform circular orbits (still needing epicycles); Kepler showed that elliptical orbits with changing orbital speeds matched Brahe's precise observations cleanly.",
+              "distractorNotes": {
+                "A": "Kepler staunchly confirmed Copernican heliocentrism rather than returning to geocentrism.",
+                "C": "Kepler formulated three precise mathematical laws governing planetary distances and orbital periods.",
+                "D": "Kepler analyzed exact planetary velocities around the sun, proving continuous non-uniform motion."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-mixed-3-s2"
+            },
+            {
+              "id": "eh-mixed-3-mc06",
+              "prompt": "Why did the Catholic Church condemn heliocentrism far more sharply in 1616–1633 (against Galileo) than when Copernicus published in 1543?",
+              "choices": [
+                "Galileo had converted to Calvinism and raised an army in Florence.",
+                "The Council of Trent had not yet met when Galileo faced trial in 1633.",
+                "Counter-Reformation vigilance and Galileo's polemics alarmed Rome.",
+                "Copernicus had written his treatise in popular Italian to mock Pope Paul III."
+              ],
+              "key": "C",
+              "rationale": "Copernicus published cautiously in dense Latin with a preface framing heliocentrism as a mere calculating device, whereas Galileo wrote witty Italian dialogues claiming physical truth during post-Tridentine Counter-Reformation battles over scriptural authority.",
+              "distractorNotes": {
+                "A": "Galileo remained a devout Catholic who argued scripture and nature could never truly contradict each other.",
+                "B": "The Council of Trent concluded in 1563—seventy years before Galileo's 1633 trial—hardening Catholic oversight over biblical interpretation.",
+                "D": "Copernicus wrote in scholarly Latin and dedicated his book respectfully to Pope Paul III; it was Galileo who published in popular Italian."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-mixed-3-s2"
+            },
+            {
+              "id": "eh-mixed-3-mc07",
+              "prompt": "What explains why Portuguese rather than Spanish became the dominant European language of Brazil?",
+              "choices": [
+                "Portugal defeated Spain in the 1588 Armada and annexed New Spain.",
+                "The Dutch Republic transferred Brazil to Lisbon in 1648.",
+                "The 1494 Tordesillas meridian placed eastern South America in Portugal's zone.",
+                "Columbus accidentally sailed under a Portuguese charter to Rio de Janeiro."
+              ],
+              "key": "C",
+              "rationale": "Shifted westward at Portugal's insistence in 1494, the Tordesillas line intersected South America's eastern bulge—allowing Pedro Alvares Cabral to claim Brazil for Portugal in 1500.",
+              "distractorNotes": {
+                "A": "Spain retained Mexico and nearly all of Spanish America; England—not Portugal—defeated the 1588 Spanish Armada.",
+                "B": "Portuguese settlers actually expelled a temporary Dutch occupation from northeastern Brazil in 1654.",
+                "D": "Columbus sailed under the Castilian crown of Ferdinand and Isabella and landed in the Caribbean, not Brazil."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "stimulusId": "eh-mixed-3-s3"
+            },
+            {
+              "id": "eh-mixed-3-mc08",
+              "prompt": "Why did Dutch jurist Hugo Grotius write Mare Liberum ('The Free Sea') in 1609?",
+              "choices": [
+                "To justify Dutch entry into Portuguese-claimed Asian trade",
+                "To call for immediate abolition of chartered joint-stock companies.",
+                "To persuade the Dutch Republic to dismantle its overseas merchant fleet.",
+                "To defend Spain's exclusive right to ban foreign ships from the Pacific."
+              ],
+              "key": "A",
+              "rationale": "Hired by the Dutch East India Company (VOC) after seizing a Portuguese treasure ship, Grotius argued that natural law made open oceans free to all navigators—providing legal ammunition for Dutch commercial expansion in Asia.",
+              "distractorNotes": {
+                "B": "Grotius wrote in defense of the VOC—the world's most powerful chartered joint-stock company.",
+                "C": "Grotius championed expanding Dutch maritime trade across Asia rather than disarming Dutch shipping.",
+                "D": "Grotius wrote explicitly to CHALLENGE Portuguese and Spanish papal/Tordesillas claims to closed oceanic monopolies."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES",
+                "EH.3.MERCANTILISM_GLOBAL_TRADE"
+              ],
+              "stimulusId": "eh-mixed-3-s3"
+            },
+            {
+              "id": "eh-mixed-3-mc09",
+              "prompt": "How did European overseas empires in Asia generally differ from Spanish and Portuguese empires in the Americas between 1500 and 1700?",
+              "choices": [
+                "Spain built tiny coastal trading forts in Mexico and Peru.",
+                "Asian empires collapsed rapidly from European smallpox within two decades.",
+                "Europeans conquered Ming China and Mughal India by 1550.",
+                "Coastal trading posts in Asia contrasted with inland conquest in America"
+              ],
+              "key": "D",
+              "rationale": "Facing populous, militarily formidable, disease-immune empires in Asia (Ming/Qing China, Mughal India, Tokugawa Japan), Europeans relied mainly on fortified coastal trading posts until the late eighteenth century, whereas demographic collapse enabled sweeping territorial conquest in the Americas.",
+              "distractorNotes": {
+                "A": "Spanish conquistadors toppled the Aztec and Inca empires and governed vast inland viceroyalties across Mexico and Peru.",
+                "B": "Asian populations shared Eurasian immunities to Old World pathogens, avoiding the catastrophic epidemic collapse seen in the Americas.",
+                "C": "Ming/Qing China and Mughal India remained powerful sovereign land empires controlling inland territory throughout 1500–1700."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "stimulusId": "eh-mixed-3-s3"
+            },
+            {
+              "id": "eh-mixed-3-mc10",
+              "prompt": "Which social class gained the most immediate political and economic benefit from the paired 1832 Reform Act and 1846 Corn Laws repeal?",
+              "choices": [
+                "Urban industrial manufacturers and the commercial middle class",
+                "British women winning seats in the House of Commons in 1846",
+                "Unpropertied urban factory hands gaining universal suffrage in 1832",
+                "Rural aristocratic estate owners seeking high grain prices"
+              ],
+              "key": "A",
+              "rationale": "The 1832 Reform Act gave industrial cities parliamentary voice and enfranchised bourgeois men, who then spearheaded the Anti-Corn Law League to lower bread costs and wage pressure by repealing agricultural tariffs in 1846.",
+              "distractorNotes": {
+                "B": "British women remained disenfranchised nationally until 1918 and 1928.",
+                "C": "The 1832 property threshold deliberately excluded most urban industrial workers, sparking the Chartist movement.",
+                "D": "Landed Tory aristocrats fiercely opposed both rotten-borough abolition and Corn Laws repeal, which undercut domestic grain rents."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-mixed-3-s4"
+            },
+            {
+              "id": "eh-mixed-3-mc11",
+              "prompt": "What political effect did repealing the Corn Laws in 1846 have on Britain's traditional Conservative (Tory) Party?",
+              "choices": [
+                "It united landed Tories behind radical Marxist socialism.",
+                "It split Conservatives over free trade, boosting Whig-Liberal governance.",
+                "It forced Britain to raise agricultural tariffs to 100% by 1850.",
+                "It led Parliament to restore absolute Stuart kingship in 1848."
+              ],
+              "key": "B",
+              "rationale": "Conservative Prime Minister Robert Peel broke with his own landed protectionist backbenchers (led by Benjamin Disraeli) to pass repeal with Whig votes—splitting the Tories until Disraeli rebuilt them in the 1860s–1870s.",
+              "distractorNotes": {
+                "A": "Landed Tories were staunch agrarian protectionists hostile to radical socialism.",
+                "C": "Britain adhered to unilateral free trade for over eighty years until the 1930s Great Depression.",
+                "D": "Parliamentary supremacy remained unchallenged throughout Queen Victoria's constitutional reign."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-mixed-3-s4"
+            },
+            {
+              "id": "eh-mixed-3-mc12",
+              "prompt": "How did Britain's pattern of gradual parliamentary reform compare with political change in France between 1815 and 1871?",
+              "choices": [
+                "Neither Britain nor France expanded male voting rights before 1914.",
+                "France kept one unbroken constitutional monarchy from 1815 to 1914.",
+                "Britain experienced four violent revolutions toppling monarchs between 1830 and 1871.",
+                "Britain reformed incrementally via Parliament, while France swung across regimes."
+              ],
+              "key": "D",
+              "rationale": "While Britain navigated industrialization through successive parliamentary statutes (1832, 1867, 1884), France experienced the 1830 July Revolution, 1848 Second Republic, Louis-Napoleon's Second Empire (1852), and the 1870–1871 Third Republic and Paris Commune.",
+              "distractorNotes": {
+                "A": "France enacted universal male suffrage in 1848, and Britain expanded male voting broadly in 1867 and 1884.",
+                "B": "France overthrew monarchs in 1830 and 1848, saw Napoleon III fall in 1870, and established the Third Republic.",
+                "C": "Britain experienced zero armed regime-toppling revolutions across the entire nineteenth century."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-mixed-3-s4"
+            },
+            {
+              "id": "eh-mixed-3-mc13",
+              "prompt": "What does the 1933–1945 progression summarized above demonstrate about how the Nazi Holocaust unfolded?",
+              "choices": [
+                "Nazi racial persecution targeted Jewish citizens living inside western Germany.",
+                "Escalating legal exclusion and pogroms culminated in wartime genocide.",
+                "Nazi policies softened into peaceful toleration once World War II began in 1939.",
+                "Extermination camps were built and operating across Germany in 1933."
+              ],
+              "key": "B",
+              "rationale": "Persecution escalated cumulatively—from legal disenfranchisement (1935 Nuremberg Laws) and forced emigration/terror (1938 Kristallnacht) to wartime mass shootings in Poland/USSR and systematic industrialized death camps after 1941.",
+              "distractorNotes": {
+                "A": "The vast majority of Holocaust victims were Polish, Soviet, Hungarian, and other European Jews across Nazi-occupied Europe.",
+                "C": "The outbreak of WWII and the 1941 invasion of the Soviet Union radically accelerated mass murder into the 'Final Solution.'",
+                "D": "Early 1933 concentration camps held primarily political opponents; industrialized extermination camps like Treblinka and Auschwitz-Birkenau operated from 1941–1942 onward."
+              },
+              "topics": [
+                "EH.8.WORLD_WAR_II_HOLOCAUST"
+              ],
+              "stimulusId": "eh-mixed-3-s5"
+            },
+            {
+              "id": "eh-mixed-3-mc14",
+              "prompt": "Which other marginalized populations were also targeted for systematic murder or sterilization under Nazi racial ideology alongside six million European Jews?",
+              "choices": [
+                "Senior military generals captured from Western Allied air forces",
+                "Exclusive economic elites from neutral Switzerland and Sweden",
+                "Leaders of Italy's Fascist Party allied with Nazi Berlin",
+                "Roma, disabled people, Soviet prisoners of war, Poles, and dissidents"
+              ],
+              "key": "D",
+              "rationale": "Driven by pseudo-scientific racial 'hygiene' and Lebensraum conquest, the Nazi state killed hundreds of thousands of Roma (Porajmos), murdered disabled Germans under the T4 program, starved over three million Soviet POWs, and targeted LGBTQ+ people, Jehovah's Witnesses, and Slavic civilians.",
+              "distractorNotes": {
+                "A": "Western Allied airmen generally received Geneva Convention POW treatment far better than Nazi racial targets and Soviet POWs.",
+                "B": "Switzerland and Sweden remained neutral outside Nazi occupation.",
+                "C": "Fascist Italy was Germany's Axis partner until Italy's 1943 armistice."
+              },
+              "topics": [
+                "EH.8.WORLD_WAR_II_HOLOCAUST"
+              ],
+              "stimulusId": "eh-mixed-3-s5"
+            },
+            {
+              "id": "eh-mixed-3-mc15",
+              "prompt": "Which international legal document adopted by the United Nations in December 1948 directly responded to the atrocities of the Holocaust?",
+              "choices": [
+                "The 1938 Munich Agreement transferring the Czech Sudetenland",
+                "The UN Universal Declaration of Human Rights and Genocide Pact",
+                "The 1885 General Act of the Berlin Conference partitioning Africa",
+                "The 1919 Treaty of Versailles imposing German war-guilt reparations"
+              ],
+              "key": "B",
+              "rationale": "Confronted by the unprecedented horrors of Nazi extermination camps and Nuremberg evidence, the UN General Assembly adopted both the Convention on the Prevention and Punishment of the Crime of Genocide and the Universal Declaration of Human Rights in December 1948.",
+              "distractorNotes": {
+                "A": "The Munich Agreement was a pre-WWII appeasement pact signed in 1938.",
+                "C": "The Berlin Conference General Act governed nineteenth-century colonial partition in Africa.",
+                "D": "The Treaty of Versailles followed World War I in 1919, twenty-nine years earlier."
+              },
+              "topics": [
+                "EH.8.POSTWAR_DISPLACEMENT_RECKONING"
+              ],
+              "stimulusId": "eh-mixed-3-s5"
+            },
+            {
+              "id": "eh-mixed-3-mc16",
+              "prompt": "Why did Jean-Paul Sartre's and Albert Camus's existentialism resonate powerfully with young Europeans immediately after 1945?",
+              "choices": [
+                "Fascism, wartime collaboration, and destruction shattered moral certainties.",
+                "Europeans believed 1945 had proved Enlightenment optimism infallible.",
+                "Existentialism promised effortless wealth through Soviet five-year quotas.",
+                "Existentialism urged citizens to obey authoritarian states blindly without choice."
+              ],
+              "key": "A",
+              "rationale": "Emerging directly out of the moral dilemmas of Nazi occupation, the Holocaust, and nuclear dread, existentialism rejected passive excuses and insisted individuals forge authentic values through courageous action.",
+              "distractorNotes": {
+                "B": "Auschwitz, Hiroshima, and wartime collaboration deeply undermined complacent nineteenth-century faith in automatic human progress.",
+                "C": "Existentialism was a philosophical ethics of radical individual freedom and anxiety, not a Soviet economic doctrine.",
+                "D": "Existentialists explicitly denounced blind obedience ('bad faith'), demanding personal moral accountability."
+              },
+              "topics": [
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT"
+              ],
+              "stimulusId": "eh-mixed-3-s6"
+            },
+            {
+              "id": "eh-mixed-3-mc17",
+              "prompt": "How did the Second Vatican Council (1962–1965) mark a historic shift in the Roman Catholic Church's posture since the sixteenth-century Council of Trent?",
+              "choices": [
+                "It reinstated the Latin Tridentine Mass and banned dialogue with Protestants.",
+                "It restored the Index of Prohibited Books to censor democratic newspapers.",
+                "It abolished the papacy and merged the Vatican with European parliaments.",
+                "It adopted vernacular Mass, ecumenism, and religious liberty."
+              ],
+              "key": "D",
+              "rationale": "Whereas the 1545–1563 Council of Trent had standardized Latin liturgy and fortified doctrinal barriers against Protestantism, Vatican II embraced aggiornamento ('updating')—turning priests to face congregations in vernacular tongues and affirming interfaith dialogue.",
+              "distractorNotes": {
+                "A": "Standardizing the Latin Mass and combating heresy were core legacies of the Council of Trent, which Vatican II intentionally modernized.",
+                "B": "The Catholic Church formally abolished the Index of Prohibited Books right after Vatican II in 1966.",
+                "C": "Vatican II retained the papacy and episcopal hierarchy while increasing bishops' collegiality and lay participation."
+              },
+              "topics": [
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT"
+              ],
+              "stimulusId": "eh-mixed-3-s6"
+            },
+            {
+              "id": "eh-mixed-3-mc18",
+              "prompt": "Alongside Vatican II's modernization, what broader long-term religious trend reshaped Western European society between 1960 and the early twenty-first century?",
+              "choices": [
+                "Religious diversity vanished as non-Christian faiths disappeared from cities.",
+                "Steep secularization reduced regular church attendance across Western Europe.",
+                "Western European governments reinstated religious tests for parliamentary voting.",
+                "Church attendance climbed above 90% in Britain, France, and Sweden."
+              ],
+              "key": "B",
+              "rationale": "Rising postwar affluence, consumer youth culture, expanded welfare states, and changing family norms drove rapid secularization in Western Europe—even as postwar immigration simultaneously introduced growing Muslim, Hindu, and Sikh communities.",
+              "distractorNotes": {
+                "A": "Postcolonial and labor migration actually expanded Europe's religious pluralism substantially.",
+                "C": "Western European democracies maintained secular citizenship without religious voting tests.",
+                "D": "Weekly church attendance plunged dramatically across Britain, France, the Netherlands, and Scandinavia after the 1960s."
+              },
+              "topics": [
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT"
+              ],
+              "stimulusId": "eh-mixed-3-s6"
+            },
+            {
+              "id": "eh-mixed-3-mc19",
+              "prompt": "What explains why Henry IV's Edict of Nantes (1598) granted religious toleration inside a single kingdom whereas the 1555 Peace of Augsburg divided confession by principality?",
+              "choices": [
+                "France was a centralized monarchy, while the Empire was politically fragmented.",
+                "The Holy Roman Empire had already unified into a centralized republic by 1555.",
+                "France had zero Catholic citizens left after the 1572 St. Bartholomew's Massacre.",
+                "Henry IV was obeying a strict command from Habsburg King Philip II of Spain."
+              ],
+              "key": "A",
+              "rationale": "Because Valois/Bourbon France operated under one sovereign crown with scattered Huguenot minorities, peace required limited coexistence inside one realm; in the decentralized Holy Roman Empire, autonomous territorial princes each imposed regional uniformity.",
+              "distractorNotes": {
+                "B": "The Holy Roman Empire remained a decentralized patchwork of over 300 autonomous states, cities, and bishoprics.",
+                "C": "Roughly 90% of France remained Catholic; Huguenots were a powerful, concentrated ~7–10% minority.",
+                "D": "Philip II of Spain had actively intervened to block Henry IV and prevent any toleration of French Protestants."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-mixed-3-s7"
+            },
+            {
+              "id": "eh-mixed-3-mc20",
+              "prompt": "Which sixteenth-century Eastern European state practiced unusually broad noble religious toleration (Confederation of Warsaw, 1573) alongside France and the Dutch Republic?",
+              "choices": [
+                "Papal Rome hosting the Roman Inquisition and Index of Prohibited Books",
+                "Habsburg Spain enforcing the Alhambra Decree and royal Inquisition",
+                "Poland-Lithuania protecting Catholic and Protestant nobles",
+                "Tsarist Muscovy under Ivan IV imposing uniform Orthodox autocracy"
+              ],
+              "key": "C",
+              "rationale": "Facing a diverse nobility of Catholics, Lutherans, Calvinists, and Eastern Orthodox Christians, Poland-Lithuania's 1573 Warsaw Confederation guaranteed religious peace among nobles before seventeenth-century Counter-Reformation pressures narrowed it.",
+              "distractorNotes": {
+                "A": "Papal Rome spearheaded the Counter-Reformation defense of exclusive Catholic orthodoxy.",
+                "B": "Habsburg Spain enforced strict Catholic uniformity through the Spanish Inquisition and expulsions.",
+                "D": "Ivan IV ('the Terrible') consolidated Orthodox autocracy rather than pluralistic confessional toleration."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-mixed-3-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

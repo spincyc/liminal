@@ -1,0 +1,207 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Period 5: 1844–1877",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 5 (1844–1877): Manifest Destiny and the Mexican-American War, the 1850s collapse of sectional compromise, Civil War mobilization and emancipation, Congressional Reconstruction and the 13th–15th Amendments, and Redeemer rollback in 1877.",
+  "minutes": 50,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 5 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Sequence five major flashpoints between 1846 and 1860 that destroyed sectional compromise over western slavery, explaining briefly why each escalated tensions.",
+          "hint": "Wilmot Proviso (1846) -> Compromise of 1850/Fugitive Slave Act -> Kansas-Nebraska Act (1854) -> Dred Scott (1857) -> John Brown/1860 Election.",
+          "answer": "(1) Wilmot Proviso (1846) proposed banning slavery in Mexican Cession lands, splitting Congress sectionally. (2) Compromise of 1850's strict Fugitive Slave Act enraged Northerners (Uncle Tom's Cabin). (3) Kansas-Nebraska Act (1854) repealed 36°30', triggering Bleeding Kansas and birthing the Republican Party. (4) Dred Scott (1857) denied Black citizenship and declared Congress powerless to ban territorial slavery. (5) John Brown's 1859 raid and Lincoln's purely Northern 1860 electoral win triggered Deep South secession.",
+          "steps": [
+            "Keep exact chronological order (1846 -> 1850 -> 1854 -> 1857 -> 1859–60).",
+            "Explain each event's direct escalatory trigger."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Explain why the Emancipation Proclamation (1863) was a pivotal military and diplomatic turning point—and clarify its exact legal boundary.",
+          "hint": "Distinguish states in rebellion vs. loyal border states; note Black enlistment and blocking British intervention.",
+          "answer": "Issued as a commander-in-chief war measure after Antietam, the Emancipation Proclamation freed enslaved people specifically inside Confederate-held areas in active rebellion (sparing loyal border states like Kentucky and Maryland). Strategically, it deterred antislavery Britain and France from recognizing the Confederacy and opened Union ranks to nearly 200,000 Black soldiers and sailors.",
+          "steps": [
+            "State the exact geographic/legal scope.",
+            "Connect directly to Union manpower and European diplomacy."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "State the core constitutional guarantee added by each of the three Reconstruction Amendments (13th, 14th, and 15th) and name the key federal laws or agencies supporting them.",
+          "hint": "13th = abolition; 14th = birthright citizenship/equal protection; 15th = race-neutral male suffrage; Freedmen's Bureau, Civil Rights Act 1866, Enforcement Acts.",
+          "answer": "Thirteenth Amendment (1865): abolished slavery nationwide (except as punishment for crime). Fourteenth Amendment (1868): overturned Dred Scott via birthright citizenship, due process, and equal protection binding on states. Fifteenth Amendment (1870): barred states from denying suffrage based on race, color, or previous servitude. Backed by the Freedmen's Bureau, Civil Rights Act of 1866, 1867 Military Reconstruction Acts, and 1870–71 Enforcement Acts.",
+          "steps": [
+            "Define all three amendments precisely.",
+            "Pair with at least two supporting federal laws or agencies."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain four distinct forces that brought Congressional Reconstruction to an effective close by 1877.",
+          "hint": "Economic dependence (sharecropping), violent terror (KKK), judicial retreat (Cruikshank/Slaughter-House), and Northern fatigue/Compromise of 1877.",
+          "answer": "(1) Without land redistribution, freedpeople were bound by debt-heavy sharecropping and crop liens. (2) White-supremacist paramilitaries (KKK, Red Shirts) terrorized Black and Republican voters. (3) Supreme Court rulings (Slaughter-House 1873, Cruikshank 1876) narrowed federal Fourteenth Amendment enforcement. (4) The Panic of 1873 sapped Northern political will, culminating in the Compromise of 1877 withdrawing remaining federal troops.",
+          "steps": [
+            "Cover economic, violent, judicial, and political factors cleanly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 5 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Contrast Abraham Lincoln's and Andrew Johnson's approaches to Presidential Reconstruction against Congressional (Radical) Reconstruction (1865–1868).",
+          "hint": "Compare lenient pardons and Black Codes against veto overrides, Military Reconstruction, and Johnson's impeachment.",
+          "answer": "Lincoln's 10% Plan and Johnson's even more lenient pardons quickly restored ex-Confederate elites who passed restrictive Black Codes. Outraged Congressional Republicans overrode Johnson's vetoes on the 1866 Civil Rights Act and Freedmen's Bureau, drafted the Fourteenth Amendment, divided the South into five military districts requiring Black male suffrage (1867), and impeached Johnson in 1868 (missing conviction by one Senate vote).",
+          "steps": [
+            "Contrast Presidential leniency with Congressional safeguards.",
+            "Cite Black Codes and 1867 Military Reconstruction."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "Identify three major domestic economic laws passed by the Union Congress during the Civil War (1861–1863) once Southern lawmakers had exited Washington.",
+          "hint": "Think western farms, transcontinental railroads, public universities, banking, and tariffs.",
+          "answer": "Homestead Act (1862, 160-acre western tracts), Pacific Railway Act (1862, transcontinental rail subsidies), Morrill Land-Grant Act (1862, funding agricultural/mechanical colleges), Morrill Tariff (1861), and Legal Tender / National Banking Acts.",
+          "steps": [
+            "Name three 1861–1863 Republican statutes.",
+            "Note how Southern absence finally cleared long-blocked national development bills."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 5: 1844–1877)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 5 (1844–1877) milestones from Manifest Destiny through Reconstruction.",
+          "head": [
+            "Milestone",
+            "Date",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Mexican-American War & Guadalupe Hidalgo",
+              "1846–1848",
+              "Added California and Southwest; Wilmot Proviso reopened slavery expansion battles"
+            ],
+            [
+              "Compromise of 1850 & Kansas-Nebraska Act",
+              "1850 / 1854",
+              "Fugitive Slave Act polarized North; repeal of 36°30' sparked Bleeding Kansas & GOP"
+            ],
+            [
+              "Dred Scott, Harpers Ferry & 1860 Election",
+              "1857–1860",
+              "Blocked territorial slavery bans; four-way split gave Lincoln 180 electoral votes -> secession"
+            ],
+            [
+              "Antietam, Emancipation, Gettysburg & Vicksburg",
+              "1862–1863",
+              "Shifted war to liberation, enrolled 200k Black troops, broke Confederate momentum"
+            ],
+            [
+              "13th, 14th, 15th Amendments & Reconstruction Acts",
+              "1865–1870",
+              "Created constitutional citizenship, equal protection, and biracial Southern governments"
+            ],
+            [
+              "Sharecropping, Cruikshank & Compromise of 1877",
+              "1866–1877",
+              "Economic debt, terror, narrow court rulings, and troop withdrawal restored Redeemer rule"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 5 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming the Emancipation Proclamation freed all enslaved people in the entire United States immediately.",
+          "fix": "It exempted loyal border states (KY, MD, MO, DE) and Union-occupied zones; permanent nationwide abolition arrived only upon ratification of the Thirteenth Amendment in December 1865."
+        },
+        {
+          "type": "trap",
+          "text": "Stating that the 1860 Republican platform demanded immediate abolition of slavery inside Southern states.",
+          "fix": "Lincoln and the 1860 Republican platform promised NOT to interfere with slavery where it already existed in the states, pledging strictly to halt its expansion into federal territories."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 5 complexity sentence weighing Reconstruction's legacy:",
+          "text": "Although white-supremacist violence, sharecropping debt, and the Compromise of 1877 dismantled biracial Southern governments in the short run, the Fourteenth and Fifteenth Amendments permanently embedded equal citizenship into the Constitution—creating the decisive legal architecture later wielded by the twentieth-century Civil Rights Movement."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 5 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why the Union's material advantages in 1860 did not produce an immediate Civil War victory in 1861–1862.",
+          "answer": "Despite holding 92% of industrial manufacturing and 71% of population and railroads, the Union had to conquer and occupy a vast Confederacy fighting defensively on familiar terrain with skilled initial commanders (Lee, Jackson). Only after tightening the Anaconda naval blockade, mobilizing total-war logistics, freeing enslaved labor, and applying relentless pressure under Grant and Sherman did Union material supremacy become decisive.",
+          "steps": [
+            "Acknowledge Union 1860 Census resource leads.",
+            "Balance against Confederate defensive geography and early tactical leadership."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "DBQ workshop guide",
+              "ref": "guide:fr-document-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

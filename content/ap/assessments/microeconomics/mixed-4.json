@@ -1,0 +1,495 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: tariffs, Lorenz curves, and cumulative synthesis",
+  "author": "mic-prep-author",
+  "directions": "This original Liminal mixed set interleaves 20 five-choice (A–E) questions across all six units of the Course for AP® Microeconomics at exam pace: 23 minutes, with a four-function calculator allowed and no formula sheet. Record raw points out of 20; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "mic-mixed-4-f1",
+      "alt": "Domestic steel beam market graph with Quantity from 0 to 60 tons and Price from $0 to $74. Domestic demand runs from (0, 70) through (30, 40), (40, 30), and (50, 20). Domestic supply runs from (0, 10) through (10, 20), (20, 30), and (30, 40). Horizontal lines sit at P_w = $20 and P_w + $10 = $30, with shaded central rectangle on [20, 40] and two shaded triangles on [10, 20] and [40, 50].",
+      "caption": "Domestic steel beam market under free trade and a $10 tariff"
+    },
+    {
+      "id": "mic-mixed-4-f2",
+      "alt": "Pre-tax and post-tax Lorenz curves on a 0 to 100 percent grid with dashed Equality line. Solid Pre-tax curve passes through (20, 5), (40, 10), (60, 20), and (80, 40). Dashed inward Post-tax curve passes through (20, 10), (40, 25), (60, 45), and (80, 70), with an inward arrow between them.",
+      "caption": "Lorenz curves before and after progressive tax reform"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 23,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 20 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-mixed-4-mc01",
+              "prompt": "Refer to the domestic steel beam market graph with world price P_w = $20 and a $10 import tariff raising domestic price to $30. How much tariff revenue does the government collect?",
+              "choices": [
+                "$100",
+                "$150",
+                "$200",
+                "$400",
+                "$600"
+              ],
+              "key": "C",
+              "rationale": "At the $30 tariff price, domestic demand is 40 tons and domestic supply is 20 tons, so imports equal 20 tons. Tariff revenue = $10 × 20 = $200.",
+              "distractorNotes": {
+                "A": "One hundred dollars is the combined deadweight loss of the two triangles, not government tariff revenue.",
+                "B": "One hundred fifty dollars is the increase in domestic producer surplus ($200 − $50), not tariff revenue.",
+                "D": "Multiplying $10 by pre-tariff imports (40 tons) overlooks that imports shrank to 20 tons.",
+                "E": "Six hundred dollars multiplies $10 by 60 tons rather than by post-tariff imports (40 − 20 = 20 tons)."
+              },
+              "topics": [
+                "MIC.2.INTERNATIONAL_TRADE_TARIFFS"
+              ],
+              "figureIds": [
+                "mic-mixed-4-f1"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc02",
+              "prompt": "Using the domestic steel beam market graph, what is the total deadweight loss created by the $10 per-ton import tariff?",
+              "choices": [
+                "$100",
+                "$150",
+                "$200",
+                "$300",
+                "$450"
+              ],
+              "key": "A",
+              "rationale": "The $10 tariff produces two DWL triangles: domestic overproduction on [10, 20] (0.5 × $10 × 10 = $50) and lost consumption on [40, 50] (0.5 × $10 × 10 = $50), totaling $100.",
+              "distractorNotes": {
+                "B": "One hundred fifty dollars is the gain in domestic producer surplus, which is a transfer from consumers rather than DWL.",
+                "C": "Two hundred dollars is tariff revenue (or double the DWL by omitting the 1/2 triangle factor).",
+                "D": "Adding tariff revenue ($200) and deadweight loss ($100) double-counts government revenue as lost welfare.",
+                "E": "Four hundred fifty dollars is total consumer surplus lost ($1,250 − $800), most of which transfers to domestic mills and government."
+              },
+              "topics": [
+                "MIC.2.INTERNATIONAL_TRADE_TARIFFS",
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS"
+              ],
+              "figureIds": [
+                "mic-mixed-4-f1"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc03",
+              "prompt": "Refer to the Lorenz curves before and after tax reform. By how much does the income share of the richest 20% of households change from the pre-tax curve to the post-tax curve?",
+              "choices": [
+                "It increases from 5% to 10% (a rise of 5 percentage points).",
+                "It decreases from 40% to 20% (a drop of 20 percentage points).",
+                "It increases from 40% to 70% (a rise of 30 percentage points).",
+                "It remains unchanged at 20% because every quintile contains 20% of households.",
+                "It decreases from 60% to 30% (a drop of 30 percentage points)."
+              ],
+              "key": "E",
+              "rationale": "Pre-tax, the bottom 80% earns 40%, leaving the richest 20% with 60%. Post-tax, the bottom 80% earns 70%, reducing the richest 20%'s share to 30%—a 30-percentage-point decline.",
+              "distractorNotes": {
+                "A": "Five percent rising to 10% tracks the POOREST 20% of households at x = 20, not the richest 20%.",
+                "B": "Pre-tax top quintile share is 100% − 40% = 60%, and post-tax share is 100% − 70% = 30%.",
+                "C": "The points (80, 40) and (80, 70) report the bottom 80%'s income share; the top 20% earns 100% minus those shares.",
+                "D": "Each quintile holds 20% of households, not 20% of income except along the line of perfect equality."
+              },
+              "topics": [
+                "MIC.6.INCOME_INEQUALITY_LORENZ_GINI"
+              ],
+              "figureIds": [
+                "mic-mixed-4-f2"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc04",
+              "prompt": "Using the Lorenz curves before and after tax reform, what are the exact pre-tax and post-tax Gini coefficients?",
+              "choices": [
+                "Pre-tax Gini = 0.20; post-tax Gini = 0.50.",
+                "Pre-tax Gini = 0.25; post-tax Gini = 0.10.",
+                "Pre-tax Gini = 0.50; post-tax Gini = 0.20.",
+                "Pre-tax Gini = 0.75; post-tax Gini = 0.60.",
+                "Pre-tax Gini = 0.25; post-tax Gini = 0.40."
+              ],
+              "key": "C",
+              "rationale": "Pre-tax trapezoid area under curve = 0.20 × (0.025 + 0.075 + 0.15 + 0.30 + 0.70) = 0.25 → A = 0.25 → Gini = 0.25/0.50 = 0.50. Post-tax area under curve = 0.40 → A = 0.10 → Gini = 0.10/0.50 = 0.20.",
+              "distractorNotes": {
+                "A": "This reverses the two curves: the inward post-tax curve is more equal (0.20) than the outward pre-tax curve (0.50).",
+                "B": "The values 0.25 and 0.10 are raw areas A before dividing by total triangle area 0.50.",
+                "D": "Both numbers overstate Gini; pre-tax area A is 0.25 (Gini = 0.50) and post-tax area A is 0.10 (Gini = 0.20).",
+                "E": "The values 0.25 and 0.40 are the areas UNDER the two Lorenz curves (area B), not the Gini coefficients A / 0.50."
+              },
+              "topics": [
+                "MIC.6.INCOME_INEQUALITY_LORENZ_GINI"
+              ],
+              "figureIds": [
+                "mic-mixed-4-f2"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc05",
+              "prompt": "A furniture workshop has daily fixed cost of $80. At 4 tables, total cost is $200. If the marginal cost of the 5th table is $35, what is the average variable cost (AVC) of producing 5 tables?",
+              "choices": [
+                "$31",
+                "$35",
+                "$40",
+                "$47",
+                "$155"
+              ],
+              "key": "A",
+              "rationale": "TC(5) = $200 + $35 = $235. Subtracting FC = $80 gives VC(5) = $155, so AVC(5) = $155 / 5 = $31.",
+              "distractorNotes": {
+                "B": "Thirty-five dollars is the marginal cost of the 5th table rather than average variable cost across all 5 tables.",
+                "C": "Forty dollars ($200/5) divides TC(4) by 5 instead of dividing VC(5) = $155 by 5.",
+                "D": "Forty-seven dollars ($235/5) is average TOTAL cost (ATC), including $16 of average fixed cost.",
+                "E": "One hundred fifty-five dollars is total variable cost for 5 tables before dividing by Q = 5."
+              },
+              "topics": [
+                "MIC.3.SHORT_RUN_COST_CURVES"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc06",
+              "prompt": "An imperfectly competitive drone maker hires a 2nd technician, raising output from 8 drones to 12 drones. To sell all 12 drones, the uniform selling price falls from $30 to $27. What is the marginal revenue product (MRP) of the 2nd technician?",
+              "choices": [
+                "$84",
+                "$108",
+                "$120",
+                "$240",
+                "$324"
+              ],
+              "key": "A",
+              "rationale": "TR(8) = 8 × $30 = $240; TR(12) = 12 × $27 = $324. Thus MRP = $324 − $240 = $84.",
+              "distractorNotes": {
+                "B": "Computing MP × P (4 × $27 = $108) forgets the $3 price reduction on the first 8 drones.",
+                "C": "Computing MP × old price (4 × $30 = $120) ignores both the lower price and price effect.",
+                "D": "Two hundred forty dollars is initial total revenue at 8 drones ($30 × 8), not ΔTR.",
+                "E": "Three hundred twenty-four dollars is total revenue at 12 drones ($27 × 12) without subtracting $240."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc07",
+              "prompt": "Which situation illustrates a positive production externality rather than a positive consumption externality?",
+              "choices": [
+                "Commuters choosing public bicycles reduce highway congestion for nearby drivers.",
+                "A petrochemical refinery releases sulfur fumes that damage nearby farms' crops.",
+                "Homeowners who buy fire extinguishers lower fire-spread risks to neighboring townhouses.",
+                "Students attending college gain skills that lower local crime and boost civic participation.",
+                "A commercial beekeeper's honey production pollinates nearby independent apple orchards for free."
+              ],
+              "key": "E",
+              "rationale": "Beekeeping is a production activity whose uncompensated pollination lowers neighboring orchards' costs, placing MSC below MPC (a positive production externality).",
+              "distractorNotes": {
+                "A": "Bicycle commuting is a consumption decision producing a positive consumption externality.",
+                "B": "Industrial sulfur emissions impose external harm (negative production externality, MSC > MPC).",
+                "C": "Buying and using fire extinguishers is a consumption choice generating spillover benefits (positive consumption externality).",
+                "D": "Education consumption by students creates a classic positive consumption externality (MSB > MPB)."
+              },
+              "topics": [
+                "MIC.6.EXTERNALITIES_PIGOUVIAN_POLICY"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc08",
+              "prompt": "Why does the competitive market supply curve slope upward in the short run?",
+              "choices": [
+                "Average fixed cost rises steadily whenever firms increase short-run factory output.",
+                "Consumers are willing to pay higher prices whenever firms advertise more heavily.",
+                "Government price floors force every competitive industry to charge rising prices.",
+                "Diminishing returns push MC upward as output grows, requiring higher prices.",
+                "Firms earn lower accounting profit when selling extra output at higher market prices."
+              ],
+              "key": "D",
+              "rationale": "A competitive firm's short-run supply is its MC curve above min AVC; because diminishing returns push MC upward as Q grows, firms supply larger quantities only at higher prices.",
+              "distractorNotes": {
+                "A": "Average fixed cost falls continuously as output grows and does not drive rising MC.",
+                "B": "Consumer willingness to pay shapes the demand curve, not the short-run supply curve.",
+                "C": "Upward-sloping supply reflects rising marginal production cost even in completely unregulated markets.",
+                "E": "Higher prices increase producer surplus and motivate firms to expand output along rising MC."
+              },
+              "topics": [
+                "MIC.3.PRODUCTION_DIMINISHING_RETURNS",
+                "MIC.2.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc09",
+              "prompt": "If a firm operating in long-run equilibrium of a perfectly competitive industry receives a permanent $2 per-unit production subsidy (granted to all firms in the industry), what happens in the long run in a constant-cost industry?",
+              "choices": [
+                "Short-run output falls because firms can earn normal profit while selling fewer units.",
+                "Entry expands market supply until price falls by $2 and economic profit returns to zero.",
+                "Price stays fixed at the original minimum ATC while every firm keeps a permanent $2 per-unit economic profit.",
+                "Market quantity remains unchanged because competitive demand is strictly vertical.",
+                "Firms exit the industry because the subsidy shifts average total cost upward by $2."
+              ],
+              "key": "B",
+              "rationale": "A $2 per-unit subsidy shifts every firm's MC and ATC down by $2. Entry shifts industry supply rightward until price falls by the full $2 to the new lower minimum ATC, restoring zero economic profit at higher industry output.",
+              "distractorNotes": {
+                "A": "Lower net marginal cost causes every firm to expand output along shifted MC.",
+                "C": "Short-run profits attract new entrants, expanding industry supply until price falls by the full $2 subsidy.",
+                "D": "Downward-sloping market demand expands equilibrium quantity as long-run price drops by $2.",
+                "E": "A per-unit subsidy shifts MC and ATC DOWNWARD by $2, attracting entry rather than exit."
+              },
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc10",
+              "prompt": "A software startup decides whether to add a 4th feature to its mobile app. The feature adds $14,000 in expected revenue and $11,500 in extra developer cost, while the startup already spent $60,000 building the base app. Should the startup add the 4th feature?",
+              "choices": [
+                "No, because the $2,500 net gain is too small to recover the $60,000 spent earlier.",
+                "Indeterminate, because marginal decisions always require knowing average fixed cost.",
+                "Yes, only if the firm can raise base app prices to cover the $60,000 fixed cost first.",
+                "No, because total cost ($71,500) far exceeds the feature's $14,000 incremental revenue.",
+                "Yes, because marginal benefit ($14,000) exceeds marginal cost ($11,500) by $2,500."
+              ],
+              "key": "E",
+              "rationale": "Ignoring the $60,000 sunk cost, the 4th feature yields MB = $14,000 > MC = $11,500, adding +$2,500 to profit.",
+              "distractorNotes": {
+                "A": "Any action with MB > MC improves the firm's bottom line by $2,500 regardless of prior sunk outlays.",
+                "B": "Marginal decisions compare incremental MB ($14,000) against incremental MC ($11,500), independent of AFC.",
+                "C": "Even without changing base prices, adding a feature with $14,000 MB > $11,500 MC raises profit by $2,500.",
+                "D": "The $60,000 base development cost is sunk and irrelevant to whether the 4th feature improves profit."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc11",
+              "prompt": "When an economy invests heavily in consumer entertainment today at the expense of replacing aging factory machinery (failing even to offset depreciation), how does its production possibilities curve change over time?",
+              "choices": [
+                "The PPC remains fixed permanently because depreciation does not affect output.",
+                "The PPC shifts inward as the net capital stock shrinks.",
+                "The economy moves strictly outward beyond its curve into the unattainable region.",
+                "The PPC rotates outward along the consumer-goods axis while capital capacity drops.",
+                "The PPC shifts rapidly outward because consumer spending expands long-run capacity."
+              ],
+              "key": "B",
+              "rationale": "When gross capital investment falls below depreciation, the nation's physical capital stock shrinks, shifting its future production possibilities curve inward.",
+              "distractorNotes": {
+                "A": "Net negative capital investment reduces physical capital available for future production, shifting the PPC inward.",
+                "C": "Under-investing in capital shrinks the frontier inward rather than unlocking unattainable combinations.",
+                "D": "Shrinking capital stock lowers productive potential across the economy rather than rotating outward.",
+                "E": "Consumer entertainment does not expand productive capital; failing to replace depreciating machines shrinks future capacity."
+              },
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc12",
+              "prompt": "If the price elasticity of supply of beachfront condo lots is +0.20, what happens to quantity supplied when condo lot prices rise by 25%?",
+              "choices": [
+                "5% increase",
+                "20% increase",
+                "25% increase",
+                "50% increase",
+                "125% increase"
+              ],
+              "key": "A",
+              "rationale": "Because E_s = %ΔQ_s / %ΔP, %ΔQ_s = E_s × %ΔP = 0.20 × 25% = +5%.",
+              "distractorNotes": {
+                "B": "Twenty percent confuses the elasticity value (0.20) with the resulting percentage quantity change.",
+                "C": "A 25% quantity rise would require unit-elastic supply (E_s = 1.00), not E_s = 0.20.",
+                "D": "Multiplying 25% by 2 uses E_s = 2.0 instead of E_s = 0.20.",
+                "E": "Dividing 25% by 0.20 inverts the formula instead of multiplying E_s × %ΔP."
+              },
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc13",
+              "prompt": "Which barrier to entry most directly sustains a pharmaceutical company's temporary legal monopoly over a newly invented insulin molecule?",
+              "choices": [
+                "A lump-sum environmental tax levied on rival chemical laboratories",
+                "Diseconomies of scale raising average cost sharply at large production volumes",
+                "A government-enforced patent granting exclusive production rights",
+                "Perfectly elastic consumer demand for brand-name prescription medications",
+                "Free entry and exit of generic manufacturers producing identical molecules"
+              ],
+              "key": "C",
+              "rationale": "Patents grant legal exclusivity for a defined term to reward R&D innovation, blocking generic imitation and sustaining temporary monopoly market power.",
+              "distractorNotes": {
+                "A": "Patents grant direct statutory exclusivity over the formula, constituting the classic legal entry barrier.",
+                "B": "Diseconomies of scale favor many small firms rather than sustaining a single monopolist.",
+                "D": "Horizontal demand removes all pricing power; patented medicines face downward-sloping, inelastic demand.",
+                "E": "Generic entry destroys monopoly pricing and pushes the market toward competition."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc14",
+              "prompt": "Why does a monopolistically competitive firm in short-run equilibrium sometimes earn positive economic profit, whereas in long-run equilibrium its economic profit is always zero?",
+              "choices": [
+                "Short-run fixed costs double automatically once a firm enters its second year of operation.",
+                "Product differentiation disappears completely in the long run, making every good identical.",
+                "Consumer tastes vanish in the long run so buyers refuse to pay above minimum AVC.",
+                "Low entry barriers let new rivals enter, shifting each incumbent's demand leftward.",
+                "Government regulators impose fair-return price caps on every monopolistically competitive shop."
+              ],
+              "key": "D",
+              "rationale": "Because entry barriers are low, positive short-run economic profits attract new differentiated competitors, shifting each existing firm's demand and MR leftward until D is tangent to ATC (profit = $0).",
+              "distractorNotes": {
+                "A": "Profit disappears because rival entry reduces each firm's demand share, not because fixed costs arbitrarily double.",
+                "B": "Products remain differentiated in the long run (D still slopes down), yet free entry eliminates economic profit.",
+                "C": "Buyers still value variety and pay P = ATC > MC in long-run equilibrium.",
+                "E": "Monopolistic competition is unregulated; market entry and exit naturally drive long-run profit to zero."
+              },
+              "topics": [
+                "MIC.4.MONOPOLISTIC_COMPETITION"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc15",
+              "prompt": "When a natural monopoly is regulated at the fair-return price (P = ATC) instead of being left unregulated, how do consumer surplus and deadweight loss change?",
+              "choices": [
+                "Consumer surplus decreases, and deadweight loss increases above the unregulated level.",
+                "Consumer surplus stays unchanged, while economic profit rises above the unregulated level.",
+                "Consumer surplus increases, and deadweight loss drops all the way to zero.",
+                "Consumer surplus drops to zero, and the firm shuts down immediately.",
+                "Consumer surplus increases, and deadweight loss decreases (though not to zero)."
+              ],
+              "key": "E",
+              "rationale": "Fair-return pricing reduces price from P_m down to P = ATC and expands output toward Q_so, increasing consumer surplus and shrinking—but not fully eliminating—deadweight loss.",
+              "distractorNotes": {
+                "A": "Fair-return pricing lowers price and increases quantity relative to unregulated monopoly, boosting CS and cutting DWL.",
+                "B": "Fair-return regulation cuts economic profit from positive down to zero while passing gains to consumers.",
+                "C": "Because falling ATC keeps ATC > MC, setting P = ATC still leaves P > MC and a residual deadweight loss.",
+                "D": "Zero economic profit is normal profit, so the firm stays open while consumers enjoy larger surplus."
+              },
+              "topics": [
+                "MIC.4.NATURAL_MONOPOLY_REGULATION"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc16",
+              "prompt": "In a two-firm oligopoly payoff matrix, suppose regulators threaten to fine Firm A $20 million ONLY if Firm A chooses High Price (reducing Firm A's High Price row payoffs by $20M). How can this targeted penalty alter the game?",
+              "choices": [
+                "It leaves all strategic incentives identical because fines never alter Nash equilibria.",
+                "It cuts High Price payoffs and can flip Firm A's dominant strategy or Nash outcome.",
+                "It alters Firm B's payoffs directly even if Firm B never chooses High Price.",
+                "It automatically raises Firm A's High Price payoffs by $20 million through tax incidence.",
+                "It converts the oligopoly into a perfectly competitive market with zero entry barriers."
+              ],
+              "key": "B",
+              "rationale": "Unlike an unconditional lump-sum tax, a fine contingent on one specific action (High Price) changes relative payoffs across rows and can flip Firm A's dominant strategy and the game's Nash equilibrium.",
+              "distractorNotes": {
+                "A": "Only uniform lump-sum fees across ALL cells leave incentives unchanged; action-specific penalties directly change best responses.",
+                "C": "The $20M fine alters Firm A's row payoffs directly, affecting Firm B only indirectly through Firm A's changed strategy.",
+                "D": "A penalty levied specifically on choosing High Price strictly subtracts $20M from Firm A's High Price payoffs.",
+                "E": "Targeted behavioral fines shift strategic choices inside the duopoly without removing entry barriers."
+              },
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc17",
+              "prompt": "A landscaping company currently uses lawn crews (MP_L = 16 yards/day, P_L = $80/day) and riding mowers (MP_K = 24 yards/day, P_K = $120/day). If mowing services sell competitively for $10 per yard, what is true about this input combination?",
+              "choices": [
+                "The firm should substitute crews for mowers until MP_L equals 24 yards/day.",
+                "It maximizes profit already because MP_L/P_L equals MP_K/P_K.",
+                "Cost is minimized now, AND hiring more of BOTH inputs increases profit.",
+                "The firm should hire fewer crews and fewer mowers because MRP/P exceeds 1.0.",
+                "It does not minimize cost because mowers have a higher marginal product than crews."
+              ],
+              "key": "C",
+              "rationale": "Check ratios: MP_L/P_L = 16/80 = 0.20 equals MP_K/P_K = 24/120 = 0.20 (least-cost holds!). Check profit max: MRP_L/P_L = (16×$10)/$80 = 2.0 > 1 and MRP_K/P_K = (24×$10)/$120 = 2.0 > 1, so expanding both inputs increases profit.",
+              "distractorNotes": {
+                "A": "Because MP_L/P_L already equals MP_K/P_K, reallocating between inputs at fixed output cannot reduce cost.",
+                "B": "MP_L/P_L = MP_K/P_K = 0.20 satisfies cost minimization, but MRP_L/P_L = $160/$80 = 2.0 > 1 (and MRP_K/P_K = $240/$120 = 2.0 > 1), so expanding both inputs raises profit.",
+                "D": "When MRP/P = 2.0 > 1, each extra dollar spent on inputs returns $2.00 in revenue, so hiring MORE raises profit.",
+                "E": "Both inputs deliver exactly 0.20 yards per dollar (16/80 = 24/120 = 0.20), so current cost IS minimized."
+              },
+              "topics": [
+                "MIC.5.LEAST_COST_INPUT_COMBINATION"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc18",
+              "prompt": "In a competitive labor market for electricians, suppose new cordless power tools double each electrician's marginal product of labor across the entire industry. How do the market equilibrium wage and employment of electricians change?",
+              "choices": [
+                "Both equilibrium wage and market employment fall because tools replace workers completely.",
+                "Market labor supply shifts rightward, lowering the equilibrium wage and raising employment.",
+                "Market wage stays fixed while every firm's horizontal MRC curve shifts downward.",
+                "Market labor demand shifts rightward, increasing both the equilibrium wage and market employment.",
+                "Market labor demand shifts leftward because firms need fewer electricians to finish jobs."
+              ],
+              "key": "D",
+              "rationale": "Higher MP_L raises MRP_L = MP_L × P at every worker count, shifting market labor demand rightward and increasing both equilibrium wage W* and employment L*.",
+              "distractorNotes": {
+                "A": "Complementary productivity-enhancing tools raise MP_L and boost demand for electricians.",
+                "B": "Higher worker productivity raises MRP_L = MP_L × P, shifting labor DEMAND rightward rather than labor supply.",
+                "C": "Rightward market labor demand bids the competitive equilibrium wage UPWARD, shifting each firm's MRC upward.",
+                "E": "Higher MP_L increases the revenue each worker generates, shifting MRP_L rightward (assuming elastic output demand or fixed product price)."
+              },
+              "topics": [
+                "MIC.5.COMPETITIVE_LABOR_MARKETS",
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc19",
+              "prompt": "Why do long-run economies of scale eventually give way to diseconomies of scale when a single organization grows without limit?",
+              "choices": [
+                "Total variable cost falls below total fixed cost once output passes minimum efficient scale.",
+                "Management bureaucracy and monitoring delays eventually outweigh specialization savings.",
+                "Short-run fixed rent becomes too expensive to spread across higher monthly output.",
+                "Consumer demand curves shift leftward whenever a firm constructs larger regional plants.",
+                "Diminishing marginal returns to labor set in because capital cannot be expanded in the long run."
+              ],
+              "key": "B",
+              "rationale": "Beyond constant returns to scale, coordinating vast hierarchies creates managerial friction, slow decisions, and agency problems that push long-run average total cost upward.",
+              "distractorNotes": {
+                "A": "Fixed costs do not exist in the long run; rising LRATC reflects management and coordination friction.",
+                "C": "In the long run all inputs (including rent/buildings) are variable; AFC does not cause diseconomies of scale.",
+                "D": "Diseconomies of scale reflect rising internal unit production costs (LRATC), not consumer demand shifts.",
+                "E": "Capital IS variable in the long run; diminishing marginal returns is strictly a short-run phenomenon."
+              },
+              "topics": [
+                "MIC.3.LONG_RUN_ECONOMIES_OF_SCALE"
+              ]
+            },
+            {
+              "id": "mic-mixed-4-mc20",
+              "prompt": "Why are pure public goods such as coastal storm levees typically funded by mandatory government taxation rather than voluntary private contributions?",
+              "choices": [
+                "Pure public goods are highly rivalrous, so private sellers run out of inventory immediately.",
+                "Mandatory taxes convert levees into excludable private goods with zero marginal cost.",
+                "Private engineering companies are legally incapable of building physical flood walls.",
+                "Non-excludability creates free riding, leaving voluntary private provision too low.",
+                "Residents place zero marginal benefit on storm protection unless forced to pay taxes."
+              ],
+              "key": "D",
+              "rationale": "Because non-payers cannot be excluded from storm protection once levees exist, voluntary contributions fail due to free riding; tax financing allows government to provide the efficient quantity where MSB = MSC.",
+              "distractorNotes": {
+                "A": "Pure public goods are non-rivalrous; protecting one home does not reduce flood protection for neighboring homes.",
+                "B": "Tax funding finances public provision without changing the physical non-excludability of the levee.",
+                "C": "Governments often hire private engineers to build levees; mandatory taxes solve the funding/free-rider problem.",
+                "E": "Residents value storm protection positively yet have individual incentives to withhold voluntary contributions."
+              },
+              "topics": [
+                "MIC.6.PUBLIC_COMMON_CLUB_GOODS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

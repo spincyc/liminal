@@ -1,0 +1,230 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Foundations of American Democracy",
+  "author": "usgov-review-author",
+  "summary": "Retrieval-first review of AP® U.S. Government Unit 1: natural rights and democratic models, Articles of Confederation weaknesses, Constitutional compromises, Federalist No. 10 vs. Brutus No. 1, Federalist No. 51 checks and balances, and federalism (McCulloch v. Maryland and United States v. Lopez).",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "usgov-review-u1-g1",
+      "alt": "Triangular diagram of Constitutional Separation of Powers and Checks and Balances showing the Legislative Branch (Congress, Article I), Executive Branch (President, Article II), and Judicial Branch (Federal Courts, Article III) connected by labeled check arrows: Congress overrides vetoes by 2/3, impeaches, controls budget, confirms judges, and creates lower courts; President vetoes bills and nominates judges; Federal Courts exercise judicial review and rule executive acts unconstitutional.",
+      "caption": "Constitutional checks and balances linking Articles I, II, and III."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these cold recall checks from memory before reading the summary sections below. Every missed check points directly to the section you should study."
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Contrast participatory, pluralist, and elite models of democracy by naming one real-world institutional example of each in the U.S. political system.",
+          "hint": "Think direct citizen ballots, competing organized groups, and indirect institutional filters.",
+          "answer": "Participatory democracy emphasizes direct citizen action (e.g., state ballot initiatives, town halls). Pluralist democracy operates through competing organized interest groups bargaining for policy (e.g., labor unions, business groups, civil-rights coalitions). Elite democracy filters power through specialized or indirect institutions (e.g., the Electoral College and appointed federal judges).",
+          "steps": [
+            "Match direct mass action -> participatory.",
+            "Match organized competing groups -> pluralist.",
+            "Match filtered or concentrated decision-making -> elite."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "List four major structural weaknesses of the Articles of Confederation and identify the Constitutional Convention compromises that addressed representation, slavery counts, and presidential selection.",
+          "hint": "Recall taxing, interstate commerce, executive/judiciary absence, and the 13-state amendment hurdle.",
+          "answer": "Articles weaknesses: (1) Congress could not levy direct taxes, (2) Congress could not regulate interstate or foreign commerce, (3) there was no separate executive or national judiciary, and (4) amendments required unanimous consent of all 13 states. Key 1787 compromises: Great (Connecticut) Compromise (bicameral Congress: proportional House + equal Senate), Three-Fifths Compromise (apportionment/taxation), Commerce/Slave Trade Compromise (no export taxes; slave trade protected until 1808), and the Electoral College.",
+          "steps": [
+            "Tie Shays' Rebellion to the Articles' lack of taxing and military enforcement capacity.",
+            "Pair each 1787 dispute with its exact compromise mechanism."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u1-c3",
+          "see": "traps-and-models",
+          "prompt": "Summarize the central clash between James Madison in Federalist No. 10 and the Anti-Federalist author of Brutus No. 1 over whether a large republic can protect liberty.",
+          "hint": "Compare Madison's 'extend the sphere' argument against Brutus's warnings about the Necessary & Proper and Supremacy Clauses.",
+          "answer": "In Federalist No. 10, Madison argued that factions are inevitable in liberty and that an extended large republic controls majority tyranny because competing interests dilute any single unjust faction. In Brutus No. 1, the Anti-Federalist countered that a vast republic detaches lawmakers from citizens and warned that the Necessary and Proper, Supremacy, and taxing clauses would swallow state governments and threaten individual liberty.",
+          "steps": [
+            "Federalist No. 10: large republic -> diverse factions check one another.",
+            "Brutus No. 1: small republic needed -> broad federal clauses erode state autonomy."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u1-c4",
+          "see": "what-to-know",
+          "prompt": "State the exact constitutional clauses and holdings of McCulloch v. Maryland (1819) and United States v. Lopez (1995), explaining how they point in opposite directions on federal power.",
+          "hint": "Pair Necessary & Proper + Supremacy against the Commerce Clause boundary.",
+          "answer": "McCulloch v. Maryland (1819) used the Necessary and Proper Clause and Supremacy Clause to uphold Congress's implied power to charter a national bank and bar states from taxing federal institutions—expanding national power. United States v. Lopez (1995) struck down the Gun-Free School Zones Act under the Commerce Clause because carrying a gun near a school is non-economic conduct—setting a judicial boundary protecting state police powers.",
+          "steps": [
+            "McCulloch = Necessary & Proper + Supremacy (expands federal reach).",
+            "Lopez = Commerce Clause limit (reaffirms federalism boundary)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 1 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "usgov-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "Congress attaches a condition requiring states to enforce a uniform distracted-driving law in order to keep 8% of federal highway funds. Classify this fiscal federalism tool and explain how it differs from both a block grant and an unfunded mandate.",
+          "hint": "Identify whether federal funds are provided and how narrow the federal strings are.",
+          "answer": "This is a conditional categorical grant (cross-cutting/crossover spending condition under the Spending Clause). Unlike a block grant, which gives states wide discretion across a broad policy sector with few strings, a categorical grant binds money to specific federal rules. Unlike an unfunded mandate, which compels state compliance while supplying zero federal dollars, this program uses federal highway funds as financial leverage.",
+          "steps": [
+            "Money + strict strings = categorical grant.",
+            "Money + broad flexibility = block grant.",
+            "Requirement + zero federal funding = unfunded mandate."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u1-c6",
+          "see": "traps-and-models",
+          "prompt": "How does Article V embed BOTH separation of powers / supermajority consensus AND constitutional federalism into amending the U.S. Constitution?",
+          "hint": "Recall the two-step numbers: proposal fraction vs. state ratification fraction.",
+          "answer": "Article V requires supermajority proposal (two-thirds vote in both chambers of Congress, or a national convention called by two-thirds of state legislatures) followed by federalist state ratification (three-fourths of the states—38 of 50—by state legislatures or state ratifying conventions), preventing transient simple majorities from altering fundamental rules unilaterally.",
+          "steps": [
+            "Proposal = 2/3 of both chambers (or 2/3 states convention).",
+            "Ratification = 3/4 of states (38 of 50)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core frameworks, compromises, and federalism",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing foundational Unit 1 documents and federalism landmarks.",
+          "head": [
+            "Source / Case",
+            "Core constitutional concept",
+            "Direction of authority"
+          ],
+          "rows": [
+            [
+              "Declaration of Independence (1776)",
+              "Natural rights, social contract, popular sovereignty",
+              "Power flows from consent of the governed"
+            ],
+            [
+              "Articles of Confederation (1781)",
+              "Confederal league; no taxing, commerce, executive, or courts",
+              "Sovereign states dominate a weak Congress"
+            ],
+            [
+              "Federalist No. 10 (1787)",
+              "Large representative republic controls majority factions",
+              "Supports stronger national republic"
+            ],
+            [
+              "Brutus No. 1 (1787)",
+              "Small decentralized republics keep lawmakers accountable",
+              "Defends state sovereignty and Bill of Rights"
+            ],
+            [
+              "Federalist No. 51 (1788)",
+              "Separation of powers, bicameralism, compound federalism",
+              "Mutual checks guard against tyranny"
+            ],
+            [
+              "McCulloch v. Maryland (1819)",
+              "Necessary & Proper Clause + Supremacy Clause",
+              "Expands implied federal authority"
+            ],
+            [
+              "United States v. Lopez (1995)",
+              "Commerce Clause does not cover non-economic school gun possession",
+              "Bounds federal power; protects state police power"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "usgov-review-u1-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 1 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that Madison wanted to 'eliminate factions' in Federalist No. 10.",
+          "fix": "Madison explicitly stated that removing the causes of faction destroys liberty; instead, an extended republic CONTROLS the harmful EFFECTS of faction through competing interests."
+        },
+        {
+          "type": "trap",
+          "text": "Mixing up separation of powers (dividing legislative, executive, and judicial functions) with federalism (dividing power vertically between national and state governments).",
+          "fix": "Keep axes clean: separation of powers = horizontal split across Articles I, II, and III; federalism = vertical split between federal government and the 50 states."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence linking Federalist No. 51 to an institutional check:",
+          "text": "In Federalist No. 51, Madison explains that pitting branch ambition against rival ambition guards liberty; Article I and II embed this check by granting the president the veto while empowering two-thirds of both congressional chambers to override it."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 1 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Compare why a state governor generally prefers a $500 million healthcare block grant over a $500 million categorical healthcare grant.",
+          "answer": "A block grant allows the state to tailor spending across local hospital, clinic, or preventative priorities with broad discretion, whereas a categorical grant binds the funds to narrow federal program categories and strict compliance rules.",
+          "steps": [
+            "State the defining fiscal feature of block grants (broad flexibility) versus categorical grants (narrow purpose + federal conditions).",
+            "Connect that difference directly to state autonomy under cooperative federalism."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Foundational documents & cases master guide",
+              "ref": "guide:foundational-documents-and-cases"
+            },
+            {
+              "label": "Mixed set 1 (20 MC)",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

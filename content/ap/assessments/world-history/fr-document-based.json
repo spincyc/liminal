@@ -1,0 +1,170 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "fr-document-based",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Document-Based Question (DBQ)",
+  "author": "wh-fr-author",
+  "directions": "Two full 7-document DBQ workshop exercises (120 minutes total—60 minutes per DBQ, including a 15-minute reading period for each packet). Each DBQ carries 7 raw points across seven atomic rubric criteria: Thesis (1), Contextualization (1), Document Description of >=3 docs (1), Document Argument Support using >=4 docs (1), Evidence Beyond Documents (1), HIPP Sourcing of >=2 docs (1), and Complexity (1). No calculator is permitted. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-fr-document-based-f1",
+      "alt": "Schematic map labeled Document 7 illustrating the four Mongol successor khanates (Golden Horde at Sarai, Ilkhanate at Tabriz/Baghdad, Chagatai Khanate at Samarkand/Kashgar, and Yuan Dynasty at Khanbaliq/Beijing) linked by bidirectional Yam postal relay arrows with paiza safe-conduct notes.",
+      "caption": "DBQ 1 Document 7: Schematic layout of the four Mongol khanates and Yam relay corridors (c. 1260–1350)."
+    },
+    {
+      "id": "wh-fr-document-based-f2",
+      "alt": "Grouped bar chart labeled Document 7 comparing Asian indentured and contract labor arrivals (1840–1910) in thousands by destination region: British Caribbean and Guianas (430 Indian / 18 Chinese), Mauritius and Natal (450 / 12), British Malaya and Straits (260 / 390), and Cuba and Peru (0 / 225).",
+      "caption": "DBQ 2 Document 7: Indian indentured and Chinese contract worker arrivals by destination region (1840–1910)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-fr-document-based-s1",
+      "title": "DBQ 1 Packet: The Mongol Empire and Cross-Eurasian Integration (c. 1200–1450)",
+      "text": "Carefully analyze Documents 1 through 7 below, including the schematic map in Document 7, before writing DBQ 1.\n\nDocument 1 — Adapted Historical Primary-Source Summary: Ata-Malik Juvayni, History of the World Conqueror (Persian administrator serving the Ilkhanate, c. 1260). \"When the Mongol armies besieged Nishapur and Merv in Khurasan, walls were leveled and countless inhabitants put to the sword—yet artisans skilled in weaving, metallurgy, and engineering were spared and transported eastward to serve imperial workshops, and once the sword was sheathed, cities along the highways revived rapidly under orderly taxation.\"\n\nDocument 2 — Public-Domain Excerpt: William of Rubruck, Journey to the Eastern Parts of the World (Franciscan friar visiting Mongke Khan at Karakorum, 1254; W.W. Rockhill Translation, 1900). \"At the court of the Great Khan, master goldsmith Guillaume Boucher of Paris builds mechanical silver fountains alongside Russian captives and Chinese clerks. Before the Khan himself, Nestorian Christians, Muslim scholars, and Buddhist monks conducted a formal public debate on scripture without violence, for the Khan declared that just as God gave different fingers to the hand, so He gave different paths to mankind.\"\n\nDocument 3 — Public-Domain Excerpt: Henry Yule's Translation (1871) of Marco Polo on Yuan China's Roadways and Merchants (c. 1298). \"To every foreign merchant carrying jewels, spices, or silk to Khanbaliq, the Great Khan grants safe lodging in suburban caravanserai separated by nation. Envoys bearing golden paiza tablets command fresh relay horses along paved highways planted with shade trees so travelers never lose their way in winter snow.\"\n\nDocument 4 — Adapted Historical Primary-Source Summary: Rashid al-Din, Compendium of Chronicles (Ilkhanate Vizier in Tabriz, c. 1307). \"Under Ghazan Khan's patronage in Tabriz, our imperial workshops assemble Persian, Chinese, Indian, and Frankish physicians and astronomers to compile the first truly universal history of Eurasian peoples and translate Chinese medical manuals on pulse diagnosis and agricultural handbooks into Persian.\"\n\nDocument 5 — Adapted Historical Primary-Source Summary: Novgorod First Chronicle (Russian Orthodox monastic record, 1238–1260s). \"For our sins, the Tatar host burned Vladimir and Suzdal and carried away captives into bondage. Year after year Mongol census takers number every household across Rus lands to exact heavy silver and fur tribute, though they leave our churches and monasteries exempt from levy.\"\n\nDocument 6 — Adapted Historical Primary-Source Summary: Gabriele de' Mussi, Account of the Siege of Caffa on the Black Sea (Italian notary, c. 1348). \"When Golden Horde besiegers surrounding the Genoese trading post of Caffa fell sick with deadly swellings, plague broke out inside the crowded port. Genoese galleys fleeing Caffa carried infected sailors and cargo rapidly to Messina, Genoa, and Venice, bringing sudden pestilence across the Mediterranean.\"\n\nDocument 7 — Visual Map (Visual Document): Examine the schematic map below illustrating the four Mongol khanates (Golden Horde, Ilkhanate, Chagatai, and Yuan Dynasty) linked by the Yam postal relay and overland trade corridors (c. 1260–1350).",
+      "figureIds": [
+        "wh-fr-document-based-f1"
+      ]
+    },
+    {
+      "id": "wh-fr-document-based-s2",
+      "title": "DBQ 2 Packet: Economic Demands, Imperial Policies, and Global Labor Migration (c. 1830–1914)",
+      "text": "Carefully analyze Documents 1 through 7 below, including the quantitative chart in Document 7, before writing DBQ 2.\n\nDocument 1 — Public-Domain Excerpt: British Parliamentary Correspondence on Colonial Sugar Estates After Emancipation (1837, Adapted Summary). \"Since the abolition of slavery across British Guiana, Trinidad, and Mauritius, emancipated freedmen have left harsh gang-labor estates for independent smallholdings. To preserve imperial sugar output and prevent estate bankruptcy, planters request immediate authorization to recruit five-year indentured laborers from Bengal and Madras under regulated colonial contracts.\"\n\nDocument 2 — Adapted Historical Primary-Source Summary: Testimony of an Indian Indentured Worker Before the Mauritius Royal Commission (1872). \"Recruiters in Bihar promised easy garden work and plentiful silver rupees across the sea. Upon landing, we cut sugarcane from dawn until dusk under strict pass laws; if sickness caused one missed day, magistrates deducted two days' wages ('double cut'). Yet after completing five years, many of us saved enough coin to lease small vegetable plots and send money back to our village.\"\n\nDocument 3 — Public-Domain Excerpt: Report of the Cuba Commission Sent by Qing China to Investigate Chinese Contract Workers (1874, Adapted Summary). \"Eight out of ten Chinese laborers interviewed on Cuban sugar plantations testified they were deceived or coerced into signing eight-year contracts in Macau. Bound by debt extensions and flogging, they endured conditions scarcely better than enslaved Africans, prompting Qing envoys to demand immediate suspension of abusive recruitment.\"\n\nDocument 4 — Liminal Illustrative Historical Document Summary: Account of Italian Seasonal Migrants ('Golondrinas') Traveling Between Calabria and Buenos Aires (1894). This summary describes how three-week steerage steamship crossings from Genoa enabled four men from a Calabrian village to harvest wheat across the Argentine Pampas during the southern summer and return home to Italy each spring with gold-peso savings to purchase family olive groves.\n\nDocument 5 — Public-Domain Excerpt: Speech in the Australian Federal Parliament Supporting the Immigration Restriction Act / White Australia Policy (1901, Adapted Summary). \"If unrestricted Asian and Pacific Islander contract labor enters Queensland sugar plantations and urban docks, wages for white British-Australian artisans will collapse. A dictation test administered in any European language shall therefore safeguard our settler commonwealth's racial homogeneity and living standards.\"\n\nDocument 6 — Adapted Historical Primary-Source Summary: Charter of a Chinese Benevolent Association (Huiguan) in San Francisco and Singapore (1880s). \"Because newcomers face unfamiliar laws, hostile exclusionists, and harsh bosses, our district association greets arriving steamship passengers, provides temporary dormitory beds, mediates wage disputes, funds traditional festivals, remits savings reliably to Guangdong families, and ships the bones of deceased members home for ancestral burial.\"\n\nDocument 7 — Quantitative Chart (Visual Document): Examine the grouped bar chart below comparing estimated arrivals of Indian indentured workers versus Chinese contract workers across four major global destination regions between 1840 and 1910.",
+      "figureIds": [
+        "wh-fr-document-based-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Document-Based Question Practice Set (2 Full DBQs)",
+          "minutes": 120,
+          "calculator": "none",
+          "directions": "Write two complete DBQ essays under exam conditions (60 minutes per essay, including 15 minutes to read and group the 7 documents). Self-score each essay strictly against the 7 atomic 1-point criteria. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-fr-document-based-fr1",
+              "type": "DBQ",
+              "prompt": "DBQ 1 (Suggested time: 60 minutes, including 15-minute reading period). Examine Documents 1 through 7 in the Mongol Empire packet above. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.2.MONGOL_EMPIRE_EURASIA",
+                "WH.2.SILK_ROADS_COMMERCE",
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which the Mongol Empire fostered cross-cultural and commercial integration across Afro-Eurasia between 1200 and 1450.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible thesis evaluating the extent to which Mongol rule fostered Eurasian integration with a clear line of reasoning (e.g., arguing Mongol unification dramatically accelerated commercial security, scientific/artisan exchange, and interfaith interaction across Eurasia, while simultaneously resting on brutal conquest destruction, coercive tribute, and epidemiological connectivity that carried the Black Death westward)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates the argument accurately in broader 1200–1450 Afro-Eurasian context (such as fragmented pre-1200 Song, Jin, Khwarazmian, and Abbasid states; steppe pastoralist-sedentary interactions; and earlier Silk Road oasis networks)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Description (1 pt): Accurately describes the content of at least THREE documents from the packet in relation to Mongol integration and disruption."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Argumentative Support (1 pt): Effectively integrates specific evidence from at least FOUR documents to support an evaluative line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Supplies at least ONE concrete outside historical fact not in Docs 1–7 (such as the 1258 Siege of Baghdad ending the Abbasid Caliphate, diffusion of Chinese gunpowder/printing/compass westward, Ibn Battuta's Eurasian travels, Yuan paper money/flying cash, or Ming Treasure Voyages/rise of Moscow)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Sourcing / HIPP (1 pt): Explains clearly how Historical Situation, Intended Audience, Purpose, or Point of View shapes at least TWO documents (e.g., Juvayni's delicate POV as a Persian bureaucrat serving his Mongol conquerors in Doc 1; William of Rubruck's European Franciscan missionary POV marveling at Karakorum pluralism in Doc 2; Rashid al-Din's elite court-sponsored propaganda praising Ghazan Khan in Doc 4; or the Russian monastic chronicler's religious grief over Orthodox suffering and tribute in Doc 5)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Sustains nuanced analytical evaluation throughout—reconciling creative Pax Mongolica commercial/scientific synthesis (Docs 2, 3, 4, 7) directly against conquest trauma, coercive extraction, and unintended plague devastation (Docs 1, 5, 6), and noting how regional variations across Yuan China, Ilkhanate Persia, and Golden Horde Russia produced uneven outcomes."
+                    }
+                  ],
+                  "answer": "Model High-Scoring Thesis: Between 1200 and 1450, the Mongol Empire dramatically accelerated Afro-Eurasian commercial and cross-cultural integration by unifying overland trade under the Yam postal system, relocating skilled artisans, and sponsoring cosmopolitan scientific and religious exchange—yet that integration remained fundamentally double-edged, built upon catastrophic urban conquests, heavy tribute extraction in regions like Rus, and tight biological corridors that unleashed the Black Death.\n\nModel Contextualization: Prior to Genghis Khan's unification of Mongol tribes in 1206, Eurasia was fractured among rival powers—Song and Jin China, the Khwarazmian Empire, fragmented Abbasid successor states, and Rus principalities—whose tariffs and wars made long-distance overland Silk Road travel risky. Pastoral cavalry mobility enabled Mongol armies to conquer the largest contiguous land empire in history, transforming transcontinental exchange.\n\nModel Argument & Document Grouping Plan:\n1. Institutional Commercial Integration & Infrastructure (Docs 3, 7 + Outside Evidence): Pair Doc 7's schematic layout of the four khanates linked by Yam relay stations every 25–30 miles and paiza safe-conduct passes with Doc 3 (Marco Polo describing guarded foreign merchant caravanserai, golden paiza privileges, and tree-lined highways in Yuan China). Outside evidence: cite Yuan paper currency (chao) and Italian merchant handbook Pegolotti confirming safe Black Sea-to-China caravans.\n2. Cross-Cultural Scientific, Religious, and Artisan Synthesis (Docs 1, 2, 4 + Outside Evidence): Show how Mongol pragmatism deliberately mixed Eurasian expertise: Doc 2 (William of Rubruck observing Parisian goldsmiths, Russian captives, Chinese clerks, and peaceful interfaith debates at Karakorum), Doc 4 (Ilkhanate Vizier Rashid al-Din compiling universal history and translating Chinese medical pulse manuals into Persian in Tabriz), and Doc 1's second half (sparing skilled artisans to relocate to imperial workshops). HIPP sourcing: explain how Rashid al-Din's role as Ilkhanate court minister (POV/Purpose in Doc 4) led him to showcase Ghazan Khan's cosmopolitan grandeur, while Friar William of Rubruck's European Christian missionary perspective (POV in Doc 2) made Mongke Khan's religious pluralism appear astonishing. Outside evidence: note Chinese gunpowder and block printing moving west to Europe and Islamic astronomers advising Kublai Khan.\n3. Evaluating Limits & Destructive Costs of Integration (Docs 1, 5, 6 + Outside Evidence): Qualify celebratory Pax Mongolica claims squarely using Doc 1 (brutal leveling of Nishapur and Merv), Doc 5 (Novgorod monastic grief over burned cities and heavy Golden Horde tribute censuses in Russia—HIPP: note the monk's religious worldview interpreting conquest as divine punishment while recording Church tax exemptions), and Doc 6 (Caffa siege transmitting bubonic plague into Genoese galleys and Mediterranean Europe, corroborated by Doc 7's plague note). Outside evidence: note the 1258 destruction of Abbasid Baghdad and 30–50% European and Middle Eastern Black Death mortality.",
+                  "steps": [
+                    "Check Thesis: Does it evaluate BOTH the extraordinary scale of Mongol integration AND its violent/epidemiological limits?",
+                    "Check Docs: Did you integrate at least 4 (ideally 6–7, including Doc 7's khanate/Yam map) meaningfully?",
+                    "Check HIPP: Did you explain WHY Juvayni, Rubruck, Rashid al-Din, or the Russian monk wrote as they did?",
+                    "Check Outside Evidence: Did you include concrete facts outside the packet (e.g., 1258 Siege of Baghdad, gunpowder diffusion, Pegolotti, or Ibn Battuta)?",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-fr-document-based-s1"
+            },
+            {
+              "id": "wh-fr-document-based-fr2",
+              "type": "DBQ",
+              "prompt": "DBQ 2 (Suggested time: 60 minutes, including 15-minute reading period). Examine Documents 1 through 7 in the Global Labor Migration packet above. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.6.CAUSES_MIGRATION_LABOR",
+                "WH.6.DIASPORAS_ETHNIC_ENCLAVES",
+                "WH.6.GLOBAL_ECONOMIC_IMPERIALISM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which economic demands and imperial labor policies shaped global migration between 1830 and 1914.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible thesis evaluating the extent to which industrial-imperial economic demands and state policies drove and regulated global migration with a clear line of reasoning (e.g., arguing post-abolition plantation labor shortages, steamship transport, and imperial recruitment/exclusion statutes heavily structured global migration flows, while migrants themselves exercised agency through seasonal wage choices, remittances, and resilient diasporic mutual-aid enclaves)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates the argument accurately within 1750–1914 global context (such as Industrial Revolution steamships/railways, British abolition of slavery in 1833, demographic growth and famine/rebellion push factors like the Irish Famine or Taiping Rebellion, and colonial cash-crop expansion)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Description (1 pt): Accurately describes the content of at least THREE documents from the packet relating to migration causes, conditions, or responses."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Argumentative Support (1 pt): Effectively integrates specific content from at least FOUR documents to support an evaluative line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Supplies at least ONE concrete piece of relevant outside historical evidence (such as the 1882 U.S. Chinese Exclusion Act, British penal convict transportation to Australia, the Irish Potato Famine, Taiping Rebellion displacement, Japanese migration to Hawaii/Peru, or gender-ratio shifts elevating women's farm authority back home)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Sourcing / HIPP (1 pt): Explicitly analyzes Historical Situation, Intended Audience, Purpose, or Point of View for at least TWO documents (e.g., colonial sugar planters' profit-driven lobbying framing indenture as estate rescue in Doc 1; Qing Cuba Commission's diplomatic purpose exposing abuse to halt Macau recruitment in Doc 3; Australian legislators' racialized white-labor protectionism in Doc 5; or the Indian worker's dual experience of coercion and post-contract mobility in Doc 2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Demonstrates nuanced global evaluation—contrasting coerced/semi-coerced Asian contract migration (Docs 1, 2, 3, 7) with voluntary circular European steamship migration (Doc 4), weighing imperial exclusion policies (Doc 5) directly against diasporic community resilience and economic agency (Docs 2, 4, 6), and reading quantitative regional distributions in Doc 7 alongside qualitative testimonies."
+                    }
+                  ],
+                  "answer": "Model High-Scoring Thesis: Between 1830 and 1914, industrial-era economic demands and imperial policies powerfully structured global migration—replacing abolished plantation slavery with regulated Indian and Chinese contract systems while selectively erecting racial barriers in white settler states—yet migrants were not passive pawns, actively leveraging cheap steam transport for circular wage labor, land acquisition, remittances, and supportive diasporic enclaves.\n\nModel Contextualization: During the nineteenth century, industrialization unleashed two simultaneous forces: surging Western demand for tropical sugar, rubber, tin, and temperate wheat, alongside steamships and railways that drastically lowered travel costs. When Britain abolished colonial slavery in 1833 (followed by France in 1848), colonial estates scrambled for cheap replacement labor just as population strain, rural taxation, and wars like China's Taiping Rebellion pushed millions to seek livelihoods overseas.\n\nModel Argument & Document Grouping Plan:\n1. Post-Abolition Economic Demand & Coercive Contract Systems (Docs 1, 2, 3, 7 + Outside Evidence): Connect Doc 1 (British planters lobbying Parliament in 1837 for Indian indentured laborers after freedmen abandoned Caribbean and Mauritian estates) directly with Doc 7's scale (430,000 Indian workers to the British Caribbean/Guianas and 450,000 to Mauritius/Natal, alongside 390,000 Chinese workers in Malaya and 225,000 in Cuba and Peru). Pair Doc 2 (Indian worker testifying to deceptive recruitment and punitive 'double cut' wage deductions in Mauritius) with Doc 3 (1874 Qing Cuba Commission documenting deception and flogging resembling slavery on Cuban sugar estates). HIPP sourcing: contrast colonial planters' self-serving economic framing (POV in Doc 1) against Qing envoys' diplomatic mission to protect overseas subjects (Purpose in Doc 3). Outside evidence: note British penal convict transportation to Australia or Peru's guano islands.\n2. Voluntary Circular Migration & Migrant Agency vs. Imperial Coercion (Docs 2, 4, 6 + Outside Evidence): Qualify the thesis by highlighting migrant agency and varied labor regimes. Contrast coerced Chinese contracts in Cuba (Doc 3) with Doc 4 (Calabrian 'golondrina' seasonal laborers riding cheap Genoa-to-Buenos Aires steamships to harvest Argentine wheat and buy olive groves at home) and Doc 2's closing note (former Indian indentured workers leasing plots and remitting coins home). Integrate Doc 6 (Chinese huiguan mutual-aid associations providing dormitories, legal defense, remittances, and ancestral burials in San Francisco and Singapore). Outside evidence: discuss how male-dominated migration left women managing family farms and remittances in Italy, India, and Guangdong.\n3. Settler-State Racial Exclusion Policies Checking Economic Flows (Docs 5, 6 + Outside Evidence): Analyze how white settler states actively restricted non-European labor even where employers sought it—citing Doc 5 (1901 Australian Parliament enacting the White Australia dictation test to protect white wages and racial homogeneity) paired with Doc 6's reference to 'hostile exclusionists.' HIPP sourcing: explain how Australian legislators appealed to white working-class voters' fear of wage competition fused with Social Darwinist racial ideology (Audience/POV in Doc 5). Outside evidence: corroborate directly with the 1882 U.S. Chinese Exclusion Act and Canadian Chinese head taxes.",
+                  "steps": [
+                    "Check Thesis: Does it evaluate BOTH imperial/economic coercion AND migrant agency/state exclusion?",
+                    "Check Quantitative Doc 7: Did you cite exact regional figures comparing British-imperial Indian destinations versus Chinese destinations in Malaya and Cuba/Peru?",
+                    "Check HIPP: Did you analyze the distinct biases/purposes of planters (Doc 1), Qing investigators (Doc 3), or Australian legislators (Doc 5)?",
+                    "Check Outside Evidence: Did you bring in concrete facts outside Docs 1–7 (such as the 1882 Chinese Exclusion Act, Taiping Rebellion, Irish Famine, or women's farm roles at home)?",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-fr-document-based-s2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

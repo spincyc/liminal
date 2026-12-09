@@ -1,0 +1,193 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® U.S. Government Exam runs and how to pace it",
+  "author": "usgov-strategy-author",
+  "summary": "May 2027 five-unit AP® United States Government and Politics exam structure: 55 four-choice multiple-choice questions (80 min, 50%), four distinct free-response tasks (CA, QA, SCOTUS, ARG; 100 min, 50%), no-calculator policy, raw-point tallies, and realistic clock checkpoints.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The five-unit exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "For May 2027, the AP® United States Government and Politics Exam runs 3 hours (180 minutes total) across two equally weighted sections. Section I tests all five units through 55 four-choice (A–D) multiple-choice items combining discrete conceptual questions with quantitative charts, foundational-text excerpts, and visual stimuli. Section II tests four distinct free-response skills in sequence: Concept Application (Q1), Quantitative Analysis (Q2), SCOTUS Comparison (Q3), and Argument Essay (Q4)."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® United States Government and Politics Exam format. Source: College Board AP® U.S. Government exam overview pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Exam weight"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "55 four-choice (A–D) discrete and stimulus items",
+              "80",
+              "None",
+              "50%"
+            ],
+            [
+              "Section II: Free response",
+              "4 total: Q1 Concept Application (20m), Q2 Quantitative Analysis (20m), Q3 SCOTUS Comparison (20m), Q4 Argument Essay (40m)",
+              "100",
+              "None",
+              "50%"
+            ],
+            [
+              "Whole exam",
+              "55 multiple choice, 4 free response",
+              "180 (3 hr)",
+              "No calculator on either section",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published multiple-choice unit weight ranges and Liminal practice-exam allocation (55 MC total).",
+          "head": [
+            "Unit",
+            "Title",
+            "Published MC weight",
+            "Liminal practice exam count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Foundations of American Democracy",
+              "15–22%",
+              "10 of 55 (18.2%)"
+            ],
+            [
+              "Unit 2",
+              "Interactions Among Branches of Government",
+              "25–36%",
+              "17 of 55 (30.9%)"
+            ],
+            [
+              "Unit 3",
+              "Civil Liberties and Civil Rights",
+              "13–18%",
+              "8 of 55 (14.5%)"
+            ],
+            [
+              "Unit 4",
+              "American Political Ideologies and Beliefs",
+              "10–15%",
+              "7 of 55 (12.7%)"
+            ],
+            [
+              "Unit 5",
+              "Political Participation",
+              "20–27%",
+              "13 of 55 (23.6%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Digital Bluebook administration: College Board administers the exam digitally in the Bluebook app. Liminal practice booklets are formatted cleanly for print or screen timed sitting.",
+            "No calculator and no reference sheet: percentages, differences, margins of error, and constitutional vote thresholds (51, 60, 67, 270, 290) require only straightforward mental arithmetic. Question 4 lists foundational documents you may choose from, so you must recall their core arguments and all 14 required Supreme Court cases directly.",
+            "Raw points only: Liminal scores Section I out of 55 raw points and Section II out of 17 raw points (CA 3 + QA 4 + SCOTUS 4 + ARG 6). These are practice tallies and never convert to 1–5 AP® scores.",
+            "Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and where pacing breaks down",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Working clock checkpoints for a 180-minute timed sitting.",
+          "head": [
+            "Task",
+            "Target pace",
+            "Midpoint check",
+            "Finish line"
+          ],
+          "rows": [
+            [
+              "Section I (55 MC, 80 min)",
+              "~1.4 min per item (~14 items every 20 min)",
+              "Item 28 by 40 min",
+              "Item 55 by 75 min (5 min flag review)"
+            ],
+            [
+              "Q1 Concept Application (3 pts, 20 min)",
+              "4 min read/outline + 14 min write + 2 min check",
+              "Parts (a)–(b) done by 13 min",
+              "Move on strictly at 20 min"
+            ],
+            [
+              "Q2 Quantitative Analysis (4 pts, 20 min)",
+              "4 min read axes/numbers + 14 min write + 2 min check",
+              "Parts (a)–(b) done by 12 min",
+              "Move on strictly at 20 min"
+            ],
+            [
+              "Q3 SCOTUS Comparison (4 pts, 20 min)",
+              "4 min read case + 14 min write + 2 min check",
+              "Parts (a)–(b) done by 14 min",
+              "Move on strictly at 20 min"
+            ],
+            [
+              "Q4 Argument Essay (6 pts, 40 min)",
+              "7 min outline claim/2 docs/rebuttal + 29 min write + 4 min check",
+              "Claim + Document 1 done by 22 min",
+              "Finish rebuttal + proofread by 40 min"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 30 minutes each on Questions 1–3 and leaving only 10 minutes to plan and write the 6-point Argument Essay.",
+          "fix": "Enforce strict 20-minute hard stops on Q1, Q2, and Q3 so you always protect a full 40 minutes for Q4, which carries 6 of the 17 Section II points."
+        },
+        {
+          "type": "trap",
+          "text": "Re-reading long primary-source excerpts in Section I three times before looking at the actual question stem.",
+          "fix": "Skim the attribution line (author, document, year) and question stem first so you read the passage purposefully for the specific constitutional claim being tested."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "How to take and log a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Foundational documents and landmark SCOTUS cases",
+              "ref": "guide:foundational-documents-and-cases"
+            },
+            {
+              "label": "Multiple-choice methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions for AAQ and EBQ",
+  "author": "psy-strategy-author",
+  "summary": "How to earn full raw points on redesigned AP® Psychology Section II free-response questions: atomic 7-point AAQ methodology critiques, 7-point EBQ three-source arguments, exact operational wording, and common scoring mistakes.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "two-formats",
+      "title": "Two distinct free-response tasks in 70 minutes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Redesigned AP® Psychology Section II replaces legacy term-application lists with two authentic scientific-reasoning tasks: the Article Analysis Question (AAQ, 25 minutes) and the Evidence-Based Question (EBQ, 45 minutes). Liminal scores each question on 7 atomic 1-point rubric rows so you can audit every specific skill clearly during self-review."
+        },
+        {
+          "type": "text",
+          "text": "Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Side-by-side comparison of AAQ and EBQ demands.",
+          "head": [
+            "Feature",
+            "Article Analysis Question (AAQ)",
+            "Evidence-Based Question (EBQ)"
+          ],
+          "rows": [
+            [
+              "Suggested timing",
+              "25 minutes",
+              "45 minutes"
+            ],
+            [
+              "Stimulus supplied",
+              "1 summarized research study (+ graph or table)",
+              "3 summarized research sources on a shared question"
+            ],
+            [
+              "Primary skill",
+              "Evaluate research design, operational definitions, stats, APA ethics, generalizability, conclusions, and concept application",
+              "Propose a defensible claim supported with specific data from at least TWO sources and TWO distinct psychological concepts"
+            ],
+            [
+              "Liminal rubric",
+              "7 atomic 1-point rows (subparts a–g)",
+              "7 atomic 1-point rows (a: 1 pt claim; b: 3 pts Source 1 + reasoning + Concept 1; c: 3 pts Source 2 + reasoning + Concept 2)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-rules",
+      "title": "Four writing rules that protect points",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Anchor every answer in the specific study—never write generic textbook definitions alone",
+          "text": "Saying 'An operational definition explains how a variable is measured' earns 0 points. Saying 'Sleep quality was operationally defined as total minutes of delta-wave N3 sleep recorded by EEG across an 8-hour night' earns the point immediately.",
+          "conditions": [
+            "Quote exact units, scales (e.g., 0–40 inventory), sample sizes, means, correlations, and p-values from the stimulus.",
+            "In EBQs, explicitly name 'Source 1', 'Source 2', or 'Source 3' and never rely on just one source."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'The results are statistically significant because the mean is higher' without citing the p-value or evaluating p < 0.05.",
+          "fix": "Always state BOTH the numerical comparison (e.g., '14.2 vs. 26.4, a 46.2% drop') AND the statistical threshold ('because p < 0.001 is below 0.05, the difference is unlikely due to random chance alone')."
+        },
+        {
+          "type": "trap",
+          "text": "In an EBQ, merely repeating a source's numbers without adding a distinct psychological concept/theory explaining WHY that finding happens.",
+          "fix": "Follow a three-sentence rhythm for each source paragraph: (1) Cite specific study evidence, (2) Explain explicitly how it backs your claim, (3) Name and apply a course psychological concept (such as cognitive dissonance, circadian melatonin, or pluralistic ignorance) to explain the mechanism."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence linking statistical data and psychological theory inside an EBQ body paragraph:",
+          "text": "In Source 1, spaced retrieval students scored 74% on the 7-day delayed test compared with 38% for massed rereading (p < 0.001), directly supporting prioritizing self-testing for durable learning. Psychologically, this reflects the testing effect and deep elaborative processing: actively retrieving target concepts strengthens long-term neural retrieval pathways rather than creating passive fluency."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Article Analysis Question (AAQ) workshop guide",
+              "ref": "guide:fr-article-analysis"
+            },
+            {
+              "label": "Article Analysis Question (AAQ) practice set",
+              "ref": "test:fr-article-analysis"
+            },
+            {
+              "label": "Evidence-Based Question (EBQ) workshop guide",
+              "ref": "guide:fr-evidence-based"
+            },
+            {
+              "label": "Evidence-Based Question (EBQ) practice set",
+              "ref": "test:fr-evidence-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-quantitative-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Quantitative Analysis (Q2)",
+  "author": "usgov-fr-author",
+  "directions": "This single-type workshop contains 3 Quantitative Analysis (QA) questions (4 raw points each, 20 minutes per question; 60 minutes total), each paired with an original civic-data chart. No calculator is permitted. Always read axis units carefully, report exact numerical differences or trends, and connect data explicitly to AP® U.S. Government concepts. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "usgov-fr-quantitative-analysis-f1",
+      "alt": "Line graph of simulated congressional incumbent reelection rates from 2014 to 2024 (% winning reelection). House of Representatives: 95% (2014), 97% (2016), 91% (2018), 95% (2020), 94% (2022), 96% (2024). U.S. Senate (dashed): 82% (2014), 90% (2016), 84% (2018), 84% (2020), 96% (2022), 86% (2024).",
+      "caption": "Simulated federal election returns: House versus Senate incumbent reelection rates, 2014–2024."
+    },
+    {
+      "id": "usgov-fr-quantitative-analysis-f2",
+      "alt": "Line graph of simulated public confidence in the three federal branches from 1995 to 2025 (% reporting a great deal or fair amount of trust). Judicial Branch: 72% (1995), 68% (2005), 56% (2015), 48% (2025). Executive Branch (dashed): 54%, 52%, 46%, 42%. Legislative Branch (dotted): 42%, 38%, 26%, 22%.",
+      "caption": "Simulated longitudinal survey: public confidence in the judicial, executive, and legislative branches, 1995–2025."
+    },
+    {
+      "id": "usgov-fr-quantitative-analysis-f3",
+      "alt": "Grouped bar chart of simulated midterm voter turnout before and after state Automatic Voter Registration (AVR). AVR States Ages 18–29: 26% pre-AVR to 35% post-AVR. Control States Ages 18–29: 25% to 27%. AVR States Ages 30+: 52% to 57%. Control States Ages 30+: 51% to 52%.",
+      "caption": "Simulated comparative state policy study: midterm turnout before and after Automatic Voter Registration (AVR)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-fr-quantitative-analysis-s1",
+      "title": "Simulated Congressional Incumbent Reelection Rates (2014–2024)",
+      "text": "Note: Simulated congressional election dataset created for practice. Percentages represent the share of sitting House and Senate incumbents who sought reelection in each cycle and won the general election.",
+      "figureIds": [
+        "usgov-fr-quantitative-analysis-f1"
+      ]
+    },
+    {
+      "id": "usgov-fr-quantitative-analysis-s2",
+      "title": "Simulated Public Confidence in the Three Federal Branches (1995–2025)",
+      "text": "Note: Simulated longitudinal national trust survey created for practice. Values show the percentage of randomly sampled adult citizens reporting 'a great deal' or 'a fair amount' of trust in each federal branch.",
+      "figureIds": [
+        "usgov-fr-quantitative-analysis-f2"
+      ]
+    },
+    {
+      "id": "usgov-fr-quantitative-analysis-s3",
+      "title": "Simulated Midterm Turnout Before and After State Automatic Voter Registration (AVR)",
+      "text": "Note: Simulated comparative state-policy dataset created for practice. Under AVR, eligible citizens interacting with state motor-vehicle agencies are automatically registered to vote unless they opt out. Control states retained traditional opt-in registration.",
+      "figureIds": [
+        "usgov-fr-quantitative-analysis-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer all three Quantitative Analysis questions clearly by labeled subpart (a)–(d). Suggested pace: 20 minutes per question. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-fr-quantitative-analysis-fr1",
+              "type": "QA",
+              "stimulusId": "usgov-fr-quantitative-analysis-s1",
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ],
+              "prompt": "Use the line graph comparing House and Senate incumbent reelection rates (2014–2024) to answer parts (a)–(d).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the ONLY election year shown in which the Senate incumbent reelection rate exceeded the House incumbent reelection rate.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies 2022 (Senate 96% versus House 94%)."
+                    }
+                  ],
+                  "answer": "2022 was the only election year shown in which Senate incumbents had a higher reelection rate (96%) than House incumbents (94%).",
+                  "steps": [
+                    "Locate where the dashed Senate line rises above the solid House line: 2022 (96% vs. 94%)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe the overall pattern comparing House and Senate incumbent reelection rates across 2014–2024, citing exact figures for the widest gap between the two chambers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes that House incumbent reelection rates stayed consistently higher and narrower (91%–97%) than Senate rates (82%–96%, more volatile) across five of the six cycles, AND accurately identifies 2014 as the widest gap of 13 percentage points (House 95% vs. Senate 82%)."
+                    }
+                  ],
+                  "answer": "House incumbents won reelection at consistently higher, steadier rates (between 91% and 97%) than Senate incumbents (between 82% and 96%) in five of the six election cycles; the widest gap occurred in 2014, when House reelection stood at 95% versus 82% in the Senate—a 13 percentage-point spread.",
+                  "steps": [
+                    "Compare range/stability: House 91%–97% vs. Senate 82%–96%.",
+                    "Check annual gaps: 2014 = 13 pts, 2016 = 7 pts, 2018 = 7 pts, 2020 = 11 pts, 2022 = −2 pts, 2024 = 10 pts. Widest = 2014 (13 pts)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain TWO institutional or electoral reasons why U.S. House incumbents generally maintain higher reelection rates than U.S. Senators.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately explains TWO valid reasons—such as (1) smaller, more partisan/gerrymandered single-member House districts versus diverse statewide Senate constituencies, (2) Senate races attracting wealthier, higher-profile statewide challengers (such as governors or House members) and intense media/Super PAC scrutiny, or (3) easier personal constituent casework and franking outreach in a single district."
+                    }
+                  ],
+                  "answer": "First, House members represent smaller, more ideologically homogeneous (and often safely drawn) districts, whereas Senators must win entire politically diverse states. Second, high-prestige Senate seats attract well-funded, experienced challengers—such as governors or U.S. Representatives—and intense statewide media scrutiny that House challengers rarely match.",
+                  "steps": [
+                    "Give two distinct institutional differences: district homogeneity/redistricting + stronger statewide challengers/media scrutiny in Senate races."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one consequence high congressional incumbency reelection rates have for legislative representation or responsiveness in Congress.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid consequence—either increased policy expertise and seniority stability in committees, OR reduced general-election responsiveness paired with heightened fear of partisan primary challengers from each party's ideological base."
+                    }
+                  ],
+                  "answer": "High incumbency reelection rates build deep committee expertise and institutional continuity, but when general elections become predictable in safe House seats, incumbents focus more heavily on avoiding ideological primary challengers than on reaching bipartisan compromise for moderate general-election voters.",
+                  "steps": [
+                    "Connect 91%–97% incumbent safety to seniority/expertise or primary-driven polarization."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-fr-quantitative-analysis-fr2",
+              "type": "QA",
+              "stimulusId": "usgov-fr-quantitative-analysis-s2",
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET",
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ],
+              "prompt": "Use the line graph tracking simulated public confidence in the three federal branches (1995–2025) to answer parts (a)–(d).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify which branch consistently held the highest public confidence and which branch consistently held the lowest public confidence from 1995 to 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies BOTH the Judicial Branch as consistently highest (72% down to 48%) AND the Legislative Branch as consistently lowest (42% down to 22%)."
+                    }
+                  ],
+                  "answer": "The Judicial Branch consistently held the highest public confidence across every survey year (72% in 1995 to 48% in 2025), while the Legislative Branch consistently held the lowest (42% in 1995 to 22% in 2025).",
+                  "steps": [
+                    "Identify top line (Judicial Branch) and bottom line (Legislative Branch) across all four years."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compare the total percentage-point decline in public confidence across all three branches between 1995 and 2025 using exact values from the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately computes all three declines from 1995 to 2025: Judicial Branch dropped 24 percentage points (72% to 48%), Legislative Branch dropped 20 percentage points (42% to 22%), and Executive Branch dropped 12 percentage points (54% to 42%)—showing broad erosion across every branch, steepest in percentage points for the judiciary."
+                    }
+                  ],
+                  "answer": "Public trust fell across every branch between 1995 and 2025: confidence in the Judicial Branch declined by 24 percentage points (72% to 48%), confidence in the Legislative Branch fell by 20 percentage points (42% to 22%, nearly cutting its share in half), and confidence in the Executive Branch declined by 12 percentage points (54% to 42%).",
+                  "steps": [
+                    "Judicial: 48% − 72% = −24 pct pts.",
+                    "Legislative: 22% − 42% = −20 pct pts.",
+                    "Executive: 42% − 54% = −12 pct pts."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one institutional reason why the Legislative Branch consistently trails the Judicial Branch in public confidence across the entire thirty-year span.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid institutional reason—such as Congress's open partisan floor battles, 535 competing voices, slow bicameral compromise, and visible budget gridlock contrasting with the Supreme Court's insulated lifetime tenure, formal legal deliberation, and perceived detachment from daily partisan campaigning (Federalist No. 78)."
+                    }
+                  ],
+                  "answer": "Congress conducts messy, public partisan clashes among 535 competing lawmakers where filibusters, vetoes, and budget standoffs visibly fuel frustration, whereas the judiciary's insulated lifetime tenure and legal reasoning (described in Federalist No. 78) traditionally projected greater nonpartisan legitimacy—leaving it 26 percentage points ahead of Congress even in 2025 (48% vs. 22%).",
+                  "steps": [
+                    "Contrast visible legislative conflict/gridlock with judicial insulation and formal legal process."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one political consequence that declining public confidence across all three federal branches can produce for democratic governance or political participation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a realistic civic consequence—such as reduced external political efficacy lowering voter turnout or civic trust, greater difficulty enforcing controversial Supreme Court rulings (which rely on public legitimacy rather than sword or purse), or rising support for anti-establishment primary challengers and third-party protest votes."
+                    }
+                  ],
+                  "answer": "Falling confidence across all three branches lowers external political efficacy—leading disillusioned citizens to distrust public institutions or stay home on Election Day—and weakens the public legitimacy that federal courts rely on (since they hold neither sword nor purse) to secure voluntary compliance with contested rulings.",
+                  "steps": [
+                    "Connect broad trust decline to lower political efficacy, weaker institutional legitimacy, or anti-establishment electoral shifts."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-fr-quantitative-analysis-fr3",
+              "type": "QA",
+              "stimulusId": "usgov-fr-quantitative-analysis-s3",
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS",
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ],
+              "prompt": "Use the grouped bar chart comparing midterm turnout before and after state Automatic Voter Registration (AVR) across age groups to answer parts (a)–(d).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the group that experienced the largest percentage-point increase in midterm turnout from the prior midterm to the next midterm.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies AVR States: Ages 18–29, which rose by 9 percentage points (from 26% to 35%)."
+                    }
+                  ],
+                  "answer": "Eligible voters aged 18–29 in AVR states experienced the largest midterm turnout increase, rising 9 percentage points from 26% to 35%.",
+                  "steps": [
+                    "Calculate each group's gain: AVR 18–29 (+9 pts), Control 18–29 (+2 pts), AVR 30+ (+5 pts), Control 30+ (+1 pt)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compare the turnout gain in AVR states versus Control states for BOTH age cohorts using exact percentage-point changes from the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately reports all four changes and the comparative net advantage: among Ages 18–29, AVR states gained 9 percentage points (26% to 35%) versus only 2 points (25% to 27%) in Control states (a 7-point net edge); among Ages 30+, AVR states gained 5 points (52% to 57%) versus 1 point (51% to 52%) in Control states (a 4-point net edge)."
+                    }
+                  ],
+                  "answer": "Among voters aged 18–29, midterm turnout rose 9 percentage points in AVR states (26% to 35%) compared with just 2 percentage points in Control states (25% to 27%), a 7 percentage-point net advantage. Among voters aged 30+, AVR states gained 5 percentage points (52% to 57%) versus 1 percentage point in Control states (51% to 52%), a 4 percentage-point net advantage.",
+                  "steps": [
+                    "18–29: AVR +9 vs. Control +2 (net +7 pts).",
+                    "30+: AVR +5 vs. Control +1 (net +4 pts)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why Automatic Voter Registration produced a larger turnout jump among ages 18–29 than among ages 30+, even though voters aged 30+ still turned out at higher overall rates.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that younger adults aged 18–29 move more frequently (for college or early jobs) and are less likely to be pre-registered, so removing individual opt-in registration barriers eliminates a disproportionately large hurdle for them—yet older voters (30+) still retain higher overall turnout (57% vs. 35%) due to stronger residential stability, civic habits, and political efficacy."
+                    }
+                  ],
+                  "answer": "Young adults aged 18–29 relocate frequently for school or entry-level jobs and are far more likely to remain unregistered ahead of state deadlines, so automatic DMV registration removes a larger structural barrier for them (+9 pts vs. +5 pts); however, citizens aged 30+ still turn out at higher absolute rates (57% vs. 35%) because established civic habits, homeownership, and higher political efficacy sustain midterm voting.",
+                  "steps": [
+                    "Link youth residential mobility/unregistered status to larger AVR gains.",
+                    "Explain why 30+ citizens still hold higher baseline turnout."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how the policy contrast between AVR states and Control states illustrates constitutional federalism in U.S. election administration.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under Article I, Section 4 (Elections Clause) and Tenth Amendment federalism, individual states hold primary authority to set voter-registration procedures and election mechanics (within constitutional suffrage amendments and federal laws like Motor Voter), allowing some states to pilot AVR ('laboratories of democracy') while other states keep opt-in registration."
+                    }
+                  ],
+                  "answer": "Under constitutional federalism and Article I, Section 4, states retain primary authority over election administration and voter-registration rules so long as they obey federal suffrage amendments and statutes—enabling some states to act as 'laboratories of democracy' by adopting AVR while Control states keep traditional opt-in registration.",
+                  "steps": [
+                    "Connect state-by-state registration variation directly to constitutional federalism and Article I, Section 4."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

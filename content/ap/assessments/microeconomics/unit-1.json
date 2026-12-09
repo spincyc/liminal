@@ -1,0 +1,603 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Basic Economic Concepts",
+  "author": "mic-units-author",
+  "directions": "This original practice unit test covers Unit 1 of the Course for AP® Microeconomics and reports raw points only. A four-function calculator is permitted on both sections; no formula sheet is provided. Label every axis, curve, and point cleanly on free-response graphs and show all opportunity-cost and marginal-utility calculations.",
+  "figures": [
+    {
+      "id": "mic-u1-f1",
+      "alt": "Concave production possibilities curve for Veridia with Robotics Kits on the horizontal axis (0 to 60) and Medical Scanners on the vertical axis (0 to 70). The curve connects (0, 60) through labeled points A at (10, 56), B at (20, 48), C at (30, 36), and F at (40, 20) down to (50, 0). Point D is plotted inside the curve at (20, 24), and point E is plotted outside the curve at (40, 44).",
+      "caption": "Production possibilities curve for Veridia"
+    },
+    {
+      "id": "mic-u1-f2",
+      "alt": "Two side-by-side linear production possibilities graphs with Panels on the horizontal axis (0 to 50) and Blades on the vertical axis (0 to 90). Left graph for Solana connects (0, 80) to (40, 0). Right graph for Maris connects (0, 30) to (30, 0).",
+      "caption": "Daily production possibilities for Solana and Maris"
+    },
+    {
+      "id": "mic-u1-f3",
+      "alt": "Completed answer graph showing concave PPC_1 from (0, 40) to (40, 0) with Capital Goods on the vertical axis and Consumer Goods on the horizontal axis, point X on PPC_1 at (24, 32), point U inside PPC_1 at (16, 16), and an outward-shifted dashed curve PPC_2 from (0, 52) to (52, 0).",
+      "caption": "Answer model for Question 2: PPC_1, recession point U, and outward growth shift to PPC_2"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "mic-u1-s1",
+      "title": "Maya's Weekly Café Budget",
+      "text": "Questions 10 and 11 refer to the marginal utility schedule below for Maya, who spends a weekly budget of $26 on iced teas ($4 each) and maple scones ($2 each).\n\n| Quantity | MU of Iced Tea (utils) | MU of Maple Scone (utils) |\n| --- | --- | --- |\n| 1 | 36 | 20 |\n| 2 | 28 | 16 |\n| 3 | 24 | 12 |\n| 4 | 16 | 10 |\n| 5 | 8 | 6 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 15 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-u1-mc01",
+              "prompt": "Which statement best captures why scarcity forces every economy to make allocation choices?",
+              "choices": [
+                "Market prices occasionally fluctuate below equilibrium when consumer preferences change unexpectedly.",
+                "Factories operate below maximum capacity during recessions and leave some machinery temporarily idle.",
+                "Governments restrict household borrowing so national saving rates remain stable during expansions.",
+                "Consumers lack complete information about product durability before purchasing complex household items.",
+                "Human wants for goods and services exceed the finite productive resources available at any given time."
+              ],
+              "key": "E",
+              "rationale": "Scarcity is the fundamental economic condition in which society's finite land, labor, capital, and entrepreneurship cannot simultaneously satisfy all human wants, forcing choices and opportunity costs.",
+              "distractorNotes": {
+                "A": "Price fluctuations cause temporary shortages, whereas scarcity exists permanently at every price level.",
+                "B": "Cyclical unemployment reflects inefficient use of resources rather than the permanent condition of scarcity.",
+                "C": "Credit policies affect spending flows, not the underlying mismatch between finite inputs and unlimited wants.",
+                "D": "Asymmetric information creates market failures, which are distinct from the universal problem of scarcity."
+              },
+              "topics": [
+                "MIC.1.SCARCITY_ALLOCATION"
+              ]
+            },
+            {
+              "id": "mic-u1-mc02",
+              "prompt": "A municipal transit agency has $8 million in capital funding. Its three ranked projects are: (1) electrify downtown buses, (2) renovate the north rail platform, and (3) build a suburban bike bridge, each costing $8 million. If the agency chooses to electrify downtown buses, what is the economic opportunity cost of that decision?",
+              "choices": [
+                "Zero dollars, because the $8 million grant was already allocated in the annual budget.",
+                "The value of the suburban bike bridge, because it ranked lowest on the list.",
+                "The foregone net value of renovating the north rail platform alone.",
+                "The combined value of renovating the rail platform and building the bike bridge.",
+                "Exactly $8 million minus the operating fuel savings from the electric buses."
+              ],
+              "key": "C",
+              "rationale": "Opportunity cost is strictly the value of the single highest-valued alternative foregone—here, renovating the north rail platform—not the sum of all unchosen alternatives.",
+              "distractorNotes": {
+                "A": "Having an earmarked budget does not remove opportunity cost when alternative public projects compete for those funds.",
+                "B": "The lowest-ranked option is not the next-best alternative sacrificed when the top project is chosen.",
+                "D": "Opportunity cost measures only the single next-best foregone alternative, not the sum of every rejected option.",
+                "E": "Accounting dollar outlays and future savings do not measure the foregone best alternative project."
+              },
+              "topics": [
+                "MIC.1.SCARCITY_ALLOCATION"
+              ]
+            },
+            {
+              "id": "mic-u1-mc03",
+              "prompt": "In a pure market economic system, how are the three fundamental questions of what to produce, how to produce, and for whom to produce primarily coordinated?",
+              "choices": [
+                "Through non-profit cooperatives that set every product's price strictly at zero economic profit.",
+                "Through hereditary guild customs that assign each household a fixed occupational trade.",
+                "Through multi-year output quotas issued by a central national planning ministry.",
+                "Through equal per-capita vouchers distributed by local governments for every consumer good.",
+                "Through decentralized prices, consumer willingness to pay, and firms' profit incentives."
+              ],
+              "key": "E",
+              "rationale": "In a market economy, price signals aggregate dispersed preferences and input scarcities so firms pursue profit by producing goods valued by buyers using least-cost methods.",
+              "distractorNotes": {
+                "A": "Market firms pursue maximum economic profit in competitive and non-competitive markets rather than administrative pricing.",
+                "B": "Custom and hereditary occupational assignments characterize a traditional economic system, not a market system.",
+                "C": "Centralized production quotas define a command economy rather than a decentralized market economy.",
+                "D": "Equal administrative rationing replaces price signals rather than coordinating allocation through markets."
+              },
+              "topics": [
+                "MIC.1.SCARCITY_ALLOCATION"
+              ]
+            },
+            {
+              "id": "mic-u1-mc04",
+              "prompt": "Refer to the production possibilities curve for Veridia. What is Veridia's opportunity cost of increasing production from 20 robotics kits (point B) to 30 robotics kits (point C)?",
+              "choices": [
+                "4 medical scanners",
+                "8 medical scanners",
+                "12 medical scanners",
+                "16 medical scanners",
+                "36 medical scanners"
+              ],
+              "key": "C",
+              "rationale": "Moving along the PPC from B (20 kits, 48 scanners) to C (30 kits, 36 scanners) adds 10 robotics kits and sacrifices 48 − 36 = 12 medical scanners.",
+              "distractorNotes": {
+                "A": "Giving up 4 scanners occurs when moving from 0 to 10 robotics kits, not from 20 to 30 kits.",
+                "B": "Giving up 8 scanners is the opportunity cost of expanding from 10 to 20 kits (point A to point B).",
+                "D": "Giving up 16 scanners occurs when moving farther down the curve from 30 to 40 kits (point C to point F).",
+                "E": "The value 36 is the remaining number of scanners produced at point C, not the reduction from 48 to 36."
+              },
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH"
+              ],
+              "figureIds": [
+                "mic-u1-f1"
+              ]
+            },
+            {
+              "id": "mic-u1-mc05",
+              "prompt": "On Veridia's production possibilities curve, which pair of points correctly identifies a productively inefficient combination and a currently unattainable combination, respectively?",
+              "choices": [
+                "Point B is productively inefficient, and point C is currently unattainable.",
+                "Point D is productively inefficient, and point E is currently unattainable.",
+                "Point A is productively inefficient, and point F is currently unattainable.",
+                "Point D is productively inefficient, and point F is currently unattainable.",
+                "Point E is productively inefficient, and point D is currently unattainable."
+              ],
+              "key": "B",
+              "rationale": "Any point strictly inside the PPC (point D at 20 kits and 24 scanners) reflects unemployed or misallocated resources (productively inefficient), while any point outside the frontier (point E at 40 kits and 44 scanners) cannot be produced with current inputs and technology.",
+              "distractorNotes": {
+                "A": "Points B and C are both efficient frontier points attainable with Veridia's current resources and technology.",
+                "C": "Both point A and point F lie directly on the PPC boundary, so both represent productively efficient output mixes.",
+                "D": "Point F lies on the frontier at (40, 20), so it is fully attainable and productively efficient.",
+                "E": "This reverses interior and exterior points: D lies inside the curve (unused inputs), while E lies beyond the curve."
+              },
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH"
+              ],
+              "figureIds": [
+                "mic-u1-f1"
+              ]
+            },
+            {
+              "id": "mic-u1-mc06",
+              "prompt": "Veridia's production possibilities curve bows outward from the origin. What underlying economic condition explains this concave shape?",
+              "choices": [
+                "Total labor hours in Veridia shrink automatically whenever firms switch between product lines.",
+                "Resources are specialized and imperfectly adaptable between robotics kits and medical scanners.",
+                "Veridia experiences persistent unemployment across both manufacturing sectors during the year.",
+                "Workers and machines are equally productive whether assigned to robotics kits or medical scanners.",
+                "Consumer demand for medical scanners declines whenever robotics output expands rapidly."
+              ],
+              "key": "B",
+              "rationale": "Because engineers, tooling, and materials differ in how well they produce kits versus scanners, shifting ever more resources into robotics requires pulling increasingly specialized scanner inputs, driving up the marginal opportunity cost.",
+              "distractorNotes": {
+                "A": "The PPC holds total resource quantities fixed; the bow reflects differing resource suitability, not shrinking labor.",
+                "C": "Unemployment places the economy at an interior point inside the PPC rather than determining the frontier's curvature.",
+                "D": "Perfectly adaptable resources yield constant opportunity costs and a straight-line PPC, not a bowed-out curve.",
+                "E": "Consumer demand determines allocative efficiency along the PPC, not the technological slope of the production frontier."
+              },
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH"
+              ],
+              "figureIds": [
+                "mic-u1-f1"
+              ]
+            },
+            {
+              "id": "mic-u1-mc07",
+              "prompt": "Refer to the daily production possibilities graphs for Solana and Maris. Which island holds the comparative advantage in solar panels, and what is that island's opportunity cost of producing 1 solar panel?",
+              "choices": [
+                "Maris has the comparative advantage, at an opportunity cost of 1 wind blade per solar panel.",
+                "Solana has the comparative advantage, at an opportunity cost of 0.5 wind blades per solar panel.",
+                "Neither island has a comparative advantage because Solana can produce more of both goods.",
+                "Maris has the comparative advantage, at an opportunity cost of 30 wind blades per solar panel.",
+                "Solana has the comparative advantage, at an opportunity cost of 2 wind blades per solar panel."
+              ],
+              "key": "A",
+              "rationale": "Solana gives up 80/40 = 2 wind blades per solar panel, whereas Maris gives up 30/30 = 1 wind blade per solar panel. Because 1 < 2, Maris has the lower opportunity cost and therefore the comparative advantage in solar panels.",
+              "distractorNotes": {
+                "B": "Dividing 40 panels by 80 blades yields 0.5 panels per wind blade, not blades per solar panel.",
+                "C": "Absolute advantage in both goods does not prevent comparative advantage whenever opportunity cost ratios differ.",
+                "D": "Thirty wind blades is Maris's total daily blade capacity, not the per-panel opportunity cost (30/30 = 1).",
+                "E": "Solana has the absolute advantage in panels (40 vs. 30), but its opportunity cost of 2 blades is higher than Maris's 1 blade."
+              },
+              "topics": [
+                "MIC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ],
+              "figureIds": [
+                "mic-u1-f2"
+              ]
+            },
+            {
+              "id": "mic-u1-mc08",
+              "prompt": "Using the daily production possibilities graphs for Solana and Maris, which terms of trade would allow both islands to consume beyond their individual production possibilities curves?",
+              "choices": [
+                "1 solar panel traded for 1.0 wind blade",
+                "1 solar panel traded for 0.75 wind blades",
+                "1 solar panel traded for 2.0 wind blades",
+                "1 solar panel traded for 2.5 wind blades",
+                "1 solar panel traded for 1.5 wind blades"
+              ],
+              "key": "E",
+              "rationale": "Mutually beneficial terms of trade for 1 solar panel must lie strictly between the two islands' opportunity costs: more than 1 wind blade (Maris's minimum) and less than 2 wind blades (Solana's maximum). Only 1.5 wind blades falls strictly inside (1, 2).",
+              "distractorNotes": {
+                "A": "At 1 blade per panel, Maris receives exactly its domestic cost and gains zero benefit from trading.",
+                "B": "Maris's domestic opportunity cost of producing 1 panel is 1 blade, so Maris would lose by selling a panel for 0.75 blades.",
+                "C": "At 2 blades per panel, Solana pays its exact domestic cost of producing panels and gains nothing from trade.",
+                "D": "Solana can produce its own panel for 2 blades, so paying 2.5 blades would leave Solana worse off than autarky."
+              },
+              "topics": [
+                "MIC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ],
+              "figureIds": [
+                "mic-u1-f2"
+              ]
+            },
+            {
+              "id": "mic-u1-mc09",
+              "prompt": "The table shows the labor hours required by Nordia and Valen to manufacture 1 aerial drone or 1 thermal sensor.\n\n| Country | Hours per Drone | Hours per Sensor |\n| --- | --- | --- |\n| Nordia | 4 hours | 2 hours |\n| Valen | 6 hours | 6 hours |\n\nWhich specialization pattern matches comparative advantage?",
+              "choices": [
+                "Neither country can benefit from trade because Valen has higher labor requirements for every unit.",
+                "Nordia should specialize in thermal sensors, and Valen should specialize in aerial drones.",
+                "Valen should specialize in thermal sensors because its hours per sensor equals its hours per drone.",
+                "Nordia should produce both goods because it uses fewer hours per unit in both industries.",
+                "Nordia should specialize in aerial drones, and Valen should specialize in thermal sensors."
+              ],
+              "key": "B",
+              "rationale": "In an input (hours-per-unit) problem, opportunity cost is (hours for target good) ÷ (hours for alternative good). Nordia's cost of 1 drone is 4/2 = 2 sensors and 1 sensor is 2/4 = 0.5 drones. Valen's cost of 1 drone is 6/6 = 1 sensor and 1 sensor is 1 drone. Thus Valen has the comparative advantage in drones (1 < 2) and Nordia in sensors (0.5 < 1).",
+              "distractorNotes": {
+                "A": "Even a country with an absolute disadvantage in every good holds a comparative advantage in the good with its smallest relative cost gap.",
+                "C": "Valen's opportunity cost of 1 sensor is 1 drone, which is higher than Nordia's opportunity cost of 2/4 = 0.5 drones.",
+                "D": "Using fewer hours confers absolute advantage in both goods, but specialization still follows lower opportunity cost.",
+                "E": "This treats the labor-hours table like an output table; in an input table, Nordia's 4 hours per drone costs 4/2 = 2 sensors, exceeding Valen's 6/6 = 1 sensor."
+              },
+              "topics": [
+                "MIC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ]
+            },
+            {
+              "id": "mic-u1-mc10",
+              "prompt": "What utility-maximizing bundle should Maya purchase with her $26 budget?",
+              "choices": [
+                "4 iced teas and 4 maple scones",
+                "5 iced teas and 3 maple scones",
+                "3 iced teas and 5 maple scones",
+                "4 iced teas and 5 maple scones",
+                "5 iced teas and 5 maple scones"
+              ],
+              "key": "D",
+              "rationale": "Compute MU/P for each unit: iced tea MU/P = [9, 7, 6, 4, 2]; maple scone MU/P = [10, 8, 6, 5, 3]. Selecting the highest MU/P unit sequentially until $26 is exhausted yields: scone 1 ($2), tea 1 ($6), scone 2 ($8), tea 2 ($12), tea 3 ($16), scone 3 ($18), scone 4 ($20), tea 4 ($24), and scone 5 ($26)—4 iced teas and 5 maple scones.",
+              "distractorNotes": {
+                "A": "This bundle costs $16 + $8 = $24, leaving $2 unspent when a 5th maple scone adds 6 positive utils.",
+                "B": "Buying a 5th iced tea gives only 8/4 = 2 utils per dollar, whereas buying the 4th and 5th scones yields 5 and 3 utils per dollar.",
+                "C": "Spending on 3 teas ($12) and 5 scones ($10) totals only $22, leaving $4 unspent that can buy a 4th tea for 16 extra utils.",
+                "E": "Five teas ($20) plus five scones ($10) costs $30, which exceeds Maya's $26 budget constraint."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ],
+              "stimulusId": "mic-u1-s1"
+            },
+            {
+              "id": "mic-u1-mc11",
+              "prompt": "Based on Maya's marginal utility schedule and $26 budget, what is the maximum total utility Maya attains from her optimal café bundle?",
+              "choices": [
+                "104 utils",
+                "152 utils",
+                "162 utils",
+                "168 utils",
+                "176 utils"
+              ],
+              "key": "D",
+              "rationale": "At the optimal bundle of 4 iced teas and 5 maple scones ($16 + $10 = $26), total utility is (36 + 28 + 24 + 16) + (20 + 16 + 12 + 10 + 6) = 104 + 64 = 168 utils.",
+              "distractorNotes": {
+                "A": "The sum 36 + 28 + 24 + 16 = 104 utils counts only the total utility from 4 iced teas and omits the 5 maple scones.",
+                "B": "Summing 3 teas (88 utils) plus 5 scones (64 utils) gives 152 utils, leaving $4 of Maya's $26 budget unspent.",
+                "C": "Summing 4 teas (104 utils) plus 4 scones (58 utils) gives 162 utils, omitting the 5th scone affordable with the remaining $2.",
+                "E": "Adding all 5 teas (112 utils) and all 5 scones (64 utils) totals 176 utils, which requires $30 and violates the $26 budget."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ],
+              "stimulusId": "mic-u1-s1"
+            },
+            {
+              "id": "mic-u1-mc12",
+              "prompt": "A shopper currently spends their entire weekly snack budget on almonds and berries. At the current bundle, the marginal utility of the last bag of almonds is 30 utils at a price of $6, and the marginal utility of the last carton of berries is 24 utils at a price of $3. Assuming diminishing marginal utility, how should the shopper adjust purchases to increase total utility?",
+              "choices": [
+                "Buy fewer bags of almonds and more cartons of berries until MU/P is equal across both goods.",
+                "Buy fewer cartons of berries until their marginal utility rises to match the 30 utils of almonds.",
+                "Buy more of both almonds and berries simultaneously to raise total utility on every dollar spent.",
+                "Keep the current bundle unchanged because total spending already exhausts the entire snack budget.",
+                "Buy more bags of almonds and fewer cartons of berries because almonds give higher marginal utility."
+              ],
+              "key": "A",
+              "rationale": "At the current bundle, MU_almonds/P_almonds = 30/$6 = 5 utils per dollar, whereas MU_berries/P_berries = 24/$3 = 8 utils per dollar. Shifting spending from almonds to berries increases total utility until diminishing marginal utility equates MU/P.",
+              "distractorNotes": {
+                "B": "Reducing berry purchases raises MU_berries/P_berries even farther above MU_almonds/P_almonds, worsening the misallocation.",
+                "C": "Because the weekly snack budget is already fully spent, buying more of both goods is impossible without extra income.",
+                "D": "Exhausting the budget is necessary but not sufficient; unequal MU/P values prove utility can rise by reallocating dollars.",
+                "E": "Comparing raw MU (30 vs. 24) ignores prices; per dollar spent, berries yield 8 utils/$ while almonds yield only 5 utils/$."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ]
+            },
+            {
+              "id": "mic-u1-mc13",
+              "prompt": "Elena leaves a salaried design job paying $55,000 per year and withdraws $40,000 from a savings account earning 5% annual interest to open a ceramics studio. In her first year, the studio collects $180,000 in revenue and pays $36,000 for rent, $54,000 for clay and kiln electricity, and $42,000 in assistant wages. What is Elena's first-year economic profit?",
+              "choices": [
+                "−$9,000",
+                "−$7,000",
+                "$46,000",
+                "$48,000",
+                "$88,000"
+              ],
+              "key": "A",
+              "rationale": "Explicit costs total $36,000 + $54,000 + $42,000 = $132,000, giving accounting profit = $180,000 − $132,000 = $48,000. Implicit costs equal forgone salary ($55,000) plus forgone interest (0.05 × $40,000 = $2,000), totaling $57,000. Economic profit = $48,000 − $57,000 = −$9,000.",
+              "distractorNotes": {
+                "B": "This subtracts Elena's $55,000 forgone salary from accounting profit ($48,000) but omits the $2,000 in forgone interest on her $40,000 savings.",
+                "C": "This deducts explicit costs and $2,000 of forgone interest from revenue but ignores Elena's $55,000 forgone salary.",
+                "D": "The figure $48,000 is Elena's accounting profit ($180,000 − $132,000), ignoring all $57,000 of implicit opportunity costs.",
+                "E": "This erroneously adds the $40,000 savings principal back to accounting profit instead of counting its 5% forgone interest as an implicit cost."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ]
+            },
+            {
+              "id": "mic-u1-mc14",
+              "prompt": "A freelance illustrator evaluates how many additional hours to spend polishing a client portfolio. The table lists marginal benefit and marginal cost for each successive hour.\n\n| Hour | Marginal Benefit ($) | Marginal Cost ($) |\n| --- | --- | --- |\n| 1 | $50 | $15 |\n| 2 | $42 | $20 |\n| 3 | $34 | $26 |\n| 4 | $24 | $30 |\n| 5 | $14 | $36 |\n\nWhat is the maximum total net benefit the illustrator can achieve by choosing the optimal number of hours?",
+              "choices": [
+                "$35",
+                "$57",
+                "$59",
+                "$65",
+                "$126"
+              ],
+              "key": "D",
+              "rationale": "Optimal marginal analysis continues while MB ≥ MC: hours 1 ($50 ≥ $15), 2 ($42 ≥ $20), and 3 ($34 ≥ $26) each add positive net benefit, whereas hour 4 ($24 < $30) reduces net benefit. Total net benefit for 3 hours is ($50 + $42 + $34) − ($15 + $20 + $26) = $126 − $61 = $65.",
+              "distractorNotes": {
+                "A": "The value $35 is the net benefit from only the first hour ($50 − $15), ignoring profitable net gains from hours 2 and 3.",
+                "B": "The value $57 is the net benefit after 2 hours ($92 − $35), stopping too early when hour 3 still adds $8 of net benefit.",
+                "C": "Working 4 hours lowers total net benefit to $65 + ($24 − $30) = $59 because the 4th hour's marginal cost exceeds its marginal benefit.",
+                "E": "The value $126 equals total benefit across 3 hours ($50 + $42 + $34) without subtracting total cost ($15 + $20 + $26 = $61)."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ]
+            },
+            {
+              "id": "mic-u1-mc15",
+              "prompt": "A nation allocates a larger share of its current resources toward building automated factories and technical colleges rather than immediate leisure goods. Assuming all resources remain fully employed, how does this choice affect the nation's production possibilities curve over the next decade?",
+              "choices": [
+                "The economy stays permanently inside its frontier because capital goods cannot be consumed directly by households.",
+                "The production possibilities curve shifts inward because households consume fewer leisure goods this year.",
+                "The entire production possibilities curve shifts farther outward, expanding future production of both capital and consumer goods.",
+                "The production possibilities curve becomes a straight line because factories eliminate specialized resource differences.",
+                "The economy moves strictly downward along its existing curve without changing future productive capacity."
+              ],
+              "key": "C",
+              "rationale": "Greater investment in physical capital (automated factories) and human capital (technical colleges) increases the future stock and quality of productive resources, shifting the entire PPC outward faster over time.",
+              "distractorNotes": {
+                "A": "Producing capital goods at full employment lies directly on the PPC frontier, not in the inefficient interior.",
+                "B": "Lower current consumption is the short-run opportunity cost of investment, not a loss of long-run productive capacity.",
+                "D": "Capital accumulation expands total capacity outward without eliminating differences in input adaptability across industries.",
+                "E": "Investing in capital and human skills grows productive inputs over time rather than leaving the frontier stationary."
+              },
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 45,
+          "calculator": "four-function",
+          "directions": "Answer both questions (1 Long question worth 10 raw points, 1 Short question worth 5 raw points). Show all calculations and label every graph completely.",
+          "items": [
+            {
+              "id": "mic-u1-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.1.COMPARATIVE_ADVANTAGE_TRADE",
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ],
+              "prompt": "Two neighboring agricultural valleys, Ridgeview and Brookside, each use identical land and labor endowments to produce crates of apples and jars of honey. Using all resources for a single product, their maximum weekly outputs are given below:\n\n| Valley | Maximum Apples (crates/week) | Maximum Honey (jars/week) |\n| --- | --- | --- |\n| Ridgeview | 60 | 120 |\n| Brookside | 45 | 45 |\n\nAssume constant opportunity costs within each valley.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the opportunity cost of producing 1 crate of apples in Ridgeview and in Brookside. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Ridgeview's opportunity cost of 1 crate of apples as 120/60 = 2 jars of honey."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Brookside's opportunity cost of 1 crate of apples as 45/45 = 1 jar of honey."
+                    }
+                  ],
+                  "answer": "Ridgeview: 2 jars of honey per crate of apples (120 ÷ 60). Brookside: 1 jar of honey per crate of apples (45 ÷ 45).",
+                  "steps": [
+                    "Opportunity cost of apples = (maximum honey foregone) ÷ (maximum apples produced).",
+                    "Ridgeview: 120 ÷ 60 = 2 jars of honey per crate of apples.",
+                    "Brookside: 45 ÷ 45 = 1 jar of honey per crate of apples."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify which valley has the absolute advantage in apples and which valley has the comparative advantage in apples. Explain your comparative-advantage answer using opportunity costs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Ridgeview as having the absolute advantage in apples (60 > 45 crates per week)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Brookside as having the comparative advantage in apples because its opportunity cost (1 jar of honey) is lower than Ridgeview's (2 jars of honey)."
+                    }
+                  ],
+                  "answer": "Ridgeview has the absolute advantage in apples (60 > 45 crates). Brookside has the comparative advantage in apples because Brookside gives up only 1 jar of honey per crate of apples, compared with 2 jars of honey in Ridgeview.",
+                  "steps": [
+                    "Compare total outputs for absolute advantage: 60 > 45, so Ridgeview holds absolute advantage in apples.",
+                    "Compare per-unit opportunity costs for comparative advantage: 1 jar < 2 jars, so Brookside holds comparative advantage in apples."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose Ridgeview and Brookside agree to trade 1 crate of apples for 1.5 jars of honey. State whether each valley benefits from this terms of trade and justify your answer.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that both valleys benefit because 1.5 jars of honey per crate of apples lies strictly between 1 jar (Brookside's cost) and 2 jars (Ridgeview's cost)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the specific gain for each side: Brookside receives 1.5 jars instead of 1 jar domestically, and Ridgeview pays 1.5 jars instead of sacrificing 2 jars domestically."
+                    }
+                  ],
+                  "answer": "Yes, both valleys benefit. Brookside exports apples and receives 1.5 jars of honey per crate—more than the 1 jar it gives up domestically. Ridgeview imports apples by paying 1.5 jars of honey per crate—less than the 2 jars it would sacrifice producing apples itself.",
+                  "steps": [
+                    "Acceptable trade range for 1 crate of apples is strictly between 1 and 2 jars of honey.",
+                    "Because 1 < 1.5 < 2, Brookside (exporter of apples) gains 0.5 jars per crate and Ridgeview (importer of apples) saves 0.5 jars per crate."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "At a regional farmers' market, apples sell for $3 per crate and honey sells for $6 per jar. A buyer named Leo has a $21 budget and the marginal utility schedule below:\n\n| Unit | MU of Apples (utils) | MU of Honey (utils) |\n| --- | --- | --- |\n| 1 | 24 | 42 |\n| 2 | 18 | 30 |\n| 3 | 15 | 18 |\n| 4 | 9 | 12 |\n\nDetermine the utility-maximizing number of apple crates and honey jars Leo should buy, and calculate his maximum total utility. Show your marginal utility per dollar calculations.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes MU/P values correctly for apples (8, 6, 5, 3) and honey (7, 5, 3, 2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the optimal bundle as 3 crates of apples and 2 jars of honey, verifying total expenditure 3($3) + 2($6) = $21 and MU_A/P_A = MU_H/P_H = 5 utils/$."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates maximum total utility correctly as (24 + 18 + 15) + (42 + 30) = 129 utils."
+                    }
+                  ],
+                  "answer": "Leo should buy 3 crates of apples and 2 jars of honey, spending $9 + $12 = $21, where MU_A/P_A = 15/3 = 5 equals MU_H/P_H = 30/6 = 5. Maximum total utility is 57 + 72 = 129 utils.",
+                  "steps": [
+                    "Divide MU by price: Apples ($3) give MU/P = 8, 6, 5, 3 utils/$; Honey ($6) gives MU/P = 7, 5, 3, 2 utils/$.",
+                    "Purchase units in descending order of MU/P: 1st apple (8, $3), 1st honey (7, $9 cum.), 2nd apple (6, $12 cum.), 3rd apple (5, $15 cum.), 2nd honey (5, $21 cum.).",
+                    "Verify budget: 3($3) + 2($6) = $21, and marginal rule holds (5 = 5).",
+                    "Sum marginal utilities: (24 + 18 + 15) + (42 + 30) = 57 + 72 = 129 utils."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Suppose Leo's apple orchard earned $90,000 in revenue last season with $62,000 in explicit operating expenses, while Leo gave up a $32,000 municipal job to run the orchard. Calculate Leo's economic profit and state whether Leo earned normal profit.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates economic profit as $90,000 − $62,000 − $32,000 = −$4,000 and states Leo did not earn normal profit (economic profit is negative, below zero)."
+                    }
+                  ],
+                  "answer": "Economic profit = $90,000 − $62,000 − $32,000 = −$4,000. Leo did not earn normal profit because normal profit corresponds to zero economic profit, whereas Leo incurred an economic loss of $4,000.",
+                  "steps": [
+                    "Accounting profit = $90,000 − $62,000 = $28,000.",
+                    "Economic profit = Accounting profit − Implicit cost = $28,000 − $32,000 = −$4,000.",
+                    "Normal profit equals zero economic profit; because −$4,000 < $0, Leo earned below normal profit."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-u1-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH",
+                "MIC.1.SCARCITY_ALLOCATION"
+              ],
+              "prompt": "The economy of Liora produces two broad categories of output—Capital Goods and Consumer Goods—using specialized resources subject to increasing opportunity costs.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled production possibilities curve (PPC_1) for Liora with Capital Goods on the vertical axis and Consumer Goods on the horizontal axis. Label a point X on PPC_1 representing full employment and a point U representing a recession with widespread unemployment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a concave (bowed-out) curve labeled PPC_1 with Capital Goods on the vertical axis and Consumer Goods on the horizontal axis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots point X directly on PPC_1 and point U strictly inside PPC_1."
+                    }
+                  ],
+                  "answer": "A concave bowed-out curve PPC_1 with Capital Goods on the vertical axis, Consumer Goods on the horizontal axis, point X on PPC_1, and point U strictly inside PPC_1 (see answer figure).",
+                  "steps": [
+                    "Label axes Capital Goods (vertical) and Consumer Goods (horizontal).",
+                    "Draw PPC_1 bowed outward from the origin to reflect increasing opportunity cost.",
+                    "Place X on the curve (productively efficient) and U inside the curve (unemployed resources)."
+                  ],
+                  "answerFigureIds": [
+                    "mic-u1-f3"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose engineers in Liora develop a general-purpose battery technology that raises productivity across both Capital Goods and Consumer Goods industries. Show the effect on your graph by drawing and labeling a new curve PPC_2.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts the entire curve outward to the right along both axes and labels the new frontier PPC_2."
+                    }
+                  ],
+                  "answer": "The entire PPC shifts outward along both axes from PPC_1 to PPC_2, indicating economic growth in both sectors.",
+                  "steps": [
+                    "Because the new battery technology raises productivity in both sectors, both axis intercepts expand outward.",
+                    "Draw dashed curve PPC_2 outside PPC_1 with an outward arrow."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Distinguish between productive efficiency and allocative efficiency on PPC_2. Can a point on PPC_2 be productively efficient without being allocatively efficient? Explain.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines productive efficiency as producing on the PPC at lowest cost (no wasted resources) and allocative efficiency as producing the specific mix along the PPC most desired by society (where MB = MC)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States yes and explains that while every point on PPC_2 is productively efficient, only the single mix matching society's preferences (MB = MC) is allocatively efficient."
+                    }
+                  ],
+                  "answer": "Productive efficiency means operating on PPC_2 without wasted resources, whereas allocative efficiency means choosing the specific output mix on PPC_2 that maximizes society's net benefit (MB = MC). Yes: every point on PPC_2 is productively efficient, but producing all capital goods and zero consumer goods would fail allocative efficiency if society values consumer goods.",
+                  "steps": [
+                    "State productive efficiency = on the frontier (impossible to make more of one good without giving up the other).",
+                    "State allocative efficiency = the society-preferred point on the frontier where MB = MC.",
+                    "Conclude that many points on PPC_2 are productively efficient yet allocatively inefficient."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

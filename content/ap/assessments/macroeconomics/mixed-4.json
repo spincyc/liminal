@@ -1,0 +1,490 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: open-economy chains and cumulative synthesis",
+  "author": "mac-author",
+  "directions": "This original timed mixed set interleaves 20 five-choice questions across all six units in 23 minutes with a four-function calculator, simulating end-of-course multi-graph causal reasoning across domestic and international markets. Raw points are practice diagnostics only, not AP® scores.",
+  "figures": [
+    {
+      "id": "mac-mixed-4-f1",
+      "alt": "Foreign exchange market for U.S. dollars with Yen/USD on vertical axis and Quantity of USD on horizontal axis. Supply shifts rightward from S_1 to dashed S_2 along downward D_1, lowering equilibrium exchange rate from 150 yen per dollar to 120 yen per dollar as quantity increases from Q_1 to Q_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 23,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each of the 20 questions. Pace at roughly 1 minute 9 seconds per question. Only a four-function calculator is allowed.",
+          "items": [
+            {
+              "id": "mac-mixed-4-mc01",
+              "prompt": "Refer to the foreign exchange market for U.S. dollars above, where S_1 shifts right to S_2 and the exchange rate falls from 150 yen/USD to 120 yen/USD. Which event could cause this shift, and how does it affect U.S. net exports?",
+              "choices": [
+                "Higher real interest rates in Japan induce U.S. capital outflows; the weaker dollar boosts U.S. net exports.",
+                "Higher real interest rates in the U.S. attract Japanese inflows; the stronger dollar cuts U.S. net exports.",
+                "Higher real interest rates in Japan induce U.S. capital outflows; the stronger dollar cuts U.S. net exports.",
+                "A deep U.S. recession cuts U.S. imports from Japan; the weaker dollar boosts U.S. net exports.",
+                "Japanese inflation surges above U.S. inflation; the weaker dollar lowers U.S. net exports."
+              ],
+              "key": "A",
+              "rationale": "Higher Japanese real interest rates draw U.S. savers to exchange dollars for yen (supply of USD shifts right S_1 → S_2), depreciating the dollar (150 → 120 yen/USD), which makes U.S. exports cheaper and boosts U.S. net exports.",
+              "distractorNotes": {
+                "B": "Higher U.S. rates shift DEMAND for USD right and appreciate the dollar above 150 yen/USD, opposite to the graph.",
+                "C": "Falling from 150 to 120 yen/USD means the dollar DEPRECIATED (weakened), which boosts U.S. net exports.",
+                "D": "Lower U.S. imports would shift supply of USD LEFTWARD (appreciating the dollar), not rightward.",
+                "E": "Higher Japanese inflation would make U.S. goods cheaper and raise DEMAND for USD, appreciating the dollar."
+              },
+              "topics": [
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS",
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ],
+              "figureIds": [
+                "mac-mixed-4-f1"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc02",
+              "prompt": "Using the exchange rates shown in the figure above, a Japanese video game console priced at 12,000 yen in Tokyo changes in U.S. dollar price from $80 (at 150 yen/USD) to what new dollar price at 120 yen/USD?",
+              "choices": [
+                "$64",
+                "$75",
+                "$88",
+                "$96",
+                "$100"
+              ],
+              "key": "E",
+              "rationale": "At 120 yen per dollar, a 12,000-yen console costs 12,000 / 120 = $100 (up from $80 because the dollar depreciated and the yen appreciated).",
+              "distractorNotes": {
+                "A": "Applies 120/150 to $80 instead of dividing 12,000 yen by 120 yen/USD (confusing depreciation with cheaper imports).",
+                "B": "Lowers the dollar price despite the U.S. dollar depreciating against the yen.",
+                "C": "Adds only 10% to $80 instead of dividing 12,000 yen by 120 yen per dollar.",
+                "D": "Multiplies $80 by 1.20 instead of dividing 12,000 by 120 ($80 × 150/120 = $100)."
+              },
+              "topics": [
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ],
+              "figureIds": [
+                "mac-mixed-4-f1"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc03",
+              "prompt": "An economy reports nominal GDP of $770 billion and a GDP deflator of 110. What is its real GDP?",
+              "choices": [
+                "$700 billion",
+                "$710 billion",
+                "$760 billion",
+                "$847 billion",
+                "$880 billion"
+              ],
+              "key": "A",
+              "rationale": "Real GDP = (Nominal GDP / Deflator) × 100 = ($770B / 110) × 100 = $700 billion.",
+              "distractorNotes": {
+                "B": "Approximates poorly instead of dividing $770 billion by 1.10.",
+                "C": "Subtracts 10 index points directly from $770 billion instead of dividing by 1.10.",
+                "D": "Multiplies $770 billion by 1.10 instead of dividing by 1.10.",
+                "E": "Adds 110 directly to 770 instead of applying Real GDP = (Nominal / Deflator) × 100."
+              },
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc04",
+              "prompt": "With MPC = 0.75 and a constant price level, Parliament raises government purchases by $40 billion and simultaneously raises lump-sum taxes by $40 billion. What is the maximum net change in equilibrium real GDP?",
+              "choices": [
+                "$0 billion",
+                "+$40 billion",
+                "+$80 billion",
+                "+$120 billion",
+                "+$160 billion"
+              ],
+              "key": "B",
+              "rationale": "ΔG adds 4 × $40B = +$160B; ΔT subtracts 3 × $40B = −$120B; net ΔY = +$40 billion (balanced-budget multiplier = 1).",
+              "distractorNotes": {
+                "A": "Assumes equal ΔG and ΔT offset completely, forgetting that households save 25% of the $40B tax change on round one.",
+                "C": "Doubles the $40B change instead of applying the balanced-budget multiplier of +1.",
+                "D": "Uses the tax multiplier magnitude (3 × $40B) with a positive sign rather than netting ΔG and ΔT.",
+                "E": "Applies the spending multiplier (4 × $40B) while forgetting to subtract the −$120B tax contraction."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc05",
+              "prompt": "In an adult civilian working-age population of 160 million, 90 million people are employed, 10 million are actively seeking work, and 60 million are not in the labor force. What is the labor force participation rate?",
+              "choices": [
+                "10.0%",
+                "56.3%",
+                "62.5%",
+                "66.7%",
+                "90.0%"
+              ],
+              "key": "C",
+              "rationale": "Labor force = 90M + 10M = 100M. LFPR = (100M / 160M) × 100 = 62.5%.",
+              "distractorNotes": {
+                "A": "Computes the unemployment rate (10 / 100 = 10%) rather than the labor force participation rate.",
+                "B": "Divides employed workers only (90M) by working-age population (160M), omitting the 10M unemployed.",
+                "D": "Divides the labor force (100M) by 150M instead of by the full 160M working-age population.",
+                "E": "Divides employed workers by the labor force (90 / 100) rather than labor force by working-age population."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc06",
+              "prompt": "Why does an economy operating under AMPLE RESERVES rely on IORB and the discount rate instead of open-market operations to adjust its target policy rate?",
+              "choices": [
+                "Because open-market operations automatically cause hyperinflation whenever excess reserves exist.",
+                "Because commercial banks are barred from owning government bonds once reserves become ample.",
+                "Reserve supply sits on the flat IORB floor, so administered-rate changes move the policy rate.",
+                "Because raising IORB directly reduces federal budget deficits through higher tax revenues.",
+                "Because the money multiplier rises to infinity whenever reserve supply exceeds minimum requirements."
+              ],
+              "key": "C",
+              "rationale": "In an ample-reserves regime, vertical reserve supply intersects the horizontal IORB segment of reserve demand, so changing administered rates (IORB and the discount rate) shifts that floor and moves the policy rate directly.",
+              "distractorNotes": {
+                "A": "Under ample reserves, modest OMOs slide along the flat floor with minimal rate impact rather than causing instant hyperinflation.",
+                "B": "Commercial banks continue holding large Treasury portfolios under ample reserves.",
+                "D": "IORB is a central-bank monetary tool setting overnight interest rates, not a fiscal tax policy.",
+                "E": "High excess reserves actually keep the lending multiplier bounded; administered rates directly anchor overnight market rates."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc07",
+              "prompt": "Suppose an economy starts at full-employment long-run equilibrium when a major trading partner falls into a deep recession. Assuming no domestic policy intervention, how will the domestic economy adjust in the short run and in the long run?",
+              "choices": [
+                "Short run: SRAS shifts left (Y ↓, PL ↑). Long run: AD shifts right automatically to restore Y_f.",
+                "Short run: AD shifts left (Y ↓, PL ↓). Long run: SRAS shifts right, restoring Y_f at lower PL.",
+                "Short run: AD shifts left (Y ↓, PL ↓). Long run: vertical LRAS shifts left permanently to match lower output.",
+                "Short run: AD shifts right (Y ↑, PL ↑). Long run: rising nominal wages shift SRAS left back to Y_f.",
+                "Short run: both Y and PL remain unchanged because trade affects only the Balance of Payments."
+              ],
+              "key": "B",
+              "rationale": "A foreign recession cuts domestic exports (NX ↓ → AD shifts left), lowering Y and PL in the short run; over the long run, unemployment pushes nominal wages down and shifts SRAS right until Y returns to Y_f at a lower PL.",
+              "distractorNotes": {
+                "A": "A foreign recession cuts domestic exports (NX ↓), shifting AD left rather than SRAS left.",
+                "C": "A cyclical drop in export demand does not destroy domestic factories or skills, so LRAS stays at Y_f.",
+                "D": "Weaker foreign incomes REDUCE domestic exports, shifting AD left rather than right.",
+                "E": "Net exports (NX) are a direct component of AD = C + I + G + NX, affecting both real GDP and PL."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc08",
+              "prompt": "In a limited-reserves banking system, a commercial bank sells $50,000 of its existing government bonds directly to the central bank when the required reserve ratio is 25%. How do the bank's balance-sheet assets change immediately?",
+              "choices": [
+                "Reserves increase by $37,500 and demand deposits increase by $50,000 immediately.",
+                "Total assets rise by $50,000 while demand deposit liabilities also rise by $50,000.",
+                "Required reserves increase by $12,500 because the central bank purchased the securities.",
+                "Reserves fall by $50,000 and excess reserves drop to zero across all banks.",
+                "Reserves rise by $50,000, bonds fall by $50,000, and all $50,000 is excess reserves."
+              ],
+              "key": "E",
+              "rationale": "Selling $50,000 of bank-owned bonds to the central bank replaces $50,000 of bonds with $50,000 of reserves; since demand deposits are unchanged, required reserves stay fixed and all $50,000 enters excess reserves.",
+              "distractorNotes": {
+                "A": "Selling bonds from the bank's own portfolio changes no demand deposit liability, so required reserves stay unchanged.",
+                "B": "The bank swaps one asset (bonds) for another asset (reserves), leaving total assets and deposits unchanged initially.",
+                "C": "Required reserves depend strictly on demand deposits, which did not change on the initial bond swap.",
+                "D": "When the central bank BUYS bonds from a bank, it credits the bank's reserve account (+$50,000 reserves)."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc09",
+              "prompt": "Two countries have linear PPCs. In 1 hour, Country P makes 8 loaves of bread or 4 jars of jam; Country Q makes 6 loaves of bread or 6 jars of jam. Which country has absolute advantage in jam, and which has comparative advantage in bread?",
+              "choices": [
+                "Country P has absolute advantage in jam; Country Q has comparative advantage in bread.",
+                "Country Q has both absolute advantage in jam and comparative advantage in bread.",
+                "Country P has both absolute advantage in jam and comparative advantage in jam.",
+                "Country Q has absolute advantage in jam; Country P has comparative advantage in bread.",
+                "Neither country has comparative advantage in bread because both make positive amounts of jam."
+              ],
+              "key": "D",
+              "rationale": "Jam output: Q (6) > P (4) → Q has absolute advantage in jam. OC(1 loaf bread): P = 4/8 = 0.5 jam < Q = 6/6 = 1 jam → P has comparative advantage in bread.",
+              "distractorNotes": {
+                "A": "Country Q produces more jam per hour (6 > 4), and Country P has lower OC in bread (0.5 jam vs. 1 jam).",
+                "B": "Country Q's OC of 1 loaf of bread is 1 jar of jam, higher than Country P's 0.5 jar of jam.",
+                "C": "Country P makes fewer jars of jam (4 < 6) and pays a higher OC for jam (2 loaves vs. 1 loaf).",
+                "E": "Different opportunity-cost ratios (0.5 vs. 1 jar of jam per loaf) always establish comparative advantage."
+              },
+              "topics": [
+                "MAC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc10",
+              "prompt": "How does an increase in the expected future inflation rate affect the nominal interest rate in the Fisher equation (holding the expected real interest rate constant)?",
+              "choices": [
+                "The nominal interest rate decreases point for point so lenders earn zero nominal return.",
+                "The nominal interest rate stays fixed while the expected real interest rate doubles.",
+                "The nominal interest rate falls temporarily until the central bank cuts reserve ratios.",
+                "Neither nominal nor real interest rates respond to changes in inflation expectations.",
+                "The nominal interest rate increases point for point with expected inflation."
+              ],
+              "key": "E",
+              "rationale": "By the Fisher effect (i = r + π^e), each 1 percentage point increase in expected inflation raises the equilibrium nominal interest rate by 1 percentage point when r is held constant.",
+              "distractorNotes": {
+                "A": "Lenders add expected inflation onto their desired real rate (i = r + π^e), raising i rather than lowering it.",
+                "B": "With constant expected real rate r, higher expected inflation pushes nominal interest rate i upward.",
+                "C": "Higher inflation expectations raise nominal yields immediately through Fisher pricing in credit markets.",
+                "D": "Nominal rates explicitly incorporate an inflation premium (i = r + π^e)."
+              },
+              "topics": [
+                "MAC.4.FINANCIAL_ASSETS_RATES",
+                "MAC.5.QUANTITY_THEORY_INFLATION"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc11",
+              "prompt": "Which combination of events would MOST clearly shift an economy's short-run Phillips curve (SRPC) DOWNWARD and LEFTWARD?",
+              "choices": [
+                "A large federal infrastructure spending bill enacted during an economic boom",
+                "A sharp spike in global freight rates combined with rising union wage demands",
+                "Falling global energy costs paired with declining expected inflation",
+                "A sudden collapse in consumer confidence that cuts household retail purchases",
+                "An increase in payroll taxes on domestic manufacturing firms"
+              ],
+              "key": "C",
+              "rationale": "Lower energy input costs (favorable supply shock, SRAS right) and lower expected inflation both reduce inflation at every unemployment rate, shifting SRPC downward/leftward.",
+              "distractorNotes": {
+                "A": "Higher government spending shifts AD right, moving the economy up-left ALONG SRPC rather than shifting SRPC left.",
+                "B": "Higher costs and wage demands shift SRPC UPWARD and rightward (higher inflation at every unemployment rate).",
+                "D": "Lower consumer confidence shifts AD left, moving the economy down-right ALONG SRPC.",
+                "E": "Higher business payroll taxes raise unit production costs (SRAS left), shifting SRPC upward/rightward."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc12",
+              "prompt": "Suppose a country's government cuts taxes on interest earned from business investment and grants R&D subsidies while keeping its overall budget balanced. How do these policies affect the loanable funds market and long-run growth?",
+              "choices": [
+                "Demand for loanable funds shifts left, lowering equilibrium investment and shrinking LRAS.",
+                "Equilibrium real interest rates drop to zero while firms stop replacing aging factories.",
+                "Supply of loanable funds shifts left, crowding out all private R&D spending.",
+                "Loanable funds demand shifts right, boosting capital investment and LRAS growth.",
+                "Only short-run AD shifts left while potential capacity LRAS stays fixed."
+              ],
+              "key": "D",
+              "rationale": "Investment incentives and R&D subsidies raise expected returns on capital, shifting D_{LF} right, raising equilibrium capital investment (Q_{LF} ↑), and expanding physical capital and technology (LRAS right).",
+              "distractorNotes": {
+                "A": "Investment tax incentives raise after-tax returns on capital projects, increasing borrowing demand (D_{LF} right).",
+                "B": "Rightward D_{LF} raises equilibrium real interest rates and equilibrium investment quantity simultaneously.",
+                "C": "Keeping the budget balanced avoids deficit crowding out while boosting investment demand.",
+                "E": "Higher private capital accumulation and R&D directly shift vertical LRAS rightward over time."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc13",
+              "prompt": "Why does the Consumer Price Index include imported consumer goods like foreign-made automobiles, whereas the GDP deflator does NOT?",
+              "choices": [
+                "CPI prices goods consumers buy, while the GDP deflator prices domestic output.",
+                "Because the GDP deflator covers only government military purchases and public school salaries.",
+                "Because imported automobiles are classified as intermediate business capital inside national accounts.",
+                "Because CPI measures total national output whereas the GDP deflator measures only grocery prices.",
+                "Because tariffs automatically remove imported goods from the GDP deflator every quarter."
+              ],
+              "key": "A",
+              "rationale": "CPI measures the cost of a basket purchased by typical domestic consumers (including imports), while the GDP deflator measures prices of all final goods and services produced within domestic borders.",
+              "distractorNotes": {
+                "B": "The GDP deflator covers ALL domestically produced final goods (C, I, G, and exports), excluding imports.",
+                "C": "Consumer cars are final consumption goods, yet imports are excluded from domestic production (GDP).",
+                "D": "Reverses the two indices: CPI measures consumer basket prices while the GDP deflator covers all domestic final output.",
+                "E": "Imports are excluded from GDP by definition (domestic production), regardless of tariff levels."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES",
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc14",
+              "prompt": "If a government responds to a recessionary gap with a large deficit-financed spending increase while the central bank holds the money supply fixed in a limited-reserves system, what happens to the nominal interest rate and private investment?",
+              "choices": [
+                "Higher real GDP decreases money demand, lowering nominal interest rates and boosting investment.",
+                "Higher income raises money demand and interest rates, partly crowding out investment.",
+                "Private investment doubles automatically because government borrowing lowers credit costs.",
+                "Money supply automatically shifts right to hold nominal interest rates constant.",
+                "Nominal interest rates fall to zero while the spending multiplier grows infinitely large."
+              ],
+              "key": "B",
+              "rationale": "Expansionary fiscal policy raises income and borrowing, increasing money demand (and loanable funds demand), which raises interest rates and partially crowds out private investment.",
+              "distractorNotes": {
+                "A": "Higher income increases transactions demand for money (MD right), pushing interest rates UP.",
+                "C": "Higher interest rates make borrowing costlier for firms, crowding out private investment.",
+                "D": "When the central bank holds MS fixed, MD shifting right raises the equilibrium nominal interest rate.",
+                "E": "Rising interest rates partially crowd out investment, making the actual output gain SMALLER than the simple multiplier."
+              },
+              "topics": [
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT",
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc15",
+              "prompt": "A manufacturing firm buys $2 million worth of new robotic welding arms produced this year and also adds $500,000 of unsold finished vehicles to its year-end warehouse stock. How much does this firm add to gross private domestic investment (I) in current GDP?",
+              "choices": [
+                "$0.5 million",
+                "$1.5 million",
+                "$2.0 million",
+                "$2.5 million",
+                "$4.0 million"
+              ],
+              "key": "D",
+              "rationale": "Gross private domestic investment (I) includes new business capital equipment ($2.0M) plus net additions to business inventories of newly produced goods ($0.5M) = $2.5 million.",
+              "distractorNotes": {
+                "A": "Counts only the inventory addition while omitting the $2.0M purchase of new physical capital equipment.",
+                "B": "Subtracts unsold inventory instead of adding positive inventory accumulation to investment (I).",
+                "C": "Counts only the robotic equipment while overlooking that newly produced additions to business inventories count in I.",
+                "E": "Doubles the equipment purchase instead of summing capital equipment ($2.0M) plus inventory change ($0.5M)."
+              },
+              "topics": [
+                "MAC.2.CIRCULAR_FLOW_GDP"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc16",
+              "prompt": "In a competitive market for wooden chairs, lumber costs surge while consumer incomes drop (assuming chairs are a normal good). What are the unambiguous and ambiguous effects on equilibrium price and quantity?",
+              "choices": [
+                "Equilibrium quantity definitely decreases, while the change in equilibrium price is indeterminate.",
+                "Equilibrium price definitely increases, while the change in equilibrium quantity is indeterminate.",
+                "Both equilibrium price and equilibrium quantity definitely increase.",
+                "Equilibrium price definitely decreases, while equilibrium quantity definitely increases.",
+                "Both equilibrium price and equilibrium quantity remain strictly unchanged."
+              ],
+              "key": "A",
+              "rationale": "Higher lumber costs shift supply left (P ↑, Q ↓) and lower income for a normal good shifts demand left (P ↓, Q ↓). Both decrease quantity unambiguously; opposing price pressures leave price indeterminate.",
+              "distractorNotes": {
+                "B": "Supply shifts left (P ↑, Q ↓) and demand shifts left (P ↓, Q ↓), so quantity falls unambiguously while price is indeterminate.",
+                "C": "Both leftward supply and leftward demand reduce equilibrium quantity.",
+                "D": "Both shocks reduce quantity; higher lumber costs push price up while lower demand pulls price down.",
+                "E": "Two leftward shifts clearly lower equilibrium quantity even if opposing price pressures offset."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc17",
+              "prompt": "Why does cutting lump-sum taxes by $10 billion shift aggregate demand rightward by LESS than increasing government purchases by $10 billion (for any MPC between 0 and 1)?",
+              "choices": [
+                "Tax cuts are excluded from household disposable income until the following fiscal decade.",
+                "Households save part of a tax cut initially, whereas 100% of direct purchases enter spending.",
+                "Government purchases automatically raise the economy's marginal propensity to consume to 1.0.",
+                "Tax cuts always trigger 100% crowding out whereas direct spending triggers zero crowding out.",
+                "Government purchases shift both AD and LRAS simultaneously by $10 billion on day one."
+              ],
+              "key": "B",
+              "rationale": "Direct government spending injects 100% of ΔG into initial aggregate spending (multiplier = 1/MPS), while households save MPS of a lump-sum tax cut on round one and spend only MPC (multiplier magnitude = MPC/MPS).",
+              "distractorNotes": {
+                "A": "Lump-sum tax cuts raise current disposable income directly, yet households save fraction MPS instead of spending all of it.",
+                "C": "Both policies operate under the same underlying MPC; only the first-round direct spending injection differs.",
+                "D": "Both deficit-financed tax cuts and spending can raise real rates; the multiplier gap holds even at fixed interest rates.",
+                "E": "The spending-vs-tax multiplier gap reflects round-one saving leakage (MPS), not instant day-one LRAS shifts."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS",
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc18",
+              "prompt": "Under a floating exchange-rate regime, suppose a country experiences a sudden wave of foreign investors buying its corporate stocks and real estate (net capital inflows surge). How does this affect its currency and its Current Account?",
+              "choices": [
+                "Its currency depreciates, causing net exports to rise and pushing the Current Account toward surplus.",
+                "Its currency appreciates, causing net exports to rise and creating twin surpluses in both accounts.",
+                "Its Capital and Financial Account moves into deep deficit while exports double.",
+                "Its currency stays unchanged while domestic tariffs automatically block the capital inflows.",
+                "Its currency appreciates, causing net exports to fall and pushing the Current Account toward deficit."
+              ],
+              "key": "E",
+              "rationale": "Surging foreign purchases of domestic assets raise CFA (surplus) and increase demand for the domestic currency → currency appreciates → exports fall and imports rise → Current Account moves toward deficit (CA + CFA = 0).",
+              "distractorNotes": {
+                "A": "Foreign investors buying domestic assets increase demand for the domestic currency, APPRECIATING it.",
+                "B": "An appreciated currency reduces net exports and pushes CA toward deficit so that CA + CFA = 0.",
+                "C": "Foreigners buying domestic assets create a CFA SURPLUS, balanced by a Current Account move toward deficit.",
+                "D": "Under floating rates, capital inflows promptly appreciate the currency without automatic tariffs."
+              },
+              "topics": [
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS",
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc19",
+              "prompt": "An economy currently has 2.5% inflation, 7% unemployment, and a natural unemployment rate of 5%. Which policy mix coordinates BOTH fiscal and monetary tools in the correct direction to restore full employment?",
+              "choices": [
+                "Raise personal income tax rates and lower IORB.",
+                "Increase government infrastructure spending and raise IORB.",
+                "Increase government infrastructure spending and lower IORB.",
+                "Cut federal transfer payments and sell government bonds on the open market.",
+                "Raise corporate income taxes and raise the central bank's discount rate."
+              ],
+              "key": "C",
+              "rationale": "With actual unemployment (7%) above the natural rate (5%), the economy is in a recessionary gap; coordinated expansionary policy combines higher government spending (or tax cuts) with lower IORB.",
+              "distractorNotes": {
+                "A": "Higher personal taxes are contractionary and work against restoring full employment during a recessionary gap.",
+                "B": "Raising IORB is contractionary monetary policy that pulls against expansionary fiscal spending.",
+                "D": "Both actions are contractionary and would push unemployment even further above 7%.",
+                "E": "Both policies tighten aggregate demand, widening the recessionary gap."
+              },
+              "topics": [
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS",
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ]
+            },
+            {
+              "id": "mac-mixed-4-mc20",
+              "prompt": "When a nation's central bank lowers its nominal policy rate during a recession while expected inflation stays constant at 2%, how does this affect the expected real interest rate and business investment?",
+              "choices": [
+                "The expected real interest rate rises, forcing firms to cancel new factory construction.",
+                "The expected real interest rate stays unchanged because monetary policy affects only expected inflation.",
+                "Business investment falls because lower interest rates shrink commercial bank lending capacity.",
+                "Expected real interest rates fall, boosting profitable private capital investment.",
+                "Both real interest rates and business investment drop to zero immediately."
+              ],
+              "key": "D",
+              "rationale": "By the Fisher equation (r = i − π^e), lowering nominal interest rate i while expected inflation is constant lowers the expected real interest rate r, reducing borrowing costs and boosting investment spending (I).",
+              "distractorNotes": {
+                "A": "By r = i − π^e, cutting nominal rate i with fixed expected inflation LOWERS the real rate r.",
+                "B": "With sticky prices and unchanged short-run expected inflation, lowering nominal i directly lowers real r.",
+                "C": "Lower borrowing costs raise firms' profitable investment projects (movement down along investment demand).",
+                "E": "Lower real interest rates stimulate higher — not zero — private capital investment."
+              },
+              "topics": [
+                "MAC.4.FINANCIAL_ASSETS_RATES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

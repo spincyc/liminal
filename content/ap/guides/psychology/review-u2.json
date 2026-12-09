@@ -1,0 +1,228 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Cognition",
+  "author": "psy-review-author",
+  "summary": "A retrieval-first review of AP® Psychology Unit 2: bottom-up and top-down perception, Gestalt organization and depth cues, heuristics and cognitive biases, Baddeley's working memory and long-term memory encoding, forgetting and distortion, and intelligence psychometrics.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "psy-review-u2-g1",
+      "alt": "Flow diagram of the Multi-Store and Working Memory model: Sensory Memory (Iconic/Echoic, under 1 to 4 seconds) feeds via Attention into Working Memory (Central Executive, Phonological Loop, Visuospatial Sketchpad; limited capacity), which connects via Encoding to Long-Term Memory (Explicit Episodic/Semantic and Implicit; vast capacity) and back via dashed Retrieval arrow.",
+      "caption": "Information flow across sensory memory, working memory subsystems, and long-term memory."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all four core recall checks cold before scrolling to the memory model and comparison tables below."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Distinguish bottom-up processing from top-down processing, and name two monocular depth cues alongside one binocular depth cue.",
+          "hint": "Start with data-driven vs. schema-driven perception, then recall cues usable with one eye versus requiring two eyes.",
+          "answer": "Bottom-up processing constructs perception upward from raw sensory features; top-down processing uses stored schemas, expectations, and context to interpret ambiguous input. Monocular cues (one eye): linear perspective, interposition, relative size, texture gradient, relative clarity. Binocular cues (two eyes): retinal disparity and convergence.",
+          "steps": [
+            "Bottom-up = sensory input first; top-down = knowledge/expectations guide perception.",
+            "Remember retinal disparity requires two eyes viewing slightly offset angles."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast the availability heuristic with the representativeness heuristic, and give one decision error each causes.",
+          "hint": "Link availability to vivid easy recall and representativeness to matching a stereotype/prototype.",
+          "answer": "The availability heuristic judges likelihood by how easily vivid or recent examples come to mind (e.g., fearing plane crashes more than car crashes after news coverage). The representativeness heuristic judges likelihood by similarity to a mental prototype while ignoring statistical base rates (e.g., guessing a quiet glasses-wearer is a librarian over a much more numerous retail worker).",
+          "steps": [
+            "Availability = vivid memory ease; Representativeness = prototype matching ignoring base rates."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "List the three active components of Baddeley's working-memory model and contrast explicit (declarative) with implicit (nondeclarative) long-term memory.",
+          "hint": "Recall the supervisory controller, verbal loop, and visual sketchpad, then contrast conscious recall with automatic skills.",
+          "answer": "Working memory comprises the central executive (attention control), phonological loop (verbal/auditory rehearsal), and visuospatial sketchpad (visual/spatial mental manipulation). Explicit long-term memory requires conscious retrieval (episodic life events + semantic facts; hippocampus-dependent), whereas implicit memory operates automatically without conscious recall (procedural motor skills, classical conditioning, priming; cerebellum/basal ganglia).",
+          "steps": [
+            "Connect explicit → conscious facts/events; implicit → procedural skills and conditioning."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u2-c4",
+          "see": "traps-and-models",
+          "prompt": "Contrast reliability, validity, and standardization in psychometric testing, and state why high reliability does NOT guarantee construct validity.",
+          "hint": "Think of a bathroom scale that reads 10 pounds too heavy every single morning.",
+          "answer": "Reliability is consistency of scores across time (test-retest) or halves (split-half). Validity is whether the test accurately measures its intended construct or predicts a real criterion. Standardization establishes uniform administration procedures and representative norms. A test can give perfectly repeatable results (high reliability) while measuring the wrong construct entirely (low validity).",
+          "steps": [
+            "Reliability = repeatable consistency; Validity = accuracy for intended construct."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 2 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your ability to apply cognitive principles quantitatively and experimentally."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "A standardized reasoning battery has Mean = 100 and SD = 15. What score sits exactly 2 standard deviations BELOW the mean, and approximately what percentage of test-takers score between 70 and 115?",
+          "hint": "Combine the 13.6% band (70–85), 34.1% band (85–100), and 34.1% band (100–115).",
+          "answer": "Two SDs below the mean is 100 − 2(15) = 70. Between 70 (−2 SD) and 115 (+1 SD) lies 13.6% + 34.1% + 34.1% = 81.8% (roughly 82%) of test-takers.",
+          "steps": [
+            "70 = −2 SD; 115 = +1 SD.",
+            "Sum empirical normal bands: 13.6% + 34.1% + 34.1% = 81.8%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "After memorizing a new coworker's phone number, Sam accidentally forgets his brother's old phone number. When Sam later tries to tell a story about a movie, he swears he saw a scene in real life that actually came from a trailer. Identify both memory phenomena.",
+          "hint": "Check direction of interference (new blocking old) and misattributing where a memory originated.",
+          "answer": "New coworker's number blocking the older brother's number is retroactive interference; confusing a movie trailer with a real-life memory is source amnesia (source misattribution).",
+          "steps": [
+            "New disrupts Old = retroactive interference.",
+            "Remembering content while forgetting origin = source amnesia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Memory architecture, forgetting, and intelligence",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-review-u2-g1"
+        },
+        {
+          "type": "table",
+          "caption": "High-yield Unit 2 memory strategies and retrieval effects.",
+          "head": [
+            "Concept",
+            "Mechanism",
+            "Practical exam signal"
+          ],
+          "rows": [
+            [
+              "Levels of processing",
+              "Deep semantic meaning & self-reference outlast shallow visual/acoustic checks",
+              "Connecting terms to personal examples beats counting vowels or rhymes."
+            ],
+            [
+              "Testing effect & spacing",
+              "Effortful spaced retrieval strengthens consolidation more than massed rereading",
+              "Quizzing across days flattens the Ebbinghaus forgetting curve."
+            ],
+            [
+              "Serial position effect",
+              "Primacy (rehearsed into LTM) + Recency (still in working memory)",
+              "A 30-second counting distractor wipes out recency while preserving primacy."
+            ],
+            [
+              "Encoding specificity",
+              "Context-dependent (room) and state-dependent (internal mood/alertness) cues",
+              "Recall peaks when retrieval environment matches encoding environment."
+            ],
+            [
+              "Fluid vs. Crystallized intelligence",
+              "Fluid = rapid novel problem solving; Crystallized = accumulated knowledge/vocabulary",
+              "Fluid tends to decline gently in late adulthood; crystallized stays steady or rises."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Memory is reconstructive, not a verbatim video camera",
+          "text": "Every time an episodic memory is retrieved, it is reconstructed using current schemas and can absorb post-event misinformation, leading interview wording, or imagination inflation without lowering subjective confidence.",
+          "conditions": [
+            "Double-blind lineups and neutral open-ended interview questions reduce false identifications.",
+            "The Flynn effect requires periodically re-norming IQ tests to hold the population mean at 100."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Psychology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Confusing functional fixedness with mental set on problem-solving items.",
+          "fix": "Functional fixedness is failing to see a novel physical use for an OBJECT (overlooking a heavy textbook as a hammer). Mental set is stubbornly repeating a prior PROBLEM-SOLVING STRATEGY/FORMULA that worked on earlier puzzles."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing anterograde amnesia with retrograde amnesia.",
+          "fix": "Anterograde = unable to form NEW memories going FORWARD after hippocampal damage (past memories stay intact). Retrograde = loss of PAST memories from BEFORE the trauma."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why stereotype threat can depress an individual's exam performance without changing underlying knowledge.",
+          "text": "Awareness of a negative stereotype about one's social group triggers intrusive anxious thoughts and self-monitoring that consume limited central-executive working-memory bandwidth needed to solve complex test items."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Five students in a cognitive lab recalled 8, 10, 11, 11, and 25 words from a 30-word list. Identify the mean, median, and mode, and explain how the score of 25 affects the distribution.",
+          "answer": "Mean = 13, Median = 11, Mode = 11. The outlier 25 creates a positive (right) skew, pulling the mean two points above both the median and mode.",
+          "steps": [
+            "Sum = 8 + 10 + 11 + 11 + 25 = 65; Mean = 65 / 5 = 13.",
+            "Ordered 3rd value = Median = 11; most frequent = Mode = 11."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Practise Mixed set 4",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Evidence-Based Question (EBQ) workshop guide",
+              "ref": "guide:fr-evidence-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

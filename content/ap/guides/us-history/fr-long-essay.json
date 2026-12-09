@@ -1,0 +1,135 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "fr-long-essay",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Broad-Scope Long Essay Question (LEQ)",
+  "author": "ush-fr-guide-author",
+  "summary": "How to plan and write the May 2027 single mandatory broad-scope LEQ (40 min, 6 raw points, 15% exam weight): organizing multi-period evidence from memory without prompt choice, deploying Causation/Comparison/CCOT cleanly, and earning Complexity.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "ush-fr-long-essay-g1",
+      "alt": "Four-stage workflow diagram for the 6-point broad LEQ across 40 minutes: Minutes 0-7 Plan Scope across periods and choose 4-6 named specifics; Minutes 7-13 Intro with Contextualization (1 pt) and Thesis (1 pt); Minutes 13-34 Body paragraphs delivering Specific Evidence (1 pt), Argumentative Support (1 pt), and Historical Reasoning Process (1 pt); Minutes 34-40 Refine with Complexity qualification (1 pt) and proofread.",
+      "caption": "40-minute planning and rubric workflow for the May 2027 mandatory broad-scope LEQ."
+    }
+  ],
+  "sections": [
+    {
+      "id": "may-2027-leq-shift",
+      "title": "What changes with the May 2027 single broad LEQ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On older AP® U.S. History exams, students chose one of three narrow-period LEQ prompts. Starting May 2027, Question 5 is ONE mandatory broad-scope prompt spanning multiple periods (for example, 1607–1848, 1800–1920, 1865–1980, or 1890–1991). Because the chronological canvas is wide, you have rich flexibility to draw your strongest specific evidence from across the covered periods—provided you organize it analytically rather than narrating a textbook timeline."
+        },
+        {
+          "type": "figure",
+          "id": "ush-fr-long-essay-g1"
+        },
+        {
+          "type": "table",
+          "caption": "All 6 atomic 1-point LEQ rubric rows and execution targets.",
+          "head": [
+            "Row",
+            "Pts",
+            "Requirement",
+            "High-reliability strategy"
+          ],
+          "rows": [
+            [
+              "1. Thesis",
+              "1",
+              "Defensible evaluative claim + line of reasoning",
+              "Rank causes OR weigh change vs. continuity directly"
+            ],
+            [
+              "2. Context",
+              "1",
+              "Broader prior/contemporary developments",
+              "3–4 sentences anchoring the starting baseline before the span"
+            ],
+            [
+              "3. Specific Evidence",
+              "1",
+              "Name concrete historical specifics relevant to prompt",
+              "Prepare 5–6 proper nouns spanning early, middle, and late eras"
+            ],
+            [
+              "4. Argument Support",
+              "1",
+              "Explain HOW named evidence proves the thesis",
+              "Pair every proper noun with an explicit causal explanation"
+            ],
+            [
+              "5. Reasoning Process",
+              "1",
+              "Structure around Causation, Comparison, or CCOT",
+              "Mirror the prompt's exact skill in paragraph topic sentences"
+            ],
+            [
+              "6. Complexity",
+              "1",
+              "Nuanced qualification, regional contrast, or synthesis",
+              "Include a dedicated qualification or counter-factor analysis"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "multi-period-planning",
+      "title": "Structuring a winning 40-minute broad LEQ",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–7 (Brainstorm Across Eras): Split the prompt's time span into 2 or 3 eras (e.g., Early / Mid / Late) and jot 2 concrete proper nouns per era plus 1 counter-example or regional exception.",
+            "Minutes 7–13 (Introduction): Write 3–4 sentences of pre-era contextualization flowing seamlessly into a 1–2 sentence 'Although X, Y because A and B' thesis.",
+            "Minutes 13–34 (Two to Three Analytical Body Paragraphs): Lead each paragraph with an analytical claim tied to your reasoning skill—NOT 'First in 1800...'—and weave 2–3 specific named developments per paragraph.",
+            "Minutes 34–40 (Qualification & Audit): Close with a sharp qualification paragraph weighing a competing factor, regional divergence (e.g., North vs. South), or continuity alongside change, then check all 6 rubric rows."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending the entire broad LEQ on just one 15-year slice (such as writing only about the 1960s on an 1865–1980 prompt).",
+          "fix": "Broad prompts reward arc and turning points. Anchor at least two distinct eras inside the time span (for instance, 1865–1896 Reconstruction/Jim Crow AND 1941–1980 WWII/Civil Rights) so your CCOT or causation claim genuinely covers the prompt."
+        },
+        {
+          "type": "model",
+          "prompt": "Model broad-scope LEQ thesis (1865–1980 Civil Rights):",
+          "text": "Between 1865 and 1980, sustained African American activism paired with decisive federal intervention achieved monumental legal breakthroughs—abolishing slavery, codifying citizenship, and dismantling statutory Jim Crow—yet progress unfolded in uneven waves that stalled whenever federal enforcement retreated after 1877 and left deep de facto residential and economic disparities intact by 1980."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take LEQ workshop set (2 LEQs, 80 min)",
+              "ref": "test:fr-long-essay"
+            },
+            {
+              "label": "LEQ workshop answer key",
+              "ref": "key:fr-long-essay"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

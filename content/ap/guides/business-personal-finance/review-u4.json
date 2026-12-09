@@ -1,0 +1,232 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Management and Operations",
+  "author": "bpf-author",
+  "summary": "A retrieval-first review of Unit 4 (15–25% of Section I on the AP® Business with Personal Finance Exam). Work five recall checks and three operational calculation problems before studying bottlenecks, inventory reorder points, supply-chain continuity, organizational structure, and KPI dashboards.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "bpf-review-u4-g1",
+      "alt": "Inventory sawtooth line graph over Days 0 to 25 with Inventory (units) from 0 to 400 on the vertical axis. Starting at 340 units and depleting by 20 units/day, inventory crosses the dashed Reorder Point line at 140 units (Order on Day 10), touches the shaded 40-unit safety stock band on Day 15, and replenishes by 300 units back to 340.",
+      "caption": "Inventory reorder point and safety stock model (demand 20 units/day, 5-day lead time, 40 safety stock) for Check 6."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these five recall checks from memory before scrolling down to review rules and examples."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c1",
+          "see": "what-to-know",
+          "hint": "Think about the slowest sequential workstation and what happens when faster stations run at 100%.",
+          "prompt": "Define a production bottleneck, write the formula for Capacity Utilization, and explain why upgrading a non-bottleneck workstation wastes capital.",
+          "answer": "A bottleneck is the slowest stage in a sequential workflow, capping total system output. Capacity Utilization = Actual Output / Maximum Capacity. Expanding a non-bottleneck station adds capital cost and piles up idle work-in-process (WIP) queues ahead of the bottleneck without raising finished output by a single unit.",
+          "steps": [
+            "System output = min(all sequential workstation rates).",
+            "Invest capital or cross-trained labor at the bottleneck first."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c2",
+          "see": "what-to-know",
+          "hint": "Combine normal usage during delivery transit with an extra cushion.",
+          "prompt": "Write the Reorder Point (ROP) formula and the Inventory Turnover formula, and explain the core trade-off between pure Just-in-Time (JIT) inventory and holding safety stock.",
+          "answer": "ROP = (Daily Demand × Lead Time) + Safety Stock. Inventory Turnover = Annual COGS / Average Inventory. Pure JIT minimizes storage rent, spoilage, and cash tied up in inventory, but leaves operations vulnerable to immediate shutdowns if even one supplier truck runs late.",
+          "steps": [
+            "ROP triggers orders early enough that normal lead-time usage lands cleanly at the safety-stock buffer."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c3",
+          "see": "what-to-know",
+          "hint": "Compare probability × outage loss against a backup vendor's annual cost premium.",
+          "prompt": "How do operations managers evaluate dual-sourcing versus single-sourcing quantitatively, and what belongs in a Business Continuity Plan (BCP)?",
+          "answer": "Compare Dual-Sourcing Annual Cost Premium ((Blended Cost − Single Cost) × Annual Units) against Expected Annual Outage Loss (Probability × Outage Cost); when the premium is smaller (or the catastrophe is unacceptable), dual-sourcing wins. A BCP establishes pre-vetted backup suppliers/carriers, IT/power failover with tested recovery targets, and a rapid client/staff communication plan.",
+          "steps": [
+            "Always quantify expected disruption loss before dismissing a modest backup-supplier premium."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c4",
+          "see": "traps",
+          "hint": "Think about span of control, functional silos vs. cross-functional projects, and misaligned piece-rate pay.",
+          "prompt": "Contrast Functional and Matrix organizational structures, and explain why tying worker bonuses solely to raw hourly ticket/unit speed often hurts customer retention.",
+          "answer": "A Functional structure groups specialists by department (Sales, Ops, IT, Finance) for efficiency; a Matrix structure layers cross-functional project leaders across departments for faster coordination (at the cost of managing dual reporting). Speed-only bonuses encourage rushing, spiking defects, rework, and unresolved customer problems.",
+          "steps": [
+            "Pair throughput incentives with first-pass quality or accuracy gates."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c5",
+          "see": "what-to-know",
+          "hint": "Compare forward-looking warning signals against retrospective quarterly reports.",
+          "prompt": "Explain the difference between Leading KPIs and Lagging KPIs, giving one operational example of each.",
+          "answer": "Leading KPIs signal emerging strain in real time so managers can intervene early (e.g., daily bottleneck backlog, supplier on-time delivery rate, weekly technician onboarding coverage). Lagging KPIs measure completed historical outcomes after the fact (e.g., quarterly refund totals, annual customer churn, audited net profit).",
+          "steps": [
+            "Balanced dashboards pair leading operational alerts with lagging financial outcomes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 4 operations problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work these three calculation checks with a calculator before opening the answers."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c6",
+          "see": "worked-examples",
+          "hint": "Read daily demand (20) and safety stock (40) from the sawtooth figure, then substitute 7 days for lead time.",
+          "prompt": "Using the inventory sawtooth figure (20 units/day demand, 5-day normal lead time, 40-unit safety stock → ROP = 140), calculate the revised Reorder Point if supplier lead time lengthens from 5 days to 7 days.",
+          "figureIds": [
+            "bpf-review-u4-g1"
+          ],
+          "answer": "180 units.",
+          "steps": [
+            "Revised ROP = (20 units/day × 7 days) + 40 safety stock = 140 + 40 = 180 units."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c7",
+          "see": "worked-examples",
+          "hint": "Identify the slowest sequential station first, multiply by 8 hours, then divide actual pace by Station 1's max rate.",
+          "prompt": "A sequential assembly line has four workstations: Prep (88 units/hr), Welding (70 units/hr), Painting (55 units/hr), and Inspection (80 units/hr). Compute (a) maximum 8-hour shift output and (b) Prep's capacity utilization when running at the bottleneck pace.",
+          "answer": "(a) 440 units per 8-hour shift. (b) 62.5% utilization at Prep.",
+          "steps": [
+            "(a) Bottleneck is Painting at 55 units/hr → 55 × 8 = 440 units/shift.",
+            "(b) Prep utilization = 55 / 88 = 0.625 = 62.5%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u4-c8",
+          "see": "model-wording",
+          "hint": "Compare ($10.50 − $10.00) × 12,000 against 0.20 × $50,000.",
+          "prompt": "A firm buys 12,000 circuit boards annually from one vendor at $10.00/board, facing a 20% annual probability of a $50,000 outage loss. Dual-sourcing blends cost to $10.50/board. Compute both the annual dual-sourcing premium and expected outage loss, and state your recommendation.",
+          "answer": "Dual-sourcing premium = $6,000/year; Expected single-source outage loss = $10,000/year. Recommend dual-sourcing to save $4,000/year in expected cost while preventing a $50,000 shutdown.",
+          "steps": [
+            "Annual premium = ($10.50 − $10.00) × 12,000 = $6,000/year.",
+            "Expected outage loss = 0.20 × $50,000 = $10,000/year > $6,000 → dual-source."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Theory of Constraints and lean quality at the source",
+          "text": "Elevate throughput by identifying the bottleneck, synchronizing upstream work to it, and expanding bottleneck capacity via cross-training, staggered shifts, or targeted machinery. Build error-proofing (sensors/checklists) directly at each station so defects never consume downstream labor.",
+          "conditions": [
+            "When you expand the current bottleneck, always re-check ALL stations—the second-slowest station becomes the new bottleneck!"
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Inventory, continuity, and KPI alignment",
+          "text": "Balance holding costs against stockout costs with disciplined ROP and safety stock, mitigate high-impact single points of failure (sole vendor, single server, single utility feed), and link employee incentives to balanced quality + throughput KPIs.",
+          "conditions": [
+            "Annual Employee Turnover Rate = Departures / Average Headcount; Direct Replacement Cost = Departures × Cost per Replacement Hire."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Unit 4 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming line throughput jumps all the way up to the newly upgraded bottleneck's new rate without checking the other workstations.",
+          "fix": "List all four updated workstation rates side by side and take the new minimum! If Brewing jumps from 120 to 200 while Bottling stays at 150, output stops at 150—not 200."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to add safety stock after multiplying Daily Demand × Lead Time in ROP problems.",
+          "fix": "Always write both terms explicitly: ROP = (d × L) + SS."
+        },
+        {
+          "type": "trap",
+          "text": "Multiplying employee replacement cost by total headcount instead of the number of employees who departed.",
+          "fix": "Replacement cost applies only to vacated seats (e.g., 6 departures × $4,500 = $27,000, not 30 staff × $4,500)."
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model justifications",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining why a dual-sourcing premium is justified on expected-cost and continuity grounds.",
+          "text": "Recommend dual-sourcing. Although qualifying a second vendor raises blended board costs by $0.50/unit ($6,000/year across 12,000 boards), that premium is $4,000 below the $10,000 expected annual disruption loss (20% × $50,000) under single-sourcing and prevents late-delivery contract penalties."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A bakery supply warehouse reports annual COGS of $320,000 on average inventory of $40,000, and faces 10 staff departures out of 50 average workers at $3,500 replacement cost each. Compute (a) Inventory Turnover, (b) Employee Turnover Rate, and (c) Direct Replacement Cost.",
+          "answer": "(a) 8.0 times/year. (b) 20.0% turnover rate. (c) $35,000 direct replacement cost.",
+          "steps": [
+            "(a) Inventory Turnover = $320,000 / $40,000 = 8.0 times/year.",
+            "(b) Employee Turnover Rate = 10 / 50 = 20.0%.",
+            "(c) Replacement Cost = 10 × $3,500 = $35,000."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Mixed set 4 (inventory & operations)",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Case Analysis workshop",
+              "ref": "test:fr-case-and-financial-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

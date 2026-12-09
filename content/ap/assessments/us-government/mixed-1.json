@@ -1,0 +1,451 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Interleaved five-unit practice",
+  "author": "usgov-mixed-author",
+  "directions": "This timed mixed set contains 20 four-choice multiple-choice questions spanning all five AP® U.S. Government and Politics units in 29 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "usgov-mixed-1-f1",
+      "alt": "Bar chart of simulated U.S. Supreme Court plenary docket showing signed opinions issued across four terms (out of roughly 7,000 petitions per term): 2000 Term = 78, 2008 Term = 74, 2016 Term = 64, and 2024 Term = 58.",
+      "caption": "Simulated Supreme Court plenary caseload: signed opinions issued per term, 2000–2024."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-mixed-1-s1",
+      "title": "Simulated U.S. Supreme Court Plenary Docket Across Four Terms",
+      "text": "Note: Simulated judicial caseload dataset created for practice. Each term, roughly 7,000 petitions for a writ of certiorari reach the U.S. Supreme Court, which selects a small fraction for full briefing, oral argument, and signed opinions.",
+      "figureIds": [
+        "usgov-mixed-1-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 29,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-mixed-1-mc01",
+              "prompt": "Which clause in Article VI of the Constitution establishes that valid federal treaties and statutes override conflicting state laws?",
+              "choices": [
+                "The Supremacy Clause",
+                "The Commerce Clause",
+                "The Reserve Clause",
+                "The Extradition Clause"
+              ],
+              "key": "A",
+              "rationale": "Article VI's Supremacy Clause designates the Constitution, federal laws made in pursuance thereof, and treaties as the supreme law of the land over conflicting state provisions.",
+              "distractorNotes": {
+                "B": "The Commerce Clause grants Congress authority to regulate interstate and foreign trade rather than resolving federal-state legal hierarchy.",
+                "C": "The Tenth Amendment reserves undelegated powers to the states and people rather than asserting federal legal supremacy.",
+                "D": "Article IV's Extradition Clause requires states to return fugitives from justice across state borders."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc02",
+              "prompt": "Under the Articles of Confederation, why did interstate tariff wars and currency instability persist throughout the 1780s?",
+              "choices": [
+                "The president vetoed trade agreements to shield coastal ports.",
+                "Congress lacked power to regulate interstate trade or coin sole currency.",
+                "Federal circuit courts struck down port checks under the Fourteenth Amendment.",
+                "The Senate blocked treaties using a sixty-vote cloture rule."
+              ],
+              "key": "B",
+              "rationale": "Under the Articles, states retained separate commercial policies and currencies while Congress held no power to regulate interstate trade or compel revenue.",
+              "distractorNotes": {
+                "A": "There was no national executive or presidential veto under the Articles of Confederation.",
+                "C": "There was no national judiciary under the Articles, and the Fourteenth Amendment was ratified in 1868.",
+                "D": "The Articles established a unicameral Congress with no Senate and no cloture rule."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc03",
+              "prompt": "Which constitutional mechanism directly illustrates elite democracy rather than participatory democracy in the original 1787 Constitution?",
+              "choices": [
+                "Conducting statewide citizen ballot initiatives on tax rates",
+                "Electing U.S. House members directly by district voters every two years",
+                "Selecting the president indirectly through state-appointed electors",
+                "Holding public town-hall assemblies to vote on municipal school budgets"
+              ],
+              "key": "C",
+              "rationale": "The Electoral College (alongside original legislative selection of senators and appointed federal judges) filtered popular choice through an intermediary body, reflecting elite democratic theory.",
+              "distractorNotes": {
+                "A": "Direct ballot initiatives are a hallmark of participatory democracy and exist at the state level, not in the 1787 U.S. Constitution.",
+                "B": "Direct popular House elections were the most participatory feature of the original 1787 Constitution.",
+                "D": "Open town-hall assemblies exemplify participatory democracy, not elite institutional filtering."
+              },
+              "topics": [
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc04",
+              "prompt": "Why did Anti-Federalists insist on adding a Bill of Rights before supporting ratification of the proposed U.S. Constitution?",
+              "choices": [
+                "They wanted Congress to charter private state colleges.",
+                "They feared broad national clauses left personal liberties unguarded.",
+                "They demanded replacing the Electoral College with parliamentary prime ministers.",
+                "They sought to end state militias so federal troops policed towns."
+              ],
+              "key": "B",
+              "rationale": "Writers like Brutus warned that expansive federal powers in the unamended Constitution threatened personal freedoms unless explicit written protections restrained national power.",
+              "distractorNotes": {
+                "A": "Anti-Federalists aimed to restrict federal reach, not expand congressional authority over state education.",
+                "C": "Anti-Federalists focused on preserving state autonomy and explicit individual rights rather than adopting parliamentary rule.",
+                "D": "Anti-Federalists strongly distrusted national standing armies and championed state militias."
+              },
+              "topics": [
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc05",
+              "prompt": "Based on the Supreme Court docket chart, by how many signed opinions did the Court's plenary caseload decline between the 2000 Term and the 2024 Term?",
+              "choices": [
+                "10 signed opinions",
+                "14 signed opinions",
+                "16 signed opinions",
+                "20 signed opinions"
+              ],
+              "key": "D",
+              "rationale": "Signed opinions dropped from 78 in the 2000 Term to 58 in the 2024 Term, a reduction of 78 − 58 = 20 signed opinions.",
+              "distractorNotes": {
+                "A": "Computes only the decline between 2008 (74) and 2016 (64), overlooking the earlier and later drops.",
+                "B": "Measures the drop from 2000 (78) to 2016 (64) rather than to 2024 (58).",
+                "C": "Measures the drop from 2008 (74) to 2024 (58) rather than starting from the 2000 Term (78)."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ],
+              "stimulusId": "usgov-mixed-1-s1"
+            },
+            {
+              "id": "usgov-mixed-1-mc06",
+              "prompt": "Given roughly 7,000 certiorari petitions filed per term and only 58 signed opinions in 2024, which internal Supreme Court practice filters which cases receive full review?",
+              "choices": [
+                "The Rule of Four, requiring four justices to vote to grant certiorari",
+                "Mandatory review of every state supreme court ruling by a unanimous bench",
+                "A Senate Judiciary Committee lottery selecting sixty cases each autumn",
+                "A presidential screening board clearing constitutional cases for oral argument"
+              ],
+              "key": "A",
+              "rationale": "Under the Rule of Four, at least four of the nine justices must agree to issue a writ of certiorari—typically prioritizing circuit splits or major federal constitutional questions.",
+              "distractorNotes": {
+                "B": "Almost all Supreme Court appellate review is discretionary; mandatory appeals represent a tiny fraction of the docket.",
+                "C": "Congress has no role in choosing individual appellate cases on the Supreme Court's certiorari docket.",
+                "D": "The Solicitor General advises the Court when the U.S. is a party or invited, but the justices alone decide certiorari."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ],
+              "stimulusId": "usgov-mixed-1-s1"
+            },
+            {
+              "id": "usgov-mixed-1-mc07",
+              "prompt": "What distinct institutional role do congressional standing committees play before a major bill reaches the House or Senate floor?",
+              "choices": [
+                "They pass federal laws without floor votes.",
+                "They appoint cabinet secretaries whenever the presidency changes parties.",
+                "They hold hearings, mark up bills, and filter legislation.",
+                "They issue binding rulings voiding state constitutions."
+              ],
+              "key": "C",
+              "rationale": "Permanent standing committees provide specialized policy expertise, take witness testimony, amend bills during markup, and screen out the vast majority of introduced measures.",
+              "distractorNotes": {
+                "A": "Committees report bills to the full chamber; only a majority vote of the full House and Senate can pass legislation.",
+                "B": "The president nominates cabinet officers and the full Senate votes on confirmation.",
+                "D": "Constitutional review belongs solely to the judicial branch in live cases or controversies."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc08",
+              "prompt": "Which constitutional check limits the president's power as Commander in Chief under Articles I and II?",
+              "choices": [
+                "State governors must countersign overseas troop orders.",
+                "The Supreme Court selects field commanders for overseas military theaters.",
+                "The Federal Reserve may freeze defense payrolls in war.",
+                "Congress holds authority to declare war and fund operations."
+              ],
+              "key": "D",
+              "rationale": "While the president commands the armed forces, Article I vests Congress with the power to declare war, raise armies, and control all defense appropriations (reinforced by the War Powers Resolution).",
+              "distractorNotes": {
+                "A": "Foreign military command is a national responsibility; state governors have no veto over federal troop deployments.",
+                "B": "Military officer appointments are made by the president with Senate confirmation, not by the judiciary.",
+                "C": "Military appropriations are set by Congress, not the central bank."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc09",
+              "prompt": "Why do independent regulatory commissions such as the Federal Trade Commission operate with staggered fixed terms and bipartisan membership caps?",
+              "choices": [
+                "To shield technical rulemaking from immediate presidential removal.",
+                "To let cabinet chiefs rewrite rules without notice.",
+                "To exempt agency enforcement decisions from federal appellate court review.",
+                "To allow state legislatures to pick federal boards."
+              ],
+              "key": "A",
+              "rationale": "Congress designed independent regulatory commissions with fixed staggered terms and for-cause removal protections so economic and consumer regulation stays partially insulated from rapid partisan swings.",
+              "distractorNotes": {
+                "B": "Independent commissions sit outside traditional cabinet departments and follow Administrative Procedure Act notice-and-comment rules.",
+                "C": "Federal courts routinely review agency actions for statutory authority and arbitrary-or-capricious reasoning.",
+                "D": "Commissioners are nominated by the president and confirmed by the U.S. Senate."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc10",
+              "prompt": "A state passes a law banning peaceful sidewalk parades criticizing state tax policy while permitting celebratory holiday parades on the exact same streets. Which First Amendment defect is most evident?",
+              "choices": [
+                "Violation of Establishment Clause church neutrality",
+                "Infringement of the Fifth Amendment right to a federal grand jury indictment",
+                "Denial of Sixth Amendment trial witness confrontation",
+                "Viewpoint discrimination violating neutral public-forum rules"
+              ],
+              "key": "D",
+              "rationale": "Government may enforce content-neutral time, place, and manner regulations on public streets, but banning parades based on anti-tax viewpoint violates core First Amendment speech and assembly rights.",
+              "distractorNotes": {
+                "A": "Tax-policy protests involve political speech and assembly, not government establishment of religion.",
+                "B": "Grand jury indictment applies to federal felony charges rather than municipal parade permits.",
+                "C": "The Confrontation Clause applies to criminal prosecutions, not public-forum parade permitting."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc11",
+              "prompt": "Which Fourth Amendment judicial remedy prevents prosecutors from using physical evidence obtained through an unlawful warrantless home search?",
+              "choices": [
+                "The clear-and-present-danger test",
+                "The prior-restraint presumption",
+                "The exclusionary rule",
+                "The Lemon neutrality test"
+              ],
+              "key": "C",
+              "rationale": "Extended to state courts in Mapp v. Ohio (1961), the exclusionary rule deters unconstitutional police searches by barring unlawfully seized evidence from criminal trials (subject to narrow exceptions like good faith).",
+              "distractorNotes": {
+                "A": "Clear and present danger was a First Amendment speech test from Schenck v. United States, not a Fourth Amendment search rule.",
+                "B": "Prior restraint governs pre-publication censorship of the press under the First Amendment.",
+                "D": "The Lemon test evaluated government entanglement with religion under the Establishment Clause."
+              },
+              "topics": [
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS",
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc12",
+              "prompt": "How did the Supreme Court's approach in Brown v. Board of Education (1954) differ from Plessy v. Ferguson (1896)?",
+              "choices": [
+                "Brown confined the Fourteenth Amendment to territories.",
+                "Brown ruled separate public schools inherently violate equal protection.",
+                "Brown upheld racially segregated classrooms whenever per-pupil textbook funding matched.",
+                "Brown left school desegregation to voluntary city votes."
+              ],
+              "key": "B",
+              "rationale": "Plessy (1896) permitted segregated facilities deemed nominally equal; Brown (1954) unanimously ruled that legally mandated racial segregation in public education is inherently unequal under the Fourteenth Amendment.",
+              "distractorNotes": {
+                "A": "Brown explicitly enforced the Fourteenth Amendment against state-run public school systems.",
+                "C": "The Court ruled that even with equal facilities and budgets, legal racial segregation itself creates inherent inequality.",
+                "D": "Brown declared state-mandated segregation unconstitutional under federal law regardless of local voter sentiment."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc13",
+              "prompt": "Which demographic shift in the late twentieth and early twenty-first centuries has been most closely linked to changing regional political coalitions in the United States?",
+              "choices": [
+                "Population migration toward Sun Belt states and growing suburban diversity",
+                "Repeal of the decennial census requirement for House seat reapportionment",
+                "Constitutional restriction of voting rights strictly to rural agricultural counties",
+                "Elimination of political socialization through public schools and peer networks"
+              ],
+              "key": "A",
+              "rationale": "Sustained population growth in southern and western Sun Belt states shifted congressional seats and Electoral College votes toward those regions while reshaping suburban partisan competition.",
+              "distractorNotes": {
+                "B": "Article I still mandates a national census every ten years to reapportion House seats among states.",
+                "C": "Urban and suburban residents enjoy equal voting rights under Baker v. Carr's one-person, one-vote principle.",
+                "D": "Schools, peers, and digital networks remain active agents of political socialization nationwide."
+              },
+              "topics": [
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc14",
+              "prompt": "A polling firm conducts a national phone survey of 1,500 randomly selected adults with a margin of error of ±2.5%, while a smaller firm surveys 400 randomly selected adults with a margin of error of ±5.0%. Why is the larger survey's margin of error smaller?",
+              "choices": [
+                "Larger samples automatically eliminate loaded questions.",
+                "Surveys under 1,000 adults are prohibited from applying census demographic weights.",
+                "Federal rules cap error at 1% per 500 respondents.",
+                "Larger random samples reduce random sampling variability."
+              ],
+              "key": "D",
+              "rationale": "In probability sampling, margin of error scales inversely with the square root of sample size: quadrupling the sample roughly halves the sampling margin of error.",
+              "distractorNotes": {
+                "A": "Even a 10,000-person sample produces distorted numbers if the survey questions are leading or loaded.",
+                "B": "Smaller probability polls can and do apply weighting, though their random sampling margin remains wider.",
+                "C": "Margin of error shrinks with the inverse square root of sample size, not a linear 1%-per-500 rule or federal cap."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc15",
+              "prompt": "Which policy mix aligns most closely with traditional conservative economic ideology in contemporary American politics?",
+              "choices": [
+                "Expanding price controls and corporate tax rates",
+                "Replacing private commercial banks with a single federally owned retail bank",
+                "Lowering tax rates, trimming regulations, and curbing spending",
+                "Replacing state sales taxes with national wage caps"
+              ],
+              "key": "C",
+              "rationale": "Conservative economic ideology emphasizes free enterprise, lower taxation, deregulation, and restrained federal domestic spending to promote private-sector growth.",
+              "distractorNotes": {
+                "A": "Price controls, higher corporate taxes, and expanded federal agencies oppose traditional conservative free-market principles.",
+                "B": "Conservatives defend private enterprise and free markets rather than nationalizing commercial banking.",
+                "D": "Conservatives favor fiscal federalism and market-set wages rather than federal wage ceilings."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY",
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc16",
+              "prompt": "How did the Twenty-Sixth Amendment (1971) expand political participation in the United States?",
+              "choices": [
+                "It created automatic nationwide mail-in ballot delivery for every household.",
+                "It prohibited denying the right to vote to citizens aged eighteen or older.",
+                "It ended indirect legislative election of U.S. Senators in favor of popular votes.",
+                "It banned state-level closed party primaries across presidential election years."
+              ],
+              "key": "B",
+              "rationale": "Ratified swiftly during the Vietnam War era ('old enough to fight, old enough to vote'), the Twenty-Sixth Amendment lowered the constitutional voting age floor from 21 to 18 nationwide.",
+              "distractorNotes": {
+                "A": "Mail-in ballot rules remain state-level statutory choices rather than a Twenty-Sixth Amendment mandate.",
+                "C": "Direct election of U.S. Senators was established by the Seventeenth Amendment (1913).",
+                "D": "States continue to choose closed, semi-closed, open, or top-two primary formats."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc17",
+              "prompt": "What distinct role do political parties perform as linkage institutions that distinguishes them from interest groups?",
+              "choices": [
+                "Parties nominate candidates on ballots to win governing power.",
+                "Parties cannot raise funds or air campaign ads.",
+                "Parties focus strictly on one single policy issue rather than broad platforms.",
+                "Parties work only via Supreme Court amicus briefs."
+              ],
+              "key": "A",
+              "rationale": "Both parties and interest groups link citizens to government, but political parties run slates of candidates under a party label seeking to capture and organize legislative and executive power.",
+              "distractorNotes": {
+                "B": "National, state, and local party committees actively raise funds and finance campaign communications.",
+                "C": "Broad multi-issue coalitions characterize major parties, whereas single-issue focus characterizes many interest groups.",
+                "D": "Winning elections to govern is the defining mission of political parties."
+              },
+              "topics": [
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE",
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc18",
+              "prompt": "Why do pluralist theorists view competition among thousands of business, labor, and civic interest groups as compatible with Madison's vision in Federalist No. 10?",
+              "choices": [
+                "Pluralism guarantees that every citizen group commands identical financial budgets.",
+                "Pluralist groups legally replace Congress in passing federal tax appropriations.",
+                "Pluralism eliminates lobbying disclosure rules so agencies work in complete secrecy.",
+                "Rival groups counterbalance each other, preventing one dominant faction."
+              ],
+              "key": "D",
+              "rationale": "Pluralist theory parallels Federalist No. 10 by arguing that overlapping, rival interest groups check each other's influence and push policymakers toward compromise.",
+              "distractorNotes": {
+                "A": "Critics note that elite economic interests often hold far more resources than ordinary consumer groups; pluralism stresses competition, not equal wealth.",
+                "B": "Interest groups lobby and inform lawmakers, but constitutional lawmaking remains exclusively congressional.",
+                "C": "Federal lobbying statutes require public registration and financial disclosure rather than secrecy."
+              },
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING",
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc19",
+              "prompt": "In presidential nomination contests, why do candidates spend far more time campaigning in Iowa, New Hampshire, and South Carolina than in larger late-voting states?",
+              "choices": [
+                "Those three states alone award more than half of all national convention delegates.",
+                "Party rules disqualify any candidate who visits California or Texas before May.",
+                "Early wins generate media momentum, donor fundraising surges, and perceived viability.",
+                "The Constitution designates those states as permanent swing states in November."
+              ],
+              "key": "C",
+              "rationale": "Because of front-loading and media attention, outperforming expectations in early caucuses and primaries creates momentum ('the Big Mo'), fundraising inflows, and national name recognition.",
+              "distractorNotes": {
+                "A": "Early states hold relatively few delegates; their outsized impact comes from sequencing and momentum.",
+                "B": "No rule bars candidates from visiting large states early; strategic resource allocation drives early-state focus.",
+                "D": "Primary calendars are set by national and state parties, not the U.S. Constitution."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-1-mc20",
+              "prompt": "When major news outlets run front-page investigations into municipal drinking-water contamination for three consecutive weeks, causing voters and lawmakers to prioritize infrastructure repairs, which media power is illustrated?",
+              "choices": [
+                "Partisan gerrymandering of congressional oversight committees",
+                "Agenda setting (gatekeeping what issues command public attention)",
+                "Executive privilege blocking disclosure of environmental test data",
+                "Prospective straight-ticket voting in off-year municipal elections"
+              ],
+              "key": "B",
+              "rationale": "By choosing which problems receive prominent sustained coverage, news media act as gatekeepers and set the public and policy agenda.",
+              "distractorNotes": {
+                "A": "Gerrymandering redraws electoral districts and is unrelated to news coverage shaping policy priorities.",
+                "C": "Executive privilege conceals internal executive communications rather than elevating a civic issue publicly.",
+                "D": "Voting models describe ballot choices, whereas sustained reporting elevating an issue's salience is agenda setting."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Political Culture and Participation",
+  "author": "cgov-review-author",
+  "summary": "Retrieval-first review of AP® Comparative Government Unit 3 (11–18% of MC): autonomous versus state-controlled civil society, political culture and socialization, dominant ideologies, civil liberties, censorship, referenda, protests, and coinciding versus cross-cutting social cleavages.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "cgov-review-u3-g1",
+      "alt": "Side-by-side conceptual diagram contrasting Coinciding (Reinforcing) Cleavages on the left—where Region, Religion, and Income stack along a single dashed fault line raising deep polarization risk—with Cross-Cutting Cleavages on the right—where a 2x2 grid splits Region A/B across High/Low Income to create overlapping moderating ties.",
+      "caption": "Coinciding (reinforcing) cleavages versus cross-cutting cleavages and their impact on stability."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your memory of Unit 3 concepts and country-specific cleavage patterns before opening solutions."
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u3-c1",
+          "see": "core-culture",
+          "prompt": "Define civil society and contrast how autonomous civil society operates in the United Kingdom and Nigeria versus restricted civil society in China and Russia.",
+          "hint": "Remember civil society sits outside both the state and for-profit markets.",
+          "answer": "Civil society consists of voluntary non-governmental associations (NGOs, charities, religious groups, civic clubs, independent unions) operating outside state coercion and commercial profit. In the UK and Nigeria, independent groups lobby, monitor elections, and provide services openly; in China (state corporatism, 2016 Foreign NGO Law) and Russia ('foreign agent' and 'undesirable' statutes), authorities tightly supervise or shut down autonomous advocacy groups.",
+          "steps": [
+            "Define voluntary non-state/non-profit space + give concrete country mechanisms on both sides."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u3-c2",
+          "see": "core-culture",
+          "prompt": "Explain the difference between coinciding cleavages and cross-cutting cleavages, and cite one core country illustrating each.",
+          "hint": "Ask whether identity boundaries stack on top of each other or intersect across groups.",
+          "answer": "Coinciding cleavages stack multiple divisions (ethnicity, religion, region, wealth) along one shared boundary—heightening polarization, as in Nigeria's overlapping north-south regional, religious, and ethnic divides. Cross-cutting cleavages intersect across groups—moderating conflict, as in UK parties drawing diverse classes and regions into overlapping coalitions.",
+          "steps": [
+            "Define stacked vs. intersecting boundaries and pair with accurate core-country examples."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u3-c3",
+          "see": "core-culture",
+          "prompt": "Distinguish internal political efficacy from external political efficacy, and explain how corruption or candidate vetting affects external efficacy.",
+          "hint": "Internal = confidence in your own understanding; external = belief that government listens.",
+          "answer": "Internal efficacy is a citizen's belief that they understand politics enough to participate; external efficacy is the belief that government actually responds to citizen voices. Persistent corruption (Nigeria, Mexico) or clerical candidate disqualification (Iran's Guardian Council) depresses external efficacy, fueling voter apathy or unconventional street protest.",
+          "steps": [
+            "Separate self-competence (internal) from perceived regime responsiveness (external)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u3-c4",
+          "see": "traps-and-examples",
+          "prompt": "Name one specific media-censorship or protest-control tactic used in China, Iran, and Russia respectively.",
+          "hint": "Great Firewall, internet throttling/IRGC policing, and Roskomnadzor/'foreign agent' laws.",
+          "answer": "China: Great Firewall blocking foreign platforms, keyword filtering, and real-name platform censorship (while tolerating narrow local economic petitions). Iran: state broadcast monopoly, mobile internet blackouts during protests, and IRGC/Basij arrests. Russia: state television dominance, Roskomnadzor blocking, 'foreign agent' media labels, and criminal bans on independent reporting.",
+          "steps": [
+            "Match each specific tactic cleanly to its exact country."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u3-c5",
+          "see": "traps-and-examples",
+          "prompt": "Identify one major social cleavage inside Mexico and one major social cleavage inside China, plus one state policy tied to each.",
+          "hint": "Think Chiapas/north-south in Mexico and coastal-rural hukou or Xinjiang/Tibet in China.",
+          "answer": "Mexico: north-south regional and indigenous-mestizo poverty gap (highlighted by the 1994 Chiapas Zapatista uprising), addressed partly via federalism, indigenous usos y costumbres recognition, and social cash transfers. China: coastal-urban versus inland-rural gap reinforced by the hukou registration system (and ethnic cleavages in Xinjiang and Tibet managed via infrastructure investment alongside heavy central security controls).",
+          "steps": [
+            "Name both the specific cleavage AND the concrete state policy/institution for each country."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u3-c6",
+          "see": "worked-examples",
+          "prompt": "Explain how major referenda (such as the UK's 2014 Scottish vote and 2016 Brexit vote) can create tension inside a parliamentary democracy.",
+          "hint": "Think direct popular mandate versus representative parliamentary sovereignty and regional vote splits.",
+          "answer": "Referenda introduce direct majoritarian mandates that can clash with parliamentary debate and regional devolution: in 2016, a 52%–48% UK-wide Leave vote conflicted with Remain majorities in Scotland (62%) and Northern Ireland (56%), sharpening partisan deadlock and territorial secession pressures.",
+          "steps": [
+            "Connect direct vote outcomes to parliamentary representation and UK regional divergence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-culture",
+      "title": "Core Unit 3 concepts and cleavage patterns",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cgov-review-u3-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Key political ideologies, cleavages, and civil-society dynamics across the six core countries.",
+          "head": [
+            "Country",
+            "Dominant ideological currents",
+            "Salient cleavages",
+            "Participation & civil society"
+          ],
+          "rows": [
+            [
+              "United Kingdom",
+              "Liberalism, conservatism, social democracy, regional nationalism, Brexit populism",
+              "National/regional (England, Scotland, Wales, NI), post-industrial education/age",
+              "Vibrant pluralist NGOs, free press, lawful marches, major referenda"
+            ],
+            [
+              "Mexico",
+              "Constitutional secularism, neoliberalism vs. left-populist nationalism (Morena)",
+              "North-south economic divide, indigenous vs. mestizo, urban-rural",
+              "Active independent NGOs & feminist/civic marches; constrained locally by cartel violence"
+            ],
+            [
+              "Nigeria",
+              "Federal nationalism, market reform vs. welfare populism, religious values",
+              "Coinciding north (Muslim/Hausa-Fulani) vs. south (Christian/Yoruba/Igbo), Niger Delta oil",
+              "Strong religious networks, NLC strikes, #EndSARS youth activism; low ballot turnout"
+            ],
+            [
+              "Russia",
+              "State patriotism, traditionalist nationalism, sovereign statism",
+              "Urban-rural, Moscow vs. regions, ethnic minorities (North Caucasus/Chechnya)",
+              "High mobilized turnout; severe 'foreign agent' curbs on NGOs, press, and protests"
+            ],
+            [
+              "China",
+              "Socialism with Chinese characteristics, CCP nationalism",
+              "Coastal-urban vs. inland-rural (hukou), Han vs. Uyghur/Tibetan minorities, Hong Kong",
+              "State corporatism, Great Firewall, localized responsive petitions, strict ban on national organizing"
+            ],
+            [
+              "Iran",
+              "Shia political Islam (velayat-e faqih), principlist vs. reformist currents",
+              "Persian vs. Azeri/Kurdish/Arab/Baluch, Shia vs. Sunni/Baha'i, youth/urban vs. clerical elders",
+              "Vetted elections, state broadcast control, recurring protest waves (2009, 2019, 2022–2023)"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "High voter turnout does not automatically mean high democracy",
+          "text": "Authoritarian regimes (like Russia) can generate high reported turnout through administrative mobilization, patronage, and media pressure, while competitive democracies (like Nigeria) can experience low turnout due to security or logistical barriers. Always pair turnout data with civil-liberties and autonomous civic-membership indicators.",
+          "conditions": [
+            "Conventional participation = voting, campaigning, petitioning; unconventional = strikes, marches, boycotts.",
+            "Social capital from voluntary civic groups strengthens democratic compromise over time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-examples",
+      "title": "Common Unit 3 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming China experiences zero protests because the CCP is authoritarian.",
+          "fix": "China experiences thousands of localized protests annually over unpaid wages, land seizures, or pollution; the CCP often settles narrow local complaints while ruthlessly suppressing cross-regional political movements."
+        },
+        {
+          "type": "trap",
+          "text": "Calling all Muslims in Iran 'Arabs' or claiming Iran is religiously homogeneous.",
+          "fix": "Iranians are predominantly Persian-speaking Twelver Shia Muslims, alongside substantial Azeri, Kurdish, Arab, and Baluch ethnic minorities and Sunni plus recognized non-Muslim religious minorities."
+        },
+        {
+          "type": "model",
+          "prompt": "Model cleavage analysis sentence:",
+          "text": "Because regional geography, religion, and major ethnic blocs frequently overlap between northern and southern Nigeria, coinciding cleavages intensify distributional disputes over federal offices and oil allocations."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 3 example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain how digital social media operates as a 'double-edged sword' for political participation in authoritarian regimes like Iran and China.",
+          "answer": "Digital networks lower coordination costs for ordinary citizens to share grievances, video evidence, and rally locations rapidly—fueling waves like Iran's 2022–2023 protests or localized Chinese consumer/environmental campaigns. Simultaneously, states exploit digital infrastructure for surveillance, keyword filtering (China's Great Firewall), real-name tracking, and mobile internet blackouts to identify organizers and isolate protests before they spread nationally.",
+          "steps": [
+            "Show the citizen-mobilization edge (fast decentralized coordination).",
+            "Show the state-control edge (surveillance, filtering, blackouts)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Review Unit 3 plan objectives",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test (15 MC + QA & ARG)",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Move to Unit 4 review: Parties & Electoral Systems",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

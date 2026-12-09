@@ -1,0 +1,522 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Networks of Exchange (c. 1200–1450)",
+  "author": "wh-unit-author",
+  "directions": "Unit 2 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u2-f1",
+      "alt": "Schematic map showing interlocking Silk Roads overland corridors (Hangzhou, Samarkand, Cairo), Indian Ocean monsoon sea lanes (Kilwa, Calicut, Malacca, Hangzhou), and the Trans-Saharan gold-salt route (Timbuktu to Cairo) from c. 1200 to 1450.",
+      "caption": "Afro-Eurasian overland caravan routes and seasonal monsoon sea lanes (c. 1200–1450)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u2-s1",
+      "title": "Public-Domain Excerpt: Henry Yule's Translation (1871) of Marco Polo on Yuan China's Paper Currency and Postal Relays (c. 1298)",
+      "text": "Context: Venetian traveler Marco Polo served at the court of Kublai Khan in Mongol-ruled Yuan China and described imperial monetary and communications policies.\n\n\"All these pieces of paper are issued with as much solemnity and authority as if they were of pure gold or silver; and everybody takes them readily, for wheresoever a person may go throughout the Great Kaan's dominions he shall find these pieces of paper current... Moreover, from the city of Cambaluc there are many roads leading to different provinces, and upon every road at intervals of twenty-five miles the envoy finds a post-station with rich lodgings and hundreds of fresh horses kept in readiness.\""
+    },
+    {
+      "id": "wh-u2-s2",
+      "title": "Interlocking Afro-Eurasian Trade Corridors (c. 1200–1450)",
+      "text": "Examine the schematic map of Silk Road caravan corridors, Trans-Saharan trade routes, and Indian Ocean seasonal monsoon sea lanes connecting major Afro-Eurasian entrepots.",
+      "figureIds": [
+        "wh-u2-f1"
+      ]
+    },
+    {
+      "id": "wh-u2-s3",
+      "title": "Adapted Historical Primary-Source Summary: Ming Treasure Fleet Inscription at Changle (1431)",
+      "text": "Context: Before departing on his seventh Indian Ocean expedition, Ming Dynasty admiral Zheng He erected a stone tablet summarizing the imperial fleet's voyages across Southeast Asia, India, Persia, and East Africa.\n\n\"We have traversed more than one hundred thousand li of immense water spaces, sighting distant shores through violent waves as if walking a level road. Our great vessels carried silk, porcelain, and imperial calendars to over thirty kingdoms, receiving tribute envoys and rare creatures while spreading awe of Ming virtue across the Western Ocean.\""
+    },
+    {
+      "id": "wh-u2-s4",
+      "title": "Adapted Historical Primary-Source Summary: Al-Umari on Mansa Musa's Pilgrimage to Cairo (c. 1340s)",
+      "text": "Context: Damascus scholar Shihab al-Din al-Umari recorded eyewitness accounts in Cairo describing the 1324 hajj (pilgrimage) of Mansa Musa, emperor of Mali.\n\n\"This ruler flooded Cairo with his benefactions. There was no court officer or holder of royal office who did not receive a generous sum of gold from him. So much gold was put into circulation by his retinue that its exchange value fell noticeably in Cairo's markets and did not recover for twelve years.\""
+    },
+    {
+      "id": "wh-u2-s5",
+      "title": "Public-Domain Excerpt: Giovanni Boccaccio, The Decameron (c. 1353; J.M. Rigg Translation, 1903) on the Black Death in Florence",
+      "text": "Context: Following the arrival of bubonic plague along Eurasian trade routes via Crimean ports into Mediterranean Italy in 1347–1348, Florentine writer Giovanni Boccaccio described its social shock.\n\n\"Not only did converse or consorting with the sick give to the sound infection or cause of common death, but the mere touching of the clothes or of whatsoever other thing had been touched or used of the sick appeared of itself to communicate the malady. Against this pestilence no human wisdom or foresight availed; citizens fled one another, and rural laborers abandoned harvests across the countryside.\""
+    },
+    {
+      "id": "wh-u2-s6",
+      "title": "Liminal Practice Secondary Source: Debates Over the Pax Mongolica",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"While earlier chronicles emphasized the devastating sieges of Baghdad, Kiev, and Nishapur during Mongol conquests, recent world historians highlight how the unified Mongol khanates lowered commercial barriers across Eurasia. By safeguarding merchants with paiza safe-conduct passports, relocating skilled artisans, and linking China directly to Persia and the Black Sea, Mongol rule accelerated technological and cultural transfers—even as those same corridors carried plague vectors westward.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u2-mc01",
+              "prompt": "Why did commercial innovations such as paper currency and bills of exchange expand overland trade along the Silk Roads between 1200 and 1450?",
+              "choices": [
+                "They lifted customs tariffs charged by oasis rulers across Central Asia",
+                "They displaced maritime shipping because Asian merchants avoided monsoon winds",
+                "They reduced the weight and robbery risk of hauling bulk metal coins",
+                "They allowed peasant serfs in Western Europe to purchase hereditary knighthoods"
+              ],
+              "key": "C",
+              "rationale": "Carrying lightweight paper notes or banking credit slips (flying cash) instead of heavy copper or silver coinage lowered transport costs and theft danger along desert caravan tracks.",
+              "distractorNotes": {
+                "A": "States and khanates continued taxing commercial caravans even when guaranteeing road security.",
+                "B": "Indian Ocean sea commerce expanded dramatically alongside overland Silk Road trade.",
+                "D": "Chinese paper currency and flying cash facilitated merchant credit across Eurasia, not European feudal titles."
+              },
+              "topics": [
+                "WH.2.SILK_ROADS_COMMERCE",
+                "WH.2.MONGOL_EMPIRE_EURASIA"
+              ],
+              "stimulusId": "wh-u2-s1"
+            },
+            {
+              "id": "wh-u2-mc02",
+              "prompt": "What was the primary administrative purpose of the twenty-five-mile horse relay stations (yam system) Marco Polo observed under Kublai Khan?",
+              "choices": [
+                "Housing secluded Buddhist monasteries reserved for local rural villagers",
+                "Enforcing maritime blockades along the Japanese archipelago after naval storms",
+                "Recruiting European crusading armies to invade the Mamluk Sultanate in Egypt",
+                "Speeding imperial dispatches, envoys, and trade intelligence across vast territories"
+              ],
+              "key": "D",
+              "rationale": "The Mongol yam postal relay stationed fresh horses, couriers, and lodging at regular intervals, allowing imperial edicts, intelligence, and merchants with paiza passes to cross Eurasia rapidly.",
+              "distractorNotes": {
+                "A": "Yam stations were imperial logistics and messenger hubs, not secluded rural monasteries.",
+                "B": "The yam relay was an overland road network linking interior provinces and khanates.",
+                "C": "Kublai Khan built the yam network to govern his Asian realm, not to recruit European crusaders."
+              },
+              "topics": [
+                "WH.2.MONGOL_EMPIRE_EURASIA"
+              ],
+              "stimulusId": "wh-u2-s1"
+            },
+            {
+              "id": "wh-u2-mc03",
+              "prompt": "Which limitation should a historian consider when using Marco Polo's account as evidence of everyday life in Yuan China?",
+              "choices": [
+                "His court perspective emphasized imperial grandeur over common peasant hardship",
+                "His account predates Mongol rule and describes only early Tang Dynasty commerce",
+                "European merchants were legally barred from ever visiting Mongol territories",
+                "Marco Polo composed his travelogue in classical Arabic for Ottoman sultans"
+              ],
+              "key": "A",
+              "rationale": "As a foreign merchant favored by Kublai Khan's court, Marco Polo celebrated Yuan wealth and administrative spectacle while giving little voice to taxed Chinese peasants or displaced scholar-elites.",
+              "distractorNotes": {
+                "B": "Marco Polo traveled during Kublai Khan's late thirteenth-century Yuan Dynasty, long after the Tang.",
+                "C": "Mongol rulers actively welcomed foreign merchants, artisans, and envoys from across Afro-Eurasia.",
+                "D": "Marco Polo dictated his account in Franco-Italian for a European readership centuries before Ottoman Istanbul."
+              },
+              "topics": [
+                "WH.2.MONGOL_EMPIRE_EURASIA"
+              ],
+              "stimulusId": "wh-u2-s1"
+            },
+            {
+              "id": "wh-u2-mc04",
+              "prompt": "Based on the trade corridor map, why did merchants along the Indian Ocean route establish permanent diasporic communities in ports such as Calicut, Kilwa, and Malacca?",
+              "choices": [
+                "Overland Silk Road states sealed their frontier crossings to foreign caravans",
+                "Portuguese warships prohibited non-European ships from departing ports year-round",
+                "Indian Ocean traders lacked sailing hulls capable of crossing open water",
+                "Seasonal monsoon reversals required waiting months between sailing windows"
+              ],
+              "key": "D",
+              "rationale": "Because monsoon winds blew northeast from April to September and reversed southwest from November to February, foreign merchants waited months in port cities, intermarrying and forming lasting cultural enclaves.",
+              "distractorNotes": {
+                "A": "Overland caravan trade thrived concurrently, especially under the thirteenth- and fourteenth-century Pax Mongolica.",
+                "B": "Portuguese caravels did not enter the Indian Ocean until Vasco da Gama's voyage in 1498.",
+                "C": "Arab dhows and Chinese junks routinely crossed open ocean basins using lateen sails and compasses."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-u2-s2"
+            },
+            {
+              "id": "wh-u2-mc05",
+              "prompt": "Which physical infrastructure along the overland corridor linking Hangzhou, Samarkand, and Cairo directly supported caravan commerce shown in the map?",
+              "choices": [
+                "Transcontinental coal-fired rail depots built by joint-stock banks",
+                "Fortified Spanish silver galleon harbors guarded by bronze naval cannons",
+                "Walled roadside inns (caravanserai) offering shelter, water, and stables",
+                "Submarine telegraph cables relaying market prices from Beijing to Venice"
+              ],
+              "key": "C",
+              "rationale": "Spaced roughly a day's camel march apart, caravanserai gave merchants secure lodging, watering troughs, fodder, and marketplaces where goods and ideas exchanged hands safely.",
+              "distractorNotes": {
+                "A": "Steam railways and joint-stock rail syndicates appeared in the nineteenth century, not before 1450.",
+                "B": "Manila galleons operated across the Pacific Ocean after 1571, not along Central Asian land routes.",
+                "D": "Electric telegraph cables were mid-nineteenth-century industrial inventions."
+              },
+              "topics": [
+                "WH.2.SILK_ROADS_COMMERCE"
+              ],
+              "stimulusId": "wh-u2-s2"
+            },
+            {
+              "id": "wh-u2-mc06",
+              "prompt": "How did the commodities carried along Indian Ocean sea lanes differ generally from those moved along overland Silk Road caravans?",
+              "choices": [
+                "Overland caravans specialized in live cattle and fresh fruit crossing the Sahara",
+                "Ships carried heavier bulk staples like timber and cotton alongside spices",
+                "Neither network carried luxury textiles, ceramics, or precious metals",
+                "Sea vessels transported only lightweight silk rolls because cargo holds stayed tiny"
+              ],
+              "key": "B",
+              "rationale": "Because sailing ships lowered per-ton transport costs compared with pack animals, Indian Ocean commerce moved bulky items such as East African timber, Indian cottons, and rice alongside high-value spices.",
+              "distractorNotes": {
+                "A": "Perishable fresh produce and bulk cattle were impractical for multi-month desert caravans.",
+                "C": "Silk, porcelain, gold, ivory, and spices circulated heavily across both maritime and overland links.",
+                "D": "Large Chinese junks and Indian dhows held far heavier bulk tonnage than pack camels could carry."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-u2-s2"
+            },
+            {
+              "id": "wh-u2-mc07",
+              "prompt": "What primary political objective motivated the Ming Dynasty's state-funded treasure voyages led by Zheng He between 1405 and 1433?",
+              "choices": [
+                "Projecting imperial prestige and enrolling foreign rulers in the tribute system",
+                "Converting Southeast Asian kingdoms forcibly to state-mandated Daoism",
+                "Establishing permanent settler plantations across coastal East Africa and Arabia",
+                "Discovering a western sea passage across the Atlantic Ocean to reach Lisbon"
+              ],
+              "key": "A",
+              "rationale": "Emperor Yongle dispatched Zheng He's colossal fleets to display Ming power, enroll Indian Ocean rulers in China's tributary diplomacy, and gather exotic prestige goods.",
+              "distractorNotes": {
+                "B": "Zheng He, himself a Muslim eunuch, respected local temples and mosques rather than forcing religious conversion.",
+                "C": "Ming expeditions sought diplomatic recognition and tribute ties rather than overseas settler colonies.",
+                "D": "Zheng He sailed west across the Indian Ocean to Arabia and East Africa, never rounding southern Africa."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN",
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-u2-s3"
+            },
+            {
+              "id": "wh-u2-mc08",
+              "prompt": "Which maritime technologies made long-distance Indian Ocean expeditions like Zheng He's voyages reliably navigable?",
+              "choices": [
+                "Ironclad steam turbines, screw propellers, and steel-hulled dreadnoughts",
+                "Radar arrays, chronometer satellites, and diesel-electric ballast tanks",
+                "Oar-driven Mediterranean galleys built for calm coastal waterways",
+                "Magnetic compasses, sternpost rudders, astrolabes, and lateen sails"
+              ],
+              "key": "D",
+              "rationale": "Cross-cultural diffusion combined Chinese magnetic compasses, watertight bulkheads, and sternpost rudders with Arab lateen sails and astrolabes for open-sea navigation.",
+              "distractorNotes": {
+                "A": "Steam engines and ironclad hulls emerged during the nineteenth-century Industrial Revolution.",
+                "B": "Electronic navigation and diesel propulsion were twentieth-century developments.",
+                "C": "Open-ocean Indian Ocean vessels relied on wind-catching sails and deep-sea rudders rather than coastal galley oars."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-u2-s3"
+            },
+            {
+              "id": "wh-u2-mc09",
+              "prompt": "Why did later Ming emperors halt Zheng He's massive Indian Ocean expeditions after 1433?",
+              "choices": [
+                "Ming China ran out of silk and porcelain suitable for foreign maritime exchange",
+                "A nationwide peasant uprising toppled the Ming Dynasty in 1434",
+                "Court officials prioritized northern Mongol frontier defense over costly fleets",
+                "Portuguese armadas sank the entire Ming treasure fleet off the coast of Calicut"
+              ],
+              "key": "C",
+              "rationale": "Confucian scholar-officials viewed the expeditions as enormously expensive projects led by rival court eunuchs and urged redirecting treasury funds toward repairing the Great Wall and guarding northern borders.",
+              "distractorNotes": {
+                "A": "Chinese silk and porcelain production remained enormous and drove global trade for centuries afterward.",
+                "B": "The Ming Dynasty continued ruling China for more than two centuries until 1644.",
+                "D": "Ming voyages ended sixty-five years before Portuguese vessels ever entered the Indian Ocean in 1498."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-u2-s3"
+            },
+            {
+              "id": "wh-u2-mc10",
+              "prompt": "What economic consequence of Mali's integration into Afro-Eurasian trade is demonstrated by al-Umari's report of Mansa Musa's 1324 visit to Cairo?",
+              "choices": [
+                "Mali relied on European merchant loans to finance royal pilgrimages to Mecca",
+                "West African gold exports were vast enough to disrupt Mediterranean currency markets",
+                "Sub-Saharan kingdoms remained isolated from North African commercial networks",
+                "Egyptian merchants refused West African bullion in favor of Venetian paper notes"
+              ],
+              "key": "B",
+              "rationale": "Mansa Musa's distribution of tons of West African gold temporarily depressed Cairo's gold prices for over a decade, underscoring Mali's pivotal role in Afro-Eurasian monetary flows.",
+              "distractorNotes": {
+                "A": "Mali's enormous domestic gold supplies funded Mansa Musa's lavish distribution without European credit.",
+                "C": "Mansa Musa's caravan crossed the Sahara directly into Cairo, proving tight commercial integration.",
+                "D": "Gold remained the premier high-value monetary metal throughout Cairo and Mediterranean commerce."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN",
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-u2-s4"
+            },
+            {
+              "id": "wh-u2-mc11",
+              "prompt": "Which technological adaptation most directly enabled large-scale merchant caravans to cross the arid Sahara Desert linking Mali to North Africa?",
+              "choices": [
+                "Specialized camel saddles allowing heavy cargo loads over desert tracks",
+                "Multi-masted European caravels rigged with square oceanic foresails",
+                "Iron horse collars designed for plowing heavy clay soils in northern France",
+                "Paved Inca suspension highways built across high mountain passes"
+              ],
+              "key": "A",
+              "rationale": "Camel domestication paired with improved North African and Tuareg saddle designs let organized caravans haul heavy salt slabs southward and gold dust northward across the Sahara.",
+              "distractorNotes": {
+                "B": "Caravels were Atlantic sailing ships developed in fifteenth-century Iberia, not desert transport tools.",
+                "C": "Horse collars aided northern European farming, whereas camels were uniquely adapted to Saharan heat and drought.",
+                "D": "Suspension bridges and highland stone trails belonged to the Andean Inca Empire."
+              },
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN"
+              ],
+              "stimulusId": "wh-u2-s4"
+            },
+            {
+              "id": "wh-u2-mc12",
+              "prompt": "What lasting cultural impact did Mansa Musa's pilgrimage have on the Empire of Mali upon his return?",
+              "choices": [
+                "He surrendered Mali's sovereignty to the Mamluk Sultanate as an Egyptian province",
+                "He suspended salt imports from Taghaza to curb foreign caravan traffic",
+                "He abandoned Islam and banned Arabic manuscripts across all Niger River towns",
+                "He recruited Islamic scholars and architects who turned Timbuktu into a learning hub"
+              ],
+              "key": "D",
+              "rationale": "Mansa Musa brought back jurists, teachers, and Andalusian architect Abu Ishaq al-Sahili, helping transform Timbuktu's Sankore mosque-madrasa into a famed center of Islamic scholarship.",
+              "distractorNotes": {
+                "A": "Mali remained an independent West African empire while maintaining diplomatic ties with Egypt.",
+                "B": "Trans-Saharan salt-and-gold commerce expanded even further after his pilgrimage publicized Mali's wealth.",
+                "C": "Mansa Musa actively deepened Islamic institutions, building mosques and libraries in Timbuktu and Gao."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-u2-s4"
+            },
+            {
+              "id": "wh-u2-mc13",
+              "prompt": "How did expanding thirteenth- and fourteenth-century Afro-Eurasian trade networks contribute directly to the crisis Boccaccio described?",
+              "choices": [
+                "Industrial coal soot poisoned urban drinking wells across fourteenth-century Florence",
+                "Transatlantic voyages from Mexico introduced bubonic plague to Italian harbors",
+                "Caravans and merchant ships carried plague-bearing fleas across Eurasia",
+                "Mongol quarantine policies confined the outbreak within rural Tibet"
+              ],
+              "key": "C",
+              "rationale": "Enhanced trade connectivity under the Pax Mongolica carried Yersinia pestis along caravan routes to Black Sea ports like Caffa and onward by Genoese merchant galleys into Mediterranean Europe and Egypt.",
+              "distractorNotes": {
+                "A": "Bubonic plague was caused by Yersinia pestis bacteria spread via fleas and rodents, not industrial pollution.",
+                "B": "Transatlantic contact began in 1492, nearly 150 years after the 1347–1348 Black Death.",
+                "D": "Rather than containing plague, unified trade routes from Central Asia to Crimea accelerated its spread."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE",
+                "WH.2.MONGOL_EMPIRE_EURASIA"
+              ],
+              "stimulusId": "wh-u2-s5"
+            },
+            {
+              "id": "wh-u2-mc14",
+              "prompt": "What major long-term socioeconomic effect followed the severe demographic decline described by Boccaccio in Western Europe?",
+              "choices": [
+                "Feudal manorial lords expanded unpaid serfdom across England and France",
+                "Labor shortages raised surviving peasants' wages and weakened serfdom",
+                "European cities collapsed as survivors reverted to hunter-gatherer bands",
+                "Agricultural land prices tripled overnight due to severe population overcrowding"
+              ],
+              "key": "B",
+              "rationale": "Severe mortality reversed land-to-labor ratios in Western Europe, enabling surviving agricultural laborers and urban artisans to negotiate higher wages and erode traditional manorial bondage.",
+              "distractorNotes": {
+                "A": "Acute labor scarcity gave Western European peasants leverage to demand cash wages and freer tenures.",
+                "C": "Urban centers recovered over the fifteenth century with higher per-capita wealth and thriving guild commerce.",
+                "D": "With roughly a third or more of the population dead, farmland became abundant while workers grew scarce."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-u2-s5"
+            },
+            {
+              "id": "wh-u2-mc15",
+              "prompt": "Alongside disease transmission, which beneficial ecological exchange spread across Afro-Eurasian trade networks between 1200 and 1450?",
+              "choices": [
+                "Crops like bananas, citrus, and Champa rice diversified regional diets",
+                "Synthetic chemical fertilizers eliminated famine across every Mongol khanate",
+                "Australian eucalyptus trees replaced wheat fields throughout northern Russia",
+                "Maize, tomatoes, and cassava spread rapidly from Peru into Ming China before 1400"
+              ],
+              "key": "A",
+              "rationale": "Merchants and migrants carried Southeast Asian bananas to sub-Saharan Africa, citrus fruits across Dar al-Islam to the Mediterranean, and Champa rice into China, boosting caloric output.",
+              "distractorNotes": {
+                "B": "Industrial synthetic fertilizers were invented in the twentieth century (Haber-Bosch process).",
+                "C": "Eucalyptus trees remained confined to Oceania until eighteenth- and nineteenth-century botanical transfers.",
+                "D": "American crops entered Afro-Eurasia only after 1492 through the Columbian Exchange."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-u2-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u2-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on the Pax Mongolica (c. 1200–1450) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.2.MONGOL_EMPIRE_EURASIA",
+                "WH.2.SILK_ROADS_COMMERCE",
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE specific policy or practice the Mongol Empire used to promote overland trade and communication across Eurasia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete Mongol commercial or administrative policy (e.g., paiza safe-conduct passports, yam postal relay stations, low merchant tariffs, ortoq merchant partnerships, or policing Silk Road caravan corridors)."
+                    }
+                  ],
+                  "answer": "Mongol rulers issued metal paiza safe-conduct tablets and maintained yam horse-relay stations spaced along major routes so foreign merchants and diplomats could travel securely across Eurasian khanates.",
+                  "steps": [
+                    "Cite a specific Mongol institution (paiza, yam, ortoq, or caravan security) rather than merely saying they encouraged trade."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE technological, scientific, or cultural transfer facilitated by Mongol rule across Afro-Eurasia between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete cross-Eurasian transfer (e.g., Chinese gunpowder, papermaking, and block printing moving west; Persian/Islamic astronomers and physicians working at Kublai Khan's Yuan court; or Uyghur script adopted for Mongol administration)."
+                    }
+                  ],
+                  "answer": "Mongol unification moved Chinese technologies such as gunpowder weaponry, papermaking, and woodblock printing westward into Persia and Europe while bringing Muslim astronomers, cartographers, and physicians to serve at the Yuan court in China.",
+                  "steps": [
+                    "Name both the specific innovation/knowledge and the directional exchange across regions."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE negative demographic or political consequence of Mongol expansion or Eurasian connectivity during the thirteenth or fourteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete negative consequence (e.g., massive urban destruction and civilian mortality in Baghdad [1258], Kiev, or Nishapur; collapse of the Abbasid Caliphate; or transmission of the Black Death along Mongol-linked trade corridors into China, the Middle East, and Europe)."
+                    }
+                  ],
+                  "answer": "The same integrated Eurasian trade routes stabilized by Mongol rule enabled Yersinia pestis (the Black Death) to spread rapidly from Central Asia to Black Sea ports and across the Middle East and Europe in the 1340s, killing roughly a third to half of affected populations.",
+                  "steps": [
+                    "Connect either siege devastation (with a named city/state) OR Black Death transmission explicitly to Mongol conquest/connectivity.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u2-s6"
+            },
+            {
+              "id": "wh-u2-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) comparing long-distance trade networks across Afro-Eurasia between 1200 and 1450. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.2.INDIAN_OCEAN_TRANSSAHARAN",
+                "WH.2.SILK_ROADS_COMMERCE",
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE similarity between the Indian Ocean maritime network and the Trans-Saharan overland network between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid similarity (e.g., both relied heavily on Islamic merchant communities and Sharia commercial norms, both enriched powerful trading states such as Mali and Swahili city-states/Malacca, or both diffused Islam and Arabic literacy along commercial hubs)."
+                    }
+                  ],
+                  "answer": "Both the Indian Ocean maritime network and the Trans-Saharan overland network expanded through Muslim merchant diasporas whose shared Arabic literacy and Islamic legal customs fostered commercial trust and spread Islam to local rulers in ports like Kilwa and inland centers like Timbuktu.",
+                  "steps": [
+                    "State a clear commonality and anchor it with specific examples from both networks."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify ONE difference between the transportation methods OR types of goods traded along the Silk Roads versus the Indian Ocean network between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete contrast (e.g., Silk Roads relied on pack camels and caravanserai moving primarily lightweight luxury items like silk and paper, whereas Indian Ocean trade relied on monsoon-driven dhows and junks carrying heavier bulk goods like timber, grain, and cotton textiles alongside spices)."
+                    }
+                  ],
+                  "answer": "Whereas overland Silk Road caravans relied on camels and caravanserai primarily suited for lightweight high-value luxuries such as silk and porcelain, Indian Ocean ships harnessed seasonal monsoon winds to carry heavier bulk staples like East African timber, rice, and Indian cotton textiles alongside spices.",
+                  "steps": [
+                    "Contrast both transportation constraints and cargo profiles explicitly."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the travels of ONE named individual (such as Ibn Battuta, Marco Polo, or Margery Kempe) illustrate cultural interactions or limitations of travel writing between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how a specific traveler's writings reveal Afro-Eurasian connectivity or cultural bias (e.g., Ibn Battuta's 75,000-mile journey across Dar al-Islam showing shared Islamic legal networks while reflecting North African cultural shock at West African gender customs; or Marco Polo illustrating Eurasian commercial reach while exaggerating court marvels)."
+                    }
+                  ],
+                  "answer": "Ibn Battuta's journeys across North Africa, Mali, the Swahili Coast, India, and China illustrate how shared Islamic courts and madrasas enabled a Moroccan jurist to find hospitality and judicial employment across three continents, even though his Rihla also reveals cultural bias when criticizing West African women's freer social customs.",
+                  "steps": [
+                    "Name the traveler, specify geographic reach, and analyze what the account shows about cultural interaction or perspective.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

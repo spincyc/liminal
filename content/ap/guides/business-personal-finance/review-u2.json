@@ -1,0 +1,228 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Marketing",
+  "author": "bpf-author",
+  "summary": "A retrieval-first review of Unit 2 (20–30% of Section I on the AP® Business with Personal Finance Exam). Complete five recall checks and three quantitative marketing problems before reviewing segmentation, product life cycles, pricing, distribution channels, and CAC/LTV economics.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "bpf-review-u2-g1",
+      "alt": "Product life-cycle line graph showing Sales ($k) from $0k to $250k over Quarters Q1 to Q12 across four stages: Intro (Q1 $20k to Q4 $95k), Growth (rising steeply through Q4 $95k toward Q8), Maturity (peaking at Q8 $225k), and Decline (dropping to Q12 $130k).",
+      "caption": "Product life-cycle revenue curve for Check 8 across Introduction, Growth, Maturity, and Decline."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these five recall checks from memory before looking at the rules below."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c1",
+          "see": "what-to-know",
+          "hint": "Think about the four standard ways marketers divide consumer groups.",
+          "prompt": "Name the four classic bases of consumer market segmentation and give one concrete variable for each.",
+          "answer": "Demographic (age, occupation, income, household size), Geographic (city, climate, distance from transit hubs), Psychographic (lifestyle, values, hobbies), and Behavioral (usage frequency, purchase occasion, loyalty status, sought benefit).",
+          "steps": [
+            "Distinguish objective traits (demographic/geographic) from mindset (psychographic) and actual purchasing actions (behavioral)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c2",
+          "see": "what-to-know",
+          "hint": "Focus on the denominator of each percentage.",
+          "prompt": "Write the formulas for Gross Profit Margin (%) and Markup on Cost (%), and state which one can exceed 100%.",
+          "answer": "Gross Profit Margin = (Price − Cost) / Price (always < 100%). Markup on Cost = (Price − Cost) / Cost (can exceed 100% whenever Price > 2 × Cost).",
+          "steps": [
+            "Same numerator (Price − Cost), different denominators (Price vs. Cost)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c3",
+          "see": "what-to-know",
+          "hint": "Contrast starting high for early adopters against starting low for rapid scale.",
+          "prompt": "Compare Price Skimming, Penetration Pricing, Cost-Plus Pricing, and Value-Based Pricing, naming one market condition that favors skimming over penetration.",
+          "answer": "Price Skimming launches high for price-insensitive early adopters then steps down; Penetration launches low to capture mass share quickly; Cost-Plus adds a fixed markup to unit cost; Value-Based anchors price on customer perceived benefit. Skimming fits innovative, differentiated, patent-protected launches with inelastic early demand.",
+          "steps": [
+            "Match skimming to differentiated innovation; match penetration to price-sensitive mass markets with scale economies."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c4",
+          "see": "what-to-know",
+          "hint": "Think about convenience drinks vs. specialty bikes vs. luxury watches, plus online-vs.-store friction.",
+          "prompt": "Distinguish Intensive, Selective, and Exclusive distribution intensity, and explain what causes channel conflict when a brand sells both direct-to-consumer (DTC) and through retail partners.",
+          "answer": "Intensive stocks ubiquitous mass outlets (beverages/snacks); Selective uses vetted specialty dealers (outdoor gear/electronics); Exclusive uses one designated dealer per territory (ultra-luxury). Channel conflict erupts when a brand undercuts its own retail partners with steep website discounts, causing shoppers to showroom in stores and buy online.",
+          "steps": [
+            "Link product type and brand positioning to outlet density.",
+            "Connect online undercutting to retail partner pushback (channel conflict)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c5",
+          "see": "traps",
+          "hint": "Recall why raw revenue per buyer overstates customer profitability.",
+          "prompt": "Write the formulas for CAC, LTV, LTV:CAC ratio, and CAC Payback Period, and explain why LTV must use gross profit (or unit contribution) rather than gross revenue.",
+          "answer": "CAC = Acquisition Spend / New Paying Customers; LTV = Gross Profit per Period × Average Customer Lifetime (or Gross Profit/Order × Lifetime Orders); LTV:CAC = LTV / CAC (healthy target typically ≥ 3:1); CAC Payback = CAC / Monthly Gross Profit per Customer. Using raw revenue ignores COGS and variable fulfillment costs, falsely making unprofitable buyers look lucrative.",
+          "steps": [
+            "Always base LTV and payback on gross profit / contribution margin, never top-line revenue."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 2 marketing problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Solve these three problems with a calculator before checking your work."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c6",
+          "see": "worked-examples",
+          "hint": "Subtract $32 cost from $80 price first.",
+          "prompt": "A waterproof backpack costs $32 to manufacture and sells direct for $80. Compute (a) gross profit margin (%) and (b) markup percentage on cost.",
+          "answer": "(a) 60.0% gross profit margin. (b) 150.0% markup on cost.",
+          "steps": [
+            "Gross profit = $80 − $32 = $48.",
+            "(a) Margin = $48 / $80 = 60.0%. (b) Markup = $48 / $32 = 150.0%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c7",
+          "see": "worked-examples",
+          "hint": "Step through impressions → clicks → paying buyers before dividing $2,100.",
+          "prompt": "A $2,100 social campaign generates 30,000 impressions, a 4.0% click-through rate, and a 5.0% checkout conversion rate. Calculate (a) total new paying buyers and (b) Customer Acquisition Cost (CAC).",
+          "answer": "(a) 60 paying buyers. (b) $35.00 CAC.",
+          "steps": [
+            "Site visitors = 30,000 × 0.04 = 1,200; Paying buyers = 1,200 × 0.05 = 60.",
+            "CAC = $2,100 / 60 = $35.00."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u2-c8",
+          "see": "what-to-know",
+          "hint": "Read the Quarter 8 peak and Quarter 12 decline values directly off the figure.",
+          "prompt": "Using the product life-cycle figure, calculate the percentage sales decline from the Quarter 8 Maturity peak ($225k) to Quarter 12 ($130k), and name one appropriate Maturity-extension tactic versus one Decline harvesting tactic.",
+          "figureIds": [
+            "bpf-review-u2-g1"
+          ],
+          "answer": "Percentage decline = ($225k − $130k) / $225k = 42.2%. Maturity extension: add a refreshed feature upgrade or accessory bundle for loyal users. Decline harvesting: trim ad spend and slow-selling variants to collect remaining cash from loyal buyers.",
+          "steps": [
+            "($225k − $130k) / $225k = $95k / $225k = 42.2%.",
+            "Match active feature refreshes to Maturity and cost-pruning cash harvesting to Decline."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "STP (Segmentation, Targeting, Positioning) and the Product Life Cycle",
+          "text": "Divide heterogeneous buyers into actionable segments, target segments with strong fit and willingness to pay, and craft a sharp positioning statement highlighting differentiated benefits. Adapt the marketing mix as products move across Introduction (awareness/trial), Growth (distribution/brand preference), Maturity (defense/bundles/upgrades), and Decline (harvest or phase-out).",
+          "conditions": [
+            "Product modification or targeting new usage occasions can extend Maturity before Decline sets in."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Pricing elasticity, channel contribution, and unit economics",
+          "text": "Cutting price shrinks unit contribution disproportionately: required volume lift to hold profit flat equals (Old CM / New CM) − 1. Likewise, wholesale channels yield lower unit contribution than DTC, requiring proportionally higher volume to match total profit dollars.",
+          "conditions": [
+            "Compare acquisition channels by LTV:CAC ratio (target ≥ 3:1), CAC payback months, AND scalability ceiling."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Unit 2 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Thinking a 10% price cut requires only a 10% increase in unit sales to maintain total gross profit.",
+          "fix": "Check unit contribution margin! If a $50 item costs $30 (CM = $20), a 10% price cut ($5) slices CM by 25% ($20 → $15), requiring $20 / $15 − 1 = 33.3% more units just to break even on profit."
+        },
+        {
+          "type": "trap",
+          "text": "Dividing total ad spend by website clicks (cost per click) when asked for Customer Acquisition Cost (CAC).",
+          "fix": "Multiply clicks by checkout conversion rate to obtain completed paying customers first, then compute Spend / Paying Customers."
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model justifications",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Justifying channel budget allocation when a higher-CAC channel delivers superior retention.",
+          "text": "Allocate the main budget to Search Ads despite its higher $90 CAC compared with $40 referrals (which are capped) or $140 Reels: Search Ads generates $360 LTV (4.0:1 ratio, 2.0-month payback) and $37,800 net contribution on $12,600 spend—triple Reels's $12,600 net contribution at 2.0:1."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A watchmaker sells watches DTC for $90 ($30 COGS, $10 shipping/fees) and wholesale for $58 ($30 COGS, $3 bulk freight). How many wholesale watches equal the total contribution of 300 DTC watches?",
+          "answer": "600 wholesale watches.",
+          "steps": [
+            "DTC unit contribution = $90 − $30 − $10 = $50 → 300 × $50 = $15,000.",
+            "Wholesale unit contribution = $58 − $30 − $3 = $25.",
+            "Required wholesale units = $15,000 / $25 = 600 watches."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Mixed set 3 (CAC/LTV focus)",
+              "ref": "test:mixed-3"
+            },
+            {
+              "label": "Case Analysis workshop guide",
+              "ref": "guide:fr-case-and-financial-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

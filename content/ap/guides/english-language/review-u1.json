@@ -1,0 +1,231 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Rhetorical Situation",
+  "author": "elang-review-author",
+  "summary": "A retrieval-first review of AP® English Language Unit 1 (Rhetorical Situation): exigence, audience beliefs and constraints, speaker persona and credibility appeals, perspective and framing, strategic introductions, and audience-focused draft revisions. Answer all six checks cold before reading the summary rules and worked examples.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "elang-review-u1-g1",
+      "alt": "Three-stage horizontal decision flow from 1. Exigence (urgent event or problem prompting the text) to 2. Audience Profile (sympathetic, skeptical, or hostile values and objections) to 3. Persona and Framing (tone, concessions, opening move, and thesis placement), branching below into Sympathetic Audience (state thesis early; galvanize shared identity) and Resistant or Skeptical Audience (lead with common ground; build proof before thesis).",
+      "caption": "Audience disposition governs where a writer places the thesis and how the opening builds trust."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Rhetorical Situation cold checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete all six checks from memory before opening any solution. Every missed check points directly to the summary section below to review."
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u1-c1",
+          "see": "core-framework",
+          "prompt": "Distinguish exigence from rhetorical purpose in a nonfiction text. Give a brief original example showing how the same historical event creates one exigence but two different purposes for two speakers.",
+          "hint": "Separate the urgent spark that prompts writing ('why now?') from what the writer wants the audience to think, feel, or do.",
+          "answer": "Exigence is the specific urgent issue, event, or gap that compels a writer to speak at a particular moment; purpose is the intended effect on the audience (to persuade, warn, console, mobilize). For example, a severe regional drought (exigence) may prompt a city hydrologist to urge voters to fund reservoir repairs (purpose A) while prompting an agricultural columnist to defend rural irrigation rights against urban restrictions (purpose B).",
+          "steps": [
+            "Exigence answers 'What urgent problem makes this text necessary right now?'",
+            "Purpose answers 'What belief shift or action does the speaker seek from this specific audience?'"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u1-c2",
+          "see": "core-framework",
+          "prompt": "How should a writer adjust persona, opening framing, and thesis placement when addressing a skeptical or resistant audience versus a sympathetic audience?",
+          "hint": "Consider when to lead with shared values and concessions versus leading directly with a bold claim.",
+          "answer": "With a sympathetic audience, a writer can adopt an energizing insider persona and place a bold thesis early to mobilize shared commitments. With a skeptical or resistant audience, a writer builds credibility first through shared values, fair concessions, and measured tone, often delaying the explicit thesis until common ground and evidence have lowered defensiveness.",
+          "steps": [
+            "Resistant audiences shut down if met immediately with an aggressive demand or partisan caricature.",
+            "Establishing common ground first earns a hearing for a challenging conclusion."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u1-c3",
+          "see": "traps-and-models",
+          "prompt": "Explain the difference between a writer's biographical identity and a writer's rhetorical persona. Why does distinguishing the two prevent analytical errors on AP® Reading and Rhetorical Analysis prompts?",
+          "hint": "Think about how the same author deliberately adopts different stances—humble observer, stern judge, ironic insider—for different venues.",
+          "answer": "Biographical identity is who the author is off the page; rhetorical persona is the constructed voice and stance the writer projects within a specific text to reach a specific audience. Distinguishing them prevents readers from treating ironic or restrained voices as literal personal traits and keeps commentary focused on deliberate textual choices.",
+          "steps": [
+            "A scientist writing a grant proposal adopts a different persona than the same scientist writing a community newspaper op-ed.",
+            "Always cite textual cues (pronouns, concessions, register) to prove how persona is built."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u1-c4",
+          "see": "worked-examples",
+          "prompt": "A town's parks director drafts an open letter proposing to replace manicured turf grass on three municipal medians with native wildflowers. The audience consists mainly of budget-conscious taxpayers who worry the medians will look unkempt. Which opening strategy is rhetorically strongest: (1) quoting a romantic poem about prairies, (2) comparing five-year mowing and irrigation savings while showing photographs of neat bordered native beds, or (3) scolding residents for clinging to suburban lawn habits?",
+          "hint": "Match the opening directly to the specific audience's values (fiscal responsibility and neat appearance).",
+          "answer": "Strategy (2) is rhetorically strongest because it directly addresses the taxpayers' two controlling values—municipal budget savings and visual tidiness—lowering resistance before introducing ecological benefits.",
+          "steps": [
+            "Strategy (1) ignores the audience's fiscal and aesthetic concerns.",
+            "Strategy (3) alienates the exact decision-makers whose consent the parks director needs."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "In a Writing-passage draft written for a general civic magazine about rural hospital closures, sentence 2 reads: 'According to federal reimbursement statute 42 CFR 412.92 subsections (a)–(d), critical-access designations trigger cost-based inpatient payment adjustments.' Why should an editor revise sentence 2 for this rhetorical situation?",
+          "hint": "Evaluate technical jargon against a general civic readership in an opening paragraph.",
+          "answer": "The dense statutory citation and Medicare jargon alienate a general magazine audience in the opening paragraph; revising it into plain language explaining how rural clinics depend on special federal reimbursements preserves accuracy while keeping readers engaged.",
+          "steps": [
+            "Match technical detail to audience expertise and publication venue.",
+            "Openings should orient general readers to human and civic stakes before introducing regulatory mechanics."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u1-c6",
+          "see": "traps-and-models",
+          "prompt": "A speaker opens a 19th-century reform address by praising the audience's generosity and religious devotion before challenging their complicity in an unjust economic practice. What rhetorical function does that opening praise serve, and what distractor trap does it commonly set on Section I?",
+          "hint": "Ask whether the opening praise signals full approval or sets up an ethical standard the audience must live up to.",
+          "answer": "The opening establishes shared ethical ground and goodwill (ethos) while setting a moral standard against which the speaker will later hold the audience accountable. On Section I, a common distractor misreads the opening praise as unconditional approval or hypocritical flattery, ignoring the pivot that follows.",
+          "steps": [
+            "Holding an audience to its own professed ideals is a classic persuasive move (used by Douglass, Lincoln, and Addams).",
+            "Always read past an accommodating introduction to trace how the speaker leverages those shared ideals."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-framework",
+      "title": "Core framework: the elements of Rhetorical Situation",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "The five pillars of Unit 1 Rhetorical Situation and the questions each answers.",
+          "head": [
+            "Element",
+            "Diagnostic question",
+            "What to look for in the text"
+          ],
+          "rows": [
+            [
+              "Exigence",
+              "What urgent event, crisis, or controversy sparked this text now?",
+              "Headnote date, references to recent debates, crises, laws, or prevailing misconceptions"
+            ],
+            [
+              "Audience",
+              "Who is listening or reading, and what values, fears, or power do they hold?",
+              "Direct address ('fellow-citizens', 'readers'), shared cultural allusions, anticipated objections"
+            ],
+            [
+              "Purpose",
+              "What concrete shift in belief, emotion, or action does the writer want?",
+              "Call to action, reframed definitions, concluding imperatives, thesis claim"
+            ],
+            [
+              "Speaker & Persona",
+              "How does the writer earn trust and position themselves relative to the audience?",
+              "Lived testimony, institutional role, humility, shared pronouns ('we'), ironic detachment"
+            ],
+            [
+              "Context & Constraints",
+              "What historical norms, political pressures, or venue limits shape what can be said?",
+              "Cautious qualifiers, strategic concessions, genre expectations (proclamation, editorial, memoir)"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "elang-review-u1-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Every writing-passage revision serves an explicit rhetorical goal",
+          "text": "When a Writing question asks whether to add, revise, or delete an introductory sentence or framing phrase, anchor your choice strictly to the stated purpose and audience in the stem—not to personal stylistic taste.",
+          "conditions": [
+            "Strategic introductions establish context, narrow the focus cleanly, and preview the line of reasoning.",
+            "Perspective and framing dictate word choice: calling a policy 'streamlining' versus 'deregulation' signals stance immediately."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model analytical wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Identifying the audience vaguely as 'everyone' or 'the general public' in a Rhetorical Analysis essay.",
+          "fix": "Specify who holds the beliefs or power the writer is trying to move—for example, 'Northern readers inclined to misinterpret enslaved people's songs as contentment' or '18th-century male educators who treat women's minds as decorative.'"
+        },
+        {
+          "type": "trap",
+          "text": "Confusing topic with exigence ('The exigence of Lincoln's proclamation is Thanksgiving').",
+          "fix": "Name the urgent tension driving the speech: Lincoln's October 1863 exigence is the grief and exhaustion of a brutal civil war alongside recent Union gains, prompting him to unify a fractured populace through humble gratitude and compassion for war widows and orphans."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence linking persona and audience constraints to purpose.",
+          "text": "Aware that prosperous urban readers might dismiss tenement reform as distant charity, the writer adopts the urgent voice of an eyewitness investigator who insists that urban disease and civic decay cross class boundaries, reframing reform as shared self-preservation."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An essayist opening an article for small-business owners about adopting four-day summer work schedules writes: 'Workers deserve leisure because corporate burnout is an epidemic.' Revise this opening for the stated audience to strengthen ethos and lower immediate resistance.",
+          "answer": "'Small shops cannot absorb lost revenue from empty storefronts, yet several regional retailers have found that staggered four-day summer schedules cut employee turnover while keeping daily customer hours intact.'",
+          "steps": [
+            "Identify the audience constraint: small-business owners worry immediately about payroll, staffing coverage, and lost sales.",
+            "Acknowledge that practical constraint first ('cannot absorb lost revenue'), then pivot to an outcome the audience values ('cut employee turnover' and 'customer hours intact').",
+            "Replace accusatory framing ('corporate burnout') with empirical, business-relevant language."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In an 1869 treatise, a philosopher concedes that English press laws are rarely enforced in calm times before warning that public intolerance itself can silence dissent more powerfully than a monarch. Explain how this concession advances his rhetorical situation.",
+          "answer": "By conceding that overt royal censorship is uncommon, the writer anticipates complacent Victorian readers' main objection—that press liberty is already secure—and clears the ground to redirect their vigilance toward informal social coercion.",
+          "steps": [
+            "Diagnose audience assumption: mid-19th-century constitutional readers believed free speech was already won.",
+            "Connect the concession to rhetorical strategy: validating their starting premise earns trust before redefining the real threat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Practise Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Rhetorical Analysis workshop guide",
+              "ref": "guide:fr-rhetorical-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

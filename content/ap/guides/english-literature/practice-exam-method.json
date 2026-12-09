@@ -1,0 +1,120 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a full-length practice exam",
+  "author": "elit-strategy-author",
+  "summary": "An evidence-based protocol for taking Practice exams A and B under honest exam conditions: marking confidence during testing, reworking missed MC items cold before reading keys, auditing essays rigorously against the 6-point rubrics, and routing every error cause to targeted next practice.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "simulation-protocol",
+      "title": "Before and during the 3-hour sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A full practice exam builds stamina and reveals real reading habits only when taken under realistic conditions. Complete Section I (60 minutes) and Section II (120 minutes) in one sitting—or in two strict timed blocks on consecutive days if school schedules prevent a 3-hour window—without dictionaries, phones, or notes."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Confidence-tag while testing: put a small '?' beside any multiple-choice question where you narrowed to two options and guessed, and mark 'T' beside any item rushed due to time.",
+            "Predict your raw tallies before opening the key: estimate how many of 55 MC you earned and predict your honest 0–6 raw points on Q1, Q2, and Q3.",
+            "Record raw points only by section and by unit (Units 1–9). Never try to convert Liminal raw tallies into AP® 1–5 scores—no valid conversion exists.",
+            "Keep a 2-week gap minimum between Practice exam A and Practice exam B, with no full practice exam during the final four days before exam day."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Redo misses cold before reading explanations",
+          "text": "Reading an answer key immediately creates the illusion of mastery ('Oh, right, I see why!'). Instead, mark only WHICH numbers you missed (without reading the keyed letter or rationale), revisit the passage cold, and force yourself to defend a new choice before checking the key.",
+          "conditions": [
+            "Review every '?' item you answered correctly too—lucky guesses hide fragile close-reading habits.",
+            "On essays, highlight summary sentences in one color and craft-commentary sentences in another; if summary exceeds 35% of a body paragraph, rewrite that single paragraph before moving on."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Error-cause log that routes directly to action",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Routing every practice-exam error cause to an exact remediation step.",
+          "head": [
+            "Error Cause",
+            "Diagnostic Signal",
+            "Targeted Next Action"
+          ],
+          "rows": [
+            [
+              "Literal Misread / Archaic Syntax",
+              "Missed straightforward comprehension on pre-1900 poetry or Shakespeare",
+              "Practice literal sentence-by-sentence paraphrasing on Unit 5 and Unit 8 reviews before checking answers"
+            ],
+            [
+              "Missed Irony or Narrative Distance",
+              "Accepted an unreliable or satirical speaker's claim at face value",
+              "Work Unit 4 and Unit 7 reviews plus Mixed sets 1 and 4 focusing on speaker-vs.-narrator gaps"
+            ],
+            [
+              "Time Crunch on Final Set",
+              "Clustered misses or blanks in Questions 43–55",
+              "Complete Mixed sets 1–4 strictly under 20-minute timers (10 min per 9-question set)"
+            ],
+            [
+              "Essay Summary Trap (Row B = 2)",
+              "Accurate plot details but weak explanation of craft or thematic effect",
+              "Rework one body paragraph from the corresponding FR workshop using claim-first topic sentences"
+            ],
+            [
+              "Weak Q3 Evidence Recall",
+              "Vague character names or generic scenes on Literary Argument",
+              "Build three 1-page literary repertoire cards (key scenes, foils, motifs, turning points) via the Q3 workshop guide"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+        },
+        {
+          "type": "check",
+          "id": "elit-practice-exam-method-c1",
+          "prompt": "On Practice exam A, you score 41/55 on MC—missing 5 of 9 questions on Donne's 'The Good-Morrow' and 4 of 9 on Yeats's 'The Wild Swans at Coole,' while missing only 5 of 37 across prose sets. You also self-score Q1 Poetry at 3/6. What is your highest-leverage next week of study?",
+          "hint": "Look at the shared genre pattern across both MC clusters and Section II.",
+          "answer": "Your data pinpoints poetry close reading (Units 2, 5, and 8) as the clear priority—9 of your 14 MC misses and your lowest essay score sit in poetry. Study Unit reviews 2, 5, and 8 retrieval-first, practice paraphrasing stanzas literally before hunting symbolism, and complete the Q1 Poetry Analysis workshop.",
+          "steps": [
+            "Cluster misses by genre and unit rather than treating all 14 errors as random.",
+            "Pair targeted unit review checks with a timed poetry workshop and rewrite one body paragraph."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Score Practice exam A",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format and pacing",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

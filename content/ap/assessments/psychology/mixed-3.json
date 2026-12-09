@@ -1,0 +1,448 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Correlational Reasoning, Perception, Development, and Social Attribution",
+  "author": "psy-mixed-author",
+  "directions": "Timed cumulative practice set: 20 four-choice multiple-choice questions spanning all five AP® Psychology units (4 per unit) in 24 minutes (1.2 minutes per item, matching May 2027 Section I pace). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "psy-mixed-3-f1",
+      "alt": "Scatterplot of simulated student sleep survey plotting daily caffeine intake (0 to 500 mg) against sleep onset latency (0 to 70 minutes) for 12 plotted participants, trending strongly upward along a dashed trend line and labeled r = +0.88.",
+      "caption": "Simulated student sleep survey: daily caffeine intake versus sleep onset latency (r = +0.88)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-mixed-3-s1",
+      "title": "Student Caffeine and Sleep Latency Survey",
+      "text": "Campus health researchers surveyed university students about their average daily caffeine consumption (mg/day) and how many minutes they typically lay awake before falling asleep (sleep onset latency).",
+      "figureIds": [
+        "psy-mixed-3-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 interleaved questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-mixed-3-mc01",
+              "prompt": "Based on the scatterplot (r = +0.88), which statement accurately describes the statistical relationship between daily caffeine intake and sleep onset latency?",
+              "choices": [
+                "A strong negative correlation: higher caffeine intake is associated with falling asleep faster",
+                "A strong positive correlation: higher caffeine tracks taking longer to fall asleep",
+                "Experimental proof that cutting 100 mg of caffeine directly causes 10 minutes faster sleep",
+                "A weak near-zero correlation showing caffeine intake has no link to bedtime latency"
+              ],
+              "key": "B",
+              "rationale": "Because r = +0.88 is positive and close to +1.00, higher daily caffeine intake strongly tracks longer sleep onset latency, though correlation alone does not prove causation.",
+              "distractorNotes": {
+                "A": "The points slope steeply upward from left to right and r = +0.88 is positive, not negative.",
+                "C": "Observational survey scatterplots cannot prove causation without experimental manipulation and random assignment.",
+                "D": "An r of +0.88 is very close to +1.00, representing a strong linear relationship."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ],
+              "stimulusId": "psy-mixed-3-s1"
+            },
+            {
+              "id": "psy-mixed-3-mc02",
+              "prompt": "Biologically, caffeine acts as an antagonist at brain adenosine receptors (where adenosine normally builds sleep pressure over the day). How does blocking adenosine receptors relate to the pattern in the scatterplot?",
+              "choices": [
+                "Blocking adenosine destroys pineal cells permanently so sleepers never enter NREM stages",
+                "Adenosine antagonism triggers instant parasympathetic rest-and-digest drowsiness",
+                "Blocking adenosine converts peripheral rods into cones during dark adaptation",
+                "Blocking inhibitory adenosine signals sustains cortical alertness and delays sleep onset"
+              ],
+              "key": "D",
+              "rationale": "Normally adenosine accumulates during wakefulness and binds receptors to promote drowsiness; caffeine antagonizes those receptors, masking sleep pressure and lengthening sleep latency.",
+              "distractorNotes": {
+                "A": "Caffeine temporarily competes at adenosine receptors without causing permanent anatomical destruction.",
+                "B": "Caffeine acts as a central stimulant elevating alertness rather than inducing parasympathetic drowsiness.",
+                "C": "Adenosine antagonism acts on central sleep-wake arousal circuits rather than altering retinal photoreceptors."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ],
+              "stimulusId": "psy-mixed-3-s1"
+            },
+            {
+              "id": "psy-mixed-3-mc03",
+              "prompt": "Which plausible third variable could confound the observational correlation in this student sleep survey (r = +0.88) and prevent concluding caffeine alone caused longer sleep latency?",
+              "choices": [
+                "Collecting anonymous survey IDs reviewed by an Institutional Review Board",
+                "Randomly assigning half the volunteers to decaffeinated coffee before testing",
+                "Exam stress driving both heavy coffee intake and racing bedtime thoughts",
+                "Measuring caffeine intake operationally in milligrams per day"
+              ],
+              "key": "C",
+              "rationale": "A confounding third variable—such as chronic exam stress—can independently increase both daytime caffeine consumption and nighttime insomnia.",
+              "distractorNotes": {
+                "A": "Anonymous IRB-reviewed protocols uphold ethics rather than creating a confounding third variable.",
+                "B": "Random assignment is an experimental safeguard that removes confounds rather than acting as a confounding third variable.",
+                "D": "Clear quantitative operationalization improves measurement precision rather than confounding causation."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ],
+              "stimulusId": "psy-mixed-3-s1"
+            },
+            {
+              "id": "psy-mixed-3-mc04",
+              "prompt": "A sensory psychophysicist measures that an observer lifting a 200-gram stone notices a difference when 10 grams are added (Weber fraction k = 0.05). According to Weber's law, how many grams must be added to an 800-gram stone for the observer to detect a difference?",
+              "choices": [
+                "10 grams",
+                "20 grams",
+                "40 grams",
+                "80 grams"
+              ],
+              "key": "C",
+              "rationale": "By Weber's law, ΔI = k × I = 0.05 × 800 g = 40 g.",
+              "distractorNotes": {
+                "A": "Treats the just-noticeable difference as a fixed 10-gram constant instead of 5% of the baseline weight.",
+                "B": "Doubles the 10-gram threshold even though the starting weight quadrupled from 200 g to 800 g.",
+                "D": "Applies a 10% fraction (k = 0.10) instead of the stated 5% fraction (k = 0.05)."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc05",
+              "prompt": "A split-brain patient fixates on a central cross while a picture of a spoon flashes exclusively to the left visual field (processed by the right hemisphere). The patient says 'I didn't see anything,' yet smoothly picks up a real spoon hidden behind a screen using which hand?",
+              "choices": [
+                "Left hand, controlled directly by the right hemisphere that saw the spoon",
+                "Both hands equally, because the brainstem relays visual objects directly to speech centers",
+                "Neither hand, because severing the corpus callosum paralyzes skeletal muscles",
+                "Right hand, because the left hemisphere controls both visual fields"
+              ],
+              "key": "A",
+              "rationale": "The left visual field projects to the right hemisphere, which lacks verbal speech production yet controls the left hand to identify the spoon by touch.",
+              "distractorNotes": {
+                "B": "Visual object recognition requires cortical processing in the contralateral hemisphere, not brainstem bypass.",
+                "C": "Each hemisphere still controls its contralateral hand smoothly in split-brain patients.",
+                "D": "The right hand is controlled by the left hemisphere, which never received the left-visual-field image without a corpus callosum."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc06",
+              "prompt": "Two witnesses view a brief film of a traffic stop; one is a traffic engineer who notices subtle turn-lane sign violations immediately, while the other notices only the flashing lights. Which perceptual contrast explains why they extract different details from identical retinal input?",
+              "choices": [
+                "Sensory adaptation of cones versus cochlear frequency coding",
+                "Binocular retinal disparity versus monocular interposition",
+                "Anterograde consolidation versus retrograde retrieval",
+                "Top-down schemas versus bottom-up feature notice"
+              ],
+              "key": "D",
+              "rationale": "Specialized schemas allow the engineer to use top-down processing to recognize meaningful regulatory violations amid raw sensory input.",
+              "distractorNotes": {
+                "A": "No dark adaptation or auditory pitch judgment accounts for noticing traffic-engineering signage.",
+                "B": "Both viewers watched the same flat screen; professional knowledge rather than depth cues drove the difference.",
+                "C": "Both viewers perceived the scene differently in real time during viewing, not due to clinical amnesia."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc07",
+              "prompt": "A shopper believes a new herbal tea cures headaches simply because she drank it twice when a headache was already fading and ignores five times it failed. Which pair of cognitive errors reinforces her mistaken conviction?",
+              "choices": [
+                "Confirmation bias and illusory correlation",
+                "Proactive interference and tip-of-the-tongue blocking",
+                "Functional fixedness and mental set",
+                "Algorithmic verification and divergent insight"
+              ],
+              "key": "A",
+              "rationale": "Noticing confirming coincidences while ignoring disconfirming failures combines confirmation bias with illusory correlation.",
+              "distractorNotes": {
+                "B": "These are memory retrieval phenomena rather than selective belief bias.",
+                "C": "Functional fixedness limits physical object uses rather than perceiving nonexistent causal correlations.",
+                "D": "Systematic algorithmic checking would expose the five failures rather than reinforcing a false link."
+              },
+              "topics": [
+                "PSY.2.PROBLEM_SOLVING_BIASES"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc08",
+              "prompt": "Why does semantic encoding (thinking about a concept's meaning and connecting it to examples) produce dramatically stronger long-term recall than shallow phonemic encoding (checking whether a word rhymes with 'chair')?",
+              "choices": [
+                "Deep processing doubles the raw capacity of short-term memory from 7 to 50 unrelated digits",
+                "Deep processing weaves richer associative cues into stored long-term schemas",
+                "Shallow rhyming tasks prevent words from entering echoic sensory memory",
+                "Semantic encoding permanently bypasses the hippocampus via cerebellar reflexes"
+              ],
+              "key": "B",
+              "rationale": "Craik and Lockhart's levels-of-processing framework shows that deep semantic elaboration builds dense associative pathways that make subsequent retrieval far more reliable.",
+              "distractorNotes": {
+                "A": "Levels of processing strengthens long-term consolidation rather than inflating raw short-term digit span to 50.",
+                "C": "Rhyming clearly enters auditory sensory and working memory; it simply forms weaker durable long-term cues.",
+                "D": "Semantic encoding relies heavily on hippocampal and prefrontal associative networks rather than motor reflexes."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc09",
+              "prompt": "A test developer splits a 60-item anxiety scale into its 30 odd-numbered questions and 30 even-numbered questions and finds that participants' totals on the two halves correlate at r = +0.92. What psychometric property is strongly supported?",
+              "choices": [
+                "Predictive criterion validity",
+                "Split-half reliability",
+                "Cross-cultural standardization",
+                "Inter-rater diagnostic agreement"
+              ],
+              "key": "B",
+              "rationale": "A high correlation between odd and even halves of a test demonstrates strong split-half reliability (internal consistency).",
+              "distractorNotes": {
+                "A": "Comparing two halves of the same test taken simultaneously checks internal reliability rather than forecasting future external behavior.",
+                "C": "Split-half correlation does not evaluate whether norms represent diverse cultural populations.",
+                "D": "Inter-rater reliability compares two independent human observers rather than odd versus even items on a self-report scale."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc10",
+              "prompt": "A 14-year-old insists that 'nobody in human history has ever felt heartbreak as deeply as I do right now' and believes everyone in the mall is secretly staring at a tiny blemish on her chin. Which pair of David Elkind's adolescent egocentrism concepts is illustrated?",
+              "choices": [
+                "Personal fable and imaginary audience",
+                "Identity foreclosure and preconventional obedience",
+                "Animistic centration and telegraphic syntax",
+                "Object permanence and liquid conservation"
+              ],
+              "key": "A",
+              "rationale": "Adolescent egocentrism manifests in the personal fable (believing one's feelings and risks are uniquely special) and the imaginary audience (feeling constantly watched by others).",
+              "distractorNotes": {
+                "B": "Foreclosure involves premature career commitment, unrelated to adolescent self-consciousness and perceived uniqueness.",
+                "C": "Animism and telegraphic speech occur in early preschool years rather than adolescence.",
+                "D": "Object permanence and conservation are infancy and middle-childhood milestones mastered long before adolescence."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc11",
+              "prompt": "In Mary Ainsworth's Strange Situation, an 18-month-old barely glances up when her mother leaves the playroom and actively turns her back and ignores her mother when she returns. Which attachment classification fits this pattern?",
+              "choices": [
+                "Insecure-avoidant attachment",
+                "Insecure-anxious (ambivalent) attachment",
+                "Secure attachment",
+                "Authoritative attachment"
+              ],
+              "key": "A",
+              "rationale": "Avoidant infants minimize outward distress during separation and avoid or ignore the caregiver upon reunion.",
+              "distractorNotes": {
+                "B": "Anxious-ambivalent infants cry inconsolably upon separation and cling while angrily resisting upon return.",
+                "C": "Secure infants notice separation, seek comfort upon reunion, and calm down readily.",
+                "D": "Authoritative is a Baumrind parenting style rather than one of Ainsworth's infant attachment classifications."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc12",
+              "prompt": "A linguist notes that the word 'unhappiness' breaks into 'un-' + 'happy' + '-ness.' While 'un-' and '-ness' cannot stand alone as complete words, why do all three pieces still count as morphemes?",
+              "choices": [
+                "Each piece represents a single indivisible acoustic phoneme sound",
+                "Every prefix automatically counts as a full syntactic sentence clause",
+                "Each piece is a minimal linguistic unit conveying distinct meaning",
+                "Morphemes are defined strictly as individual alphabetical letters"
+              ],
+              "key": "C",
+              "rationale": "Morphemes include both free roots ('happy') and bound affixes ('un-', '-ness') because each is a smallest meaningful unit of language.",
+              "distractorNotes": {
+                "A": "Phonemes are single sounds like /n/ or /p/; 'un-' and 'happy' contain multiple phonemes.",
+                "B": "A prefix is a bound morpheme, not a complete subject-verb syntactic clause.",
+                "D": "'Unhappiness' has 11 letters but only 3 meaningful morphemes."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc13",
+              "prompt": "In a pediatric clinic, a toddler cries upon seeing a nurse holding a syringe. Two weeks later, the toddler begins crying as soon as the car pulls into the clinic's brick parking lot, even before entering the building. Which learning mechanism linked the parking lot to fear?",
+              "choices": [
+                "Higher-order classical conditioning",
+                "Negative operant reinforcement",
+                "Insightful cognitive restructuring",
+                "Observational vicarious modeling"
+              ],
+              "key": "A",
+              "rationale": "In higher-order (second-order) conditioning, a new neutral stimulus (parking lot) paired with an established CS (clinic/nurse) acquires the power to elicit the conditioned fear response.",
+              "distractorNotes": {
+                "B": "The crying is an involuntary conditioned emotional response rather than an operant behavior strengthened by removing an aversive event.",
+                "C": "Insight solves cognitive puzzles suddenly rather than chaining associative fear cues.",
+                "D": "The toddler acquired fear through direct clinic pairing rather than watching another child cry."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc14",
+              "prompt": "An employee privately despises a harsh new dress-code policy yet volunteers to write a glowing memo praising the policy so she can win a small committee slot. Weeks later, she genuinely begins defending the dress code to friends. Which theory best explains her shift in private attitude?",
+              "choices": [
+                "Social facilitation theory",
+                "Bystander diffusion theory",
+                "James-Lange peripheral feedback",
+                "Cognitive dissonance theory"
+              ],
+              "key": "D",
+              "rationale": "Freely authoring a public defense that conflicts with private beliefs produces uncomfortable cognitive dissonance, motivating attitude change to restore consistency.",
+              "distractorNotes": {
+                "A": "Social facilitation describes audience arousal affecting motor performance rather than attitude realignment after counterattitudinal writing.",
+                "B": "Diffusion of responsibility reduces emergency helping in crowds rather than changing private opinions.",
+                "C": "James-Lange models momentary bodily emotion rather than long-term attitude shifts reducing inconsistency."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc15",
+              "prompt": "Across cross-cultural studies of individualism versus collectivism, how do individuals raised in strongly collectivist cultures typically differ in social attribution and self-concept compared with those in strongly individualist cultures?",
+              "choices": [
+                "They never experience conformity pressures or social norms within families",
+                "They score uniformly at zero on Big Five agreeableness and conscientiousness",
+                "They place greater weight on situational context and interdependent group roles",
+                "They exhibit stronger fundamental attribution error by ignoring social roles completely"
+              ],
+              "key": "C",
+              "rationale": "Collectivist cultures cultivate an interdependent self-concept prioritizing group harmony and situational context, whereas individualist cultures emphasize personal autonomy and internal traits.",
+              "distractorNotes": {
+                "A": "Harmonious social norms and group interdependence are highly valued in collectivist contexts.",
+                "B": "Big Five dimensions appear across cultures, and collectivist cultures certainly value cooperation and reliability.",
+                "D": "Collectivist cultural norms emphasize situational and relational context, often reducing dispositional over-attribution."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS",
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc16",
+              "prompt": "When a driver cuts suddenly across two highway lanes, another commuter yells at the car, assuming the driver is 'a reckless, selfish jerk'—never considering that the driver might be rushing a critically injured child to the hospital. Which attribution bias occurred?",
+              "choices": [
+                "Out-group homogeneity effect",
+                "Mere exposure bias",
+                "Self-serving bias",
+                "Fundamental attribution error"
+              ],
+              "key": "D",
+              "rationale": "Overestimating internal dispositional traits while underestimating external situational explanations for another person's behavior is the fundamental attribution error.",
+              "distractorNotes": {
+                "A": "Out-group homogeneity generalizes across an entire social group rather than attributing one individual's act to personality.",
+                "B": "Mere exposure increases liking through repeated neutral familiarity.",
+                "C": "Self-serving bias protects one's OWN ego over wins and losses rather than misjudging a stranger's motives."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc17",
+              "prompt": "A college freshman who is usually calm and conscientious finds himself screaming insults at a referee while standing shirtless in a noisy, face-painted student section of 4,000 fans. What explains this loss of typical self-restraint?",
+              "choices": [
+                "Groupthink consensus suppression",
+                "Deindividuation inside an anonymous crowd",
+                "Cognitive peripheral route persuasion",
+                "Superordinate cooperative goal alignment"
+              ],
+              "key": "B",
+              "rationale": "High physical arousal combined with anonymity (face paint and a huge crowd) lowers self-awareness and weakens personal behavioral restraints (deindividuation).",
+              "distractorNotes": {
+                "A": "Groupthink happens in cohesive decision-making committees rather than anonymous stadium crowds.",
+                "C": "Peripheral persuasion alters consumer attitudes via superficial cues rather than triggering crowd loss of identity.",
+                "D": "Superordinate goals foster constructive intergroup harmony rather than rowdy crowd disinhibition."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc18",
+              "prompt": "What is the primary distinction between a delusion and a hallucination in diagnosing schizophrenia spectrum disorders?",
+              "choices": [
+                "A delusion occurs strictly during REM sleep, whereas a hallucination occurs strictly after brain surgery",
+                "A delusion is hearing nonexistent voices, whereas a hallucination is believing one has supernatural powers",
+                "A delusion is a negative symptom of flat emotion, whereas a hallucination is compulsive handwashing",
+                "A delusion is a fixed false belief; a hallucination is a false sensory perception"
+              ],
+              "key": "D",
+              "rationale": "Delusions are rigid false beliefs resistant to clear evidence (persecutory, grandiose), whereas hallucinations are sensory experiences (most commonly auditory) lacking external physical input.",
+              "distractorNotes": {
+                "A": "Both occur during wakefulness in psychotic disorders rather than solely during dreaming or surgery.",
+                "B": "Reverses the two clinical definitions: voices without stimuli are auditory hallucinations; false grandiosity is a delusion.",
+                "C": "Both delusions and hallucinations are POSITIVE psychotic symptoms, and compulsive handwashing belongs to OCD."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc19",
+              "prompt": "In Carl Rogers's humanistic client-centered therapy, a therapist listens with warm nonjudgmental acceptance and restates the client's underlying feelings ('It sounds like you felt overlooked even after working all weekend') without lecturing or giving orders. Which core technique is the therapist practicing?",
+              "choices": [
+                "Psychoanalytic transference confrontation",
+                "Systematic behavioral hierarchy desensitization",
+                "Active listening with positive regard",
+                "Cognitive catastrophic homework restructuring"
+              ],
+              "key": "C",
+              "rationale": "Person-centered therapists use active empathic listening (paraphrasing, clarifying feelings) within a climate of unconditional positive regard to help clients achieve self-directed growth.",
+              "distractorNotes": {
+                "A": "Psychoanalysis interprets unconscious childhood defenses and therapist transference rather than nondirective reflection.",
+                "B": "Systematic desensitization pairs physical relaxation with graded phobia exposure steps.",
+                "D": "CBT assigns structured thought records and behavioral experiments rather than purely nondirective empathic reflection."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-3-mc20",
+              "prompt": "A randomized workplace wellness study finds that employees who practice 10 minutes of daily gratitude journaling for six weeks show significantly lower resting cortisol and higher life satisfaction than controls (p = 0.018). Which positive-psychology variable is the independent variable?",
+              "choices": [
+                "Statistical p-value of 0.018",
+                "Daily gratitude journaling assignment",
+                "Self-reported life satisfaction",
+                "Resting salivary cortisol level"
+              ],
+              "key": "B",
+              "rationale": "The manipulated treatment condition (gratitude journaling vs. control) is the independent variable; cortisol and life satisfaction are dependent variables.",
+              "distractorNotes": {
+                "A": "The p-value is an inferential test statistic evaluating group differences, not an experimental variable.",
+                "C": "Life satisfaction is an outcome measured at the end of the trial, making it a dependent variable.",
+                "D": "Cortisol is an outcome measured after the six-week intervention, making it a dependent variable."
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

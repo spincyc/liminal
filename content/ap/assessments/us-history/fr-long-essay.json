@@ -1,0 +1,127 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "fr-long-essay",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Long Essay Questions (LEQ)",
+  "author": "ush-fr-author",
+  "directions": "This single-type workshop provides 2 mandatory broad-scope Long Essay Questions modeled on the May 2027 format (no multi-prompt choice; 40 minutes per essay, 80 minutes total, 6 raw points per essay). Score strictly across all 6 atomic 1-point rubric rows (Thesis, Contextualization, Specific Historical Evidence, Argumentative Support, Historical Reasoning Process, Complexity). No calculator is permitted. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Complete both broad-scope Long Essay Questions in 80 minutes total (40 minutes per essay). Span multiple chronological periods with concrete, named historical evidence. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-fr-long-essay-fr1",
+              "type": "LEQ",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY",
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE"
+              ],
+              "prompt": "Question 1 (LEQ Workshop — suggested time: 40 minutes; broad multi-period prompt). Plan your evidence across Periods 2, 3, and 4 before writing.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which competing labor systems shaped regional economies and social hierarchies in North America and the United States between 1607 and 1848.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible thesis evaluating how competing labor systems (coerced/unfree versus free family/wage labor) shaped regional economies and social hierarchies from 1607 to 1848 with a clear line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates 1607–1848 in broader developments—such as Spanish encomienda and early Atlantic slave trading in the 1500s, British population pressures and enclosure creating indentured migrants, or North American regional climate/soil variation."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specific Historical Evidence (1 pt): Identifies concrete, named historical evidence across multiple eras (e.g., headright system, Bacon's Rebellion, 1662/1705 Virginia slave codes, northern gradual emancipation laws, Northwest Ordinance 1787, cotton gin, Lowell mills, Irish immigration)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Argumentative Support with Evidence (1 pt): Uses specific evidence consistently across colonial and early national/antebellum eras to prove HOW labor systems structured both regional wealth and racial/class/gender hierarchies."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Historical Reasoning Process (1 pt): Frames the essay explicitly using Comparison (North vs. South) and/or Continuity and Change Over Time (transition from indentured servitude to racial slavery and from artisanal craft to industrial wage labor)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates nuanced synthesis—showing that free-labor Northern textile mills and shipping remained deeply intertwined economically with Southern enslaved cotton production even as ideological hostility grew, or addressing regional nuances like the Middle Colonies and non-slaveholding white Southern yeomen."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis:\nBetween 1607 and 1848, competing labor systems fundamentally structured both regional economic specialization and rigid social hierarchies—driving the South from temporary indentured servitude into racialized hereditary plantation slavery while steering the North from family-farm and artisan production into mechanized wage capitalism—yet even as these rival systems sharpened sectional identity, Northern mills and Southern cotton plantations remained deeply interdependent economically.\n\nModel Contextualization:\nFollowing Columbus's voyages, European empires confronted abundant American land paired with acute labor shortages; Spain's encomienda and early Caribbean sugar plantations initiated transatlantic African enslavement in the 1500s, setting a brutal precedent before England established Jamestown in 1607.\n\nModel Cross-Period Essay Outline (Comparison & CCOT):\n1. Colonial Divergence: Indentured Servitude to Chattel Slavery vs. Family Farms (1607–1754):\n   - Chesapeake and Lower South: Tobacco, rice, and indigo plantations initially used English indentured servants under Virginia's headright system, but Bacon's Rebellion (1676) and falling servant migration pushed planters to codify permanent, hereditary racial slavery (1662/1705 Virginia slave codes, South Carolina Negro Act), concentrating wealth in a small planter aristocracy while uniting white classes through racial privilege.\n   - New England and Middle Colonies: Shorter growing seasons favored free family farms, artisanal workshops, maritime trade, and mixed grain exports—producing flatter white wealth distributions alongside town-meeting governance, though slavery still existed legally in northern ports.\n2. Revolutionary Era Turning Point: Legal Divergence Between North and South (1776–1808):\n   - Revolutionary natural-rights ideals and Black petitions sparked gradual emancipation laws across Northern states (Pennsylvania 1780, New York 1799) and Congress's slavery ban in the Northwest Ordinance (1787).\n   - Simultaneously, the 1787 Constitution protected Southern slaveholders via the Three-Fifths and Fugitive Slave clauses, and Eli Whitney's cotton gin (1793) revitalized plantation slavery across the Deep South even after Congress closed legal international slave imports in 1808.\n3. Antebellum Market Revolution: Industrial Wage Labor vs. King Cotton (1815–1848):\n   - In the North, canals (Erie Canal, 1825) and mechanized factories (Lowell textile mills) shifted work from household workshops to clock-driven wage labor staffed first by farm daughters and later by Irish immigrants—creating an expanding urban middle class (separate-spheres domesticity) alongside an exploited industrial working class and early unions.\n   - In the South, the domestic slave trade forcibly relocated roughly one million enslaved African Americans to Alabama and Mississippi cotton estates, reinforcing planter dominance and pro-slavery 'positive good' ideology (John C. Calhoun).\n4. Complexity — Economic Interdependence Amid Ideological Rivalry:\n   - Point out the crucial paradox: New England's Lowell mills spun raw slave-grown Southern cotton, New York banks and insurers financed Southern plantations, and Midwestern grain fed coastal cities—meaning competing labor systems were economically fused even while generating the moral and political clash (abolitionism vs. pro-slavery) that soon split the Union.",
+                  "steps": [
+                    "Check Multi-Period Span (2 pts): Did you cover colonial labor shifts (1607–1754), Revolutionary emancipation divergence (1776–1800), AND Market Revolution/King Cotton (1800–1848)?",
+                    "Check Reasoning Process (1 pt): Did you compare North and South directly AND trace change over time within each region?",
+                    "Check Complexity (1 pt): Did you explain how Northern wage industry and Southern enslaved cotton remained tightly linked economically despite deepening moral/political hostility?",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-fr-long-essay-fr2",
+              "type": "LEQ",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS",
+                "USH.6.NEW_SOUTH_JIM_CROW",
+                "USH.8.CIVIL_RIGHTS_MOVEMENT"
+              ],
+              "prompt": "Question 2 (LEQ Workshop — suggested time: 40 minutes; broad multi-period prompt). Plan your evidence across Periods 5, 6, 7, and 8 before writing.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which African American activism and federal government action advanced civil rights and citizenship equality between 1865 and 1980.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible claim evaluating the extent to which Black activism and federal action advanced civil rights and citizenship equality from 1865 to 1980, acknowledging both major legal milestones and periods of federal retreat or persistent structural barriers."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates 1865–1980 in broader historical context—such as antebellum chattel slavery, Dred Scott v. Sandford (1857) excluding Black citizenship, the Civil War, and the Emancipation Proclamation."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specific Historical Evidence (1 pt): Identifies concrete, named historical evidence spanning multiple periods (e.g., 13th–15th Amendments, Freedmen's Bureau, Plessy v. Ferguson, Ida B. Wells, NAACP, Great Migration, Executive Order 8802/9981, Brown v. Board, Montgomery/Selma, Civil Rights Act 1964, Voting Rights Act 1965, Fair Housing Act 1968)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Argumentative Support with Evidence (1 pt): Explains systematically how grassroots Black activism repeatedly catalyzed federal action—and why citizenship equality retreated whenever federal enforcement waned."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Historical Reasoning Process (1 pt): Employs Continuity and Change Over Time (CCOT) clearly—contrasting Reconstruction advances (1865–1877), the Jim Crow nadir (1877–1940), and the 'Second Reconstruction' (1941–1975)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates nuanced analysis—distinguishing de jure legal triumphs (ending statutory segregation and disfranchisement) from persistent de facto inequities (northern redlining, wealth gaps, busing backlash, Milliken v. Bradley 1974) and weighing rival strategies (NAACP litigation, nonviolent direct action, Black Power)."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis:\nBetween 1865 and 1980, the interplay of sustained African American activism and decisive federal intervention achieved monumental constitutional and statutory breakthroughs—abolishing slavery, codifying birthright citizenship, and ultimately dismantling legal Jim Crow segregation and Southern disfranchisement—yet progress unfolded in sharp waves rather than steady ascent, stalling whenever federal will retreated after 1877 and remaining incomplete in confronting de facto northern residential segregation and economic inequality by 1980.\n\nModel Contextualization:\nFor over two centuries before 1865, racial chattel slavery anchored Southern society and was validated nationally by the Supreme Court in Dred Scott v. Sandford (1857), which denied African Americans any claim to U.S. citizenship. Enslaved people's wartime self-emancipation and nearly 200,000 Black Union soldiers transformed the Civil War into a struggle for freedom, setting the stage for Reconstruction.\n\nModel Cross-Period Essay Outline (CCOT & Activism-Federal Interaction):\n1. First Wave — Reconstruction Breakthroughs and Federal Retreat (1865–1900):\n   - Backed by Black political organizing (Union Leagues, state constitutional conventions), Congressional Republicans passed the Civil Rights Act of 1866, the 13th, 14th, and 15th Amendments, and the 1870–71 Enforcement Acts suppressing the first Klan—electing over 1,500 Black officeholders.\n   - Yet when Northern commitment waned after 1873, the Compromise of 1877 withdrew federal troops and Supreme Court rulings (Cruikshank 1876, Civil Rights Cases 1883, Plessy v. Ferguson 1896) permitted Redeemers to impose sharecropping debt, lynching, poll taxes, and Jim Crow segregation.\n2. Building Grassroots Infrastructure During the Nadir and World Wars (1890–1954):\n   - With Washington largely silent, African Americans built institutional power: Ida B. Wells led antilynching journalism; Booker T. Washington built Tuskegee; W. E. B. Du Bois co-founded the NAACP (1909) to fight Jim Crow in federal courts; and the Great Migration created vital northern Black voting blocs.\n   - Wartime activism forced federal re-engagement: A. Philip Randolph's 1941 March on Washington threat produced FDR's Executive Order 8802 (FEPC); Black 'Double V' advocacy and Cold War diplomacy pushed Truman to issue Executive Order 9981 (1948) desegregating the military; and Thurgood Marshall's NAACP team won Brown v. Board of Education (1954).\n3. Second Wave — Grassroots Mass Protest Forces Federal Civil Rights Legislation (1955–1968):\n   - Grassroots campaigns—Montgomery Bus Boycott (1955–56), 1960 sit-ins (SNCC), Freedom Rides (CORE), Birmingham and the 1963 March on Washington, and Selma's 1965 voting campaign—exposed Jim Crow brutality on national television, compelling Congress and President Johnson to pass the 24th Amendment (1964), Civil Rights Act of 1964, Voting Rights Act of 1965, and Fair Housing Act of 1968.\n4. Complexity — De Jure Victory vs. De Facto Persistence (1965–1980):\n   - Distinguish legal citizenship gains from structural socio-economic reality: even after Southern Black voter registration surged past 50–60%, federal FHA redlining legacies, urban job loss, and police brutality sparked uprisings in Watts and Detroit and shifted activists toward Black Power self-determination. Meanwhile, white suburban backlash against school busing and Supreme Court limits such as Milliken v. Bradley (1974, barring cross-district suburban busing) and Regents of UC v. Bakke (1978) showed that equal legal status did not automatically erase entrenched economic or residential divides by 1980.",
+                  "steps": [
+                    "Check Thesis Nuance (1 pt): Did you capture the wave-like arc (Reconstruction rise -> Jim Crow retreat -> Civil Rights breakthroughs -> persistent de facto limits)?",
+                    "Check Multi-Period Evidence (2 pts): Did you pair named Black activists/organizations with named federal statutes, executive orders, and Supreme Court cases across 1865–1980?",
+                    "Check Complexity (1 pt): Did you distinguish de jure legal triumphs (1964–65 acts) from de facto urban/suburban inequities (redlining, Kerner/urban uprisings, Milliken v. Bradley)?",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,40 @@
 # Roadmap
 
+## PSAT/NMSQT & PSAT 10 and 13-course AP® expansion (26 AP courses total) — 2026-12-09
+
+- **PSAT/NMSQT® & PSAT™ 10 exam preparation:** Added full `PSAT` support across
+  `practice.html`, `print.html`, `learn.html`, and `index.html` (`SAT | PSAT |
+  ACT` switch), implementing the official 98-question / 134-minute adaptive
+  structure (27+27 RW in 32+32 min, 10-minute break, 22+22 Math in 35+35 min)
+  with moderated PSAT difficulty mixes, isolated `psat-` form codes, printable
+  HTML and pure-ASCII LaTeX booklets, a verified Learn guide
+  (`content/learn/sat/general/psat-nmsqt-and-psat-10.md`), and official score
+  logging (320–1520 total / 160–760 sections, plus exact NMSC Selection Index
+  `(2 × RW + Math) / 10` displayed exclusively for PSAT/NMSQT, never PSAT 10,
+  and never predicted from Liminal practice accuracy).
+- **26-course AP® platform & 13 new AP® courses:** Extended the AP platform to
+  **7 discipline groups** (adding English, Economics & Business, and History &
+  Social Sciences alongside Mathematics, Computer Science & Cybersecurity,
+  Physics, and Sciences) with optional 5-choice A–E sheets, four-function-only
+  calculator policy, multi-part History Section II (Part A 3 mandatory SAQs +
+  Part B 7-document DBQ & broad mandatory LEQ), and FR-level stimuli. Added 13
+  complete May 2027 exam-prep suites: Macroeconomics, Microeconomics, English
+  Language and Composition, English Literature and Composition, Psychology,
+  Cybersecurity (inaugural May 2027), Business with Personal Finance (inaugural
+  May 2027, Unit 5 optional enrichment), U.S. Government and Politics,
+  Comparative Government and Politics, Human Geography, U.S. History, World
+  History: Modern, and European History (`+200` assessments, `+3,757` MC,
+  `+322` FR, `+186` guides, `+438` original SVGs → **446 assessments**,
+  **7,556 MC**, **859 FR**, **403 guides**, **9 references**, **1,478 SVGs**
+  across all 26 courses). Hardened `tools/check-ap.js` against placeholder
+  strings and duplicate per-item `distractorNotes`.
+- **Independent cold blind audits:** Four read-only cold subagent reviews
+  (`47/47` blind MC match, `21/21` FR alignment post-remediation) caught and
+  drove full remediation of 7 blocking (P0) and 19 major (P1) defects across
+  copyright/translations, calculator policies, SVG geometry, placeholders, and
+  History MC psychometrics, recorded in
+  [`reviews/2026-12-09-psat-and-ap-expansion.md`](reviews/2026-12-09-psat-and-ap-expansion.md).
+
 ## Cold review, Daily Reading overhaul, SAT/ACT upgrades, and 13-course AP® STEM expansion — 2026-12-08
 
 A project-wide cold review ([`reviews/2026-12-08-cold-review.md`](reviews/2026-12-08-cold-review.md))

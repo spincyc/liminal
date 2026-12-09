@@ -1,0 +1,493 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Demographic Transitions, Politics, and Global Cities",
+  "author": "hg-author",
+  "directions": "This interleaved mixed set contains 20 five-choice (A–E) multiple-choice questions spanning all seven AP® Human Geography units in 20 minutes (exam pace: 1 minute per question). Tests multi-era DTM reading, epidemiologic shifts, political boundaries, agribusiness trade-offs, and world-systems linkages. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores.",
+  "figures": [
+    {
+      "id": "hg-mixed-3-f1",
+      "alt": "Two-series line chart of Country D vital rates per 1,000 from 1850 to 2025. Solid CBR runs 43 (1850), 41 (1900), 28 (1950), 13 (1990), and 8 (2025). Dashed CDR runs 41 (1850), 21 (1900), 11 (1950), 10 (1990), and 11 (2025).",
+      "caption": "Historical Crude Birth Rate and Crude Death Rate in Country D across five eras."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-mixed-3-s1",
+      "title": "Demographic Transition Indicators for Country D (1850–2025)",
+      "text": "Examine Country D's historical Crude Birth Rate (CBR) and Crude Death Rate (CDR) per 1,000 residents across five observation years.",
+      "figureIds": [
+        "hg-mixed-3-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each of the 20 questions in 20 minutes. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-mixed-3-mc01",
+              "prompt": "Refer to Country D's demographic transition chart above. In 1900 (CBR = 41, CDR = 21 per 1,000), what was Country D's approximate population doubling time according to the Rule of 70 (assuming zero net migration)?",
+              "choices": [
+                "20 years",
+                "35 years",
+                "41 years",
+                "50 years",
+                "70 years"
+              ],
+              "key": "B",
+              "rationale": "In 1900, NIR = (41 − 21) / 10 = 2.0%. Rule of 70 doubling time = 70 / 2.0 = 35 years.",
+              "distractorNotes": {
+                "A": "Confuses CBR − CDR (20 per 1,000) with doubling time in years instead of computing 70 / 2.0.",
+                "C": "Reads the Crude Birth Rate (41) straight off the chart without subtracting CDR or using the Rule of 70.",
+                "D": "Uses NIR = 1.4% (70 / 1.4 = 50) instead of the exact 1900 NIR of (41 − 21) / 10 = 2.0%.",
+                "E": "Divides 70 by 1.0% instead of 2.0%."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-mixed-3-s1"
+            },
+            {
+              "id": "hg-mixed-3-mc02",
+              "prompt": "Which two observation years on Country D's chart represent Stage 1 (high stationary) and Stage 5 (natural decrease), respectively?",
+              "choices": [
+                "1900 (Stage 1) and 1990 (Stage 5), because death rates equaled birth rates in both years.",
+                "1850 (Stage 1) and 1950 (Stage 5), as births fell in 1950.",
+                "1950 (Stage 1) and 2025 (Stage 5), with peak deaths in 1950.",
+                "1900 (Stage 1) and 1950 (Stage 5), because total population shrank rapidly throughout 1900–1950.",
+                "1850 (Stage 1: CBR 43, CDR 41) and 2025 (Stage 5: CBR 8, CDR 11)."
+              ],
+              "key": "E",
+              "rationale": "1850 pairs very high CBR (43) and high CDR (41) in Stage 1; 2025 shows CBR (8) dropping below CDR (11) with negative NIR (−0.3%) in Stage 5.",
+              "distractorNotes": {
+                "A": "In 1900 CBR (41) far exceeded CDR (21) = Stage 2; in 1990 CBR (13) still exceeded CDR (10) = Stage 4.",
+                "B": "Falling birth rates from 41 to 28 while CDR sits at 11 marks Stage 3 (late expanding), not Stage 5.",
+                "C": "1850 clearly displays the highest death rate (41 per 1,000), nearly matching its 43 birth rate.",
+                "D": "From 1900 to 1950, CBR stayed far above CDR, producing Country D's fastest population boom."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-mixed-3-s1"
+            },
+            {
+              "id": "hg-mixed-3-mc03",
+              "prompt": "A state hydrology office compares two satellite images of the same reservoir taken in July 2015 and July 2025 to calculate surface-area shrinkage during a multi-year drought. Which geospatial data collection method produced these images?",
+              "choices": [
+                "Remote sensing from orbital earth-observation satellites.",
+                "Mental mapping interviews with lakeside fishing guides.",
+                "Decennial door-to-door census questionnaires mailed to county residents.",
+                "Cartogram distortion scaling reservoir counties by agricultural GDP.",
+                "Qualitative focus-group transcripts collected at town-hall hearings."
+              ],
+              "key": "A",
+              "rationale": "Orbital remote sensing captures repeatable, wide-area imagery across years, ideal for tracking drought shrinkage, deforestation, glacier retreat, and urban expansion.",
+              "distractorNotes": {
+                "B": "Mental maps reflect subjective perceptions rather than precise multi-temporal satellite surface measurements.",
+                "C": "Census questionnaires measure household demographics rather than reservoir surface area.",
+                "D": "Cartograms distort administrative polygons visually rather than imaging physical water bodies.",
+                "E": "Focus groups produce qualitative narrative insights rather than calibrated orbital imagery."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc04",
+              "prompt": "When a geographer maps the distribution of coffee shops inside a neighborhood and notices ten cafes packed tightly along two intersecting subway blocks while surrounding blocks have none, which spatial distribution property is being described?",
+              "choices": [
+                "Uniform dispersion spreading cafes evenly at equal intervals across every residential alley.",
+                "Low physiological density measuring total residents per square kilometer of urban cropland.",
+                "Projection conformality preserving exact compass bearings across ocean basins.",
+                "High concentration (clustering) rather than dispersed distribution.",
+                "Perceptual vernacularization shifting statutory city boundaries each morning."
+              ],
+              "key": "D",
+              "rationale": "Spatial distribution has three core properties: density (frequency per area), concentration (clustered vs. dispersed), and pattern (geometric arrangement); packing along two transit blocks shows high clustering.",
+              "distractorNotes": {
+                "A": "Packing tightly along two blocks is clustered concentration, the opposite of even dispersion.",
+                "B": "Physiological density relates total population to arable farmland, not downtown coffee shops.",
+                "C": "Conformality is a map-projection property rather than a spatial pattern of neighborhood businesses.",
+                "E": "Clustering describes observable physical arrangement on the ground, not perceptual region borders."
+              },
+              "topics": [
+                "HG.1.SPATIAL_CONCEPTS_DIFFUSION"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc05",
+              "prompt": "Under what specific international condition does a migrant fleeing home qualify legally as a REFUGEE rather than an economic migrant under the 1951 UN Refugee Convention?",
+              "choices": [
+                "Moving within one's own country strictly to accept a higher-paying urban factory position.",
+                "Relocating temporarily abroad for a two-year university graduate scholarship.",
+                "Crossing an international border due to a well-founded fear of persecution, war, or violence.",
+                "Fleeing local conflict while remaining inside government shelters within one's own home country.",
+                "Retiring permanently to a warm foreign beach town after selling a suburban residence."
+              ],
+              "key": "C",
+              "rationale": "Legal refugee status requires crossing an international frontier because of persecution based on race, religion, nationality, political opinion, or social group, or generalized armed conflict.",
+              "distractorNotes": {
+                "A": "Voluntary domestic job moves are internal economic migration, not international refugee status.",
+                "B": "Studying abroad on a student visa is voluntary temporary educational mobility.",
+                "D": "Displaced persons who remain inside their own country's borders are IDPs rather than legal refugees.",
+                "E": "Amenity retirement migration is voluntary relocation rather than forced persecution flight."
+              },
+              "topics": [
+                "HG.2.REFUGEES_FORCED_VOLUNTARY_MIGRATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc06",
+              "prompt": "Which demographic policy is ANTINATALIST rather than pronatalist?",
+              "choices": [
+                "Free voluntary contraception clinics, girls' schooling, and family planning.",
+                "Awarding cash 'baby bonuses' and mortgage forgiveness to families having a third child.",
+                "Guaranteeing twelve months of fully paid maternity and paternity leave alongside free daycare.",
+                "Lowering university tuition fees exclusively for households raising four or more children.",
+                "Issuing state medals and pension boosts to mothers of five or more children."
+              ],
+              "key": "A",
+              "rationale": "Antinatalist policies seek to reduce birth rates—either through coercive limits or voluntary empowerment approaches like family planning, contraception access, and girls' schooling (as seen in Thailand, Bangladesh, and Kerala).",
+              "distractorNotes": {
+                "B": "Cash bonuses and mortgage relief for extra births are explicit pronatalist incentives.",
+                "C": "Paid parental leave and free daycare reduce child-rearing costs to encourage higher fertility (pronatalist).",
+                "D": "Reducing family financial burdens for large families is a pronatalist measure.",
+                "E": "Public awards and pension bonuses for large families are classic pronatalist incentives."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc07",
+              "prompt": "Which pair correctly matches a cultural trait's primary hearth with the diffusion process that carried it widely across the Americas after 1500?",
+              "choices": [
+                "Mandarin Chinese from northern China via medieval overland Silk Road railroads into Peru.",
+                "Hinduism from the Ganges valley via Spanish colonial viceroys governing colonial Mexico.",
+                "English from Australia via rural radio broadcasts in 1620.",
+                "Shinto from Japan via colonial land grants across Brazil.",
+                "Spanish from Iberia via settler relocation and colonial administration."
+              ],
+              "key": "E",
+              "rationale": "Spanish diffused across Latin America through relocation of Iberian colonists and hierarchical imposition via colonial viceroyalties, courts, schools, and the Catholic Church.",
+              "distractorNotes": {
+                "A": "No medieval Silk Road railroad linked China to Peru; Spanish and Portuguese dominated colonial South America.",
+                "B": "Spanish colonial authorities diffused Roman Catholicism—not Hinduism—throughout colonial Mexico.",
+                "C": "English arrived in North America from Britain via seventeenth-century relocation and colonial rule—centuries before radio.",
+                "D": "Shinto remained an ethnic Japanese faith; Portuguese Catholicism shaped colonial Brazil."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION",
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc08",
+              "prompt": "How do sacred pilgrimage cities—such as Varanasi on the Ganges River, Mecca in Saudi Arabia, or Jerusalem—visibly alter their surrounding cultural and economic landscapes?",
+              "choices": [
+                "Local zoning bars pedestrian lanes, lodges, and shops near shrines.",
+                "Monumental shrines, pilgrim lodges, and seasonal transit anchor city layout.",
+                "Pilgrimage hubs erase buildings so pilgrims meet empty desert.",
+                "All three cities belong strictly to one European ethnic religion.",
+                "Pilgrimage tourism creates zero revenue or hospitality employment."
+              ],
+              "key": "B",
+              "rationale": "Sacred spaces organize surrounding urban landscapes around monumental shrines, ceremonial avenues, hospitality lodges, and massive seasonal pilgrim transport networks.",
+              "distractorNotes": {
+                "A": "Pilgrimage centers invest heavily in transit corridors, lodges, ceremonial plazas, and religious retail.",
+                "C": "Major pilgrimage cities boast iconic monumental shrines, ghats, mosques, temples, and ceremonial avenues.",
+                "D": "Varanasi (Hinduism), Mecca (Islam), and Jerusalem (Judaism, Christianity, Islam) span diverse Asian faiths.",
+                "E": "Religious pilgrimage drives substantial hospitality, transport, and artisan economic activity."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY",
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc09",
+              "prompt": "When second-generation children of immigrants grow up fluent in BOTH their parents' native language and the host country's dominant language, navigating seamlessly between heritage family traditions and mainstream workplaces, what outcome is illustrated?",
+              "choices": [
+                "Total linguistic extinction erasing the family's heritage language in the first week.",
+                "Complete residential segregation barring the family from mainstream host employment.",
+                "Ethnocentric hostility rejecting every culinary or holiday practice of the host society.",
+                "Bicultural acculturation within a pluralistic multicultural society.",
+                "Placelessness caused by identical highway gas stations eliminating family dinners."
+              ],
+              "key": "D",
+              "rationale": "Bilingualism and selective adoption of host norms alongside strong heritage continuity represent healthy acculturation inside a multicultural society.",
+              "distractorNotes": {
+                "A": "Maintaining fluent bilingualism preserves the heritage language rather than erasing it.",
+                "B": "Navigating seamlessly into mainstream workplaces demonstrates active civic and economic participation.",
+                "C": "Engaging fluently with both cultures reflects constructive acculturation rather than rejection.",
+                "E": "Bilingual bicultural identity concerns human cultural adaptation rather than uniform commercial architecture."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc10",
+              "prompt": "In political geography, why does an exclave—such as Russia's Kaliningrad on the Baltic Sea or the US state of Alaska—pose distinct administrative and geopolitical challenges for its governing state?",
+              "choices": [
+                "An exclave is legally a sovereign independent United Nations member with its own foreign army.",
+                "An exclave has no coast and sits inside its own mainland.",
+                "Detachment forces mainland transit through foreign borders or sea lanes.",
+                "Exclaves automatically eliminate every border customs inspection across neighboring countries.",
+                "Exclaves exist strictly in uninhabited high seas past 200 nm."
+              ],
+              "key": "C",
+              "rationale": "Because exclaves are separated geographically from the state's main territory by another country or sea, maintaining energy links, supply chains, defense, and political cohesion requires higher transit and diplomatic costs.",
+              "distractorNotes": {
+                "A": "Exclaves are non-contiguous parts of an existing sovereign state, not separate independent countries.",
+                "B": "A territory wholly surrounded by another state is an enclave; exclaves like Alaska and Kaliningrad can border oceans.",
+                "D": "Overland transit between mainland and exclave across intervening states requires diplomatic customs/transit agreements.",
+                "E": "Exclaves are inhabited terrestrial territories separated from the governing state's core landmass."
+              },
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY",
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc11",
+              "prompt": "Which historical geopolitical event directly triggered the creation of fifteen independent sovereign states across Eurasia in 1991 through rapid devolution and dissolution of a superpower?",
+              "choices": [
+                "The collapse of the Soviet Union along its constituent union-republic borders.",
+                "The 1884 Berlin Conference partitioning coastal Sub-Saharan Africa into European colonies.",
+                "The 1993 Maastricht Treaty launching the European Union's single common market.",
+                "The 1982 ratification of UNCLOS establishing 200-nautical-mile maritime Exclusive Economic Zones.",
+                "The 1947 creation of the General Agreement on Tariffs and Trade (GATT)."
+              ],
+              "key": "A",
+              "rationale": "Economic stagnation, political reform, and resurgent ethnic nationalism across Soviet republics dissolved the USSR in December 1991 into Russia, Ukraine, Kazakhstan, the Baltic states, and eleven other sovereign nations.",
+              "distractorNotes": {
+                "B": "The Berlin Conference occurred a century earlier in Africa and created European colonies rather than 15 Eurasian republics.",
+                "C": "Maastricht deepened voluntary supranational integration among European countries rather than dissolving a superpower.",
+                "D": "UNCLOS codified oceanic law rather than dissolving the USSR into 15 land republics.",
+                "E": "GATT reduced post-WWII trade tariffs rather than breaking up the Soviet Union in 1991."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc12",
+              "prompt": "How does a supranational environmental accord—such as the Montreal Protocol phasing out ozone-depleting CFCs—address a geographic problem that single nation-states cannot solve alone?",
+              "choices": [
+                "Ozone depletion occurs strictly inside one isolated municipal watershed without crossing borders.",
+                "The Montreal Protocol gave city policing to one world capital.",
+                "Treaties prohibit satellite monitoring of atmospheric gases.",
+                "Individual small countries can unilaterally repair the global stratosphere by acting in isolation.",
+                "Airborne pollutants cross borders freely, needing coordinated global rules."
+              ],
+              "key": "E",
+              "rationale": "Transboundary environmental crises (ozone depletion, climate change, ocean overfishing) ignore political borders, making supranational treaties essential to align incentives across sovereign states.",
+              "distractorNotes": {
+                "A": "Stratospheric ozone depletion is a global transboundary atmospheric problem requiring worldwide coordination.",
+                "B": "Environmental treaties set binding emissions phase-out targets while preserving domestic police sovereignty.",
+                "C": "Remote-sensing satellites directly confirmed ozone-hole recovery following Montreal Protocol compliance.",
+                "D": "Global atmospheric commons require collective multinational compliance to succeed."
+              },
+              "topics": [
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc13",
+              "prompt": "Why does intensive wet-rice subsistence farming in river deltas of Southeast Asia and southern China support far higher rural population densities than extensive shifting cultivation in nearby upland rainforests?",
+              "choices": [
+                "Wet-rice paddies leave ninety percent of fields fallow for decades.",
+                "Irrigated paddies trap silt and yield two or three crops yearly on one plot.",
+                "Upland swidden uses combines and chemicals on thousand-acre fields.",
+                "Flooded rice grows strictly in desert dunes without monsoon water.",
+                "Wet-rice farmers harvest only export timber instead of staple grain."
+              ],
+              "key": "B",
+              "rationale": "Double-cropped irrigated rice paddies generate enormous caloric yield per hectare year after year via nutrient-rich silt and nitrogen-fixing aquatic flora, supporting dense Asian rural clusters.",
+              "distractorNotes": {
+                "A": "Long multi-decade fallow cycles define upland shifting cultivation, not continuously cropped wet-rice paddies.",
+                "C": "Shifting cultivation uses manual tools and ash nutrients at low population density.",
+                "D": "Wet-rice cultivation requires abundant monsoon rainfall and intricate canal/terrace water control.",
+                "E": "Paddy rice produces exceptionally high edible calories per hectare, feeding dense rural populations."
+              },
+              "topics": [
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc14",
+              "prompt": "Which criticism is commonly directed at corporate patenting of genetically modified (GM) crop seeds in developing agricultural regions?",
+              "choices": [
+                "Patented GM seeds bar farmers from using tractors or pumps.",
+                "GM seed contracts legally forbid farmers from selling their harvested grain on commercial markets.",
+                "GM crops need zero moisture and end global farm irrigation.",
+                "Annual seed contracts barring seed-saving can trap smallholders in debt.",
+                "Biotech corporations distribute all patented hybrid seeds completely free forever with zero royalties."
+              ],
+              "key": "D",
+              "rationale": "While GM traits can lower pest losses or ease weed control, patent restrictions prohibiting seed-saving force small farmers to buy fresh seeds and paired agrochemicals every season, heightening financial risk during droughts.",
+              "distractorNotes": {
+                "A": "GM crops are designed to pair seamlessly with mechanized commercial farming and irrigation.",
+                "B": "Farmers sell GM harvests commercially; the restriction bars saving and replanting patented seed without paying royalties.",
+                "C": "While drought-tolerant varieties help modestly, GM crops still rely on rainfall or irrigation.",
+                "E": "High upfront annual seed costs and intellectual-property fees are the exact source of smallholder debt concern."
+              },
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc15",
+              "prompt": "What rapid expansion of coastal shrimp and salmon aquaculture—sometimes called the 'Blue Revolution'—must balance to remain environmentally sustainable?",
+              "choices": [
+                "Increasing inland desert camel herding while draining alpine freshwater glaciers.",
+                "Eliminating global seafood consumption completely across East Asian port cities.",
+                "Raising fish output while curbing mangrove loss, disease, and pollution.",
+                "Relocating all coastal fishing ponds onto dry high-altitude mountain peaks above 4,000 meters.",
+                "Replacing commercial ocean shipping containers exclusively with small wooden sailboats."
+              ],
+              "key": "C",
+              "rationale": "Aquaculture now supplies roughly half of global food fish, relieving some pressure on wild fisheries, yet intensive coastal ponds risk clearing protective mangrove wetlands and concentrating organic/chemical effluent.",
+              "distractorNotes": {
+                "A": "Aquaculture farms aquatic species (fish, shrimp, shellfish) in marine/freshwater pens, not desert camels.",
+                "B": "Aquaculture expanded rapidly precisely to meet surging global seafood protein demand.",
+                "D": "Coastal aquaculture uses marine estuaries, bays, and lowland ponds rather than alpine peaks.",
+                "E": "Aquaculture sustainability concerns mangrove conservation, water quality, and feed sourcing, not sailboat bans."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc16",
+              "prompt": "Why do metropolitan areas like London, Paris, and Bangkok exhibit primate-city dominance within their countries, whereas the United States, Germany, and Australia follow closer to a rank-size distribution?",
+              "choices": [
+                "Federal countries are legally prohibited from having any city exceeding two million inhabitants.",
+                "London and Paris lack international airports, forcing all rural citizens into one single village.",
+                "Australia and the US grew under one unitary medieval monarchy.",
+                "Bangkok is smaller than Thailand's next three cities combined.",
+                "Centralized capitals bred primate hubs; federal histories spread urban ranks."
+              ],
+              "key": "E",
+              "rationale": "Centralized unitary states or former colonial export capitals channel infrastructure and elite institutions into one primate city, whereas large federal states with multiple coastal/interior gateways cultivate balanced rank-size hierarchies.",
+              "distractorNotes": {
+                "A": "The US (New York ~20M) and Germany (Rhine-Ruhr/Berlin) hold giant metros alongside multiple strong rival hubs.",
+                "B": "London and Paris are leading global cities anchored by massive international aviation and rail hubs.",
+                "C": "Both are federal nations built around multiple competing regional port and interior hubs (Sydney/Melbourne; NYC/LA/Chicago).",
+                "D": "Bangkok is one of Earth's starkest primate cities, dwarfing every secondary Thai city many times over."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc17",
+              "prompt": "How do urban zoning laws separating heavy chemical factories from residential apartment districts differ in intent from exclusionary large-lot single-family zoning?",
+              "choices": [
+                "Industrial zoning shields health; exclusionary zoning restricts affordable homes.",
+                "Industrial separation places apartments right beside toxic stacks.",
+                "Exclusionary zoning builds dense transit apartments on every block.",
+                "Both zoning tools abolish private homeownership across city limits.",
+                "Exclusionary zoning operates strictly inside unregulated squatter camps."
+              ],
+              "key": "A",
+              "rationale": "Zoning originated to protect public health by separating noxious factories from homes, yet exclusionary residential zoning (banning duplexes/apartments via large-lot rules) has widely perpetuated economic and racial segregation.",
+              "distractorNotes": {
+                "B": "Separating heavy industry from homes explicitly shields residents from noise, heavy trucks, and toxic emissions.",
+                "C": "Exclusionary zoning prohibits multi-family housing, driving up prices and limiting lower-income access.",
+                "D": "Zoning regulates permitted land uses and densities on privately owned parcels rather than abolishing ownership.",
+                "E": "Exclusionary zoning is a formal municipal legal code used predominantly in affluent suburbs."
+              },
+              "topics": [
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc18",
+              "prompt": "Which development measure adjusts a country's Human Development Index downward whenever income, schooling, or life expectancy are distributed highly unevenly across citizens?",
+              "choices": [
+                "Gross Domestic Product (GDP).",
+                "Crude Birth Rate (CBR).",
+                "Arithmetic Population Density.",
+                "Inequality-Adjusted Human Development Index (IHDI).",
+                "Agricultural Population Density."
+              ],
+              "key": "D",
+              "rationale": "While standard HDI uses national averages, the Inequality-Adjusted HDI (IHDI) discounts HDI according to internal inequality across income, health, and schooling; a wide gap between HDI and IHDI exposes severe domestic inequality.",
+              "distractorNotes": {
+                "A": "Raw GDP aggregates market value regardless of whether gains flow to 1% or 100% of households.",
+                "B": "CBR is a raw demographic fertility rate, not an inequality-adjusted development index.",
+                "C": "Arithmetic density measures spatial crowding, not socioeconomic inequality.",
+                "E": "Agricultural density measures farming labor intensity rather than national human-development inequality."
+              },
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc19",
+              "prompt": "What geographic pull explains why multinational automakers built dozens of assembly and parts plants along northern Mexico's US border (maquiladoras) following NAFTA/USMCA tariff reductions?",
+              "choices": [
+                "Northern Mexico contains the world's only iron ore deposits usable in passenger vehicles.",
+                "Lower assembly wages paired with duty-free overland access to US markets.",
+                "USMCA put 150-percent tariffs on Mexican cars entering Texas.",
+                "Mexican border wages more than triple Detroit assembly pay.",
+                "Maquiladoras are prohibited from exporting finished goods outside rural Mexican border towns."
+              ],
+              "key": "B",
+              "rationale": "Northern Mexican maquiladoras exemplify Export Processing Zones and 'nearshoring': pairing competitive assembly labor with tariff-free USMCA access and rapid overland just-in-time delivery to US buyers.",
+              "distractorNotes": {
+                "A": "Parts and steel ship across North America; lower labor costs plus nearshoring proximity to US consumers drive location.",
+                "C": "NAFTA/USMCA slashed North American trade tariffs to encourage integrated continental supply chains.",
+                "D": "Substantially lower Mexican assembly wages relative to US plants were a core cost incentive.",
+                "E": "Maquiladoras exist specifically to assemble duty-free imported inputs for export to North American markets."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS",
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-3-mc20",
+              "prompt": "Why do scholars of dependency theory warn that multinational debt servicing can hinder long-term human development in peripheral countries?",
+              "choices": [
+                "Foreign creditors legally prohibit borrowing countries from building any primary schools forever.",
+                "Paying foreign debt interest automatically converts peripheral states into high-tech core hubs.",
+                "Heavy foreign debt interest crowds out domestic health and school budgets.",
+                "Dependency theorists claim peripheral states owe zero external debt and rely strictly on ecotourism.",
+                "Sovereign loans always carry zero interest and require zero repayment under global rules."
+              ],
+              "key": "C",
+              "rationale": "When commodity prices drop or foreign currencies strengthen, peripheral states must dedicate rising shares of export earnings and tax revenue to debt service rather than domestic human-capital investments.",
+              "distractorNotes": {
+                "A": "Debt does not legally outlaw schools, yet heavy debt-service payments shrink public budgets left for education and health.",
+                "B": "Heavy external debt outflows drain capital needed for domestic infrastructure and upgrading.",
+                "D": "Dependency theorists specifically highlight chronic external debt and unequal trade terms as structural barriers.",
+                "E": "Interest rates, currency devaluations, and structural-adjustment austerity often amplify sovereign debt burdens."
+              },
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY",
+                "HG.7.SUSTAINABLE_DEVELOPMENT_ECOTOURISM"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

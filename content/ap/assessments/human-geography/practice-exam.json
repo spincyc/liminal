@@ -1,0 +1,1895 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A",
+  "author": "hg-author",
+  "directions": "This original Liminal full-length practice examination mirrors the May 2027 AP® Human Geography Exam structure: Section I contains 60 five-choice (A–E) multiple-choice questions in 60 minutes, and Section II contains 3 seven-point free-response questions (1 No Stimulus, 1 One Stimulus, 1 Two Stimuli) in 75 minutes (135 minutes total). No calculator is permitted on either section. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-pe-f1",
+      "alt": "Two side-by-side choropleth maps showing workforce share in agriculture in Country Aurelia. Left panel shows a single National block labeled 35%. Right panel divides the same area into four regional quadrants: NW 12%, NE 28%, SW 44%, and SE 56%.",
+      "caption": "Agricultural labor share in Country Aurelia at national and regional scales."
+    },
+    {
+      "id": "hg-pe-f2",
+      "alt": "Two side-by-side population pyramids for 2025 with ten-year cohorts from 0–9 to 70+. Country Alpha has a wide triangular base (0–9 at 14% each sex, TFR 4.8, median age 19) narrowing sharply upward. Country Beta has a constricted narrow base (0–9 at 4.5% each sex, TFR 1.4, median age 46) widening through middle ages and remaining wide at 60+.",
+      "caption": "Comparative 2025 age-sex pyramids for Country Alpha and Country Beta."
+    },
+    {
+      "id": "hg-pe-f3",
+      "alt": "Line chart tracking vital rates per 1,000 in Country C at four observation points. Solid CBR runs W(1920)=44, X(1960)=41, Y(1995)=21, Z(2025)=9. Dashed CDR runs W=42, X=16, Y=9, Z=12.",
+      "caption": "Historical Crude Birth Rate and Crude Death Rate trajectory of Country C."
+    },
+    {
+      "id": "hg-pe-f4",
+      "alt": "Political geography map of Region K showing State Alpha completely enclosing rectangular inland State Gamma, a straight vertical 20-degree East international border separating State Alpha and State Beta while cutting straight through the shaded oval homeland of Ethnolinguistic Group L, and a 16-nautical-mile maritime channel labeled Strait S separating State Beta from Island State Delta.",
+      "caption": "Political entities, boundaries, and Strait S in Region K."
+    },
+    {
+      "id": "hg-pe-f5",
+      "alt": "Hexagonal Central Place diagram of Plain V showing a large outer hexagon centered on 1st-order Center P (population 600,000, range 60 km), a medium dashed hexagon around 2nd-order Center Q (population 45,000, range 20 km), and a small dot for 3rd-order Center R (population 2,500, range 6 km).",
+      "caption": "Three-tier Central Place settlement hierarchy in Plain V."
+    },
+    {
+      "id": "hg-pe-f6",
+      "alt": "Stacked vertical bar chart of labor force composition summing to 100% for four countries. Country L: 68% primary, 12% secondary, 20% tertiary+. Country M: 26% primary, 36% secondary, 38% tertiary+. Country N: 10% primary, 28% secondary, 62% tertiary+. Country O: 2% primary, 18% secondary, 80% tertiary+.",
+      "caption": "Employment by economic sector across four countries (%)."
+    },
+    {
+      "id": "hg-pe-f7",
+      "alt": "Horizontal population pyramid for Country Verdan in 2025 showing a constricted base (ages 0–19 total 17.8%), a wide middle bulge (ages 40–59 total 29.2%), and a very broad apex (ages 60+ total 29.0%). Subtitle states CBR = 7, CDR = 12 per 1,000, TFR = 1.2, and Net Migration = 0.",
+      "caption": "Stimulus: 2025 population pyramid and vital rates of Country Verdan."
+    },
+    {
+      "id": "hg-pe-f8",
+      "alt": "Schematic map of Metro Solis (population 7.8 million) adapted from the Latin American urban model. Central CBD connects southwest via a shaded Commercial Spine terminating at Suburban Mall M, surrounded by concentric Zone 2 (Zone of Maturity), Zone 3 (In Situ Accretion), and outermost Zone 4 (Periferico squatter settlements).",
+      "caption": "Stimulus 1: Land-use structure of Metro Solis."
+    },
+    {
+      "id": "hg-pe-f9",
+      "alt": "Grouped bar chart comparing four Metro Solis zones on piped water %, paved streets %, and average one-way commute minutes. CBD: 98%, 96%, 18 min. Elite Spine: 96%, 94%, 26 min. Z2 Maturity: 82%, 76%, 42 min. Z4 Periferico: 34%, 28%, 78 min.",
+      "caption": "Stimulus 2: Infrastructure coverage and commute times across Metro Solis."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-pe-s1",
+      "title": "Agricultural Labor Share in Country Aurelia",
+      "text": "The two thematic maps below represent the same national labor survey of Country Aurelia at the national scale and across four equal-workforce regional quadrants.",
+      "figureIds": [
+        "hg-pe-f1"
+      ]
+    },
+    {
+      "id": "hg-pe-s2",
+      "title": "Comparative Age-Sex Pyramids: Country Alpha and Country Beta",
+      "text": "The paired population pyramids below show 2025 demographic structures for Country Alpha and Country Beta.",
+      "figureIds": [
+        "hg-pe-f2"
+      ]
+    },
+    {
+      "id": "hg-pe-s3",
+      "title": "Vital Rate Trajectory of Country C (1920–2025)",
+      "text": "The line graph below displays Crude Birth Rate (CBR) and Crude Death Rate (CDR) per 1,000 residents in Country C at four historical observation points.",
+      "figureIds": [
+        "hg-pe-f3"
+      ]
+    },
+    {
+      "id": "hg-pe-s4",
+      "title": "Population and Land-Use Indicators for Country M",
+      "text": "| Indicator | Value |\n| --- | --- |\n| Total Population | 36,000,000 |\n| Total Land Area | 450,000 km² |\n| Arable Farmland Area | 90,000 km² |\n| Total Agricultural Workers (Farmers) | 4,500,000 |"
+    },
+    {
+      "id": "hg-pe-s5",
+      "title": "Political Geography Map of Region K",
+      "text": "The schematic map below depicts four sovereign states (Alpha, Beta, Gamma, Delta), Ethnolinguistic Group L, and narrow maritime channel Strait S.",
+      "figureIds": [
+        "hg-pe-f4"
+      ]
+    },
+    {
+      "id": "hg-pe-s6",
+      "title": "Comparative Agricultural Profiles Across Four Regions",
+      "text": "| Region | Dominant Climate | Land / Labor Intensity | Primary Crops & System |\n| --- | --- | --- | --- |\n| Region 1 | Humid subtropical / monsoon | High labor, small terraced plots | Double-cropped wet paddy rice |\n| Region 2 | Semi-arid interior steppe | Very low labor, vast acreage | Extensive commercial beef ranching |\n| Region 3 | Dry summer, mild wet winter | Moderate-high capital, specialty | Olives, wine grapes, citrus, almonds |\n| Region 4 | Humid equatorial rainforest | Low density, cleared plots + long fallow | Cassava, yams, upland maize |"
+    },
+    {
+      "id": "hg-pe-s7",
+      "title": "Central Place Settlement Hierarchy in Plain V",
+      "text": "The geometric diagram below models three tiers of service centers across uniform agricultural Plain V.",
+      "figureIds": [
+        "hg-pe-f5"
+      ]
+    },
+    {
+      "id": "hg-pe-s8",
+      "title": "Sectoral Labor Force Structure Across Four Countries",
+      "text": "The stacked bar chart below shows the percentage of total employed workers in Primary, Secondary, and Tertiary/Quaternary economic sectors across Countries L, M, N, and O.",
+      "figureIds": [
+        "hg-pe-f6"
+      ]
+    },
+    {
+      "id": "hg-pe-s9",
+      "title": "Question 2 Stimulus: Demographic Profile of Country Verdan (2025)",
+      "text": "Examine the 2025 age-sex population pyramid and vital rate indicators for Country Verdan below.",
+      "figureIds": [
+        "hg-pe-f7"
+      ]
+    },
+    {
+      "id": "hg-pe-s10",
+      "title": "Question 3 Stimuli: Spatial Structure and Infrastructure in Metro Solis",
+      "text": "Stimulus 1 maps the internal land-use zones of Metro Solis (population 7.8 million), adapted from the Latin American urban model. Stimulus 2 compares piped water access, paved street coverage, and average one-way commute times across four zones of Metro Solis.",
+      "figureIds": [
+        "hg-pe-f8",
+        "hg-pe-f9"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each of the 60 questions. There is no guessing penalty. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-pe-mc01",
+              "prompt": "Refer to the two maps of Country Aurelia above. What does comparing the national-scale map with the regional-scale map demonstrate about scale of analysis?",
+              "choices": [
+                "National aggregation masks a 44-point farming gap from northwest to southeast.",
+                "Regional disaggregation reduces Aurelia's actual national agricultural share below 30 percent.",
+                "Northwest Aurelia employs a far larger farm share than Southeast.",
+                "Both maps display an identical spatial pattern because choropleth shading preserves uniformity.",
+                "Changing from national to regional scale turns formal regions perceptual."
+              ],
+              "key": "A",
+              "rationale": "The uniform 35% national average masks deep spatial inequality across Aurelia's quadrants, ranging from 12% in the urbanized Northwest to 56% in the agricultural Southeast (a 44-percentage-point spread).",
+              "distractorNotes": {
+                "B": "Averaging 12%, 28%, 44%, and 56% equals 35% identically; changing scale never changes the underlying mean.",
+                "C": "The regional map explicitly shows NW at 12% and SE at 56%, the exact reverse.",
+                "D": "The national map looks completely uniform at 35%, while the regional map reveals a sharp NW-to-SE gradient.",
+                "E": "Administrative national and quadrant boundaries remain formal regions regardless of aggregation scale."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS"
+              ],
+              "stimulusId": "hg-pe-s1"
+            },
+            {
+              "id": "hg-pe-mc02",
+              "prompt": "If a geographer adds a third map showing county-level agricultural employment inside Southeast Aurelia (56% regional mean), which geographic outcome is most likely to appear?",
+              "choices": [
+                "Every county inside Southeast Aurelia will measure exactly 56 percent agricultural labor.",
+                "The map scale becomes smaller as county borders subdivide the southeast quadrant.",
+                "Projection area distortion automatically increases whenever county census tracts are added.",
+                "Southeast Aurelia's regional mean must rise above 80 percent once counties are mapped.",
+                "Even finer local contrasts between urban market towns and rural farming counties emerge."
+              ],
+              "key": "E",
+              "rationale": "Zooming to a finer (local/county) scale of analysis reveals micro-level clusters—such as low-farm-share urban hubs surrounded by heavily agrarian rural townships—hidden inside a 56% regional average.",
+              "distractorNotes": {
+                "A": "Finer local scales almost always expose internal clustering rather than uniform averages.",
+                "B": "Showing a smaller geographic area in greater local detail produces a LARGER map scale, not a smaller one.",
+                "C": "Projection distortion depends on the map projection math, not on disaggregating statistical units.",
+                "D": "Disaggregating data reveals local spread around the 56% mean without altering the regional mean itself."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS"
+              ],
+              "stimulusId": "hg-pe-s1"
+            },
+            {
+              "id": "hg-pe-mc03",
+              "prompt": "Refer to the population pyramids of Country Alpha and Country Beta above. Which Demographic Transition stages best match Country Alpha and Country Beta in 2025?",
+              "choices": [
+                "Alpha is in Stage 4 (stable); Beta is in Stage 2 (early expanding).",
+                "Both Alpha and Beta sit in Stage 1 with constant famine mortality.",
+                "Country Alpha occupies Stage 2 (expansive); Country Beta occupies Stage 5 (aging).",
+                "Alpha is in Stage 5 (declining); Beta is in Stage 3 (moderate growth).",
+                "Both occupy Stage 3 because both have balanced male and female bars."
+              ],
+              "key": "C",
+              "rationale": "Country Alpha's wide triangular base (TFR = 4.8, median age = 19) marks Stage 2 rapid expansion; Country Beta's constricted base, middle-aged bulge, and large 60+ apex (TFR = 1.4, median age = 46) mark Stage 5 aging/decline.",
+              "distractorNotes": {
+                "A": "Alpha's broad triangular base and TFR of 4.8 signify Stage 2, whereas Beta's narrow base and TFR of 1.4 signify Stage 5.",
+                "B": "Neither pyramid reflects Stage 1; Beta's median age of 46 and large 70+ apex reflect very high life expectancy.",
+                "D": "Alpha has a wide youth base (28% ages 0–9) signaling rapid expansion, while Beta's 0–9 cohort (9%) is shrinking.",
+                "E": "Symmetric sex bars occur across most stages; stage placement depends on fertility base width and elderly apex."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-pe-s2"
+            },
+            {
+              "id": "hg-pe-mc04",
+              "prompt": "Comparing the age structures of Country Alpha and Country Beta, which pair of public-policy challenges will their respective national budgets confront over the next two decades?",
+              "choices": [
+                "Alpha must fund schools and youth jobs, while Beta must fund pensions and elder healthcare.",
+                "Alpha faces acute nursing-home shortages, while Beta faces overcrowded primary classrooms.",
+                "Alpha must enact aggressive pronatalist bonuses, while Beta must restrict second births.",
+                "Both countries face identical labor shortages caused by shrinking twenty-year-old cohorts.",
+                "Beta faces rapid rural deforestation for youth housing, while Alpha faces pension bankruptcy."
+              ],
+              "key": "A",
+              "rationale": "Country Alpha's massive youth base (51% under age 20) drives demand for classrooms, maternal care, and jobs; Country Beta's top-heavy elderly share (25% age 60+) strains retirement pensions and healthcare.",
+              "distractorNotes": {
+                "B": "This reverses both age profiles: Alpha has 51% under age 20, whereas Beta has 25% aged 60 and older.",
+                "C": "Low-fertility Beta needs pronatalist or immigration policies, while high-fertility Alpha faces youth-bulge pressure.",
+                "D": "Alpha has massive incoming cohorts ages 0–19 entering the labor force, unlike aging Country Beta.",
+                "E": "Rapid youth household growth applies to Alpha, while pension strain from high elderly dependency applies to Beta."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES"
+              ],
+              "stimulusId": "hg-pe-s2"
+            },
+            {
+              "id": "hg-pe-mc05",
+              "prompt": "Which migration stream is most consistent with economic push–pull forces operating between Country Alpha and Country Beta?",
+              "choices": [
+                "Retirees from Country Alpha relocating permanently to crowded factories in Country Beta.",
+                "Young school-age children migrating unaccompanied from Country Beta to Country Alpha's farms.",
+                "Zero cross-border labor mobility because complementary age structures eliminate wage gaps.",
+                "Forced pastoral transhumance moving entire urban neighborhoods seasonally between both states.",
+                "Young working-age adults migrating from Country Alpha to fill labor shortages in Country Beta."
+              ],
+              "key": "E",
+              "rationale": "Country Alpha's large young workforce seeking employment complements Country Beta's shrinking working-age labor pool, generating classic economic labor migration from Alpha toward Beta.",
+              "distractorNotes": {
+                "A": "Alpha has very few retirees (only 5% age 60+), and migration streams skew overwhelmingly toward young workers.",
+                "B": "Beta has small youth cohorts and high living standards; labor migrants move from labor-surplus to labor-scarce states.",
+                "C": "Youthful labor surpluses paired with aging labor shortages create strong complementary push–pull migration flows.",
+                "D": "Transhumance is seasonal livestock herding, not international demographic labor migration."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS",
+                "HG.2.POPULATION_PYRAMIDS_POLICIES"
+              ],
+              "stimulusId": "hg-pe-s2"
+            },
+            {
+              "id": "hg-pe-mc06",
+              "prompt": "A state emergency director overlays real-time satellite wildfire smoke imagery, municipal hospital capacity tables, and county road closures inside one digital platform to route ambulances. Which geospatial tool makes this multi-layer integration possible?",
+              "choices": [
+                "A hand-drawn vernacular mental map sketching residents' favorite neighborhood landmarks.",
+                "A Geographic Information System (GIS) linking aligned thematic data layers to coordinates.",
+                "A Mercator wall chart displaying static oceanic compass lines across global latitudes.",
+                "A single-variable cartogram inflating county shapes by historical census totals.",
+                "A global positioning atomic clock operating without any thematic street or hospital layers."
+              ],
+              "key": "B",
+              "rationale": "GIS integrates diverse georeferenced layers—satellite remote sensing, infrastructure networks, and facility databases—to support dynamic spatial decision-making.",
+              "distractorNotes": {
+                "A": "Mental maps capture subjective human perceptions rather than real-time multi-layer digital routing.",
+                "C": "A static Mercator projection cannot dynamically integrate live satellite feeds and road-closure databases.",
+                "D": "Cartograms distort polygons to display one numerical metric rather than performing multi-layer emergency routing.",
+                "E": "GPS provides coordinate location signals alone; GIS combines GPS, satellite imagery, and attribute tables."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-pe-mc07",
+              "prompt": "Why does the Robinson projection remain widely preferred for global thematic textbooks and world atlases despite distorting every map property slightly?",
+              "choices": [
+                "It keeps exact continental areas while keeping compass lines straight.",
+                "It removes all polar distortion using an interrupted star shape.",
+                "It balances mild distortion across area, shape, distance, and direction visually.",
+                "It triples Greenland's area versus Africa for Arctic shipping lanes.",
+                "It restricts map coverage strictly to 15° N through 15° S."
+              ],
+              "key": "C",
+              "rationale": "The Robinson projection is a compromise projection designed specifically to avoid severe polar exaggeration (Mercator) or severe equatorial stretching (Gall-Peters) across global thematic maps.",
+              "distractorNotes": {
+                "A": "Mathematically, no flat world map can preserve both equal area and straight rhumb-line conformality everywhere.",
+                "B": "Robinson maintains an uninterrupted oval pseudocylindrical frame with moderate polar curvature.",
+                "D": "Extreme polar enlargement is the signature flaw of the Mercator projection, which Robinson deliberately moderates.",
+                "E": "Robinson displays the entire globe from pole to pole in a visually balanced oval frame."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-pe-mc08",
+              "prompt": "A regional airline expands nonstop flights connecting two distant metropolitan hubs, cutting door-to-door travel from fourteen hours to three hours. How does this new air link alter the geographic relationship between the two cities?",
+              "choices": [
+                "Relative distance shrinks via time-space compression while absolute distance stays fixed.",
+                "Absolute distance contracts sharply while relative travel cost rises proportionally with flight speed.",
+                "Both absolute distance and relative distance drop to zero once nonstop flights begin.",
+                "Distance decay intensifies so fewer business travelers exchange visits between the two hubs.",
+                "Site characteristics replace situation completely as the primary driver of intercity trade."
+              ],
+              "key": "A",
+              "rationale": "Absolute distance (kilometers) is fixed, whereas relative distance (measured in travel time or cost) shrinks through time-space compression, boosting intercity interaction.",
+              "distractorNotes": {
+                "B": "Physical kilometers on Earth's surface (absolute distance) never change; faster flights reduce relative travel time.",
+                "C": "Absolute distance stays unchanged, and even 3-hour flights retain positive time and ticket friction.",
+                "D": "Time-space compression weakens distance decay, increasing economic and personal interaction.",
+                "E": "New airline connectivity directly improves a city's external situation rather than altering physical site."
+              },
+              "topics": [
+                "HG.1.SPATIAL_CONCEPTS_DIFFUSION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc09",
+              "prompt": "Which region is correctly classified as a formal (uniform) region rather than a functional or vernacular region?",
+              "choices": [
+                "The delivery area served by a regional Amazon fulfillment center along an interstate corridor.",
+                "The area residents informally call 'Upstate' based on personal cultural impressions.",
+                "The commuter catchment zone feeding daily riders into downtown subway transfer stations.",
+                "The Corn Belt counties where over 40 percent of harvested cropland is planted in maize.",
+                "The listening audience of a coastal sports radio station centered on its broadcast antenna."
+              ],
+              "key": "D",
+              "rationale": "A formal region is defined by one or more measurable homogeneous physical, economic, or political traits—here exceeding a uniform 40% maize cropland threshold.",
+              "distractorNotes": {
+                "A": "A warehouse distribution catchment radiating from a central hub is a functional (nodal) region.",
+                "B": "Informally perceived cultural boundaries that vary from person to person define a vernacular region.",
+                "C": "A transit network organized around central downtown transfer hubs is a functional region.",
+                "E": "A media broadcast footprint tied to a transmitter node is a classic functional region."
+              },
+              "topics": [
+                "HG.1.REGIONS_HUMAN_ENVIRONMENT"
+              ]
+            },
+            {
+              "id": "hg-pe-mc10",
+              "prompt": "Refer to the vital rate chart for Country C above. Using the Rule of 70 at Observation Point X (1960: CBR = 41, CDR = 16 per 1,000), what was Country C's approximate population doubling time in years?",
+              "choices": [
+                "25 years",
+                "28 years",
+                "35 years",
+                "41 years",
+                "58 years"
+              ],
+              "key": "B",
+              "rationale": "At Point X (1960), NIR = (41 − 16) / 10 = 2.5%. By the Rule of 70, doubling time = 70 / 2.5 = 28 years.",
+              "distractorNotes": {
+                "A": "Uses NIR = 2.8% (70 / 2.8 = 25) instead of Country C's actual 1960 NIR of (41 − 16) / 10 = 2.5%.",
+                "C": "Uses NIR = 2.0% (70 / 2.0 = 35), underestimating the 25-per-1,000 gap between 41 and 16.",
+                "D": "Reports the raw Crude Birth Rate (41) instead of applying the Rule of 70 to NIR.",
+                "E": "Computes doubling time for Point Y (1995: NIR = 1.2%, 70 / 1.2 ≈ 58.3 yrs) instead of Point X."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-pe-s3"
+            },
+            {
+              "id": "hg-pe-mc11",
+              "prompt": "At Observation Point Z (2025) on Country C's vital rate chart, why has the Crude Death Rate ticked upward from 9 (in 1995) to 12 per 1,000 even though medical care continued improving?",
+              "choices": [
+                "Country C regressed back to Stage 1 medieval plagues with surging infant mortality.",
+                "Crude death rate mathematically rises whenever crude birth rate drops below 15 per 1,000.",
+                "Clean water systems collapsed nationwide across Country C between 1995 and 2025.",
+                "Immigration of young factory workers artificially pushed Country C's death rate upward.",
+                "A much larger elderly population share pushes Country C's crude death rate upward."
+              ],
+              "key": "E",
+              "rationale": "In Stage 5, prolonged low fertility produces a top-heavy age structure with a large proportion of residents in their 70s, 80s, and 90s; even with excellent healthcare, older age composition lifts the crude death rate above the birth rate.",
+              "distractorNotes": {
+                "A": "Stage 5 countries have very low infant mortality and high life expectancy; CDR edges up because the population is old.",
+                "B": "Birth rate does not directly appear in CDR; aging cohorts over time expand the share of elderly residents.",
+                "C": "A modest CDR tick from 9 to 12 in Stage 5 reflects demographic aging, not sanitation collapse.",
+                "D": "Inflows of young healthy workers lower rather than raise a country's crude death rate."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-pe-s3"
+            },
+            {
+              "id": "hg-pe-mc12",
+              "prompt": "Using the demographic table for Country M above, what is Country M's agricultural population density?",
+              "choices": [
+                "10 farmers per km² of arable land",
+                "50 farmers per km² of arable land",
+                "80 farmers per km² of arable land",
+                "200 farmers per km² of arable land",
+                "400 farmers per km² of arable land"
+              ],
+              "key": "B",
+              "rationale": "Agricultural density = number of farmers / arable land area = 4,500,000 / 90,000 km² = 50 farmers per km² of arable land.",
+              "distractorNotes": {
+                "A": "Divides farmers (4.5 million) by total land area (450,000 km² = 10) instead of dividing by arable land (90,000 km²).",
+                "C": "Computes arithmetic density (36,000,000 / 450,000 = 80 people per km² of total land) instead of agricultural density.",
+                "D": "Uses half of physiological density rather than dividing farmers (4.5M) by arable land (90,000 km²).",
+                "E": "Computes physiological density (36,000,000 / 90,000 = 400 total people per km² of arable land)."
+              },
+              "topics": [
+                "HG.2.POPULATION_DISTRIBUTION_DENSITY"
+              ],
+              "stimulusId": "hg-pe-s4"
+            },
+            {
+              "id": "hg-pe-mc13",
+              "prompt": "Suppose Country M invests heavily in tractors, combine harvesters, and automated irrigation over the next twenty years while its arable land area remains fixed at 90,000 km² and urban jobs expand. How will Country M's agricultural density most likely change?",
+              "choices": [
+                "Agricultural density will double because tractors require twice as many manual farmhands.",
+                "Agricultural density will remain fixed at 50 because arable land area did not change.",
+                "Agricultural density will decline as fewer farmers cultivate the same arable acreage.",
+                "Physiological density will drop to zero even if Country M's total population continues rising.",
+                "Arithmetic density will fall sharply solely because rural farmers buy combine harvesters."
+              ],
+              "key": "C",
+              "rationale": "Mechanization raises output per farmer, allowing far fewer agricultural workers to cultivate the same 90,000 km² of arable land while displaced labor moves into urban sectors—sharply reducing agricultural density.",
+              "distractorNotes": {
+                "A": "Agricultural mechanization replaces manual labor with capital machinery, lowering farmers per km².",
+                "B": "Agricultural density puts farmers in the numerator; as farmers move to urban jobs, the ratio drops.",
+                "D": "Physiological density equals total population divided by arable land, which stays positive and rises with population.",
+                "E": "Internal rural-to-urban migration shifts where residents live without reducing total national population."
+              },
+              "topics": [
+                "HG.2.POPULATION_DISTRIBUTION_DENSITY"
+              ],
+              "stimulusId": "hg-pe-s4"
+            },
+            {
+              "id": "hg-pe-mc14",
+              "prompt": "A civil war destroys towns in northern Province Q, forcing 120,000 civilians to flee into government-run camps in southern Province Q, while 80,000 others cross the northern border into neighboring State Z seeking legal protection. How are these two displaced groups classified?",
+              "choices": [
+                "Both groups are voluntary guest workers seeking higher farm wages.",
+                "The 120,000 in Province Q are refugees; the 80,000 in State Z are IDPs.",
+                "Both groups are voluntary step migrants climbing the urban hierarchy.",
+                "The 120,000 in Province Q are IDPs; the 80,000 crossing into State Z are refugees.",
+                "The 80,000 in State Z show counterurbanization for lower rents."
+              ],
+              "key": "D",
+              "rationale": "Under international conventions, forced migrants who stay inside their own country's borders are internally displaced persons (IDPs), whereas those crossing an international border to escape conflict or persecution are refugees or asylum seekers.",
+              "distractorNotes": {
+                "A": "Fleeing armed civil conflict is forced migration, not voluntary economic labor migration.",
+                "B": "This reverses the legal border criterion: crossing an international border defines refugees/asylum seekers.",
+                "C": "Emergency flight from war zones is forced displacement rather than gradual voluntary step migration.",
+                "E": "Counterurbanization is voluntary residential movement out of cities, unrelated to war displacement."
+              },
+              "topics": [
+                "HG.2.REFUGEES_FORCED_VOLUNTARY_MIGRATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc15",
+              "prompt": "Which historical migration stream is a major example of forced international migration rather than voluntary labor migration?",
+              "choices": [
+                "European farmers homesteading fertile prairies in the US Midwest.",
+                "Software engineers taking employer-sponsored visas in Dublin.",
+                "Graduates teaching English abroad on two-year exchange contracts.",
+                "Retirees moving from snowy northern provinces to warm coast towns.",
+                "The transatlantic slave trade coercing millions of Africans to American plantations."
+              ],
+              "key": "E",
+              "rationale": "The transatlantic slave trade was the largest forced oceanic migration in modern history, coercing roughly 12.5 million Africans across the Atlantic without consent.",
+              "distractorNotes": {
+                "A": "European homesteading was primarily voluntary economic migration pulled by land availability.",
+                "B": "Employer-sponsored tech recruitment is voluntary skilled economic migration.",
+                "C": "Temporary international teaching contracts are voluntary circular migration.",
+                "D": "Domestic amenity-driven retirement relocation is voluntary internal migration."
+              },
+              "topics": [
+                "HG.2.REFUGEES_FORCED_VOLUNTARY_MIGRATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc16",
+              "prompt": "Why do geographers describe ethnic neighborhoods—such as Chinatowns, Little Italies, or Koreatowns inside global cities—as visible anchors of cultural persistence?",
+              "choices": [
+                "Heritage businesses, worship sites, and signage sustain identity and aid adjustment.",
+                "Municipal laws forbid immigrant residents from speaking the host nation's language outside enclaves.",
+                "Ethnic enclaves prevent every form of acculturation so residents never participate in urban jobs.",
+                "Standardized chain restaurants replace all family-run ethnic groceries inside historic enclaves.",
+                "Ethnic enclaves occur strictly inside sparsely populated rural mountain villages."
+              ],
+              "key": "A",
+              "rationale": "Ethnic enclaves concentrate heritage grocers, faith institutions, community banks, and native-language signage, reinforcing sense of place and facilitating chain-migration adjustment.",
+              "distractorNotes": {
+                "B": "Contemporary ethnic enclaves thrive through voluntary social networks and business clustering, not legal speech bans.",
+                "C": "Enclaves support gradual acculturation while connecting newcomers to wider metropolitan labor markets.",
+                "D": "Family-run specialty markets and restaurants are defining hallmarks of ethnic enclaves rather than chain homogeneity.",
+                "E": "Ethnic enclaves form predominantly in dense metropolitan gateway cities attracting international immigrants."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY"
+              ]
+            },
+            {
+              "id": "hg-pe-mc17",
+              "prompt": "When a small rural Appalachian town develops a distinctive fiddle-music style that goes viral on short-form video platforms, reaches teen listeners in suburban malls, and then gets remixed by major record labels in Los Angeles and London, which diffusion pattern occurred?",
+              "choices": [
+                "Relocation diffusion requiring Appalachian players to move to London.",
+                "Top-down hierarchical diffusion starting in London and trickling down.",
+                "Reverse hierarchical diffusion climbing from a rural hearth to major global cities.",
+                "Barrier extinction blocking outside audiences from regional music.",
+                "Sequent occupance replacing barns with medieval cathedral stone."
+              ],
+              "key": "C",
+              "rationale": "Reverse hierarchical diffusion occurs when a cultural innovation originates in a small, rural, or lower-status hearth and diffuses upward to larger, wealthier metropolitan centers (as occurred historically with country music, blues, and hip-hop).",
+              "distractorNotes": {
+                "A": "Digital streaming transmitted the musical style electronically without requiring mass physical emigration.",
+                "B": "The style originated in a small rural town and climbed upward to global capitals—the exact reverse of top-down spread.",
+                "D": "Viral global remixing demonstrates rapid cross-regional diffusion rather than cultural isolation.",
+                "E": "Sequent occupance refers to layered physical settlement eras on one landscape, not viral music spread."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc18",
+              "prompt": "Which cultural barrier explains why a global fast-food hamburger corporation modified its entire Indian menu to feature spiced potato, paneer, and chickpea patties instead of beef burgers?",
+              "choices": [
+                "Complete absence of cattle populations anywhere across the Indian subcontinent.",
+                "Religious dietary taboos rooted in Hinduism, where cows are revered as sacred.",
+                "Lack of refrigerated highway trucks between coastal ports and inland Indian cities.",
+                "Strict colonial British statutes outlawing wheat bread buns across South Asia.",
+                "Environmental determinism preventing tropical monsoons from sustaining grazing pastures."
+              ],
+              "key": "B",
+              "rationale": "Religious food taboos act as cultural barriers that trigger stimulus diffusion—the global fast-food concept spreads while substituting locally accepted vegetarian and chicken ingredients for beef.",
+              "distractorNotes": {
+                "A": "India actually maintains one of the largest cattle populations on Earth; Hindu reverence—not scarcity—guides the menu.",
+                "C": "Major Indian cities have robust commercial food logistics; the menu shift reflects religious cultural adaptation.",
+                "D": "Burger buns remain standard on Indian menus; beef specifically was replaced via stimulus diffusion.",
+                "E": "India's dairy industry is the world's largest; religious values—not climate impossibility—shaped the vegetarian shift."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION",
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc19",
+              "prompt": "Buddhism originated in northern South Asia (modern Nepal/India) during the fifth century BCE yet today has its largest concentrations of adherents in East Asia and Southeast Asia rather than India. What explains this spatial pattern?",
+              "choices": [
+                "Buddhism is a strictly ethnic religion prohibiting non-Indian converts from adopting its teachings.",
+                "Himalayan glaciers blocked all travel between India and China.",
+                "European colonial governors relocated all Buddhist temples forcibly from India to Japan in 1900.",
+                "Silk Road trade and monastic missions diffused Buddhism widely beyond South Asia.",
+                "Modern telecom alone brought Buddhism to Thailand after 1995."
+              ],
+              "key": "D",
+              "rationale": "As a universalizing religion, Buddhism spread via imperial patronage (Emperor Ashoka), Silk Road merchants, and maritime trade into East and Southeast Asia even as Hinduism remained dominant in India.",
+              "distractorNotes": {
+                "A": "Buddhism is a classic universalizing religion that actively welcomes converts across diverse cultures and regions.",
+                "B": "Monks and merchants regularly traversed Silk Road passes and maritime routes carrying Buddhism into China and Southeast Asia.",
+                "C": "Buddhism diffused into China, Korea, Japan, and Southeast Asia over a millennium before European colonialism.",
+                "E": "Theravada Buddhism has anchored Southeast Asian cultural landscapes for well over a thousand years."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc20",
+              "prompt": "Which statement accurately compares cultural relativism with ethnocentrism when geographers conduct fieldwork in unfamiliar regions?",
+              "choices": [
+                "Ethnocentrism promotes unbiased appreciation of every local dialect.",
+                "Relativism demands societies drop local faiths for one world tongue.",
+                "Ethnocentrism maps coordinates while relativism uses satellite photos.",
+                "Both concepts claim physical climate rigidly dictates religious faith.",
+                "Relativism evaluates customs in context; ethnocentrism judges them by home norms."
+              ],
+              "key": "E",
+              "rationale": "Cultural relativism seeks to understand beliefs and practices on a society's own terms, whereas ethnocentrism measures unfamiliar customs against the observer's own cultural standards.",
+              "distractorNotes": {
+                "A": "Ethnocentrism evaluates other cultures as inferior or strange against one's own home culture.",
+                "B": "Demanding uniform cultural replacement reflects forced assimilation or ethnocentrism, not relativism.",
+                "C": "Both terms describe analytical attitudes toward cultural difference, not geospatial measurement tools.",
+                "D": "Climate dictating cultural traits describes environmental determinism, not relativism or ethnocentrism."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY"
+              ]
+            },
+            {
+              "id": "hg-pe-mc21",
+              "prompt": "Swahili emerged along the East African coast as Bantu-speaking communities traded continuously with Arab, Persian, and Indian Ocean merchants, blending Bantu grammar with extensive Arabic trade vocabulary. Today Swahili connects over 100 million speakers across East Africa. How do geographers classify Swahili's contemporary regional role?",
+              "choices": [
+                "A regional lingua franca bridging diverse East African groups in trade and media.",
+                "An extinct classical script preserved solely in ancient stone inscriptions without living speakers.",
+                "A strictly isolated mountain dialect confined to one uncontacted rural valley.",
+                "An Indo-European Romance branch imported directly from medieval France and Spain.",
+                "A non-verbal toponym system replacing spoken words with geometric architectural glyphs."
+              ],
+              "key": "A",
+              "rationale": "Swahili illustrates how coastal trade contact produced a widely adopted regional lingua franca facilitating commerce, schooling, and diplomacy among speakers of dozens of native languages.",
+              "distractorNotes": {
+                "B": "Swahili is a vibrant state and everyday spoken language across Tanzania, Kenya, Uganda, and beyond.",
+                "C": "Swahili flourished specifically because of open coastal Indian Ocean commerce and regional mobility.",
+                "D": "Swahili is rooted in the Niger-Congo (Bantu) language family with Arabic loanwords, not Indo-European.",
+                "E": "Swahili is a full spoken and written human language serving as a regional lingua franca."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS",
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc22",
+              "prompt": "Across parts of Latin America, Catholic feast days such as Día de los Muertos incorporate indigenous Mesoamerican marigold altars, ancestral offerings, and pre-Columbian cosmology into Christian observances. Which cultural process produced this distinctive tradition?",
+              "choices": [
+                "Complete cultural extinction erasing every trace of pre-Columbian Mesoamerican heritage.",
+                "Syncretism blending indigenous Mesoamerican traditions with diffused Spanish Catholicism.",
+                "Cultural divergence severing all religious contact between urban Mexico and rural villages.",
+                "Placelessness caused by identical North American highway franchises replacing local plazas.",
+                "Contagious secularization abolishing religious observances throughout Central America."
+              ],
+              "key": "B",
+              "rationale": "Syncretism combines elements of two distinct traditions—here Spanish Catholicism and indigenous Mesoamerican ancestor veneration—into a rich, enduring hybrid cultural practice.",
+              "distractorNotes": {
+                "A": "Marigold offerings and ancestral altars clearly preserve transformed indigenous traditions rather than erasing them.",
+                "C": "Día de los Muertos represents cultural synthesis across colonial contact rather than isolationist divergence.",
+                "D": "Distinctive syncretic festivals deepen unique regional sense of place rather than creating placelessness.",
+                "E": "Syncretic religious festivals demonstrate enduring spiritual adaptation rather than secular abolition."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ]
+            },
+            {
+              "id": "hg-pe-mc23",
+              "prompt": "When a country adopts national multiculturalism policies—funding minority-language schools, recognizing multiple religious holidays, and protecting ethnic community centers—what social outcome is it seeking?",
+              "choices": [
+                "Enforcing assimilation so citizens adopt one uniform culture.",
+                "Partitioning the country into sovereign states along language lines.",
+                "Enabling diverse cultural communities to preserve heritage inside one civic state.",
+                "Halting all immigration permanently so demographics never shift.",
+                "Replacing local street names with number grids to erase toponyms."
+              ],
+              "key": "C",
+              "rationale": "Multiculturalism fosters inclusive civic coexistence in which distinct ethnic, linguistic, and religious communities maintain their cultural identities rather than being pressured to assimilate completely.",
+              "distractorNotes": {
+                "A": "Multiculturalism explicitly rejects forced assimilation in favor of pluralistic coexistence.",
+                "B": "Multiculturalism aims to hold a diverse state together inclusively rather than balkanizing it.",
+                "D": "Multicultural policies typically accompany immigrant-receiving societies such as Canada and Australia.",
+                "E": "Multiculturalism celebrates diverse heritage visibility rather than erasing cultural markers."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ]
+            },
+            {
+              "id": "hg-pe-mc24",
+              "prompt": "Why do geographic linguists draw an isogloss across a dialect map of a large country?",
+              "choices": [
+                "To outline coastal Exclusive Economic Zones out to 200 nm.",
+                "To connect points of equal barometric air pressure on a daily meteorological chart.",
+                "To separate national legislative districts of equal census population during redistricting.",
+                "To mark boundaries separating regions with distinct regional words or speech.",
+                "To measure farm tonnage hauled along a navigable river."
+              ],
+              "key": "D",
+              "rationale": "An isogloss is a geographic boundary line indicating where a particular linguistic feature—such as vocabulary term, vowel pronunciation, or grammatical usage—transitions from one regional dialect to another.",
+              "distractorNotes": {
+                "A": "200 nm offshore zones are UNCLOS maritime boundaries, unrelated to spoken dialect variation.",
+                "B": "Lines of equal atmospheric pressure are isobars, whereas dialect boundaries are isoglosses.",
+                "C": "Electoral boundaries separate political constituencies rather than linguistic word-usage regions.",
+                "E": "Isoglosses map linguistic transitions (such as 'soda' vs. 'pop' vs. 'coke'), not freight tonnage."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS",
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY"
+              ]
+            },
+            {
+              "id": "hg-pe-mc25",
+              "prompt": "Refer to the political map of Region K above. How is sovereign State Gamma classified based on its territorial shape and position inside State Alpha?",
+              "choices": [
+                "An exclave detached overseas from an island archipelago across Strait S.",
+                "An enclave state completely surrounded by the territory of State Alpha.",
+                "A fragmented archipelagic state spanning hundreds of volcanic ocean islands.",
+                "A maritime chokepoint controlling international container traffic through Strait S.",
+                "A supranational union governing both State Alpha and State Beta jointly."
+              ],
+              "key": "B",
+              "rationale": "An enclave state (such as Lesotho within South Africa) is wholly enclosed within the land territory of a single surrounding country, making it heavily dependent on that neighbor for trade transit.",
+              "distractorNotes": {
+                "A": "State Gamma is an independent country entirely encircled by one neighbor (like Lesotho or San Marino), not a detached province.",
+                "C": "State Gamma is a single compact inland territory with no ocean coastline.",
+                "D": "State Gamma is completely landlocked inside State Alpha far from Strait S.",
+                "E": "State Gamma is a small sovereign enclave state rather than an overarching supranational organization."
+              },
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY",
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ],
+              "stimulusId": "hg-pe-s5"
+            },
+            {
+              "id": "hg-pe-mc26",
+              "prompt": "On the map of Region K, the straight vertical border at 20°E between State Alpha and State Beta cuts directly across the historic homeland of Ethnolinguistic Group L. Which pair of political geography terms best describes this border and Ethnolinguistic Group L?",
+              "choices": [
+                "An antecedent physiographic boundary isolating a homogeneous nation-state.",
+                "A relic consequent boundary that dissolved once Group L gained full sovereignty.",
+                "A maritime UNCLOS median line protecting coastal fisheries in Strait S.",
+                "A voluntary federal district line drawn by Group L to equalize provincial votes.",
+                "A superimposed geometric boundary dividing a stateless (multistate) nation."
+              ],
+              "key": "E",
+              "rationale": "A straight longitude line drawn across an existing ethnic homeland is a superimposed geometric boundary, leaving Ethnolinguistic Group L split across two sovereign states as a stateless/multistate nation.",
+              "distractorNotes": {
+                "A": "A straight 20°E meridian slicing an existing ethnic group is a geometric superimposed border, not a natural antecedent one.",
+                "B": "The border remains active between Alpha and Beta, and Group L has no sovereign state of its own.",
+                "C": "The 20°E line is a terrestrial land border between Alpha and Beta rather than a maritime median line.",
+                "D": "The border is an international boundary dividing Group L between two separate sovereign countries."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS",
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ],
+              "stimulusId": "hg-pe-s5"
+            },
+            {
+              "id": "hg-pe-mc27",
+              "prompt": "Strait S separating State Beta and Island State Delta is only 16 nautical miles wide. Under UNCLOS, how are the overlapping 12-nautical-mile territorial sea claims in Strait S resolved for international commercial vessels?",
+              "choices": [
+                "A median line splits sovereignty at 8 nm each while guaranteeing transit passage.",
+                "Beta and Delta may legally ban foreign merchant ships from Strait S.",
+                "The entire 16 nm strait becomes high seas outside state authority.",
+                "Only Delta receives a 12 nm sea since islands override mainlands.",
+                "Both states extend territorial seas 200 nm across inland farms."
+              ],
+              "key": "A",
+              "rationale": "When a narrow strait used for international navigation is under 24 nm wide (here 16 nm), the two coastal states divide territorial waters at the midpoint (8 nm each) while UNCLOS guarantees transit passage for foreign shipping.",
+              "distractorNotes": {
+                "B": "UNCLOS protects the right of transit passage through international straits overlapped by territorial seas.",
+                "C": "Both coastal states exercise territorial jurisdiction out to the 8 nm median line—not zero jurisdiction.",
+                "D": "Opposite mainland and island coasts share an equidistant median line when separated by less than 24 nm.",
+                "E": "Territorial seas max out at 12 nm (or the median line when narrower) and never cross onto another state's dry land."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS",
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ],
+              "stimulusId": "hg-pe-s5"
+            },
+            {
+              "id": "hg-pe-mc28",
+              "prompt": "In 1960, Brazil inaugurated Brasília in its sparsely settled central highlands to replace coastal Rio de Janeiro as the nation's seat of government, aiming to stimulate interior highways and regional integration. What political geography term describes Brasília?",
+              "choices": [
+                "A relic capital abandoned permanently after foreign colonial annexation.",
+                "A primate enclave wholly encircled by an adjacent South American country.",
+                "A forward capital built intentionally to spur interior growth and unity.",
+                "A shatterbelt hub fractured between rival cold-war military alliances.",
+                "An extraterritorial port leased permanently to a supranational shipping union."
+              ],
+              "key": "C",
+              "rationale": "A forward capital is a deliberately relocated national capital (such as Brasília, Abuja, or Islamabad) positioned to foster interior economic development, national unity, or strategic territorial control.",
+              "distractorNotes": {
+                "A": "Brasília was newly constructed by independent Brazil as its active modern national capital.",
+                "B": "Brasília sits centrally inside Brazil and is smaller than São Paulo and Rio de Janeiro.",
+                "D": "Relocating a national capital inland to integrate interior territory exemplifies a forward capital, not a shatterbelt.",
+                "E": "Brasília is a landlocked interior political capital rather than a leased coastal port."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ]
+            },
+            {
+              "id": "hg-pe-mc29",
+              "prompt": "How does a shatterbelt—such as the Balkans or the Caucasus historically—differ from a stable regional trade bloc?",
+              "choices": [
+                "A shatterbelt removes border tariffs via a monetary union.",
+                "A shatterbelt is one homogeneous state free of foreign rivalry.",
+                "A shatterbelt exists strictly in uninhabited Antarctic ice shelves governed by scientific treaties.",
+                "A shatterbelt faces chronic instability from internal fractures and rival powers.",
+                "A shatterbelt guarantees stable democratic borders by forbidding any external diplomatic contact."
+              ],
+              "key": "D",
+              "rationale": "Shatterbelts are geopolitically contested zones caught between rival outside powers where internal ethnic, religious, or territorial divisions repeatedly trigger political fragmentation or conflict.",
+              "distractorNotes": {
+                "A": "Tariff-free monetary union describes deep supranational integration, the opposite of a fractured shatterbelt.",
+                "B": "Shatterbelts are caught between major external rival powers and fractured internally along ethnic or political divides.",
+                "C": "Antarctica is a peaceful demilitarized treaty zone, not a contested populated shatterbelt.",
+                "E": "External geopolitical competition is a defining driver of instability inside shatterbelt regions."
+              },
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY",
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc30",
+              "prompt": "Why do political geographers describe Belgium's shift from a unitary state to a federal structure granting substantial autonomy to Dutch-speaking Flanders and French-speaking Wallonia as an example of peaceful devolution?",
+              "choices": [
+                "Belgium abolished both regional languages and mandated uniform central ministries in Brussels.",
+                "Belgium split peacefully into two sovereign UN states in 1993.",
+                "Belgium merged its domestic parliament wholly under neighboring French national sovereignty.",
+                "Belgium ended local elections so courts appoint all mayors.",
+                "Devolving cultural and economic powers to regional parliaments eased separatism."
+              ],
+              "key": "E",
+              "rationale": "Devolution transfers authority downward from the central state to subnational regions; Belgium's federal reforms accommodated sharp Dutch–French linguistic divides while preserving one sovereign state.",
+              "distractorNotes": {
+                "A": "Abolishing regional autonomy would represent unitary centralization rather than devolution.",
+                "B": "Belgium remained a single sovereign federal state rather than splitting into separate countries.",
+                "C": "Devolution transfers powers downward to subnational regions inside Belgium, not outward to France.",
+                "D": "Devolution expands rather than eliminates regional and local democratic representation."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.4.GERRYMANDERING_INTERNAL_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "hg-pe-mc31",
+              "prompt": "Which pairing correctly identifies a military-security supranational organization alongside an economic trade organization?",
+              "choices": [
+                "NATO (collective military security) and ASEAN (Southeast Asian economic and diplomatic cooperation).",
+                "USMCA (collective military defense alliance) and NATO (North American tariff-free auto pact).",
+                "OPEC (polar climate conservation court) and Arctic Council (global petroleum output cartel).",
+                "World Trade Organization (military peacekeeping force) and African Union (single Antarctic currency).",
+                "European Union (strictly non-economic cultural club) and United Nations (single European customs zone)."
+              ],
+              "key": "A",
+              "rationale": "Supranational organizations specialize across security (NATO), economic integration (USMCA, ASEAN, EU), commodity coordination (OPEC), and global diplomacy (UN).",
+              "distractorNotes": {
+                "B": "This reverses the two organizations: NATO is a collective defense alliance and USMCA is a trade agreement.",
+                "C": "OPEC coordinates petroleum production, while the Arctic Council promotes circumpolar environmental and indigenous cooperation.",
+                "D": "The WTO adjudicates trade rules, and the African Union coordinates continental African diplomacy and development.",
+                "E": "The EU operates Europe's single market and customs union, whereas the UN is a global intergovernmental forum."
+              },
+              "topics": [
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc32",
+              "prompt": "When a small, ethnically homogeneous country with flat terrain and dense commuter rail networks adopts a unitary system of government, what administrative advantage does it typically gain over a federal system?",
+              "choices": [
+                "Guaranteed constitutional veto power for twenty competing provincial legislatures.",
+                "Uniform national laws, streamlined taxation, and consistent public standards.",
+                "Complete immunity from international maritime law or global trade fluctuations.",
+                "Automatic elimination of decennial census counts and legislative redistricting.",
+                "Elimination of any central national parliament in favor of independent village councils."
+              ],
+              "key": "B",
+              "rationale": "In compact, culturally cohesive states (such as Japan, Denmark, or Ireland), unitary governance reduces bureaucratic duplication and ensures uniform nationwide education, transit, and legal standards.",
+              "distractorNotes": {
+                "A": "Independent provincial legislative authority defines federalism rather than unitary administration.",
+                "C": "Internal constitutional structure does not exempt a state from UNCLOS or global market forces.",
+                "D": "Unitary democracies still conduct censuses and draw parliamentary constituencies.",
+                "E": "Unitary states centralize supreme legislative authority in the national government."
+              },
+              "topics": [
+                "HG.4.GERRYMANDERING_INTERNAL_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "hg-pe-mc33",
+              "prompt": "When a state deliberately redraws legislative districts to split an urban minority party's neighborhoods into thin wedges attached to four larger rural districts so the minority party wins zero seats, which gerrymandering strategy is it using?",
+              "choices": [
+                "Packing, concentrating all opposition voters inside a single 95-percent landslide seat.",
+                "Reapportionment, transferring congressional seats to faster-growing coastal provinces.",
+                "Cracking, slicing opposition voters thinly across districts so they cannot win.",
+                "Devolution, empowering municipal city councils to levy autonomous local sales taxes.",
+                "Irredentism, annexing border counties across an international river frontier."
+              ],
+              "key": "C",
+              "rationale": "Cracking breaks up a geographically concentrated voting bloc and distributes its fragments across several surrounding districts so it remains a defeated minority in every district.",
+              "distractorNotes": {
+                "A": "Packing concedes one overwhelming district to waste opposition votes; winning zero seats via dilution is cracking.",
+                "B": "Reapportionment redistributes seat counts among states rather than slicing a single city into rural wedges.",
+                "D": "Slicing urban voters to deny representation weakens rather than expands municipal autonomy.",
+                "E": "Irredentism involves external international annexation rather than internal electoral district lines."
+              },
+              "topics": [
+                "HG.4.GERRYMANDERING_INTERNAL_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "hg-pe-mc34",
+              "prompt": "Refer to the agricultural profile table for Regions 1–4 above. Which region represents commercial Mediterranean specialty agriculture?",
+              "choices": [
+                "Region 1, featuring flooded monsoon paddies cultivating double-cropped subsistence rice.",
+                "Region 2, featuring vast semi-arid rangelands with low labor density grazing beef cattle.",
+                "Region 4, featuring tropical rainforest clearing, ash fertilization, and multi-year fallow cycles.",
+                "Region 3, featuring dry summers, wet winters, orchards, and high-value export viticulture.",
+                "Regions 1 and 4 combined, because both operate exclusively in arid mid-latitude interiors."
+              ],
+              "key": "D",
+              "rationale": "Region 3 pairs dry-summer/wet-winter climate with high-value tree crops (olives, grapes, citrus) sold commercially—the exact signature of Mediterranean agriculture.",
+              "distractorNotes": {
+                "A": "Region 1 describes intensive subsistence wet-rice farming typical of South, Southeast, and East Asia.",
+                "B": "Region 2 describes extensive commercial livestock ranching in semi-arid interiors.",
+                "C": "Region 4 describes tropical shifting cultivation (swidden / slash-and-burn).",
+                "E": "Both Region 1 (monsoon) and Region 4 (equatorial rainforest) are humid tropical/subtropical systems."
+              },
+              "topics": [
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ],
+              "stimulusId": "hg-pe-s6"
+            },
+            {
+              "id": "hg-pe-mc35",
+              "prompt": "Which region in the agricultural profile table faces the greatest threat of tropical deforestation and soil nutrient leaching if rapid population growth forces farmers to shorten fallow recovery periods from twenty years to two years?",
+              "choices": [
+                "Region 4 (shifting cultivation), where short fallow times exhaust tropical soils.",
+                "Region 1 (wet-rice), where flooded terraces renew silt yearly.",
+                "Region 2 (ranching), where temperate wheat rotates with clover.",
+                "Region 3 (Mediterranean), where olive groves stand for decades.",
+                "Regions 2 and 3 equally, as both burn tropical forest each harvest."
+              ],
+              "key": "A",
+              "rationale": "Shifting cultivation (Region 4) is sustainable only at low population density when cleared rainforest plots rest fallow for 15–20 years; shortening fallow cycles exhausts fragile tropical soils and accelerates forest loss.",
+              "distractorNotes": {
+                "B": "Terraced wet-rice paddies sustain high population density over centuries without long forest-fallow cycles.",
+                "C": "Region 2 is semi-arid rangeland ranching, not tropical forest fallow rotation.",
+                "D": "Mediterranean orchards use permanent trees and vineyards rather than multi-decade slash-and-burn fallow cycles.",
+                "E": "Neither dry rangelands nor Mediterranean vineyards use equatorial rainforest swidden clearing."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD",
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ],
+              "stimulusId": "hg-pe-s6"
+            },
+            {
+              "id": "hg-pe-mc36",
+              "prompt": "During the Columbian Exchange after 1492, which crops native to the Americas diffused across the Atlantic to transform European, African, and Asian diets and accelerate population growth?",
+              "choices": [
+                "Wheat, barley, horses, cattle, and domesticated sheep.",
+                "Coffee beans, bananas, sugarcane, and wetland paddy rice.",
+                "Olives, wine grapes, almonds, and Mediterranean figs.",
+                "Soybeans, tea leaves, millet, and domesticated water buffalo.",
+                "Potatoes, maize (corn), cassava, tomatoes, and cacao."
+              ],
+              "key": "E",
+              "rationale": "Calorie-dense American domesticates—especially potatoes in Europe, maize and cassava in Africa, and sweet potatoes/maize in Asia—dramatically boosted Old World food calories and fueled demographic expansion.",
+              "distractorNotes": {
+                "A": "Wheat, barley, horses, cattle, and sheep originated in Eurasia and diffused WESTWARD to the Americas.",
+                "B": "Coffee (East Africa), bananas and sugarcane (Southeast Asia), and Asian rice diffused from the Eastern Hemisphere.",
+                "C": "Olives, grapes, and figs originated in the Old World Mediterranean and Southwest Asia.",
+                "D": "Soybeans, tea, millet, and water buffalo originated in East and South Asia."
+              },
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH"
+              ]
+            },
+            {
+              "id": "hg-pe-mc37",
+              "prompt": "How do economies of scale explain the sharp decline in the total number of family farms alongside the rising average acreage per farm in the United States and Canada since 1950?",
+              "choices": [
+                "Two-hectare plots produce cheaper bulk grain than giant farms.",
+                "Spreading costly machinery and bulk inputs across vast acreage lowers unit costs.",
+                "Federal laws banned Plains farms over fifty acres for smallholders.",
+                "Falling meat and dairy demand forced co-ops to drop mechanization.",
+                "Replacing fertilizer with hand hoes doubled labor per hectare."
+              ],
+              "key": "B",
+              "rationale": "Economies of scale allow large agribusiness operations to amortize expensive machinery, precision GPS planters, and bulk seed/fertilizer discounts over vast acreage, driving down unit costs and pushing smaller farms out.",
+              "distractorNotes": {
+                "A": "Small plots cannot spread heavy machinery depreciation efficiently, raising per-unit costs on commodity grain.",
+                "C": "No such 50-acre cap exists; farm consolidation accelerated continuously across North America.",
+                "D": "Rising commercial meat, ethanol, and export grain demand drove even greater mechanization and scale.",
+                "E": "Mechanization and biotechnology slashed farm labor hours per hectare rather than raising manual labor."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS",
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH"
+              ]
+            },
+            {
+              "id": "hg-pe-mc38",
+              "prompt": "In Von Thünen's original 1826 agricultural land-use model, why did forestry (timber and firewood) occupy the second ring immediately outside market gardening and dairy—closer to the city than extensive wheat fields?",
+              "choices": [
+                "Timber spoiled within twelve hours of felling unless stored inside refrigerated urban icehouses.",
+                "Wheat fields needed more daily labor than gardens or dairy barns.",
+                "Heavy, bulky firewood was costly to haul by wagon yet vital for urban heating.",
+                "Nineteenth-century European towns relied exclusively on natural gas pipelines for winter home heating.",
+                "Ranchers paid higher rent near town than dairy or timber farms."
+              ],
+              "key": "C",
+              "rationale": "Before rail and fossil fuels, wood was cities' primary heating and building material; hauling heavy, bulky timber by horse cart cost so much per kilometer that forestry outbid lighter, less bulky grains for Ring 2.",
+              "distractorNotes": {
+                "A": "Logs did not spoil rapidly; their steep transport cost stemmed from sheer weight and bulk, not perishability.",
+                "B": "Extensive grain required far less labor per hectare and was lighter and cheaper to haul per unit value than timber.",
+                "D": "Wood was the indispensable heating and construction fuel in 1826 Germany before coal rail networks and gas pipelines.",
+                "E": "Ranchers paid the lowest land rent per acre because cattle could walk to market on the hoof from outermost Ring 4."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc39",
+              "prompt": "Which modern global food-trade pattern demonstrates how export-oriented luxury crops can create local vulnerability in developing countries?",
+              "choices": [
+                "Growing diverse local drought-tolerant pulses guarantees total reliance on core-country air-freight buyers.",
+                "High-income importing states always reimburse developing farmers whenever global commodity prices fall.",
+                "Air-freighting cut flowers uses zero water or cold-chain energy.",
+                "Shifting prime cropland to export flowers exposes farmers to core demand swings.",
+                "Swapping staples for export flowers lowers local grain prices."
+              ],
+              "key": "D",
+              "rationale": "Specializing in high-value export crops (cut flowers in Kenya/Colombia, off-season berries in Mexico/Chile) brings foreign currency yet diverts prime water and soils away from local staples and ties farm incomes to volatile foreign demand.",
+              "distractorNotes": {
+                "A": "Local drought-tolerant staples reduce external market vulnerability rather than increasing export dependence.",
+                "B": "Export growers absorb severe income shocks during global recessions or sudden trade shifts.",
+                "C": "Export floriculture and winter produce demand intensive irrigation, pesticides, and cold-chain energy.",
+                "E": "Diverting scarce fertile land and water away from staple crops can tighten local food supply and raise prices."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-pe-mc40",
+              "prompt": "Why has concentrated animal feeding operation (CAFO) feedlot meat production drawn criticism from environmental geographers despite lowering retail meat prices?",
+              "choices": [
+                "Dense manure lagoons risk water pollution while feed grain expands monoculture.",
+                "Feedlots eliminate all transportation between rural Midwest cornfields and urban grocery stores.",
+                "Feedlots need ten times more grazing pasture than open ranching.",
+                "Feedlots prohibit synthetic antibiotics and restrict livestock exclusively to wild prairie grasses.",
+                "Feedlots operate strictly in subsistence Himalayan villages."
+              ],
+              "key": "A",
+              "rationale": "CAFOs achieve high meat output on small footprints, yet generate massive concentrated animal waste that can cause eutrophication and methane emissions alongside heavy grain and water demands.",
+              "distractorNotes": {
+                "B": "CAFOs rely on intensive grain shipping, feed processing, and refrigerated long-haul meat logistics.",
+                "C": "CAFOs sharply compress physical footprint compared with open pasture, yet concentrate waste and grain-feed inputs.",
+                "D": "CAFOs feed concentrated corn/soy rations and routinely use veterinary antibiotics to manage crowded conditions.",
+                "E": "CAFOs are capital-intensive commercial agribusiness facilities integrated into modern highway and packing networks."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-pe-mc41",
+              "prompt": "How do urban rooftop gardens, farmers' markets, and community-supported agriculture (CSA) programs strengthen local food-system sustainability?",
+              "choices": [
+                "They completely replace global grain trade so megacities never import wheat, rice, or cooking oil.",
+                "They require heavy herbicide spraying across city playgrounds.",
+                "They shift farmland ownership exclusively into vertically integrated offshore agribusiness conglomerates.",
+                "They pave rural wetlands into superstores selling canned goods.",
+                "They shorten food miles, sustain local farms, and widen urban fresh-food access."
+              ],
+              "key": "E",
+              "rationale": "Local-food movements reduce refrigeration and long-haul transport emissions (food miles), retain a larger share of retail dollars for small regional farmers, and expand fresh-food access in underserved neighborhoods.",
+              "distractorNotes": {
+                "A": "Urban farms supplement fresh produce supply and resilience; they cannot supply 100% of a megacity's staple calories.",
+                "B": "Local CSA and urban agriculture movements emphasize organic or low-chemical cultivation practices.",
+                "C": "CSAs and farmers' markets connect independent local growers directly to nearby household subscribers.",
+                "D": "Urban and local-food movements prioritize fresh regional harvests and green urban space."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-pe-mc42",
+              "prompt": "When developing-country governments and NGOs expand rural agricultural extension programs specifically targeting women farmers—including mobile market-price alerts, joint land titling, and microloans—what broader demographic effect frequently follows?",
+              "choices": [
+                "Women farmers abandon food crops immediately, causing national infant mortality to triple.",
+                "Higher female earnings and agency align with more schooling and lower fertility.",
+                "Total fertility rates climb sharply back toward Stage 1 levels as women gain formal bank accounts.",
+                "Rural agricultural productivity falls by half because women lack familiarity with local staple crops.",
+                "Urbanization halts permanently across the entire country within one harvest season."
+              ],
+              "key": "B",
+              "rationale": "Closing gender gaps in land tenure, credit, and training boosts farm harvests and increases women's household bargaining power, which strongly correlates with improved child nutrition, girls' schooling, and demographic transition.",
+              "distractorNotes": {
+                "A": "Empowered women farmers invest disproportionately in household nutrition and healthcare, lowering infant mortality.",
+                "C": "Greater female economic independence, education, and asset control consistently correlate with declining fertility.",
+                "D": "Women already perform a huge share of staple crop labor; equalizing credit and inputs raises yields significantly.",
+                "E": "Higher farm productivity and household schooling typically support smoother structural transformation rather than halting migration."
+              },
+              "topics": [
+                "HG.5.WOMEN_IN_AGRICULTURE"
+              ]
+            },
+            {
+              "id": "hg-pe-mc43",
+              "prompt": "Refer to the Central Place settlement hierarchy diagram of Plain V above. Why does a regional symphony hall or neurosurgery hospital locate in Center P (population 600,000, range 60 km) rather than in Center R (population 2,500, range 6 km)?",
+              "choices": [
+                "Center R sits in a larger hexagon than P and draws too many riders.",
+                "Consumers refuse to travel farther than 6 kilometers for life-saving neurosurgery or major concerts.",
+                "Christaller's model bars Center P from selling bread or fuel.",
+                "Only Center P provides the high threshold and 60 km range required for viability.",
+                "Center Q has a wider market radius than Center P despite having less than one-tenth the population."
+              ],
+              "key": "D",
+              "rationale": "Center P sits atop the settlement hierarchy with a large population (600,000) and wide 60 km hinterland, providing the high customer threshold required for rare high-order services.",
+              "distractorNotes": {
+                "A": "Center R is a 3rd-order village with the smallest catchment radius (6 km vs. Center P's 60 km).",
+                "B": "Rare, specialized high-order services have a very WIDE range because consumers willingly travel long distances for them.",
+                "C": "High-order centers provide BOTH high-order specialized goods AND all lower-order convenience goods.",
+                "E": "The metrics box explicitly shows Center P has a 60 km range versus Center Q's 20 km range."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ],
+              "stimulusId": "hg-pe-s7"
+            },
+            {
+              "id": "hg-pe-mc44",
+              "prompt": "Why did Walter Christaller choose interlocking hexagons rather than circles to model the ideal market areas of centers P, Q, and R across uniform Plain V?",
+              "choices": [
+                "Hexagons have zero straight edges and curve naturally around steep alpine mountain peaks.",
+                "Circles pack edge-to-edge across a flat plane without ever overlapping or leaving unserved spaces.",
+                "Hexagons pack tightly with zero unserved gaps or overlapping market zones.",
+                "Square grids minimize straight-line travel distance from every corner more closely than hexagons.",
+                "Medieval European kings required all rural towns to build six-sided stone walls by royal statute."
+              ],
+              "key": "C",
+              "rationale": "Circles either leave unserved pockets (if non-overlapping) or create overlapping competition; regular hexagons tile a plane seamlessly with zero gaps and minimal corner travel distortion.",
+              "distractorNotes": {
+                "A": "Christaller assumed a completely flat isotropic plain without mountains, and hexagons have six straight sides.",
+                "B": "Tangent circles leave unserved triangular gaps between them, whereas overlapping circles create ambiguous boundaries.",
+                "D": "A hexagon approximates a circle's equal-distance geometry far more closely than a square's distant corners.",
+                "E": "Hexagons are an abstract geometric solution to optimal spatial packing, not literal medieval city walls."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ],
+              "stimulusId": "hg-pe-s7"
+            },
+            {
+              "id": "hg-pe-mc45",
+              "prompt": "In a country that follows the Rank-Size Rule strictly, the largest city has a population of 10,000,000. What is the expected population of the fifth-largest city?",
+              "choices": [
+                "500,000",
+                "1,000,000",
+                "1,250,000",
+                "2,000,000",
+                "2,500,000"
+              ],
+              "key": "D",
+              "rationale": "By the Rank-Size Rule, P_5 = P_1 / 5 = 10,000,000 / 5 = 2,000,000.",
+              "distractorNotes": {
+                "A": "Divides 10,000,000 by 20 instead of dividing by rank 5.",
+                "B": "Divides 10,000,000 by 10 (Rank 10 population) rather than Rank 5.",
+                "C": "Divides 10,000,000 by 8 instead of applying P_n = P_1 / 5.",
+                "E": "Divides 10,000,000 by 4 (Rank 4 population) instead of dividing by rank 5."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ]
+            },
+            {
+              "id": "hg-pe-mc46",
+              "prompt": "In the Harris–Ullman Multiple Nuclei Model of North American urban structure, why do specialized districts—such as an airport logistics hub, a university medical campus, and heavy chemical plants—cluster around separate nodes rather than one single CBD?",
+              "choices": [
+                "Specialized site needs and agglomeration attract firms while conflicting uses repel.",
+                "Every resident walks daily to one downtown rail terminal.",
+                "Urban land prices stay identical from downtown to rural counties.",
+                "Heavy refineries must sit beside luxury villas for oversight.",
+                "Spanish colonial laws placed airports beside every cathedral plaza."
+              ],
+              "key": "A",
+              "rationale": "Harris and Ullman recognized that modern auto-era cities grow around multiple specialized nodes driven by specialized site needs (ports, airports), agglomeration benefits (medical/tech clusters), rent tolerance, and repulsion of incompatible uses.",
+              "distractorNotes": {
+                "B": "Single-center walking/streetcar dominance describes Burgess's 1925 model, whereas Multiple Nuclei reflects automobile flexibility.",
+                "C": "High CBD land rents specifically push space-hungry factories and airports outward to cheaper specialized nodes.",
+                "D": "Incompatible uses (polluting heavy industry and upscale housing) actively repel one another into separate nodes.",
+                "E": "Spanish colonial plaza laws shaped the Latin American model, not Harris–Ullman's mid-twentieth-century US model."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc47",
+              "prompt": "Which defining morphological feature distinguishes the McGee model of Southeast Asian port cities (such as Jakarta or Manila) from classic North American urban models?",
+              "choices": [
+                "An uninterrupted ring of low-density cul-de-sac suburbs encircling a single pedestrian medieval wall.",
+                "Growth radiates from a colonial port and alien markets rather than a Western CBD.",
+                "Three separate inland central business districts—colonial, traditional, and periodic market—far from oceans.",
+                "No squatter housing or mixed middle-income zones anywhere inside.",
+                "One elite commercial spine leading to a Spanish colonial plaza."
+              ],
+              "key": "B",
+              "rationale": "Terry McGee's model highlights the historical dominance of the colonial port zone, adjacent alien (often ethnic Chinese/South Asian) and Western commercial districts, mixed land uses, and outer market-gardening fringes.",
+              "distractorNotes": {
+                "A": "Southeast Asian port cities feature dense mixed commercial zones, port focus, and market gardening fringes.",
+                "C": "Three separate CBDs define the De Blij Sub-Saharan African city model, not McGee's port-focused Southeast Asian model.",
+                "D": "Rapidly urbanizing Southeast Asian cities contain substantial informal squatter areas alongside high-rise towers.",
+                "E": "The plaza-and-spine morphology defines the Griffin-Ford Latin American model rather than the McGee model."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc48",
+              "prompt": "After mid-twentieth-century suburbanization drew affluent households and retail stores away from older US central cities, what urban practice known as blockbusting accelerated rapid racial neighborhood turnover?",
+              "choices": [
+                "Planners razed vacant beltway malls to restore downtown trolleys.",
+                "Councils passed inclusionary rules reserving affordable apartments.",
+                "Agents stoked racial panic to buy homes cheaply and resell high to minority buyers.",
+                "Utilities built subsidized rail linking inner cities to edge cities.",
+                "Neighbors turned vacant warehouses into mixed-income artist lofts."
+              ],
+              "key": "C",
+              "rationale": "Blockbusting was an exploitative real-estate tactic that panicked white residents into selling below value by predicting racial demographic change, then profited by reselling homes at inflated prices to minority families locked out of other districts.",
+              "distractorNotes": {
+                "A": "Demolishing sprawl for transit is modern infill/smart growth, not mid-century blockbusting.",
+                "B": "Inclusionary zoning promotes affordability and integration, unlike predatory blockbusting.",
+                "D": "Transit expansion is infrastructure investment rather than predatory real-estate speculation.",
+                "E": "Adaptive reuse of warehouses is urban infill/gentrification, not mid-century blockbusting."
+              },
+              "topics": [
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc49",
+              "prompt": "A metropolitan government converts a closed, contaminated inner-city rail maintenance yard into a cleaned mixed-income apartment, park, and light-rail station complex instead of paving prime farmland at the city edge. Which pair of urban planning concepts does this project illustrate?",
+              "choices": [
+                "Greenfield suburban sprawl and single-use automobile cul-de-sac zoning.",
+                "Exclusionary large-lot zoning and unrestrained outer highway beltway expansion.",
+                "Squatter demolition and rural-to-urban countermigration into national parks.",
+                "Brownfield remediation and transit-oriented infill development.",
+                "Colonial port centralization and primate-city industrial dispersion."
+              ],
+              "key": "D",
+              "rationale": "Cleaning up contaminated former industrial sites (brownfield remediation) to build compact mixed-income housing around transit stations (infill / transit-oriented development) curbs sprawl and preserves peripheral farmland.",
+              "distractorNotes": {
+                "A": "Developing untouched peripheral farmland is greenfield sprawl; reusing a polluted urban site is brownfield infill.",
+                "B": "Building mixed-income apartments at a light-rail hub runs directly counter to exclusionary auto sprawl.",
+                "C": "The site was a vacant contaminated industrial yard redeveloped for dense transit housing.",
+                "E": "The project illustrates modern sustainable infill planning inside an existing metropolitan core."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc50",
+              "prompt": "Why do urban sustainability planners often pair an urban growth boundary (greenbelt) with upzoning for multi-story apartments inside the city boundary?",
+              "choices": [
+                "Greenbelts cut downtown land prices to zero without apartment bans.",
+                "Upzoning forces all city residents to purchase five-acre single-family lots beyond the greenbelt.",
+                "Pairing greenbelts with apartments removes all need for transit.",
+                "Urban growth boundaries require demolishing historic downtown skyscrapers to expand surface parking.",
+                "Denser infill housing keeps the growth boundary from causing severe rent spikes."
+              ],
+              "key": "E",
+              "rationale": "An urban growth boundary restricts outward sprawl to save farmland and ecosystems; pairing it with higher-density infill zoning expands urban housing supply so prices remain more accessible.",
+              "distractorNotes": {
+                "A": "Restricting outward land supply without allowing upward density drives urban housing prices sharply UP, not down.",
+                "B": "Upzoning allows multi-family housing inside the urban core rather than five-acre exurban estates.",
+                "C": "Higher infill density makes frequent bus and rail transit far more cost-effective and essential.",
+                "D": "Smart growth encourages compact vertical infill while protecting surrounding open space and farms."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc51",
+              "prompt": "How does qualitative fieldwork—such as walking interviews, neighborhood photographs, and oral histories—complement quantitative census data when studying urban displacement?",
+              "choices": [
+                "It captures lived community stories and informal tenants missed by averages.",
+                "It replaces decennial census counts entirely by generating exact national GDP totals.",
+                "It proves every gentrifying block experiences zero rent increases regardless of lease records.",
+                "It converts personal interviews into orbital remote-sensing thermal reflectance bands.",
+                "It guarantees unanimous agreement among developers and tenants over zoning proposals."
+              ],
+              "key": "A",
+              "rationale": "Quantitative census metrics measure rent, income, and turnover, while qualitative observations reveal sense of place, informal subletting, displacement stress, and shifting neighborhood identity.",
+              "distractorNotes": {
+                "B": "Qualitative fieldwork complements numerical statistics; it does not calculate macroeconomic GDP totals.",
+                "C": "Resident interviews typically document real rent pressures and cultural shifts alongside quantitative rent data.",
+                "D": "Thermal reflectance comes from quantitative satellite sensors, not qualitative resident interviews.",
+                "E": "Qualitative narratives frequently highlight contrasting stakeholder perspectives rather than creating unanimity."
+              },
+              "topics": [
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION",
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ]
+            },
+            {
+              "id": "hg-pe-mc52",
+              "prompt": "Refer to the sectoral employment chart for Countries L, M, N, and O above. Under Immanuel Wallerstein's World-Systems Theory, which pairing best matches Country L (68% primary) and Country O (80% tertiary/quaternary)?",
+              "choices": [
+                "Country L is a core financial leader; Country O is a peripheral raw-material exporter.",
+                "Country L is a peripheral economy; Country O is a post-industrial core economy.",
+                "Both Country L and Country O sit in the industrial semi-periphery.",
+                "Country O is in Rostow's Stage 1 since just 2 percent farm.",
+                "Country L has already completed deindustrialization because its secondary share is 12 percent."
+              ],
+              "key": "B",
+              "rationale": "Heavy primary employment (68% in Country L) aligns with peripheral agricultural/extractive economies; Country M's large secondary sector (36%) fits semi-peripheral manufacturing; Country O's 80% tertiary/quaternary share and 2% primary share mark a post-industrial core state.",
+              "distractorNotes": {
+                "A": "Core economies have tiny primary shares (2% in O) and dominant service/knowledge shares (80%); L's 68% primary share marks periphery.",
+                "C": "Country M (36% secondary, 26% primary) best reflects an industrializing semi-peripheral profile, unlike L or O.",
+                "D": "Mechanized high-income Stage 5 core economies require only 1–3% of workers in agriculture to feed the nation.",
+                "E": "Country L has not yet industrialized heavily (68% remain in primary extraction/agriculture), unlike deindustrialized core states."
+              },
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY",
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ],
+              "stimulusId": "hg-pe-s8"
+            },
+            {
+              "id": "hg-pe-mc53",
+              "prompt": "Between Country L (68% primary, 12% secondary) and Country M (26% primary, 36% secondary), which macroeconomic and spatial transition is most clearly visible in Country M?",
+              "choices": [
+                "Post-industrial deindustrialization shifting factory workers back into subsistence agriculture.",
+                "Complete elimination of commercial retail, banking, and transportation services.",
+                "Declining urbanization caused by universal bans on metropolitan manufacturing zones.",
+                "Zero export trade because industrializing countries prohibit international container ports.",
+                "Industrialization and urban migration shifting workers from farms to factories."
+              ],
+              "key": "E",
+              "rationale": "The shift from 68% primary to 36% secondary and 38% tertiary mirrors classic structural transformation during industrialization (Rostow Take-Off / semi-peripheral expansion), driven by rural-to-urban labor migration.",
+              "distractorNotes": {
+                "A": "Country M tripled its secondary manufacturing share (12% → 36%) while slashing primary farm labor (68% → 26%).",
+                "B": "Country M's tertiary service share nearly doubled from 20% to 38% alongside factory growth.",
+                "C": "Expanding secondary manufacturing strongly drives rapid rural-to-urban migration and city growth.",
+                "D": "Semi-peripheral industrialization typically relies heavily on export-oriented manufacturing and port logistics."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION",
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY"
+              ],
+              "stimulusId": "hg-pe-s8"
+            },
+            {
+              "id": "hg-pe-mc54",
+              "prompt": "An automotive parts cluster locates twelve tire, glass, seat, and brake-assembly suppliers within a 25-kilometer radius of a major vehicle assembly plant. What Weberian industrial concept explains this geographic clustering?",
+              "choices": [
+                "Deglomeration forcing rival factories to scatter across distant rural mountain counties.",
+                "Bulk-reducing weight loss requiring tires and windshields to be mined straight from bedrock.",
+                "Agglomeration economies cutting shipping times, inventory, and hiring costs.",
+                "Commodity dependence preventing core countries from manufacturing finished automobiles.",
+                "Environmental determinism confining all mechanical factories strictly to equatorial coasts."
+              ],
+              "key": "C",
+              "rationale": "Agglomeration occurs when interdependent firms cluster geographically to share specialized suppliers, skilled labor pools, infrastructure, and rapid just-in-time component delivery.",
+              "distractorNotes": {
+                "A": "Deglomeration occurs when excessive congestion and rents drive firms APART, the opposite of clustering.",
+                "B": "Auto assembly is bulk-gaining/component-integrating; clustering suppliers around an assembler exemplifies agglomeration.",
+                "D": "Integrated auto manufacturing clusters represent high-value secondary industry rather than raw commodity dependence.",
+                "E": "Industrial agglomeration reflects economic cost savings and just-in-time logistics, not equatorial climate."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION",
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc55",
+              "prompt": "Why do economists adjust national GNI per capita for Purchasing Power Parity (PPP) when comparing everyday living standards between a high-cost European city and a lower-cost Southeast Asian city?",
+              "choices": [
+                "PPP adds informal black-market smuggling exclusively to high-income European budgets.",
+                "PPP replaces monetary income entirely with average life expectancy and adult literacy rates.",
+                "PPP guarantees every developing nation receives identical nominal exchange rates against the US dollar.",
+                "PPP adjusts for local housing and food price gaps ignored by exchange rates.",
+                "PPP excludes all domestic service spending and measures solely exported raw minerals."
+              ],
+              "key": "D",
+              "rationale": "Because everyday rent, food, and services cost far less in lower-income nations than market exchange rates imply, Purchasing Power Parity (PPP) equalizes currency baskets to compare real material living standards accurately.",
+              "distractorNotes": {
+                "A": "PPP adjusts currency values for relative local cost of living rather than adding illegal smuggling.",
+                "B": "Life expectancy and schooling join GNI per capita (PPP) inside HDI; PPP itself is a price-level adjustment.",
+                "C": "PPP is a statistical comparison tool, not a fixed central-bank exchange-rate guarantee.",
+                "E": "PPP specifically captures non-traded domestic goods and services (haircuts, rent, local groceries)."
+              },
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ]
+            },
+            {
+              "id": "hg-pe-mc56",
+              "prompt": "When two countries specialize in producing goods for which each holds the lower opportunity cost and trade freely with one another, what classical economic principle explains why total combined output rises?",
+              "choices": [
+                "Comparative advantage, allowing mutual trade gains via lower opportunity costs.",
+                "Import-substitution autarky, blocking foreign imports behind steep tariffs to eliminate trade.",
+                "Neocolonial dependency, ensuring trading partners always lose total output whenever exports expand.",
+                "Deglomeration, scattering banks evenly across empty deserts.",
+                "Just-in-time warehousing, storing five years of parts at ports."
+              ],
+              "key": "A",
+              "rationale": "David Ricardo's principle of comparative advantage shows that specializing where a country has a lower relative opportunity cost and trading raises total output and consumption possibilities for both partners.",
+              "distractorNotes": {
+                "B": "Import substitution restricts international trade to protect infant domestic firms rather than specializing via trade.",
+                "C": "Comparative advantage demonstrates how specialization by relative opportunity cost expands combined output.",
+                "D": "Deglomeration describes firms leaving congested hubs, unrelated to international opportunity-cost specialization.",
+                "E": "Just-in-time minimizes inventory stockpiles and addresses logistics timing rather than specialization theory."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc57",
+              "prompt": "In the 1960s and 1970s, South Korea, Taiwan, Singapore, and Hong Kong—the East Asian 'Four Tigers'—achieved rapid GDP growth and climbed into high-income core status primarily through which strategic shift?",
+              "choices": [
+                "Permanent reliance on unprocessed raw timber and unrefined iron ore exports alone.",
+                "Closing national seaports to international shipping for forty years under strict autarky.",
+                "Expanding subsistence slash-and-burn farming across urban metropolitan districts.",
+                "Banning women from secondary schooling and factory employment throughout the 1970s.",
+                "Export-oriented industrialization backed by schools, ports, and global trade."
+              ],
+              "key": "E",
+              "rationale": "The Four Asian Tigers combined heavy human-capital investments, strategic state-backed infrastructure, and export-oriented manufacturing (climbing from textiles to semiconductors and finance) to move from low-income status into the global core.",
+              "distractorNotes": {
+                "A": "These four economies lacked abundant mineral endowments and succeeded by upgrading into value-added manufacturing and tech.",
+                "B": "They leveraged deep container ports and outward export competitiveness rather than closed autarky.",
+                "C": "They urbanized rapidly and moved labor into factories, finance, and high-tech R&D.",
+                "D": "Mass investments in universal schooling and high female workforce participation were central pillars of their rise."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS",
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY"
+              ]
+            },
+            {
+              "id": "hg-pe-mc58",
+              "prompt": "Why does the Gender Inequality Index (GII) incorporate maternal mortality ratio and adolescent birth rate alongside female parliamentary seats, secondary schooling, and labor-force participation?",
+              "choices": [
+                "Maternal health statistics substitute for total national oil exports inside GNI calculations.",
+                "Reproductive health directly shapes women's survival, schooling, and earnings.",
+                "High adolescent birth rates raise female university graduation and executive leadership shares.",
+                "United Nations economists measure GII strictly on a scale from 0 to 100 billion dollars.",
+                "Parliamentary quotas automatically eliminate urban wage gaps without tracking healthcare outcomes."
+              ],
+              "key": "B",
+              "rationale": "GII captures three interdependent dimensions of gender disparity—reproductive health (maternal mortality, adolescent fertility), empowerment (parliamentary share, secondary schooling), and labor-market participation.",
+              "distractorNotes": {
+                "A": "GII is a social empowerment index separate from national GNI or petroleum accounting.",
+                "C": "High adolescent fertility interrupts female schooling and restricts long-term economic independence, raising GII.",
+                "D": "GII is a dimensionless index ranging from 0.0 (complete equality) to 1.0 (maximum inequality).",
+                "E": "Tracking reproductive health, education, politics, and work together captures multidimensional gender barriers."
+              },
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ]
+            },
+            {
+              "id": "hg-pe-mc59",
+              "prompt": "How does a global logistics disruption—such as a canal blockage or major port shutdown—expose a central vulnerability of post-Fordist just-in-time (JIT) manufacturing?",
+              "choices": [
+                "Factories hold twelve-month emergency warehouse inventories of every microchip and fastener.",
+                "All components are mined and fabricated inside the same single building regardless of shipping.",
+                "Minimal on-site inventories mean delayed parts can stall distant plants rapidly.",
+                "Just-in-time firms operate strictly in isolated subsistence villages untouched by ocean canals.",
+                "Blocked maritime chokepoints permanently double factory assembly speed across every continent."
+              ],
+              "key": "C",
+              "rationale": "Just-in-time logistics cuts warehousing costs by timing component deliveries right before assembly, making global production networks highly sensitive to port congestion, canal closures, or geopolitical shocks.",
+              "distractorNotes": {
+                "A": "Holding huge buffer stockpiles defines classic Fordism; JIT specifically eliminates large warehouse buffers.",
+                "B": "Post-Fordist JIT chains source specialized parts from dozens of countries connected by ocean and air freight.",
+                "D": "JIT supply chains depend heavily on reliable global container shipping lanes and air cargo hubs.",
+                "E": "Chokepoint disruptions delay critical parts, forcing costly factory stoppages and price spikes."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-pe-mc60",
+              "prompt": "Which national policy combination best advances the United Nations Sustainable Development Goals (SDGs) simultaneously across economic, social, and environmental dimensions?",
+              "choices": [
+                "Subsidizing unregulated coal strip-mining while cutting public funding for primary rural schools.",
+                "Clear-cutting tropical watersheds for single-crop cattle ranches while banning microlending cooperatives.",
+                "Eliminating all municipal water-treatment plants to reduce short-term corporate property taxes.",
+                "Funding solar microgrids, girls' schooling, clean water, and local ecotourism.",
+                "Restricting secondary healthcare clinics strictly to gated luxury tourism resorts along one coast."
+              ],
+              "key": "D",
+              "rationale": "The UN SDGs integrate poverty alleviation, quality education, gender equality, clean energy, clean water, and ecosystem stewardship so economic gains endure across generations.",
+              "distractorNotes": {
+                "A": "Unregulated fossil-fuel extraction and defunded schooling contradict climate, clean-energy, and education SDGs.",
+                "B": "Deforestation and blocking grassroots finance undermine biodiversity, poverty reduction, and gender equity SDGs.",
+                "C": "Clean water and sanitation (SDG 6) are foundational pillars of sustainable human development.",
+                "E": "Equitable public health and reduced inequality require broad access beyond luxury coastal enclaves."
+              },
+              "topics": [
+                "HG.7.SUSTAINABLE_DEVELOPMENT_ECOTOURISM"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 75,
+          "calculator": "none",
+          "directions": "Answer all three free-response questions (Question 1: No Stimulus; Question 2: One Stimulus; Question 3: Two Stimuli). Each question has seven subparts (a–g) worth 1 raw point each (21 raw points total). Pace yourself at approximately 25 minutes per question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-pe-fr1",
+              "type": "FRNS",
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION",
+                "HG.3.ACCULTURATION_SYNCRETISM",
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ],
+              "prompt": "Over the past half-century, rapid communications technology and global trade have simultaneously connected sovereign countries into supranational blocs and energized subnational cultural movements seeking greater regional autonomy.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define the concept of time-space compression.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately defines time-space compression as the reduction in travel time and communication cost between distant places due to advances in transportation and digital telecommunications, shrinking relative distance."
+                    }
+                  ],
+                  "answer": "Time-space compression is the process by which innovations in transportation (jet travel, container shipping) and telecommunications (fiber-optic internet, satellites) shrink the effective time and cost needed to connect distant places, reducing the friction of distance.",
+                  "steps": [
+                    "Link transport/telecom innovations to shrinking relative travel/communication time across space."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way digital media and global commerce accelerate cultural convergence across distant nations.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that global streaming platforms, social media, and multinational retail chains spread shared pop culture, consumer brands, architectural templates, and English lingua-franca terms worldwide, making distant societies more culturally similar."
+                    }
+                  ],
+                  "answer": "Global streaming platforms, social media networks, and multinational retail franchises expose billions of people simultaneously to the same music, slang, fashion, and consumer brands—standardized largely via English—making everyday urban lifestyles increasingly similar across continents.",
+                  "steps": [
+                    "Identify a global media/commercial channel.",
+                    "Connect to growing cultural similarity across distant places (convergence)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way those same digital technologies can paradoxically strengthen cultural divergence or subnational regional identity.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that low-cost digital media, podcasts, and social networks enable minority-language speakers, diaspora communities, and regional activists to publish local heritage content, coordinate cultural revitalization, and resist mainstream homogenization."
+                    }
+                  ],
+                  "answer": "Low-cost digital publishing, regional-language podcasts, and diaspora social groups allow minority cultural communities to teach endangered languages, broadcast local history, and mobilize regional solidarity—preserving distinct identities against global homogenization.",
+                  "steps": [
+                    "Connect digital tools to minority-language publishing or regional solidarity.",
+                    "Show how this reinforces distinct identity (divergence)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Define the term devolution in political geography.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately defines devolution as the transfer or delegation of governing powers from a central national government downward to subnational regional, provincial, or local authorities."
+                    }
+                  ],
+                  "answer": "Devolution is the transfer of political, fiscal, or administrative authority from a country's central national government downward to subnational regional or local governments.",
+                  "steps": [
+                    "State downward shift of power from central state to subnational units."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain TWO distinct centrifugal forces that commonly pressure a multinational state toward devolution.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two distinct centrifugal triggers—such as (1) ethnic, linguistic, or religious distinctiveness concentrated in one region; (2) uneven regional economic development or resource resentment; (3) physical geographic separation (mountains, islands, distance from capital); or (4) historical grievances/political exclusion."
+                    }
+                  ],
+                  "answer": "First, strong regional ethno-linguistic distinctiveness (such as Scotland in the UK or Catalonia in Spain) fuels demands for local control over schools, language, and culture. Second, uneven regional wealth—whether a wealthier industrial region resents subsidizing poorer provinces or a neglected frontier province lacks infrastructure—generates fiscal grievances driving autonomy movements.",
+                  "steps": [
+                    "Centrifugal force 1: distinct regional ethno-linguistic identity.",
+                    "Centrifugal force 2: regional economic inequality or physical isolation."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE reason a sovereign country joins a supranational economic organization such as the European Union or ASEAN despite giving up partial policy autonomy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a clear benefit such as tariff-free access to a larger unified market, economies of scale, easier cross-border supply chains/labor mobility, stronger collective trade bargaining power, or shared infrastructure/regional peace."
+                    }
+                  ],
+                  "answer": "Joining a supranational economic bloc grants domestic firms tariff-free access to a much larger regional consumer market, lowers cross-border supply-chain friction, boosts collective diplomatic and trade bargaining power against larger rivals, and fosters peaceful interdependence among neighbors.",
+                  "steps": [
+                    "Name a concrete economic/geopolitical gain (market scale, reduced tariffs, collective clout).",
+                    "Link to why states accept the sovereignty trade-off."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE reason supranational integration can ironically make subnational regions MORE willing to seek devolution or independence from their home state.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a supranational umbrella (common market, shared currency, security guarantees) reduces the economic and military risks of being a small independent or autonomous region because it can still access continental markets and security without relying on the old national capital."
+                    }
+                  ],
+                  "answer": "A supranational common market and collective security framework reduce the economic vulnerability of small subnational regions: regional leaders may argue they can trade freely across the wider bloc and attract investment directly without depending on tariffs, markets, or fiscal oversight from their national capital.",
+                  "steps": [
+                    "Explain how supranational market/security umbrellas lower the cost of small scale.",
+                    "Connect directly to heightened subnational autonomy or independence demands."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-pe-fr2",
+              "type": "FR1S",
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION",
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ],
+              "prompt": "Refer to the 2025 population pyramid and vital rates for Country Verdan above (CBR = 7, CDR = 12 per 1,000; TFR = 1.2; Net Migration = 0).",
+              "stimulusId": "hg-pe-s9",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Country Verdan's Natural Increase Rate (NIR, in percent) in 2025, and state what the sign of this value indicates about Verdan's total population.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates NIR = (7 − 12) / 10 = −0.5% and states that the negative NIR (with zero net migration) means Verdan's total population is actively shrinking (natural decrease)."
+                    }
+                  ],
+                  "answer": "NIR = (7 − 12) / 10 = −0.5% per year. Because NIR is negative and net migration is zero, Country Verdan's total population is shrinking by 0.5% annually (natural decrease).",
+                  "steps": [
+                    "Apply NIR = (CBR − CDR) / 10 = (7 − 12) / 10 = −0.5%.",
+                    "Interpret negative NIR + zero net migration = shrinking population."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the Demographic Transition Model stage Country Verdan occupies in 2025, citing TWO quantitative pieces of evidence from the stimulus.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Stage 5 and cites two quantitative indicators from the stimulus: CBR (7) < CDR (12), well-below-replacement TFR (1.2 < 2.1), narrow 0–19 youth base (17.8%), or large 60+ elderly share (29.0%)."
+                    }
+                  ],
+                  "answer": "Country Verdan occupies Stage 5 of the Demographic Transition Model, evidenced by its Crude Birth Rate (7) falling well below its Crude Death Rate (12), its well-below-replacement Total Fertility Rate of 1.2, and its constrictive pyramid where ages 60+ (29.0%) far outnumber ages 0–19 (17.8%).",
+                  "steps": [
+                    "Name Stage 5.",
+                    "Cite at least two exact figures from the pyramid or subtitle."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain TWO social or economic causes behind Country Verdan's very low Total Fertility Rate (1.2).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two valid Stage 5 low-fertility drivers: high costs of urban housing and child-rearing/education, high female tertiary education and career participation/opportunity costs, delayed marriage or choosing childlessness, or universal contraception access."
+                    }
+                  ],
+                  "answer": "First, high female tertiary education and full-time career participation raise the economic opportunity cost of stepping out of the workforce to raise multiple children, delaying marriage and childbearing. Second, expensive urban housing, costly private childcare, and high educational expenses discourage couples from having more than one child.",
+                  "steps": [
+                    "Cause 1: Female higher education/careers and delayed marriage.",
+                    "Cause 2: Steep urban housing and childcare costs."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain TWO economic or fiscal challenges Verdan's government faces over the next twenty years as the 40–59 cohort (29.2% of total population) retires.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two concrete challenges: (1) soaring elderly dependency ratio straining pay-as-you-go public pensions and healthcare/long-term care systems; (2) shrinking working-age labor pool causing skilled/service worker shortages and slower GDP growth; or (3) declining municipal tax bases and school closures in rural towns."
+                    }
+                  ],
+                  "answer": "First, as the large 40–59 cohort retires while much smaller 0–19 cohorts (17.8%) enter employment, fewer tax-paying workers must fund surging public pension payouts and geriatric healthcare costs. Second, acute labor shortages in manufacturing, nursing, and logistics can slow national GDP growth and force business closures in depopulating rural provinces.",
+                  "steps": [
+                    "Challenge 1: Rising elderly dependency straining pensions and healthcare budgets.",
+                    "Challenge 2: Shrinking labor supply slowing economic growth."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe ONE pronatalist policy Verdan's parliament could adopt to raise domestic fertility, and explain ONE reason such policies often take decades—or fail—to restore replacement-level TFR (2.1).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a valid pronatalist measure (free/subsidized childcare, extended paid parental leave for both parents, family housing subsidies, child cash allowances) AND explains a realistic limitation (cultural shifts toward smaller families, persistently high housing/career costs, or 20-year lag before newborns join the labor force)."
+                    }
+                  ],
+                  "answer": "Verdan could fund universal subsidized childcare, paid shared parental leave, and housing grants for families with two or more children. However, pronatalist subsidies often struggle to lift TFR back to 2.1 when urban housing remains unaffordable or workplace norms penalize parents—and even if births rise immediately, newborns take roughly twenty years to enter the tax-paying workforce.",
+                  "steps": [
+                    "Name a concrete pronatalist policy.",
+                    "Explain a real structural or time-lag limitation."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain how targeted international immigration could help stabilize Verdan's workforce in the short term, and identify ONE social or political challenge that large-scale immigration can trigger domestically.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that admitting working-age skilled and service immigrants immediately expands the labor supply, tax base, and caregiving workforce (and slightly boosts births) WITHOUT a 20-year lag, AND identifies a realistic challenge (cultural/linguistic integration costs, housing competition, or political backlash/nativism)."
+                    }
+                  ],
+                  "answer": "Admitting working-age immigrants immediately expands Verdan's active labor force—filling shortages in healthcare, engineering, and construction—and injects payroll taxes into pension funds without waiting two decades for newborns to grow up. Domestically, rapid immigration can still provoke political backlash, cultural integration debates, or pressure on affordable urban housing.",
+                  "steps": [
+                    "Immediate labor/tax/caregiving benefit of working-age immigrants.",
+                    "One domestic political or integration challenge."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE way technological automation or robotics might partially offset Verdan's shrinking working-age population without changing its fertility rate.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that deploying industrial robotics, AI productivity tools, and automated logistics/elder-care technologies raises output per remaining worker, sustaining GDP and caregiving capacity with fewer human labor hours."
+                    }
+                  ],
+                  "answer": "Investing in factory robotics, automated warehouse logistics, and assistive elder-care technologies boosts productivity per remaining worker, enabling Verdan's smaller workforce to maintain industrial output and support elderly residents with fewer manual labor hours.",
+                  "steps": [
+                    "Connect automation/robotics to higher labor productivity per worker despite smaller cohort size."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-pe-fr3",
+              "type": "FR2S",
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS",
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION",
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES",
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ],
+              "prompt": "Refer to Stimulus 1 (Internal Structure of Metro Solis, adapted from the Latin American city model) and Stimulus 2 (Infrastructure Access & Commute Time by Zone in Metro Solis) above.",
+              "stimulusId": "hg-pe-s10",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using Stimulus 2, compare infrastructure access and average one-way commute time between the Elite Spine and Zone 4 (Periferico), citing specific numerical values.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites exact data showing stark spatial disparity: Elite Spine enjoys 96% piped water, 94% paved streets, and a 26-minute commute, whereas Zone 4 (Periferico) has only 34% piped water, 28% paved streets, and a 78-minute commute (triple the Spine's commute)."
+                    }
+                  ],
+                  "answer": "The Elite Spine enjoys near-universal services—96% piped water and 94% paved streets—with an average one-way commute of just 26 minutes. By contrast, Zone 4 (Periferico) has only 34% piped water (a 62-percentage-point deficit) and 28% paved streets, while residents endure a 78-minute one-way commute—three times longer than Elite Spine commuters.",
+                  "steps": [
+                    "Quote exact values for Elite Spine (96%, 94%, 26 min) and Periferico (34%, 28%, 78 min).",
+                    "State the sharp quantitative contrast clearly."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the spatial arrangement of residential socioeconomic status in Stimulus 1 (Metro Solis) differs from Ernest Burgess's classic North American Concentric Zone Model.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that in Burgess's model wealth generally increases outward from the CBD into affluent suburbs, whereas in the Latin American Griffin-Ford model (Metro Solis) wealth concentrates near the CBD and along the Commercial Spine/Mall while poverty intensifies outward in the peripheral squatter ring (Z4)."
+                    }
+                  ],
+                  "answer": "In Burgess's Concentric Zone Model, higher-income households move outward away from downtown toward peripheral commuter suburbs. In Metro Solis's Latin American model, affluent elites cluster near the historic CBD and along the amenity-rich Commercial Spine leading to the suburban mall, while the lowest-income residents live farthest out in the peripheral Periferico ring.",
+                  "steps": [
+                    "Contrast Burgess (wealth rises outward in all directions) vs. Griffin-Ford (wealth clusters at CBD + Spine; poverty concentrates at outer Periferico)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe ONE historical or economic process that explains the growth of the Elite Commercial Spine extending from the CBD to Suburban Mall M in Stimulus 1.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes colonial plaza-centered elite heritage followed by targeted public/private investment concentrating paved boulevards, water/sewer mains, upscale offices, cultural venues, and gated high-income residential neighborhoods along one prestigious radial corridor."
+                    }
+                  ],
+                  "answer": "Rooted in colonial urban layouts where wealthy elites lived beside the central plaza, municipal investment prioritized paved avenues, water/sewer utilities, parks, and private retail along one prestigious corridor radiating from the CBD, attracting luxury apartments and culminating in modern suburban Mall M.",
+                  "steps": [
+                    "Link historic central prestige + focused utility/boulevard investment to the linear Elite Spine."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain TWO distinct push–pull migration or housing-market processes driving rapid expansion of informal squatter settlements in Zone 4 (Periferico).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two processes: (1) rural-to-urban migration driven by mechanized/low-wage rural farming pushes and urban job pull; AND (2) high inner-city land rents/shortage of formal affordable housing pushing newcomers onto vacant or low-cost marginal peripheral land."
+                    }
+                  ],
+                  "answer": "First, agricultural mechanization and limited rural jobs push rural families toward Metro Solis in search of urban service and construction wages. Second, steep land rents near the CBD and Elite Spine combined with insufficient formal affordable housing force low-income newcomers to build informal self-help dwellings on vacant peripheral terrain.",
+                  "steps": [
+                    "Process 1: Rural push + urban employment pull.",
+                    "Process 2: Formal housing shortage and steep core rents pushing migrants to marginal fringe land."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain ONE public-health or environmental hazard faced by Zone 4 residents directly linked to the infrastructure gaps shown in Stimulus 2.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete hazard tied to 34% piped water / 28% paved streets—e.g., waterborne diseases (cholera, dysentery) from contaminated informal water sources or lack of sewers, or mudslides/flooding and dust/respiratory illness along unpaved peripheral hillside streets."
+                    }
+                  ],
+                  "answer": "With only 34% piped water access and minimal municipal sanitation, Zone 4 households face elevated rates of waterborne illnesses from untreated water and open drainage, while unpaved streets (72% unpaved) worsen seasonal flooding, erosion, and emergency-vehicle delays.",
+                  "steps": [
+                    "Cite 34% piped water or 28% paved streets.",
+                    "Connect directly to waterborne disease, flooding/landslides, or emergency access hazard."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain how Zone 3 (Zone of In Situ Accretion) in the Griffin-Ford model illustrates gradual neighborhood upgrading over time.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that as informal peripheral settlements age and gain de facto tenure security, residents gradually replace makeshift wood/tin materials with brick and concrete while lobbying city hall to extend piped water, electricity, and paved streets—transitioning slowly toward formal Zone 2 maturity."
+                    }
+                  ],
+                  "answer": "In the Zone of In Situ Accretion, older informal neighborhoods incrementally upgrade from scrap timber or corrugated metal into multi-story brick and concrete homes as families accumulate savings, secure legal land titles, and pressure municipal authorities to install piped water, electric grids, and paved roads.",
+                  "steps": [
+                    "Define in situ accretion = incremental self-built upgrading + gradual utility/tenure formalization."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Propose ONE transit or housing policy Metro Solis could implement to reduce the 78-minute commute and infrastructure gap in Zone 4 WITHOUT displacing Zone 4 residents.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a realistic non-displacing policy such as Bus Rapid Transit (BRT) or aerial cable-car transit lines directly linking Zone 4 to CBD/Spine job centers, paired with on-site slum upgrading (formalizing land titles and installing piped water/sewer mains in place rather than bulldozing homes)."
+                    }
+                  ],
+                  "answer": "Metro Solis could build dedicated Bus Rapid Transit (BRT) lanes or hillside aerial cable cars linking Zone 4 directly to CBD and Spine employment nodes—slashing commute times—while investing in on-site neighborhood upgrading (granting legal land titles and extending piped water and paved feeder paths) rather than demolishing informal homes.",
+                  "steps": [
+                    "Propose a concrete transit (BRT/cable car) or on-site upgrading/land-titling policy.",
+                    "Explain how it improves access while avoiding resident displacement."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

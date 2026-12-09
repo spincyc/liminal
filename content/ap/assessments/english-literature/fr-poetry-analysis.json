@@ -1,0 +1,144 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "fr-poetry-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Poetry Analysis Essay (Q1)",
+  "author": "elit-fr-author",
+  "directions": "This Poetry Analysis workshop contains 2 complete public-domain poems (80 minutes total; 40 minutes each—about 8 minutes close reading and 32 minutes writing). Analyze how specific poetic choices convey complex meaning rather than paraphrasing stanzas. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "stimuli": [
+    {
+      "id": "elit-fr-poetry-analysis-s1",
+      "title": "Poem 1: Edwin Arlington Robinson, 'Richard Cory' (1897)",
+      "text": "Context: Read the following poem carefully before writing your Poetry Analysis essay.\n\n[1] Whenever Richard Cory went down town,\nWe people on the pavement looked at him:\nHe was a gentleman from sole to crown,\nClean favored, and imperially slim.\n\n[5] And he was always quietly arrayed,\nAnd he was always human when he talked;\nBut still he fluttered pulses when he said,\n\"Good-morning,\" and he glittered when he walked.\n\nAnd he was rich, — yes, richer than a king, —\n[10] And admirably schooled in every grace:\nIn fine, we thought that he was everything\nTo make us wish that we were in his place.\n\nSo on we worked, and waited for the light,\nAnd went without the meat, and cursed the bread;\n[15] And Richard Cory, one calm summer night,\nWent home and put a bullet through his head."
+    },
+    {
+      "id": "elit-fr-poetry-analysis-s2",
+      "title": "Poem 2: Langston Hughes, 'The Negro Speaks of Rivers' (1921/1926)",
+      "text": "Context: Read the following lyric poem from The Weary Blues (1926) carefully before writing your Poetry Analysis essay.\n\n[1] I’ve known rivers:\n\nI’ve known rivers ancient as the world and older than the flow of human blood in human veins.\n\nMy soul has grown deep like the rivers.\n\nI bathed in the Euphrates when dawns were young.\n[5] I built my hut near the Congo and it lulled me to sleep.\nI looked upon the Nile and raised the pyramids above it.\nI heard the singing of the Mississippi when Abe Lincoln went down to New Orleans, and I’ve seen its muddy bosom turn all golden in the sunset.\n\nI’ve known rivers:\nAncient, dusky rivers.\n\n[10] My soul has grown deep like the rivers."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Poetry Analysis Essays (Q1)",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Spend about 40 minutes on each Poetry Analysis essay. Embed concise words and phrases from the poem inside commentary explaining how structure, imagery, rhythm, and irony generate meaning.",
+          "items": [
+            {
+              "id": "elit-fr-poetry-analysis-fr1",
+              "type": "POE",
+              "stimulusId": "elit-fr-poetry-analysis-s1",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION",
+                "ELIT.5.SOUND_RHYTHM_SYNTAX",
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA",
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY"
+              ],
+              "prompt": "Read Poem 1 above, Edwin Arlington Robinson's 'Richard Cory' (1897). In this poem, a speaker representing ordinary townspeople reflects on a wealthy local gentleman.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay analyzing how Robinson uses point of view, diction, rhythm, contrast, and structural irony to convey the speaker's complex view of wealth, perception, and human isolation.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Advances a defensible claim analyzing how Robinson's communal 'we' speaker, regal diction, steady rhythmic regularity, and stark final-line reversal expose the deceptive gulf between public envy and hidden inward despair."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — General Evidence & Summary (1 of 4): Summarizes the plot of 'Richard Cory'—noting townspeople envied him before he died—with minimal analysis of poetic techniques."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Details with Partial Commentary (2 of 4): Quotes concrete details ('people on the pavement', 'imperially slim', 'glittered', 'went without the meat') while offering uneven commentary that treats the ending purely as a simple moral ('money cannot buy happiness')."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Clear Line of Reasoning & Analysis (3 of 4): Explains clearly how the speaker's admiring, distanced gaze across stanzas 1–3 sets up the shocking dissonance of stanza 4, connecting specific craft choices to meaning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Craft-to-Meaning Analysis (4 of 4): Sustains cohesive craft-to-meaning analysis across all four quatrains, unpacking regal diction, anaphora ('And he was...'), biblical/economic contrast ('waited for the light', 'cursed the bread'), and flat factual cadence in the final two lines."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Illuminates nuanced complexity—recognizing that even the townspeople's admiring portrait inadvertently highlights Cory's inhuman isolation ('glittered', 'imperially slim', merely 'human when he talked'), or analyzing how calm meter intensifies the sudden violence of the closing line."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Through a distanced communal speaker, gleaming royal diction, hypnotic anaphora, and a devastating final-line turn delivered in cool, unhurried meter, Edwin Arlington Robinson's 'Richard Cory' exposes how envious onlookers turn a wealthy neighbor into a dazzling myth—blinding themselves to the crushing alienation beneath his polished surface.\n\nModel Chronological Analysis Outline:\n1. Mythologizing Distance in Stanzas 1–2: Opening with the spatial gulf between 'Whenever Richard Cory went down town' and 'We people on the pavement,' Robinson establishes an admiring yet sharply class-divided plural speaker. Diction of monarchy and gleam—'from sole to crown,' 'imperially slim,' 'glittered when he walked'—elevates Cory beyond flesh and blood into an untouchable object. Even the seemingly warm praise that he was 'always human when he talked' carries subtle irony: the townspeople are surprised to find ordinary humanity in a figure they treat like a distant monarch.\n2. Accumulating Envy and Material Privation (Stanzas 3–4, Lines 9–14): Repeating 'And he was...' in steady iambic pentameter builds a breathless inventory of perfection ('richer than a king', 'schooled in every grace') culminating in universal envy ('wish that we were in his place'). Stanza 4 pivots onto the townspeople's grueling reality: 'worked, and waited for the light, / And went without the meat, and cursed the bread.' Linking biblical staples ('light', 'bread') to bitterness shows how deeply poverty shapes their assumption that Cory's wealth equals salvation.\n3. Unflinching Ironic Reversal (Lines 15–16): Without a single change in rhythm or melodramatic exclamation, the final two lines shatter every illusion built across fourteen lines: 'one calm summer night, / Went home and put a bullet through his head.' Juxtaposing 'calm summer night' with abrupt violence strips away romantic gloss—revealing that the speaker's gaze never truly saw Cory at all, only the glitter projected onto him from the pavement.",
+                  "steps": [
+                    "Check Row A: Does your thesis move past a cliché ('money can't buy happiness') to explain HOW Robinson's poetic craft exposes deceptive perception and isolation?",
+                    "Check Subtle Craft Details: Did you analyze regal/luminous diction ('crown', 'imperially', 'glittered'), communal perspective ('We people on the pavement'), AND the chilling contrast of 'calm summer night'?",
+                    "Check Structural Irony: Did you trace how stanzas 1–3 build an idealized surface specifically so lines 15–16 detonate it without breaking meter?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elit-fr-poetry-analysis-fr2",
+              "type": "POE",
+              "stimulusId": "elit-fr-poetry-analysis-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY",
+                "ELIT.5.CLOSED_OPEN_FORMS",
+                "ELIT.5.EXTENDED_METAPHOR_CONCEIT",
+                "ELIT.8.COHESIVE_POETRY_ESSAYS"
+              ],
+              "prompt": "Read Poem 2 above, Langston Hughes's 'The Negro Speaks of Rivers' (1921, published in The Weary Blues, 1926). In this open-form lyric, a speaker links personal soulhood to four historic rivers.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay analyzing how Hughes uses open-form structure, repetition, geographic and historical allusion, and figurative imagery to construct a complex vision of ancestral identity and resilience.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Advances a defensible claim analyzing how Hughes employs free-verse cadence, liturgical refrain, sweeping river allusions across Africa, Mesopotamia, and America, and tactile sensory imagery to forge a mythic collective voice that transforms historical suffering into enduring spiritual depth."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — General Evidence & Summary (1 of 4): States broadly that Hughes writes about Black history and rivers with minimal analysis of poetic form, sound, or specific imagery."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Details with Partial Commentary (2 of 4): Quotes concrete details ('ancient as the world', 'Euphrates', 'Congo', 'Nile', 'Mississippi', 'muddy bosom turn all golden') with partial or mostly literal historical commentary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Clear Line of Reasoning & Analysis (3 of 4): Explains clearly how the poem's progression across four rivers and returning refrains construct a coherent line of reasoning linking ancestral memory to dignity and survival."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Craft-to-Meaning Analysis (4 of 4): Synthesizes open-form pacing (long Whitmanesque lines contrasting with spare, resonant refrains), bodily blood-and-river metaphor, and geographic/temporal arc seamlessly throughout."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Demonstrates nuanced insight—exploring how the singular 'I' embodies a transhistorical collective consciousness spanning millennia, or how the Mississippi's transformation from 'muddy bosom' to 'golden in the sunset' fuses the trauma of American slavery with emancipation and luminous beauty."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Harnessing expansive free-verse cadence, liturgical refrain, an intimate bodily metaphor linking rivers to human veins, and a sweeping progression from ancient cradles of civilization to the American Mississippi, Langston Hughes constructs a transhistorical speaker whose identity absorbs both ancestral majesty and the pain of bondage without losing spiritual depth.\n\nModel Chronological Analysis Outline:\n1. Mythic Scale and Bodily Kinship (Lines 1–3): Opening with a spare, meditative three-word announcement ('I've known rivers:') that expands immediately into a flowing, wide-breathed line ('ancient as the world and older than the flow of human blood in human veins'), Hughes lets open-form line length enact river currents visually and acoustically. Linking rivers directly to 'human blood in human veins' makes geography biological and intimate—preparing the solemn simile refrain 'My soul has grown deep like the rivers.'\n2. Chronological Arc of Civilization, Home, and Emancipation (Lines 4–7): The four parallel anaphoric statements ('I bathed...', 'I built...', 'I looked...', 'I heard...') trace an intentional historical journey. Moving from humanity's earliest dawn along the Euphrates, to tender shelter beside the Congo ('lulled me to sleep'), to monumental agency at the Nile ('raised the pyramids above it'), the speaker claims active authorship of world civilization before arriving at the Mississippi. Mentioning 'Abe Lincoln went down to New Orleans' anchors ancient pride directly inside American slavery and emancipation—yet rather than ending in despair, the speaker hears the river 'singing' and watches 'its muddy bosom turn all golden in the sunset,' transmuting murky grief into radiance.\n3. Circular Echo and Enduring Depth (Lines 8–10): Contracting back to hushed, short lines ('I've known rivers: / Ancient, dusky rivers'), Hughes unites darkness ('dusky') with antiquity and majesty. Repeating the closing refrain 'My soul has grown deep like the rivers' now carries the cumulative weight of four millennia—asserting an unshakeable ancestral continuity that outlasts oppression.",
+                  "steps": [
+                    "Check Row A: Does your thesis analyze Hughes's specific poetic choices (open-form pacing, refrain, river progression, sensory transformation) and their thematic effect?",
+                    "Check Form-to-Meaning Commentary: Did you explain WHY Hughes varies short meditative lines with long sweeping lines instead of just labeling the poem 'free verse'?",
+                    "Check Allusion Depth: Did you trace the deliberate progression across all four rivers—especially the pivotal shift to the Mississippi's 'muddy bosom turn all golden'?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

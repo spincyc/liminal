@@ -1,0 +1,436 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "fr-one-stimulus",
+  "kind": "fr-set",
+  "title": "Free-response workshop: One-Stimulus Free Response (Q2)",
+  "author": "hg-author",
+  "directions": "This workshop contains 3 original seven-point One-Stimulus free-response questions (FR1S, 25 minutes each = 75 minutes total, 21 raw points). Each prompt pairs an original quantitative SVG map, pyramid, or chart with seven analytical subparts (a–g). No calculator is permitted. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-fr-one-stimulus-f1",
+      "alt": "Horizontal population pyramid for Country Orelia in 2025 following a strict one-child limit enforced from 1995 to 2018 (current TFR = 1.3). Cohorts ages 30–59 form a wide bulge totaling 52.8% of total population, while cohorts ages 0–19 narrow sharply to 18.2% with visibly wider male bars than female bars (114 males per 100 females).",
+      "caption": "Question 1 Stimulus: 2025 age-sex distribution of Country Orelia."
+    },
+    {
+      "id": "hg-fr-one-stimulus-f2",
+      "alt": "Geopolitical map of Strait V between State D on the northern coast and State E on the southern coast. At its narrowest point the channel measures 18 nautical miles across, split down the center by a dashed Median Boundary (9 nm from each shore) with a bidirectional International Shipping Lane carrying 30% of regional seaborne grain and oil.",
+      "caption": "Question 2 Stimulus: Strait V maritime chokepoint separating State D and State E."
+    },
+    {
+      "id": "hg-fr-one-stimulus-f3",
+      "alt": "Grouped bar chart of Metropolitan Cedar Valley land cover in 1990 versus 2025 across a fixed 1,000 km² watershed as metro population grew 50% from 1.2M to 1.8M. Farmland fell from 520 to 290 km², Wetland/Forest fell from 240 to 150 km², Low-Density Suburbs surged from 160 to 460 km², and Dense Core grew modestly from 80 to 100 km².",
+      "caption": "Question 3 Stimulus: Land-cover change across Metropolitan Cedar Valley, 1990–2025."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-fr-one-stimulus-s1",
+      "title": "Question 1 Stimulus: Age-Sex Structure of Country Orelia (2025)",
+      "text": "Country Orelia enforced a strict antinatalist one-child limit from 1995 to 2018 before repealing the cap in 2019. Examine Orelia's 2025 population pyramid below.",
+      "figureIds": [
+        "hg-fr-one-stimulus-f1"
+      ]
+    },
+    {
+      "id": "hg-fr-one-stimulus-s2",
+      "title": "Question 2 Stimulus: Strait V Maritime Chokepoint",
+      "text": "Strait V separates coastal State D and State E and measures 18 nautical miles across at its narrowest channel. Roughly 30% of the region's seaborne grain and petroleum transits Strait V annually.",
+      "figureIds": [
+        "hg-fr-one-stimulus-f2"
+      ]
+    },
+    {
+      "id": "hg-fr-one-stimulus-s3",
+      "title": "Question 3 Stimulus: Metropolitan Cedar Valley Land-Cover Change (1990–2025)",
+      "text": "Between 1990 and 2025, Metropolitan Cedar Valley's population grew 50% (from 1.2 million to 1.8 million) inside a 1,000 km² watershed. Examine the land-cover changes below.",
+      "figureIds": [
+        "hg-fr-one-stimulus-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 75,
+          "calculator": "none",
+          "directions": "Answer all three free-response questions in 75 minutes (suggested pace: 25 minutes per question). Each question has seven subparts (a–g) worth 1 raw point each (21 raw points total). No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-fr-one-stimulus-fr1",
+              "type": "FR1S",
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION",
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ],
+              "prompt": "Refer to the 2025 population pyramid of Country Orelia above.",
+              "stimulusId": "hg-fr-one-stimulus-s1",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify TWO distinctive visual anomalies visible in Country Orelia's 2025 population pyramid and link each directly to the 1995–2018 one-child policy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies (1) the abrupt sharp inward shelf/narrowing below age 30 (cohorts born after 1995 drop from 17.8% in ages 30–39 down to 11.6% in 20–29, 9.8% in 10–19, and 8.4% in 0–9) AND (2) the visibly imbalanced male-heavy sex ratio in youth cohorts 0–19 (114 males per 100 females)."
+                    }
+                  ],
+                  "answer": "First, there is a sharp inward step below age 30 (cohorts born after the 1995 cap took effect drop sharply from 17.8% at ages 30–39 to just 8.4% at ages 0–9). Second, the 0–19 bars skew noticeably wider on the male side (114 males per 100 females), reflecting cultural son preference under strict birth caps.",
+                  "steps": [
+                    "Point 1: Sharp inward drop for cohorts under age 30 (born 1995+).",
+                    "Point 2: Male-heavy sex ratio imbalance (114 M / 100 F) in ages 0–19."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE economic reason Orelia's government originally enacted an antinatalist policy in 1995.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that policymakers sought to slow rapid Stage 2/3 population growth so limited public budgets, food supply, housing, and capital could be concentrated on per-capita industrial investment and poverty reduction."
+                    }
+                  ],
+                  "answer": "Policymakers feared rapid population growth would overwhelm food supplies, schools, and municipal budgets, so they restricted births to lower youth dependency ratios and channel household and state savings into industrial capital investment.",
+                  "steps": [
+                    "Connect antinatalist goal to curbing rapid growth and lifting per-capita investment."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE social consequence of the skewed youth sex ratio (114 males per 100 females) in Orelia as the 0–19 cohort enters adulthood.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a realistic demographic/social effect such as a marriage squeeze (surplus young men unable to find partners, especially in poorer rural districts), further suppressing future birth rates, or elevated demand for cross-border marriage migration."
+                    }
+                  ],
+                  "answer": "As the 0–19 cohorts reach marriageable age, a surplus of millions of young men relative to young women creates a severe marriage squeeze—especially in lower-income rural provinces—which further depresses future birth rates and can fuel social instability or cross-border marriage migration.",
+                  "steps": [
+                    "Link 114 M / 100 F imbalance to marriage squeeze and further depressed future births."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why Orelia's 0–9 cohort (8.4%) remained even SMALLER than its 10–19 cohort (9.8%) even though the government repealed the one-child limit in 2019.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that once urbanization, high housing/education costs, female higher education/careers, and smaller-family norms become entrenched—combined with a smaller 20–29 female cohort of childbearing age—repealing a legal cap alone rarely rebounds fertility rapidly."
+                    }
+                  ],
+                  "answer": "By 2019, rapid urbanization, expensive apartments and tutoring, expanded female higher education and careers, and deeply rooted one-child social norms kept desired family size low (TFR = 1.3), compounded by a shrinking cohort of women in their twenties.",
+                  "steps": [
+                    "Cite economic costs, female careers, small-family norms, and smaller childbearing cohort."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Predict the major fiscal and labor-market challenge Orelia will face in 2045 as the 52.8% working-age bulge (currently ages 30–59) moves into ages 50–79.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Predicts an acute elderly-dependency surge ('4-2-1' burden) where tiny post-1995 working cohorts (18.2% currently ages 0–19) must fund pensions, eldercare, and healthcare for a massive retiring wave while factories face severe worker shortages."
+                    }
+                  ],
+                  "answer": "By 2045, the massive 52.8% bulge (ages 30–59 today) will enter retirement while the narrow 18.2% youth base supplies far fewer new workers, creating a severe elderly dependency surge that strains public pensions, eldercare, and manufacturing labor supply.",
+                  "steps": [
+                    "Shift 2025 ages 30–59 forward 20 years -> retirement wave vs. tiny incoming youth cohort."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE effect Orelia's upcoming workforce contraction could have on its position in the global manufacturing supply chain.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that shrinking supplies of young factory workers will push domestic assembly wages higher, prompting labor-intensive footloose apparel/electronics assembly to shift offshore to younger Stage 2–3 countries while pressuring Orelia to upgrade toward robotics and quaternary innovation."
+                    }
+                  ],
+                  "answer": "A shrinking pool of young assembly workers will drive Orelia's manufacturing wages upward, causing labor-intensive export factories to relocate to younger, lower-wage countries while pushing Orelia to automate production and climb into higher-value tech and R&D sectors.",
+                  "steps": [
+                    "Link shrinking youth labor -> rising wages -> offshoring of routine assembly + push to automate/upgrade."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Describe ONE pronatalist OR structural policy Orelia's government could enact today to cushion its 2045 aging crisis.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete measure such as gradually raising the statutory retirement age, subsidizing universal daycare and family housing to lower child-rearing costs, investing in industrial robotics/eldercare automation, or opening skilled working-age immigration visas."
+                    }
+                  ],
+                  "answer": "Orelia could gradually raise its statutory retirement age to keep healthy older workers in the tax base, pair public daycare and housing subsidies with workplace parental protections, and invest heavily in industrial automation and assisted eldercare.",
+                  "steps": [
+                    "Name one realistic policy (retirement age, daycare/housing subsidies, automation, or immigration) and link to 2045 resilience."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-fr-one-stimulus-fr2",
+              "type": "FR1S",
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS",
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS",
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ],
+              "prompt": "Refer to the maritime map of Strait V separating State D and State E above.",
+              "stimulusId": "hg-fr-one-stimulus-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define the geopolitical term chokepoint and explain why Strait V qualifies as one using evidence from the stimulus.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines chokepoint (a narrow strategic sea passage or canal through which high volumes of global trade/energy must pass and which can be blocked easily) AND cites Strait V's narrow 18 nm width carrying 30% of regional seaborne grain and oil."
+                    }
+                  ],
+                  "answer": "A chokepoint is a narrow strategic waterway carrying heavy commercial or energy shipping that is highly vulnerable to blockade or disruption. Strait V qualifies because its channel narrows to just 18 nautical miles yet carries 30% of the region's seaborne grain and petroleum.",
+                  "steps": [
+                    "Define chokepoint.",
+                    "Cite 18 nm width and 30% regional grain/oil traffic."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why State D and State E cannot each claim a full 12-nautical-mile Territorial Sea across Strait V, and state where UNCLOS places their maritime boundary.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that two 12 nm claims require at least 24 nm of sea width; since Strait V is only 18 nm wide, their territorial claims overlap by 6 nm, so UNCLOS applies the equidistance (median-line) principle splitting sovereignty at 9 nm from each coast."
+                    }
+                  ],
+                  "answer": "Two full 12 nm territorial seas require 24 nm of separation, exceeding Strait V's 18 nm width by 6 nm. Under UNCLOS, opposing coastal states closer than 24 nm divide the channel along an equidistant median line—placing the boundary 9 nm from State D and 9 nm from State E.",
+                  "steps": [
+                    "Show 12 + 12 = 24 nm > 18 nm.",
+                    "Apply UNCLOS median line: 18 / 2 = 9 nm from each shore."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the UNCLOS legal principle of 'transit passage' protects international shipping lanes running through Strait V.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that transit passage guarantees commercial and naval vessels (and aircraft) of all nations continuous, expeditious, unimpeded passage through narrow international straits overlapped by territorial seas—barring State D or State E from arbitrarily closing or tolling peaceful transit."
+                    }
+                  ],
+                  "answer": "Because Strait V connects major sea corridors for international navigation, UNCLOS's transit-passage regime guarantees merchant vessels of all nations continuous, unimpeded passage across the overlapping territorial seas, preventing State D or State E from legally closing the lane or imposing arbitrary tolls.",
+                  "steps": [
+                    "Define transit passage through international straits.",
+                    "State how it protects global merchant shipping from unilateral closure."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify ONE real-world international maritime chokepoint analogous to Strait V and describe its global economic significance.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a real-world strait or canal (e.g., Strait of Hormuz, Strait of Malacca, Bab el-Mandeb, Turkish Straits/Bosporus, Strait of Gibraltar, Suez Canal, or Panama Canal) AND accurately describes the key trade/energy flow passing through it."
+                    }
+                  ],
+                  "answer": "The Strait of Malacca between Malaysia/Singapore and Indonesia is a prime real-world chokepoint: roughly one-quarter to one-third of global maritime container and energy trade connecting East Asia with the Indian Ocean, Middle East, and Europe funnels through its narrow channel.",
+                  "steps": [
+                    "Name one real-world chokepoint accurately.",
+                    "Describe its concrete global shipping or energy role."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain TWO distinct global or regional economic impacts that would unfold if armed conflict between State D and State E temporarily closed Strait V for two months.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two concrete impacts: (1) sharp regional spikes in grain and fuel prices causing inflation and food insecurity; (2) longer detours raising ocean freight costs, transit times, and maritime insurance premiums; or (3) factory shutdowns in distant states relying on post-Fordist just-in-time deliveries."
+                    }
+                  ],
+                  "answer": "First, blocking 30% of regional seaborne grain and oil would trigger immediate spikes in food and energy prices, straining import-dependent cities. Second, rerouting tankers and container ships around much longer sea detours would hike fuel and marine-insurance costs while stalling distant factories dependent on just-in-time deliveries.",
+                  "steps": [
+                    "Impact 1: Commodity/food/fuel price spikes.",
+                    "Impact 2: Longer detours, higher shipping insurance, or JIT factory delays."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE way a supranational organization or multilateral naval coalition could help keep Strait V open and stable.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a realistic multilateral role such as UNCLOS arbitration/diplomatic mediation over median-line boundaries, joint multinational naval freedom-of-navigation escorts deterring unilateral closure, or regional trade-bloc security treaties tying State D and State E to shared customs revenues."
+                    }
+                  ],
+                  "answer": "A supranational body or multilateral coalition can mediate median-line disputes under UNCLOS tribunals, conduct joint naval freedom-of-navigation patrols to deter unilateral blockades, and anchor both coastal states inside regional trade agreements that penalize shipping disruption.",
+                  "steps": [
+                    "Identify multilateral diplomatic mediation, UNCLOS tribunal, or joint maritime patrols."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Describe ONE overland infrastructure strategy neighboring landlocked or import-dependent countries might invest in to reduce their long-term vulnerability to Strait V disruptions.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes building alternative overland oil/gas pipelines, cross-border freight rail corridors, deepwater bypass ports outside the strait, or strategic domestic grain/energy storage reserves."
+                    }
+                  ],
+                  "answer": "Import-dependent neighbors can build overland oil pipelines and cross-border freight rail links bypassing Strait V toward alternate deepwater ports, paired with strategic domestic grain and fuel storage reserves to cushion temporary shipping interruptions.",
+                  "steps": [
+                    "Name overland bypass pipelines/rail or strategic storage reserves."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-fr-one-stimulus-fr3",
+              "type": "FR1S",
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION",
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ],
+              "prompt": "Refer to the land-cover chart for Metropolitan Cedar Valley (1990 vs. 2025) above.",
+              "stimulusId": "hg-fr-one-stimulus-s3",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the exact percentage growth in Low-Density Suburban land area in Metropolitan Cedar Valley from 1990 to 2025, and compare it directly with the metro's 50% population growth.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates (460 − 160) / 160 × 100 = 300 / 160 × 100 = +187.5% growth in Low-Density Suburban area and notes that suburban land area expanded more than 3.7 times faster than total population (+50%), demonstrating classic low-density urban sprawl."
+                    }
+                  ],
+                  "answer": "Low-density suburban area jumped from 160 km² in 1990 to 460 km² in 2025—an increase of 300 km², or +187.5%. Because suburban land consumption grew nearly four times faster than population (+50%), Cedar Valley experienced severe low-density urban sprawl.",
+                  "steps": [
+                    "Compute (460 − 160) / 160 × 100 = +187.5%.",
+                    "Compare +187.5% suburban area growth vs. +50% population growth."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain TWO socioeconomic or policy drivers that commonly cause North American metropolitan areas like Cedar Valley to expand predominantly as low-density suburbs rather than dense core housing.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two concrete drivers: (1) exclusionary single-family large-lot zoning restricting apartments/duplexes; (2) subsidized suburban highways/beltways and cheap automobile travel lowering commute friction; (3) cheaper peripheral greenfield land prices; or (4) consumer preferences for private yards and suburban school districts."
+                    }
+                  ],
+                  "answer": "First, exclusionary single-family zoning in outer municipalities prohibits apartments and duplexes, forcing residential growth onto large private lots. Second, public investment in outer commuter highways combined with cheaper greenfield land rents encouraged developers to build sprawling auto-dependent subdivisions instead of urban infill.",
+                  "steps": [
+                    "Driver 1: Exclusionary zoning or cheaper peripheral greenfield land.",
+                    "Driver 2: Highway expansion and automobile dependence."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using exact data from the chart, describe the impact of Cedar Valley's suburban expansion on local agricultural land AND natural ecosystems between 1990 and 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites exact area losses: Farmland shrank by 230 km² (from 520 to 290 km², a 44% loss) and Wetland/Forest shrank by 90 km² (from 240 to 150 km², a 37.5% loss) to supply the 320 km² of newly urbanized land."
+                    }
+                  ],
+                  "answer": "Between 1990 and 2025, Cedar Valley lost 230 km² of farmland (falling 44% from 520 to 290 km²) and 90 km² of wetlands and forests (falling 37.5% from 240 to 150 km²)—converting nearly one-third of the entire watershed into paved low-density subdivisions and roads.",
+                  "steps": [
+                    "Quote Farmland: 520 -> 290 km² (−230 km²).",
+                    "Quote Wetland/Forest: 240 -> 150 km² (−90 km²)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain TWO environmental consequences of replacing 90 km² of wetlands and forests and 230 km² of farmland with impervious low-density suburbs.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two distinct ecological impacts: (1) increased stormwater runoff and urban flash flooding from lost wetland absorption and expanded impervious pavement; (2) higher per-capita vehicle carbon emissions and smog from longer auto commutes; (3) habitat fragmentation/biodiversity loss; or (4) stronger urban heat-island warming."
+                    }
+                  ],
+                  "answer": "First, paving over 90 km² of wetlands and forests destroys natural flood-sponge absorption and increases impervious asphalt, intensifying downstream flash flooding and polluted runoff. Second, dispersing 1.8 million residents across 460 km² of car-dependent suburbs lengthens daily drives, driving up per-capita carbon emissions and ground-level ozone pollution.",
+                  "steps": [
+                    "Consequence 1: Stormwater runoff / flash flooding / habitat loss.",
+                    "Consequence 2: Auto carbon emissions / air pollution / urban heat island."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain ONE municipal fiscal challenge Cedar Valley faces as a result of spreading public services across 460 km² of low-density suburbs.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that low-density sprawl drastically raises per-household costs to build and maintain sprawling miles of paved roads, water/sewer mains, electrical grids, school bus routes, and fire/police coverage—often exceeding suburban property tax revenue long-term."
+                    }
+                  ],
+                  "answer": "Spreading residents thinly across 460 km² forces municipalities to construct and maintain far more kilometers of paved roads, water pipes, sewer lines, and emergency service stations per taxpayer, creating long-term infrastructure maintenance deficits.",
+                  "steps": [
+                    "Connect low density to steep per-capita road, utility, and emergency service maintenance costs."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain how establishing an Urban Growth Boundary (greenbelt) paired with infill upzoning in the 100 km² Dense Core could redirect Cedar Valley's future growth sustainably.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that an urban growth boundary legally protects the remaining 290 km² of farmland and 150 km² of wetlands from further paving, while upzoning the Dense Core for mixed-use transit-oriented infill absorbs new residents vertically without fueling extreme housing shortages."
+                    }
+                  ],
+                  "answer": "An Urban Growth Boundary legally shields Cedar Valley's remaining 290 km² of farmland and 150 km² of wetlands from further paving, while upzoning the 100 km² Dense Core for walkable mixed-use apartments around transit stops absorbs future population growth compactly and keeps housing supply expanding.",
+                  "steps": [
+                    "Growth boundary protects remaining 290 km² farmland + 150 km² wetlands.",
+                    "Upzoning the 100 km² core provides compact transit housing supply."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE potential negative economic side effect of enacting an Urban Growth Boundary if Cedar Valley fails to allow denser infill housing inside the boundary.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that restricting outward land supply without allowing upward multi-family infill creates an artificial housing shortage inside the boundary, driving home prices and rents sharply upward and pricing out lower-income working families (or pushing leapfrog sprawl beyond the greenbelt)."
+                    }
+                  ],
+                  "answer": "If Cedar Valley restricts outward suburban building without upzoning for apartments inside the boundary, constrained housing supply against steady population demand drives up home prices and rents sharply, reducing affordability and potentially sparking even longer-commute 'leapfrog' subdivisions outside the greenbelt.",
+                  "steps": [
+                    "Link fixed land boundary + unchanged low-density core zoning -> tight housing supply -> soaring prices or leapfrog sprawl."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

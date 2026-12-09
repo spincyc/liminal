@@ -1,0 +1,210 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Industrialization and Its Effects (c. 1815–1914)",
+  "author": "eh-review-author",
+  "summary": "Retrieval-first review of AP® European History Unit 6: Britain's industrial lead vs. continental catch-up, First and Second Industrial Revolutions, urban class and gender transformations, competing nineteenth-century ideologies, and the Revolutions of 1848.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these four cold recall checks from memory before reading the tables and models below. Every missed check points straight to the review section you should study."
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "List four structural advantages explaining why the First Industrial Revolution began in Great Britain rather than France or Eastern Europe.",
+          "hint": "Think geology/resources, transport, financial institutions, and agricultural/market unity.",
+          "answer": "Britain combined abundant accessible coal near iron ore, navigable rivers/canals and coastal ports, deep private capital markets backed by the Bank of England and stable parliamentary property law, a unified national market without internal tolls, and Agricultural Revolution surpluses supplying free mobile labor.",
+          "steps": [
+            "Include physical geography (coal/iron + waterways).",
+            "Include institutional/economic factors (Bank of England credit, unified tariff-free market, agricultural productivity)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast First Industrial Revolution technologies and financing (Britain) with Second Industrial Revolution technologies and continental state-backed catch-up (Germany, Russia).",
+          "hint": "Textiles/iron/private entrepreneurs vs. steel/chemicals/electricity + universal banks, Zollverein tariffs, and state railways.",
+          "answer": "Britain's First Industrial Revolution centered on cotton textiles, coal, iron, and steam financed largely by private entrepreneurs, whereas the Second Industrial Revolution linked university science directly to steel, synthetic chemicals, and electrical grids—with latecomers like Germany and Russia relying heavily on Zollverein/protective tariffs, investment banks (Deutsche Bank, Credit Mobilier), and state-backed railways.",
+          "steps": [
+            "Contrast core industries (textiles/steam vs. steel/chemicals/electricity).",
+            "Contrast financing role (private British firms vs. continental banks, tariffs, and state rail guarantees)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u6-c3",
+          "see": "what-to-know",
+          "prompt": "Distinguish nineteenth-century conservatism, classical liberalism, utopian socialism, and Marxism on private property and the role of the state.",
+          "hint": "Anchor each to a named thinker: Burke/Metternich, Mill/Ricardo, Owen/Blanc, Marx/Engels.",
+          "answer": "Conservatives (Burke, Metternich) defended monarchy, established churches, and landed hierarchy; classical liberals favored constitutional liberty, property rights, and laissez-faire (later broadened by J. S. Mill); utopian socialists (Owen, Blanc) proposed cooperative communities or state workshops peacefully; Marx and Engels predicted inevitable violent proletarian revolution abolishing private industrial capital.",
+          "steps": [
+            "Define each of the four 'isms' cleanly with at least one representative thinker."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u6-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain two major reasons why the continent-wide Revolutions of 1848 failed to establish lasting liberal constitutional regimes across France, Germany, and Austria.",
+          "hint": "Focus on the class split (June Days) and the ethnic-nationality split (Habsburg/Frankfurt).",
+          "answer": "First, once absolute monarchs retreated, middle-class property owners feared radical urban workers' socialist demands (triggering the bloody June Days in Paris and driving conservatives back to order); second, competing German, Hungarian, Czech, and Italian nationalisms fractured revolutionary coalitions, allowing royal Austrian, Prussian, and Russian armies to crush each uprising.",
+          "steps": [
+            "Identify the bourgeois-vs.-worker class rift (Paris June Days).",
+            "Identify rival ethnic nationalisms inside Austria/Germany + loyal conservative armies."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 6 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-review-u6-c5",
+          "see": "worked-examples",
+          "prompt": "How did Victorian 'separate spheres' ideology affect middle-class women differently from working-class women between 1830 and 1890?",
+          "hint": "Contrast bourgeois domestic guardianship with continuing economic necessity among working-class families.",
+          "answer": "Rising industrial incomes allowed middle-class families to adopt the ideal of male breadwinners and homemaking wives supervising domestic servants, whereas working-class women—even after the 1842 Mines Act and 1847 Ten Hours Act—frequently still had to earn low-paid wages in garment sweatshops, domestic service, or home piecework to keep families fed.",
+          "steps": [
+            "Contrast the middle-class domestic ideal with working-class economic survival realities."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u6-c6",
+          "see": "traps-and-models",
+          "prompt": "Why did Great Britain and Russia stand at opposite ends of Europe yet BOTH avoid armed revolutions in 1848?",
+          "hint": "Contrast British gradual parliamentary concessions (1832/1846) with Tsarist autocratic repression and tiny urban classes.",
+          "answer": "Great Britain avoided revolution through flexible parliamentary concessions—the 1832 Reform Act enfranchising the industrial middle class and the 1846 Corn Laws repeal lowering bread prices—that isolated Chartist radicals; Tsarist Russia avoided revolution for the opposite reason, because harsh police autocracy under Nicholas I and an overwhelmingly rural serf population lacked a large liberal urban bourgeoisie.",
+          "steps": [
+            "Explain Britain's reformist safety valve (1832 + 1846).",
+            "Contrast directly with Russia's repressive autocracy and rural serf society."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Industrial stages, urban class shifts, ideologies, and 1848",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing nineteenth-century industrial trajectories and competing political ideologies.",
+          "head": [
+            "Development / Ideology",
+            "Key Figures / Anchors",
+            "Core Claims & Outcomes"
+          ],
+          "rows": [
+            [
+              "First Industrial Rev. (1760–1850)",
+              "Britain: cotton, coal, Watt steam engine, iron, early railways",
+              "Private capital, shallow coal, waterways; factory clock discipline & Manchester slums"
+            ],
+            [
+              "Second Industrial Rev. (1870–1914)",
+              "Germany/Britain/U.S.: Bessemer steel, chemicals, electricity, oil",
+              "Lab-industry fusion, universal banks, protective tariffs; Germany surpassed Britain in steel"
+            ],
+            [
+              "Urban Social & Gender Shift",
+              "Sadler Report (1832), Factory Act (1833), Mines Act (1842), Chadwick",
+              "Bourgeoisie vs. proletariat, Victorian 'separate spheres,' sewers & Haussmann's Paris"
+            ],
+            [
+              "Classical Liberalism",
+              "Smith, Ricardo, Malthus -> J. S. Mill (On Liberty, 1859)",
+              "Constitutions, free markets, propertied voting -> Mill widened to women & social reform"
+            ],
+            [
+              "Socialism & Marxism",
+              "Owen, Fourier, Louis Blanc -> Marx & Engels (1848), Bakunin",
+              "Utopian model communities vs. Marxist class-struggle revolution vs. anarchist statelessness"
+            ],
+            [
+              "1848 Revolutions vs. Britain",
+              "Paris June Days, Frankfurt Parliament, Habsburg revolts; UK 1832/1846",
+              "Class/ethnic rifts doomed 1848 liberals (Habsburg serfdom stayed ended); UK avoided revolt via reform"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 6 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming the 1848 Revolutions left zero lasting historical changes behind.",
+          "fix": "Serfdom remained permanently abolished across the Austrian Empire, France kept universal male suffrage, Piedmont kept its liberal constitution (Statuto), and liberals learned that pragmatic Realpolitik—not speeches alone—would shape unification."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing nineteenth-century 'classical liberalism' with twentieth-century welfare-state 'modern liberalism.'",
+          "fix": "Early 1800s classical liberals prized minimal government, laissez-faire free trade, and property qualifications for voting—only gradually shifting toward social reform under J. S. Mill and New Liberals after 1860–1906."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence analyzing nineteenth-century urban public-health reform:",
+          "text": "Prompted by Edwin Chadwick's 1842 sanitary inquiry and scientifically validated by John Snow's cholera map and Pasteur's germ theory, late nineteenth-century European municipalities built underground sewers, clean water mains, and Haussmann-style boulevards that sharply lowered urban epidemic mortality."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 6 reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain how Prussia's 1834 Zollverein and Friedrich List's economic nationalism laid crucial groundwork for German industrial and political power.",
+          "answer": "By abolishing internal tariffs across most German states while keeping protective external duties against mature British factories—and deliberately excluding Austria—the Zollverein integrated German railway construction, lowered regional trade costs, and aligned German states' economic future with Berlin decades before Bismarck's 1871 unification.",
+          "steps": [
+            "Explain the Zollverein's internal free trade + external infant-industry protection.",
+            "Connect economic integration excluding Austria directly to Prussian leadership."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 course plan",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Take Unit 6 test (15 MC + 2 SAQs)",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Practice exam B (includes 1815–1890 Industrialization DBQ)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Unit 7 review: Nationalism, Modernism & Imperialism",
+              "ref": "guide:review-u7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

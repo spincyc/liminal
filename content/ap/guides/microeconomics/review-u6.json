@@ -1,0 +1,199 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Market Failure and the Role of Government",
+  "author": "mic-review-author",
+  "summary": "Retrieval-first review of Unit 6 for AP® Microeconomics: positive and negative production/consumption externalities, Pigouvian taxes and subsidies, Coase theorem, rivalry/excludability four-way goods matrix, asymmetric information (adverse selection vs. moral hazard), antitrust, Lorenz curves, Gini coefficients, and tax progressivity.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "mic-review-u6-g1",
+      "alt": "Lorenz curve passing through (20, 5), (40, 15), (60, 30), and (80, 50) below the dashed 45-degree Equality line, with the region between the lines shaded and labeled Area A and the region beneath the curve labeled Area B.",
+      "caption": "Lorenz curve geometry: Gini coefficient = Area A / (Area A + Area B)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all checks from memory on scratch paper before revealing answers."
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "For all four externality cases (negative production, positive production, negative consumption, positive consumption), state which curve separates (MSC vs. MPC or MSB vs. MPB), whether the unregulated market overproduces or underproduces, and the Pigouvian correction.",
+          "hint": "Production externalities split COST curves; consumption externalities split BENEFIT curves.",
+          "answer": "Negative production: MSC > MPC, overproduction (Q_m > Q_s), Pigouvian tax = MEC. Positive production: MSC < MPC, underproduction (Q_m < Q_s), Pigouvian subsidy = MEB. Negative consumption: MSB < MPB, overconsumption (Q_m > Q_s), Pigouvian tax = MEC. Positive consumption: MSB > MPB, underconsumption (Q_m < Q_s), Pigouvian subsidy = MEB.",
+          "steps": [
+            "Negative = too much output → tax; Positive = too little output → subsidy.",
+            "Production splits MC curves; consumption splits MB curves."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "Fill out the 2×2 goods classification table using rivalry and excludability (private goods, club goods, common resources, pure public goods), name the market failure for public goods vs. common resources, and state how MSB is found for a pure public good.",
+          "hint": "Horizontal summation is for private goods; how do you add benefits when everyone enjoys the SAME unit simultaneously?",
+          "answer": "Rival + Excludable = Private; Non-rival + Excludable = Club (artificially scarce); Rival + Non-excludable = Common resource (tragedy of the commons); Non-rival + Non-excludable = Pure public good (free-rider problem). Public-good MSB is found by VERTICALLY summing individual marginal benefits.",
+          "steps": [
+            "Map all four quadrants cleanly.",
+            "Link public goods to free riding and vertical MB summation; common resources to overuse/tragedy of the commons."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u6-c3",
+          "see": "model-wording-and-traps",
+          "prompt": "Distinguish adverse selection from moral hazard, give one concrete example of each, and explain how signaling or deductibles mitigate them.",
+          "hint": "Separate hidden TYPE before signing a contract from hidden ACTION after signing a contract.",
+          "answer": "Adverse selection is hidden pre-contract information about quality/risk (e.g., lemons in used cars or sick buyers dominating insurance), mitigated by signaling (warranties, degrees) or screening (inspections). Moral hazard is hidden post-contract risk-taking after someone else bears losses (e.g., careless driving with full insurance), mitigated by deductibles and copays.",
+          "steps": [
+            "Adverse selection = pre-contract hidden type; moral hazard = post-contract hidden action."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u6-c4",
+          "see": "what-to-know",
+          "prompt": "Define the Gini coefficient in terms of Lorenz areas A and B, state its extreme values (0 and 1), and distinguish progressive, proportional, and regressive taxes by how the AVERAGE tax rate changes with income.",
+          "hint": "Never judge progressivity by total dollars paid—always divide tax paid by income.",
+          "answer": "Gini = A / (A + B), ranging from 0 (perfect equality along the 45-degree line) to 1 (one household owns 100% of income). Progressive: average tax rate rises with income (lowers Gini); Proportional: constant average rate (Gini unchanged); Regressive: average rate falls with income (raises Gini).",
+          "steps": [
+            "Average tax rate = Tax ÷ Income.",
+            "Progressive narrows inequality (inward Lorenz shift); regressive widens it (outward Lorenz shift)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-checks",
+      "title": "Applied Unit 6 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "mic-review-u6-c5",
+          "see": "worked-examples",
+          "prompt": "A negative production externality has MPB = MSB = 60 − Q, MPC = 10 + Q, and MSC = 22 + Q. Find Q_m, Q_s, the Pigouvian tax, and unregulated DWL.",
+          "hint": "Equate MPB = MPC for Q_m, MSB = MSC for Q_s, and take MEC = 22 − 10 = $12.",
+          "answer": "Q_m = 25, Q_s = 19, Pigouvian tax = $12/unit, and unregulated DWL = $36.",
+          "steps": [
+            "Private: 60 − Q = 10 + Q → Q_m = 25 (P_m = $35).",
+            "Social: 60 − Q = 22 + Q → Q_s = 19 (P_s = $41).",
+            "MEC = $12 → DWL = 0.5 × $12 × (25 − 19) = $36."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u6-c6",
+          "see": "model-wording-and-traps",
+          "prompt": "In a town, a household earning $30,000 pays $3,600 in local taxes and a household earning $90,000 pays $8,100 in local taxes. Classify the tax and explain how it affects the town's Gini coefficient.",
+          "hint": "Compute each household's tax as a percentage of income before deciding.",
+          "answer": "Regressive: the $30,000 household pays 12% ($3,600/$30,000) while the $90,000 household pays 9% ($8,100/$90,000). A regressive tax bows the Lorenz curve outward and INCREASES the Gini coefficient.",
+          "steps": [
+            "Low income rate = 12% > high income rate = 9% → regressive despite higher dollar tax ($8,100 > $3,600).",
+            "Regressive tax increases after-tax inequality → higher Gini."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mic-review-u6-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Coase theorem conditions",
+          "text": "Private bargaining resolves externalities efficiently without taxes or regulations whenever (1) property rights are clearly defined and enforceable, and (2) transaction/bargaining costs are very low—regardless of which party initially holds the property right."
+        },
+        {
+          "type": "table",
+          "caption": "Four-way classification of goods by rivalry and excludability",
+          "head": [
+            "Classification",
+            "Excludable",
+            "Non-excludable"
+          ],
+          "rows": [
+            [
+              "Rivalrous",
+              "Private goods (clothing, coffee)",
+              "Common resources (wild fish, shared aquifers → tragedy of the commons)"
+            ],
+            [
+              "Non-rivalrous",
+              "Club goods (streaming, uncongested toll road)",
+              "Pure public goods (national defense, lighthouses → free-rider problem)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Classifying a tax as 'progressive' merely because higher-income earners pay more total dollars.",
+          "fix": "Always compare AVERAGE tax rates (Tax ÷ Income). Even a regressive sales tax often collects more total dollars from rich families while taking a smaller percentage of their income."
+        },
+        {
+          "type": "trap",
+          "text": "Using a lump-sum tax on a polluting firm to correct a negative production externality.",
+          "fix": "A lump-sum tax shifts ATC only and leaves MPC unchanged (output stays at Q_m); correcting an externality requires a PER-UNIT Pigouvian tax equal to marginal external cost so MPC shifts up to MSC."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a per-unit Pigouvian subsidy restores allocative efficiency in a market with a positive consumption externality.",
+          "text": "Because private buyers ignore external spillover benefits (MSB > MPB), the unregulated market underconsumes at Q_m < Q_s. A per-unit Pigouvian subsidy equal to the marginal external benefit shifts effective private demand upward from MPB to MSB, expanding equilibrium quantity to Q_s where MSB = MSC and eliminating deadweight loss."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A country's Lorenz curve passes through (0, 0), (20, 5), (40, 15), (60, 30), (80, 50), and (100, 100). Calculate the income share of the richest 20% and the exact Gini coefficient.",
+          "answer": "Richest 20% earn 50% of national income; exact Gini coefficient = 0.40.",
+          "steps": [
+            "Bottom 80% earn 50% (at x = 80, y = 50), so richest 20% earn 100% − 50% = 50%.",
+            "Sum trapezoid areas under Lorenz curve (width 0.20 each): 0.20 × [(0+0.05)/2 + (0.05+0.15)/2 + (0.15+0.30)/2 + (0.30+0.50)/2 + (0.50+1.00)/2] = 0.20 × (0.025 + 0.10 + 0.225 + 0.40 + 0.75) = 0.20 × 1.50 = 0.30 (Area B).",
+            "Area A = 0.50 − 0.30 = 0.20 → Gini = 0.20 / 0.50 = 0.40."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 course plan",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Take Unit 6 test",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "FR workshop: Factor Markets and Market Failure",
+              "ref": "guide:fr-factor-markets-and-market-failure"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

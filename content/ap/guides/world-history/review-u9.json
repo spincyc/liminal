@@ -1,0 +1,213 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u9",
+  "kind": "unit-review",
+  "unitId": "u9",
+  "title": "Unit 9 review: Globalization (c. 1900–Present)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 9: digital, medical, energy, and Green Revolution technologies; global disease and environmental change; free-market deregulation, China/Asian Tigers, and regional blocs; global human rights and multidirectional culture; and anti-globalization resistance.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 9 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u9-c1",
+          "see": "what-to-know",
+          "prompt": "Name four twentieth-century technological breakthroughs in agriculture, medicine, shipping, and communications that reshaped global living standards.",
+          "hint": "Think Green Revolution/Haber-Bosch, vaccines/antibiotics/birth control, shipping containers, and internet/mobile phones.",
+          "answer": "Green Revolution dwarf hybrids plus synthetic nitrogen fertilizers multiplied global grain harvests; antibiotics, WHO vaccines (smallpox eradication), and oral birth control extended lifespans and women's autonomy; standardized shipping containers slashed freight costs; and satellites, fiber optics, and smartphones enabled instant planetary communication.",
+          "steps": [
+            "Anchor one concrete breakthrough in each of the four domains."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u9-c2",
+          "see": "what-to-know",
+          "prompt": "Explain how Deng Xiaoping's China (post-1978), the 'Asian Tigers' (South Korea, Taiwan, Singapore, Hong Kong), and post-1991 India each integrated into the global economy.",
+          "hint": "Compare Special Economic Zones, export-led industrial Tigers, and Bengaluru software/service exports.",
+          "answer": "Deng dismantled Maoist communes and opened coastal Special Economic Zones (Shenzhen) to multinational manufacturing; the Asian Tigers paired strong schooling with export electronics and shipping; and post-1991 India deregulated markets to build a huge English-speaking software and technical-service export industry.",
+          "steps": [
+            "Identify the distinct global export niche of China, the Asian Tigers, and India."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u9-c3",
+          "see": "what-to-know",
+          "prompt": "Identify three international human-rights or social equality milestones since 1948 across different world regions.",
+          "hint": "Recall the 1948 UDHR, India's 1950 abolition of untouchability, South Africa's 1994 end of apartheid, or global women's suffrage/leadership.",
+          "answer": "The 1948 UN Universal Declaration of Human Rights established global rights benchmarks; India's 1950 Constitution (chaired by B.R. Ambedkar) outlawed caste untouchability; global feminist waves won suffrage and elected early female heads of government in Sri Lanka (1960) and India (1966); and South Africa dismantled apartheid in 1994.",
+          "steps": [
+            "Draw concrete human-rights evidence from multiple continents rather than one nation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u9-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain BOTH major environmental consequences of twentieth-century globalization AND the central disagreement complicating international climate treaties (Kyoto 1997, Paris 2015).",
+          "hint": "Think fossil-fuel climate warming/deforestation + historic Western emissions vs. developing nations' poverty reduction.",
+          "answer": "Fossil-fuel combustion accelerated anthropogenic climate change while cattle ranching, palm oil, and intensive farming drove tropical deforestation and aquifer depletion. At Kyoto and Paris, developing nations argued wealthy industrialized powers caused the bulk of historical greenhouse emissions and should supply clean-energy financing so poorer countries can still eradicate poverty.",
+          "steps": [
+            "Pair concrete environmental impacts with the North–South diplomatic equity debate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 9 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u9-c5",
+          "see": "worked-examples",
+          "prompt": "Compare why advocates support institutions like the WTO, IMF, and regional blocs (EU, NAFTA, ASEAN) while anti-globalization protesters (e.g., 1999 Seattle) criticize them.",
+          "hint": "Balance lower tariffs/export jobs/consumer prices against factory offshoring, IMF austerity, and weak labor/environmental rules.",
+          "answer": "Supporters emphasize that tariff cuts and foreign investment lowered consumer goods prices and lifted hundreds of millions out of extreme poverty in export-oriented Asia; critics counter that multinational corporations exploit weaker wages and environmental rules, IMF loan conditions slash public health/education budgets, and factory offshoring widens domestic income inequality.",
+          "steps": [
+            "Present concrete economic arguments from BOTH sides fairly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u9-c6",
+          "see": "traps-and-models",
+          "prompt": "Using concrete examples, refute the claim that contemporary cultural globalization is solely one-way 'Westernization.'",
+          "hint": "Cite Bollywood, Japanese anime, Korean K-pop, Nigerian Afrobeats, reggae, and localized global brands.",
+          "answer": "While Western consumer brands and Hollywood spread widely, digital streaming and global travel propelled non-Western creative industries—Indian Bollywood cinema, Japanese anime and video games, Korean K-pop, Jamaican reggae, and West African Afrobeats—into massive global audiences, while multinational chains routinely adapt menus and marketing to local tastes.",
+          "steps": [
+            "Acknowledge Western consumer reach, then prove multidirectional global flows with specific cultural exports."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Contemporary globalization: engines, institutions, and tensions (1900–Present)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Major post-1945 global and regional institutions.",
+          "head": [
+            "Institution / Treaty",
+            "Founded",
+            "Core mission",
+            "Debate / Challenge"
+          ],
+          "rows": [
+            [
+              "United Nations (UN)",
+              "1945",
+              "Peacekeeping, human rights (UDHR), health (WHO), relief",
+              "Security Council 5-power veto reflects 1945 geopolitics"
+            ],
+            [
+              "IMF & World Bank",
+              "1944 (Bretton Woods)",
+              "Currency stability & development loans",
+              "Structural-adjustment austerity criticized for hurting poor"
+            ],
+            [
+              "GATT -> WTO",
+              "1947 / 1995",
+              "Lower global trade tariffs & settle disputes",
+              "1999 Seattle protests over labor & ecological standards"
+            ],
+            [
+              "European Union (EU)",
+              "1993 (from 1957 EEC)",
+              "Single market, free movement, Euro currency",
+              "Sovereignty tensions (e.g., Brexit, migration debates)"
+            ],
+            [
+              "NAFTA/USMCA & ASEAN",
+              "1994 / 1967",
+              "Regional tariff reduction & supply chains",
+              "Factory relocation debates vs. regional export growth"
+            ],
+            [
+              "Kyoto & Paris Accords",
+              "1997 / 2015",
+              "Curb global greenhouse-gas emissions",
+              "Historical vs. current emissions responsibility & enforcement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 9 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming modern medicine ended all infectious pandemics worldwide.",
+          "fix": "Vaccines and antibiotics eradicated smallpox and lengthened lifespans (making heart disease, cancer, and Alzheimer's more prominent), yet global aviation accelerated viral pandemics (1918 flu, HIV/AIDS, Ebola, COVID-19) while poverty-linked malaria and cholera persisted in lower-income regions."
+        },
+        {
+          "type": "trap",
+          "text": "Treating social media and smartphones purely as automatic tools of democratic liberation.",
+          "fix": "Digital platforms enabled rapid decentralized protest (Arab Spring, climate marches) AND gave authoritarian states and disinformation actors new tools for surveillance and censorship."
+        },
+        {
+          "type": "model",
+          "prompt": "Model complexity sentence evaluating economic globalization since 1980:",
+          "text": "Post-1980 trade liberalization and containerized supply chains lifted hundreds of millions out of extreme poverty across China, India, and Southeast Asia even as deindustrialization, financial volatility, and climate warming intensified domestic inequality and nationalist backlash worldwide."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 9 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain both one major benefit and one major ecological or social trade-off of the twentieth-century Green Revolution.",
+          "answer": "By pairing scientifically bred dwarf wheat and rice hybrids with synthetic nitrogen fertilizers and irrigation, the Green Revolution tripled Asian grain yields per hectare between 1961 and 2000—outpacing rapid population growth and averting mass famine. However, heavy chemical fertilizer runoff polluted waterways, deep tube-well pumping depleted groundwater aquifers, and higher seed/chemical costs drove many poorer small farmers into debt.",
+          "steps": [
+            "State the concrete yield and anti-famine benefit.",
+            "Balance explicitly with concrete environmental and smallholder socioeconomic trade-offs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 9 course plan",
+              "ref": "unit:u9"
+            },
+            {
+              "label": "Take Unit 9 test",
+              "ref": "test:unit-9"
+            },
+            {
+              "label": "Take Mixed set 4 (20 MC)",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

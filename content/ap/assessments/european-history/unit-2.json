@@ -1,0 +1,535 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Age of Reformation (c. 1450–1648)",
+  "author": "eh-units-author",
+  "directions": "Unit 2 practice test covering Protestant Reformations, Catholic Counter-Reformation, Wars of Religion, Peace of Westphalia, and early-modern family and popular culture: 15 stimulus-based multiple-choice questions (18 minutes) and 2 Short-Answer Questions (27 minutes; 45 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-u2-f1",
+      "alt": "Schematic map titled Confessional Alignment of Western and Central Europe, c. 1560 showing Catholic majorities in Spain, Portugal, France (with Huguenot pockets), Italy, Bavaria, Habsburg Austria, and Poland-Lithuania; Lutheran regions in Northern German States and Scandinavia; Calvinist/Reformed areas in Scotland, Northern Low Countries, and Geneva; and Anglican England.",
+      "caption": "Schematic confessional map of Western and Central Europe following the 1555 Peace of Augsburg."
+    },
+    {
+      "id": "eh-u2-f2",
+      "alt": "Horizontal bar chart titled Estimated Population Loss in Select German Lands (1618–1648) showing estimated demographic declines: Pomerania 55%, Wurttemberg 52%, Palatinate 48%, Brandenburg 45%, Saxony 25%, and Lower Saxony (NW) 12%.",
+      "caption": "Illustrative historical estimates of regional depopulation in German lands during the Thirty Years' War."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-u2-s1",
+      "title": "Liminal Historical Summary: Martin Luther, Ninety-Five Theses (1517) & Address to the Christian Nobility (1520)",
+      "text": "Context: Martin Luther, theology professor at Wittenberg, Saxony, 1517 and 1520.\n\nIn his 1517 theses opposing indulgence sales preached by Johann Tetzel, Luther maintained that any genuinely repentant Christian receives full forgiveness of guilt and penalty directly through faith without purchasing papal indulgence letters, and that giving charity to the poor surpasses buying pardons. Three years later in his 1520 Address to the Christian Nobility, Luther rejected any spiritual hierarchy elevating ordained priests above laypeople—teaching that all baptized Christians share the same spiritual estate—and proclaimed Scripture alone as the supreme authority over Christian doctrine."
+    },
+    {
+      "id": "eh-u2-s2",
+      "title": "Public-Domain Excerpt: Canons and Decrees of the Council of Trent (1545–1563)",
+      "text": "Context: Convened intermittently over eighteen years to answer Protestant challenges and reform ecclesiastical discipline, Catholic bishops at Trent issued doctrinal and institutional decrees.\n\n\"If anyone says that the sinner is justified by faith alone, meaning that nothing else is required to cooperate in order to obtain the grace of justification... let him be anathema. This Sacred Synod receives and venerates with equal affection of piety and reverence all the books of the Old and New Testaments and also the unwritten traditions... Furthermore, the bishops shall establish in every diocese a seminary to educate youths in piety and ecclesiastical discipline, and shall forbid the holding of multiple benefices and the absenteeism of pastors from their flocks.\""
+    },
+    {
+      "id": "eh-u2-s3",
+      "title": "Visual Map: Confessional Alignment of Europe, c. 1560",
+      "text": "Note: Schematic confessional geography reflecting the territorial settlements of the mid-sixteenth century, including the 1555 Peace of Augsburg inside the Holy Roman Empire.",
+      "figureIds": [
+        "eh-u2-f1"
+      ]
+    },
+    {
+      "id": "eh-u2-s4",
+      "title": "Liminal Historical Summary: King Henry IV of France, Edict of Nantes (1598)",
+      "text": "Context: King Henry IV of France, royal decree issued at Nantes, April 1598.\n\nIssued after more than three decades of French civil warfare, the Edict of Nantes permitted Reformed Protestants (Huguenots) to live throughout the kingdom without persecution or forced violation of conscience and granted them specific fortified security towns as safeguards. At the same time, the decree reaffirmed Roman Catholicism as the kingdom's established religion and restored Catholic worship in all localities where it had been disrupted."
+    },
+    {
+      "id": "eh-u2-s5",
+      "title": "Public-Domain Excerpt & Summary: Malleus Maleficarum (1487) and Early Modern Witchcraft Courts",
+      "text": "Context: Heinrich Kramer, German inquisitor, Speyer (1487), paired with early modern European municipal court records (c. 1560–1650).\n\nFrom Malleus Maleficarum (Heinrich Kramer, 1487): \"Why is it that a greater number of witches is found in the fragile feminine sex than among men? ... All witchcraft comes from carnal lust, which is in women insatiable.\"\n\nLiminal historical note: Surviving trial records from southwestern Germany, Scotland, and France indicate that roughly 75–80% of accused persons between c. 1560 and 1650 were women—disproportionately older widows, midwives, or poor marginal neighbors."
+    },
+    {
+      "id": "eh-u2-s6",
+      "title": "Liminal Historical Summary: John Calvin, Institutes of the Christian Religion (1536/1559)",
+      "text": "Context: John Calvin, French Reformed theologian, Basel and Geneva, 1536–1559.\n\nIn the Institutes, Calvin defined predestination as God's eternal sovereign decree determining the spiritual destiny of every human being—electing some to eternal salvation and ordaining others to eternal damnation regardless of human merit. Alongside this theology of absolute divine sovereignty, Calvin compared church discipline to a necessary bridle restraining doctrinal and moral disorder, teaching that civil magistrates are appointed by God to uphold sound piety and maintain public righteousness among citizens."
+    },
+    {
+      "id": "eh-u2-s7",
+      "title": "Visual Data: Thirty Years' War Regional Population Losses (1618–1648)",
+      "text": "Note: Illustrative historical estimates of percentage population decline across six German territories from the outbreak of the Bohemian Revolt (1618) to the Peace of Westphalia (1648).",
+      "figureIds": [
+        "eh-u2-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u2-mc01",
+              "prompt": "Which two foundational Lutheran doctrines are directly expressed in Luther's 1517 and 1520 statements above?",
+              "choices": [
+                "Transubstantiation and monastic celibacy as the highest Christian calling",
+                "Papal infallibility and the mandatory seven sacraments for believers",
+                "Salvation by faith alone and scriptural authority over church hierarchy",
+                "Double predestination and immediate dismantling of secular monarchies"
+              ],
+              "key": "C",
+              "rationale": "Luther insisted on justification by faith alone (sola fide), scripture alone (sola scriptura), and the 'priesthood of all believers,' rejecting the spiritual supremacy of ordained clergy.",
+              "distractorNotes": {
+                "A": "Luther rejected both transubstantiation (favoring consubstantiation) and compulsory clerical celibacy.",
+                "B": "Luther rejected papal supremacy and reduced the seven Catholic sacraments to two (baptism and communion).",
+                "D": "Double predestination was central to John Calvin's theology, and Luther strongly upheld obedience to legitimate secular princes."
+              },
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS"
+              ],
+              "stimulusId": "eh-u2-s1"
+            },
+            {
+              "id": "eh-u2-mc02",
+              "prompt": "How did Martin Luther respond when German peasants cited his teachings on Christian liberty during the Peasants' War of 1524–1525?",
+              "choices": [
+                "He petitioned Pope Leo X to grant peasants autonomous communes.",
+                "He condemned the revolt and urged princes to crush it.",
+                "He marched alongside Thomas Muntzer to abolish noble estate dues.",
+                "He embraced adult rebaptism and pacifist separation from civil government."
+              ],
+              "key": "B",
+              "rationale": "Distinguishing spiritual freedom from social rebellion, Luther wrote Against the Robbing and Murdering Hordes of Peasants and aligned the Lutheran movement firmly with territorial German princes.",
+              "distractorNotes": {
+                "A": "Luther had already been excommunicated by Pope Leo X in 1521 and sought protection from Saxon rulers, not the papacy.",
+                "C": "Thomas Muntzer supported radical social revolution, which Luther fiercely denounced as satanic disorder.",
+                "D": "Adult believer's baptism and separation from the state characterized Anabaptists rather than magisterial Lutheranism."
+              },
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS"
+              ],
+              "stimulusId": "eh-u2-s1"
+            },
+            {
+              "id": "eh-u2-mc03",
+              "prompt": "Why did King Henry VIII's initial break from Rome in the 1530s differ sharply from Martin Luther's reformation in Saxony?",
+              "choices": [
+                "Henry abolished the episcopal hierarchy of bishops in favor of elected elders.",
+                "Henry surrendered royal control over dissolved English monastery lands to the pope.",
+                "Henry embraced Luther's Ninety-Five Theses soon after reading them in 1517.",
+                "Henry broke over a dynastic annulment while retaining mostly Catholic doctrine."
+              ],
+              "key": "D",
+              "rationale": "Henry VIII passed the Act of Supremacy (1534) primarily to secure a male heir and royal jurisdiction, retaining traditional Catholic liturgy and sacraments under the Six Articles.",
+              "distractorNotes": {
+                "A": "The Church of England retained archbishops and bishops; Presbyterian elder governance developed in Calvinist Scotland.",
+                "B": "Henry confiscated English monastic lands and sold them to loyal gentry and nobles, enriching the Tudor crown.",
+                "C": "Henry initially wrote a treatise attacking Luther in 1521, earning the papal title 'Defender of the Faith.'"
+              },
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS"
+              ],
+              "stimulusId": "eh-u2-s1"
+            },
+            {
+              "id": "eh-u2-mc04",
+              "prompt": "How did the Council of Trent respond to Protestant doctrinal challenges, as illustrated in the decree?",
+              "choices": [
+                "It permitted priests to marry and conducted Mass in vernacular languages.",
+                "It reaffirmed salvation by faith and works alongside scripture and tradition.",
+                "It accepted justification by faith alone to reunite Europe peacefully.",
+                "It abolished the papacy in favor of supreme general councils of monarchs."
+              ],
+              "key": "B",
+              "rationale": "Rather than compromising on core theology, Trent explicitly rejected sola fide and sola scriptura, upholding the seven sacraments, clerical celibacy, Latin Vulgate authority, and good works.",
+              "distractorNotes": {
+                "A": "Trent maintained clerical celibacy and standardized the Latin Tridentine Mass across Catholic Europe.",
+                "C": "The decree explicitly pronounces 'anathema' upon anyone teaching justification by faith alone without cooperating grace.",
+                "D": "Trent strengthened papal and episcopal oversight rather than subordinating the Church to secular monarchs."
+              },
+              "topics": [
+                "EH.2.CATHOLIC_COUNTER_REFORMATION"
+              ],
+              "stimulusId": "eh-u2-s2"
+            },
+            {
+              "id": "eh-u2-mc05",
+              "prompt": "Which institutional reform enacted at Trent directly addressed earlier humanist and Protestant criticisms of clerical corruption?",
+              "choices": [
+                "Founding diocesan seminaries and banning clerical absenteeism and pluralism",
+                "Closing monastic orders such as the Ursulines and the Society of Jesus",
+                "Selling bishoprics publicly to finance Mediterranean galleys against Venice",
+                "Legalizing Lutheran preaching inside Italian papal provinces"
+              ],
+              "key": "A",
+              "rationale": "While holding firm on Catholic dogma, Trent corrected major administrative abuses by requiring educated resident clergy, banning pluralism (holding multiple church offices), and curbing indulgence abuses.",
+              "distractorNotes": {
+                "B": "The Catholic Reformation actively championed new orders, especially Ignatius of Loyola's Jesuits and Angela Merici's Ursulines.",
+                "C": "Simony—the sale of church offices—was condemned and curbed by Trent rather than expanded.",
+                "D": "Catholic authorities enforced orthodoxy through the Roman Inquisition and Index of Prohibited Books, not Lutheran toleration."
+              },
+              "topics": [
+                "EH.2.CATHOLIC_COUNTER_REFORMATION"
+              ],
+              "stimulusId": "eh-u2-s2"
+            },
+            {
+              "id": "eh-u2-mc06",
+              "prompt": "How did Baroque visual art—such as Gian Lorenzo Bernini's sculptures in Rome—serve the broader aims of the Catholic Counter-Reformation?",
+              "choices": [
+                "Its austere whitewashed interiors removed saintly statues to mirror Calvinist chapels.",
+                "It avoided dramatic light and motion to imitate flat Byzantine icons.",
+                "It confined religious painting mainly to private Dutch middle-class homes.",
+                "Its theatrical emotion and grandeur inspired awe and renewed Catholic devotion."
+              ],
+              "key": "D",
+              "rationale": "Unlike iconoclastic Reformed churches, post-Tridentine Catholicism harnessed dramatic Baroque lighting, movement, and gilded splendor to engage viewers' senses and affirm sacred mysteries.",
+              "distractorNotes": {
+                "A": "Whitewashed walls and removal of images characterized Calvinist iconoclasm, the opposite of Catholic Baroque churches.",
+                "B": "Baroque style celebrated intense chiaroscuro, dynamic diagonal motion, and emotional immediacy rather than flat stasis.",
+                "C": "Dutch Baroque painters like Rembrandt and Vermeer served middle-class Protestant markets, whereas Roman Baroque served churches and monarchs."
+              },
+              "topics": [
+                "EH.2.CATHOLIC_COUNTER_REFORMATION"
+              ],
+              "stimulusId": "eh-u2-s2"
+            },
+            {
+              "id": "eh-u2-mc07",
+              "prompt": "Which key provision of the 1555 Peace of Augsburg explains the patchwork split between Northern German states and Bavaria shown on the map?",
+              "choices": [
+                "Scandinavian monarchs annexed Bavaria and Bohemia to spread Lutheranism southward.",
+                "Each German prince selected either Catholicism or Lutheranism for his territory.",
+                "Emperor Charles V enforced uniform Catholicism across German principalities.",
+                "Imperial residents received individual freedom to worship as Calvinists."
+              ],
+              "key": "B",
+              "rationale": "Under cuius regio, eius religio ('whose realm, his religion'), the 1555 Peace of Augsburg let rulers of Holy Roman Empire states choose between Catholic and Lutheran establishments.",
+              "distractorNotes": {
+                "A": "Scandinavia did not annex southern Germany; Sweden intervened militarily only decades later during the Thirty Years' War.",
+                "C": "Charles V reluctantly accepted Augsburg precisely because he failed to impose Catholic uniformity across Germany.",
+                "D": "Augsburg granted religious choice to princes rather than individual subjects and excluded Calvinism and Anabaptism entirely."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-u2-s3"
+            },
+            {
+              "id": "eh-u2-mc08",
+              "prompt": "Why did the confessional map of c. 1560 contain the seeds of renewed large-scale conflict inside the Holy Roman Empire by 1618?",
+              "choices": [
+                "France and Habsburg Austria formed a permanent military alliance in 1559.",
+                "Spain had already granted full diplomatic independence to the Dutch Republic.",
+                "Augsburg omitted Calvinism, leaving Reformed princes without legal recognition.",
+                "Poland-Lithuania had abolished Catholicism to launch a Lutheran crusade."
+              ],
+              "key": "C",
+              "rationale": "Because the 1555 Peace of Augsburg recognized only Catholics and Lutherans, the rapid spread of Calvinism into the Palatinate and Bohemia destabilized the imperial balance and helped ignite the Thirty Years' War.",
+              "distractorNotes": {
+                "A": "Valois and Bourbon France remained bitter dynastic rivals of the Habsburgs, later intervening against them in the Thirty Years' War.",
+                "B": "The Dutch Revolt against Philip II of Spain began in the 1560s and achieved formal recognition only at Westphalia in 1648.",
+                "D": "Poland-Lithuania remained predominantly Catholic and became a major center of Jesuit Counter-Reformation activity."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-u2-s3"
+            },
+            {
+              "id": "eh-u2-mc09",
+              "prompt": "How did the political geography of the Northern Low Countries shown on the map change between 1568 and 1648?",
+              "choices": [
+                "Seven northern Protestant provinces broke from Habsburg Spain as the Dutch Republic.",
+                "The entire Low Countries merged peacefully into Lutheran Denmark-Norway.",
+                "Spanish troops withdrew voluntarily in 1570 to focus on colonizing Scandinavia.",
+                "Philip II eradicated Reformed churches and annexed England to Flanders."
+              ],
+              "key": "A",
+              "rationale": "Resisting Philip II's centralization, taxes, and Inquisition, William of Orange led the northern provinces into the Union of Utrecht (1579), winning formal independence in 1648.",
+              "distractorNotes": {
+                "B": "The northern Netherlands formed an independent federated republic rather than joining Denmark-Norway.",
+                "C": "Spain fought the costly Eighty Years' War intermittently until the 1648 Peace of Westphalia.",
+                "D": "Philip II retained the southern Catholic provinces (Spanish Netherlands), while the 1588 Spanish Armada failed against England."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-u2-s3"
+            },
+            {
+              "id": "eh-u2-mc10",
+              "prompt": "Which political outlook best describes King Henry IV's approach in issuing the Edict of Nantes (1598)?",
+              "choices": [
+                "A politique strategy prioritizing royal unity over confessional uniformity",
+                "Submission of French crown taxation to Spanish Habsburg diplomatic oversight",
+                "Strict adherence to Catholic League demands for total Huguenot expulsion",
+                "Adoption of modern secular separation between French churches and crown"
+              ],
+              "key": "A",
+              "rationale": "As a politique ruler, Henry IV subordinated sectarian fanaticism to civil peace and dynastic survival—maintaining Catholicism as France's state faith while granting Huguenots limited worship and fortified towns.",
+              "distractorNotes": {
+                "B": "Henry IV fought Spanish intervention in France to restore independent Bourbon sovereignty.",
+                "C": "Radical Catholic League leaders resisted tolerating Huguenots and opposed Henry IV until his conversion and military victories.",
+                "D": "The Edict explicitly restored Catholicism across France rather than establishing modern state religious neutrality."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-u2-s4"
+            },
+            {
+              "id": "eh-u2-mc11",
+              "prompt": "Which earlier crisis during the French Wars of Religion demonstrated the extreme sectarian violence Henry IV sought to end?",
+              "choices": [
+                "The 1588 defeat of the Spanish Armada in the English Channel",
+                "The 1572 St. Bartholomew's Day Massacre of French Huguenots",
+                "The 1618 Defenestration of Prague by Protestant Bohemian nobles",
+                "The 1529 Marburg Colloquy dispute over the Eucharist"
+              ],
+              "key": "B",
+              "rationale": "Triggered in Paris around a royal wedding meant to reconcile factions, the 1572 St. Bartholomew's Day Massacre killed thousands of Huguenots across France and deepened bitter civil war.",
+              "distractorNotes": {
+                "A": "The Spanish Armada targeted Elizabeth I's England in an Anglo-Spanish naval conflict.",
+                "C": "The Defenestration of Prague triggered the Thirty Years' War in the Holy Roman Empire, not the French Wars of Religion.",
+                "D": "The Marburg Colloquy was a theological debate between Luther and Zwingli in Hesse, not French mass violence."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-u2-s4"
+            },
+            {
+              "id": "eh-u2-mc12",
+              "prompt": "How did Bourbon policy toward the Edict of Nantes evolve during the seventeenth century after Henry IV's assassination?",
+              "choices": [
+                "The Estates-General voted in 1648 to make Calvinism France's state church.",
+                "Louis XIV extended equal political rights to Huguenots, Jews, and Anabaptists.",
+                "Louis XIII expanded Huguenot autonomy into an independent southern republic.",
+                "Richelieu stripped Huguenot forts, and Louis XIV later revoked the Edict."
+              ],
+              "key": "D",
+              "rationale": "Cardinal Richelieu dismantled Huguenot fortified towns to crush rival power centers, and Louis XIV issued the 1685 Edict of Fontainebleau revoking Nantes to enforce 'one king, one law, one faith.'",
+              "distractorNotes": {
+                "A": "The Estates-General did not meet between 1614 and 1789, and France remained firmly Catholic under the Bourbons.",
+                "B": "Louis XIV revoked religious toleration in 1685, prompting hundreds of thousands of skilled Huguenots to flee abroad.",
+                "C": "Louis XIII and Richelieu besieged La Rochelle (1628) precisely to abolish Huguenot military autonomy."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-u2-s4"
+            },
+            {
+              "id": "eh-u2-mc13",
+              "prompt": "Which historical factor best explains why witchcraft prosecutions peaked across parts of Western and Central Europe between c. 1560 and 1650?",
+              "choices": [
+                "Enlightenment empirical science created legal rules requiring torture of suspects.",
+                "Medieval feudal courts had lacked any belief in supernatural magic before 1560.",
+                "Confessional fear, economic distress, and gender suspicion converged in courts.",
+                "Protestant states executed accused witches while Catholic lands banned trials."
+              ],
+              "key": "C",
+              "rationale": "Both Catholic and Protestant magistrates prosecuted alleged witches heavily during a century of religious warfare, Little Ice Age subsistence crises, and patriarchal suspicion of economically vulnerable women.",
+              "distractorNotes": {
+                "A": "Late-seventeenth-century scientific skepticism and stricter judicial proof standards actually helped END European witch hunts.",
+                "B": "Belief in folk magic existed in the Middle Ages, yet mass judicial hunts escalated after 1560 alongside centralized inquisitorial procedures.",
+                "D": "Both Catholic territories (such as German bishoprics) and Protestant regions (such as Scotland) conducted major witch trials."
+              },
+              "topics": [
+                "EH.2.FAMILY_GENDER_POPULAR_CULTURE"
+              ],
+              "stimulusId": "eh-u2-s5"
+            },
+            {
+              "id": "eh-u2-mc14",
+              "prompt": "How did the Protestant Reformation alter expectations regarding marriage and women's religious roles in Lutheran and Calvinist territories?",
+              "choices": [
+                "It abolished patriarchal household authority in favor of equal property inheritance.",
+                "It prohibited clerical marriage to preserve medieval monastic vows.",
+                "It ordained women routinely as parish ministers and city councilors.",
+                "It praised godly marriage while closing convents as female spaces."
+              ],
+              "key": "D",
+              "rationale": "Rejecting monastic celibacy, Reformers dignified marriage and clerical wives as Christian callings—yet closing convents eliminated an institutional path for female leadership and education while reinforcing male household headship.",
+              "distractorNotes": {
+                "A": "Reformation family ordinances upheld paternal authority over wives, children, and household apprentices.",
+                "B": "Luther and Calvin explicitly rejected clerical celibacy; Luther married former nun Katharina von Bora.",
+                "C": "Mainstream Lutheran and Calvinist churches reserved ordained ministry and civic offices exclusively for men."
+              },
+              "topics": [
+                "EH.2.FAMILY_GENDER_POPULAR_CULTURE"
+              ],
+              "stimulusId": "eh-u2-s5"
+            },
+            {
+              "id": "eh-u2-mc15",
+              "prompt": "Which demographic pattern characterized Western European family formation ('the European marriage pattern') during the early modern period?",
+              "choices": [
+                "Urban guilds required apprentices to marry before beginning artisan training.",
+                "Universal teen marriage inside extended multigenerational estates prevailed everywhere.",
+                "Relatively late marriage in nuclear households restrained early modern fertility.",
+                "Church parish councils prohibited nuclear families from renting rural cottages."
+              ],
+              "key": "C",
+              "rationale": "Because Western European couples typically saved for economic independence before marrying—often in their mid-to-late twenties—nuclear households predominated and checked population pressure.",
+              "distractorNotes": {
+                "A": "Craft guilds usually barred apprentices and journeymen from marrying until they achieved economic stability or master status.",
+                "B": "Earlier marriage within larger extended households was more typical of parts of Eastern Europe than of Northwestern Europe.",
+                "D": "Nuclear households formed the standard economic unit across early modern England, France, and the Low Countries."
+              },
+              "topics": [
+                "EH.2.FAMILY_GENDER_POPULAR_CULTURE"
+              ],
+              "stimulusId": "eh-u2-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions (parts a, b, and c for each). Write concise, historically specific responses using complete sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u2-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS",
+                "EH.2.FAMILY_GENDER_POPULAR_CULTURE"
+              ],
+              "prompt": "Using the summary of John Calvin's Institutes of the Christian Religion and your knowledge of sixteenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE core theological idea expressed by John Calvin in the summary.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes predestination—the belief that an all-sovereign God eternally decreed before birth which individuals are elected for salvation and which are destined for damnation—OR Calvin's view that church discipline and civil magistrates must uphold godly order."
+                    }
+                  ],
+                  "answer": "Calvin articulates the doctrine of double predestination, asserting that an omnipotent God has eternally decreed salvation for the elect and damnation for others rather than leaving salvation to human merit.",
+                  "steps": [
+                    "Identify predestination (or church-civil moral discipline) accurately from the excerpt.",
+                    "Define its meaning briefly in your own words."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how Calvin's view of church discipline and civil authority was put into practice in Geneva during the mid-sixteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the role of Geneva's Consistory (a body of pastors and lay elders) working alongside city magistrates to monitor citizens' morals, punish gambling, drunkenness, dancing, or doctrinal dissent (such as Michael Servetus's execution), and promote catechism and charity."
+                    }
+                  ],
+                  "answer": "In Geneva, Calvin helped establish the Consistory—composed of pastors and lay elders—which policed residents' moral conduct, investigated infractions such as gambling, swearing, or doctrinal heresy, and handed persistent offenders over to city magistrates for civil punishment.",
+                  "steps": [
+                    "Name the Geneva Consistory (pastors + elders).",
+                    "Explain how it collaborated with civil magistrates to enforce public morality and orthodoxy."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE reason why Calvinism became the most politically dynamic and international branch of Protestantism outside Germany between 1550 and 1600.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid reason with a named regional example—such as Geneva training missionary pastors who spread Reformed congregations to France (Huguenots), Scotland (John Knox's Presbyterians), and the Dutch Republic, OR Calvinist resistance theory justifying armed opposition to tyrannical Catholic rulers."
+                    }
+                  ],
+                  "answer": "Calvin's Geneva Academy trained committed pastors who carried Reformed organization across borders—building resilient underground congregations among French Huguenots, Scottish Presbyterians under John Knox, and Dutch rebels—while Calvinist resistance theory justified opposing monarchs who suppressed the faith.",
+                  "steps": [
+                    "Identify a concrete international mechanism (Geneva missionary network or resistance theory).",
+                    "Anchor it in at least one specific region outside Germany (France, Scotland, Netherlands, or England).",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u2-s6"
+            },
+            {
+              "id": "eh-u2-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "prompt": "Using the horizontal bar chart showing regional population losses during the Thirty Years' War (1618–1648) and your knowledge of seventeenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE demographic pattern illustrated by the chart, citing specific regional figures.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately notes extreme, geographically uneven population devastation across German lands—citing specific percentages such as Pomerania (55%), Wurttemberg (52%), or the Palatinate (48%) suffering far heavier losses than Lower Saxony (12%) or Saxony (25%)."
+                    }
+                  ],
+                  "answer": "The chart shows severe yet sharply uneven demographic devastation across the Holy Roman Empire: heavily fought transit corridors such as Pomerania (55%), Wurttemberg (52%), and the Palatinate (48%) lost roughly half their inhabitants, whereas more sheltered northwestern areas like Lower Saxony lost about 12%.",
+                  "steps": [
+                    "State the core pattern (severe and uneven regional depopulation).",
+                    "Cite exact values comparing high-loss and lower-loss territories."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE reason why military campaigns during the Thirty Years' War produced such catastrophic civilian population loss.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains concrete wartime mechanisms—such as mercenary armies (e.g., Wallenstein's forces) living off the land through plunder and food requisitioning, recurring typhus/plague epidemics spreading along troop corridors, or prolonged foreign intervention by Denmark, Sweden, Spain, and France across German soil."
+                    }
+                  ],
+                  "answer": "Because states could rarely pay massive mercenary armies regularly, commanders such as Albrecht von Wallenstein forced armies to live off the land through systematic plunder and crop requisitioning, triggering famine and typhus epidemics that killed far more civilians than battlefield combat.",
+                  "steps": [
+                    "Identify a specific driver (unpaid mercenaries looting farms, famine, epidemic disease, or multi-power foreign invasions).",
+                    "Link that mechanism explicitly to mass civilian mortality."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE major diplomatic or political change established by the Peace of Westphalia (1648) in response to the war.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete 1648 provision—such as recognizing the sovereignty of over 300 German states (weakening the Holy Roman Emperor permanently), adding Calvinism as a legally recognized faith alongside Catholicism and Lutheranism, formally recognizing Dutch and Swiss independence, or cementing secular balance-of-power diplomacy over papal mediation."
+                    }
+                  ],
+                  "answer": "The Peace of Westphalia recognized the territorial sovereignty of more than 300 German principalities—granting them rights to conduct independent foreign policy and recognizing Calvinism alongside Catholicism and Lutheranism—which permanently checked Habsburg imperial centralization and inaugurated modern sovereign-state diplomacy.",
+                  "steps": [
+                    "Name a specific 1648 Westphalia settlement term.",
+                    "Explain its broader political or diplomatic significance for Europe.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u2-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

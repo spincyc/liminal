@@ -1,0 +1,180 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Population and Migration Patterns and Processes",
+  "author": "hg-author",
+  "summary": "Retrieval-first review of AP® Human Geography Unit 2: arithmetic/physiological/agricultural density, CBR/CDR/TFR/NIR and Rule of 70, Demographic and Epidemiologic Transitions, age-sex pyramids, population policies, and Ravenstein/forced/voluntary migration.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "hg-review-u2-g1",
+      "alt": "Line curve plotting Rule of 70 population doubling time (years) against annual Natural Increase Rate (%): 0.5% -> 140 yrs, 1.0% -> 70 yrs, 1.4% -> 50 yrs, 2.0% -> 35 yrs, 2.8% -> 25 yrs, 3.5% -> 20 yrs.",
+      "caption": "Rule of 70 doubling-time curve across annual Natural Increase Rates."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 2 recall check cold on paper before revealing the solution. Follow the linked section whenever you miss a definition, formula, or spatial distinction."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Write the exact formulas for arithmetic density, physiological density, and agricultural density, and explain what a very wide gap between arithmetic and physiological density reveals.",
+          "hint": "Track which ratio changes the numerator (farmers) and which changes the denominator (arable land).",
+          "answer": "Arithmetic = Total Pop / Total Land; Physiological = Total Pop / Arable Land; Agricultural = Farmers / Arable Land. When physiological density vastly exceeds arithmetic density (as in Egypt), only a tiny fraction of territory is arable, placing extreme food-carrying pressure on limited farmland.",
+          "steps": [
+            "Arithmetic uses total land; physiological and agricultural use arable land.",
+            "Wide arithmetic-to-physiological ratio signals scarce arable land relative to total territory."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "State the Natural Increase Rate formula from CBR and CDR, the Rule of 70 doubling-time formula, and what demographic variable BOTH formulas omit.",
+          "hint": "Remember to convert per-1,000 vital rates to percent.",
+          "answer": "NIR (%) = (CBR − CDR) / 10. Doubling time (years) = 70 / NIR (%). Both formulas measure natural biological change only and completely omit net international migration (immigrants minus emigrants).",
+          "steps": [
+            "Divide (CBR − CDR) by 10 to get percentage.",
+            "Divide 70 by NIR (%) for doubling years; note migration is excluded."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u2-c3",
+          "see": "traps-and-models",
+          "prompt": "Contrast what drives mortality decline in DTM Stage 2 with what drives fertility decline in DTM Stage 3, and state why CDR rises slightly in Stage 5.",
+          "hint": "Separate public-health/sanitation changes (Stage 2) from urbanization/women's opportunities (Stage 3) and age-structure aging (Stage 5).",
+          "answer": "Stage 2 CDR plunges due to clean water, sanitation, vaccines, antibiotics, and steadier food supply. Stage 3 CBR falls due to urbanization, rising child-rearing costs, female education/employment, and family planning. Stage 5 CDR edges slightly above CBR not because healthcare worsened, but because a massive share of residents are elderly.",
+          "steps": [
+            "Stage 2 = falling CDR (sanitation + medicine).",
+            "Stage 3 = falling CBR (urbanization + female education/careers + contraception).",
+            "Stage 5 = top-heavy elderly age structure raises CDR above CBR."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u2-c4",
+          "see": "what-to-know",
+          "prompt": "Distinguish between a refugee, an asylum seeker, and an internally displaced person (IDP), and contrast intervening obstacles with intervening opportunities.",
+          "hint": "Check international border crossing and legal status, then check positive vs. negative en-route factors.",
+          "answer": "A refugee has crossed an international border due to persecution/war and received recognized protection; an asylum seeker has crossed a border and applied for protection awaiting legal status; an IDP fled violence/disaster yet remains inside their home country. Intervening obstacles (walls, visas, deserts) block migration, whereas intervening opportunities (a closer well-paying job en route) pull migrants to settle sooner.",
+          "steps": [
+            "Crossed border + status = refugee; crossed + awaiting decision = asylum seeker; stayed inside own country = IDP.",
+            "Obstacle = negative barrier; opportunity = positive intermediate pull."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 2 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply concepts to concrete scenarios and calculations before reading the worked summary below."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u2-c5",
+          "see": "what-to-know",
+          "prompt": "Country Q has CBR = 31 and CDR = 11 per 1,000, with 15 million people, 150,000 km² total land, and 30,000 km² arable land. Compute its NIR (%), Rule of 70 doubling time, arithmetic density, and physiological density.",
+          "hint": "Use (CBR − CDR) / 10, then 70 / NIR, then divide 15M by 150k and by 30k.",
+          "answer": "NIR = (31 − 11) / 10 = 2.0%; Doubling time = 70 / 2.0 = 35 years; Arithmetic density = 15,000,000 / 150,000 = 100 people/km²; Physiological density = 15,000,000 / 30,000 = 500 people/km² of arable land.",
+          "steps": [
+            "NIR = 20 / 10 = 2.0% -> 70 / 2.0 = 35 yrs.",
+            "Arithmetic = 15M / 150k = 100/km²; Physiological = 15M / 30k = 500/km²."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "A country's TFR has already dropped to 2.0, yet its total population continues rising by 0.7% annually with zero migration. Name this phenomenon and explain why it occurs.",
+          "hint": "Picture the size of ages 20–39 relative to ages 65+ on a late Stage 3 pyramid.",
+          "answer": "Population (demographic) momentum: large reproductive-age cohorts born during previous high-fertility decades generate more annual births than deaths occurring in smaller elderly cohorts, keeping total population growing for decades after TFR hits replacement level.",
+          "steps": [
+            "Name demographic momentum.",
+            "Link large 20–39 reproductive bulge vs. smaller 65+ cohort to CBR > CDR."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "hg-review-u2-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Linking DTM stages, Epidemiologic Transition, and Migration Transition",
+          "text": "Stage 1: pestilence/famine, daily/seasonal mobility. Stage 2: receding pandemics, rapid rural-to-urban migration and international emigration. Stage 3: degenerative diseases emerge, moderating rural-to-urban moves. Stage 4–5: chronic degenerative illnesses (plus Stage 5 re-emerging pathogen risks), urban-to-suburban circulation and net international labor immigration.",
+          "conditions": [
+            "High agricultural density signals manual subsistence farming; low agricultural density signals high mechanization."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Thinking a high Crude Death Rate in a Stage 5 country (like Japan or Germany) means healthcare has deteriorated.",
+          "fix": "Stage 5 countries enjoy the longest life expectancies on Earth; CDR edges above CBR purely because elderly residents (70+) make up a large share of total population."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how brain drain creates BOTH a development challenge and a household financial benefit for a sending country.",
+          "text": "When publicly educated doctors and engineers emigrate permanently (brain drain), the sending country suffers acute shortages of skilled domestic professionals slowing public health and innovation; simultaneously, diaspora earners transmit substantial cash remittances back to relatives, lifting household consumption and foreign-currency reserves."
+        },
+        {
+          "type": "example",
+          "prompt": "In a country where 18% of residents are ages 0–14, 62% are ages 15–64, and 20% are ages 65+, compute the total dependency ratio.",
+          "answer": "[(18 + 20) / 62] × 100 = (38 / 62) × 100 ≈ 61.3 dependents per 100 working-age residents.",
+          "steps": [
+            "Sum dependent cohorts: 18% + 20% = 38%.",
+            "Divide by working-age share (62%) and multiply by 100: 38 / 62 × 100 ≈ 61.3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Unit 2 test (15 MC + 1 FR)",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Review geographic models and formulas",
+              "ref": "guide:geographic-models-and-formulas"
+            },
+            {
+              "label": "Continue to Unit 3 review",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

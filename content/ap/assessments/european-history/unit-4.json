@@ -1,0 +1,535 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Scientific, Philosophical, and Political Developments (c. 1648–1815)",
+  "author": "eh-units-author",
+  "directions": "Unit 4 practice test covering the Scientific Revolution, Enlightenment philosophy and print public sphere, demographic and agricultural shifts, and enlightened absolutism: 15 stimulus-based multiple-choice questions (18 minutes) and 2 Short-Answer Questions (27 minutes; 45 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-u4-f1",
+      "alt": "Grouped bar chart titled Estimated Adult Male Literacy Across European Regions (1650 vs. 1780) showing signature rates rising in the Dutch Republic (53% to 72%), England (33% to 53%), Northern France (29% to 47%), Prussia (25% to 45%), and Southern Italy (12% to 18%).",
+      "caption": "Illustrative historical estimates of adult male literacy rates across five European regions, c. 1650 vs. c. 1780."
+    },
+    {
+      "id": "eh-u4-f2",
+      "alt": "Grouped bar chart titled Eighteenth-Century European Population Expansion by Region (1700 vs. 1800, millions): Britain 6.2M to 10.7M, Italian Lands 13.3M to 18.1M, German Lands 15.0M to 24.5M, France 21.5M to 29.1M, and Russian Empire 20.0M to 37.0M.",
+      "caption": "Estimated regional population expansion across Europe between 1700 and 1800."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-u4-s1",
+      "title": "Liminal Historical Summary: Galileo Galilei, Letter to the Grand Duchess Christina (1615)",
+      "text": "Context: Galileo Galilei, Italian mathematician and astronomer, Florence, 1615.\n\nResponding to theological objections against Copernican astronomy, Galileo argued that investigations of physical nature must begin with direct sensory observation and rigorous mathematical proof rather than literal readings of biblical passages. He maintained that God reveals truth through the natural universe just as faithfully as through Scripture, citing Cardinal Baronius's maxim that the Bible teaches believers how to reach heaven rather than how the heavens move."
+    },
+    {
+      "id": "eh-u4-s2",
+      "title": "Public-Domain Excerpt: Baron de Montesquieu, The Spirit of the Laws (1748) & Voltaire, Treatise on Toleration (1763)",
+      "text": "Context: Eighteenth-century French philosophes critiqued royal arbitrariness and religious persecution across Bourbon France.\n\nMontesquieu (1748): \"When the legislative and executive powers are united in the same person, or in the same body of magistrates, there can be no liberty... Again, there is no liberty if the judiciary power be not separated from the legislative and executive.\"\n\nVoltaire (1763, responding to the wrongful execution of Protestant Jean Calas in Toulouse): \"It does not require great art, or magnificently trained eloquence, to prove that Christians should tolerate each other. I, however, am going further: I say that we should regard all men as our brothers.\""
+    },
+    {
+      "id": "eh-u4-s3",
+      "title": "Visual Data: Adult Male Literacy Across European Regions (1650 vs. 1780)",
+      "text": "Note: Illustrative historical estimates based on parish marriage-register signatures tracking the widening European reading public during the Enlightenment.",
+      "figureIds": [
+        "eh-u4-f1"
+      ]
+    },
+    {
+      "id": "eh-u4-s4",
+      "title": "Public-Domain Excerpt: Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776)",
+      "text": "Context: Adam Smith, Scottish moral philosopher and political economist, London, 1776.\n\n\"Every individual is continually exerting himself to find out the most advantageous employment for whatever capital he can command... He intends only his own gain, and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention... The statesman who should attempt to direct private people in what manner they ought to employ their capitals would not only load himself with a most unnecessary attention, but assume an authority which could safely be trusted to no council or senate whatever.\""
+    },
+    {
+      "id": "eh-u4-s5",
+      "title": "Public-Domain Excerpt & Summary: Frederick II of Prussia (1777) & Joseph II of Austria (1781)",
+      "text": "Context: King Frederick II of Prussia (1777) and Habsburg Emperor Joseph II of Austria (1781).\n\nFrederick II (1777): \"The sovereign is the first servant of the state. He is well paid in order that he may sustain the dignity of his office, and one demands that he work efficiently for the good of the state...\"\n\nHistorical summary of Joseph II's Patent of Toleration (1781) and serfdom decrees: Emperor Joseph II granted private worship and civil rights to Lutherans, Calvinists, Orthodox Christians, and Jews, abolished legal serfdom in Austrian crown lands, and imposed uniform land taxes—provoking fierce backlash from Hungarian and Austrian nobles."
+    },
+    {
+      "id": "eh-u4-s6",
+      "title": "Public-Domain Excerpt: Jean-Jacques Rousseau, The Social Contract (1762) & Mary Wollstonecraft, A Vindication of the Rights of Woman (1792)",
+      "text": "Context: While Enlightenment writers celebrated reason and natural rights, fierce debates emerged over popular sovereignty and women's education.\n\nRousseau (1762): \"Man is born free; and everywhere he is in chains... Each of us puts his person and all his power in common under the supreme direction of the general will.\"\n\nWollstonecraft (1792, replying directly to Rousseau's domestic view of women in Emile): \"Strengthen the female mind by enlarging it, and there will be an end to blind obedience... If women are not prepared by education to become the companion of man, she will stop the progress of knowledge and virtue; for truth must be common to all.\""
+    },
+    {
+      "id": "eh-u4-s7",
+      "title": "Visual Data: Eighteenth-Century European Population Growth (1700–1800)",
+      "text": "Note: Illustrative historical demographic estimates comparing European regional populations in 1700 and 1800 during the Agricultural Revolution.",
+      "figureIds": [
+        "eh-u4-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u4-mc01",
+              "prompt": "Which methodological principle of the Scientific Revolution is Galileo defending in his letter to Grand Duchess Christina?",
+              "choices": [
+                "Aristotelian cosmology had to remain unquestioned in Italian universities.",
+                "Empirical observation and mathematical proof should settle physical questions.",
+                "Biblical cosmology provides the sole valid framework for planetary motion.",
+                "Natural philosophers should abandon mathematics in favor of mystical alchemy."
+              ],
+              "key": "B",
+              "rationale": "Galileo insisted that direct sensory observation and rigorous mathematical proof govern natural science without contradicting scripture's spiritual mission.",
+              "distractorNotes": {
+                "A": "Galileo's observations of lunar craters and Jupiter's moons directly overturned Aristotle's model of flawless celestial spheres.",
+                "C": "Galileo specifically distinguished spiritual salvation in scripture from astronomical mechanics investigated by observation.",
+                "D": "Galileo pioneered mathematical physics, famously declaring that the book of nature is written in the language of mathematics."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-u4-s1"
+            },
+            {
+              "id": "eh-u4-mc02",
+              "prompt": "How did Sir Isaac Newton's Principia Mathematica (1687) complete the cosmological revolution begun by Copernicus, Kepler, and Galileo?",
+              "choices": [
+                "It disproved elliptical planetary orbits in favor of Ptolemaic epicycles.",
+                "It argued that earthly bodies obey different physical laws than planets.",
+                "It unified terrestrial and celestial motion under universal gravitation.",
+                "It rejected mechanical laws in favor of random divine interventions."
+              ],
+              "key": "C",
+              "rationale": "Newton's three laws of motion and universal law of gravitation proved mathematically that the same physical forces govern falling objects on Earth and planets orbiting the sun.",
+              "distractorNotes": {
+                "A": "Newton's gravitational math confirmed Johannes Kepler's elliptical orbits rather than restoring geocentric epicycles.",
+                "B": "Newton overturned the ancient Aristotelian split between earthly and heavenly physics by showing both obey identical laws.",
+                "D": "Newtonian science portrayed a lawful, mathematically predictable universe (which later deists likened to a clockwork cosmos)."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-u4-s1"
+            },
+            {
+              "id": "eh-u4-mc03",
+              "prompt": "Which contrast accurately distinguishes Francis Bacon's scientific approach from Rene Descartes's approach during the seventeenth century?",
+              "choices": [
+                "Bacon studied human anatomy mainly, whereas Descartes dismissed geometry.",
+                "Bacon championed inductive experiments, whereas Descartes stressed deductive rationalism.",
+                "Bacon defended medieval scholasticism, whereas Descartes championed papal censorship.",
+                "Bacon urged banning royal scientific societies, whereas Descartes built London's Royal Society."
+              ],
+              "key": "B",
+              "rationale": "Francis Bacon promoted systematic inductive data collection and experimentation (Novum Organum), while Rene Descartes started from systematic doubt and mathematical deduction (Discourse on Method).",
+              "distractorNotes": {
+                "A": "William Harvey revolutionized anatomy (blood circulation), while Descartes invented analytic geometry linking algebra and curves.",
+                "C": "Both Bacon and Descartes broke sharply with Aristotelian scholasticism rather than defending medieval authority.",
+                "D": "Bacon's empirical vision inspired the Royal Society of London (1660), rather than opposing scientific academies."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-u4-s1"
+            },
+            {
+              "id": "eh-u4-mc04",
+              "prompt": "Which contemporary European government served as Montesquieu's primary model for the institutional checks advocated in The Spirit of the Laws?",
+              "choices": [
+                "Britain's constitutional split of crown, Parliament, and courts",
+                "The Spanish Inquisition's ecclesiastical courts under Philip II",
+                "Tsar Peter the Great's autocratic Table of Ranks in St. Petersburg",
+                "Louis XIV's absolute royal administration centered at Versailles"
+              ],
+              "key": "A",
+              "rationale": "Montesquieu admired England's post-1689 mixed constitution, seeing balanced legislative, executive, and judicial powers—and intermediary noble institutions—as essential guards against despotism.",
+              "distractorNotes": {
+                "B": "Enlightenment thinkers viewed inquisitorial tribunals as symbols of clerical intolerance rather than constitutional liberty.",
+                "C": "Russian autocracy united legislative, executive, and judicial power inside the tsar, the exact fusion Montesquieu warned against.",
+                "D": "Montesquieu wrote specifically to critique the unchecked concentration of royal authority in Bourbon absolutism."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-u4-s2"
+            },
+            {
+              "id": "eh-u4-mc05",
+              "prompt": "What religious outlook did Voltaire and many French philosophes commonly adopt alongside their plea for toleration?",
+              "choices": [
+                "Pietist mysticism urging withdrawal from secular philosophy and science",
+                "Deism—viewing God as a rational creator who does not intervene via miracles",
+                "Ultramontane papal supremacy defending clerical censorship of books",
+                "Strict Calvinist predestination enforcing Geneva-style moral tribunals"
+              ],
+              "key": "B",
+              "rationale": "Inspired by Newtonian order, deists such as Voltaire criticized organized clerical intolerance ('ecrasez l'infame') while affirming a rational Creator known through natural law rather than sectarian dogma.",
+              "distractorNotes": {
+                "A": "While German Pietism fostered devout emotional renewal, French philosophes favored worldly critical reason and civic reform.",
+                "C": "Philosophes fought royal and ecclesiastical censorship—such as bans on Diderot's Encyclopedia—rather than defending it.",
+                "D": "Voltaire fiercely mocked confessional fanaticism and rigid moral policing across both Catholic and Protestant sects."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-u4-s2"
+            },
+            {
+              "id": "eh-u4-mc06",
+              "prompt": "Which related Enlightenment legal reformer applied natural-law reasoning to argue against judicial torture and capital punishment in 1764?",
+              "choices": [
+                "Cesare Beccaria in On Crimes and Punishments",
+                "Bishop Bossuet in Politics Drawn from Holy Scripture",
+                "Thomas Hobbes in Leviathan",
+                "Niccolo Machiavelli in The Prince"
+              ],
+              "key": "A",
+              "rationale": "Italian jurist Cesare Beccaria argued that punishment should be proportionate, swift, and preventive rather than vengeful, persuading monarchs like Frederick II and Catherine II to curb torture.",
+              "distractorNotes": {
+                "B": "Bossuet defended divine-right monarchy rather than secular utilitarian criminal-law reform.",
+                "C": "Hobbes defended absolute sovereign coercion in 1651 to prevent civil war rather than advocating penal humanitarianism.",
+                "D": "Machiavelli advised Renaissance princes on pragmatic survival in 1513, more than two centuries before Beccaria."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-u4-s2"
+            },
+            {
+              "id": "eh-u4-mc07",
+              "prompt": "Which historical pattern is best supported by comparing the 1650 and 1780 bars across all five European regions in the chart?",
+              "choices": [
+                "French literacy declined sharply after Louis XIV built Versailles.",
+                "Universal male literacy above 90% existed throughout Europe before 1780.",
+                "Southern Italy achieved higher literacy than Prussia and England by 1780.",
+                "Literacy rose widely yet remained highest in the Protestant north."
+              ],
+              "key": "D",
+              "rationale": "Every region advanced between 1650 and 1780, yet Protestant/commercial areas (Dutch Republic 72%, England 53%, Prussia 45%) plus Northern France (47%) vastly outpaced Southern Italy (18%).",
+              "distractorNotes": {
+                "A": "Northern France's adult male literacy climbed substantially from 29% to 47% over the period.",
+                "B": "Even the highest-literacy region in the chart—the Dutch Republic—stood at 72% in 1780, well below 90%.",
+                "C": "Southern Italy rose only from 12% to 18%, remaining far below Prussia (45%) and England (53%)."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-u4-s3"
+            },
+            {
+              "id": "eh-u4-mc08",
+              "prompt": "Which set of eighteenth-century social institutions directly translated this rising literacy into a vibrant 'public sphere' of critical debate?",
+              "choices": [
+                "Salons, coffeehouses, lending libraries, and subscription periodicals",
+                "Medieval craft guilds, feudal manorial courts, and monastic scriptoria",
+                "Mass trade unions, universal public high schools, and telegraph agencies",
+                "Royal censorship boards prohibiting newspapers outside palace walls"
+              ],
+              "key": "A",
+              "rationale": "Urban coffeehouses, elite salons hosted by women such as Madame Geoffrin, Masonic lodges, and printed journals like The Spectator circulated Enlightenment ideas beyond royal courts.",
+              "distractorNotes": {
+                "B": "Monastic scriptoria and manorial courts were medieval institutions that had little role in Enlightenment print debate.",
+                "C": "Trade unions, universal secondary schooling, and electric telegraphs emerged during the nineteenth-century industrial era.",
+                "D": "Although censorship existed, illicit presses in Amsterdam and Geneva flooded France and Europe with banned Enlightenment books."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-u4-s3"
+            },
+            {
+              "id": "eh-u4-mc09",
+              "prompt": "Which monumental print project led by Denis Diderot and Jean le Rond d'Alembert sought to classify all secular human knowledge for this growing literate public?",
+              "choices": [
+                "The Communist Manifesto published in London in 1848",
+                "The Index of Prohibited Books compiled by papal censors",
+                "The Latin Vulgate Bible revised at the Council of Trent",
+                "The multi-volume Encyclopedia (1751–1772)"
+              ],
+              "key": "D",
+              "rationale": "Diderot's 28-volume Encyclopedia gathered essays from leading philosophes on science, crafts, and politics to challenge superstition and spread critical Enlightenment inquiry.",
+              "distractorNotes": {
+                "A": "Marx and Engels published the Communist Manifesto nearly a century later during the 1848 industrial revolutions.",
+                "B": "The Index of Prohibited Books was a Catholic censorship list that actually banned Diderot's Encyclopedia.",
+                "C": "The Tridentine Vulgate reaffirmed sixteenth-century Catholic scripture standards rather than secular Enlightenment compilation."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-u4-s3"
+            },
+            {
+              "id": "eh-u4-mc10",
+              "prompt": "Which reigning European economic doctrine was Adam Smith directly attacking in the excerpt from The Wealth of Nations?",
+              "choices": [
+                "Nineteenth-century British repeal of protective agricultural Corn Laws",
+                "Medieval prohibition on Christian merchants sailing to Venice",
+                "Twentieth-century Soviet central Five-Year Plans for heavy industry",
+                "Mercantilist tariffs, state monopolies, and restrictive guild controls"
+              ],
+              "key": "D",
+              "rationale": "Smith challenged Colbert-style mercantilism and chartered trade monopolies, arguing that free competition, division of labor, and self-interest ('invisible hand') generate greater prosperity than bullion hoarding.",
+              "distractorNotes": {
+                "A": "Repealing the Corn Laws in 1846 was actually a later triumph of Smithian free-trade ideas, not what he attacked.",
+                "B": "Christian merchants traded freely throughout medieval Venice and Genoa centuries before 1776.",
+                "C": "Soviet Five-Year Plans began in 1928, more than 150 years after Adam Smith wrote in 1776."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS",
+                "EH.4.DEMOGRAPHICS_AGRICULTURAL_SHIFT"
+              ],
+              "stimulusId": "eh-u4-s4"
+            },
+            {
+              "id": "eh-u4-mc11",
+              "prompt": "Which group of French Enlightenment economists preceded Adam Smith in criticizing mercantilist regulations and coining the phrase 'laissez-faire'?",
+              "choices": [
+                "The Physiocrats led by Francois Quesnay",
+                "The English Levellers during the 1640s Civil War",
+                "The Jacobin Mountain led by Maximilien Robespierre",
+                "The German Romantics led by Johann Wolfgang von Goethe"
+              ],
+              "key": "A",
+              "rationale": "Francois Quesnay and the French Physiocrats argued that land and agriculture—not hoarded silver—were the source of wealth and urged removing internal grain tariffs and guild monopolies.",
+              "distractorNotes": {
+                "B": "The English Levellers campaigned for political manhood suffrage and religious liberty in the 1640s, not laissez-faire economics.",
+                "C": "Robespierre's Jacobins imposed wartime wage and price controls (Law of the Maximum) in 1793, the opposite of laissez-faire.",
+                "D": "Romantic writers exalted emotion, nature, and national folklore in reaction against Enlightenment rationalism."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-u4-s4"
+            },
+            {
+              "id": "eh-u4-mc12",
+              "prompt": "Alongside Smith's commercial market arguments, how did the eighteenth-century 'putting-out' (cottage industry) system operate in rural Europe?",
+              "choices": [
+                "Urban craft guilds forced rural peasants to relocate into walled cities.",
+                "Steam-powered steel mills employed most European villagers by 1750.",
+                "Merchants supplied raw wool or flax to rural households outside guild rules.",
+                "Royal inspectors forbade rural women from spinning thread at home."
+              ],
+              "key": "C",
+              "rationale": "Under the cottage or 'putting-out' system, merchant entrepreneurs bypassed restrictive urban guilds by paying peasant families piece-rates to spin and weave textiles in rural homes.",
+              "distractorNotes": {
+                "A": "Merchants used rural cottage labor precisely to escape urban guild restrictions and higher city wages.",
+                "B": "Steam-powered factory concentration became widespread only during the nineteenth-century Industrial Revolution.",
+                "D": "Rural women and children performed a huge share of domestic spinning and weaving in the eighteenth-century proto-industrial economy."
+              },
+              "topics": [
+                "EH.4.DEMOGRAPHICS_AGRICULTURAL_SHIFT"
+              ],
+              "stimulusId": "eh-u4-s4"
+            },
+            {
+              "id": "eh-u4-mc13",
+              "prompt": "Why do historians characterize rulers like Frederick II of Prussia and Catherine the Great of Russia as 'enlightened absolutists' with clear structural limits?",
+              "choices": [
+                "They voluntarily replaced royal rule with elected democratic republics.",
+                "They adopted reforms while preserving autocracy and serfdom.",
+                "They freed rural serfs overnight and confiscated aristocratic estates.",
+                "They abolished standing armies and returned annexed provinces to Poland."
+              ],
+              "key": "B",
+              "rationale": "While Frederick II and Catherine II promoted religious toleration, codified laws, and curbed torture, both preserved absolute sovereignty, relied on noble landlords, and left serfdom intact—and even expanded serfdom after Pugachev's Rebellion.",
+              "distractorNotes": {
+                "A": "Enlightened monarchs rejected popular sovereignty and representative parliaments, justifying top-down efficiency instead.",
+                "C": "Unlike Joseph II's brief Austrian decree, neither Frederick II nor Catherine II abolished serfdom on private noble estates.",
+                "D": "Frederick II and Catherine II actually enlarged their armies and partnered with Austria to partition Poland."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENED_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u4-s5"
+            },
+            {
+              "id": "eh-u4-mc14",
+              "prompt": "What happened to Emperor Joseph II's sweeping abolition of serfdom and uniform noble land tax after his death in 1790?",
+              "choices": [
+                "Peasant armies overthrew the Habsburg monarchy in Vienna in 1791.",
+                "Prussia and Russia swiftly copied Joseph II's abolition of serfdom.",
+                "Hungarian nobles eagerly adopted French republican citizenship decrees.",
+                "His successor Leopold II repealed most decrees to quell noble revolts."
+              ],
+              "key": "D",
+              "rationale": "Joseph II alienated Hungarian magnates, Catholic clergy, and provincial estates all at once; his brother Leopold II had to rescind his land-tax and labor reforms to save Habsburg unity.",
+              "distractorNotes": {
+                "A": "The Habsburg monarchy survived until 1918 despite rural unrest and noble resistance in 1790.",
+                "B": "Russia did not emancipate its serfs until Tsar Alexander II's reform in 1861, seventy years later.",
+                "C": "Hungarian aristocrats fiercely defended their feudal tax exemptions and regional Diet privileges against Vienna's centralization."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENED_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u4-s5"
+            },
+            {
+              "id": "eh-u4-mc15",
+              "prompt": "Which Russian uprising of 1773–1775 convinced Catherine the Great to strengthen noble control over serfs through the 1785 Charter of the Nobility?",
+              "choices": [
+                "The Decembrist Revolt of reformist army officers in St. Petersburg",
+                "The German Peasants' War inspired by Protestant pamphlets",
+                "Pugachev's Rebellion of Cossacks and serfs along the Volga",
+                "The Fronde rebellion of noble magistrates in Paris"
+              ],
+              "key": "C",
+              "rationale": "After Emelian Pugachev's massive peasant-Cossack uprising threatened tsarist order, Catherine abandoned ideas of curbing serfdom and granted Russian nobles sweeping estate and tax privileges in 1785.",
+              "distractorNotes": {
+                "A": "The Decembrist Revolt occurred in 1825 upon Nicholas I's accession, nearly thirty years after Catherine's death.",
+                "B": "The German Peasants' War occurred in 1524–1525 during Martin Luther's Reformation.",
+                "D": "The Fronde was a mid-seventeenth-century French uprising against royal centralization under Mazarin."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENED_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u4-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions (parts a, b, and c for each). Write concise, historically specific responses using complete sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u4-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "prompt": "Using the paired excerpts from Jean-Jacques Rousseau (1762) and Mary Wollstonecraft (1792) and your knowledge of eighteenth-century European intellectual history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE core political idea in Jean-Jacques Rousseau's concept of the 'general will' in The Social Contract.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Rousseau located sovereignty in the collective body of citizens rather than a monarch, arguing that legitimate laws reflect the shared common good ('general will') to which free citizens consent directly."
+                    }
+                  ],
+                  "answer": "Rousseau argued that sovereign political legitimacy resides not in divine-right kings but in the collective citizenry, whose 'general will' expresses the shared common interest rather than narrow private selfishness.",
+                  "steps": [
+                    "Define popular sovereignty / collective common good in the general will.",
+                    "Contrast it briefly with monarchical absolutism or narrow individual factions."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how Mary Wollstonecraft used Enlightenment principles to challenge Rousseau's views on women.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Wollstonecraft applied Enlightenment universal reason and natural rights equally to women—arguing that apparent female weakness came from denied education rather than nature, and that educating women rationally strengthens both family virtue and societal progress."
+                    }
+                  ],
+                  "answer": "Wollstonecraft turned Enlightenment universal reason against Rousseau's separate domestic education for girls, contending that women possess the same rational capacity as men and that denying them equal education perpetuates tyranny and halts moral progress.",
+                  "steps": [
+                    "Identify Wollstonecraft's core argument (equal rational capacity + equal education).",
+                    "Explain explicitly how she exposes a contradiction in Rousseau's universal-rights logic."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way women participated in or shaped Enlightenment intellectual life despite legal exclusions from universities and academies.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete avenue—such as Parisian salonnières (e.g., Madame Geoffrin, Julie de Lespinasse, Suzanne Necker) curating debates and protecting philosophes, OR female scientists/translators (e.g., Emilie du Chatelet translating Newton's Principia into French, Maria Winkelmann in astronomy, or Olympe de Gouges in political print)."
+                    }
+                  ],
+                  "answer": "Despite exclusion from formal academies, elite salonnières such as Madame Geoffrin hosted Parisian salons where philosophes, nobles, and foreign thinkers exchanged manuscripts safely, while scholars like Emilie du Chatelet translated and commented on Newton's Principia for French readers.",
+                  "steps": [
+                    "Name at least one concrete woman or institutional setting (salons / Madame Geoffrin / Emilie du Chatelet).",
+                    "Explain how that role actively diffused or advanced Enlightenment ideas.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u4-s6"
+            },
+            {
+              "id": "eh-u4-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.4.DEMOGRAPHICS_AGRICULTURAL_SHIFT"
+              ],
+              "prompt": "Using the grouped bar chart showing European regional population growth between 1700 and 1800 and your knowledge of eighteenth-century economic and social history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major demographic pattern shown in the chart between 1700 and 1800, citing exact figures for at least two regions.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies broad, sustained population expansion across every major European region in the eighteenth century, citing specific data (e.g., Britain growing from 6.2M to 10.7M [+73%], Russian Empire from 20.0M to 37.0M [+85%], German lands from 15.0M to 24.5M, or France from 21.5M to 29.1M)."
+                    }
+                  ],
+                  "answer": "Every major European region experienced rapid population growth across the eighteenth century, led by steep percentage increases in the Russian Empire (20.0 million to 37.0 million) and Britain (6.2 million to 10.7 million), alongside substantial gains in German lands (15.0 million to 24.5 million) and France (21.5 million to 29.1 million).",
+                  "steps": [
+                    "State the continent-wide growth pattern.",
+                    "Cite exact 1700 and 1800 population numbers for at least two regions."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE agricultural or dietary innovation that helped cause the eighteenth-century demographic surge shown in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete Agricultural Revolution factor—such as Norfolk four-course crop rotation (turnips/clover restoring soil nitrogen and supporting year-round livestock), adoption of high-calorie Columbian Exchange crops like the potato and maize, selective animal breeding, Jethro Tull's seed drill, or Dutch land drainage."
+                    }
+                  ],
+                  "answer": "The spread of the American potato across northern and central Europe supplied far more calories per acre than cereal grains and resisted wartime confiscation, while four-course crop rotation (adding clover and turnips) eliminated fallow fields and boosted livestock protein.",
+                  "steps": [
+                    "Name a specific agricultural/dietary shift (potato adoption or four-course crop rotation).",
+                    "Explain how it raised food supply and reduced famine mortality."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE non-agricultural factor (medical, climatic, or commercial) that also lowered European mortality rates after 1700.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid non-agricultural cause—such as the disappearance of bubonic plague from Western Europe after 1720 (Marseille), improved transport/roads and grain markets preventing localized famines, Edward Jenner's late-century smallpox vaccination (1796) / earlier inoculation, or fewer devastating civilian-destroying religious wars than the seventeenth century."
+                    }
+                  ],
+                  "answer": "The retreat of bubonic plague from Western Europe after the 1720 Marseille outbreak—reinforced by better road and canal transport that moved surplus grain quickly into harvest-shortage districts—eliminated the catastrophic mortality spikes of the seventeenth century.",
+                  "steps": [
+                    "Identify a non-agricultural mortality reducer (receding plague, better grain transport/markets, smallpox inoculation/vaccination).",
+                    "Explain how it smoothed out mortality crises.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u4-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Interactions Among Branches of Government",
+  "author": "usgov-units-author",
+  "directions": "This Unit 2 practice test contains 15 multiple-choice questions (22 minutes) and 2 free-response questions: 1 Quantitative Analysis (4 points) and 1 SCOTUS Comparison (4 points) in 40 minutes (62 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "usgov-u2-f2",
+      "alt": "Horizontal bar chart of key voting thresholds in a 100-member U.S. Senate: Confirm Judges or Pass Bill requires 51 votes, Cloture to End Filibuster requires 60 votes, and Veto Override or Treaty Ratification requires 67 votes.",
+      "caption": "Vote thresholds required for major Senate actions assuming full 100-senator attendance."
+    },
+    {
+      "id": "usgov-u2-f1",
+      "alt": "Grouped bar chart comparing simulated federal budget outlays by category in FY 2005 and FY 2025 (each year totaling 100%). Mandatory Spending rose from 54% to 62%, Defense Discretionary fell from 20% to 13%, Non-Defense Discretionary fell from 19% to 12%, and Net Interest on Debt rose from 7% to 13%.",
+      "caption": "Simulated federal budget dataset: composition of federal outlays in FY 2005 versus FY 2025."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-u2-s1",
+      "title": "Voting Thresholds in the U.S. Senate",
+      "text": "Unlike the House of Representatives, where simple majorities govern most floor votes under strict time limits, Senate rules and constitutional provisions establish staggered supermajority thresholds for distinct legislative and executive-check actions.",
+      "figureIds": [
+        "usgov-u2-f2"
+      ]
+    },
+    {
+      "id": "usgov-u2-s2",
+      "title": "Public-Domain Excerpt: Alexander Hamilton, Federalist No. 70 (1788)",
+      "text": "\"Energy in the Executive is a leading character in the definition of good government... That unity is conducive to energy will not be disputed. Decision, activity, secrecy, and despatch will generally characterize the proceedings of one man in a much more eminent degree than the proceedings of any greater number.\""
+    },
+    {
+      "id": "usgov-u2-s3",
+      "title": "Simulated Federal Budget Outlays by Category (FY 2005 vs. FY 2025)",
+      "text": "Note: Simulated federal budget dataset created for practice. Mandatory spending covers formula-driven entitlement programs such as Social Security and Medicare established under permanent law; discretionary spending requires annual congressional appropriations bills.",
+      "figureIds": [
+        "usgov-u2-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-u2-mc01",
+              "prompt": "Based on the Senate voting-threshold chart, how many more senators are required to override a presidential veto than to invoke cloture and end a legislative filibuster?",
+              "choices": [
+                "7 senators",
+                "9 senators",
+                "16 senators",
+                "20 senators"
+              ],
+              "key": "A",
+              "rationale": "With all 100 senators voting, invoking cloture takes 60 votes (three-fifths) while overriding a presidential veto takes 67 votes (two-thirds), a difference of 67 − 60 = 7 senators.",
+              "distractorNotes": {
+                "B": "Computes the gap between cloture (60) and a simple majority (51) instead of veto override (67) minus cloture (60).",
+                "C": "Computes the difference between a veto override (67) and a simple majority (51) rather than cloture (60).",
+                "D": "Overstates the margin between two-thirds (67) and three-fifths (60) in a 100-member Senate."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ],
+              "stimulusId": "usgov-u2-s1"
+            },
+            {
+              "id": "usgov-u2-mc02",
+              "prompt": "Why does the House of Representatives operate without a 60-vote cloture hurdle like the Senate threshold shown in the chart?",
+              "choices": [
+                "Article I forbids House members from amending revenue bills on the floor.",
+                "House members serve six-year staggered terms reducing floor speeches.",
+                "The Vice President terminates House floor debate during tie votes.",
+                "The House uses its Rules Committee to set strict limits on floor debate."
+              ],
+              "key": "D",
+              "rationale": "Because 435 representatives could never complete legislation under unlimited debate, the House relies on the House Rules Committee to schedule bills and cap floor debate time.",
+              "distractorNotes": {
+                "A": "House members may offer amendments under open or modified rules set by the Rules Committee.",
+                "B": "Six-year staggered terms belong to the Senate; every House member runs for reelection every two years.",
+                "C": "The Vice President presides over the Senate, not the House of Representatives."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ],
+              "stimulusId": "usgov-u2-s1"
+            },
+            {
+              "id": "usgov-u2-mc03",
+              "prompt": "In the Federalist No. 70 excerpt, what institutional advantage does Alexander Hamilton claim for placing executive authority in a single president rather than a multi-member council?",
+              "choices": [
+                "A single executive bars Congress from overseeing military spending.",
+                "A single executive removes any need for federal judicial review.",
+                "A single executive acts decisively and gives voters clear accountability.",
+                "A single executive lets cabinet officers veto directives in crises."
+              ],
+              "key": "C",
+              "rationale": "Hamilton argues that unity in the executive promotes energy, dispatch, and accountability because a plural executive allows leaders to conceal fault and blame one another.",
+              "distractorNotes": {
+                "A": "Hamilton repeatedly affirms congressional power over funding and declaring war; he argues for executive unity, not congressional irrelevance.",
+                "B": "Hamilton separately champions an independent judiciary with judicial review in Federalist No. 78.",
+                "D": "Hamilton explicitly warns that dividing executive authority among rivals fosters finger-pointing and paralysis."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ],
+              "stimulusId": "usgov-u2-s2"
+            },
+            {
+              "id": "usgov-u2-mc04",
+              "prompt": "Which modern presidential action best reflects Hamilton's call for energy and unity in Federalist No. 70 while operating outside formal statutory lawmaking?",
+              "choices": [
+                "Asking House Ways and Means to enact a new federal tax bracket",
+                "Issuing an executive order directing agency enforcement of existing law",
+                "Confirming a federal district judge after Judiciary Committee hearings",
+                "Redrawing state congressional maps after each decennial census"
+              ],
+              "key": "B",
+              "rationale": "Executive orders allow a single president to direct executive-branch agencies quickly on enforcing existing laws without waiting for a new act of Congress, though courts and Congress can check them.",
+              "distractorNotes": {
+                "A": "Tax legislation requires bicameral passage through Congress under Article I rather than unilateral executive action.",
+                "C": "Confirmation is a constitutional power of the Senate, not the president.",
+                "D": "Congressional redistricting is handled by state legislatures or state commissions, not the presidency."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ],
+              "stimulusId": "usgov-u2-s2"
+            },
+            {
+              "id": "usgov-u2-mc05",
+              "prompt": "A House member votes against a popular local highway tax cut after studying economic forecasts and concluding the revenue loss would harm national bridge safety. Which model of congressional representation is the lawmaker following?",
+              "choices": [
+                "The delegate model",
+                "The partisan whip model",
+                "The trustee model",
+                "The logrolling model"
+              ],
+              "key": "C",
+              "rationale": "Under the trustee model, constituents entrust representatives to exercise independent judgment and policy expertise on behalf of the broader public interest.",
+              "distractorNotes": {
+                "A": "A delegate votes strictly in accordance with the stated preferences of district constituents even when disagreeing personally.",
+                "B": "Partisan voting follows party-leadership discipline rather than independent personal judgment on public welfare.",
+                "D": "Logrolling is reciprocal vote-trading among lawmakers to pass pork-barrel projects, not independent policy judgment."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc06",
+              "prompt": "After the House passes a healthcare bill and the Senate passes a different version of the same measure, which temporary joint body reconciles the differing texts into one identical bill for final passage?",
+              "choices": [
+                "The House Rules Committee",
+                "A discharge petition panel",
+                "The Office of Management and Budget",
+                "A conference committee"
+              ],
+              "key": "D",
+              "rationale": "Before a bill can go to the president, both chambers must pass identical wording; a temporary bicameral conference committee negotiates a single compromise text.",
+              "distractorNotes": {
+                "A": "The Rules Committee is a House-only standing committee that sets debate terms before House floor votes.",
+                "B": "A discharge petition is a House procedural tool (requiring 218 signatures) to pull a stalled bill out of committee.",
+                "C": "The OMB is an executive-branch office inside the Executive Office of the President, not a congressional committee."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc07",
+              "prompt": "Which informal presidential tool is a president using when traveling to swing states to deliver televised speeches urging voters to phone their senators in support of an education bill?",
+              "choices": [
+                "A presidential signing statement",
+                "The bully pulpit (going public)",
+                "Constitutional executive privilege",
+                "A bilateral executive agreement"
+              ],
+              "key": "B",
+              "rationale": "Using the visibility of the presidency to appeal directly to the public—the bully pulpit—lets presidents build grassroots pressure on reluctant members of Congress.",
+              "distractorNotes": {
+                "A": "A signing statement is a written proclamation issued when signing a bill to outline how the executive interprets the statute.",
+                "C": "Executive privilege is a claim to withhold confidential executive-branch communications from Congress or courts.",
+                "D": "An executive agreement is a foreign-policy compact negotiated with another head of state without Senate treaty ratification."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc08",
+              "prompt": "Why does a president often negotiate an executive agreement with a foreign leader instead of submitting a formal treaty to the Senate?",
+              "choices": [
+                "Executive agreements become permanent amendments no successor can end.",
+                "Executive agreements bypass the House, which otherwise ratifies treaties.",
+                "Executive agreements avoid the two-thirds Senate ratification vote.",
+                "Executive agreements let presidents spend foreign aid without Congress."
+              ],
+              "key": "C",
+              "rationale": "Because securing a two-thirds Senate supermajority for a formal treaty is difficult in a polarized chamber, presidents rely on executive agreements, though successors can overturn them.",
+              "distractorNotes": {
+                "A": "Future presidents can rescind or modify prior executive agreements far more easily than ratified treaties.",
+                "B": "Article II assigns treaty ratification solely to two-thirds of the Senate, not the House.",
+                "D": "Only Congress holds the Article I power of the purse to appropriate federal funds."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc09",
+              "prompt": "In Federalist No. 78, why does Alexander Hamilton call the federal judiciary the least dangerous branch of the national government?",
+              "choices": [
+                "Courts hold neither sword nor purse and rely solely on judgment.",
+                "Federal judges serve two-year terms subject to state governor recall.",
+                "Article III bars federal courts from reviewing acts of Congress.",
+                "The Supreme Court needs executive clearance before ruling on laws."
+              ],
+              "key": "A",
+              "rationale": "Hamilton writes that because the executive holds the sword and Congress holds the purse, an independent judiciary exercising judgment has neither force nor will and depends on the executive to enforce its rulings.",
+              "distractorNotes": {
+                "B": "Hamilton specifically defends lifetime tenure during good behavior to insulate judges from political pressure.",
+                "C": "Federalist No. 78 explicitly argues that federal courts must declare acts contrary to the Constitution void.",
+                "D": "Judicial independence requires courts to decide cases free from executive pre-clearance."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc10",
+              "prompt": "What principle did Chief Justice John Marshall establish in Marbury v. Madison (1803) when striking down Section 13 of the Judiciary Act of 1789?",
+              "choices": [
+                "Executive immunity shielding cabinet officers from subpoenas",
+                "Congressional power to expand original jurisdiction by statute",
+                "Incorporation of the Sixth Amendment right to legal counsel",
+                "Judicial review to void laws conflicting with the Constitution"
+              ],
+              "key": "D",
+              "rationale": "In declaring Section 13 of the Judiciary Act unconstitutional, Marbury v. Madison firmly established judicial review as the judiciary's defining constitutional check.",
+              "distractorNotes": {
+                "A": "Marbury addressed the Supreme Court's constitutional jurisdiction and authority to review statutes, not wartime subpoena immunity.",
+                "B": "Marshall ruled the exact opposite: Congress cannot alter the Court's Article III original jurisdiction by ordinary law.",
+                "C": "Selective incorporation of the Sixth Amendment occurred 160 years later in Gideon v. Wainwright (1963)."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc11",
+              "prompt": "A Supreme Court justice votes to uphold a longstanding constitutional precedent even though she personally doubts the original decision was ideal, citing public stability and legal predictability. Which judicial principle guides her vote?",
+              "choices": [
+                "Senatorial courtesy confirmation norm",
+                "Stare decisis (following precedent)",
+                "Bureaucratic rulemaking discretion",
+                "Originalist judicial activism"
+              ],
+              "key": "B",
+              "rationale": "Stare decisis ('let the decision stand') encourages courts to adhere to prior rulings so constitutional law remains consistent and predictable.",
+              "distractorNotes": {
+                "A": "Senatorial courtesy is the informal Senate norm of consulting home-state senators on lower federal judicial nominations.",
+                "C": "Bureaucratic discretion refers to executive agencies choosing how to implement broad statutory mandates.",
+                "D": "Judicial activism favors overturning precedents or striking down statutes broadly rather than deferring to settled precedent."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc12",
+              "prompt": "When Congress passes a clean-water law instructing the Environmental Protection Agency to set 'safe limits' on industrial runoff without specifying exact chemical thresholds, what bureaucratic power is the EPA using when it publishes enforceable numeric standards?",
+              "choices": [
+                "Constitutional judicial review",
+                "Patronage spoils appointment",
+                "Discretionary rulemaking power",
+                "Executive treaty ratification"
+              ],
+              "key": "C",
+              "rationale": "Because Congress lacks technical time and specialization to write every scientific detail into law, it delegates discretionary authority to bureaucratic agencies to issue binding regulations.",
+              "distractorNotes": {
+                "A": "Only courts exercise constitutional judicial review; agencies write administrative regulations under statutory grants.",
+                "B": "The modern civil service relies primarily on merit-based hiring under the Pendleton Act, not patronage spoils.",
+                "D": "Treaty ratification belongs strictly to the president and two-thirds of the Senate."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc13",
+              "prompt": "Which combination of actors forms a classic iron triangle in federal policymaking?",
+              "choices": [
+                "A committee, a federal agency, and an interest group",
+                "The Supreme Court, the president's cabinet, and national television news networks",
+                "State governors, municipal mayors, and county election boards",
+                "The House Speaker, the Senate Minority Leader, and the Vice President"
+              ],
+              "key": "A",
+              "rationale": "Iron triangles link a congressional committee (funding/laws), an executive agency (rules/implementation), and an aligned interest group (lobbying/campaign support) in mutually beneficial policy control.",
+              "distractorNotes": {
+                "B": "Courts and news media operate outside the closed three-way policy subsystem defined as an iron triangle.",
+                "C": "Intergovernmental executives reflect federalism networks rather than a federal legislative-bureaucratic iron triangle.",
+                "D": "Those three figures are all congressional/executive political leaders rather than committee-agency-interest group partners."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc14",
+              "prompt": "How can Congress most directly check a federal regulatory agency that lawmakers believe has interpreted a statute too aggressively?",
+              "choices": [
+                "Use the Twenty-Fifth Amendment to fire career civil servants.",
+                "Issue a Senate writ of certiorari vacating the agency's regulation.",
+                "Use the pardon power to cancel regulatory civil fines directly.",
+                "Hold oversight hearings, trim agency funding, or amend the statute."
+              ],
+              "key": "D",
+              "rationale": "Congress exercises ongoing oversight over the bureaucracy through committee hearings, subpoenas, the power of the purse (appropriations), and rewriting statutes to narrow agency discretion.",
+              "distractorNotes": {
+                "A": "The Twenty-Fifth Amendment addresses presidential disability and succession, not career bureaucratic staff.",
+                "B": "Writs of certiorari are issued solely by the Supreme Court to select appellate cases for review.",
+                "C": "The pardon power belongs exclusively to the president under Article II, not Congress."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-u2-mc15",
+              "prompt": "Which factor most directly explains why divided government tends to increase legislative gridlock and slow judicial confirmations?",
+              "choices": [
+                "The Constitution pauses committee markups during divided control.",
+                "Opposing parties hold institutional veto points, impeding compromise.",
+                "Mandatory entitlement spending converts into annual floor votes.",
+                "Presidents lose their veto power without a Senate majority."
+              ],
+              "key": "B",
+              "rationale": "Under divided government, opposing parties hold institutional veto points (House, Senate, presidency), creating sharper ideological conflict over legislation, budgets, and Senate-confirmed nominees.",
+              "distractorNotes": {
+                "A": "The Constitution imposes no suspension during divided government; committees continue operating under regular chamber rules.",
+                "C": "Social Security and Medicare remain mandatory formula-driven spending regardless of party control.",
+                "D": "Veto threats actually become more prominent during divided government rather than disappearing."
+              },
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Quantitative Analysis, 4 points, ~20 minutes) and Question 2 (SCOTUS Comparison, 4 points, ~20 minutes) clearly by labeled subpart. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-u2-fr1",
+              "type": "QA",
+              "stimulusId": "usgov-u2-s3",
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET",
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ],
+              "prompt": "Use the federal budget outlays bar chart (FY 2005 vs. FY 2025) to answer parts (a)–(d).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the spending category that accounted for the largest share of federal outlays in both FY 2005 and FY 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies Mandatory Spending (54% in FY 2005 and 62% in FY 2025)."
+                    }
+                  ],
+                  "answer": "Mandatory Spending accounted for the largest share of federal outlays in both years (54% in FY 2005 and 62% in FY 2025).",
+                  "steps": [
+                    "Read the tallest bars in both FY 2005 and FY 2025: Mandatory Spending."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe the shift in total discretionary spending (combining Defense and Non-Defense Discretionary) from FY 2005 to FY 2025 using exact values from the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately calculates total discretionary spending declining from 39% (20% + 19%) in FY 2005 to 25% (13% + 12%) in FY 2025, a drop of 14 percentage points."
+                    }
+                  ],
+                  "answer": "Combined discretionary spending declined by 14 percentage points, falling from 39% of total outlays in FY 2005 (20% defense plus 19% non-defense) to 25% in FY 2025 (13% defense plus 12% non-defense).",
+                  "steps": [
+                    "Add Defense + Non-Defense in FY 2005: 20% + 19% = 39%.",
+                    "Add Defense + Non-Defense in FY 2025: 13% + 12% = 25%.",
+                    "Compute the change: 25% − 39% = −14 percentage points."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Draw a conclusion about how the trend shown in Mandatory Spending and Net Interest constrains Congress and the president during annual budget negotiations.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because Mandatory Spending (62%) and Net Interest (13%) together consume 75% of outlays automatically without annual appropriations, lawmakers and the president fight over a shrinking 25% discretionary slice, making deficit reduction politically difficult without altering popular entitlements."
+                    }
+                  ],
+                  "answer": "Because mandatory entitlements (62%) and net interest (13%) automatically absorb 75% of the FY 2025 budget, Congress and the president have annual appropriations control over only 25% of spending, intensifying partisan conflict over discretionary agencies while making meaningful deficit reduction impossible without politically unpopular entitlement reforms or tax changes.",
+                  "steps": [
+                    "Sum automatic obligations in FY 2025: 62% + 13% = 75%.",
+                    "Link the remaining 25% discretionary share to intense annual appropriations bargaining and budget gridlock."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how the constitutional separation of powers shapes how the federal budget is enacted each year.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that while the president (via the OMB) proposes an annual budget, Article I assigns Congress the power of the purse (originating revenue bills in the House and passing bicameral appropriations), and the president may veto appropriations bills—forcing interbranch negotiation or risking a government shutdown."
+                    }
+                  ],
+                  "answer": "The president proposes a budget outline through the Office of Management and Budget, but Article I grants Congress the power of the purse to pass bicameral tax and appropriations bills; because the president holds the veto power, both branches must compromise or risk a lapse in discretionary funding.",
+                  "steps": [
+                    "Contrast presidential budget proposal/veto power with congressional appropriations/power of the purse.",
+                    "Connect that shared authority to interbranch compromise or funding lapses."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-u2-fr2",
+              "type": "SCOTUS",
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT",
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ],
+              "prompt": "During the Watergate investigation in 1974, a federal special prosecutor subpoenaed Oval Office audio recordings sought as evidence in a federal criminal conspiracy trial. President Richard Nixon refused to turn over the tapes, claiming an absolute executive privilege to keep presidential conversations confidential and asserting that the dispute was an internal executive-branch matter outside judicial control. In United States v. Nixon (1974), a unanimous Supreme Court rejected the claim of unqualified executive privilege, ruling that federal courts hold the final authority to interpret the Constitution and ordering the president to release the tapes for in-camera judicial inspection.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the constitutional principle or institutional power common to both United States v. Nixon (1974) and Marbury v. Madison (1803).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies judicial review (or the Supreme Court's Article III constitutional authority to interpret the Constitution and check the other branches under separation of powers)."
+                    }
+                  ],
+                  "answer": "Both United States v. Nixon (1974) and Marbury v. Madison (1803) rest on Article III judicial review—the Supreme Court's constitutional authority to declare what the law is and check the other branches.",
+                  "steps": [
+                    "Name judicial review / Article III constitutional interpretation as the unifying constitutional principle."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the constitutional reasoning in Marbury v. Madison (1803) led to a similar assertion of judicial authority in United States v. Nixon (1974).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately explains Marbury v. Madison (1803): Chief Justice Marshall held that it is emphatically the province and duty of the judicial department to say what the law is, empowering the Court to review acts of co-equal branches against the Constitution."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly links Marbury's reasoning to United States v. Nixon (1974): citing Marbury directly, the Court ruled that the president cannot unilaterally define the constitutional scope of executive privilege; the judiciary determines constitutional boundaries and may compel the executive to comply with a criminal subpoena."
+                    }
+                  ],
+                  "answer": "In Marbury v. Madison (1803), the Supreme Court established judicial review, holding that it is the duty of the federal judiciary to interpret the Constitution and check unconstitutional exercises of power by other branches. Applying Marbury directly in United States v. Nixon (1974), the unanimous Court held that the president could not be the sole judge of his own constitutional privilege; rather, the judiciary interprets constitutional limits and concluded that generalized confidentiality yields to specific evidentiary needs in a criminal trial.",
+                  "steps": [
+                    "State Marbury v. Madison's core holding and rationale regarding judicial interpretation of the Constitution.",
+                    "Connect that precedent explicitly to why the Nixon Court rejected absolute executive privilege."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one constitutional check Congress holds over the Supreme Court if lawmakers strongly disagree with a constitutional interpretation issued by the Court.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid congressional check on the federal judiciary—such as proposing a constitutional amendment (2/3 of both chambers, ratified by 3/4 of states) to overturn a constitutional ruling, altering appellate jurisdiction or court size/structure by statute, or using Senate confirmation to shape future judicial appointments."
+                    }
+                  ],
+                  "answer": "If lawmakers disagree with a constitutional ruling, Congress can propose a constitutional amendment by a two-thirds vote in both chambers (for ratification by three-fourths of the states) to override the Court's interpretation, or use Senate confirmation power over future nominees to shift the Court's jurisprudence over time.",
+                  "steps": [
+                    "Identify a constitutional check Congress possesses over the judiciary (Article V amendment proposal, Senate confirmation, modifying appellate jurisdiction, or impeachment for high crimes).",
+                    "Explain how that check operates against judicial rulings or composition."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

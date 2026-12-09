@@ -1,0 +1,115 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for stimulus sets",
+  "author": "wh-strategy-author",
+  "summary": "How to read attribution lines first, anchor time periods and regions instantly, decode charts and schematic maps, and eliminate the four classic AP® World History distractor traps at 1 minute per question.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "stimulus-routine",
+      "title": "The 3-step stimulus-first routine",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Every single multiple-choice question on AP® World History: Modern belongs to a stimulus set of 2 to 4 items tied to a primary-source excerpt, secondary historiographical summary, quantitative chart, or schematic map. At 55 questions in 55 minutes, slow word-by-word reading without purpose drains time. Use a disciplined three-step routine on every set."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Step 1 — Read the attribution line FIRST (who, where, when): Before reading paragraph one, lock in the date and region (for example, '1526, King Afonso I of Kongo' instantly activates Unit 4 Atlantic slave trade and Portuguese coastal contact; '1868, Meiji Charter Oath' activates Unit 5 state-led Japanese industrialization).",
+            "Step 2 — Scan the question stems before deep-reading: Knowing whether the set asks about author purpose, immediate cause, cross-regional comparison, or a chart number lets your eyes pull the exact clue on the first pass.",
+            "Step 3 — Answer from historical context PLUS the source: Almost never does an AP World MC question test isolated reading comprehension alone. The source anchors the period and perspective; your course knowledge supplies the cause, consequence, or global comparison."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Chronology and region filter",
+          "text": "Before evaluating subtle wording, eliminate any choice that violates the stimulus's time period (anachronism) or geographic region. On AP World History MC sets, chronology and geography alone routinely eliminate two of the four options in under ten seconds.",
+          "conditions": [
+            "Check period boundaries strictly: 1200–1450 (Units 1–2), 1450–1750 (Units 3–4), 1750–1900 (Units 5–6), and 1900–Present (Units 7–9).",
+            "Watch technology dates: steamships and railways belong after 1800; American crops in Afro-Eurasia belong after 1492; nuclear weapons and UN bodies belong after 1945."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "four-distractor-traps",
+      "title": "Four classic distractor traps and how to spot them",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Common wrong-choice patterns on AP® World History: Modern multiple-choice items.",
+          "head": [
+            "Trap type",
+            "How it fools rushed readers",
+            "Fast check"
+          ],
+          "rows": [
+            [
+              "Anachronism (wrong era)",
+              "Names a real historical event from the right region but 100–300 years too early or late (e.g., placing Opium Wars in 1600 or potatoes in Song China).",
+              "Match century of choice against century of attribution line."
+            ],
+            [
+              "Wrong region / empire swap",
+              "Assigns a real institution to the wrong empire (e.g., zamindars in Ottoman Turkey or devshirme in Safavid Persia).",
+              "Check institution-to-empire pairings explicitly."
+            ],
+            [
+              "Reversed causation or wrong POV",
+              "Flips cause and effect or attributes an author's critique as praise (e.g., saying Las Casas defended encomienda).",
+              "Ask: what is this specific author arguing FOR or AGAINST?"
+            ],
+            [
+              "True-fact non-answer",
+              "States a historically accurate fact from the right century that does NOT actually answer the specific stem question.",
+              "Re-read the stem verb ('cause', 'consequence', 'difference', 'limitation')."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Assuming the longest or most technical-sounding choice must be the correct answer.",
+          "fix": "Strong AP items balance choice lengths across correct answers and distractors. Judge every option purely by historical accuracy, period match, and direct fit to the stem."
+        },
+        {
+          "type": "example",
+          "prompt": "Suppose a 1340 Florentine merchant handbook reports that the overland caravan road from the Black Sea to Cathay (China) is safe day and night. A choice says 'British Royal Navy patrols secured Central Asian mountain passes.' Why can you cut it in two seconds?",
+          "answer": "Double anachronism and geography error: Central Asia is landlocked (no navy), and the British Empire did not exist in 1340; the actual cause is unified Mongol policing under the Pax Mongolica.",
+          "steps": [
+            "Anchor date (1340 = Unit 2, Pax Mongolica) and geography (overland Eurasia).",
+            "Reject anachronistic imperial actors immediately and match to Mongol caravan security."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Drill timing on Mixed set 1 (20 MC, 20 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Drill timing on Mixed set 2 (20 MC, 20 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Review Unit 1–9 cold checks",
+              "ref": "guide:review-u1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

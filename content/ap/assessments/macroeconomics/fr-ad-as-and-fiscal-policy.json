@@ -1,0 +1,279 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "fr-ad-as-and-fiscal-policy",
+  "kind": "fr-set",
+  "title": "Free-response workshop: AD-AS Equilibrium and Fiscal Policy",
+  "author": "mac-author",
+  "directions": "This workshop contains 1 Long (10 points, 30 minutes) and 2 Short (5 points, 15 minutes each) free-response questions totaling 20 raw points in 60 minutes. Only a four-function calculator is permitted; no formula sheet is provided. Label every AD-AS axis, curve, equilibrium, and shift arrow completely. Raw points are practice diagnostics only, not AP® scores.",
+  "figures": [
+    {
+      "id": "mac-fr-ad-as-and-fiscal-policy-f1",
+      "alt": "Completed AD-AS graph showing initial inflationary gap E_1 (Y_1 > Y_f, PL_1) with AD_1 shifting leftward to dashed AD_2 to reach full employment E_2 (Y_f, PL_2)."
+    },
+    {
+      "id": "mac-fr-ad-as-and-fiscal-policy-f2",
+      "alt": "Completed AD-AS graph showing initial recessionary gap E_1 (Y_1 < Y_f, PL_1) with SRAS_1 shifting rightward to dashed SRAS_2 to restore long-run equilibrium E_2 at Y_f and lower price level PL_2."
+    },
+    {
+      "id": "mac-fr-ad-as-and-fiscal-policy-f3",
+      "alt": "Completed AD-AS graph starting at long-run equilibrium E_1 (Y_f, PL_1) with SRAS_1 shifting rightward to dashed SRAS_2 along AD_1, increasing real GDP to Y_2 and lowering price level to PL_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 60,
+          "calculator": "four-function",
+          "directions": "Answer all three questions in 60 minutes (suggested: 30 min for Question 1, 15 min each for Questions 2 and 3). Show full multiplier calculations and label all AD-AS graphs.",
+          "items": [
+            {
+              "id": "mac-fr-ad-as-and-fiscal-policy-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.MULTIPLIERS_MPC_MPS",
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ],
+              "prompt": "The economy of Alveria is currently operating in short-run equilibrium with actual real GDP of $1,350 billion, full-employment potential real GDP of $1,200 billion, and a marginal propensity to consume (MPC) of 0.75.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled AD-AS graph for Alveria showing the current short-run equilibrium (Y_1 = $1,350B, PL_1) relative to vertical LRAS (Y_f = $1,200B). Identify the type and dollar size of the output gap.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph with AD_1, SRAS_1, and vertical LRAS showing E_1 (Y_1, PL_1) strictly to the right of Y_f."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies an inflationary gap of $1,350B − $1,200B = $150 billion."
+                    }
+                  ],
+                  "answer": "Alveria faces a $150 billion inflationary gap (Y_1 > Y_f). See initial curves on completed graph (mac-fr-ad-as-and-fiscal-policy-f1).",
+                  "steps": [
+                    "Compute gap: $1,350B − $1,200B = $150B inflationary gap; plot E_1 to the right of LRAS."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-ad-as-and-fiscal-policy-f1"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assuming a constant price level for multiplier sizing and no crowding out, calculate (i) the minimum change in government purchases needed to eliminate the gap, and (ii) the minimum change in lump-sum personal taxes needed to eliminate the gap on its own. Show your work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes MPS = 0.25, spending multiplier = 1 / 0.25 = 4, and lump-sum tax multiplier = −0.75 / 0.25 = −3."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes required change in government purchases ΔG = −$150B / 4 = −$37.5 billion (a $37.5B spending cut)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes required change in lump-sum taxes ΔT = −$150B / (−3) = +$50 billion (a $50B tax increase)."
+                    }
+                  ],
+                  "answer": "(i) Cut government purchases by $37.5 billion (ΔG = −$37.5B). (ii) Increase lump-sum taxes by $50 billion (ΔT = +$50B).",
+                  "steps": [
+                    "Spending multiplier = 1 / (1 − 0.75) = 4 → ΔG = −$150B / 4 = −$37.5 billion.",
+                    "Tax multiplier = −0.75 / 0.25 = −3 → ΔT = −$150B / (−3) = +$50 billion."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "On your AD-AS graph from part (a), show the short-run effect of enacting the lump-sum tax change you calculated in part (b)(ii) (labeling AD_2 and PL_2). State the effect on Alveria's price level and unemployment rate.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts AD leftward from AD_1 to AD_2 on the graph (mac-fr-ad-as-and-fiscal-policy-f1), moving equilibrium from (Y_1, PL_1) back to (Y_f, PL_2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the aggregate price level decreases (PL_1 → PL_2) and the actual unemployment rate increases back up to the natural rate of unemployment."
+                    }
+                  ],
+                  "answer": "AD_1 shifts leftward to AD_2, lowering the price level from PL_1 to PL_2 and reducing real GDP from Y_1 back to Y_f, which causes actual unemployment to rise back to the natural rate.",
+                  "steps": [
+                    "Higher taxes reduce disposable income and C → AD shifts left → PL ↓, real GDP ↓, unemployment ↑ back to NRU."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why the required lump-sum tax change from part (b)(ii) is larger in absolute dollar terms than the required change in government purchases from part (b)(i).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that households absorb 25% (MPS) of the $50B tax hike by reducing saving rather than consumption, so round-one consumption drops by only 0.75 × $50B = $37.5B, matching the direct $37.5B spending cut."
+                    }
+                  ],
+                  "answer": "Because MPS = 0.25, households pay 25% of a $50 billion tax hike out of saving and cut initial consumption by only 0.75 × $50B = $37.5 billion — the exact round-one drop achieved directly by cutting government purchases by $37.5 billion.",
+                  "steps": [
+                    "Initial spending drop from ΔT = +$50B is −MPC × $50B = −$37.5B, identical to ΔG = −$37.5B."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "State how the lump-sum tax change from part (b)(ii) affects Alveria's government budget balance (deficit or surplus) and explain how the resulting change in Treasury borrowing affects Alveria's equilibrium real interest rate in the market for loanable funds.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that higher tax revenue moves the government budget toward a larger surplus (or smaller deficit)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that reduced government borrowing (D_{LF} shifts left, or higher public saving shifts S_{LF} right) lowers the equilibrium real interest rate in the market for loanable funds."
+                    }
+                  ],
+                  "answer": "The $50 billion tax increase moves Alveria's budget toward a larger surplus (or smaller deficit), raising public saving (shifting S_{LF} right) or reducing Treasury borrowing demand (shifting D_{LF} left) and lowering the equilibrium real interest rate.",
+                  "steps": [
+                    "ΔT > 0 → smaller deficit / larger surplus → lower Treasury borrowing → r falls in loanable funds."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-fr-ad-as-and-fiscal-policy-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ],
+              "prompt": "The economy of Belmar is in a recessionary gap at short-run equilibrium (Y_1 < Y_f, PL_1) with MPC = 0.80. Policymakers debate two options: (Option 1) take NO fiscal or monetary action, or (Option 2) pass a balanced-budget package raising BOTH government purchases and lump-sum taxes by $30 billion.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Under Option 1 (no policy intervention), draw a correctly labeled AD-AS graph showing how Belmar self-adjusts back to long-run equilibrium Y_f (labeling SRAS_2 and PL_2), and explain the mechanism driving the shift.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws initial recessionary gap (Y_1 < Y_f, PL_1) on a correctly labeled AD-AS graph."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts SRAS rightward from SRAS_1 to SRAS_2 to restore Y_f at a strictly lower price level PL_2 < PL_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that persistent unemployment in the recessionary gap causes nominal wages and input prices to decline as contracts renew, lowering unit costs and shifting SRAS right."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-fr-ad-as-and-fiscal-policy-f2): high unemployment exerts downward pressure on nominal wages and input prices over time, lowering per-unit production costs and shifting SRAS_1 rightward to SRAS_2 until output returns to Y_f at a lower price level PL_2.",
+                  "steps": [
+                    "Recessionary slack → falling nominal wages → lower unit costs → SRAS shifts right to Y_f at PL_2 < PL_1."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-ad-as-and-fiscal-policy-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Under Option 2 (simultaneously increasing G by $30 billion and lump-sum taxes T by $30 billion, assuming a constant price level), calculate the maximum net change in equilibrium real GDP. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes spending effect = +$30B × (1 / 0.20) = +$150B and tax effect = +$30B × (−0.80 / 0.20) = −$120B (or applies balanced-budget multiplier = 1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates net ΔY = +$150B − $120B = +$30 billion."
+                    }
+                  ],
+                  "answer": "Net increase in equilibrium real GDP = +$30 billion.",
+                  "steps": [
+                    "Spending multiplier = 5 → +$30B × 5 = +$150B.",
+                    "Tax multiplier = −4 → +$30B × (−4) = −$120B.",
+                    "Net ΔY = +$150B − $120B = +$30 billion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-fr-ad-as-and-fiscal-policy-fr3",
+              "type": "SHORT",
+              "topics": [
+                "MAC.3.SRAS_LRAS_CURVES",
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.AGGREGATE_DEMAND"
+              ],
+              "prompt": "The economy of Corvia begins in long-run full-employment equilibrium at (Y_f, PL_1). A sharp decline in global natural gas and freight rates cuts energy expenses across Corvia's manufacturing and transportation sectors temporarily.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled AD-AS graph for Corvia showing the immediate short-run impact of lower energy and freight costs on equilibrium real GDP and the aggregate price level (labeling SRAS_2, Y_2, and PL_2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws correctly labeled initial long-run equilibrium (Y_f, PL_1) with AD_1, SRAS_1, and vertical LRAS."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts SRAS rightward from SRAS_1 to SRAS_2, showing real GDP increasing to Y_2 > Y_f and the price level decreasing to PL_2 < PL_1."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-fr-ad-as-and-fiscal-policy-f3): lower energy and freight expenses reduce per-unit costs, shifting SRAS_1 rightward to SRAS_2, raising real GDP from Y_f to Y_2 and lowering price level from PL_1 to PL_2.",
+                  "steps": [
+                    "Lower energy/freight costs → SRAS shifts right → Y rises above Y_f and PL falls below PL_1."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-ad-as-and-fiscal-policy-f3"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why Corvia's quantity of aggregate output demanded rises from Y_f to Y_2 along AD_1 using ONE of the three macroeconomic explanations for the downward slope of aggregate demand.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies one valid mechanism: real-wealth effect, interest-rate effect, or exchange-rate/net-exports effect."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the exact causal link from the lower price level PL_2 to higher spending (C, I, or NX), moving downward along AD_1."
+                    }
+                  ],
+                  "answer": "By the real-wealth effect (for example), the drop in the price level from PL_1 to PL_2 increases the real purchasing power of households' nominal money and savings balances, inducing greater consumption spending (C) and moving Corvia downward along AD_1 to Y_2. (Interest-rate effect or net-export effect are equally valid.)",
+                  "steps": [
+                    "Lower PL → higher real purchasing power of nominal wealth (or lower MD & i, or cheaper exports) → higher quantity of real GDP demanded along AD_1."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "State whether this temporary drop in imported energy prices shifts Corvia's vertical LRAS curve.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States NO — vertical LRAS does not shift because a temporary drop in imported input prices does not permanently change domestic resources, capital stock, or technology."
+                    }
+                  ],
+                  "answer": "No; vertical LRAS does not shift because a temporary imported energy price decline does not expand Corvia's permanent stock of productive inputs or technology.",
+                  "steps": [
+                    "Temporary input price shock shifts SRAS only; LRAS stays fixed at Y_f."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

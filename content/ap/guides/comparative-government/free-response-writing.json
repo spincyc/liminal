@@ -1,0 +1,121 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing and rubric conventions",
+  "author": "cgov-strategy-author",
+  "summary": "Command-verb precision, atomic scoring rows across all four AP® Comparative Government free-response archetypes (CON, QA, COMP, ARG), explicit comparative bridges, and concise wording that avoids lost points.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "verbs",
+      "title": "Command verbs: match your depth to the prompt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II accounts for 50% of the examination across four distinct tasks in 90 minutes. Students most often lose points not from blank memory, but from giving a one-word label when the prompt asks to Describe or Explain, or writing two isolated paragraphs when asked to Compare."
+        },
+        {
+          "type": "text",
+          "text": "Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Core AP® Comparative Government command verbs and the exact response length each requires.",
+          "head": [
+            "Command verb",
+            "What earns credit",
+            "Common reason credit is missed"
+          ],
+          "rows": [
+            [
+              "Identify / Calculate",
+              "State the exact country, concept, value, or arithmetic calculation clearly in one sentence.",
+              "Naming the wrong unit or forgetting to show direction (higher/lower, increase/decrease)."
+            ],
+            [
+              "Define",
+              "Give a clear, non-circular political-science meaning specifying the core institutional rule or concept.",
+              "Repeating the root word ('legitimacy means being legitimate') without defining authority or consent."
+            ],
+            [
+              "Describe",
+              "Provide accurate, concrete institutional or empirical features (2–3 sentences).",
+              "Giving a bare label without explaining how the institution or trend actually operates."
+            ],
+            [
+              "Explain",
+              "Show a clear causal chain ('because...', 'which leads to...') linking mechanism to political outcome.",
+              "Describing a fact accurately while stopping short of explaining HOW or WHY it causes the outcome."
+            ],
+            [
+              "Compare",
+              "Use an explicit comparative connector ('whereas', 'unlike', 'both... because') linking two named countries directly.",
+              "Writing one paragraph on Country A and a separate paragraph on Country B without stating the shared or contrasting dimension."
+            ],
+            [
+              "Develop an argument",
+              "State a defensible claim with a line of reasoning, prove it with specific evidence from TWO core countries, and address an alternative perspective.",
+              "Omitting the line of reasoning, naming countries generically without specific institutions, or skipping the counterargument response."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high-value-habits",
+      "title": "Four high-return writing habits",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Label every subpart clearly—(a), (b), (c), (d), (e)—matching the prompt so you never accidentally skip a 1-point task.",
+            "Skip throat-clearing introductions on Q1 (CON), Q2 (QA), and Q3 (COMP): start subpart (a) immediately with the definition or data identification.",
+            "Name real institutions rather than generic words: write 'Iran's Guardian Council' instead of 'Iran's government,' 'Mexico's 300 SMD + 200 PR Chamber of Deputies' instead of 'Mexico's parliament,' and 'China's Politburo Standing Committee' instead of 'China's leaders.'",
+            "On Q4 (ARG), pick your two strongest core countries during a 5-minute outline BEFORE writing sentence one, and reserve one dedicated paragraph for the alternative perspective plus rebuttal or concession."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Explicit comparative link (earns comparison credit cleanly):",
+          "text": "Whereas the United Kingdom's Prime Minister emerges from the House of Commons and can be removed at any time through a simple-majority no-confidence vote or party leadership challenge, Mexico's President is elected on a separate national ballot for a fixed six-year sexenio and can be removed mid-term only through extraordinary constitutional proceedings."
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'In the UK there is a Prime Minister. In Mexico there is a President.' and assuming the reader will infer the comparison.",
+          "fix": "Always name the exact shared variable—selection pathway, removal mechanism, term limits, or judicial review—and state explicitly how both countries converge or diverge on that variable."
+        }
+      ]
+    },
+    {
+      "id": "workshop-links",
+      "title": "Practice each archetype in its workshop",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Conceptual Analysis (Q1) workshop guide",
+              "ref": "guide:fr-conceptual-analysis"
+            },
+            {
+              "label": "Quantitative Analysis (Q2) workshop guide",
+              "ref": "guide:fr-quantitative-analysis"
+            },
+            {
+              "label": "Comparative Analysis (Q3) workshop guide",
+              "ref": "guide:fr-comparative-analysis"
+            },
+            {
+              "label": "Argument Essay (Q4) workshop guide",
+              "ref": "guide:fr-argument-essay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

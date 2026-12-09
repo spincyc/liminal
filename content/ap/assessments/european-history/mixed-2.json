@@ -1,0 +1,498 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Living Standards, Revolutions, and Modern Power",
+  "author": "eh-mixed-author",
+  "directions": "Timed mixed multiple-choice practice set spanning multiple AP® European History periods and themes: 20 stimulus-based four-choice questions in 20 minutes. No calculator is permitted. Record raw points by unit only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "eh-mixed-2-f1",
+      "alt": "Multi-series line graph titled Real Wages of Urban Building Laborers in Four European Cities (1500–1800, London 1500 = 100): London dips from 100 to 74 in 1600 then recovers to 106 (1750) and 98 (1800); Amsterdam holds high near 86–98 before 80 in 1800; Paris slides steadily from 92 to 48; Vienna falls from 88 to 40.",
+      "caption": "Illustrative historical real-wage index for urban building laborers across four European cities, 1500–1800."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-mixed-2-s1",
+      "title": "Visual Data: Real Wages of Urban Building Laborers in Four European Cities (1500–1800)",
+      "text": "Note: Illustrative historical economic estimates indexing silver wages deflated by staple grain prices across London, Amsterdam, Paris, and Vienna (London 1500 = 100).",
+      "figureIds": [
+        "eh-mixed-2-f1"
+      ]
+    },
+    {
+      "id": "eh-mixed-2-s2",
+      "title": "Liminal Historical Summary: Desiderius Erasmus (1516) vs. Niccolo Machiavelli (1513) on Princely Rule",
+      "text": "Context: Dutch humanist Desiderius Erasmus (Low Countries, 1516) and Florentine diplomat Niccolo Machiavelli (Florence, 1513).\n\nErasmus, Education of a Christian Prince (1516): Writing for the young Habsburg heir Charles, Erasmus urged Christian rulers to govern through moral virtue, gospel charity, and peaceful stewardship—avoiding aggressive wars of conquest that devastate ordinary peasants.\n\nMachiavelli, The Prince (1513): Offering pragmatic counsel to Medici rulers, Machiavelli argued that a prince who tries to act virtuously under every circumstance risks ruin among ruthless rivals; to preserve political stability, a ruler must pair the cunning of a fox with the force of a lion."
+    },
+    {
+      "id": "eh-mixed-2-s3",
+      "title": "Liminal Historical Summary: Declaration of Pillnitz (August 1791) & French War Context (1792)",
+      "text": "Context: Emperor Leopold II of Austria and King Frederick William II of Prussia, Pillnitz, Saxony, August 1791.\n\nDeclaration of Pillnitz (1791): Declared the restoration of French royal order a matter of common concern to European sovereigns and threatened intervention if all major European powers joined together.\n\nLiminal historical note: Though intended mainly as a diplomatic bluff, Girondin deputies in France treated Pillnitz as an insult and declared war on Austria in April 1792, triggering twenty-three years of continental warfare and France's radical Second Revolution."
+    },
+    {
+      "id": "eh-mixed-2-s4",
+      "title": "Liminal Historical Summary: Mid-Nineteenth-Century European Realism in Literature and Art (1849–1875)",
+      "text": "Context: European novelists and painters across Britain and France, c. 1849–1875.\n\nLiminal historical note: Following the dashed idealism of 1848, writers like Charles Dickens (Hard Times, 1854), Gustave Flaubert (Madame Bovary, 1857), and Emile Zola, alongside painters such as Gustave Courbet (The Stone Breakers, 1849), portrayed gritty factory towns, exhausted manual laborers, and bourgeois hypocrisy in unvarnished, objective detail."
+    },
+    {
+      "id": "eh-mixed-2-s5",
+      "title": "Liminal Historical Summary: Otto von Bismarck, Kulturkampf & Anti-Socialist Policies (1871–1890)",
+      "text": "Context: After unifying the German Empire in 1871, Chancellor Bismarck waged domestic political campaigns against groups he viewed as 'enemies of the Empire' (Reichsfeinde) with loyalties beyond Berlin.\n\nLiminal historical summary: During the 1870s Kulturkampf ('culture struggle'), Bismarck restricted Catholic schools, expelled Jesuits, and introduced civil marriage to curb the Catholic Center Party—only to retreat when Catholic voters rallied stronger than ever. After 1878, he pivoted against the Marxist Social Democratic Party (SPD), banning socialist meetings while simultaneously introducing national workers' health and pension insurance."
+    },
+    {
+      "id": "eh-mixed-2-s6",
+      "title": "Liminal Illustrative Historical Summary: Post-1945 West German 'Economic Miracle' vs. Soviet Command Economy",
+      "text": "Note: Original Liminal comparative overview of postwar Western and Eastern European reconstruction trajectories.\n\n- West Germany (Wirtschaftswunder): Guided by Economics Minister Ludwig Erhard's 1948 currency reform (Deutsche Mark), Marshall Plan inputs, price decontrol, skilled refugee labor, and cooperative worker-management boards ('social market economy'), West Germany achieved booming export growth and full employment by the late 1950s.\n- Eastern Bloc Command Economies: Modeled on Stalinist central planning via COMECON, East Germany, Poland, and Czechoslovakia rebuilt heavy steel and coal output quickly after 1945 yet suffered chronic consumer-goods shortages, poor housing quality, and mounting technology gaps by the 1970s."
+    },
+    {
+      "id": "eh-mixed-2-s7",
+      "title": "Public-Domain Excerpt: Mary Astell, Some Reflections Upon Marriage (1700)",
+      "text": "Context: Mary Astell, English writer and philosopher, London, 1700.\n\nMary Astell (1700): \"If all men are born free, how is it that all women are born slaves? As they must be if the being subjected to the inconstant, uncertain, unknown, arbitrary will of men be the perfect condition of slavery.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-mixed-2-mc01",
+              "prompt": "Which common European economic trend explains why real wages fell steeply across all four cities between 1500 and 1600 on the graph?",
+              "choices": [
+                "The Black Death killed half of Europe's urban workers between 1500 and 1600.",
+                "Steam-powered factories replaced urban builders across Vienna by 1580.",
+                "American silver imports pushed European bread prices downward sharply.",
+                "Sixteenth-century Price Revolution grain inflation outpaced nominal wages."
+              ],
+              "key": "D",
+              "rationale": "Population recovery and American bullion inflows drove grain prices up threefold to fourfold during the 1500s while workers' money wages rose far more slowly, compressing real purchasing power across Europe.",
+              "distractorNotes": {
+                "A": "The initial Black Death struck in 1347–1351 and actually RAISED survivors' real wages by creating labor scarcity.",
+                "B": "Mechanized steam construction did not exist in the sixteenth century.",
+                "C": "American silver expanded the money supply and contributed directly to higher grain prices, not falling bread prices."
+              },
+              "topics": [
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY"
+              ],
+              "stimulusId": "eh-mixed-2-s1"
+            },
+            {
+              "id": "eh-mixed-2-mc02",
+              "prompt": "What regional divergence between 1600 and 1750 is most clearly illustrated by the four curves on the graph?",
+              "choices": [
+                "Parisian building workers earned double London workers' real wages in 1750.",
+                "Amsterdam's real wages collapsed to half of Vienna's during the Dutch Golden Age.",
+                "London and Amsterdam recovered while Paris and Vienna fell.",
+                "Vienna achieved the highest urban real wages in Europe by 1750."
+              ],
+              "key": "C",
+              "rationale": "Benefiting from Atlantic trade, commercial agriculture, and dense urban markets, London (106 in 1750) and Amsterdam (95) sustained real wages roughly double those of continental Paris (50) and Vienna (46).",
+              "distractorNotes": {
+                "A": "In 1750 London's index (106) was more than double Paris's index (50), not the reverse.",
+                "B": "During the seventeenth-century Dutch Golden Age, Amsterdam enjoyed Europe's highest real urban wages (96–98).",
+                "D": "Vienna's real-wage index stood lowest of all four cities at 46 in 1750 and 40 in 1800."
+              },
+              "topics": [
+                "EH.3.MERCANTILISM_GLOBAL_TRADE",
+                "EH.4.DEMOGRAPHICS_AGRICULTURAL_SHIFT"
+              ],
+              "stimulusId": "eh-mixed-2-s1"
+            },
+            {
+              "id": "eh-mixed-2-mc03",
+              "prompt": "According to many economic historians, how did London's unusually high real wages (around 98–106 on the chart) combined with cheap British coal help spark the Industrial Revolution?",
+              "choices": [
+                "High urban wages and cheap British coal made labor-saving steam machinery profitable.",
+                "Expensive British wages forced Britain to abandon textiles for feudal farming.",
+                "Cheap coal existed in Vienna, forcing Britain to import Austrian fuel.",
+                "High wages deterred British mill owners from buying spinning machinery."
+              ],
+              "key": "A",
+              "rationale": "Where human labor was expensive (London/England) and coal energy was cheap and abundant, entrepreneurs had an overwhelming financial incentive to invent and deploy coal-fired steam engines and mechanized looms.",
+              "distractorNotes": {
+                "B": "Britain became the world's premier mechanized textile manufacturer precisely by substituting machinery for costly labor.",
+                "C": "Britain possessed rich domestic coalfields in Lancashire, Yorkshire, Wales, and Newcastle.",
+                "D": "Expensive labor creates stronger incentives to automate tasks with capital-intensive machines, not avoid mechanization."
+              },
+              "topics": [
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "eh-mixed-2-s1"
+            },
+            {
+              "id": "eh-mixed-2-mc04",
+              "prompt": "What core contrast between Northern Christian humanism and Italian secular political realism is captured by pairing Erasmus with Machiavelli?",
+              "choices": [
+                "Both writers ignored classical Greek and Roman humanist texts.",
+                "Both writers urged princes to yield secular authority to medieval popes.",
+                "Erasmus stressed Christian gospel ethics; Machiavelli stressed expediency.",
+                "Erasmus urged violent conquest of Italy; Machiavelli preached pacifist charity."
+              ],
+              "key": "C",
+              "rationale": "Northern humanist Erasmus blended classical learning with Christian pacifism and moral reform, whereas Florentine realist Machiavelli separated secular political survival sharply from Christian private morality.",
+              "distractorNotes": {
+                "A": "Both Erasmus and Machiavelli drew deeply on ancient Roman and Greek historians and moralists.",
+                "B": "Neither writer sought to restore medieval papal political supremacy over secular states.",
+                "D": "Their stances were exactly the opposite: Erasmus championed Christian peace while Machiavelli counseled calculated force and cunning."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS",
+                "EH.1.NEW_MONARCHIES_STATECRAFT"
+              ],
+              "stimulusId": "eh-mixed-2-s2"
+            },
+            {
+              "id": "eh-mixed-2-mc05",
+              "prompt": "Which other Northern Christian humanist—a close friend of Erasmus—critiqued English enclosure and social inequality in Utopia (1516)?",
+              "choices": [
+                "Galileo Galilei publishing telescopic drawings of Jupiter's moons",
+                "Sir Thomas More imagining a communal island without private greed",
+                "Otto von Bismarck arguing for Prussian military expansion",
+                "Jean-Baptiste Colbert drafting French mercantilist tariff schedules"
+              ],
+              "key": "B",
+              "rationale": "In Utopia (1516), English humanist Thomas More indicted the enclosure movement ('sheep devouring men') and royal warfare by depicting an imaginary rational commonwealth with shared property and education.",
+              "distractorNotes": {
+                "A": "Galileo was an Italian natural philosopher of the early seventeenth-century Scientific Revolution.",
+                "C": "Bismarck was a nineteenth-century Prussian conservative statesman.",
+                "D": "Colbert was Louis XIV's seventeenth-century French finance minister, unrelated to Northern humanism."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-mixed-2-s2"
+            },
+            {
+              "id": "eh-mixed-2-mc06",
+              "prompt": "How did Northern Renaissance painters such as Jan van Eyck and Pieter Bruegel the Elder differ stylistically from Italian High Renaissance masters like Raphael?",
+              "choices": [
+                "Northern painters rejected oil pigments in favor of wet Roman plaster fresco.",
+                "Northern artists painted nude classical Greek gods in marble.",
+                "Northern artists favored minute oil-glaze detail and ordinary peasant scenes.",
+                "Northern painters refused to depict religious themes or biblical stories."
+              ],
+              "key": "C",
+              "rationale": "Masters of Flanders and the Low Countries pioneered luminous oil-glaze detail, domestic interiors, and vivid everyday peasant scenes (e.g., Bruegel's Peasant Wedding) rather than idealized classical Roman heroic nudes.",
+              "distractorNotes": {
+                "A": "Northern European masters like Jan van Eyck pioneered oil painting techniques, whereas wet fresco dominated dry Mediterranean Italy.",
+                "B": "Idealized classical Greek/Roman anatomy and frescoes were hallmarks of Italian rather than Northern Renaissance art.",
+                "D": "Northern painters created deeply devout religious altarpieces (such as the Ghent Altarpiece) alongside genre scenes."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-mixed-2-s2"
+            },
+            {
+              "id": "eh-mixed-2-mc07",
+              "prompt": "How did the outbreak of war with Austria and Prussia in April 1792 immediately transform the political course of the French Revolution?",
+              "choices": [
+                "War unified Louis XVI and radical Parisians in a peaceful constitutional compromise.",
+                "France dissolved its army in 1792 and restored aristocratic feudal dues.",
+                "Austria adopted France's 1791 Constitution peacefully without fighting.",
+                "Early war defeats toppled the monarchy and launched the Republic."
+              ],
+              "key": "D",
+              "rationale": "Initial military setbacks, the threatening Brunswick Manifesto, and suspicions of royal treason triggered the August 1792 storming of the Tuileries Palace, the September Massacres, and the proclamation of the First French Republic.",
+              "distractorNotes": {
+                "A": "Wartime treason suspicions shattered the fragile 1791 constitutional monarchy and led directly to Louis XVI's execution in January 1793.",
+                "B": "Revolutionary France massively expanded citizen armies (levee en masse) and finalized total abolition of feudal dues without compensation.",
+                "C": "Habsburg Austria fought fiercely against revolutionary France through multiple coalitions until 1815."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-mixed-2-s3"
+            },
+            {
+              "id": "eh-mixed-2-mc08",
+              "prompt": "Which political divide inside the 1792–1793 National Convention led directly to the rise of the radical Jacobin Mountain?",
+              "choices": [
+                "Girondins demanded executing Louis XVI at once; the Mountain backed kingship.",
+                "The Mountain represented rural Catholic bishops defending papal supremacy.",
+                "Both factions opposed France's foreign wars and ceded Belgium quickly.",
+                "Girondins favored moderate provincial order; the Mountain backed Paris sans-culottes."
+              ],
+              "key": "D",
+              "rationale": "While both factions were republican, the moderate Girondins feared Parisian mob violence and resisted economic controls, whereas the Mountain (Robespierre, Danton) allied with sans-culottes to purge Girondins in June 1793.",
+              "distractorNotes": {
+                "A": "It was the Mountain that demanded Louis XVI's immediate execution while many Girondins sought clemency or a national referendum.",
+                "B": "The Mountain was fiercely secular and urban-radical, clashing violently with rural Catholic royalists.",
+                "C": "Girondins had championed the 1792 war eagerly, and the Mountain mobilized total war to drive invaders out and conquer Belgium."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-mixed-2-s3"
+            },
+            {
+              "id": "eh-mixed-2-mc09",
+              "prompt": "Why were many ordinary French citizens willing to accept Napoleon Bonaparte's authoritarian seizure of power as First Consul in 1799?",
+              "choices": [
+                "He promised domestic order, military glory, and secure land gains.",
+                "He pledged to return confiscated noble and church estates to former owners.",
+                "He pledged to dismantle France's armies and surrender to Austria.",
+                "He restored hereditary feudal serfdom across rural French villages."
+              ],
+              "key": "A",
+              "rationale": "Exhausted by Terror, inflation, royalist plots, and the corrupt Directory, peasants and bourgeois voters overwhelmingly backed Napoleon's plebiscites because he safeguarded property, civic equality, and order.",
+              "distractorNotes": {
+                "B": "Napoleon guaranteed buyers permanent ownership of confiscated church and emigre lands (biens nationaux).",
+                "C": "Napoleon rose to fame through brilliant military victories in Italy and quickly defeated the Second Coalition at Marengo.",
+                "D": "Napoleon kept feudal dues abolished inside France and abolished serfdom across his satellite kingdoms."
+              },
+              "topics": [
+                "EH.5.NAPOLEON_EMPIRE_REFORMS"
+              ],
+              "stimulusId": "eh-mixed-2-s3"
+            },
+            {
+              "id": "eh-mixed-2-mc10",
+              "prompt": "How did mid-nineteenth-century Realism (Dickens, Flaubert, Courbet) break sharply with early nineteenth-century Romanticism?",
+              "choices": [
+                "Realists abandoned novels and oil painting for abstract cubist triangles.",
+                "Realists rejected Romantic escapism to depict gritty everyday labor and society.",
+                "Realists celebrated medieval knights, ghosts, and supernatural mountain storms.",
+                "Realists banned any mention of urban factories or working-class poverty."
+              ],
+              "key": "B",
+              "rationale": "Sobered by the failed 1848 revolutions and inspired by empirical science and photography, Realist artists and writers focused unflinchingly on ordinary workers, class hypocrisy, and material reality.",
+              "distractorNotes": {
+                "A": "Geometric Cubism emerged half a century later around 1907–1914 with Picasso and Braque.",
+                "C": "Medievalism, heroic solitude, and wild sublime storms were signature traits of Romanticism, not Realism.",
+                "D": "Industrial squalor, factory drudgery, and poor laborers stood at the exact center of Realist novels like Dickens's Hard Times and Zola's Germinal."
+              },
+              "topics": [
+                "EH.7.DARWIN_MODERNISM_SCIENCE",
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-mixed-2-s4"
+            },
+            {
+              "id": "eh-mixed-2-mc11",
+              "prompt": "Which nineteenth-century philosophical outlook—coined by Auguste Comte—closely paralleled literary Realism's faith in observable social facts?",
+              "choices": [
+                "Nihilistic irrationalism denying that scientific evidence held any value",
+                "Positivism claiming empirical science could solve social problems",
+                "Divine-right absolutism rooting legal truth in royal lineage",
+                "Medieval scholasticism relying on theological scripture"
+              ],
+              "key": "B",
+              "rationale": "Auguste Comte argued that human civilization had progressed from theological and metaphysical stages to the 'positive' scientific stage, inspiring sociology and empirical social investigation.",
+              "distractorNotes": {
+                "A": "Irrationalist critiques by Nietzsche and Bergson emerged later in the late nineteenth century explicitly reacting AGAINST positivism.",
+                "C": "Positivism was a secular scientific doctrine independent of hereditary divine-right monarchy.",
+                "D": "Comte viewed the theological scholastic era as a primitive stage superseded by modern observational science."
+              },
+              "topics": [
+                "EH.7.DARWIN_MODERNISM_SCIENCE"
+              ],
+              "stimulusId": "eh-mixed-2-s4"
+            },
+            {
+              "id": "eh-mixed-2-mc12",
+              "prompt": "Alongside gritty industrial realities depicted by Realist authors, how did urban leisure and consumption evolve for European city dwellers by the 1870s–1890s?",
+              "choices": [
+                "Literacy fell sharply across Europe, ending mass penny newspapers.",
+                "Railways curbed weekend travel and confined workers near mill gates.",
+                "Department stores, public parks, and spectator sports expanded urban leisure.",
+                "Municipal governments tore down public parks to build feudal castles."
+              ],
+              "key": "C",
+              "rationale": "As real wages rose after 1850 and railroads shortened travel, cities opened iconic department stores (like Paris's Bon Marche), public parks, seaside excursion trains, music halls, and organized soccer clubs.",
+              "distractorNotes": {
+                "A": "Compulsory state primary schooling pushed Western European literacy near 90%+ by 1900, fueling mass daily newspapers.",
+                "B": "Excursion railways actually enabled working- and middle-class families to take day trips to beaches and parks for the first time.",
+                "D": "Urban planners like Haussmann and Victorian city councils actively built major public parks to improve urban health and leisure."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-mixed-2-s4"
+            },
+            {
+              "id": "eh-mixed-2-mc13",
+              "prompt": "What political lesson did Chancellor Bismarck learn from the failure of both his 1870s Kulturkampf and his 1878 Anti-Socialist Laws?",
+              "choices": [
+                "Repression quickly eradicated both Catholicism and socialism from Germany.",
+                "German workers abandoned trade unions whenever meetings were outlawed.",
+                "Coercion strengthened mass parties, forcing Bismarck to bargain and enact welfare.",
+                "Universal male Reichstag elections automatically produced conservative majorities."
+              ],
+              "key": "C",
+              "rationale": "Persecution rallied Catholic voters behind the Center Party and pushed SPD vote totals steadily higher—forcing Bismarck to seek Catholic parliamentary allies for tariffs and use state social insurance to court workers.",
+              "distractorNotes": {
+                "A": "Both the Catholic Center Party and the SPD grew substantially stronger in Reichstag seats despite Bismarck's repressive laws.",
+                "B": "Underground socialist networks and legal non-political worker clubs kept SPD organizing thriving until the laws expired in 1890.",
+                "D": "Universal male suffrage in the Reichstag continually expanded opposition parties, making managing coalitions Bismarck's hardest task."
+              },
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE"
+              ],
+              "stimulusId": "eh-mixed-2-s5"
+            },
+            {
+              "id": "eh-mixed-2-mc14",
+              "prompt": "How did Pope Leo XIII's 1891 encyclical Rerum Novarum respond to the industrial labor and socialist pressures Bismarck confronted?",
+              "choices": [
+                "It defended absolute laissez-faire exploitation of child factory workers.",
+                "It urged Catholic workers to join revolutionary Marxist-Leninist parties.",
+                "It prohibited Catholics from forming charitable or labor associations.",
+                "It condemned Marxism yet backed fair wages and labor unions."
+              ],
+              "key": "D",
+              "rationale": "Rerum Novarum defended private property against revolutionary socialism while denouncing heartless laissez-faire greed—inspiring European Christian Democratic parties and Catholic trade unions.",
+              "distractorNotes": {
+                "A": "The encyclical explicitly called on employers and governments to protect workers' dignity, living wages, and humane hours.",
+                "B": "Leo XIII sharply rejected Marxist atheism and abolition of private property while critiquing unregulated capitalism.",
+                "C": "Rerum Novarum explicitly blessed Catholic labor unions and mutual-aid guilds, laying roots for postwar Christian Democracy."
+              },
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE"
+              ],
+              "stimulusId": "eh-mixed-2-s5"
+            },
+            {
+              "id": "eh-mixed-2-mc15",
+              "prompt": "Why did young Kaiser Wilhelm II dismiss veteran Chancellor Otto von Bismarck in 1890?",
+              "choices": [
+                "Bismarck urged an immediate surprise German invasion of Great Britain in 1890.",
+                "Wilhelm II sought personal rule and an assertive naval Weltpolitik.",
+                "Bismarck demanded abolishing the Prussian monarchy for a democratic republic.",
+                "Wilhelm II sought to dissolve the unified German Empire back into 39 states."
+              ],
+              "key": "B",
+              "rationale": "Determined to govern directly and pursue global Weltpolitik—while courting workers initially by letting Anti-Socialist Laws lapse—Wilhelm II forced Bismarck's retirement, dismantling Bismarck's cautious alliance balance.",
+              "distractorNotes": {
+                "A": "Bismarck actually called Germany a 'satiated power' after 1871 and carefully avoided antagonizing Britain or Russia.",
+                "C": "Bismarck was a lifelong conservative monarchist loyal to the Hohenzollern crown, never a republican.",
+                "D": "Wilhelm II sought to make the unified German Empire a global imperial and naval superpower."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-mixed-2-s5"
+            },
+            {
+              "id": "eh-mixed-2-mc16",
+              "prompt": "What structural factor best explains why West Germany's Wirtschaftswunder steadily outpaced East Germany's planned economy in consumer living standards?",
+              "choices": [
+                "Market incentives, export trade, and Marshall credit lifted postwar growth.",
+                "West Germany dismantled heavy industry to become an agrarian economy.",
+                "West Germany relied on Soviet five-year central output quotas.",
+                "East Germany received three times more U.S. Marshall Plan dollars than West Germany."
+              ],
+              "key": "A",
+              "rationale": "Combining Ludwig Erhard's market-oriented currency reform with Marshall Plan capital, EEC trade openness, and labor co-determination produced rapid innovation and consumer prosperity compared with rigid Soviet-style quotas.",
+              "distractorNotes": {
+                "B": "West Germany became Western Europe's premier industrial export powerhouse in machinery, automobiles, and chemicals.",
+                "C": "Central five-year quotas governed East Germany's command economy, not West Germany's social market economy.",
+                "D": "Stalin barred East Germany and the Eastern Bloc from accepting Marshall Plan funds and extracted heavy Soviet war reparations from East Germany."
+              },
+              "topics": [
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT",
+                "EH.9.COLD_WAR_BLOCS_DECOLONIZATION"
+              ],
+              "stimulusId": "eh-mixed-2-s6"
+            },
+            {
+              "id": "eh-mixed-2-mc17",
+              "prompt": "Which visible economic symptom inside the 1970s–1980s Eastern Bloc helped erode ordinary citizens' faith in communist rule before 1989?",
+              "choices": [
+                "Long store queues, shoddy consumer goods, and growing Western TV comparisons",
+                "Overabundance of luxury cars and consumer electronics flooding Polish shops",
+                "Complete absence of heavy steel factories or coal mining across Eastern Europe",
+                "Massive unemployment caused by privatizing Soviet factories in 1972"
+              ],
+              "key": "A",
+              "rationale": "Command economies prioritized heavy industry and defense while neglecting consumer needs; as Western television broadcasts reached East German and Central European homes, the widening living-standard gap bred deep cynicism.",
+              "distractorNotes": {
+                "B": "Families waited years for basic apartments or Trabant cars while basic foodstuffs and consumer staples faced recurring shortages.",
+                "C": "Eastern Bloc regimes actually over-invested heavily in steel, coal, and heavy engineering at the expense of consumer goods.",
+                "D": "Command states maintained full state employment until market transition shock therapy began after 1989."
+              },
+              "topics": [
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT"
+              ],
+              "stimulusId": "eh-mixed-2-s6"
+            },
+            {
+              "id": "eh-mixed-2-mc18",
+              "prompt": "What economic difficulty immediately confronted Eastern Europe and former East Germany during the early 1990s after communism fell?",
+              "choices": [
+                "Eastern Europe rejected European Union trade agreements after 1991.",
+                "Western Germany refused to transfer any public funds to rebuild eastern states.",
+                "Former Eastern Bloc states surpassed West German incomes in 1991.",
+                "Rapid privatization and plant closures triggered inflation and unemployment."
+              ],
+              "key": "D",
+              "rationale": "Shifting rapidly from subsidized command economies to market competition ('shock therapy') shuttered obsolete state factories, triggering painful 1990s unemployment and east-to-west migration even amidst massive western investment.",
+              "distractorNotes": {
+                "A": "Central and Eastern European states eagerly signed EU association agreements and joined the EU in 2004–2007.",
+                "B": "Unified Germany invested over a trillion dollars in solidarity transfers to modernize eastern infrastructure and pensions.",
+                "C": "Income and productivity convergence took decades, and painful transition recessions hit Poland, Russia, and eastern Germany in the early 1990s."
+              },
+              "topics": [
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989"
+              ],
+              "stimulusId": "eh-mixed-2-s6"
+            },
+            {
+              "id": "eh-mixed-2-mc19",
+              "prompt": "Which seventeenth-century political philosopher's natural-rights reasoning was Mary Astell directly turning against domestic patriarchy in 1700?",
+              "choices": [
+                "Niccolo Machiavelli's advice to Renaissance Italian mercenaries",
+                "John Locke's critique of arbitrary power in Two Treatises",
+                "Karl Marx's analysis of industrial factory surplus value in Capital",
+                "Otto von Bismarck's Realpolitik speeches to the Prussian legislature"
+              ],
+              "key": "B",
+              "rationale": "Writing just eleven years after Locke's Two Treatises of Government (1689), Astell pointedly asked why English Whigs condemned arbitrary rule by kings while preserving arbitrary male rule over wives inside marriage.",
+              "distractorNotes": {
+                "A": "Machiavelli did not advance the Lockean phrase 'all men are born free' against arbitrary tyranny.",
+                "C": "Karl Marx wrote over 150 years later during the mid-nineteenth-century Industrial Revolution.",
+                "D": "Bismarck was a nineteenth-century Prussian statesman unrelated to 1700 English contract debates."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-mixed-2-s7"
+            },
+            {
+              "id": "eh-mixed-2-mc20",
+              "prompt": "How did the status of women in post-1689 England reflect the broader social limits of seventeenth-century constitutionalism?",
+              "choices": [
+                "Parliamentary liberties protected men while coverture limited wives' rights.",
+                "English women gained equal access to Oxford and Cambridge university degrees.",
+                "The 1689 Bill of Rights granted propertied English women voting rights.",
+                "Parliament abolished hereditary titles and peerages in the House of Lords."
+              ],
+              "key": "A",
+              "rationale": "Although the Glorious Revolution restrained royal absolutism, English common-law coverture kept married women legally subsumed under husbands' authority and restricted voting strictly to propertied men.",
+              "distractorNotes": {
+                "B": "Oxford and Cambridge did not grant women full degrees until the twentieth century (1920 and 1948).",
+                "C": "The 1689 Bill of Rights addressed Parliamentary privileges and crown limits without expanding suffrage to women.",
+                "D": "The hereditary House of Lords remained a major pillar of Britain's constitutional monarchy."
+              },
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "stimulusId": "eh-mixed-2-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

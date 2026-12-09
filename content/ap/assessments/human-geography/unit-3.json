@@ -1,0 +1,524 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Cultural Patterns and Processes",
+  "author": "hg-author",
+  "directions": "This Unit 3 practice test contains 15 five-choice multiple-choice questions (20 minutes) and 1 seven-point No-Stimulus free-response question (25 minutes), totaling 45 minutes. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-u3-f1",
+      "alt": "Spatial diffusion map of modular timber cafes in Region M from 2018 to 2024. Solid arrows connect large hearth City A (2.4M, 2018) directly to distant large City B (1.9M, 2020) and City C (1.6M, 2020), skipping smaller towns in between. Dashed arrows then connect each large city outward to nearby small towns: Town D (45k, 2023), Town E (38k, 2024), and Town F (42k, 2024).",
+      "caption": "Observed timeline of modular timber cafe openings across six settlements in Region M."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-u3-s1",
+      "title": "Diffusion Timeline of Modular Timber Cafes in Region M",
+      "text": "The map below tracks the first year a new architectural cafe concept appeared in six cities and towns of Region M.",
+      "figureIds": [
+        "hg-u3-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-u3-mc01",
+              "prompt": "In an old Mediterranean port district, archaeologists document Roman stone aqueduct arches supporting medieval Venetian merchant warehouses, which now house modern glass-front art galleries. Which geographic concept best describes these stacked cultural imprints?",
+              "choices": [
+                "Placelessness resulting from identical chain franchises erasing regional building materials.",
+                "Sequent occupance, where successive societies layer modifications onto one site.",
+                "Cultural relativism evaluating local architectural traditions without ethnocentric bias.",
+                "Lingua franca blending trade speech along coastal piers.",
+                "Environmental determinism dictating identical stone masonry across every coastal city."
+              ],
+              "key": "B",
+              "rationale": "Sequent occupance captures how consecutive cultural groups inhabit and modify the same landscape, leaving overlapping architectural and land-use signatures over time.",
+              "distractorNotes": {
+                "A": "Placelessness removes local historical distinctiveness, whereas layered historic structures heighten unique identity.",
+                "C": "Cultural relativism is an interpretive attitude toward other cultures, not physical layering of historic eras.",
+                "D": "A lingua franca is a shared trade language rather than stacked physical architectural eras.",
+                "E": "Distinct Roman, Venetian, and contemporary styles reflect changing cultures rather than climate dictating one form."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY"
+              ]
+            },
+            {
+              "id": "hg-u3-mc02",
+              "prompt": "When a newly independent nation renames its capital city, major boulevards, and public squares to replace colonial governors' names with indigenous independence leaders, which cultural-landscape element is being transformed?",
+              "choices": [
+                "Isoglosses, separating regional vowel pronunciations along rural dialect frontiers.",
+                "Centripetal survey lines, dividing arable farmland into rectangular township grids.",
+                "Sacred pilgrimages, relocating religious temples outside historic metropolitan cores.",
+                "Toponyms, reflecting shifted political sovereignty and collective national identity.",
+                "Bid-rent gradients, lowering commercial land prices along central downtown avenues."
+              ],
+              "key": "D",
+              "rationale": "Toponyms (place names) are powerful markers on the cultural landscape; post-colonial renaming asserts local memory, sovereignty, and sense of place.",
+              "distractorNotes": {
+                "A": "Isoglosses map linguistic pronunciation or vocabulary boundaries rather than statutory place names.",
+                "B": "Township grids are rural land-survey patterns rather than urban place-naming changes.",
+                "C": "Renaming civic streets and capitals alters toponyms rather than physically moving sacred sites.",
+                "E": "Bid-rent gradients measure land values by accessibility rather than cultural place naming."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY"
+              ]
+            },
+            {
+              "id": "hg-u3-mc03",
+              "prompt": "Refer to the Region M cafe diffusion map above. Which combination of diffusion processes best explains the 2018–2020 spread from City A to Cities B and C, followed by the 2023–2024 spread to Towns D, E, and F?",
+              "choices": [
+                "Hierarchical diffusion among large cities first, then contagious spread to towns.",
+                "Relocation diffusion from rural villages inward toward the single central hearth city.",
+                "Reverse hierarchical diffusion starting in Town F and climbing upward to City A.",
+                "Pure contagious diffusion spreading strictly outward by distance regardless of city size.",
+                "Stimulus diffusion eliminating all original design features before reaching City B."
+              ],
+              "key": "A",
+              "rationale": "Jumping first across large, distant cities (A → B, C in 2018–2020) while bypassing nearby small towns is hierarchical diffusion; subsequent outward spread to nearby towns (D, E, F) reflects contagious diffusion.",
+              "distractorNotes": {
+                "B": "The concept originates in the largest metropolis (City A) and moves outward, not inward from villages.",
+                "C": "Town F adopted the concept last (2024), six years after hearth City A (2018).",
+                "D": "Distant large City C (2020) adopted the style three years before much closer small Town D (2023).",
+                "E": "Stimulus diffusion alters an underlying idea locally; the map specifically tracks spatial urban-rank timing."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ],
+              "stimulusId": "hg-u3-s1"
+            },
+            {
+              "id": "hg-u3-mc04",
+              "prompt": "A multinational coffee chain opens cafes in an East Asian country but replaces most dairy-heavy pastries with local red-bean buns, matcha beverages, and tatami-style seating areas. Which diffusion type best describes this local adaptation?",
+              "choices": [
+                "Relocation diffusion, because domestic farmers permanently migrate abroad with coffee seeds.",
+                "Contagious diffusion, because every storefront adopts identical menus without regional change.",
+                "Cultural assimilation erasing all local tea customs.",
+                "Ethnocentrism, because foreign executives refuse to acknowledge local culinary preferences.",
+                "Stimulus diffusion, as local tastes adapt an imported retail concept."
+              ],
+              "key": "E",
+              "rationale": "Stimulus diffusion occurs when an underlying idea or brand spreads to a new culture but is modified to fit local preferences, taboos, or ingredients.",
+              "distractorNotes": {
+                "A": "The prompt describes local modification of a global retail brand rather than physical migration of people.",
+                "B": "Adapting menus and seating to local culture exemplifies stimulus diffusion rather than uniform contagious copying.",
+                "C": "Incorporating matcha and red-bean buns preserves and blends local tastes rather than erasing them.",
+                "D": "Tailoring menu items to local customs demonstrates adaptation rather than ethnocentric rigidity."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-u3-mc05",
+              "prompt": "A regional folk music style carried exclusively by migrant families from an Andean valley appears in one neighborhood of Madrid without spreading into surrounding Spanish provinces. Which diffusion process accounts for this spatial pattern?",
+              "choices": [
+                "Hierarchical diffusion, as national broadcasters promote the style across every major city.",
+                "Contagious diffusion, as wave-like contact spreads the music rapidly to all rural provinces.",
+                "Relocation diffusion, as migrants physically carry their cultural trait to a new settlement.",
+                "Stimulus diffusion, as Spanish composers discard Andean instruments for electronic synthesizers.",
+                "Cultural convergence, as global streaming playlists eliminate every regional musical genre."
+              ],
+              "key": "C",
+              "rationale": "Relocation diffusion happens when people physically move from one place to another, bringing their language, music, religion, or foodways directly with them.",
+              "distractorNotes": {
+                "A": "The trait remained concentrated inside one migrant neighborhood rather than cascading down national media hubs.",
+                "B": "No wave-like spread occurred into surrounding Spanish provinces; only the migrating community brought the trait.",
+                "D": "The scenario describes intact transfer via migrating families rather than reinvention of the underlying idea.",
+                "E": "Preserving a distinct regional genre in a diaspora enclave illustrates persistence rather than homogenization."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-u3-mc06",
+              "prompt": "Why does English serve as the primary global lingua franca in international aviation, scientific publishing, and maritime logistics today?",
+              "choices": [
+                "Historical British colonial expansion followed by twentieth-century American economic and media reach.",
+                "English possesses the largest count of native first-language speakers on Earth by a wide margin.",
+                "A binding United Nations statute banned all other language families from international airports.",
+                "English originated as a simplified pidgin speech created exclusively by modern software engineers.",
+                "Indo-European languages share identical grammatical structures with Sino-Tibetan and Afro-Asiatic tongues."
+              ],
+              "key": "A",
+              "rationale": "A lingua franca bridges speakers of different native languages for trade and diplomacy; English gained global primacy through British imperial networks and subsequent US economic, scientific, and digital influence.",
+              "distractorNotes": {
+                "B": "Mandarin Chinese has more native speakers than English; English's global role comes from second-language adoption.",
+                "C": "Aviation uses English by technical convention (ICAO), not because the UN outlawed other language families.",
+                "D": "English is a West Germanic language whose global spread predated computers by centuries via trade and empire.",
+                "E": "Major language families differ substantially in grammar and phonology; English spread through power and commerce."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION",
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-u3-mc07",
+              "prompt": "Which pairing correctly contrasts a universalizing religion with an ethnic religion in terms of spatial distribution and diffusion?",
+              "choices": [
+                "Ethnic faiths diffuse rapidly through global missionary networks.",
+                "Universalizing faiths bar conversion outside one ancestral clan.",
+                "Ethnic faiths lack sacred sites; universal faiths worship rivers.",
+                "Universalizing faiths seek global converts; ethnic faiths stay tied to homelands.",
+                "Universalizing faiths stay inside one single language family."
+              ],
+              "key": "D",
+              "rationale": "Universalizing religions appeal across ethnic and geographic boundaries through expansion and relocation diffusion; ethnic religions remain concentrated near their hearths and spread primarily when adherents relocate.",
+              "distractorNotes": {
+                "A": "Active global missionary outreach characterizes universalizing religions (e.g., Christianity, Islam, Buddhism), not ethnic ones.",
+                "B": "Birth-group membership and ties to ancestral geography characterize ethnic religions (e.g., Hinduism, Judaism).",
+                "C": "Ethnic religions frequently anchor deeply in specific sacred landscapes, rivers, and ancestral sites.",
+                "E": "Universalizing faiths routinely translate texts and spread across diverse language families worldwide."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-u3-mc08",
+              "prompt": "Which geographic hearth region gave rise to Christianity, Islam, and Judaism—all sharing monotheistic roots and reverence for Jerusalem?",
+              "choices": [
+                "The Indus and Ganges river plains of South Asia.",
+                "Southwest Asia (the Levant and Arabian Peninsula).",
+                "The Huang He and Yangtze river basins of East Asia.",
+                "The Mesoamerican highlands of central Mexico.",
+                "The Great Rift Valley and Ethiopian Highlands of East Africa."
+              ],
+              "key": "B",
+              "rationale": "Judaism and Christianity originated in the Levant (eastern Mediterranean) and Islam in the Arabian Peninsula—all within the Southwest Asian religious hearth.",
+              "distractorNotes": {
+                "A": "South Asia is the hearth of Hinduism, Buddhism, and Sikhism rather than the Abrahamic faiths.",
+                "C": "East Asia is the hearth of Confucianism and Daoism, not Judaism, Christianity, or Islam.",
+                "D": "Mesoamerica was an independent agricultural and cultural hearth unrelated to Abrahamic origins.",
+                "E": "While ancient Christian communities took early root in Ethiopia, the hearth of all three faiths lies in Southwest Asia."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-u3-mc09",
+              "prompt": "Which language-family classification accurately places English, Spanish, Hindi, and Persian together based on shared prehistoric linguistic ancestry?",
+              "choices": [
+                "All four belong to the Sino-Tibetan family of northern China.",
+                "All four are mutually intelligible regional dialects within the modern Romance branch.",
+                "All four belong to the Afro-Asiatic language family centered in North Africa and Arabia.",
+                "All four originated as colonial creole languages forged on Caribbean sugar plantations.",
+                "All four belong to the Indo-European family across separate regional branches."
+              ],
+              "key": "E",
+              "rationale": "English (Germanic), Spanish (Romance), and Hindi and Persian (Indo-Iranian) all belong to separate branches of the vast Indo-European language family.",
+              "distractorNotes": {
+                "A": "Sino-Tibetan includes Mandarin and Burmese, not English, Spanish, Hindi, or Persian.",
+                "B": "Only Spanish belongs to the Romance branch; English is Germanic and Hindi/Persian are Indo-Iranian.",
+                "C": "Afro-Asiatic includes Arabic and Hebrew, not Indo-European tongues like English or Hindi.",
+                "D": "All four trace back to Proto-Indo-European thousands of years before Caribbean plantation creoles."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-u3-mc10",
+              "prompt": "A newly arrived immigrant family adopts the host country's dominant workplace language and public holiday calendar while continuing to speak their heritage language, cook traditional dishes, and observe ancestral festivals at home. Which cultural-contact outcome does this exemplify?",
+              "choices": [
+                "Complete assimilation, abandoning every heritage custom until indistinguishable from the majority.",
+                "Cultural isolation, refusing all economic or linguistic interaction with host institutions.",
+                "Acculturation, retaining core heritage traits while adopting selective host-society practices.",
+                "Placelessness, demolishing neighborhood historic buildings to erect standardized chain malls.",
+                "Creolization, inventing a brand-new legal state constitution across international borders."
+              ],
+              "key": "C",
+              "rationale": "Acculturation involves adopting certain traits of a dominant host culture while maintaining key elements of one's original cultural identity, distinct from total assimilation.",
+              "distractorNotes": {
+                "A": "Because the family keeps its heritage language, cuisine, and festivals at home, full assimilation has not occurred.",
+                "B": "Adopting the host workplace language and civic calendar shows active adaptation, not total isolation.",
+                "D": "Placelessness describes uniform built landscapes rather than household cultural adaptation.",
+                "E": "Creolization fuses cultural/linguistic elements into a new hybrid form rather than drafting state constitutions."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ]
+            },
+            {
+              "id": "hg-u3-mc11",
+              "prompt": "Sikhism emerged in the Punjab region of South Asia during the late fifteenth century, blending devotional monotheism resonant with Islam and concepts of karma and spiritual liberation linked to Hinduism into a distinct faith. Which concept best characterizes this origin?",
+              "choices": [
+                "Syncretism, fusing elements of two or more cultural traditions into a distinct new practice.",
+                "Assimilation, eliminating every Hindu and Islamic belief across northern India.",
+                "Cultural divergence, isolating rural villages from outside trade to preserve static traditions.",
+                "Relocation diffusion, importing an intact religion from Western Europe without change.",
+                "Taboo enforcement, banning all religious pilgrimage sites throughout the Indus basin."
+              ],
+              "key": "A",
+              "rationale": "Syncretism occurs when elements from two or more distinct cultural or religious traditions combine to create a new, original cultural form.",
+              "distractorNotes": {
+                "B": "Sikhism formed as a distinct synthesis alongside continuing Hindu and Muslim communities rather than erasing them.",
+                "C": "Divergence pulls groups further apart, whereas Punjab's trade crossroads fostered creative religious synthesis.",
+                "D": "Sikhism originated indigenously in Punjab rather than arriving intact from Europe.",
+                "E": "Sikhism maintains major sacred sites such as the Golden Temple in Amritsar."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM",
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-u3-mc12",
+              "prompt": "When a small Pacific island community expands bilingual immersion schools, records elders' oral histories in a digital archive, and passes local signage laws requiring indigenous street names alongside English, which process are community leaders countering?",
+              "choices": [
+                "Sequent occupance caused by volcanic eruptions destroying coastal agricultural terraces.",
+                "Spatial clustering of ethnic enclaves inside distant European metropolitan suburbs.",
+                "Demographic momentum arising from above-replacement total fertility rates among elders.",
+                "Language endangerment and cultural homogenization from globalized media.",
+                "Urban gentrification resulting from domestic light-rail commuter expansion."
+              ],
+              "key": "D",
+              "rationale": "Global media, tourism, and commerce accelerate cultural convergence and endanger minority languages; bilingual immersion and indigenous signage actively promote cultural preservation and linguistic revival.",
+              "distractorNotes": {
+                "A": "Language immersion and signage laws address cultural erosion, not geological volcanic hazards.",
+                "B": "The policy operates locally on the island to sustain indigenous heritage rather than regulating European suburbs.",
+                "C": "Recording elders' speech addresses intergenerational language transmission rather than population momentum.",
+                "E": "The scenario concerns linguistic revitalization against globalization rather than rail-driven housing displacement."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM",
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-u3-mc13",
+              "prompt": "Why do commercial airport terminals, suburban highway strip malls, and standardized glass office parks across different continents often evoke what geographers call placelessness?",
+              "choices": [
+                "Zoning codes require terminals to mimic local timber craft.",
+                "Uniform corporate templates erase local materials and regional sense of place.",
+                "Terrain barriers block architects from shipping glass globally.",
+                "Ethnic enclaves refuse signage in any national lingua franca.",
+                "Traditional folk norms bar highways from crossing rural regions."
+              ],
+              "key": "B",
+              "rationale": "Placelessness occurs when homogenized global corporate architecture and chain retail make landscapes look virtually interchangeable from one city or country to another.",
+              "distractorNotes": {
+                "A": "Replicating local vernacular craft strengthens sense of place rather than producing placelessness.",
+                "C": "Globalized supply chains make steel, glass, and standardized corporate templates widely available everywhere.",
+                "D": "Distinct ethnic commercial corridors enhance local cultural character rather than causing placelessness.",
+                "E": "Placelessness stems from standardized modern commercial landscapes, not traditional folk prohibitions."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY",
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-u3-mc14",
+              "prompt": "Which statement accurately distinguishes a pidgin language from a creole language?",
+              "choices": [
+                "A creole is used exclusively in written diplomatic treaties, whereas a pidgin is strictly ancient.",
+                "A pidgin possesses a larger formal literary vocabulary than any parent language family.",
+                "A creole always replaces a national language in one decade.",
+                "A pidgin emerges only in isolated mountain valleys completely cut off from foreign commerce.",
+                "A pidgin lacks native speakers; a creole evolves into a native first language."
+              ],
+              "key": "E",
+              "rationale": "A pidgin is a simplified auxiliary language created for trade between groups lacking a common tongue; when children learn it as their native first language and expand its grammar, it becomes a creole.",
+              "distractorNotes": {
+                "A": "Creoles are living spoken first languages (such as Haitian Creole), not archaic diplomatic scripts.",
+                "B": "Pidgins intentionally have reduced vocabulary and simplified grammar tailored to basic trade contact.",
+                "C": "Creoles develop over generations as children acquire them natively and often coexist with state languages.",
+                "D": "Pidgins arise specifically at high-contact trade ports, plantations, or borders where groups need communication."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS",
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ]
+            },
+            {
+              "id": "hg-u3-mc15",
+              "prompt": "In an era of instantaneous social media and global streaming, how can digital platforms simultaneously promote BOTH cultural convergence and cultural divergence?",
+              "choices": [
+                "Streaming algorithms forbid regional creators from uploading videos in non-English languages.",
+                "Global internet cables automatically erase physical distance decay in rural agricultural transport.",
+                "Global platforms standardize pop trends while niche hubs preserve minority tongues.",
+                "Social media operates strictly through relocation diffusion requiring users to move abroad.",
+                "Digital communication eliminates all cultural barriers so every society adopts identical religious laws."
+              ],
+              "key": "C",
+              "rationale": "Globalization drives cultural convergence (shared global pop music, slang, fashion) while also giving marginalized communities low-cost digital tools to reinforce local heritage and diverge from mainstream norms.",
+              "distractorNotes": {
+                "A": "Digital platforms host vast volumes of regional-language music, news, and minority cultural content.",
+                "B": "Fiber-optic networks move information rapidly, not bulk physical farm harvests.",
+                "D": "Online platforms transmit traits electronically via expansion diffusion without requiring physical migration.",
+                "E": "Religious beliefs, legal norms, and local values remain diverse and often resist external cultural influence."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM",
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all seven parts (a–g) of the free-response question clearly using exact AP® Human Geography terminology and scale-of-analysis precision. Total: 7 raw points.",
+          "items": [
+            {
+              "id": "hg-u3-fr1",
+              "type": "FRNS",
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY",
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION",
+                "HG.3.LANGUAGE_RELIGION_HEARTHS",
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ],
+              "prompt": "Cultural landscapes across the world reflect the interplay of historical diffusion, religious traditions, language contact, and contemporary globalization.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define the term cultural landscape in human geography.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately defines cultural landscape as the visible human imprint on the physical environment—including architecture, agriculture, signage, sacred spaces, and land use—reflecting a society's values and history."
+                    }
+                  ],
+                  "answer": "A cultural landscape is the visible modification of the natural environment by human societies—encompassing buildings, agricultural patterns, toponyms, monuments, and land uses—that reveals cultural values, technology, and historical change.",
+                  "steps": [
+                    "State human modification of the physical environment.",
+                    "Reference visible material elements reflecting cultural identity."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe ONE way religious beliefs shape the visible cultural landscape of a city or region.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete visible religious imprint such as houses of worship (minarets, steeples, stupas, pagodas), sacred pilgrimage sites, burial practices (cemeteries vs. cremation ghats), or dietary/agricultural taboos visible in land use."
+                    }
+                  ],
+                  "answer": "Religious traditions shape landscapes through distinctive sacred architecture—such as mosque minarets, church steeples, or Buddhist stupas—as well as land-use patterns like burial cemeteries versus cremation sites and agricultural choices influenced by dietary taboos (such as scarce pig farming in Muslim-majority regions).",
+                  "steps": [
+                    "Identify a concrete material landscape feature tied to religion.",
+                    "Describe how that feature visibly marks the space."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE difference between how a universalizing religion and an ethnic religion diffuse spatially.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that universalizing religions spread widely across regions via expansion (missionary/hierarchical/contagious) and relocation diffusion seeking converts, whereas ethnic religions stay clustered near their hearth and spread mainly through relocation diffusion of existing adherents."
+                    }
+                  ],
+                  "answer": "Universalizing religions such as Christianity, Islam, and Buddhism actively seek converts beyond their cultural hearths through missionary expansion and trade networks, producing broad global distributions. By contrast, ethnic religions such as Hinduism and Judaism are tied to specific ancestral groups or sacred homelands and diffuse internationally mainly through relocation diffusion when adherents migrate.",
+                  "steps": [
+                    "Contrast expansion/missionary conversion (universalizing) vs. relocation-dominant hearth concentration (ethnic).",
+                    "Support with accurate geographic reasoning or examples."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how historical colonialism contributed to the global diffusion of European languages across the Americas, Africa, and South Asia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that colonial empires imposed metropolitan languages (e.g., English, Spanish, French, Portuguese) through administration, schools, law courts, and trade (hierarchical + relocation diffusion), leaving them as statutory state languages or lingua francas after independence."
+                    }
+                  ],
+                  "answer": "European colonial powers established settler communities (relocation diffusion) and mandated imperial languages in government administration, legal courts, missionary schools, and export commerce (hierarchical diffusion). Even after decolonization, multi-ethnic states often retained these languages as neutral state languages or lingua francas.",
+                  "steps": [
+                    "Connect colonial governance, schooling, and settlement to relocation and hierarchical diffusion.",
+                    "Explain persistence as state languages or lingua francas."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Distinguish between acculturation and assimilation as outcomes of sustained cultural contact.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Clearly distinguishes acculturation (adopting some host-culture traits while preserving core heritage identity) from assimilation (fully absorbing into the dominant culture so distinct original cultural traits largely disappear)."
+                    }
+                  ],
+                  "answer": "Acculturation occurs when a minority or immigrant group adopts selective traits of a host society—such as workplace language or dress—while retaining core elements of its own heritage language, cuisine, or faith. Assimilation goes further, occurring when the group fully adopts the dominant culture's norms and gradually loses its distinct original cultural identity.",
+                  "steps": [
+                    "Define acculturation = partial adoption + heritage retention.",
+                    "Define assimilation = full absorption + loss of distinct original traits."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE way globalization can weaken local sense of place in historic neighborhoods.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that standardized multinational retail chains, uniform glass architecture, and global advertising replace local vernacular storefronts and craftsmen, producing placelessness."
+                    }
+                  ],
+                  "answer": "Globalization brings standardized multinational franchises, corporate signage, and uniform architectural templates into historic streets, pricing out locally owned shops and replacing distinctive vernacular architecture with interchangeable environments—a process known as placelessness.",
+                  "steps": [
+                    "Identify globalized chain franchises or uniform architecture.",
+                    "Connect directly to erosion of local distinctiveness / placelessness."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE strategy local communities or governments use to preserve endangered languages or traditional cultural practices in the twenty-first century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete preservation strategy such as bilingual/immersion schooling, municipal heritage-language signage/media quotas, UNESCO heritage designation, or digital archiving/social-media revitalization connecting youth with native elders."
+                    }
+                  ],
+                  "answer": "Communities and regional governments fund bilingual immersion schools and local-language radio or digital media so younger generations use the heritage language daily, while municipal dual-language street signage reinforces visibility and pride on the cultural landscape.",
+                  "steps": [
+                    "Name one concrete policy or community initiative.",
+                    "Explain how it sustains intergenerational transmission or landscape visibility."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

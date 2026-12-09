@@ -1,0 +1,223 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "foundational-documents-and-cases",
+  "kind": "strategy",
+  "title": "Master reference: 9 foundational documents & 14 landmark SCOTUS cases",
+  "author": "usgov-strategy-author",
+  "summary": "Complete conceptual review of all nine required foundational documents (including non-verbatim conceptual analysis of Martin Luther King Jr.'s Letter from Birmingham Jail) and all fourteen current required Supreme Court cases (plus Dobbs/Roe context), organized by constitutional clause and exam use.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "usgov-foundational-documents-and-cases-g1",
+      "alt": "Three-column diagram showing Constitutional Federalism: Federal Powers (Article I, Section 8: coin money, declare war, interstate commerce, Necessary and Proper, Supremacy Clause), Concurrent Powers (levy taxes, borrow money, establish courts, enforce laws, build infrastructure), and State Powers (10th Amendment: public schools, conduct elections, licensing and zoning, intrastate commerce, police and public safety), with bottom arrows contrasting McCulloch (1819) expanding federal reach against Lopez (1995) limiting the Commerce Clause.",
+      "caption": "Constitutional federalism: enumerated, concurrent, and Tenth Amendment reserved powers."
+    }
+  ],
+  "sections": [
+    {
+      "id": "foundational-docs",
+      "title": "The nine required foundational documents",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No document packet is provided on exam day. Question 4 (the Argument Essay) names a subset of these nine foundational documents and requires you to support your thesis with accurate, specific evidence from at least one listed document. Drill each document's core constitutional claim—not just its title."
+        },
+        {
+          "type": "table",
+          "caption": "All nine required foundational documents and their core exam arguments.",
+          "head": [
+            "Document",
+            "Author / Date",
+            "Core constitutional argument",
+            "Best paired prompts"
+          ],
+          "rows": [
+            [
+              "Declaration of Independence",
+              "Thomas Jefferson (1776)",
+              "Natural rights (life, liberty, pursuit of happiness), social contract, consent of the governed, and the people's right to alter or abolish tyrannical government.",
+              "Popular sovereignty, natural rights, civil-rights appeals"
+            ],
+            [
+              "Articles of Confederation",
+              "Second Continental Congress (1777/1781)",
+              "Loose league of sovereign states with a unicameral Congress unable to tax directly, regulate interstate trade, or field an army; unanimous 13-state amendment rule.",
+              "Federalism debates, why a stronger central government emerged"
+            ],
+            [
+              "U.S. Constitution (incl. Bill of Rights & Amendments)",
+              "Constitutional Convention (1787) + 27 Amendments",
+              "Bicameral Congress (Art. I), presidency (Art. II), judiciary (Art. III), federalism/Supremacy (Art. VI), Article V amendments, Bill of Rights liberties, 14th Amendment due process & equal protection.",
+              "Every Argument Essay and institutional check"
+            ],
+            [
+              "Federalist No. 10",
+              "James Madison (1787)",
+              "Factions are inevitable in liberty; an extended large republic controls majority factions by encompassing so many competing interests that unjust coalitions rarely unite.",
+              "Pluralism, interest groups, Electoral College, federalism"
+            ],
+            [
+              "Brutus No. 1",
+              "Anti-Federalist essay (1787)",
+              "Necessary & Proper + Supremacy + taxing powers will swallow state governments; free republics survive only in small territories where citizens closely monitor lawmakers.",
+              "State autonomy, federalism limits, critique of distant national power"
+            ],
+            [
+              "Federalist No. 51",
+              "James Madison (1788)",
+              "Separation of powers and mutual checks ('ambition must be made to counteract ambition'), bicameralism restraining Congress, and compound federalism create a double security for rights.",
+              "Separation of powers, checks and balances, gridlock vs. tyranny"
+            ],
+            [
+              "Federalist No. 70",
+              "Alexander Hamilton (1788)",
+              "An energetic single executive ensures decisiveness, dispatch, and clear public accountability, whereas a plural executive breeds finger-pointing and feeble administration.",
+              "Presidential power, executive orders, foreign-crisis leadership"
+            ],
+            [
+              "Federalist No. 78",
+              "Alexander Hamilton (1788)",
+              "An independent judiciary holding lifetime tenure during good behavior is the 'least dangerous' branch (neither sword nor purse) and exercises judicial review to guard the Constitution.",
+              "Judicial independence, judicial review, courts vs. majorities"
+            ],
+            [
+              "Letter from Birmingham Jail (conceptual analysis)",
+              "Martin Luther King Jr. (1963)",
+              "Defends organized nonviolent direct action (investigation, negotiation, self-purification, peaceful protest); distinguishes just from unjust discriminatory laws imposed on disenfranchised minorities; urges immediate constitutional justice grounded in equality.",
+              "Civil rights, Equal Protection, social movements vs. courts"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "usgov-foundational-documents-and-cases-g1"
+        }
+      ]
+    },
+    {
+      "id": "required-cases",
+      "title": "The fourteen required landmark Supreme Court cases",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "For Question 3 (SCOTUS Comparison) and multiple-choice questions, always pair every case with THREE facts: (1) its exact constitutional clause, (2) its majority holding, and (3) its constitutional reasoning. Note that Roe v. Wade (1973) was overturned by Dobbs v. Jackson Women's Health Organization (2022) and removed from the current required-case roster, though substantive due process and privacy principles remain important conceptually in Unit 3."
+        },
+        {
+          "type": "table",
+          "caption": "Complete roster of the 14 required U.S. Supreme Court landmark cases.",
+          "head": [
+            "Case (Year)",
+            "Constitutional clause",
+            "Holding & core reasoning"
+          ],
+          "rows": [
+            [
+              "Marbury v. Madison (1803)",
+              "Article III (judicial power)",
+              "Established judicial review: federal courts must declare acts of Congress conflicting with the Constitution void."
+            ],
+            [
+              "McCulloch v. Maryland (1819)",
+              "Necessary & Proper Clause; Supremacy Clause",
+              "Upheld implied congressional power to charter a national bank and barred states from taxing federal institutions."
+            ],
+            [
+              "United States v. Lopez (1995)",
+              "Interstate Commerce Clause (Art. I, Sec. 8)",
+              "Struck down Gun-Free School Zones Act; carrying a firearm near a school is non-economic conduct outside Commerce reach."
+            ],
+            [
+              "Engel v. Vitale (1962)",
+              "1st Amend. Establishment Clause (via 14th)",
+              "Struck down state-composed voluntary public school prayer; government has no role writing or sponsoring prayer."
+            ],
+            [
+              "Wisconsin v. Yoder (1972)",
+              "1st Amend. Free Exercise Clause (via 14th)",
+              "Exempted Amish children from compulsory schooling past 8th grade; state interest did not outweigh severe burden on religious community."
+            ],
+            [
+              "Tinker v. Des Moines (1969)",
+              "1st Amend. Free Speech Clause (via 14th)",
+              "Protected peaceful student antiwar armbands; schools cannot censor symbolic speech absent material and substantial disruption."
+            ],
+            [
+              "New York Times Co. v. United States (1971)",
+              "1st Amend. Freedom of the Press",
+              "Allowed publication of Pentagon Papers; government failed the heavy presumption against prior restraint."
+            ],
+            [
+              "Schenck v. United States (1919)",
+              "1st Amend. Free Speech Clause",
+              "Upheld WWI anti-draft leaflet convictions under 'clear and present danger' (later narrowed by Brandenburg v. Ohio [1969] imminent lawless action standard)."
+            ],
+            [
+              "Gideon v. Wainwright (1963)",
+              "6th Amend. Right to Counsel (via 14th Due Process)",
+              "Selectively incorporated right to counsel; states must appoint attorneys for indigent felony defendants."
+            ],
+            [
+              "McDonald v. Chicago (2010)",
+              "2nd Amend. Right to Bear Arms (via 14th Due Process)",
+              "Selectively incorporated individual right to keep a handgun at home for self-defense against state and municipal bans."
+            ],
+            [
+              "Brown v. Board of Education (1954)",
+              "14th Amend. Equal Protection Clause",
+              "Unanimously rejected 'separate but equal' in public schools as inherently unequal, dismantling de jure school segregation."
+            ],
+            [
+              "Citizens United v. FEC (2010)",
+              "1st Amend. Free Speech Clause",
+              "Struck down federal bans on independent corporate/union political expenditures as protected political speech, fueling Super PACs."
+            ],
+            [
+              "Baker v. Carr (1962)",
+              "14th Amend. Equal Protection Clause",
+              "Declared legislative malapportionment justiciable in federal court, launching the 'one person, one vote' equal-population rule."
+            ],
+            [
+              "Shaw v. Reno (1993)",
+              "14th Amend. Equal Protection Clause",
+              "Subjected bizarrely shaped legislative districts drawn predominantly by race to strict judicial scrutiny."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Citing the Fourteenth Amendment generically without specifying whether the case relies on the Due Process Clause (selective incorporation: Gideon, McDonald, Engel, Tinker) or the Equal Protection Clause (Brown, Baker, Shaw).",
+          "fix": "Memorize the split cleanly: incorporating a Bill of Rights liberty against states = Fourteenth Amendment Due Process Clause; challenging unequal group treatment or malapportionment/racial maps = Fourteenth Amendment Equal Protection Clause."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "SCOTUS Comparison (Q3) workshop guide",
+              "ref": "guide:fr-scotus-comparison"
+            },
+            {
+              "label": "SCOTUS Comparison practice set",
+              "ref": "test:fr-scotus-comparison"
+            },
+            {
+              "label": "Argument Essay (Q4) workshop guide",
+              "ref": "guide:fr-argument-essay"
+            },
+            {
+              "label": "Unit 3 civil liberties & rights review",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

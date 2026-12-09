@@ -1,0 +1,534 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Political Institutions",
+  "author": "cgov-units-author",
+  "directions": "This Unit 2 practice test contains 15 multiple-choice questions (18 minutes) and 2 free-response questions—1 Conceptual Analysis (4 points, 15 minutes) and 1 Comparative Analysis (5 points, 20 minutes)—for 53 minutes total. No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "cgov-u2-f1",
+      "alt": "Three-column institutional schematic comparing executive-legislative selection and removal. Parliamentary (UK): Voters elect House of Commons, with two-way accountability arrows to Prime Minister and Cabinet (no-confidence removal). Presidential (Mexico, Nigeria): Voters separately elect fixed-term President and fixed-term Congress/National Assembly (removal only via impeachment). Semi-Presidential (Russia): Voters separately elect President (Head of State) and State Duma; solid arrow from President and dashed arrow from Duma point to Prime Minister and Cabinet.",
+      "caption": "Executive-legislative institutional designs across parliamentary, presidential, and semi-presidential core countries."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-u2-s1",
+      "title": "Institutional Designs: Executive and Legislative Accountability",
+      "text": "Constitutions organize the relationship between voters, legislatures, and chief executives along distinct structural lines. The diagram compares selection pathways and removal mechanisms across three constitutional models represented among the six core countries.",
+      "figureIds": [
+        "cgov-u2-f1"
+      ]
+    },
+    {
+      "id": "cgov-u2-s2",
+      "title": "Scholarly Excerpt: Rule of Law versus Rule by Law",
+      "text": "Every modern state maintains courts, statutes, and written procedures, yet the presence of legal codes does not automatically create constitutional restraint. Under genuine rule of law, legal standards apply transparently and equally to ordinary citizens and senior officeholders alike, backed by courts insulated from executive retaliation. Under 'rule by law,' ruling authorities govern through formal statutes and tribunals while preserving political control over judicial appointments, case assignments, and politically sensitive verdicts—turning the legal system into an administrative tool for enforcing regime priorities."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-u2-mc01",
+              "prompt": "Based on the institutional schematic, what core structural difference separates the UK's parliamentary model from the presidential model used in Mexico and Nigeria?",
+              "choices": [
+                "Parliamentary executives in the UK serve fixed six-year terms completely insulated from party votes.",
+                "British voters cast separate national ballots for Prime Minister and House of Commons seats.",
+                "Presidential legislatures in Mexico and Nigeria can dismiss presidents via simple no-confidence votes.",
+                "British voters elect only the legislature, from which the executive emerges and stays accountable."
+              ],
+              "key": "D",
+              "rationale": "Parliamentary systems fuse legislative and executive authority: voters elect Parliament, and the Prime Minister and Cabinet depend continuously on Commons confidence.",
+              "distractorNotes": {
+                "A": "The UK Prime Minister has no fixed personal term and can lose office via a Commons no-confidence vote or internal party leadership vote.",
+                "B": "Voters in the UK elect constituency MPs; the Prime Minister is chosen by leading the majority or largest parliamentary party.",
+                "C": "Separate origin and survival means presidents serve fixed terms and can be removed only through extraordinary impeachment."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI"
+              ],
+              "stimulusId": "cgov-u2-s1"
+            },
+            {
+              "id": "cgov-u2-mc02",
+              "prompt": "According to the semi-presidential column of the schematic, why is executive accountability in Russia described as asymmetric?",
+              "choices": [
+                "The directly elected president dominates cabinet appointment and security policy over the Duma.",
+                "The State Duma directly elects the president while the Federation Council selects the prime minister.",
+                "Both the Russian president and prime minister must sit as elected members of the lower legislative chamber.",
+                "The Russian prime minister commands the armed forces while the president handles ceremonial visits only."
+              ],
+              "key": "A",
+              "rationale": "Russia's semi-presidential system concentrates decisive authority—decrees, foreign policy, security agencies, and cabinet dismissal—in the presidency, while the Duma plays a subordinate confirmation role.",
+              "distractorNotes": {
+                "B": "Russian voters directly elect the President, who appoints the Prime Minister with State Duma confirmation.",
+                "C": "Unlike the UK parliamentary fusion, Russia's President and Prime Minister do not hold seats in the State Duma.",
+                "D": "Russia's President commands foreign policy and the security apparatus, while the Prime Minister manages day-to-day domestic administration."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ],
+              "stimulusId": "cgov-u2-s1"
+            },
+            {
+              "id": "cgov-u2-mc03",
+              "prompt": "Which institutional trade-off frequently arises in presidential systems like Mexico and Nigeria compared with the UK's parliamentary system?",
+              "choices": [
+                "Voters cannot identify who serves as Head of State because ceremonial and governing roles are split.",
+                "Cabinet ministers routinely vote to replace the sitting president mid-term without holding elections.",
+                "Separate legislative and executive elections can produce divided government and legislative gridlock.",
+                "Passing ordinary statutes requires approval from an appointed clerical council before executive signature."
+              ],
+              "key": "C",
+              "rationale": "Because voters elect the president and legislature on separate tracks with fixed terms, opposing parties can control different branches, generating policy gridlock when coalitions break down.",
+              "distractorNotes": {
+                "A": "Presidential systems fuse Head of State and Head of Government into one single elected president.",
+                "B": "Presidential cabinet ministers serve at the president's pleasure and cannot oust a president through a party confidence vote.",
+                "D": "Clerical legislative vetting characterizes Iran's Guardian Council, not presidential democracies like Mexico or Nigeria."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI",
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ],
+              "stimulusId": "cgov-u2-s1"
+            },
+            {
+              "id": "cgov-u2-mc04",
+              "prompt": "According to the excerpt, what core feature separates genuine rule of law from authoritarian 'rule by law'?",
+              "choices": [
+                "Rule of law eliminates all written criminal codes in favor of informal local customs and tribunals.",
+                "Rule of law binds top state officials to independent courts, whereas rule by law weaponizes statutes selectively.",
+                "Rule by law permits courts to strike down executive decrees whenever they conflict with international treaties.",
+                "Rule of law occurs exclusively in federal republics and cannot function inside unitary parliamentary states."
+              ],
+              "key": "B",
+              "rationale": "Under rule of law, no leader stands above legal limits enforced by autonomous courts; under rule by law, regimes use formal statutes and subordinate courts as instruments to discipline critics while shielding rulers.",
+              "distractorNotes": {
+                "A": "Rule of law relies on clear, publicly promulgated, consistently applied legal codes enforced by autonomous judges.",
+                "C": "Judicial invalidation of executive decrees exemplifies independent constitutional review under rule of law, not rule by law.",
+                "D": "Unitary parliamentary democracies such as the UK maintain strong rule of law through an independent judiciary."
+              },
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW"
+              ],
+              "stimulusId": "cgov-u2-s2"
+            },
+            {
+              "id": "cgov-u2-mc05",
+              "prompt": "Which institutional pairing from the six core countries best illustrates the contrast described in the excerpt?",
+              "choices": [
+                "Nigeria's Supreme Court annulling disputed electoral results versus China's courts operating under CCP oversight.",
+                "Iran's Revolutionary Courts overseeing security trials versus Russia's Constitutional Court supporting Kremlin policy.",
+                "China's Supreme People's Court reviewing party directives versus Mexico's courts abolishing constitutional review.",
+                "The UK Supreme Court nullifying primary Acts of Parliament versus Iran's Majles appointing the Supreme Leader."
+              ],
+              "key": "A",
+              "rationale": "Nigeria's courts have repeatedly adjudicated contested gubernatorial and federal-state disputes independently, whereas China's judiciary explicitly rejects Western-style judicial independence from CCP leadership.",
+              "distractorNotes": {
+                "B": "Both Iranian Revolutionary Courts and Russia's judiciary operate with limited independence under authoritarian leadership.",
+                "C": "China's courts do not possess independent review over CCP directives, and Mexico's Supreme Court holds constitutional review tools.",
+                "D": "Under parliamentary sovereignty the UK Supreme Court cannot nullify Acts of Parliament, and Iran's Assembly of Experts—not the Majles—chooses the Supreme Leader."
+              },
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW"
+              ],
+              "stimulusId": "cgov-u2-s2"
+            },
+            {
+              "id": "cgov-u2-mc06",
+              "prompt": "How does the 2018 constitutional amendment in China compare with Russia's 2020 constitutional amendments regarding executive tenure?",
+              "choices": [
+                "Both adopted Mexico's single non-renewable six-year sexenio limit to enforce regular leadership turnover.",
+                "Both removed or reset formal presidential term caps, enabling incumbent leaders to remain in power longer.",
+                "China instituted direct national presidential elections while Russia transferred foreign policy to the State Duma.",
+                "Both reduced executive terms to four years and empowered constitutional courts to remove presidents automatically."
+              ],
+              "key": "B",
+              "rationale": "China's NPC removed the two-term limit on the PRC presidency in 2018, and Russia's 2020 constitutional amendments 'zeroed out' previous presidential terms for the incumbent—both weakening term-limit checks.",
+              "distractorNotes": {
+                "A": "Neither China nor Russia introduced a non-renewable single-term rule; both extended incumbent eligibility.",
+                "C": "China retained indirect NPC formal selection under CCP leadership, and Russia preserved dominant presidential control over foreign policy.",
+                "D": "China abolished the two-term presidential cap altogether, and Russia kept six-year terms while resetting incumbent counts."
+              },
+              "topics": [
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc07",
+              "prompt": "In the Islamic Republic of Iran, which body is constitutionally empowered to resolve persistent legislative deadlocks between the elected Majles and the Guardian Council?",
+              "choices": [
+                "The Cabinet of Ministers",
+                "The Assembly of Experts",
+                "The Islamic Revolutionary Guard Corps",
+                "The Expediency Council"
+              ],
+              "key": "D",
+              "rationale": "Appointed by the Supreme Leader, the Expediency Discernment Council arbitrates deadlocks when the Guardian Council rejects legislation passed by the Majles.",
+              "distractorNotes": {
+                "A": "The President's Cabinet administers executive ministries and proposes budgets but cannot override Guardian Council vetoes.",
+                "B": "The Assembly of Experts is an 88-member clerical body tasked with selecting and nominally supervising the Supreme Leader, not arbitrating Majles bills.",
+                "C": "The IRGC is a powerful military-security and economic institution answering to the Supreme Leader, not the constitutional legislative arbiter."
+              },
+              "topics": [
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc08",
+              "prompt": "Which description accurately characterizes the role of the United Kingdom's House of Lords within the legislative process?",
+              "choices": [
+                "A directly elected regional upper house with equal authority to reject national budgets and remove ministers.",
+                "An unelected revising chamber that debates and delays bills but cannot permanently veto Commons legislation.",
+                "A constitutional court composed of senior judges who strike down Acts of Parliament violating the constitution.",
+                "A temporary advisory council convened once every five years solely to confirm the monarch's coronation."
+              ],
+              "key": "B",
+              "rationale": "Under the Parliament Acts, the House of Lords serves as a deliberative and amending upper chamber whose delay power is limited and subordinate to the elected House of Commons.",
+              "distractorNotes": {
+                "A": "House of Lords peers are appointed (plus bishops and remaining hereditary peers), cannot veto money bills, and do not vote no confidence in the government.",
+                "C": "Judicial functions moved from the Law Lords to the separate UK Supreme Court in 2009, and parliamentary sovereignty prevents striking down Acts.",
+                "D": "The House of Lords sits continuously during parliamentary sessions to scrutinize, amend, and temporarily delay legislation."
+              },
+              "topics": [
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc09",
+              "prompt": "In China's dual party-state hierarchy, which institution exercises the highest day-to-day policymaking authority?",
+              "choices": [
+                "The Politburo Standing Committee of the Chinese Communist Party",
+                "The full 3,000-member National People's Congress plenary session",
+                "The Supreme People's Procuratorate and provincial municipal courts",
+                "The Chinese People's Political Consultative Conference advisory assembly"
+              ],
+              "key": "A",
+              "rationale": "The Politburo Standing Committee (typically seven top CCP officials chaired by the General Secretary) sits at the apex of real policymaking authority above the State Council and NPC.",
+              "distractorNotes": {
+                "B": "The full NPC meets briefly once per year primarily to ratify party-backed legislation, budgets, and formal appointments.",
+                "C": "Judicial and prosecutorial agencies implement statutes under CCP political guidance rather than setting national strategy.",
+                "D": "The CPPCC is a united-front advisory forum representing non-CCP groups with no binding legislative or executive power."
+              },
+              "topics": [
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS",
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc10",
+              "prompt": "How does Mexico's strict single six-year presidential term (sexenio) affect executive governance and institutional behavior?",
+              "choices": [
+                "It grants outgoing presidents lifetime membership on the Supreme Court to oversee their successors.",
+                "It compels the president to seek legislative confidence votes every twelve months to remain in office.",
+                "It prevents personal dictatorship through reelection while concentrating major policy pushes early in the term.",
+                "It requires all cabinet secretaries to rotate automatically between opposition parties every two years."
+              ],
+              "key": "C",
+              "rationale": "The constitutional ban on presidential reelection prevents indefinite personal rule, while lame-duck dynamics near the end of the six-year sexenio encourage presidents to enact priorities quickly.",
+              "distractorNotes": {
+                "A": "Outgoing Mexican presidents do not receive lifetime seats on the Supreme Court of Justice of the Nation.",
+                "B": "Mexico is a presidential republic; Congress cannot dismiss the president via routine parliamentary confidence votes.",
+                "D": "The president appoints cabinet secretaries freely without mandatory cross-party rotation rules."
+              },
+              "topics": [
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc11",
+              "prompt": "In the United Kingdom, what institutional limitation defines the UK Supreme Court compared with the Supreme Courts of Mexico and Nigeria?",
+              "choices": [
+                "UK courts rely exclusively on religious jurists to certify statutory conformity with traditional doctrine.",
+                "UK justices serve renewable two-year terms appointed solely by the sitting Prime Minister without vetting.",
+                "The UK Supreme Court lacks jurisdiction to hear disputes involving Scottish or Welsh devolved legislation.",
+                "Under parliamentary sovereignty, the UK Supreme Court cannot invalidate primary Acts of Parliament."
+              ],
+              "key": "D",
+              "rationale": "Although the UK Supreme Court enforces statutory legality, devolution boundaries, and declarations of incompatibility under human-rights law, parliamentary sovereignty bars it from striking down primary Acts of Parliament.",
+              "distractorNotes": {
+                "A": "Religious vetting of statutes belongs to Iran's Guardian Council, not the secular common-law UK judiciary.",
+                "B": "UK Supreme Court justices are selected via an independent commission and enjoy secure tenure until mandatory retirement.",
+                "C": "Resolving whether devolved assemblies exceeded powers granted by Westminster statutes is a key UK Supreme Court duty."
+              },
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc12",
+              "prompt": "Which institutional mechanism is used by the Chinese Communist Party to appoint, evaluate, and promote state officials, judges, and state-enterprise executives across China?",
+              "choices": [
+                "The nomenklatura personnel-control system managed by CCP organization departments",
+                "Competitive open-ballot primaries organized independently by provincial chambers of commerce",
+                "The federal character commission quota system allocating cabinet posts proportionally by province",
+                "Hereditary civil-service peerages ratified annually by an independent judicial commission"
+              ],
+              "key": "A",
+              "rationale": "Through the nomenklatura system, CCP organization departments control appointments and promotions across both party and formal state posts, ensuring bureaucratic loyalty.",
+              "distractorNotes": {
+                "B": "China does not hold independent open primaries to staff state ministries, courts, or SOE leadership.",
+                "C": "The Federal Character Principle is a Nigerian constitutional mechanism for balancing ethnic/regional representation.",
+                "D": "Peerages belong to the UK House of Lords, and China's bureaucracy is governed by party-managed cadre promotion."
+              },
+              "topics": [
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc13",
+              "prompt": "How does Nigeria's 'federal character' principle seek to strengthen bureaucratic legitimacy and national cohesion?",
+              "choices": [
+                "By replacing all thirty-six state civil services with centrally appointed municipal prefects from Abuja.",
+                "By reserving all federal security and finance ministries exclusively for military officers from northern states.",
+                "By requiring federal appointments and cabinet offices to reflect broad representation across states and regions.",
+                "By prohibiting citizens from serving in federal agencies outside the state where they were born."
+              ],
+              "key": "C",
+              "rationale": "Enshrined in Nigeria's Constitution, the federal character principle mandates inclusive regional/state balance in federal cabinets, agencies, and the armed forces to prevent ethnic exclusion.",
+              "distractorNotes": {
+                "A": "Nigeria remains a federation with elected state governors and state bureaucracies alongside federal ministries.",
+                "B": "Federal character aims to prevent any single region or ethnic group from monopolizing federal offices under civilian rule.",
+                "D": "Federal character balances national recruitment across states rather than confining federal employees to home-state posts."
+              },
+              "topics": [
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc14",
+              "prompt": "A comparative legislative profile notes that Mexico's Chamber of Deputies has 500 seats and its Senate has 128 seats, while Nigeria's House of Representatives has 360 seats and its Senate has 109 seats. How many total national legislators sit in Mexico's bicameral Congress compared with Nigeria's National Assembly?",
+              "choices": [
+                "140 more seats",
+                "159 more seats",
+                "191 more seats",
+                "240 more seats"
+              ],
+              "key": "B",
+              "rationale": "Mexico's Congress totals 500 + 128 = 628 seats; Nigeria's National Assembly totals 360 + 109 = 469 seats. The difference is 628 − 469 = 159 more seats in Mexico.",
+              "distractorNotes": {
+                "A": "Subtracts only lower-house totals (500 − 360 = 140) and omits both upper chambers.",
+                "C": "Subtracts Nigeria's lower house (360) from Mexico's combined Congress (628) rather than comparing combined totals.",
+                "D": "Confuses single-member district counts with the combined bicameral difference between the two legislatures."
+              },
+              "topics": [
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ]
+            },
+            {
+              "id": "cgov-u2-mc15",
+              "prompt": "What political role do the siloviki (security and intelligence elites) in Russia and the Islamic Revolutionary Guard Corps (IRGC) in Iran share in their respective regimes?",
+              "choices": [
+                "Both are civilian trade-union federations that negotiate nationwide minimum-wage contracts.",
+                "Both operate strictly as nonpartisan parliamentary oversight boards accountable to opposition lawmakers.",
+                "Both were constitutionally abolished after 2000 to subordinate security agencies to regional governors.",
+                "Both anchor regime security while exercising growing influence over strategic economic assets and politics."
+              ],
+              "key": "D",
+              "rationale": "In both Russia and Iran, security-apparatus networks (siloviki and the IRGC) defend regime survival while controlling major state-linked industries, patronage flows, and key political posts.",
+              "distractorNotes": {
+                "A": "They are security, military, and intelligence institutions rather than labor-union federations.",
+                "B": "Neither group answers to legislative oppositions; both report closely to top executive/clerical leadership.",
+                "C": "Both the Russian siloviki networks and Iran's IRGC expanded their institutional and economic reach after 2000."
+              },
+              "topics": [
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Conceptual Analysis, 4 points, ~15 min) and Question 2 (Comparative Analysis, 5 points, ~20 min) in clearly labeled subparts. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-u2-fr1",
+              "type": "CON",
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ],
+              "prompt": "Judicial independence is widely regarded as a cornerstone of constitutional accountability, yet courts vary dramatically in autonomy across regimes.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define judicial independence.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines judicial independence as the ability of judges and courts to decide legal and constitutional cases impartially, free from improper interference, coercion, or retaliation by executive, legislative, or party officials."
+                    }
+                  ],
+                  "answer": "Judicial independence is the institutional capacity of courts and judges to interpret laws and adjudicate disputes impartially without political interference, coercion, or partisan retaliation from executive, legislative, or party authorities.",
+                  "steps": [
+                    "State impartiality plus insulation from political or executive interference."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe one institutional safeguard that promotes judicial independence in democratic regimes.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete safeguard—such as merit-based/independent appointment commissions, secure long/life tenure protected from arbitrary dismissal, protected judicial salaries, or constitutional review authority."
+                    }
+                  ],
+                  "answer": "Protected judicial tenure—requiring formal misconduct proceedings rather than executive dismissal—shields judges from losing their seats when they rule against sitting presidents, prime ministers, or parliamentary majorities.",
+                  "steps": [
+                    "Name a specific safeguard (tenure security, independent appointment commission, salary protection) and explain what it protects against."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how limited judicial independence supports 'rule by law' inside an authoritarian regime.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that when courts answer to ruling party or executive authorities, leaders can enforce laws selectively—prosecuting political rivals, journalists, or protesters while immunizing regime allies from accountability."
+                    }
+                  ],
+                  "answer": "When courts remain subordinate to executive or party leaders, authorities can deploy formal legal statutes selectively—disqualifying opposition candidates, jailing critics, and enforcing censorship—while shielding regime officials from legal challenge.",
+                  "steps": [
+                    "Connect subordinate courts directly to selective enforcement against critics and immunity for rulers."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one reason even an authoritarian regime may allow courts greater technical autonomy in routine commercial or contract disputes.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that predictable commercial adjudication reassures domestic businesses and foreign investors, lowers transaction risk, and supports economic growth/performance legitimacy without threatening political monopoly."
+                    }
+                  ],
+                  "answer": "Authoritarian leaders often permit courts to adjudicate routine business, contract, and property disputes fairly so domestic firms and foreign investors trust commercial agreements—boosting investment and economic growth without letting judges check core political authority.",
+                  "steps": [
+                    "Link predictable commercial courts to investor confidence, trade/FDI, and performance legitimacy while keeping political cases controlled."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-u2-fr2",
+              "type": "COMP",
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS",
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ],
+              "prompt": "Executive authority and legislative oversight function very differently in parliamentary democracies and hybrid theocratic regimes. Compare executive power and legislative checks in the United Kingdom and Iran.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define executive-legislative oversight.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines executive-legislative oversight as the formal mechanisms by which a legislature monitors, questions, investigates, amends, or constrains the actions, budgets, and personnel of the executive branch."
+                    }
+                  ],
+                  "answer": "Executive-legislative oversight refers to the constitutional powers through which a legislature scrutinizes executive officials, investigates policy implementation, controls budgets, and holds governing leaders accountable.",
+                  "steps": [
+                    "Capture monitoring, questioning, budgetary scrutiny, and accountability of the executive."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe how the executive is selected and constrained by the legislature in the United Kingdom.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes UK parliamentary selection and constraint: voters elect House of Commons MPs, the leader of the majority/largest party becomes Prime Minister, and the Commons constrains the PM through Question Time (PMQs), parliamentary committees, budget votes, and votes of no confidence (plus party leadership removal)."
+                    }
+                  ],
+                  "answer": "In the United Kingdom, the Prime Minister emerges from the majority or largest party in the directly elected House of Commons rather than a separate ballot. The Commons constrains the executive through weekly Prime Minister's Questions, select committee scrutiny, statutory approval, and the power to remove the government via a vote of no confidence.",
+                  "steps": [
+                    "Link Commons election → PM selection → PMQs / committees / no-confidence removal."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how executive authority is divided and how legislative oversight is limited in Iran.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Iran's dual executive (unelected life-term Supreme Leader holding ultimate military, judicial, and Guardian Council appointment authority above the directly elected President) AND notes how the Guardian Council vets Majles/presidential candidates and vetoes Majles legislation, limiting oversight of the Supreme Leader."
+                    }
+                  ],
+                  "answer": "Iran splits executive authority between the unelected Supreme Leader (selected for life by the Assembly of Experts, commanding the armed forces, IRGC, judiciary, and state media) and the directly elected President (who manages domestic ministries). Although the elected Majles can question or impeach cabinet ministers and the President, it cannot remove the Supreme Leader, and the Guardian Council vets all candidates and can veto Majles bills.",
+                  "steps": [
+                    "Distinguish Supreme Leader vs. President, and identify Guardian Council vetting/veto + inability of Majles to remove the Supreme Leader."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one direct difference in how top governing executives can be removed from office in the United Kingdom compared with Iran.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States an explicit direct contrast: in the UK, the Head of Government (Prime Minister) faces continuous removal risk via a simple majority Commons no-confidence vote or party caucus revolt, whereas in Iran the ultimate executive (Supreme Leader) serves for life outside Majles removal and can formally be dismissed only by the vetted clerical Assembly of Experts (never exercised), while even the elected President requires Majles impeachment plus Supreme Leader approval."
+                    }
+                  ],
+                  "answer": "Whereas the UK Prime Minister holds no fixed term and can be removed rapidly by a majority vote of no confidence in the elected House of Commons (or a party leadership challenge), Iran's ultimate executive—the Supreme Leader—serves for life completely insulated from Majles removal, with only the Guardian-Council-vetted Assembly of Experts formally able to dismiss him.",
+                  "steps": [
+                    "Make an explicit side-by-side contrast (not two disconnected summaries) contrasting Commons no-confidence/party removal in the UK with life tenure and Assembly of Experts insulation in Iran."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain how this institutional difference affects democratic accountability in either the United Kingdom or Iran.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a clear causal consequence for accountability in one named country—e.g., in the UK, rapid party/Commons removal forces the PM to stay responsive to backbenchers and public opinion; OR in Iran, insulating the Supreme Leader and vetting Majles candidates restricts voters' ability to compel major shifts in foreign, security, or clerical policy."
+                    }
+                  ],
+                  "answer": "In Iran, insulating the Supreme Leader from legislative removal and allowing the Guardian Council to disqualify reformist candidates severely limits vertical and horizontal accountability: even when voters elect a reform-oriented President or Majles, unelected clerical bodies can block major policy reversals.",
+                  "steps": [
+                    "Connect the removal/vetting rule directly to citizen or legislative accountability outcomes in the chosen country."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

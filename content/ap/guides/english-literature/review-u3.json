@@ -1,0 +1,169 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Longer Fiction or Drama I",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 3: extended character development and competing motives, social and institutional settings, dramatic conflict arcs, and writing defensible Literary Argument theses. Answer all five checks cold first.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "elit-review-u3-g1",
+      "alt": "Dramatic arc diagram for Unit 3 Longer Fiction and Drama plotting tension rising from Exposition (Social context) through Rising Conflict (Competing values) to Crisis and Turning Point at the peak, then descending through Consequences (Irreversible cost) to Resolution.",
+      "caption": "Track how social and institutional norms constrain character choices across the entire dramatic arc."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold retrieval checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer each question cold before checking the solution. Every check links to the summary section below that reinforces the skill."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u3-c1",
+          "see": "core-concepts",
+          "prompt": "How does analyzing 'social context' in a full-length novel or play differ from merely describing weather or rooms?",
+          "hint": "Consider class rules, marriage norms, racial hierarchy, legal power, and institutional expectations.",
+          "answer": "Social context encompasses the unwritten codes, class hierarchies, gender norms, and political institutions governing what characters are permitted to desire, say, or risk. Analyzing how a character complies with or resists those constraints connects local scenes directly to broader theme.",
+          "steps": [
+            "Ask: What social rule or expectation pressures the protagonist right here?",
+            "Ask: Who holds institutional power to punish defiance—and what does defiance cost?"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u3-c2",
+          "see": "core-concepts",
+          "prompt": "Why does a strong Literary Argument (Q3) focus on a character's COMPETING desires rather than treating the character as single-minded?",
+          "hint": "Think of Darcy's tenderness vs. pride, Elizabeth's prejudice vs. integrity, or Jane Eyre's love vs. self-respect.",
+          "answer": "Rich novels and plays generate drama when two authentic values collide inside one person—such as longing for belonging versus demanding moral independence. Tracing how that inner friction drives pivotal choices unlocks genuine thematic complexity.",
+          "steps": [
+            "Name both sides of the character's tension using 'between X and Y.'",
+            "Track which value wins at each major turning point—and at what cost."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u3-c3",
+          "see": "traps-and-models",
+          "prompt": "Test this draft Q3 thesis: 'In Pride and Prejudice, Elizabeth Bennet rejects Mr. Darcy's first proposal because he is proud, and later she marries him after he changes.' Why does this fail Row A, and how would you rewrite it into a defensible claim?",
+          "hint": "Distinguish a plot recap of WHAT happens from an arguable claim about WHAT Austen's arc reveals.",
+          "answer": "It fails Row A because every clause simply states undisputed plot facts. Revision: 'By forcing Elizabeth Bennet and Fitzwilliam Darcy to confront how class entitlement and hasty judgment distort mutual perception, Austen argues that equitable marriage requires humbling both social arrogance and wounded pride.'",
+          "steps": [
+            "Apply the 'could someone argue a different angle?' test—plot summary fails that test.",
+            "Move from 'what happened' to 'what the author critiques or reveals about human values.'"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u3-c4",
+          "see": "worked-examples",
+          "prompt": "In dramatic literature (such as Othello or King Lear), where there is no narrative voice telling us what characters think, what four textual clues reveal motives and conflict?",
+          "hint": "Think about what lives on the stage and page in a script.",
+          "answer": "Drama reveals motives through (1) public dialogue vs. private soliloquies/asides, (2) verbal style shifts (poised verse vs. fractured prose), (3) contrasts between how one character describes another and how that character actually acts, and (4) stage actions or spatial positioning.",
+          "steps": [
+            "Compare public speeches before authorities (like Othello addressing the Venetian Senate) against private moments.",
+            "Watch what characters accuse others of—accusations often reveal the accuser's own anxieties."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u3-c5",
+          "see": "core-concepts",
+          "prompt": "What makes a turning point (crisis) in a novel or play an ideal anchor scene for a Q3 body paragraph?",
+          "hint": "Ask what irreversibly changes after a crisis scene.",
+          "answer": "At a turning point, competing pressures force an irreversible choice that strips away prior illusions and sets later consequences in motion—allowing a single concrete scene to prove both character development and social critique simultaneously.",
+          "steps": [
+            "Pick 2–3 high-stakes decision scenes rather than low-stakes background chapters.",
+            "Analyze what the character risks, gains, and loses in each pivotal moment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 3 rules: Arcs, social context, and Q3 claims",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "elit-review-u3-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Every Q3 thesis needs three interlocking parts",
+          "text": "A durable Literary Argument thesis names (1) the specific work and central character or dynamic, (2) the exact tension or evolution responding to the prompt, and (3) a defensible insight about human nature or society ('the meaning of the work as a whole').",
+          "conditions": [
+            "Keep your thesis strictly focused on ONE work of literary merit—splitting between two books dilutes depth.",
+            "Never substitute generic praise ('Shakespeare brilliantly shows') for an arguable thematic claim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 3 traps and model Q3 framing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Treating historical social norms merely as 'old-fashioned rules people blindly obeyed.'",
+          "fix": "Show how characters actively negotiate, weaponize, or bend social conventions—for instance, how Elizabeth invokes 'the established mode' of polite gratitude precisely to rebuke Darcy's condescension."
+        },
+        {
+          "type": "model",
+          "prompt": "Opening a Q3 body paragraph with a claim rather than plot chronology.",
+          "text": "Claim-First Opening: 'Othello's poised defense before the Venetian Senate demonstrates that although eloquent storytelling temporarily wins civic acceptance, an outsider's belonging inside a prejudiced society remains dangerously conditional upon spotless performance.'"
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Q3 scene-selection blueprint",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Build a three-scene analytical outline for Pride and Prejudice answering a prompt about how social pride blinds characters to moral truth.",
+          "answer": "Thesis: Through Darcy's insulting first proposal, his candid explanatory letter, and Pemberley's quiet testimony, Austen shows that genuine moral perception emerges only when both social entitlement and reactive prejudice submit to painful self-examination.",
+          "steps": [
+            "Scene 1 (First Proposal, Ch. 34): Darcy's confident expectation of acceptance despite insulting Elizabeth's family exposes aristocratic blindness, while Elizabeth's stinging rejection shocks him out of complacency.",
+            "Scene 2 (Darcy's Letter, Ch. 36): Reading the truth about Wickham forces Elizabeth's painful epiphany ('Till this moment, I never knew myself'), proving quick wit can blind judgment just as surely as rank.",
+            "Scene 3 (Pemberley & Lydia's Rescue): Darcy's quiet, unboastful generosity to the Gardiners and Lydia replaces performative status with authentic ethical character, making their final union one of humbled equals."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Literary Argument (Q3) workshop guide",
+              "ref": "guide:fr-literary-argument"
+            },
+            {
+              "label": "Unit 6 review: Longer Fiction or Drama II",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

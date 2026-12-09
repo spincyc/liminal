@@ -1,0 +1,492 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Inventory, differentiation, liquidity, and ratios",
+  "author": "bpf-author",
+  "directions": "Complete all 20 multiple-choice questions across Units 1–4 in 24 minutes (exam pace). A four-function calculator is permitted; no formula sheet is provided. Unit 5 is not tested on mixed sets. Record raw points only.",
+  "figures": [
+    {
+      "id": "bpf-mixed-4-f1",
+      "alt": "Inventory sawtooth line graph for HarborRoast Coffee Bags over Days 0 to 24 with Inventory (units) from 0 to 500 on the vertical axis. Starting at 420 bags, inventory falls by 30 bags/day, crossing the dashed Reorder Point at 180 bags (Order on Day 8), touching the shaded 60-bag safety stock band on Day 12, and jumping by 360 bags back to 420.",
+      "caption": "HarborRoast Coffee Bags daily inventory cycle and reorder point."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-mixed-4-s1",
+      "title": "HarborRoast Coffee Bags — Daily Inventory Cycle Chart",
+      "text": "HarborRoast ships 30 roasted 1-lb coffee bags daily to grocery partners. Its foil-bag packaging supplier has a 4-day delivery lead time, and management holds 60 bags as safety stock (annual COGS $270,000 on $30,000 average inventory).",
+      "figureIds": [
+        "bpf-mixed-4-f1"
+      ]
+    },
+    {
+      "id": "bpf-mixed-4-s2",
+      "title": "CraftBox DIY Wood Kits — Venture Economics & Research",
+      "text": "CraftBox sells beginner birdhouse and planter woodworking kits for $44 ($22 direct variable cost, $8,800 monthly fixed workshop overhead). Competitors sell basic craft kits at $29 in mass stores, while CraftBox emphasizes sustainably harvested cedar and step-by-step video coaching for weekend hobbyists."
+    },
+    {
+      "id": "bpf-mixed-4-s3",
+      "title": "SoundWave Wireless Earbuds — Channels & Promotional Funnel",
+      "text": "SoundWave is expanding from online-only sales into college bookstores and airport electronics kiosks. During a campus back-to-school push, $4,500 in digital ads delivered 60,000 impressions, a 2.5% click-through rate, and a 6.0% checkout conversion rate."
+    },
+    {
+      "id": "bpf-mixed-4-s4",
+      "title": "Tessa's Emergency Fund & Savings Yield Decisions",
+      "text": "Tessa's essential household expenses are $2,000/month, so she targets a 6-month emergency fund ($12,000). She currently holds $4,800 saved and transfers $800/month into the account. Separately, her credit union advertises an 8.00% APR certificate compounded quarterly on a 2-year bonus savings goal."
+    },
+    {
+      "id": "bpf-mixed-4-s5",
+      "title": "Bridgeway Physical Therapy — Ratios & Equity Financing",
+      "text": "Bridgeway Physical Therapy closed the year with $45,000 Net Income, $300,000 Total Assets ($110,000 Current Assets), and $150,000 Total Liabilities ($55,000 Current Liabilities). An angel group offers $60,000 for a 15% ownership stake to add a second clinic room."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 24,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–D) for each question.",
+          "items": [
+            {
+              "id": "bpf-mixed-4-mc01",
+              "prompt": "Using HarborRoast's inventory chart (30 bags/day, 4-day lead time, 60 safety stock), what becomes the revised Reorder Point if holiday shipping delays stretch supplier lead time from 4 days to 6 days?",
+              "choices": [
+                "180 bags",
+                "210 bags",
+                "240 bags",
+                "360 bags"
+              ],
+              "key": "C",
+              "rationale": "Revised ROP = (30 bags/day × 6 days) + 60 safety stock = 180 + 60 = 240 bags.",
+              "distractorNotes": {
+                "A": "Keeps the normal 4-day lead-time ROP (30 × 4 + 60 = 180) without adjusting for the 2-day holiday delay.",
+                "B": "Adds only 1 extra day of usage (30 bags) instead of 2 extra days (60 bags).",
+                "D": "Confuses the replenishment order quantity (360 bags) with the revised Reorder Point (240 bags)."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-mixed-4-s1"
+            },
+            {
+              "id": "bpf-mixed-4-mc02",
+              "prompt": "Based on HarborRoast's annual COGS of $270,000 and average inventory of $30,000, what is its Inventory Turnover Ratio?",
+              "choices": [
+                "4.0 times",
+                "6.0 times",
+                "9.0 times",
+                "11.1 times"
+              ],
+              "key": "C",
+              "rationale": "Inventory Turnover = $270,000 / $30,000 = 9.0 times per year (about once every 41 days—ideal for fresh-roasted coffee).",
+              "distractorNotes": {
+                "A": "Confuses the 4-day delivery lead time with annual inventory turnover.",
+                "B": "Confuses the 60-bag safety stock scaled down with the financial turnover multiple.",
+                "D": "Inverts the turnover ratio ($30k / $270k = 11.1%) instead of dividing COGS by average inventory."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-mixed-4-s1"
+            },
+            {
+              "id": "bpf-mixed-4-mc03",
+              "prompt": "Why is a high Inventory Turnover Ratio (9.0 times/year) especially valuable for a specialty coffee roaster compared with a slow-turning hardware store?",
+              "choices": [
+                "Higher turnover lowers gross profit margin on every bag sold by raising unit bean costs",
+                "High turnover automatically eliminates all fixed roastery rent and barista payroll costs",
+                "Coffee roasters are legally banned from holding safety stock above 10 bags under food laws",
+                "Fresh beans spoil fast and high turnover frees cash from idle stock"
+              ],
+              "key": "D",
+              "rationale": "Perishable specialty goods benefit hugely from rapid turnover: fresher coffee preserves brand quality while freeing working capital.",
+              "distractorNotes": {
+                "A": "Faster turnover reduces spoilage write-offs and holding costs rather than raising bean purchase cost.",
+                "B": "Fast inventory turnover protects freshness and working capital rather than erasing fixed rent and payroll.",
+                "C": "HarborRoast lawfully holds 60 bags of safety stock; high turnover reflects rapid replenishment, not a legal cap."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-mixed-4-s1"
+            },
+            {
+              "id": "bpf-mixed-4-mc04",
+              "prompt": "HarborRoast roasts 60 bags/hour, grinds 45 bags/hour, seals 35 bags/hour, and labels 50 bags/hour. Which operational change increases hourly line capacity immediately?",
+              "choices": [
+                "Adding a second heat-sealer at the 35-bag/hour Sealing bottleneck",
+                "Buying a larger roaster lifting Roasting from 60 to 90 bags/hour",
+                "Speeding up Labeling from 50 to 70 bags/hour",
+                "Removing quality weight checks at Grinding so bags ship underfilled"
+              ],
+              "key": "A",
+              "rationale": "Sealing is the 35-bag/hour constraint; expanding Sealing capacity directly raises total system throughput up toward Grinding's 45 bags/hour.",
+              "distractorNotes": {
+                "B": "Roasting is already the fastest station (60/hr); upgrading it adds zero finished bags.",
+                "C": "Labeling sits downstream of the 35-bag/hour Sealing bottleneck and already has spare capacity.",
+                "D": "Shipping underfilled packages violates consumer labeling laws and destroys grocery partnerships."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-mixed-4-s1"
+            },
+            {
+              "id": "bpf-mixed-4-mc05",
+              "prompt": "How many $44 CraftBox DIY kits ($22 variable cost, $8,800 monthly fixed cost) must be sold each month to break even?",
+              "choices": [
+                "200 kits",
+                "300 kits",
+                "400 kits",
+                "550 kits"
+              ],
+              "key": "C",
+              "rationale": "Unit contribution margin = $44 − $22 = $22. Break-even = $8,800 / $22 = 400 kits/month.",
+              "distractorNotes": {
+                "A": "Divides $8,800 fixed cost by the $44 selling price instead of the $22 contribution margin.",
+                "B": "Uses an inflated $29.33 contribution margin instead of $44 − $22 = $22 per kit.",
+                "D": "Assumes a $16 contribution margin instead of $22 per kit."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-mixed-4-s2"
+            },
+            {
+              "id": "bpf-mixed-4-mc06",
+              "prompt": "At CraftBox's $44 price and $22 variable unit cost, what are CraftBox's markup percentage on cost and gross profit margin on price?",
+              "choices": [
+                "100.0% markup on cost and 50.0% gross profit margin",
+                "50.0% markup on cost and 100.0% gross profit margin",
+                "50.0% markup on cost and 50.0% gross profit margin",
+                "200.0% markup on cost and 50.0% gross profit margin"
+              ],
+              "key": "A",
+              "rationale": "Gross profit = $44 − $22 = $22. Markup on cost = $22 / $22 = 100.0%. Gross margin = $22 / $44 = 50.0%.",
+              "distractorNotes": {
+                "B": "Reverses the two ratios; gross profit margin equals $22 / $44 = 50%, whereas markup equals $22 / $22 = 100%.",
+                "C": "Assumes markup and margin share the same denominator when markup divides by cost ($22) and margin divides by price ($44).",
+                "D": "Divides full selling price by cost ($44 / $22 = 200%) without subtracting unit cost first."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-mixed-4-s2"
+            },
+            {
+              "id": "bpf-mixed-4-mc07",
+              "prompt": "How does CraftBox justify charging $44 while mass-market craft stores sell basic kits for $29?",
+              "choices": [
+                "Cost-leadership pricing designed to undercut every national chain store on raw box price",
+                "Differentiation via sustainable cedar and guided video coaching",
+                "Legal exclusivity banning retail chains from selling wooden planter kits below $40",
+                "Operating as a sole proprietorship so workshop fixed rent drops to zero"
+              ],
+              "key": "B",
+              "rationale": "Differentiation commands a $15 price premium by combining superior sustainable cedar with beginner-friendly video instruction.",
+              "distractorNotes": {
+                "A": "Charging $44 vs. $29 is a differentiation strategy, the exact opposite of low-price cost leadership.",
+                "C": "CraftBox has no legal price floor over rivals; its premium rests on perceived material and coaching quality.",
+                "D": "Legal business structure does not justify retail price premiums or eliminate workshop rent."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-mixed-4-s2"
+            },
+            {
+              "id": "bpf-mixed-4-mc08",
+              "prompt": "CraftBox notices 65% of buyers purchase kits as birthday or holiday gifts rather than for themselves. Which Business Canvas block should be updated to reflect gift buyers and gift-note packaging?",
+              "choices": [
+                "None, because Business Canvases ignore why customers actually buy a product",
+                "Key Partners only, by firing the sustainable cedar lumber supplier immediately",
+                "Cost Structure only, by deleting the $8,800 workshop fixed-rent line item",
+                "Customer Segments and Value Propositions (plus gift Channels)"
+              ],
+              "key": "D",
+              "rationale": "Customer discovery revealing gifting behavior should reshape Customer Segments, gift-ready Value Propositions, and seasonal holiday Channels.",
+              "distractorNotes": {
+                "A": "Understanding the real buyer job-to-be-done (gifting) is central to Customer Segments and Value Propositions.",
+                "B": "Serving gift buyers builds on sustainable cedar rather than dropping the core wood partner.",
+                "C": "Discovering gift demand adds packaging features rather than erasing workshop rent."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-mixed-4-s2"
+            },
+            {
+              "id": "bpf-mixed-4-mc09",
+              "prompt": "CraftBox's solo founder wants to shield her personal home from workshop saw-injury or customer-splinter lawsuits without paying C-Corporation double taxes. Which legal form fits best?",
+              "choices": [
+                "Single-Member LLC",
+                "Sole Proprietorship",
+                "General Partnership",
+                "Public C-Corporation"
+              ],
+              "key": "A",
+              "rationale": "A Single-Member LLC offers limited personal liability while keeping pass-through income tax reporting for a solo owner.",
+              "distractorNotes": {
+                "B": "A sole proprietorship provides pass-through taxation but exposes personal assets to unlimited liability.",
+                "C": "A general partnership requires at least two owners and carries unlimited personal liability.",
+                "D": "A C-Corporation brings corporate double taxation and heavy compliance unnecessary for a solo workshop."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-mixed-4-s2"
+            },
+            {
+              "id": "bpf-mixed-4-mc10",
+              "prompt": "Using SoundWave's campus digital ad run ($4,500 spend, 60,000 impressions, 2.5% CTR, 6.0% checkout conversion), what was SoundWave's Customer Acquisition Cost (CAC)?",
+              "choices": [
+                "$50.00",
+                "$75.00",
+                "$100.00",
+                "$150.00"
+              ],
+              "key": "A",
+              "rationale": "Site visitors = 60,000 × 0.025 = 1,500. Paying customers = 1,500 × 0.06 = 90. CAC = $4,500 / 90 = $50.00.",
+              "distractorNotes": {
+                "B": "Divides $4,500 by 60 buyers instead of 60,000 × 0.025 × 0.06 = 90 paying customers.",
+                "C": "Halves the completed customer count to 45 buyers, doubling true CAC.",
+                "D": "Uses 30 buyers instead of 90 buyers when dividing the $4,500 ad budget."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-mixed-4-s3"
+            },
+            {
+              "id": "bpf-mixed-4-mc11",
+              "prompt": "Why does adding airport electronics kiosks alongside college bookstores and direct e-commerce illustrate multi-channel expansion targeting distinct buying occasions?",
+              "choices": [
+                "Airport kiosks guarantee identical $0 wholesale rent across every domestic terminal",
+                "Airport kiosks capture urgent last-minute travelers while campus bookstores reach students during semester setup",
+                "Adding physical retail partners automatically bans SoundWave from selling earbuds on its own website",
+                "College bookstores serve strictly retired travelers who never purchase audio gear in September"
+              ],
+              "key": "B",
+              "rationale": "Matching distinct distribution channels to specific customer purchase occasions expands total reach without relying on one saturated channel.",
+              "distractorNotes": {
+                "A": "Airport retail slots carry steep fees/margins; they are chosen for high-urgency traveler demand.",
+                "C": "Omnichannel brands combine direct websites with targeted retail partners rather than shutting down online sales.",
+                "D": "Campus bookstores specifically target students at the start of academic terms."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-mixed-4-s3"
+            },
+            {
+              "id": "bpf-mixed-4-mc12",
+              "prompt": "When SoundWave's first-generation earbuds enter late Maturity with flat sales, which action best extends product life without abandoning the SoundWave brand?",
+              "choices": [
+                "Halt all customer warranty replacements immediately so current owners discard the brand",
+                "Keep Gen-1 completely unchanged while doubling its price as cheaper wireless rivals flood stores",
+                "Release a Gen-2 edition with noise cancellation and longer battery life",
+                "Shift back to basic awareness ads explaining what Bluetooth audio is to tech-savvy college students"
+              ],
+              "key": "C",
+              "rationale": "Meaningful feature upgrades (active noise cancellation, longer battery) revitalize mature demand and prompt upgrades among existing fans.",
+              "distractorNotes": {
+                "A": "Cutting warranty support destroys brand equity and repeat upgrades.",
+                "B": "Doubling price on aging hardware during crowded Maturity accelerates customer defection.",
+                "D": "College students already understand wireless earbuds; Maturity requires feature upgrades and differentiation."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-mixed-4-s3"
+            },
+            {
+              "id": "bpf-mixed-4-mc13",
+              "prompt": "SoundWave prices its noise-canceling earbuds at $129 instead of $130 and offers a $15 charging-case bundle. What pricing psychology and revenue tactic are combined?",
+              "choices": [
+                "Zero-margin penetration giveaways paired with declining-stage liquidation",
+                "Predatory below-cost dumping paired with exclusive single-store distribution",
+                "Fixed cost-plus utility regulation paired with mandatory wholesale markups",
+                "Charm pricing paired with accessory bundling to raise order value"
+              ],
+              "key": "D",
+              "rationale": "Charm pricing ($129) reduces left-digit price friction while accessory bundling expands order revenue and gross profit per customer.",
+              "distractorNotes": {
+                "A": "Accessory bundling builds margin on active products rather than liquidating declining stock.",
+                "B": "$129 pricing with accessory bundles lifts revenue per order rather than dumping below cost.",
+                "C": "Consumer audio pricing is market-driven rather than government-regulated utility pricing."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-mixed-4-s3"
+            },
+            {
+              "id": "bpf-mixed-4-mc14",
+              "prompt": "Ignoring interest earned during accumulation, how many months will it take Tessa to reach her $12,000 emergency-fund target from her current $4,800 balance by saving $800/month?",
+              "choices": [
+                "6 months",
+                "9 months",
+                "12 months",
+                "15 months"
+              ],
+              "key": "B",
+              "rationale": "Remaining shortfall = $12,000 − $4,800 = $7,200. Months needed = $7,200 / $800 = 9 months.",
+              "distractorNotes": {
+                "A": "Divides her existing $4,800 balance by $800/month rather than the remaining $7,200 shortfall.",
+                "C": "Overstates the timeline by assuming a $9,600 gap instead of $12,000 − $4,800 = $7,200.",
+                "D": "Divides the entire $12,000 target by $800/month without subtracting the $4,800 already saved."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-mixed-4-s4"
+            },
+            {
+              "id": "bpf-mixed-4-mc15",
+              "prompt": "What is the Annual Percentage Yield (APY) on Tessa's credit union certificate advertising 8.00% APR compounded quarterly (4 times per year)?",
+              "choices": [
+                "8.00%",
+                "8.16%",
+                "8.24%",
+                "8.33%"
+              ],
+              "key": "C",
+              "rationale": "APY = (1 + 0.08/4)^4 − 1 = (1.02)^4 − 1 ≈ 0.08243 = 8.24%.",
+              "distractorNotes": {
+                "A": "Assumes nominal APR equals APY, ignoring quarterly interest compounding.",
+                "B": "Applies semiannual compounding ((1.04)^2 − 1 = 8.16%) instead of quarterly compounding.",
+                "D": "Uses continuous compounding (e^0.08 − 1 = 8.33%) rather than quarterly compounding (1.02^4 − 1)."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-mixed-4-s4"
+            },
+            {
+              "id": "bpf-mixed-4-mc16",
+              "prompt": "If Tessa later applies for a mortgage, why do lenders examine both her credit score AND her Debt-to-Income (DTI) ratio?",
+              "choices": [
+                "Credit score tracks repayment history; DTI tests monthly payment capacity",
+                "Credit score measures total savings balance, while DTI measures annual credit-union APY",
+                "Both metrics are legally identical percentages derived strictly from a borrower's monthly rent check",
+                "Lenders ignore DTI completely whenever a borrower holds a 2-year savings certificate"
+              ],
+              "key": "A",
+              "rationale": "Credit score captures historical willingness to repay on time, whereas DTI tests ongoing cash-flow capacity to handle debt service.",
+              "distractorNotes": {
+                "B": "Credit scores do not track savings account balances, and DTI compares monthly debt payments to gross income.",
+                "C": "Credit scores (300–850) and DTI (%) measure two distinct aspects of creditworthiness.",
+                "D": "Lenders strictly enforce DTI ratios to verify ongoing income capacity to repay a mortgage."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-mixed-4-s4"
+            },
+            {
+              "id": "bpf-mixed-4-mc17",
+              "prompt": "From Bridgeway Physical Therapy's year-end summary ($110k Current Assets, $55k Current Liabilities, $300k Total Assets, $45k Net Income), what are its Net Working Capital and Return on Assets (ROA)?",
+              "choices": [
+                "Working Capital $150,000 and ROA 15.0%",
+                "Working Capital $55,000 and ROA 15.0%",
+                "Working Capital $55,000 and ROA 30.0%",
+                "Working Capital $55,000 and ROA 40.9%"
+              ],
+              "key": "B",
+              "rationale": "Working Capital = $110k − $55k = $55,000. ROA = $45,000 / $300,000 = 15.0%.",
+              "distractorNotes": {
+                "A": "Confuses Total Owner's Equity ($300k − $150k = $150k) with Net Working Capital ($110k − $55k = $55k).",
+                "C": "Computes Return on Equity ($45k / $150k = 30.0%) instead of Return on Assets ($45k / $300k = 15.0%).",
+                "D": "Divides Net Income by Current Assets ($45k / $110k) instead of Total Assets ($300k)."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-mixed-4-s5"
+            },
+            {
+              "id": "bpf-mixed-4-mc18",
+              "prompt": "If Bridgeway accepts the angel group's offer of $60,000 cash for a 15% ownership stake, what post-money valuation does the offer imply?",
+              "choices": [
+                "$340,000",
+                "$400,000",
+                "$460,000",
+                "$900,000"
+              ],
+              "key": "B",
+              "rationale": "Post-money valuation = $60,000 / 0.15 = $400,000 (pre-money = $340,000).",
+              "distractorNotes": {
+                "A": "Reports pre-money valuation ($400,000 − $60,000 = $340,000) rather than post-money valuation.",
+                "C": "Adds $60,000 onto $400,000, mistakenly treating $400,000 as pre-money rather than post-money.",
+                "D": "Multiplies $60,000 by 15 instead of dividing $60,000 by 0.15."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-mixed-4-s5"
+            },
+            {
+              "id": "bpf-mixed-4-mc19",
+              "prompt": "Bridgeway bills health insurers on 60-day payment cycles after delivering therapy sessions. Why can Bridgeway look highly profitable ($45,000 Net Income) yet still face a temporary cash crunch during rapid patient growth?",
+              "choices": [
+                "Growing patient counts automatically convert Current Assets into long-term mortgage debt",
+                "Accrual accounting prohibits recording payroll expenses until insurers settle patient invoices",
+                "Biweekly cash payroll runs ahead of 60-day insurer Accounts Receivable",
+                "Insurance reimbursements count as owner equity contributions rather than operating cash inflows"
+              ],
+              "key": "C",
+              "rationale": "A timing mismatch between biweekly cash payroll outflows and 60-day AR collections drains operating cash precisely when clinic volume expands quickly.",
+              "distractorNotes": {
+                "A": "Rising therapy visits grow Accounts Receivable (a current asset), not long-term mortgage debt.",
+                "B": "Accrual accounting records payroll immediately when therapists work; the crunch comes from cash timing lags.",
+                "D": "Collected insurance claims are operating cash inflows once cash actually arrives."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-mixed-4-s5"
+            },
+            {
+              "id": "bpf-mixed-4-mc20",
+              "prompt": "HarborRoast designs a business-continuity plan for its roastery. Which risk-management step best pairs with a high-impact roasting-machine breakdown during Q4 holiday peak?",
+              "choices": [
+                "Eliminating safety stock entirely in November so warehouse shelves remain completely empty",
+                "Waiting until the roaster breaks in December before searching online for spare European parts",
+                "Accepting the outage passively while cancelling all supermarket coffee contracts permanently",
+                "A pre-vetted backup toll-roasting contract plus preventive maintenance"
+              ],
+              "key": "D",
+              "rationale": "Combining preventive equipment upkeep with a pre-vetted backup toll-roasting partner protects holiday fulfillment if the primary roaster fails.",
+              "distractorNotes": {
+                "A": "Cutting safety stock right before peak holiday demand magnifies disruption damage rather than mitigating it.",
+                "B": "Reactive parts ordering during peak season guarantees multi-week stockouts and lost grocery shelf space.",
+                "C": "High-impact peak revenue loss should be mitigated via preventive maintenance and backup capacity, not passively accepted."
+              },
+              "topics": [
+                "BPF.4.PROJECT_RISK_CONTINGENCY"
+              ],
+              "stimulusId": "bpf-mixed-4-s1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Urban Structure, Spatial Interaction, and Trade",
+  "author": "hg-author",
+  "directions": "This interleaved mixed set contains 20 five-choice (A–E) multiple-choice questions spanning all seven AP® Human Geography units in 20 minutes (exam pace: 1 minute per question). Interleaves beltway edge-city bid-rent shifts, rank-size math, linguistic hearths, political shapes, and global supply chains. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores.",
+  "figures": [
+    {
+      "id": "hg-mixed-2-f1",
+      "alt": "Two-series line graph of commercial land values ($ per sq ft) versus distance from historic CBD (0 to 20 km) with a dashed vertical line labeled Beltway at 16 km. Solid 1970 curve falls monotonically: 110 at 0 km, 74 at 4 km, 46 at 8 km, 26 at 12 km, 14 at 16 km, 8 at 20 km. Dashed 2025 curve falls from 98 at 0 km to 42 at 12 km, spikes sharply upward to 76 at the 16 km Beltway interchange, then drops to 30 at 20 km.",
+      "caption": "Commercial land-value profile along a metropolitan corridor before (1970) and after (2025) beltway construction."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-mixed-2-s1",
+      "title": "Commercial Land Values Along a Transit Corridor (1970 vs. 2025)",
+      "text": "The graph below tracks commercial land values ($ per sq ft) outward from a city's historic CBD in 1970 and in 2025 after an outer suburban highway beltway opened at 16 km.",
+      "figureIds": [
+        "hg-mixed-2-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each of the 20 questions in 20 minutes. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-mixed-2-mc01",
+              "prompt": "Refer to the commercial land-value profile above. What major urban restructuring is evidenced by the sharp secondary price peak at 16 km ($76/sq ft in 2025 vs. $14/sq ft in 1970)?",
+              "choices": [
+                "Collapse of suburban demand as offices returned to the old CBD.",
+                "A suburban edge city emerging at the beltway, creating a polycentric metro.",
+                "A 16 km rural greenbelt banning suburban office construction.",
+                "Conversion of the 16 km junction into an unpaved squatter ring.",
+                "Adherence to Burgess's smooth downward rent curve with no outer peak."
+              ],
+              "key": "B",
+              "rationale": "Opening a suburban beltway creates high accessibility at outer highway junctions, pulling offices, retail, and hotels outward into a high-rent edge city (polycentric Galactic City structure).",
+              "distractorNotes": {
+                "A": "Historic CBD rent actually softened slightly ($110 → $98) while the 16 km suburban node surged more than fivefold ($14 → $76).",
+                "C": "A greenbelt bans urban commercial expansion and keeps outer land rent low rather than spiking to $76/sq ft.",
+                "D": "A $76/sq ft commercial land peak signals high-value suburban office parks, hotels, and retail—an edge city.",
+                "E": "1970 fit a smooth monocentric decline, whereas 2025 breaks monocentricity with a huge outer interchange spike."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS",
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES"
+              ],
+              "stimulusId": "hg-mixed-2-s1"
+            },
+            {
+              "id": "hg-mixed-2-mc02",
+              "prompt": "By how many dollars per square foot did commercial land value at the 16 km Beltway interchange increase between 1970 and 2025 on the graph above?",
+              "choices": [
+                "$12/sq ft",
+                "$22/sq ft",
+                "$46/sq ft",
+                "$62/sq ft",
+                "$90/sq ft"
+              ],
+              "key": "D",
+              "rationale": "At 16 km, land value rose from $14/sq ft in 1970 to $76/sq ft in 2025, an increase of $76 − $14 = $62/sq ft.",
+              "distractorNotes": {
+                "A": "Computes the drop at the historic CBD ($110 − $98 = $12) rather than the jump at 16 km.",
+                "B": "Computes the increase at 20 km ($30 − $8 = $22) instead of at the 16 km beltway interchange.",
+                "C": "Reads the 1970 value at 8 km ($46) instead of subtracting 1970 from 2025 at 16 km.",
+                "E": "Adds 1970 and 2025 values ($14 + $76 = $90) rather than taking their difference."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ],
+              "stimulusId": "hg-mixed-2-s1"
+            },
+            {
+              "id": "hg-mixed-2-mc03",
+              "prompt": "If a country strictly obeys the Rank-Size Rule and its largest metropolis has 12,000,000 residents, what is the predicted population of its sixth-largest city?",
+              "choices": [
+                "1,000,000",
+                "1,500,000",
+                "2,000,000",
+                "3,000,000",
+                "4,000,000"
+              ],
+              "key": "C",
+              "rationale": "Rank-Size Rule: P_6 = P_1 / 6 = 12,000,000 / 6 = 2,000,000.",
+              "distractorNotes": {
+                "A": "Divides 12,000,000 by 12 (Rank 12 population) instead of dividing by rank 6.",
+                "B": "Divides 12,000,000 by 8 (Rank 8 population) instead of applying P_n = P_1 / 6.",
+                "D": "Divides 12,000,000 by 4 (Rank 4 population) instead of Rank 6.",
+                "E": "Divides 12,000,000 by 3 (Rank 3 population) instead of Rank 6."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc04",
+              "prompt": "A city planner collects real-time GPS signal tracks from 50,000 ride-share vehicles to pinpoint which downtown intersections suffer the worst 5:00 PM bottlenecks. Which combination of geospatial technologies is being used?",
+              "choices": [
+                "GPS location tracks analyzed inside a digital GIS street layer.",
+                "Equal-area Gall-Peters world maps measuring global continental landmass distortion.",
+                "Qualitative oral interviews sketched onto vernacular neighborhood mental maps.",
+                "Historical metes-and-bounds stone markers recording eighteenth-century farm fences.",
+                "Decennial population pyramids tracking seventy-year fertility cohorts nationwide."
+              ],
+              "key": "A",
+              "rationale": "GPS supplies precise time-stamped coordinate tracks from vehicles, and GIS maps and aggregates those spatial tracks against street networks to diagnose traffic bottlenecks.",
+              "distractorNotes": {
+                "B": "Global wall-map projections cannot track block-by-block downtown 5:00 PM vehicle speeds.",
+                "C": "Automated vehicle location coordinates are quantitative digital geospatial data, not qualitative mental maps.",
+                "D": "Rural colonial parcel surveys have no relation to real-time metropolitan GPS traffic analytics.",
+                "E": "Age-sex pyramids model demographic structure rather than minute-by-minute intersection congestion."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc05",
+              "prompt": "Why does a regional geographic study comparing national GDP growth rates across Europe yield different conclusions from a local study comparing county unemployment inside southern Italy and Bavaria?",
+              "choices": [
+                "County unemployment figures cannot be represented on thematic choropleth maps.",
+                "National averages automatically overstate rural wealth while ignoring urban financial capitals.",
+                "Map projections change county employment data whenever researchers zoom in.",
+                "Local county studies always prove every part of a European country has identical incomes.",
+                "Changing scale of analysis uncovers regional gaps hidden in national means."
+              ],
+              "key": "E",
+              "rationale": "Changing scale of analysis from national to subnational/local exposes sharp regional economic inequalities—such as northern vs. southern Italy—that country-level aggregates mask.",
+              "distractorNotes": {
+                "A": "Choropleth maps routinely display county-level unemployment rates cleanly.",
+                "B": "National averages blend wealthy northern industrial hubs and lagging regions together—obscuring both extremes.",
+                "C": "Scale of analysis (aggregation unit), not map projection math, exposes hidden regional gaps.",
+                "D": "Finer scales reveal sharper internal divergence rather than national uniformity."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc06",
+              "prompt": "What demographic phenomenon explains why global population continues growing by tens of millions each year even though world Total Fertility Rate has dropped by more than half since 1965?",
+              "choices": [
+                "Rising global crude death rates pushing Stage 5 countries back into Stage 1 expansion.",
+                "Population momentum from large earlier cohorts now in childbearing ages.",
+                "Universal adoption of antinatalist laws raising average lifetime births above six per woman.",
+                "A total halt in rural-to-urban migration across Asia since 1970.",
+                "Negative physiological density raising polar carrying capacity."
+              ],
+              "key": "B",
+              "rationale": "Because large cohorts born during the high-fertility 1980s–2000s are now ages 20–40, global births still far exceed deaths even at much lower per-woman fertility rates—classic population momentum.",
+              "distractorNotes": {
+                "A": "Higher death rates reduce natural growth rather than expanding total population.",
+                "C": "Antinatalist laws aim to lower fertility, and global TFR has fallen near 2.3 rather than rising above 6.",
+                "D": "Massive urbanization occurred alongside falling fertility; large reproductive-age cohorts drive continued growth.",
+                "E": "Density cannot be negative, and global population growth stems from age-structure momentum."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc07",
+              "prompt": "A farm family leaves an isolated drought-stricken village for a nearby county market town, spends three years saving money in a textile workshop, moves to a provincial manufacturing city, and later relocates to the national capital. Which migration pattern did the family follow?",
+              "choices": [
+                "Transhumance cycling cattle seasonally between valley lowlands and mountain summers.",
+                "Forced international deportation crossing sovereign border walls under military escort.",
+                "Counterurbanization moving from a megacity penthouse back to an isolated wilderness cabin.",
+                "Step migration moving progressively upward through successively larger urban settlements.",
+                "Zero-step direct transatlantic migration leaping straight from village to foreign global city."
+              ],
+              "key": "D",
+              "rationale": "Step migration breaks a major rural-to-metropolis move into smaller progressive hops (village → market town → regional city → capital) as migrants accumulate capital and urban familiarity.",
+              "distractorNotes": {
+                "A": "Transhumance is cyclical seasonal pastoral movement rather than progressive permanent urban relocation.",
+                "B": "The family relocated gradually and voluntarily inside their own country's urban hierarchy.",
+                "C": "Counterurbanization runs outward from megacities to rural areas—the exact opposite of ascending toward the capital.",
+                "E": "Moving through intermediate towns and provincial hubs along the way is specifically step migration."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc08",
+              "prompt": "Which statement accurately describes the spatial relationship between language families, branches, and individual languages?",
+              "choices": [
+                "A language family divides into branches, which contain individual languages.",
+                "One dialect splits into unrelated global language families each century.",
+                "Mandarin, Arabic, and English share the Indo-European Romance branch.",
+                "Language branches always align exactly with sovereign state borders.",
+                "Languages share no historical ancestry with others in their branch."
+              ],
+              "key": "A",
+              "rationale": "Linguistic classification nests hierarchically from broadest prehistoric ancestry to local speech: Language Family → Language Branch → Language Group → Language → Dialect.",
+              "distractorNotes": {
+                "B": "Dialects are regional variants INSIDE a single language, sitting below branches and families in the linguistic tree.",
+                "C": "Mandarin is Sino-Tibetan, Arabic is Afro-Asiatic, and English is Indo-European (Germanic).",
+                "D": "Branches such as Romance or Germanic span dozens of countries across multiple continents.",
+                "E": "Languages within one branch (like Spanish, Portuguese, French, Italian) share close Latin ancestry and cognates."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc09",
+              "prompt": "When colonial administrators laid out rigid rectangular street grids, neoclassical courthouses, and European statues atop an older indigenous market town—which today hosts vibrant local murals and contemporary glass transit stations—what cultural landscape concept is displayed?",
+              "choices": [
+                "Cultural isolation sealing off the town from external architectural influence for centuries.",
+                "Environmental determinism dictating identical neoclassical marble pillars in tropical valleys.",
+                "Sequent occupance revealing cumulative cultural imprints from distinct historical eras.",
+                "Relic gerrymandering drawing unequal voting precincts across colonial statues.",
+                "Monoculture plantation consolidation replacing downtown courthouses with wheat silos."
+              ],
+              "key": "C",
+              "rationale": "Sequent occupance traces how successive ruling or resident societies leave overlapping visible architecture, plazas, and symbols on the same urban site.",
+              "distractorNotes": {
+                "A": "Overlapping indigenous, colonial, and contemporary layers reflect sustained contact and historical change.",
+                "B": "Neoclassical courthouses reflected imperial European cultural tastes rather than tropical climate dictates.",
+                "D": "Architectural layering over centuries illustrates sequent occupance, not electoral districting.",
+                "E": "The scenario describes urban architectural layering rather than rural grain consolidation."
+              },
+              "topics": [
+                "HG.3.CULTURAL_LANDSCAPES_IDENTITY"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc10",
+              "prompt": "Why can rapid global spread of a dominant international language like English produce BOTH greater economic opportunity and cultural concern inside developing countries?",
+              "choices": [
+                "Learning English legally forces citizens to give up home citizenship.",
+                "English fluency blocks developing-country programmers from participating in global outsourcing.",
+                "Global English automatically revives every endangered minority language spoken by fewer than 500 elders.",
+                "English serves strictly as a local rural British farm dialect.",
+                "English widens global job access yet endangers smaller heritage tongues."
+              ],
+              "key": "E",
+              "rationale": "A global lingua franca unlocks commerce, higher education, and global labor mobility, yet creates strong incentives for families to drop smaller heritage languages—raising endangerment risks.",
+              "distractorNotes": {
+                "A": "Millions of bilingual citizens use English alongside native national tongues with no citizenship penalty.",
+                "B": "English proficiency actively attracts business-process outsourcing and software services (e.g., India, Philippines).",
+                "C": "Preference for global commercial languages often accelerates shift away from small indigenous languages unless actively preserved.",
+                "D": "English operates worldwide as the primary global lingua franca in aviation, computing, and diplomacy."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION",
+                "HG.3.ACCULTURATION_SYNCRETISM"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc11",
+              "prompt": "Which geopolitical pair matches a fragmented archipelagic state facing maritime integration challenges with a compact state enjoying easier internal transport?",
+              "choices": [
+                "Chile (compact island) versus Japan (landlocked desert plateau).",
+                "Lesotho (archipelago) versus Philippines (enclave inside France).",
+                "South Africa (city-island) versus Singapore (perforated empire).",
+                "Indonesia (fragmented islands) versus Uruguay or Poland (compact territory).",
+                "Poland (equatorial archipelago) versus Indonesia (alpine kingdom)."
+              ],
+              "key": "D",
+              "rationale": "Fragmented archipelagic states like Indonesia and the Philippines must invest heavily in ferries, ports, and aviation to counter physical centrifugal barriers across dispersed islands, unlike compact states.",
+              "distractorNotes": {
+                "A": "Chile is a classic elongated state (over 4,000 km long), and Japan is a fragmented island archipelago.",
+                "B": "Lesotho is a landlocked enclave inside South Africa, while the Philippines is a fragmented ocean archipelago.",
+                "C": "South Africa is a perforated state (surrounding Lesotho), while Singapore is a compact island city-state.",
+                "E": "This completely inverts both countries' physical geography."
+              },
+              "topics": [
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc12",
+              "prompt": "How does a supranational military alliance such as NATO (Article 5 collective defense) strengthen member states' geopolitical security?",
+              "choices": [
+                "It merges every member nation's parliament and currency under one central European monarch.",
+                "An attack on one ally triggers collective defense, deterring aggression.",
+                "It abolishes all member-state armed forces so borders rely solely on private shipping companies.",
+                "It bars allies from trading with non-member Asian economies.",
+                "It restricts membership strictly to landlocked southern nations."
+              ],
+              "key": "B",
+              "rationale": "Collective defense pools deterrence across 30+ sovereign allies, raising the strategic cost of attacking even small border member states.",
+              "distractorNotes": {
+                "A": "NATO is a collective military defense pact of sovereign countries; it neither merges parliaments nor sets a currency.",
+                "C": "NATO coordinates integrated national militaries rather than abolishing member defense forces.",
+                "D": "NATO members maintain active global commercial ties worldwide.",
+                "E": "NATO is the North Atlantic Treaty Organization uniting North American and European allies."
+              },
+              "topics": [
+                "HG.4.SUPRANATIONALISM_GEOPOLITICS"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc13",
+              "prompt": "Why do two neighboring countries disputing how strictly border guards should inspect cargo trucks and asylum claims at a mutually agreed bridge face an OPERATIONAL boundary dispute rather than a locational dispute?",
+              "choices": [
+                "Both states accept the border line yet clash over how to police crossings.",
+                "Neither state knows which river channel the treaty selected.",
+                "Both states argue exclusively over who owns an underground oil reservoir crossing the border.",
+                "One state claims the treaty text lists conflicting latitudes.",
+                "The bridge marks a defunct relic border where customs checkpoints closed thirty years ago."
+              ],
+              "key": "A",
+              "rationale": "Operational (functional) boundary disputes center on border administration—immigration rules, customs inspections, smuggling enforcement, or cross-border grazing policies—when the border's location itself is undisputed.",
+              "distractorNotes": {
+                "B": "Uncertainty over the physical placement of a shifting border line defines a locational dispute.",
+                "C": "Contested extraction of shared subsurface resources defines an allocational boundary dispute.",
+                "D": "Clashing interpretations of treaty wording define a definitional boundary dispute.",
+                "E": "Active customs and asylum policing occur on functioning borders, not defunct relic ones."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc14",
+              "prompt": "Which pairing correctly links an agricultural region with its dominant commercial farming system in North America?",
+              "choices": [
+                "Corn Belt: shifting cultivation; Prairies: monsoon wet rice.",
+                "Central Valley: reindeer herding; Florida: arctic hunting.",
+                "Great Plains: small-plot intensive hand-tended tea plantations; Iowa: desert camel herding.",
+                "Quebec river valleys: extensive arid cattle ranching; Texas Panhandle: tropical banana estates.",
+                "US Corn Belt: mixed crop and livestock; Great Plains: commercial grain."
+              ],
+              "key": "E",
+              "rationale": "Climate and soils shape North America's commercial belts: humid-continental Iowa/Illinois specialize in mixed corn/soybean/livestock, while drier Great Plains interiors specialize in extensive mechanized wheat.",
+              "distractorNotes": {
+                "A": "Neither equatorial swidden nor tropical monsoon rice occurs in temperate mid-latitude North America.",
+                "B": "California's Central Valley specializes in irrigated Mediterranean/truck horticulture and Florida in citrus/winter produce.",
+                "C": "The Great Plains feature capital-intensive mechanized wheat farms, and Iowa anchors mechanized corn/soy/hog farming.",
+                "D": "Texas Panhandle features feedlots, wheat, and ranching, while southern Quebec specializes in dairy and mixed farming."
+              },
+              "topics": [
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc15",
+              "prompt": "Why does commercial truck farming (intensive specialty fruit and vegetable production) thrive across California's Central Valley, Florida, and the US Southeast despite sitting hundreds to thousands of miles from northeastern cities?",
+              "choices": [
+                "Truck farming relies strictly on uncooled horse wagons under 15 km.",
+                "Specialty vegetables spoil slower than dry wheat without cold chains.",
+                "Warm growing seasons plus refrigerated highways enable year-round shipping.",
+                "Northeastern states have year-round warmth for winter citrus groves.",
+                "Truck farms operate strictly as extensive grazing ranches on cliffs."
+              ],
+              "key": "C",
+              "rationale": "Warm frost-free climates allow multi-season harvests of high-value produce, while interstate highways, refrigerated railcars, and migrant/mechanized harvest systems connect growers seamlessly to distant urban markets.",
+              "distractorNotes": {
+                "A": "Modern 'truck' (from Middle English 'barter/market') farming leverages refrigerated semis and rail nationwide.",
+                "B": "Fresh lettuce and berries spoil far faster than dry wheat and specifically depend on fast cold-chain transport.",
+                "D": "Harsh winter freezes prevent northeastern states from growing winter produce, creating demand from Sunbelt growers.",
+                "E": "Truck farming is capital- and labor-intensive commercial horticulture on irrigated fertile soils."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS",
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc16",
+              "prompt": "How does precision agriculture—combining GPS-guided tractors, soil-moisture sensors, and multispectral drone imagery—advance both farm profitability and environmental sustainability?",
+              "choices": [
+                "Spraying uniform double doses of synthetic nitrogen across every field eliminates soil testing.",
+                "Eliminating irrigation sensors allows farmers to flood dry fields continuously until salt crusts form.",
+                "Replacing GPS maps with manual guesses triples diesel fuel consumption per harvested ton.",
+                "Targeting water and fertilizer precisely cuts input waste and runoff.",
+                "Precision agriculture prohibits farmers from growing commercial crops on flat prairie terrain."
+              ],
+              "key": "D",
+              "rationale": "Geospatial precision farming applies exact variable-rate water, seed, and nutrients across micro-zones of a field, lowering input costs while minimizing groundwater overdraft and nutrient eutrophication.",
+              "distractorNotes": {
+                "A": "Precision farming targets exact micro-zones to REDUCE excess chemical application rather than over-spraying.",
+                "B": "Moisture sensors prevent over-irrigation, reducing aquifer drawdown and soil salinization.",
+                "C": "GPS auto-steering eliminates overlapping tractor passes, cutting fuel, seed, and chemical costs.",
+                "E": "Precision geospatial tools are widely adopted across flat commercial grain and specialty farms."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD",
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc17",
+              "prompt": "Why do urban geographers warn that rapid transit expansions—such as a brand-new light-rail station in a historically underserved low-income neighborhood—can trigger 'transit-induced gentrification' if enacted without housing safeguards?",
+              "choices": [
+                "Light-rail stations drop nearby property values to zero fast.",
+                "Rail access spikes nearby rents, pricing out lower-income legacy tenants.",
+                "Transit projects legally require razing nearby schools and grocers.",
+                "High-income professionals refuse to ride light rail or purchase renovated urban homes.",
+                "New rail lines eliminate urban density by converting apartments into five-acre horse ranches."
+              ],
+              "key": "B",
+              "rationale": "New rail accessibility makes formerly affordable inner-ring blocks highly desirable; without inclusionary zoning, community land trusts, or tenant protections, rising rents can displace the transit-dependent residents the line aimed to serve.",
+              "distractorNotes": {
+                "A": "Reliable rail connectivity typically raises surrounding land rents and developer interest substantially.",
+                "C": "TOD aims to add mixed-use amenities, yet rising market rents can displace legacy residents unless buffered.",
+                "D": "Walkable transit-accessible neighborhoods strongly attract affluent professionals, bidding up rents.",
+                "E": "Transit hubs spur denser upscale redevelopment rather than rural ranches."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION",
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc18",
+              "prompt": "Which industrial sector is classified as 'footloose'—meaning transportation cost of physical raw materials plays a negligible role in choosing its location compared with skilled labor, broadband, and amenities?",
+              "choices": [
+                "Cloud software engineering and microchip design studios.",
+                "Open-pit iron-ore mills smelting heavy rock.",
+                "Ready-mix plants hauling heavy wet concrete.",
+                "Paper pulp mills consuming massive volumes of heavy harvested timber and river water.",
+                "Coastal petroleum refineries receiving supertanker crude shipments at deepwater break-of-bulk ports."
+              ],
+              "key": "A",
+              "rationale": "Footloose industries (software, digital media, semiconductor design, precision medical instruments) produce light or weightless high-value outputs whose shipping cost is trivial, letting firms locate near talent, universities, and quality-of-life hubs.",
+              "distractorNotes": {
+                "B": "Weight-losing ore processing is tightly tethered to raw-material mines (bulk-reducing).",
+                "C": "Heavy, fast-hardening ready-mix concrete is strictly market-oriented (bulk-gaining/perishable).",
+                "D": "Pulp mills are classic raw-material and water-oriented bulk-reducing factories.",
+                "E": "Refineries cluster tightly at deepwater ports and pipeline hubs due to heavy bulk fluid transport."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc19",
+              "prompt": "What happens when a thriving industrial city grows so congested that soaring land rents, severe traffic delays, high wages, and strict pollution costs push factories to relocate outward to smaller cities or overseas?",
+              "choices": [
+                "Primate-city centralization pulling every rural factory back into the congested downtown square.",
+                "Stage 1 traditional stagnation reversing national literacy rates below twenty percent.",
+                "Irredentism annexing suburban industrial parks from neighboring sovereign nations.",
+                "Bulk-gaining consolidation moving mines physically closer to consumer shopping malls.",
+                "Deglomeration, when congestion and high rents outweigh clustering gains."
+              ],
+              "key": "E",
+              "rationale": "When clustering goes too far, congestion, sky-high rents, and labor costs outweigh proximity advantages, prompting firms to decentralize—a process known as deglomeration.",
+              "distractorNotes": {
+                "A": "Firms leaving an overcrowded core exemplify outward deglomeration, not renewed downtown concentration.",
+                "B": "Deglomeration reflects mature urban cost thresholds rather than Stage 1 illiteracy.",
+                "C": "Industrial relocation away from congested cores is economic deglomeration, not geopolitical annexation.",
+                "D": "Mines are fixed geologically; rising urban congestion and rent drive footloose or routine factories outward."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION",
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-mixed-2-mc20",
+              "prompt": "Why did many developing countries shift away from mid-twentieth-century Import-Substitution Industrialization (high tariffs shielding domestic factories) toward export-oriented trade strategies after the 1980s?",
+              "choices": [
+                "Import substitution eliminated all foreign debt immediately and doubled export competitiveness.",
+                "High protective tariffs lowered imported consumer prices to zero across domestic supermarkets.",
+                "Small protected markets fostered costly firms lacking scale and exports.",
+                "Export-oriented countries banned maritime container ports to stay isolated from world markets.",
+                "Global trade agreements forced core countries to abolish manufacturing entirely by 1985."
+              ],
+              "key": "C",
+              "rationale": "While import substitution initially nurtured infant domestic plants, small protected markets frequently suffered from lack of competition, high consumer prices, and foreign-exchange shortages, prompting shifts toward export-led integration.",
+              "distractorNotes": {
+                "A": "Protected infant industries often needed imported machinery while generating too little export revenue, worsening debt crises.",
+                "B": "Tariffs raise the price of imported goods for domestic buyers rather than lowering them.",
+                "D": "Export-oriented strategies rely heavily on container ports, SEZs, and competitive world market access.",
+                "E": "Core countries retained advanced capital-intensive manufacturing alongside services while globalizing assembly."
+              },
+              "topics": [
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS",
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

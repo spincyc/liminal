@@ -1,0 +1,209 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: The Global Tapestry (c. 1200–1450)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 1: Song China's examination bureaucracy and commercialization, post-Abbasid Dar al-Islam scholarship, Hindu-Buddhist kingdoms in South and Southeast Asia, Mexica and Inca governance, African kingdoms, and European feudalism.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 1 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "Name the two pillars that anchored Song China's political centralization and demographic growth between 960 and 1279.",
+          "hint": "Think merit-based administration and fast-ripening imported wet rice.",
+          "answer": "Song China centralized administration through expanded Neo-Confucian civil service examinations selecting scholar-gentry magistrates, while fast-ripening Champa rice from Vietnam enabled double-cropping that fueled rapid population and urban growth.",
+          "steps": [
+            "Pair Neo-Confucian civil service exams with Champa rice and Grand Canal commercialization."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Explain why intellectual and scientific scholarship continued thriving across Dar al-Islam after the unified Abbasid Caliphate fragmented.",
+          "hint": "Consider successor Turkic sultanates, madrasas, and shared Arabic literacy.",
+          "answer": "Even as political power split among Seljuk, Mamluk, and Delhi sultanates, endowed madrasas, libraries, and shared Arabic scholarship in Cairo, Damascus, Baghdad, and Al-Andalus preserved and advanced Greek, Persian, and Indian mathematics, optics, astronomy, and medicine.",
+          "steps": [
+            "Separate political fragmentation from cultural-intellectual continuity anchored in Arabic and madrasas."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "Contrast how the Mexica (Aztec) Empire and the Inca Empire extracted wealth and labor from conquered territories in the Americas.",
+          "hint": "Compare tribute lists of goods/captives against mandatory rotational public work.",
+          "answer": "The Mexica Triple Alliance demanded regular tribute in luxury goods, food, and captives from semi-autonomous subject city-states, whereas the Inca imposed direct state administration through rotational mit'a labor tracked on knotted quipu cords along stone roads.",
+          "steps": [
+            "Mexica = tributary indirect rule + chinampas; Inca = direct mit'a labor + quipu + terraces."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u1-c4",
+          "see": "traps-and-models",
+          "prompt": "Identify three distinct African political models operating between 1200 and 1450 (spanning West, East, and Southern Africa) and name each state's economic or religious hallmark.",
+          "hint": "Recall Mali, Swahili city-states or Ethiopia, and Great Zimbabwe.",
+          "answer": "West Africa's Empire of Mali centralized trans-Saharan gold-salt taxation under Islamic monarchs; highland Ethiopia preserved an independent Christian kingdom (Lalibela churches); coastal Swahili city-states (Kilwa) thrived as Islamic Indian Ocean ports; and Great Zimbabwe built monumental stone enclosures tied to gold exports.",
+          "steps": [
+            "Avoid treating medieval Africa as uniform—pair exact regions with distinct kingdoms and religions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 1 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u1-c5",
+          "see": "worked-examples",
+          "prompt": "How did both the Bhakti movement in South Asia and Sufi brotherhoods across Afro-Eurasia broaden religious participation between 1200 and 1450?",
+          "hint": "Think language, emotional devotion, and social access beyond priestly elites.",
+          "answer": "Both emphasized direct personal emotional devotion over rigid priestly or caste hierarchy and used local vernacular poetry, music, and shrines—making Hinduism and Islam deeply accessible to women, artisans, and rural commoners.",
+          "steps": [
+            "Identify the shared spiritual focus (mystical devotion) and social effect (broad vernacular inclusion)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u1-c6",
+          "see": "traps-and-models",
+          "prompt": "Compare the role of regional aristocrats in Song China, Kamakura Japan, and feudal Western Europe c. 1200–1450.",
+          "hint": "Contrast salaried exam magistrates against hereditary warrior elites holding estates.",
+          "answer": "Song China curbed aristocratic warlords by staffing provinces with exam-selected scholar-gentry, whereas both Kamakura Japan (daimyo and samurai) and Western Europe (feudal lords and knights) relied on decentralized hereditary warrior elites holding land in return for military loyalty.",
+          "steps": [
+            "Group feudal Japan and feudal Europe structurally while contrasting both with bureaucratic Song China."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Comparative global state-building matrix (c. 1200–1450)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Key Unit 1 regions, states, ideologies, and economic foundations.",
+          "head": [
+            "Region",
+            "Anchor states",
+            "Belief / Legitimacy",
+            "Economic / Labor base"
+          ],
+          "rows": [
+            [
+              "East Asia",
+              "Song China, Goryeo Korea, Kamakura Japan, Dai Viet",
+              "Neo-Confucianism, Buddhism, selective Sinification",
+              "Champa rice, Grand Canal, iron/steel, paper money"
+            ],
+            [
+              "Dar al-Islam",
+              "Seljuks, Mamluks, Al-Andalus",
+              "Sunni/Shi'a Sharia, madrasas, Sufism",
+              "Urban guilds, oasis/maritime trade, scholars"
+            ],
+            [
+              "South & SE Asia",
+              "Delhi Sultanate, Vijayanagara, Khmer, Majapahit, Srivijaya",
+              "Hinduism, Buddhism, Bhakti, Sufi Islam",
+              "Monsoon rice irrigation (barays), strait tolls, spices"
+            ],
+            [
+              "Americas",
+              "Mexica (Aztec), Inca, Cahokia",
+              "Solar state ritual, Inca sun-king legitimacy",
+              "Chinampas, tribute lists, terraces, mit'a labor, quipu"
+            ],
+            [
+              "Africa",
+              "Mali, Ethiopia, Great Zimbabwe, Swahili Coast, Hausa",
+              "Islam (Mali/Swahili), Christianity (Ethiopia), indigenous faiths",
+              "Gold-salt caravans, ivory, stone enclosures, Indian Ocean ports"
+            ],
+            [
+              "Europe",
+              "England, France, Italian city-states",
+              "Roman Catholicism, Byzantine Orthodoxy",
+              "Manorial serfdom, three-field farming, rising towns/guilds"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 1 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Describing China's tribute system as if Korea, Japan, and Vietnam were conquered provinces directly ruled by Song China.",
+          "fix": "Korea, Vietnam, and Japan stayed politically independent states that borrowed Chinese script, Buddhism, and governance selectively while preserving native languages and aristocratic institutions."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing medieval European manorialism (economic estate arrangement tying serfs to land) with feudalism (political-military exchange of land fiefs for noble loyalty).",
+          "fix": "Keep them distinct: feudalism = political/military hierarchy among lords and vassals; manorialism = local self-sufficient agricultural economy worked by serfs."
+        },
+        {
+          "type": "model",
+          "prompt": "Model comparative sentence linking Asia and the Americas (Unit 1):",
+          "text": "Between 1200 and 1450, both Song China and the Inca Empire expanded state capacity through ecological engineering—double-cropped Champa rice along the Grand Canal in East Asia and high-altitude terraces stocked in state storehouses along Inca highways in the Andes."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 1 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain one way religious institutions shaped state legitimacy differently in Western Europe versus the Khmer Empire between 1200 and 1450.",
+          "answer": "In Western Europe, an independent transnational Roman Catholic Church headed by the Pope frequently competed with secular monarchs over clerical appointments and taxes, whereas Khmer kings fused royal authority directly with Hindu-Buddhist cosmology by building state temple-reservoir complexes such as Angkor Wat.",
+          "steps": [
+            "Contrast dual Church-crown tension in Catholic Europe against fused cosmic kingship in Khmer Southeast Asia.",
+            "Name concrete institutions (papacy vs. Angkor temple-barays)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Take Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Continue to Unit 2 review",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

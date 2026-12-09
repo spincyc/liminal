@@ -1,0 +1,213 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Age of Reformation (c. 1450–1648)",
+  "author": "eh-review-author",
+  "summary": "Retrieval-first review of AP® European History Unit 2: Lutheran, Calvinist, Anabaptist, and Anglican reformations, the Council of Trent and Jesuits, French and German Wars of Religion culminating in Westphalia (1648), and early modern family and witchcraft history.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these four cold recall checks from memory before reading the tables and models below. Every missed check points straight to the review section you should study."
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Distinguish Luther's, Calvin's, and the Council of Trent's positions on salvation and the relationship between Scripture and Church tradition.",
+          "hint": "Recall sola fide vs. double predestination vs. faith plus works + tradition.",
+          "answer": "Luther taught justification by faith alone grounded in Scripture alone; Calvin taught double predestination decreed eternally by a sovereign God alongside strict Consistory discipline; the Council of Trent reaffirmed that salvation requires both faith and cooperating good works and placed Church tradition on equal authority with Scripture.",
+          "steps": [
+            "State Luther (sola fide + sola scriptura).",
+            "State Calvin (double predestination + Consistory).",
+            "State Council of Trent (faith + works + Scripture + tradition)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast the 1555 Peace of Augsburg with the 1598 Edict of Nantes in how each attempted to halt confessional warfare.",
+          "hint": "Compare princely territorial uniformity in fragmented Germany against minority toleration inside centralized France.",
+          "answer": "The 1555 Peace of Augsburg allowed each German prince inside the fragmented Holy Roman Empire to choose Catholicism or Lutheranism for his realm (omitting Calvinists), whereas King Henry IV's 1598 Edict of Nantes restored Catholicism as France's main faith while granting Protestant Huguenots protected worship and fortified towns inside one centralized kingdom.",
+          "steps": [
+            "Explain Augsburg's cuius regio, eius religio (territorial split; no Calvinists).",
+            "Explain Nantes's politique minority protection inside Catholic France."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "Trace how the Thirty Years' War (1618–1648) evolved from a confessional conflict in Bohemia into a dynastic European power struggle.",
+          "hint": "Move from the 1618 Defenestration of Prague to Catholic France under Richelieu backing Protestant Sweden.",
+          "answer": "Beginning with Protestant Bohemian nobles rebelling against Catholic Habsburg Emperor Ferdinand II (1618 Defenestration of Prague), the war widened through Danish and Swedish Protestant interventions until Catholic France under Cardinal Richelieu allied openly with Lutheran Sweden against Catholic Habsburgs to prevent Habsburg continental hegemony.",
+          "steps": [
+            "Anchor the religious start (1618 Bohemia / Edict of Restitution).",
+            "Anchor the geopolitical shift (Catholic France under Richelieu funding Sweden after 1630–1635)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u2-c4",
+          "see": "traps-and-models",
+          "prompt": "Give two reasons why witchcraft accusations peaked between c. 1560 and 1650 and disproportionately targeted older single women or widows.",
+          "hint": "Combine Little Ice Age crop failures/confessional anxiety with gender and economic vulnerability.",
+          "answer": "Confessional fear of heresy, Little Ice Age harvest failures, and centralized inquisitorial courts converged during 1560–1650; elderly widows, midwives, and poor solitary women lacked male legal protectors and matched patriarchal stereotypes (such as Malleus Maleficarum), making them roughly 75–80% of accused suspects.",
+          "steps": [
+            "Cite macro-crises (religious wars, Little Ice Age famine, inquisitorial torture).",
+            "Explain the gendered vulnerability of poor older single women/widows."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 2 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "Why did both Protestant and Catholic authorities support tighter moral regulation of taverns, carnivals, and marriage during the sixteenth and seventeenth centuries?",
+          "hint": "Connect confessionalization and social discipline across Geneva, Lutheran Germany, and post-Trent Catholic dioceses.",
+          "answer": "During the era of confessionalization, both Protestant Consistories and post-Tridentine Catholic bishops partnered with secular magistrates to curb rowdy Carnival rituals, enforce orderly godly households, and teach standardized catechisms so loyal, disciplined subjects upheld religious and civic stability.",
+          "steps": [
+            "Identify shared 'social discipline' across both confessions.",
+            "Give a concrete institutional example (Geneva Consistory or Tridentine parish oversight)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "How did Baroque painting and architecture (such as Bernini in Rome) differ in function from Dutch Golden Age art (such as Vermeer or Rembrandt) during the seventeenth century?",
+          "hint": "Contrast Counter-Reformation papal/monarchical drama against middle-class Protestant domestic realism.",
+          "answer": "Roman Catholic Baroque art used theatrical light, gilded motion, and ecstatic saints funded by popes and absolutist monarchs to evoke spiritual awe, whereas Calvinist Dutch art avoided ornate church icons and served wealthy urban merchants with quiet domestic interiors, portraits, and still lifes.",
+          "steps": [
+            "Compare patronage and theological context (Catholic Church/monarchs vs. Dutch Protestant burghers).",
+            "Contrast visual style and subject matter cleanly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Confessional divisions, Catholic renewal, and religious wars",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing major sixteenth-century Christian confessions and diplomatic settlements.",
+          "head": [
+            "Movement / Settlement",
+            "Core Beliefs / Terms",
+            "Political & Social Impact"
+          ],
+          "rows": [
+            [
+              "Lutheranism (1517)",
+              "Sola fide, sola scriptura, priesthood of all believers, 2 sacraments",
+              "Backed German territorial princes after 1525 Peasants' War; spread to Scandinavia"
+            ],
+            [
+              "Calvinism (1536)",
+              "Double predestination, Geneva Consistory, active moral discipline",
+              "International missionary vigor: French Huguenots, Scottish Presbyterians, Dutch Reformed"
+            ],
+            [
+              "Anabaptism (1525+)",
+              "Adult believer's baptism, church-state separation, mostly pacifist",
+              "Persecuted by both Catholics and Protestants after 1534–35 Munster episode"
+            ],
+            [
+              "English Reformation",
+              "Henry VIII's 1534 Act of Supremacy -> Elizabeth's 1559 Settlement",
+              "Politique Protestant compromise keeping bishops; Puritans demanded deeper reform"
+            ],
+            [
+              "Catholic Reformation",
+              "Council of Trent (1545–63), Jesuits (1540), Ursulines, Baroque art",
+              "Reaffirmed 7 sacraments & faith + works; built seminaries, curbed simony/absenteeism"
+            ],
+            [
+              "Peace of Westphalia (1648)",
+              "Ended Thirty Years' War; legalized Calvinism; 300+ HRE states sovereign",
+              "Recognized Dutch & Swiss independence; ended age of religious wars"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 2 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that the Peace of Augsburg (1555) granted individual religious freedom or included Calvinists.",
+          "fix": "Augsburg gave religious choice strictly to PRINCES (not ordinary subjects) and legally recognized ONLY Catholicism and Lutheranism—Calvinism was added only at Westphalia in 1648."
+        },
+        {
+          "type": "trap",
+          "text": "Describing the Catholic Counter-Reformation solely as repressive censorship without noting real internal reform.",
+          "fix": "Pair orthodoxy enforcement (Roman Inquisition, Index of Prohibited Books) with genuine institutional renewal: Trent's diocesan seminaries, bans on pluralism/absenteeism, and Jesuit/Ursuline education."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence distinguishing religious vs. political causation in the Thirty Years' War:",
+          "text": "While Protestant fear of Habsburg re-Catholicization sparked the 1618 Bohemian Revolt, Catholic France's 1635 intervention alongside Lutheran Sweden proved that dynastic balance-of-power politics had overtaken confessional solidarity by the war's final phase."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 2 reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain one way the Protestant Reformation expanded opportunities for some women and one way it narrowed institutional options for women.",
+          "answer": "Protestant emphasis on reading scripture directly encouraged female basic literacy and elevated the dignity of godly wives and clerical households, yet abolishing monastic convents closed an important medieval avenue for female education, leadership, and independence outside marriage.",
+          "steps": [
+            "State the expansion clearly (higher emphasis on female biblical literacy and dignified domestic partnership).",
+            "Balance with the contraction (closure of Catholic convents and continued exclusion from ordained ministry)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test (15 MC + 2 SAQs)",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "DBQ workshop (includes 1517–1648 DBQ)",
+              "ref": "test:fr-document-based"
+            },
+            {
+              "label": "Unit 3 review: Absolutism & Constitutionalism",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

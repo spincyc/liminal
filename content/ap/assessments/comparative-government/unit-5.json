@@ -1,0 +1,550 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Political and Economic Changes and Development",
+  "author": "cgov-units-author",
+  "directions": "This Unit 5 practice test contains 15 multiple-choice questions (15 minutes) and 2 free-response questions—1 Quantitative Analysis (5 points, 20 minutes) and 1 Argument Essay (5 points, 35 minutes)—for 70 minutes total. No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "cgov-u5-f1",
+      "alt": "Bar chart of a Comparative Practice Fiscal Dataset showing Oil and Gas Revenue Share of Central Government Budget (%) across six core countries: Nigeria 64%, Iran 52%, Russia 38%, Mexico 18%, China 4%, and UK 2%.",
+      "caption": "Comparative Practice Fiscal Dataset: Hydrocarbon revenue share of central government budgets across six core countries."
+    },
+    {
+      "id": "cgov-u5-f2",
+      "alt": "Grouped bar chart of a Comparative Practice Demographic Dataset showing Youth Share Under Age 25 (%) and Older-Adult Share Age 65 and Older (%) across six core countries: Nigeria 62% and 3%, Mexico 40% and 9%, Iran 38% and 8%, UK 29% and 19%, Russia 27% and 17%, and China 26% and 15%.",
+      "caption": "Comparative Practice Demographic Dataset: Youth (<25) versus older-adult (65+) population shares across six core countries."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-u5-s1",
+      "title": "Hydrocarbon Fiscal Dependence across Six Core Countries",
+      "text": "Political economists track the proportion of central government revenue derived from oil and natural gas rents to distinguish rentier states from diversified tax-based economies.",
+      "figureIds": [
+        "cgov-u5-f1"
+      ]
+    },
+    {
+      "id": "cgov-u5-s2",
+      "title": "Scholarly Excerpt: Supranational Integration and Sovereignty Trade-Offs",
+      "text": "Global economic integration rarely occurs without institutional friction. Joining multilateral trade organizations such as the World Trade Organization, entering regional trade blocs, or signing International Monetary Fund lending agreements can expand exports, attract foreign capital, and stabilize currencies. Yet those same commitments restrict governments from freely raising tariffs, subsidizing domestic industries, or setting unilateral regulatory standards—frequently sparking nationalist and populist campaigns demanding the recovery of national decision-making authority."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 15,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-u5-mc01",
+              "prompt": "Based on the comparative fiscal bar chart, Iran's hydrocarbon share of central government revenue (52%) is how many times larger than China's share (4%)?",
+              "choices": [
+                "13 times",
+                "16 times",
+                "26 times",
+                "48 times"
+              ],
+              "key": "A",
+              "rationale": "Dividing Iran's hydrocarbon budget share (52%) by China's share (4%) yields 52 / 4 = 13 times larger.",
+              "distractorNotes": {
+                "B": "Divides Nigeria's 64% by China's 4% (64 / 4 = 16) instead of comparing Iran's 52% to China's 4%.",
+                "C": "Divides Iran's 52% by the United Kingdom's 2% rather than China's 4%.",
+                "D": "Computes the subtraction gap (52 − 4 = 48 percentage points) instead of the ratio (52 / 4)."
+              },
+              "topics": [
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "stimulusId": "cgov-u5-s1"
+            },
+            {
+              "id": "cgov-u5-mc02",
+              "prompt": "According to rentier-state theory, which political-economy vulnerability most directly affects the top three countries in the chart (Nigeria, Iran, and Russia)?",
+              "choices": [
+                "Rentier states rely primarily on domestic personal income taxes.",
+                "High oil wealth removes executive budget corruption completely.",
+                "High hydrocarbon rents automatically expand competitive non-oil manufacturing exports via currency appreciation.",
+                "Oil-price drops cause budget crises while rents weaken tax accountability."
+              ],
+              "key": "D",
+              "rationale": "Rentier economies face severe budget volatility when world oil prices swing, Dutch-disease neglect of non-oil sectors, and weaker citizen-state tax bargaining.",
+              "distractorNotes": {
+                "A": "Rentier states collect a large share of budgets from external commodity rents, reducing reliance on domestic personal taxation.",
+                "B": "Concentrated state hydrocarbon revenues typically increase rent-seeking, patronage, and corruption risks.",
+                "C": "Resource booms often appreciate the real exchange rate ('Dutch disease'), hurting non-oil manufacturing and agriculture."
+              },
+              "topics": [
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ],
+              "stimulusId": "cgov-u5-s1"
+            },
+            {
+              "id": "cgov-u5-mc03",
+              "prompt": "Why does Mexico's hydrocarbon revenue share (18%) place it notably below Nigeria (64%) and Iran (52%) in the chart despite Mexico owning the state oil firm PEMEX?",
+              "choices": [
+                "Mexico receives eighty percent of its annual central budget from direct European Union agricultural grants.",
+                "Mexico privatized all petroleum reserves completely in 1938.",
+                "NAFTA/USMCA diversified Mexico toward export manufacturing and broader taxes.",
+                "Mexico produces zero oil and imports all crude from Nigeria."
+              ],
+              "key": "C",
+              "rationale": "Although PEMEX remains fiscally significant, Mexico's post-1994 integration into North American manufacturing supply chains substantially lowered its dependence on crude oil rents relative to Nigeria and Iran.",
+              "distractorNotes": {
+                "A": "Mexico is not an EU member; its export diversification centers on North American manufacturing under USMCA.",
+                "B": "Mexico nationalized petroleum in 1938 under PEMEX and still maintains major state participation in energy.",
+                "D": "Mexico remains an oil producer via PEMEX, but non-oil manufacturing, services, and taxes supply most fiscal revenue."
+              },
+              "topics": [
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE",
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ],
+              "stimulusId": "cgov-u5-s1"
+            },
+            {
+              "id": "cgov-u5-mc04",
+              "prompt": "According to the passage, what fundamental tension arises when sovereign states join supranational trade bodies or accept international lending programs?",
+              "choices": [
+                "Members permanently forfeit national militaries and supreme courts.",
+                "States gain market access or capital while accepting external policy limits.",
+                "Supranational membership ensures equal income distribution across every rural and urban province.",
+                "Trade treaties eliminate domestic political backlash permanently."
+              ],
+              "key": "B",
+              "rationale": "Joining institutions like the WTO, EU, or USMCA—or accepting IMF structural adjustment conditions—brings trade and capital benefits at the cost of narrowing domestic tariff, subsidy, and regulatory autonomy.",
+              "distractorNotes": {
+                "A": "WTO rules and IMF loan agreements constrain tariffs, subsidies, or fiscal deficits without abolishing national militaries or courts.",
+                "C": "Trade liberalization often widens regional disparities between export hubs and less competitive inland areas.",
+                "D": "The passage highlights how external constraints frequently spark nationalist and populist domestic backlash."
+              },
+              "topics": [
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES"
+              ],
+              "stimulusId": "cgov-u5-s2"
+            },
+            {
+              "id": "cgov-u5-mc05",
+              "prompt": "Which core-country policy event most directly reflects the sovereignty backlash described in the passage?",
+              "choices": [
+                "Nigeria's founding participation in ECOWAS to coordinate West African trade and regional peacekeeping.",
+                "China's 2001 WTO entry expanding global manufacturing exports.",
+                "The UK's 2016 vote to leave the EU over trade, legal, and border control.",
+                "Mexico's 1994 entry into NAFTA lowering bilateral tariffs."
+              ],
+              "key": "C",
+              "rationale": "Brexit centered explicitly on reclaiming Westminster parliamentary sovereignty from European Union regulatory, judicial (ECJ), customs, and free-movement rules.",
+              "distractorNotes": {
+                "A": "Joining ECOWAS illustrates regional cooperation rather than withdrawing over supranational sovereignty disputes.",
+                "B": "China's WTO accession exemplifies deepening global economic integration rather than exiting a supranational bloc.",
+                "D": "Entering NAFTA expanded supranational trade integration; Brexit represents the reverse sovereignty backlash."
+              },
+              "topics": [
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES",
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ],
+              "stimulusId": "cgov-u5-s2"
+            },
+            {
+              "id": "cgov-u5-mc06",
+              "prompt": "What economic strategy did Deng Xiaoping introduce after 1978 to attract foreign direct investment (FDI) into China while keeping CCP political rule intact?",
+              "choices": [
+                "Adopting Import Substitution Industrialization (ISI) tariffs to block all multinational factories from China.",
+                "Implementing immediate 'shock therapy' voucher privatization that sold off every state bank within two years.",
+                "Coastal Special Economic Zones (SEZs) combining FDI incentives with SOEs.",
+                "Transferring macroeconomic planning to an elected multiparty parliament independent of the CCP."
+              ],
+              "key": "C",
+              "rationale": "Deng's 'Reform and Opening Up' piloted market incentives, private enterprise, and FDI inside coastal Special Economic Zones (such as Shenzhen) while retaining strategic State-Owned Enterprises and CCP leadership.",
+              "distractorNotes": {
+                "A": "China shifted away from Mao-era autarky toward export-led openness and foreign joint ventures in coastal SEZs.",
+                "B": "Rapid 'shock therapy' privatization occurred in 1990s post-Soviet Russia, whereas China adopted gradual dual-track reforms.",
+                "D": "China paired market liberalization in SEZs with uninterrupted CCP single-party control."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc07",
+              "prompt": "How did Russia's 1990s 'shock therapy' privatization shape its subsequent political economy in the 2000s?",
+              "choices": [
+                "Gradual SEZs produced uninterrupted double-digit growth and low inequality.",
+                "Rapid asset sales created oligarchs, prompting Kremlin energy state capitalism.",
+                "Voucher privatization eliminated all state-owned petroleum companies permanently under independent antitrust courts.",
+                "Privatization led Russia to adopt the Euro and end energy tariffs."
+              ],
+              "key": "B",
+              "rationale": "Russia's rapid 1990s privatization transferred vast industrial assets to private oligarchs amid severe recession, setting the stage for 2000s recentralization of strategic oil and gas firms under state capitalism.",
+              "distractorNotes": {
+                "A": "Gradual SEZ-led manufacturing growth characterizes China; Russia endured sharp 1990s output contraction and oligarch concentration.",
+                "C": "In the 2000s, Moscow expanded state control over strategic firms such as Rosneft and Gazprom.",
+                "D": "Russia never joined the EU or Eurozone and maintained state-led hydrocarbon export leverage."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc08",
+              "prompt": "Which environmental and social-welfare trade-off has repeatedly triggered local conflict in Nigeria's Niger Delta?",
+              "choices": [
+                "Desertification led the UK to assume local environmental oversight.",
+                "Coal plants in Lagos triggered bans on all foreign oil exports.",
+                "Strict carbon taxes eliminated domestic fuel subsidies without sparking any public protest.",
+                "Oil spills harm local livelihoods while communities see scarce oil returns."
+              ],
+              "key": "D",
+              "rationale": "Decades of crude extraction in the Niger Delta generated oil spills, water pollution, and gas flaring that harmed local agriculture and fishing, fueling militant and civic demands for greater local revenue sharing.",
+              "distractorNotes": {
+                "A": "Nigeria is a sovereign federation managing Niger Delta oil regulation domestically alongside multinational firms.",
+                "B": "Nigeria's primary environmental-political conflict centers on crude-oil extraction damage and revenue sharing in the Niger Delta.",
+                "C": "Removing fuel subsidies in Nigeria has repeatedly sparked major cost-of-living protests and union strikes."
+              },
+              "topics": [
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc09",
+              "prompt": "Why do proposals to reduce consumer fuel subsidies in both Nigeria and Iran frequently trigger rapid street protests?",
+              "choices": [
+                "Cheap fuel serves as a tangible welfare benefit, so cuts squeeze households fast.",
+                "Fuel subsidies rely strictly on wealth taxes paid by diplomats.",
+                "Most urban commuters in Lagos and Tehran rely solely on state-subsidized electric high-speed rail.",
+                "WTO treaties prohibit oil exporters from lowering domestic fuel taxes."
+              ],
+              "key": "A",
+              "rationale": "In rentier economies with limited universal welfare nets, cheap subsidized fuel is one of the few tangible benefits citizens feel directly; abruptly cutting it inflates food and transport costs overnight.",
+              "distractorNotes": {
+                "B": "Subsidies draw directly on national hydrocarbon export revenues and fiscal budgets.",
+                "C": "Road transport and goods delivery depend heavily on gasoline and diesel, so fuel hikes raise food and transit costs rapidly.",
+                "D": "Subsidy reform is typically driven by domestic fiscal deficits, inflation, or IMF-style austerity pressures, not WTO mandates."
+              },
+              "topics": [
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc10",
+              "prompt": "How does the United Kingdom's post-1979 neoliberal shift under Margaret Thatcher compare with the preservation of the National Health Service (NHS)?",
+              "choices": [
+                "The UK nationalized banking, airlines, and telecommunications to build a centralized command economy.",
+                "The UK abolished the National Health Service in 1982 and replaced it with fully private clinics.",
+                "Privatized industries and curbed unions while keeping broad NHS support.",
+                "The UK banned all private investment firms from London to shield manufacturing workers from trade."
+              ],
+              "key": "C",
+              "rationale": "British political economy blends post-1979 neoliberal deregulation and privatization with durable cross-party commitment to the publicly funded National Health Service.",
+              "distractorNotes": {
+                "A": "Thatcherite neoliberalism privatized state industries (telecoms, energy, airlines) rather than nationalizing them.",
+                "B": "Despite market reforms and funding debates, the publicly funded NHS remained a central pillar of the British welfare state.",
+                "D": "Deregulation ('Big Bang') expanded London's global financial sector while traditional manufacturing contracted."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc11",
+              "prompt": "What demographic policy shift did China enact after 2015 in response to rapid population aging and a shrinking working-age labor force?",
+              "choices": [
+                "Ending state pensions so urban workers return to collective farms.",
+                "Imposing stricter urban one-child penalties to shrink schools.",
+                "Opening automatic citizenship to millions of unskilled agricultural migrants from neighboring states.",
+                "Relaxing the One-Child Policy to two and three children plus pension reform."
+              ],
+              "key": "D",
+              "rationale": "Decades of the One-Child Policy combined with urbanization sharply lowered China's fertility rate, prompting Beijing to relax birth limits (two-child in 2016, three-child in 2021) and gradually raise retirement ages.",
+              "distractorNotes": {
+                "A": "China expanded basic pension and healthcare coverage while grappling with how to finance an older population.",
+                "B": "Beijing moved in the opposite direction—relaxing birth limits—because fertility fell far below replacement.",
+                "C": "China has kept tight immigration rules and focused instead on domestic birth incentives, automation, and raising retirement ages."
+              },
+              "topics": [
+                "CGOV.5.DEMOGRAPHIC_URBAN_SHIFTS"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc12",
+              "prompt": "How do multilateral international sanctions specifically constrain policymaking in Iran and Russia?",
+              "choices": [
+                "Suspending domestic constitutions under UN central-bank trusteeship.",
+                "Limiting banking, tech imports, and energy sales, driving inflation and trade shifts.",
+                "Immediately triggering peaceful democratic transitions within twelve months across every targeted state.",
+                "Barring sanctioned states from levying domestic sales taxes."
+              ],
+              "key": "B",
+              "rationale": "Financial, technological, and energy sanctions raise borrowing costs and inflation while prompting sanctioned regimes like Iran and Russia to pivot trade toward non-Western partners and state-backed domestic substitutes.",
+              "distractorNotes": {
+                "A": "Sanctions impose external financial and trade barriers; they do not legally suspend domestic constitutions or install UN trustees.",
+                "C": "Authoritarian regimes frequently adapt via import substitution, shadow trade networks, and nationalist rally-around-the-flag appeals.",
+                "D": "Sanctioned states continue collecting internal taxes and issuing domestic currency while facing external dollar/euro payment limits."
+              },
+              "topics": [
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc13",
+              "prompt": "Why have environmental regulations become a sensitive political-legitimacy test for the Chinese Communist Party?",
+              "choices": [
+                "Smog and water pollution sparked urban unrest, driving clean-energy investment.",
+                "Green opposition parties won a majority inside the NPC.",
+                "China shut down all coastal SEZ factories to halt carbon emissions.",
+                "International climate courts seized Chinese state banks over quotas."
+              ],
+              "key": "A",
+              "rationale": "Air and water pollution threatened the CCP's performance legitimacy among urban residents, prompting major investments in solar, EVs, and pollution enforcement while balancing industrial growth targets.",
+              "distractorNotes": {
+                "B": "No independent opposition party can win a majority in China's CCP-controlled NPC.",
+                "C": "Beijing balanced rapid renewable-energy deployment with ongoing industrial and coal-power energy-security priorities.",
+                "D": "No international court holds power to seize Chinese sovereign banks over emissions."
+              },
+              "topics": [
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc14",
+              "prompt": "In Iran's political economy, what are bonyads and how do they complicate economic liberalization and fiscal transparency?",
+              "choices": [
+                "Regional oil funds shared equally among thirty-one elected governors.",
+                "Foreign-owned private semiconductor zones modeled on Shenzhen.",
+                "Municipal microcredit co-ops run jointly by the IMF and Majles.",
+                "Clerical charitable foundations holding vast tax-exempt commercial assets."
+              ],
+              "key": "D",
+              "rationale": "Bonyads control huge segments of Iran's economy with preferential credit and tax privileges, answering to the Supreme Leader rather than the elected President or Majles, which crowds out private competition.",
+              "distractorNotes": {
+                "A": "Iran's provincial governors are centrally appointed in a unitary state, and bonyads answer to clerical leadership.",
+                "B": "Bonyads are revolutionary religious-charitable conglomerates linked to the Supreme Leader, not foreign-owned SEZs.",
+                "C": "Bonyads operate largely outside both international lenders and ordinary Majles budgetary oversight."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ]
+            },
+            {
+              "id": "cgov-u5-mc15",
+              "prompt": "How does rapid urbanization in Nigeria (such as metropolitan Lagos) create a dual challenge for state capacity?",
+              "choices": [
+                "Migration emptied farms so Nigeria exports surplus power to Europe.",
+                "Cities fuel service growth while straining power grids, housing, and jobs.",
+                "Fast urban growth automatically cuts youth unemployment to zero through immediate industrial absorption.",
+                "Urbanization abolished federal states and centralized policing locally."
+              ],
+              "key": "B",
+              "rationale": "Rapid rural-to-urban migration fuels dynamic commercial hubs like Lagos while outpacing public electricity, clean water, housing, and formal employment creation.",
+              "distractorNotes": {
+                "A": "Nigeria still faces chronic electricity-grid shortfalls and relies heavily on domestic agriculture alongside oil.",
+                "C": "When urban population grows faster than formal manufacturing jobs, large informal employment sectors expand.",
+                "D": "Nigeria retains its 36-state federal framework and centralized federal police force."
+              },
+              "topics": [
+                "CGOV.5.DEMOGRAPHIC_URBAN_SHIFTS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Quantitative Analysis, 5 points, ~20 min) and Question 2 (Argument Essay, 5 points, ~35 min) in clearly labeled subparts. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-u5-fr1",
+              "type": "QA",
+              "topics": [
+                "CGOV.5.DEMOGRAPHIC_URBAN_SHIFTS",
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "prompt": "Refer to the grouped bar chart showing the Comparative Practice Demographic Dataset—Youth Share (Age Under 25, %) versus Older-Adult Share (Age 65 and Older, %)—across all six core course countries to answer parts (a)–(e).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the country with the largest share of population under age 25 AND the country with the largest share aged 65 and older.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies Nigeria (62% under 25) AND the United Kingdom (19% aged 65 and older)."
+                    }
+                  ],
+                  "answer": "Nigeria has the largest youth share under age 25 (62%), and the United Kingdom has the largest older-adult share aged 65 and older (19%).",
+                  "steps": [
+                    "Read maximum light bar (Nigeria, 62%) and maximum dark bar (UK, 19%)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the difference in percentage points between Nigeria's under-25 share and China's under-25 share, AND calculate the ratio of Nigeria's under-25 share to its 65+ share (rounded to one decimal place).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately computes Nigeria − China under-25 gap = 62% − 26% = 36 percentage points AND ratio 62 / 3 = 20.7 (accept 20.6–20.7 or ~21:1)."
+                    }
+                  ],
+                  "answer": "Nigeria's under-25 share (62%) exceeds China's (26%) by 36 percentage points. Within Nigeria, the under-25 share (62%) is 62 / 3 = 20.7 times larger than its 65+ share (3%).",
+                  "steps": [
+                    "Compute 62 − 26 = 36 percentage points and 62 / 3 = 20.67 ≈ 20.7."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe the broad demographic contrast between the group of Nigeria, Mexico, and Iran versus the group of the UK, Russia, and China shown in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes clearly that Nigeria, Mexico, and Iran have substantially younger populations (38%–62% under 25 and single-digit 65+ shares of 3%–9%), whereas the UK, Russia, and China have significantly older profiles (26%–29% under 25 and 15%–19% aged 65+)."
+                    }
+                  ],
+                  "answer": "Nigeria (62% vs. 3%), Mexico (40% vs. 9%), and Iran (38% vs. 8%) exhibit markedly younger age structures with single-digit elderly shares, whereas the UK (29% vs. 19%), Russia (27% vs. 17%), and China (26% vs. 15%) face aging demographics with far smaller youth cohorts and large 65+ populations.",
+                  "steps": [
+                    "Contrast the numerical ranges of both groups across under-25 and 65+ bars."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one distinct social-welfare or labor-market policy challenge created by Nigeria's age structure AND one distinct challenge created by China's or the UK's age structure.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete youth-bulge challenge for Nigeria (e.g., creating enough formal jobs, schools, and urban infrastructure for 62% under-25 citizens to prevent youth unemployment and unrest) AND a concrete aging-population challenge for China or the UK (e.g., rising pension and healthcare/NHS costs supported by a shrinking ratio of working-age taxpayers)."
+                    }
+                  ],
+                  "answer": "Nigeria's youth bulge (62% under 25) strains public schooling, urban infrastructure, and formal job creation—risking high youth unemployment and protest if economic diversification lags. Conversely, China's (or the UK's) aging profile (15%–19% aged 65+ with only 26%–29% under 25) increases pension and healthcare expenditure (such as UK NHS demand or Chinese eldercare) while shrinking the working-age tax base.",
+                  "steps": [
+                    "Pair one youth-bulge fiscal/employment pressure for Nigeria with one aging/pension/healthcare pressure for China or the UK."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain how demographic shifts shown in the chart influence immigration OR family-policy debates in one named core country.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a specific, accurate policy response in a named country—e.g., China relaxing the One-Child Policy to two/three children and raising retirement ages to slow labor-force decline; OR the UK debating immigration inflows to fill healthcare/labor shortages amid political pressure over border control post-Brexit; OR Russia promoting pronatalist family subsidies amid population decline."
+                    }
+                  ],
+                  "answer": "In the United Kingdom, an aging workforce (19% aged 65+) creates recurring labor shortages in healthcare (NHS) and social care, intensifying political tension between economic demand for skilled immigration and post-Brexit voter pressure to reduce net migration.",
+                  "steps": [
+                    "Connect the demographic pattern directly to a concrete migration or pronatalist policy trade-off in one core country."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "cgov-u5-f2"
+              ]
+            },
+            {
+              "id": "cgov-u5-fr2",
+              "type": "ARG",
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ],
+              "prompt": "Develop an argument that evaluates whether economic globalization and market liberalization strengthen or weaken domestic political stability and state sovereignty. Use specific evidence from at least TWO of the six core course countries (China, Iran, Mexico, Nigeria, Russia, or the United Kingdom).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State a clear, defensible claim (thesis) establishing a line of reasoning that responds directly to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Establishes a defensible claim with a line of reasoning—e.g., arguing that economic globalization and liberalization generate growth that can bolster regime resources, yet simultaneously constrain policy sovereignty and widen regional inequalities that fuel political backlash (or an equally defensible stance emphasizing net strengthening or net weakening)."
+                    }
+                  ],
+                  "answer": "Economic globalization and market liberalization strengthen fiscal growth and living standards in integrating states, but they simultaneously narrow domestic policy sovereignty and widen regional inequalities in ways that generate recurring populist and nationalist backlash.",
+                  "steps": [
+                    "State an unambiguous evaluative thesis addressing both stability and sovereignty with a causal mechanism."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim with specific evidence from ONE core country and explain clearly how that evidence advances your line of reasoning.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a first named core country (e.g., Mexico's shift from ISI to NAFTA/USMCA expanding export manufacturing and FDI while widening north-south regional disparities, sparking the Chiapas Zapatista uprising and later economic-nationalist energy debates around PEMEX; OR China's SEZs and 2001 WTO entry lifting hundreds of millions from poverty while widening coastal-inland gaps)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly connects the country-specific evidence back to the thesis on political stability and sovereignty."
+                    }
+                  ],
+                  "answer": "Mexico's liberalization under NAFTA (1994) and USMCA (2020) expanded export manufacturing, foreign direct investment, and non-oil trade diversification, bolstering fiscal capacity beyond PEMEX. Yet opening agricultural markets harmed small southern farmers—catalyzing the 1994 Zapatista uprising in Chiapas—and binding trade dispute rules constrained domestic energy nationalism, illustrating how liberalization delivers growth alongside inequality-driven backlash and sovereignty trade-offs.",
+                  "steps": [
+                    "Cite Mexico's NAFTA/USMCA + Chiapas/PEMEX (or China's SEZs/WTO) concretely.",
+                    "Tie both growth and sovereignty/stability tensions directly to the thesis."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Support your claim with specific evidence from a SECOND distinct core country and link it explicitly to your line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a second distinct core country (e.g., the UK's post-1979 neoliberal deregulation and EU single-market integration fueling London financial growth while contributing to post-industrial regional grievances and the 2016 Brexit sovereignty vote; OR Russia's 1990s shock-therapy instability and subsequent sanctions exposure; OR Nigeria's IMF Structural Adjustment austerity backlash) AND explains how it supports the thesis."
+                    }
+                  ],
+                  "answer": "In the United Kingdom, post-1979 market deregulation and European Union single-market integration propelled London's financial sector and trade flows, yet deindustrialization in northern England and perceptions that EU courts and free-movement rules curtailed Westminster sovereignty fueled the 2016 Brexit vote—demonstrating how deep global integration can provoke major constitutional and partisan realignment.",
+                  "steps": [
+                    "Provide concrete second-country evidence (UK, China, Russia, Nigeria, or Iran) and link it clearly back to the claim."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify an alternative perspective to your claim and respond to it using refutation, rebuttal, or concession.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific alternative perspective—e.g., that selective, state-managed globalization strengthens both regime stability and national power, as seen in China's CCP retaining capital controls, SOEs, and single-party authority while leveraging WTO membership—AND responds via rebuttal or concession."
+                    }
+                  ],
+                  "answer": "An opposing perspective argues that states can harness globalization strictly on their own terms to strengthen sovereignty and stability, citing China's post-1978 use of coastal SEZs and 2001 WTO entry alongside state-owned enterprises and capital controls to fund modernization and bolster CCP performance legitimacy. While China shows that high-capacity states can buffer sovereignty better than weaker states, even Beijing now faces heightened vulnerability to foreign semiconductor export controls, tariffs, and slowing export demand—confirming that deep interdependence inevitably creates external constraints.",
+                  "steps": [
+                    "Name a concrete alternative view (such as China's state-managed liberalization) and rebut or qualify it with specific evidence."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

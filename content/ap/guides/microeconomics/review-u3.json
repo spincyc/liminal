@@ -1,0 +1,180 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Production, Cost, and Perfect Competition",
+  "author": "mic-review-author",
+  "summary": "Retrieval-first review of Unit 3 for AP® Microeconomics: diminishing marginal returns, MP/AP and MC/AVC/ATC geometry, long-run economies and diseconomies of scale, MR = MC profit maximization, short-run shutdown vs. long-run exit, and side-by-side competitive long-run adjustment.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "mic-review-u3-g1",
+      "alt": "Short-run cost curves showing rising MC intersecting dashed AVC at its minimum (4, $12) labeled Shutdown, and solid ATC at its minimum (6, $26) labeled Breakeven.",
+      "caption": "Short-run cost relationships: MC cuts AVC and ATC at their exact minimums"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check from memory before checking the solutions."
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Explain the law of diminishing marginal returns in the short run and state how MP_L relates mathematically to short-run marginal cost MC when labor is hired at constant wage W.",
+          "hint": "Remember which input stays fixed in the short run and check the ratio W / MP_L.",
+          "answer": "Adding successive units of a variable input (labor) to a fixed input (capital) eventually causes marginal product of labor (MP_L) to decline. Because MC = W / MP_L, MC falls while MP_L rises and MC rises as soon as diminishing returns pull MP_L downward.",
+          "steps": [
+            "Fixed capital creates crowding as variable labor increases → diminishing MP_L.",
+            "MC = W / MP_L makes MC the exact inverse mirror of MP_L."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Explain why (a) ATC − AVC shrinks continuously as Q rises, (b) rising MC intersects both AVC and ATC at their exact minimums, and (c) minimum AVC occurs at a smaller output than minimum ATC.",
+          "hint": "Use ATC = AVC + AFC and recall how marginal values pull averages up or down.",
+          "answer": "(a) ATC − AVC = AFC = FC/Q, which falls continuously as constant FC spreads over more units. (b) Whenever MC < average, average falls; whenever MC > average, average rises—forcing intersection at the minimum. (c) Just past min AVC, falling AFC still outweighs slowly rising AVC, pulling ATC downward until MC catches up to ATC at a higher Q.",
+          "steps": [
+            "Write ATC − AVC = FC/Q → approaches 0.",
+            "Average-marginal grade analogy proves MC crosses minimums.",
+            "Falling AFC shifts min ATC strictly right of min AVC."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "State the exact short-run shutdown rule, the short-run supply curve of a competitive firm, and the long-run equilibrium efficiency equality in perfect competition.",
+          "hint": "Compare P to min AVC in the short run and to min ATC in the long run.",
+          "answer": "Shut down in the short run if P < min AVC (operate at a loss if min AVC ≤ P < min ATC). Short-run supply is the MC curve on or above min AVC. In long-run equilibrium, P = MR = MC = min ATC, achieving both allocative (P = MC) and productive (P = min ATC) efficiency with zero economic profit.",
+          "steps": [
+            "Short run: compare P to min AVC.",
+            "Long run: P = MC = min ATC (both efficiencies + normal profit)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u3-c4",
+          "see": "model-wording-and-traps",
+          "prompt": "Distinguish short-run diminishing marginal returns from long-run diseconomies of scale, and state how constant-cost, increasing-cost, and decreasing-cost competitive industries differ in their long-run industry supply (LRS) slope.",
+          "hint": "Ask whether capital/plant size is fixed or variable, and whether industry expansion changes input prices.",
+          "answer": "Diminishing marginal returns is short-run (fixed capital); diseconomies of scale is long-run (all inputs scale up, coordination/bureaucracy raises LRATC). Constant-cost LRS is horizontal; increasing-cost LRS slopes upward (rising input prices); decreasing-cost LRS slopes downward (falling input prices).",
+          "steps": [
+            "Short run = fixed input; long run = all inputs vary.",
+            "Input-price feedback sets the slope of LRS."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-checks",
+      "title": "Applied Unit 3 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "mic-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "A competitive firm produces 10 units where P = MC = $18, ATC = $23, and AVC = $15. Compute (a) total fixed cost, (b) operating profit or loss, and (c) whether the firm should operate or shut down in the short run.",
+          "hint": "Find AFC = ATC − AVC first, then multiply by Q = 10.",
+          "answer": "(a) FC = ($23 − $15) × 10 = $80. (b) Operating loss = ($18 − $23) × 10 = −$50. (c) Operate in the short run because losing $50 beats shutting down and losing $80 (P = $18 > AVC = $15).",
+          "steps": [
+            "AFC = $23 − $15 = $8 → FC = $8 × 10 = $80.",
+            "Operating loss = ($18 − $23) × 10 = −$50 < −$80 shutdown loss → keep operating."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u3-c6",
+          "see": "model-wording-and-traps",
+          "prompt": "A constant-cost perfectly competitive market starts in long-run equilibrium when a permanent drop in demand hits. Trace the short-run and long-run effects on market P, market Q, firm q, and number of firms.",
+          "hint": "Start with short-run losses, then trace exit shifting market supply leftward.",
+          "answer": "Short run: market P and Q fall, firms cut q and incur losses (P < ATC). Long run: firms exit, shifting market S leftward until P rises back to original min ATC; surviving firms expand q back to original output with $0 profit, while total market Q and firm count stay permanently lower.",
+          "steps": [
+            "SR: D left → P↓, Q↓, q↓, economic loss.",
+            "LR: exit → S left → P returns to original min ATC, q returns to original, Q and firm count permanently smaller."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mic-review-u3-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Fixed-cost vs. variable-cost shifts",
+          "text": "A change in fixed cost (property tax, lump-sum fee, building lease) shifts AFC and ATC ONLY—leaving MC and AVC completely unchanged. A change in variable input price (hourly wages, raw materials, per-unit tax) shifts MC, AVC, and ATC while leaving AFC unchanged."
+        },
+        {
+          "type": "rule",
+          "title": "Side-by-side perfect competition checklist",
+          "text": "Always draw Market (left) and Typical Firm (right) on shared vertical price axes, connect equilibrium P* horizontally to firm D = MR = AR = P, plot MC cutting min ATC and min AVC, and read profit/loss rectangles strictly between P* and ATC(q*) over [0, q*]."
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming a firm earning a short-run loss should immediately shut down whenever P < ATC.",
+          "fix": "Check P against AVC, not ATC: whenever min AVC < P < min ATC, staying open pays all variable costs plus part of fixed costs, minimizing short-run loss."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a competitive firm in long-run equilibrium achieves both productive and allocative efficiency.",
+          "text": "In long-run equilibrium, free entry and exit force price down to minimum ATC (P = min ATC), achieving productive efficiency by producing at the lowest possible average cost. Simultaneously, profit maximization for a price taker sets P = MR = MC, achieving allocative efficiency by equating marginal social benefit to marginal social cost."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A competitive widget maker has FC = $50 and VC for Q = 1..5 equal to [$18, $30, $46, $68, $98]. Find optimal Q and profit when P = $24.",
+          "answer": "Optimal Q = 4 units; economic profit = −$22 (operates at a loss of $22 vs. shutdown loss of $50).",
+          "steps": [
+            "Compute MC = ΔVC: [$18, $12, $16, $22, $30].",
+            "Compare P = $24 to MC: Q = 4 has MC = $22 ≤ $24, whereas Q = 5 has MC = $30 > $24 → produce Q = 4.",
+            "Check shutdown: AVC(4) = $68/4 = $17 < $24 → operate.",
+            "Profit = TR − TC = (4 × $24) − ($50 + $68) = $96 − $118 = −$22 (beats −$50 shutdown loss)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "FR workshop: Cost Curves and Market Structures",
+              "ref": "guide:fr-cost-curves-and-market-structures"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

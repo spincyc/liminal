@@ -1,0 +1,215 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Open Economy—International Trade and Finance",
+  "author": "mac-author",
+  "summary": "Retrieval-first review of AP® Macroeconomics Unit 6: Current Account versus Capital and Financial Account (CA + CFA = 0), exact FX graph labeling and appreciation/depreciation mechanics, the four shifters of foreign exchange markets, and open-economy transmission of fiscal and monetary policies through net exports.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "mac-review-u6-g1",
+      "alt": "Foreign exchange market for euros with USD/Euro on vertical axis and Quantity of Euros on horizontal axis. Demand shifts rightward from D_1 to dashed D_2 along upward supply S_1, raising equilibrium exchange rate from e_1 to e_2 and quantity from Q_1 to Q_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all four open-economy recall checks from memory before reviewing the summary tables and FX graph below."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "List the three components of the Current Account (CA), state what enters the Capital and Financial Account (CFA), and write the Balance of Payments identity under floating exchange rates.",
+          "hint": "Separate trade/income/transfers from cross-border purchases of real or financial assets.",
+          "answer": "Current Account (CA) = (1) net exports of goods and services (X − M), (2) net primary investment income (interest/dividends across borders), and (3) net secondary transfers (remittances, foreign aid). Capital and Financial Account (CFA) tracks net purchases of domestic financial/real assets by foreigners minus domestic purchases of foreign assets. Under floating rates: CA + CFA = 0.",
+          "steps": [
+            "Buying a foreign bond/stock/factory → CFA; receiving ongoing interest/dividends from it → CA.",
+            "CA deficit (−) is always balanced by an equal CFA surplus (+) under floating exchange rates."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "State the four main determinants that shift demand and supply in a foreign exchange market, and explain the rule for labeling FX axes so you never invert the exchange-rate ratio.",
+          "hint": "Recall relative real interest rates, relative incomes, relative inflation/price levels, and consumer tastes.",
+          "answer": "FX shifters: (1) relative real interest rates (financial capital flows), (2) relative real incomes (import spending), (3) relative price levels/inflation (trade competitiveness), and (4) tastes/preferences for foreign goods. Axis rule: whichever currency sits on the horizontal axis ('Quantity of Euros') MUST sit in the DENOMINATOR of the vertical price ('USD / Euro').",
+          "steps": [
+            "Higher vertical ratio (USD / Euro rises) → horizontal currency (Euro) APPRECIATES and numerator currency (USD) DEPRECIATES."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u6-c3",
+          "see": "traps-and-models",
+          "prompt": "Trace the open-economy feedback chain when a domestic government runs a large budget deficit that raises domestic real interest rates above foreign rates.",
+          "hint": "Link domestic r ↑ → capital flows → FX demand → currency value → net exports → AD.",
+          "answer": "Higher domestic real interest rates attract foreign financial capital inflows (CFA ↑) → foreign demand for domestic currency shifts right → domestic currency appreciates → domestic exports become costlier abroad and imports cheaper → net exports (NX) decrease, partially offsetting the domestic fiscal expansion.",
+          "steps": [
+            "Deficit ↑ → r ↑ → capital inflows ↑ → currency appreciates → NX ↓ (open-economy crowding out)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u6-c4",
+          "see": "traps-and-models",
+          "prompt": "Contrast how open-economy FX adjustment interacts with expansionary MONETARY policy compared with expansionary FISCAL policy.",
+          "hint": "Check the direction of real interest rates under monetary easing versus fiscal deficit spending!",
+          "answer": "Expansionary monetary policy LOWERS real interest rates → capital outflows → currency DEPRECIATES → net exports RISE, REINFORCING the rightward shift of AD. Expansionary deficit-financed fiscal policy RAISES real interest rates → capital inflows → currency APPRECIATES → net exports FALL, partially OFFSETTING the fiscal AD boost.",
+          "steps": [
+            "Monetary easing: r ↓ → currency ↓ → NX ↑ (reinforces AD).",
+            "Fiscal deficit: r ↑ → currency ↑ → NX ↓ (partially offsets AD)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 6 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Check your Balance of Payments math and exchange-rate reasoning cold."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u6-c5",
+          "see": "what-to-know",
+          "prompt": "In a floating currency economy, exports equal $260B, imports equal $310B, net primary investment income is +$12B, and net secondary transfers are −$2B. Calculate (a) the Current Account balance and (b) the required Capital and Financial Account balance.",
+          "hint": "Sum trade balance + net income + net transfers for CA, then negate for CFA.",
+          "answer": "(a) CA = ($260B − $310B) + $12B − $2B = −$40 billion (deficit). (b) Because CA + CFA = 0, CFA = +$40 billion (surplus / net capital inflow).",
+          "steps": [
+            "Trade balance = −$50B; CA = −$50B + $12B − $2B = −$40B; CFA = +$40B."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u6-c6",
+          "see": "what-to-know",
+          "prompt": "If the exchange rate changes from $1.00 per euro to $1.25 per euro, (a) state which currency appreciated and which depreciated, and (b) calculate the euro price of a $750 U.S. laptop at the new exchange rate.",
+          "hint": "Does 1 euro buy more dollars now, and how many euros make up $750 at $1.25 each?",
+          "answer": "(a) The euro appreciated (1 euro buys more dollars) and the U.S. dollar depreciated. (b) At $1.25/euro, a $750 laptop costs $750 / 1.25 = 600 euros (cheaper in euros than 750 euros before).",
+          "steps": [
+            "Euro buys $1.25 instead of $1.00 → euro appreciated, USD depreciated.",
+            "Price in euros = $750 / ($1.25/euro) = 600 euros."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u6-c7",
+          "see": "traps-and-models",
+          "prompt": "Classify each U.S. transaction as Current Account or Capital & Financial Account, and as a credit (+) or debit (−): (a) a U.S. firm pays $8M in bond interest to Japanese bondholders; (b) a Japanese firm buys $50M in U.S. commercial real estate.",
+          "hint": "Distinguish ongoing interest income (CA) from purchasing the underlying asset (CFA).",
+          "answer": "(a) U.S. Current Account DEBIT (−$8M, primary investment income paid abroad); (b) U.S. Capital & Financial Account CREDIT (+$50M, foreign asset purchase bringing capital into the U.S.).",
+          "steps": [
+            "(a) Interest/dividend income → CA; paid to foreigners → debit (−).",
+            "(b) Real-estate/financial asset acquisition → CFA; foreigner buying U.S. asset → credit (+)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mac-review-u6-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Foreign exchange shift cheat sheet (Market for Domestic Currency).",
+          "head": [
+            "Event",
+            "FX Curve Shift",
+            "Domestic Currency",
+            "Domestic Net Exports (NX)"
+          ],
+          "rows": [
+            [
+              "Domestic real interest rate rises above foreign rate",
+              "D shifts right (and/or S left)",
+              "Appreciates",
+              "Decreases (X ↓, M ↑)"
+            ],
+            [
+              "Domestic real income surges while foreign income stays flat",
+              "S shifts right (more imports)",
+              "Depreciates",
+              "Increases later as currency weakens"
+            ],
+            [
+              "Domestic inflation exceeds foreign inflation",
+              "D shifts left and S shifts right",
+              "Depreciates",
+              "Rebalances price gap"
+            ],
+            [
+              "Foreign tastes shift toward domestic exports",
+              "D shifts right",
+              "Appreciates",
+              "Increases initially, partly moderated by appreciation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Recording interest or dividend payments on foreign-owned bonds inside the Capital and Financial Account.",
+          "fix": "Buying or selling the bond/stock itself goes in the Capital & Financial Account; ongoing interest and dividend payments earned on those assets go in the Current Account (primary investment income)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why lower domestic real interest rates under expansionary monetary policy depreciate the domestic currency and boost net exports.",
+          "text": "Lower domestic real interest rates reduce the return on domestic financial assets relative to foreign assets, prompting financial capital outflows as domestic savers supply more domestic currency (and foreigners demand less) in FX markets. The domestic currency depreciates, making domestic exports cheaper abroad (X ↑) and foreign imports costlier domestically (M ↓), which increases net exports and shifts AD rightward."
+        },
+        {
+          "type": "example",
+          "prompt": "If the U.S. dollar appreciates from 120 yen/USD to 150 yen/USD, find the dollar cost of a 30,000-yen printer before and after appreciation.",
+          "answer": "The dollar price drops from $250 to $200, encouraging more U.S. imports from Japan.",
+          "steps": [
+            "Before: 30,000 / 120 = $250.",
+            "After: 30,000 / 150 = $200."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Unit 6 test (15 MC + 2 FR)",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Open Economy & Long-Run FR workshop",
+              "ref": "test:fr-open-economy-and-long-run"
+            },
+            {
+              "label": "Take full-length Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

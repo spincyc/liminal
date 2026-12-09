@@ -1,0 +1,223 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Conflict, Crisis, and Reaction in the Late 18th Century (c. 1648–1815)",
+  "author": "eh-review-author",
+  "summary": "Retrieval-first review of AP® European History Unit 5: Seven Years' War debt, the four phases of the French Revolution, Haitian emancipation, Napoleon's Civil Code and Continental System, the Congress of Vienna, and Romanticism.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "eh-review-u5-g1",
+      "alt": "Four-stage horizontal timeline titled Political Trajectory of the French Revolution and Napoleonic Era showing 1. Liberal Phase (1789–1791: National Assembly, Declaration of Rights, Constitutional Monarchy), 2. Radical Phase (1792–1794: First Republic, Reign of Terror, Levee en masse), 3. Reaction (1795–1799: Thermidor, The Directory, Fiscal/Political Crisis), and 4. Napoleon (1799–1815: Civil Code 1804, Empire and Wars, 1815 Vienna).",
+      "caption": "Four political phases from 1789 through the 1815 Congress of Vienna."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these four cold recall checks from memory before reading the tables and models below. Every missed check points straight to the review section you should study."
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Explain how France's structural fiscal system and two eighteenth-century global wars converged to force Louis XVI to summon the Estates-General in May 1789.",
+          "hint": "Connect Seven Years' War + American War debt (50% of budget) to noble/clerical tax exemptions.",
+          "answer": "Heavy borrowing to fight the Seven Years' War and finance the American Revolution drove debt interest to roughly half of France's 1788 royal budget; because the wealthy First and Second Estates refused universal land taxes through regional parlements and the Assembly of Notables, Louis XVI had to convene the Estates-General.",
+          "steps": [
+            "Name the two global conflicts draining France's treasury.",
+            "Link structural tax exemptions (parlements/notables blocking land taxes) directly to summoning the Estates-General."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Compare the goals and achievements of the Liberal Phase (1789–1791) with the Radical Phase (1792–1794) of the French Revolution.",
+          "hint": "Constitutional monarchy + property + laissez-faire vs. Republic + sans-culottes + Terror + levee en masse.",
+          "answer": "The Liberal Phase established a constitutional monarchy, abolished feudal privileges, proclaimed male civic equality (Declaration of the Rights of Man), and favored propertied voters; facing foreign invasion and internal revolt, the Radical Phase abolished monarchy, executed Louis XVI, enacted bread price controls (Law of the Maximum), mobilized mass conscription (levee en masse), and wielded the Reign of Terror.",
+          "steps": [
+            "Characterize 1789–1791 (constitutional monarchy, moderate bourgeois reform).",
+            "Characterize 1792–1794 (republic, wartime centralization, sans-culotte economic controls, Terror)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Identify two revolutionary reforms Napoleon preserved inside France and two revolutionary ideals he curtailed or reversed.",
+          "hint": "Preserved: male legal equality, abolition of feudalism, meritocracy, land sales. Curtailed: press/political liberty, women's legal autonomy, Haitian emancipation.",
+          "answer": "Napoleon preserved male equality before the law, abolition of feudal dues, careers open to merit, and peasants' purchases of former church lands in the 1804 Civil Code and 1801 Concordat; yet he curtailed press freedom and representative elections through secret police/censorship, restored strict patriarchal control over married women, and tried unsuccessfully to re-impose slavery in Saint-Domingue.",
+          "steps": [
+            "State 2 preserved gains (Civil Code male equality, abolition of feudalism, meritocracy, land titles).",
+            "State 2 reversals (censorship/autocracy, patriarchy over wives, colonial slavery restoration attempt)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "State the two guiding diplomatic principles of the 1814–1815 Congress of Vienna and explain why the victors avoided harshly dismembering defeated France.",
+          "hint": "Legitimacy + balance of power -> Concert of Europe.",
+          "answer": "Guided by Metternich, Castlereagh, and Talleyrand, Vienna applied dynastic legitimacy (restoring pre-1789 royal houses like Louis XVIII) and balance of power (building strong buffer states such as the unified Netherlands and Prussia on the Rhine); they spared France vengeful dismemberment so a stable France would help balance Europe rather than ignite revanchist wars.",
+          "steps": [
+            "Name legitimacy and balance of power.",
+            "Explain how buffer states plus lenient treatment of Bourbon France sustained decades of Great Power peace."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 5 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Explain why Napoleon's Continental System (1806) backfired strategically in both Iberia and Russia.",
+          "hint": "Connect banning British goods to smuggling, the 1808 Spanish Peninsular guerrilla war, and Tsar Alexander I's 1810 exit triggering the 1812 invasion.",
+          "answer": "Because continental Europe depended on British colonial goods and markets, enforcing the blockade dragged Napoleon into invading Portugal and Spain in 1808—igniting the bleeding Peninsular guerrilla war—and pushed him to invade Russia in 1812 after Tsar Alexander I resumed British trade, destroying the Grande Armee.",
+          "steps": [
+            "Explain the economic backlash against closing continental ports to Britain.",
+            "Link directly to the 1808 Peninsular ulcer AND the 1812 Russian catastrophe."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain how early nineteenth-century Romanticism (Wordsworth, Caspar David Friedrich, Brothers Grimm, Delacroix) simultaneously reacted against the Enlightenment AND energized cultural nationalism.",
+          "hint": "Contrast Enlightenment universal reason with Romantic emotion, wild nature, and vernacular folklore (Volksgeist).",
+          "answer": "Rejecting cold mechanistic rationalism and French cultural universalism, Romantics celebrated deep emotion, untamed nature, and unique medieval folk heritage; collectors like the Brothers Grimm and painters like Delacroix translated that emotional heritage into distinct national identities (Volksgeist) resisting foreign dynastic rule.",
+          "steps": [
+            "Contrast Romantic feeling/imagination against Enlightenment rationalism.",
+            "Link vernacular folk heritage directly to Romantic nationalism."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Revolutionary phases, Napoleonic legacy, Vienna, and Romanticism",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Key milestones and tensions of the 1756–1815 revolutionary era.",
+          "head": [
+            "Phase / Landmark",
+            "Defining Events & Texts",
+            "Core Tension / Outcome"
+          ],
+          "rows": [
+            [
+              "Global Wars & Crisis (1756–89)",
+              "Seven Years' War, American War aid, 50% debt service, 1788 famine",
+              "Noble tax immunity forced Louis XVI to summon the Estates-General"
+            ],
+            [
+              "Liberal Phase (1789–91)",
+              "National Assembly, Bastille, Great Fear, Declaration of Rights, Civil Constitution",
+              "Ended feudal dues & estates; church oath split devout rural France"
+            ],
+            [
+              "Radical Republic (1792–94)",
+              "War with Austria/Prussia, Louis XVI executed, Committee of Public Safety, Terror",
+              "Levee en masse saved Republic; price controls & guillotine triggered Thermidor"
+            ],
+            [
+              "Atlantic & Gender Echoes",
+              "Olympe de Gouges (1791), Saint-Domingue / Toussaint Louverture (1791–1804)",
+              "Exposed limits on women's rights; Haitian Revolution forced 1794 abolition & 1804 independence"
+            ],
+            [
+              "Napoleonic Era (1799–1815)",
+              "Concordat (1801), Civil Code (1804), Continental System, 1812 Russia",
+              "Spread male civil equality & metric law while restoring patriarchy & sparking nationalism"
+            ],
+            [
+              "Vienna & Romanticism",
+              "Congress of Vienna (1814–15), Metternich's Concert, Wordsworth/Delacroix",
+              "Restored legitimate dynasties & buffers; Romantic emotion challenged cold rationalism"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "eh-review-u5-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 5 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Blaming lavish court spending at Versailles as the primary cause of France's 1788 bankruptcy.",
+          "fix": "Versailles accounted for only about 6% of 1788 royal spending—debt interest from the Seven Years' War and American Revolution consumed 50% alongside 25% for the military."
+        },
+        {
+          "type": "trap",
+          "text": "Claiming the 1815 Congress of Vienna completely erased all effects of the French Revolution and Napoleon.",
+          "fix": "Conservatives never restored the Holy Roman Empire (keeping 39 German Confederation states), Bourbon Louis XVIII accepted a constitutional Charter, and Napoleonic civil equality and nationalism persisted beneath the surface."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence evaluating the French Revolution's Atlantic dimension:",
+          "text": "Far from staying a purely Parisian event, the 1789 Declaration of the Rights of Man reverberated immediately across France's richest sugar colony, where enslaved people in Saint-Domingue forged the Haitian Revolution—forcing France's 1794 abolition decree and defeating Napoleon's 1802 reconquest to establish independent Haiti in 1804."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 5 reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Trace why the Civil Constitution of the Clergy (July 1790) was a critical turning point in polarizing France.",
+          "answer": "By seizing church lands to back paper assignats and forcing parish priests to swear an oath as state-paid elected servants—condemned by Pope Pius VI—the National Assembly alienated roughly half of France's clergy and millions of devout peasants, driving Louis XVI's 1791 Flight to Varennes and sparking fierce counterrevolutionary rebellion in the Vendee.",
+          "steps": [
+            "Identify the decree's provisions (confiscated church lands + state loyalty oath).",
+            "Trace its polarizing fallout (refractory clergy, Louis XVI's flight, Vendee civil war)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test (15 MC + 2 SAQs)",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Unit 6 review: Industrialization & 1848",
+              "ref": "guide:review-u6"
+            },
+            {
+              "label": "Practice exam A (includes Sieyes SAQ)",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

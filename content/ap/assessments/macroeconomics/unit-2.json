@@ -1,0 +1,589 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Economic Indicators and the Business Cycle",
+  "author": "mac-author",
+  "directions": "This original practice unit test reports raw points only. A four-function calculator is allowed throughout both sections, and no formula sheet is provided. Show clear formulas and step-by-step arithmetic on all calculation parts.",
+  "figures": [
+    {
+      "id": "mac-u2-f1",
+      "alt": "Bar chart of Taldor national accounts in billions of dollars with y-axis ticks from 0 to 900 in steps of 150. Bars show C = 780, I = 240, G = 310, Exports = 190, and Imports = 220."
+    },
+    {
+      "id": "mac-u2-f2",
+      "alt": "Business-cycle diagram showing Real GDP against Time with a dashed upward Trend line and a smooth fluctuating wave. Point W marks a peak above trend, point X sits on the downward slope after W, point Y marks a trough below trend, and point Z sits on the upward slope rising out of Y."
+    },
+    {
+      "id": "mac-u2-f3",
+      "alt": "Bar chart comparing Oakhaven Nominal and Real GDP in dollars with y-axis ticks from 0 to 1600 in steps of 400. Bars show Yr1 Nom = 1000, Yr1 Real = 1000, Yr2 Nom = 1440, and Yr2 Real = 1200."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "mac-u2-s1",
+      "title": "Nordland Labor-Market Survey",
+      "text": "Questions 7 and 8 refer to the following adult working-age civilian population survey for Nordland:\n\n| Labor-Force Category | Millions of People |\n| --- | --- |\n| Employed | 92 |\n| Unemployed (actively seeking) | 8 |\n| Discouraged workers | 5 |\n| Retired and students | 20 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mac-u2-mc01",
+              "prompt": "Refer to Taldor's national accounts bar chart above. Using the expenditure approach, what is Taldor's nominal GDP (in billions of dollars)?",
+              "choices": [
+                "$1,110 billion",
+                "$1,300 billion",
+                "$1,330 billion",
+                "$1,360 billion",
+                "$1,740 billion"
+              ],
+              "key": "B",
+              "rationale": "By the expenditure formula, GDP = C + I + G + (X − M) = 780 + 240 + 310 + (190 − 220) = 1,330 − 30 = $1,300 billion.",
+              "distractorNotes": {
+                "A": "Subtracts imports without adding exports ($780 + $240 + $310 − $220), omitting foreign purchases of domestic output.",
+                "C": "Computes C + I + G ($1,330B) and ignores net exports entirely instead of subtracting the $30B trade deficit.",
+                "D": "Adds the absolute trade gap (+$30B) instead of subtracting net imports (Exports − Imports = −$30B).",
+                "E": "Adds imports alongside exports ($780 + $240 + $310 + $190 + $220) instead of subtracting imports from exports."
+              },
+              "topics": [
+                "MAC.2.CIRCULAR_FLOW_GDP"
+              ],
+              "figureIds": [
+                "mac-u2-f1"
+              ]
+            },
+            {
+              "id": "mac-u2-mc02",
+              "prompt": "Which of the following transactions is included in the current year's Gross Domestic Product (GDP) of the United States?",
+              "choices": [
+                "A furniture maker buys locally harvested lumber that it immediately turns into dining tables sold this year.",
+                "A retiree receives a monthly Social Security transfer payment directly from the federal government.",
+                "An investor buys 400 shares of existing corporate stock through an online brokerage exchange.",
+                "A homeowner sells a ten-year-old suburban house directly to a neighbor without using a real estate broker.",
+                "A regional bakery purchases a newly manufactured commercial oven built in Ohio to expand bread production."
+              ],
+              "key": "E",
+              "rationale": "A newly built commercial oven purchased by a business counts under gross private domestic investment (I) in current GDP. Transfers, stock purchases, private used-home sales, and intermediate inputs are excluded.",
+              "distractorNotes": {
+                "A": "Counting intermediate inputs like lumber alongside the final dining tables would double-count production.",
+                "B": "Government transfer payments redistribute income without purchasing a newly produced good or service, so they are excluded from GDP.",
+                "C": "Financial asset trades transfer ownership of existing paper claims rather than creating current physical production.",
+                "D": "Sales of used goods are excluded from current GDP because the house was counted when originally built."
+              },
+              "topics": [
+                "MAC.2.CIRCULAR_FLOW_GDP"
+              ]
+            },
+            {
+              "id": "mac-u2-mc03",
+              "prompt": "In the circular-flow diagram of a macroeconomy, how do households and firms interact across the factor (resource) market and the product market?",
+              "choices": [
+                "Firms supply land and labor in the factor market to households in exchange for consumer spending revenue.",
+                "Total factor income earned by households always exceeds total expenditure on final goods by the amount of business profit.",
+                "Households purchase intermediate raw materials in the factor market and resell finished output to firms in the product market.",
+                "Households supply factors to firms for income, then spend that income on firms' final goods.",
+                "Government tax collections enter the circular flow as an injection that directly raises household disposable spending."
+              ],
+              "key": "D",
+              "rationale": "Households own resources and sell them in factor markets for wages, rent, interest, and profit, which they use to buy final goods and services supplied by firms in product markets.",
+              "distractorNotes": {
+                "A": "Reverses the factor market roles: households own and supply productive factors while firms demand them.",
+                "B": "Business profits are part of factor income (entrepreneurship), so total income equals total expenditure on final output.",
+                "C": "Firms, not households, purchase inputs to produce finished goods sold in the product market.",
+                "E": "Taxes are a leakage from household income; government spending (G) is the offsetting injection."
+              },
+              "topics": [
+                "MAC.2.CIRCULAR_FLOW_GDP"
+              ]
+            },
+            {
+              "id": "mac-u2-mc04",
+              "prompt": "In a given year, an economy records nominal GDP of $630 billion and a GDP deflator of 126. What is the economy's real GDP in base-year dollars?",
+              "choices": [
+                "$500 billion",
+                "$504 billion",
+                "$604 billion",
+                "$756 billion",
+                "$793.8 billion"
+              ],
+              "key": "A",
+              "rationale": "Real GDP = (Nominal GDP / GDP Deflator) × 100 = ($630 billion / 126) × 100 = $500 billion.",
+              "distractorNotes": {
+                "B": "Subtracts 20% of nominal GDP ($630B × 0.80) instead of dividing properly by the price index 1.26.",
+                "C": "Subtracts the index rise of 26 directly from nominal GDP ($630B − $26B) rather than deflating by the ratio 126/100.",
+                "D": "Adds 20% to nominal GDP instead of deflating nominal output back to base-year prices.",
+                "E": "Multiplies nominal GDP by 1.26 instead of dividing nominal GDP by 1.26."
+              },
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-u2-mc05",
+              "prompt": "Real GDP in an economy rises from $400 billion in Year 1 to $432 billion in Year 2, while nominal GDP rises from $400 billion to $460 billion. What is the annual growth rate of real GDP?",
+              "choices": [
+                "6.5%",
+                "7.4%",
+                "8.0%",
+                "15.0%",
+                "23.0%"
+              ],
+              "key": "C",
+              "rationale": "Real GDP growth = ((432 − 400) / 400) × 100 = (32 / 400) × 100 = 8.0%.",
+              "distractorNotes": {
+                "A": "Approximates the deflator inflation rate (460/432 − 1 ≈ 6.48%) rather than the real output growth rate.",
+                "B": "Divides the $32 billion gain by Year 2 real GDP ($432 billion) instead of Year 1 real GDP ($400 billion).",
+                "D": "Computes the nominal GDP growth rate ((460 − 400)/400 = 15%) rather than real GDP growth.",
+                "E": "Incorrectly adds nominal growth (15%) and real growth (8%) together instead of isolating real output change."
+              },
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-u2-mc06",
+              "prompt": "Why do economists caution against using real GDP per capita alone as a complete measure of a nation's economic well-being?",
+              "choices": [
+                "Real GDP per capita counts financial stock trades twice whenever inflation accelerates above the target rate.",
+                "Real GDP per capita systematically ignores business investment in new factories and software equipment.",
+                "GDP excludes unpaid household work, leisure time, income distribution, and environmental damage from production.",
+                "Real GDP per capita cannot adjust for changes in total population size across growing or shrinking countries.",
+                "Real GDP per capita omits all exported manufactured goods while counting imported consumer goods twice."
+              ],
+              "key": "C",
+              "rationale": "Real GDP per capita measures average market output per person, but it omits nonmarket production (childcare, housework), value of leisure, inequality of income distribution, and negative externalities like pollution.",
+              "distractorNotes": {
+                "A": "Stock transactions are excluded from GDP entirely, and real GDP already removes general price-level inflation.",
+                "B": "Gross private domestic investment (I) in factories and software is explicitly included inside GDP.",
+                "D": "Dividing real GDP by population (per capita) specifically adjusts for differences in population size.",
+                "E": "GDP adds exports and subtracts imports via net exports (X − M) rather than omitting exports."
+              },
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-u2-mc07",
+              "prompt": "Based on the labor-market survey for Nordland, what are the measured unemployment rate and labor force participation rate?",
+              "choices": [
+                "Unemployment rate: 8.0%; Labor force participation rate: 80.0%",
+                "Unemployment rate: 8.0%; Labor force participation rate: 73.6%",
+                "Unemployment rate: 12.4%; Labor force participation rate: 84.0%",
+                "Unemployment rate: 6.4%; Labor force participation rate: 80.0%",
+                "Unemployment rate: 8.7%; Labor force participation rate: 80.0%"
+              ],
+              "key": "A",
+              "rationale": "Labor force = Employed + Unemployed = 92M + 8M = 100M (discouraged and retired workers are not in the labor force). Unemployment rate = 8/100 = 8.0%. Working-age population = 92 + 8 + 5 + 20 = 125M, so LFPR = 100/125 = 80.0%.",
+              "distractorNotes": {
+                "B": "Computes employed divided by working-age population (92/125 = 73.6%) instead of the entire labor force (100/125 = 80%).",
+                "C": "Incorrectly includes the 5 million discouraged workers in both the unemployed count and the measured labor force.",
+                "D": "Divides unemployed workers (8M) by the full working-age population (125M) instead of by the labor force (100M).",
+                "E": "Divides unemployed workers by employed workers (8/92 ≈ 8.7%) rather than by total labor force (8/100 = 8.0%)."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL"
+              ],
+              "stimulusId": "mac-u2-s1"
+            },
+            {
+              "id": "mac-u2-mc08",
+              "prompt": "Suppose 2 million of the unemployed workers in Nordland stop searching for jobs due to frustration and become discouraged workers. Holding everything else constant, what happens immediately to Nordland's headline unemployment rate and labor force participation rate?",
+              "choices": [
+                "The headline unemployment rate increases, while the labor force participation rate decreases.",
+                "The headline unemployment rate decreases, while the labor force participation rate stays unchanged.",
+                "Both the headline unemployment rate and the labor force participation rate remain unchanged.",
+                "Both the headline unemployment rate and the labor force participation rate increase.",
+                "Both the headline unemployment rate and the labor force participation rate decrease."
+              ],
+              "key": "E",
+              "rationale": "When 2M unemployed workers become discouraged, they leave both the unemployed count (8M → 6M) and the labor force (100M → 98M). UR drops from 8.0% to 6/98 ≈ 6.12%, and LFPR drops from 80.0% to 98/125 = 78.4%.",
+              "distractorNotes": {
+                "A": "Removing 2M people from both numerator and denominator changes UR from 8/100 (8.0%) to 6/98 (6.12%), a decrease.",
+                "B": "Because discouraged workers exit the labor force (100M → 98M), the labor force participation rate also falls (98/125 = 78.4%).",
+                "C": "Discouraged workers are dropped from the measured labor force, altering both the numerator and denominator of UR and LFPR.",
+                "D": "Workers leaving the labor force shrink the labor force and lower the count of measured unemployed people."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL"
+              ],
+              "stimulusId": "mac-u2-s1"
+            },
+            {
+              "id": "mac-u2-mc09",
+              "prompt": "In an economy experiencing a recession, frictional unemployment is 2.4%, structural unemployment is 2.1%, and cyclical unemployment is 3.5%. What is this economy's natural rate of unemployment?",
+              "choices": [
+                "3.5%",
+                "4.5%",
+                "5.6%",
+                "5.9%",
+                "8.0%"
+              ],
+              "key": "B",
+              "rationale": "The natural rate of unemployment (NRU) consists solely of frictional plus structural unemployment (cyclical = 0 at full employment): 2.4% + 2.1% = 4.5%.",
+              "distractorNotes": {
+                "A": "Reports cyclical unemployment alone, which is zero — not equal to the natural rate — at full employment.",
+                "C": "Adds structural and cyclical unemployment (2.1% + 3.5%) instead of frictional and structural unemployment.",
+                "D": "Adds frictional and cyclical unemployment (2.4% + 3.5%) rather than frictional and structural unemployment.",
+                "E": "Sums all three categories (2.4% + 2.1% + 3.5%), giving the actual unemployment rate rather than the natural rate."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL"
+              ]
+            },
+            {
+              "id": "mac-u2-mc10",
+              "prompt": "A fixed consumer market basket costs $200 in the base year (Year 1), $230 in Year 2, and $253 in Year 3. What is the CPI inflation rate from Year 2 to Year 3?",
+              "choices": [
+                "9.1%",
+                "10.0%",
+                "11.5%",
+                "15.0%",
+                "26.5%"
+              ],
+              "key": "B",
+              "rationale": "CPI_2 = (230/200) × 100 = 115 and CPI_3 = (253/200) × 100 = 126.5. Inflation from Year 2 to Year 3 = ((126.5 − 115) / 115) × 100 = (11.5 / 115) × 100 = 10.0%.",
+              "distractorNotes": {
+                "A": "Divides the $23 basket increase by Year 3 cost ($253) instead of Year 2 cost ($230).",
+                "C": "Subtracted the CPI levels (126.5 − 115 = 11.5 index points) without dividing by Year 2's CPI of 115.",
+                "D": "Calculates the inflation rate from Year 1 to Year 2 ((230 − 200)/200 = 15%) rather than from Year 2 to Year 3.",
+                "E": "Calculates cumulative inflation since the base year ((253 − 200)/200 = 26.5%) instead of the Year 2 to Year 3 rate."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES"
+              ]
+            },
+            {
+              "id": "mac-u2-mc11",
+              "prompt": "Which criticism explains why the Consumer Price Index (CPI) tends to overstate true increases in the cost of living over time?",
+              "choices": [
+                "It includes imported capital machinery purchased by factories rather than household retail purchases.",
+                "It excludes shelter, healthcare, and utility bills whenever nominal wages grow faster than productivity.",
+                "It weights every single good identically regardless of how much typical households spend on housing or food.",
+                "Its fixed basket ignores consumers substituting away from goods whose relative prices rise sharply.",
+                "It updates basket quantities every month, causing deflation to appear whenever consumers buy cheaper brands."
+              ],
+              "key": "D",
+              "rationale": "Substitution bias occurs because CPI prices a fixed basket of goods; when one item becomes relatively expensive, consumers substitute toward cheaper alternatives, so actual living costs rise less than the fixed-basket index indicates.",
+              "distractorNotes": {
+                "A": "CPI tracks consumer goods and services (including imported consumer items), whereas capital goods are in the GDP deflator.",
+                "B": "Shelter, medical care, and utilities are core components of the CPI basket regardless of wage growth.",
+                "C": "CPI explicitly weights basket items according to typical urban household expenditure shares.",
+                "E": "The fixed-basket bias arises precisely because quantities are NOT updated immediately each month as relative prices change."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES"
+              ]
+            },
+            {
+              "id": "mac-u2-mc12",
+              "prompt": "Over one year, a technician's nominal hourly wage rises from $25.00 to $27.00 while the CPI rises from 120 to 132. Which statement describes the change in the technician's real purchasing power?",
+              "choices": [
+                "Her real wage rises by approximately 2% because her nominal hourly pay increased by $2.00.",
+                "Her real wage stays unchanged because both nominal wages and consumer prices moved upward together.",
+                "Her real wage falls by approximately 12% because the CPI increased by 12 full index points.",
+                "Her real wage rises by approximately 8% because the CPI measures business costs rather than household prices.",
+                "Her real wage falls by approximately 2% because inflation (10%) exceeded her nominal wage increase (8%)."
+              ],
+              "key": "E",
+              "rationale": "Nominal wage growth = (27 − 25)/25 = +8.0%. CPI inflation = (132 − 120)/120 = +10.0%. Real wage change ≈ 8% − 10% = −2% (exact real wage in base dollars drops from $20.83 to $20.45, a −1.82% decline).",
+              "distractorNotes": {
+                "A": "Confuses a $2 nominal gain (8%) with a real gain; prices rose 10%, outpacing her 8% raise.",
+                "B": "Real wages remain unchanged only when percentage nominal wage growth equals the percentage inflation rate.",
+                "C": "Subtracts raw index points (12) instead of percentage inflation (12/120 = 10%) and ignores her 8% nominal raise.",
+                "D": "CPI directly measures consumer prices affecting household purchasing power, reducing real wage growth below nominal growth."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES"
+              ]
+            },
+            {
+              "id": "mac-u2-mc13",
+              "prompt": "Unexpectedly high inflation occurs over a five-year period after contracts were signed expecting 2% annual inflation. Who is most clearly HURT by this unanticipated inflation?",
+              "choices": [
+                "A credit union that issued 30-year fixed-rate mortgages at a 5% nominal interest rate",
+                "A municipal government paying fixed nominal interest coupons on previously issued 20-year bonds",
+                "A unionized worker whose contract includes an automatic full cost-of-living adjustment tied to CPI",
+                "A homeowner repaying a 30-year fixed-rate mortgage locked in at 4% nominal interest",
+                "A manufacturing firm that borrowed $10 million at a fixed 6% nominal rate to build a new warehouse"
+              ],
+              "key": "A",
+              "rationale": "Unexpected inflation transfers real purchasing power from fixed-rate lenders to fixed-rate borrowers because loans are repaid in dollars worth less than anticipated. The credit union holding fixed-rate mortgages earns a lower real return.",
+              "distractorNotes": {
+                "B": "Fixed-rate debtors (including governments with nominal bonds) gain because the real burden of debt repayment shrinks.",
+                "C": "Full COLA indexing protects workers' real wages against unanticipated consumer price increases.",
+                "D": "Fixed-rate borrowers benefit from unexpected inflation because they repay loans with dollars of lower real purchasing power.",
+                "E": "Fixed-rate corporate borrowers experience a lower realized real interest rate when unexpected inflation strikes."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES"
+              ]
+            },
+            {
+              "id": "mac-u2-mc14",
+              "prompt": "Refer to Corvia's business-cycle diagram above. Which statement correctly matches a labeled point to its macroeconomic condition?",
+              "choices": [
+                "At point Z, the economy is entering a contraction because actual real GDP is falling below potential output.",
+                "At point Y, actual real GDP exceeds potential trend output, indicating an inflationary gap and zero cyclical unemployment.",
+                "At point X, the economy is in an expansionary phase because actual real GDP is climbing rapidly above trend.",
+                "At point W, actual real GDP exceeds potential trend output, indicating an inflationary gap.",
+                "At point W, cyclical unemployment reaches its highest positive value of the entire business cycle."
+              ],
+              "key": "D",
+              "rationale": "Point W is a business-cycle peak above the full-employment trend line (inflationary gap, actual unemployment < natural rate). X is a contraction, Y is a trough (recessionary gap), and Z is an expansion.",
+              "distractorNotes": {
+                "A": "Point Z sits on the upward-sloping recovery/expansion segment climbing out of trough Y toward the trend line.",
+                "B": "Point Y is a trough well below the trend line, indicating a deep recessionary gap with high cyclical unemployment.",
+                "C": "Point X lies on the downward-sloping contraction segment moving from peak W toward trough Y.",
+                "E": "At peak W, strong demand pushes unemployment below the natural rate rather than creating high cyclical unemployment."
+              },
+              "topics": [
+                "MAC.2.BUSINESS_CYCLES_OUTPUT_GAPS"
+              ],
+              "figureIds": [
+                "mac-u2-f2"
+              ]
+            },
+            {
+              "id": "mac-u2-mc15",
+              "prompt": "A factory assembler loses her job when her employer replaces manual welding stations with automated robotic arms, and she lacks the programming credentials needed for the new technician roles. Which type of unemployment does she experience, and how does it relate to full employment?",
+              "choices": [
+                "Cyclical unemployment, which disappears automatically as soon as the economy reaches potential real GDP.",
+                "Frictional unemployment, which reflects brief voluntary search between jobs matching her existing skills.",
+                "Structural unemployment, which is included as part of the natural rate of unemployment at full employment.",
+                "Structural unemployment, which equals zero whenever an economy operates on its long-run trend line.",
+                "Cyclical unemployment, which is included alongside frictional unemployment inside the natural rate."
+              ],
+              "key": "C",
+              "rationale": "Unemployment caused by a mismatch between workers' skills and the skills demanded by changing technology is structural unemployment, which is part of the natural rate of unemployment (NRU = frictional + structural).",
+              "distractorNotes": {
+                "A": "Job losses from technological skill mismatch persist even at full employment and are structural, not cyclical.",
+                "B": "Frictional unemployment involves short-term job transitions when workers already possess demanded skills, not permanent skill obsolescence.",
+                "D": "Even at full-employment output, frictional and structural unemployment remain positive and make up the natural rate.",
+                "E": "Cyclical unemployment is excluded from the natural rate of unemployment, and technological mismatch is structural."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL",
+                "MAC.2.BUSINESS_CYCLES_OUTPUT_GAPS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 42,
+          "calculator": "four-function",
+          "directions": "Answer Question 1 (Long, 10 points) and Question 2 (Short, 5 points). Show all work and units clearly.",
+          "items": [
+            {
+              "id": "mac-u2-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL",
+                "MAC.2.CPI_INFLATION_INDICES",
+                "MAC.2.CIRCULAR_FLOW_GDP"
+              ],
+              "prompt": "The small economy of Oakhaven produces only two final goods: jackets and books. The table below reports annual production quantities and unit prices for Year 1 (the base year) and Year 2.\n\n| Good | Year 1 Quantity | Year 1 Price | Year 2 Quantity | Year 2 Price |\n| --- | --- | --- | --- | --- |\n| Jackets | 40 | $15 | 50 | $18 |\n| Books | 80 | $5 | 90 | $6 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Oakhaven's nominal GDP in Year 1 and nominal GDP in Year 2. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Year 1 nominal GDP = (40 × $15) + (80 × $5) = $600 + $400 = $1,000."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Year 2 nominal GDP = (50 × $18) + (90 × $6) = $900 + $540 = $1,440."
+                    }
+                  ],
+                  "answer": "Year 1 nominal GDP = $1,000; Year 2 nominal GDP = $1,440.",
+                  "steps": [
+                    "Year 1 nominal GDP = 40($15) + 80($5) = $600 + $400 = $1,000.",
+                    "Year 2 nominal GDP = 50($18) + 90($6) = $900 + $540 = $1,440."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using Year 1 as the base year, calculate Oakhaven's real GDP in Year 2 and the percentage growth rate of real GDP from Year 1 to Year 2. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Year 2 real GDP using Year 1 prices: (50 × $15) + (90 × $5) = $750 + $450 = $1,200."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates real GDP growth = (($1,200 − $1,000) / $1,000) × 100 = 20%."
+                    }
+                  ],
+                  "answer": "Year 2 real GDP = $1,200 (see comparison chart mac-u2-f3); real GDP grew by 20% from Year 1 to Year 2.",
+                  "steps": [
+                    "Value Year 2 quantities at base-year (Year 1) prices: 50($15) + 90($5) = $750 + $450 = $1,200.",
+                    "Year 1 real GDP equals Year 1 nominal GDP ($1,000). Growth rate = (1,200 − 1,000) / 1,000 = 0.20 = 20%."
+                  ],
+                  "answerFigureIds": [
+                    "mac-u2-f3"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate Oakhaven's GDP deflator in Year 2 and state the inflation rate from Year 1 to Year 2 measured by the GDP deflator.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates Year 2 GDP deflator = ($1,440 / $1,200) × 100 = 120."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly states the Year 1 to Year 2 inflation rate as 20% (since Year 1 base deflator = 100)."
+                    }
+                  ],
+                  "answer": "Year 2 GDP deflator = 120; inflation rate = 20%.",
+                  "steps": [
+                    "GDP Deflator (Year 2) = (Nominal GDP / Real GDP) × 100 = (1,440 / 1,200) × 100 = 120.",
+                    "Because Year 1 is the base year (deflator = 100), inflation = ((120 − 100) / 100) × 100 = 20%."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Suppose Oakhaven's CPI market basket consists of 10 jackets and 20 books. Calculate the CPI in Year 2 (with Year 1 = 100), and explain ONE key conceptual difference between the GDP deflator and the CPI in a real-world open economy.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Year 1 basket cost = $250, Year 2 basket cost = $300, and Year 2 CPI = (300 / 250) × 100 = 120."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a valid conceptual difference: CPI tracks a fixed basket of consumer goods including imports, whereas the GDP deflator tracks all currently produced domestic final goods (including capital/government goods) and excludes imports."
+                    }
+                  ],
+                  "answer": "Year 2 CPI = 120. Conceptually, the CPI prices a fixed basket of consumer goods including imported consumer items, whereas the GDP deflator covers all domestically produced final goods and services (including capital goods) with current-year quantities and excludes imports.",
+                  "steps": [
+                    "Year 1 basket = 10($15) + 20($5) = $250; Year 2 basket = 10($18) + 20($6) = $300.",
+                    "Year 2 CPI = (300 / 250) × 100 = 120.",
+                    "Contrast coverage/weighting: CPI = fixed consumer basket incl. imports; GDP deflator = current domestic output excl. imports."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "In Year 2, suppose a local textile mill produces $80 worth of wool fabric sold entirely to Oakhaven's jacket makers to stitch the 50 jackets above, while Oakhaven households also buy $100 worth of imported tea. State whether each transaction is included in Oakhaven's Year 2 GDP and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that the $80 wool fabric is NOT added separately to GDP because it is an intermediate good already embodied in the value of the final jackets (avoiding double counting)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the $100 imported tea is NOT included in Oakhaven's GDP because it was produced abroad (counted in C but subtracted out in imports M, so net impact on GDP is zero)."
+                    }
+                  ],
+                  "answer": "Neither transaction adds to Oakhaven's Year 2 GDP. The $80 wool fabric is an intermediate input whose value is already included in the final jacket price (adding it separately would double-count output). The $100 imported tea was produced abroad; although it appears in consumption spending C, subtracting imports M removes it so its net effect on domestic GDP is zero.",
+                  "steps": [
+                    "Wool fabric: intermediate good → excluded to prevent double counting.",
+                    "Imported tea: foreign production → +$100 in C and −$100 in M → $0 net contribution to domestic GDP."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-u2-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL",
+                "MAC.2.BUSINESS_CYCLES_OUTPUT_GAPS"
+              ],
+              "prompt": "A national labor survey for the country of Maris reports the following figures for its adult working-age civilian non-institutional population of 200 million:\n\n- Employed: 114 million\n- Unemployed (actively seeking work): 6 million\n- Discouraged workers (want work, stopped searching): 4 million\n- Other adults not in the labor force (retirees, students, homemakers): 76 million",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Maris's labor force, headline unemployment rate, and labor force participation rate. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates labor force = 114 + 6 = 120 million and headline unemployment rate = (6 / 120) × 100 = 5.0%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates labor force participation rate = (120 / 200) × 100 = 60.0%."
+                    }
+                  ],
+                  "answer": "Labor force = 120 million; headline unemployment rate = 5.0%; labor force participation rate = 60.0%.",
+                  "steps": [
+                    "Labor force = Employed + Unemployed = 114M + 6M = 120M (discouraged workers are excluded).",
+                    "Headline unemployment rate = (6 / 120) × 100 = 5.0%.",
+                    "Labor force participation rate = (120 / 200) × 100 = 60.0%."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose Maris's natural rate of unemployment is 4.5%. Identify the type of output gap Maris is currently experiencing and state the numerical value of its cyclical unemployment rate.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a recessionary gap (actual GDP below potential) and calculates cyclical unemployment = 5.0% − 4.5% = 0.5%."
+                    }
+                  ],
+                  "answer": "Maris is in a recessionary gap, with a cyclical unemployment rate of 5.0% − 4.5% = 0.5%.",
+                  "steps": [
+                    "Actual UR (5.0%) > NRU (4.5%), so cyclical unemployment = +0.5% and output lies below full-employment real GDP."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose signs of an economic recovery encourage all 4 million discouraged workers to resume actively applying for jobs, though none of them has been hired yet. Calculate the new headline unemployment rate (rounded to two decimal places) and explain why the unemployment rate can rise during the early phase of an economic recovery.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the new unemployment rate as (10 / 124) × 100 ≈ 8.06%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that previously discouraged workers re-entering the labor force increase both the unemployed count and the labor force by the same number, which raises the ratio U / LF before new hires catch up."
+                    }
+                  ],
+                  "answer": "The new headline unemployment rate is (10 / 124) × 100 ≈ 8.06%. Early in a recovery, optimistic discouraged workers resume searching and re-enter both the numerator (unemployed) and denominator (labor force) of the unemployment rate; adding an equal amount to both raises a fraction below 1, pushing the reported rate upward temporarily.",
+                  "steps": [
+                    "New unemployed = 6M + 4M = 10M; new labor force = 120M + 4M = 124M.",
+                    "New UR = (10 / 124) × 100 = 8.0645% ≈ 8.06%.",
+                    "Explain the labor-force re-entry effect on U / LF."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

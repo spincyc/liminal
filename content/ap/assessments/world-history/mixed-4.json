@@ -1,0 +1,501 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Science, Belief Systems, and Global Integration (Units 1–9)",
+  "author": "wh-mixed-author",
+  "directions": "Timed cumulative multiple-choice drill (20 stimulus-based four-choice questions in 20 minutes) spanning multiple units of AP® World History: Modern (c. 1200–Present). No calculator is permitted. Record raw points by unit to identify gaps.",
+  "figures": [
+    {
+      "id": "wh-mixed-4-f1",
+      "alt": "Line graph of global merchandise exports as a percentage of world GDP from 1950 to 2015: 7% in 1950, 9% in 1965, 16% in 1980, 18% in 1995, peaking at 25% in 2008, and 23% in 2015.",
+      "caption": "Global merchandise exports as a share of world GDP, 1950–2015 (illustrative synthesis)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-mixed-4-s1",
+      "title": "Global Merchandise Exports as a Share of World GDP (1950–2015)",
+      "text": "Analyze the line graph showing world merchandise exports as a percentage of global GDP from 1950 through 2015.",
+      "figureIds": [
+        "wh-mixed-4-f1"
+      ]
+    },
+    {
+      "id": "wh-mixed-4-s2",
+      "title": "Adapted Historical Primary-Source Summary: Cross-Regional Religious Diffusion in Southeast Asia and West Africa (1200–1500)",
+      "text": "Context: Across both island Southeast Asia and the West African Sahel, universalizing religions took root peacefully through merchants and mystics rather than mass military conquest.\n\n\"In port sultanates from Aceh in Sumatra to Malacca and Java, Muslim merchants married into local ruling lineages while Sufi teachers blended Quranic devotion with Javanese shadow-puppet theater (wayang). Similarly, along the Niger River, West African rulers patronized mosques while retaining traditional ancestral ceremonies vital to rural farmers.\""
+    },
+    {
+      "id": "wh-mixed-4-s3",
+      "title": "Adapted Historical Primary-Source Summary: Scientific Revolution & Jesuit Astronomy at the Ming-Qing Court (17th Century)",
+      "text": "Context: Seventeenth-century intellectual exchange linked European astronomical debates with imperial calendar bureaus in Beijing.\n\n\"In Europe, Galileo Galilei's telescopic observations and Isaac Newton's Principia (1687) established mathematical laws of planetary motion. Thousands of miles east, Jesuit astronomers Matteo Ricci and Adam Schall earned respect at the Ming and early Qing courts by demonstrating accurate solar-eclipse predictions and Western Euclidean geometry.\""
+    },
+    {
+      "id": "wh-mixed-4-s4",
+      "title": "Public-Domain Excerpt: Thomas Malthus & Nineteenth-Century Agrarian-Industrial Debates (1798, Adapted Summary)",
+      "text": "Context: Observing rapid population expansion in late-eighteenth-century Britain, cleric and political economist Thomas Malthus warned that population grew geometrically while food expanded only arithmetically.\n\n\"Unless checked by moral restraint, famine, or disease, human numbers must inevitably outstrip subsistence—a gloomy prediction that industrial mechanization, railways, chemical fertilizers, and overseas grain prairies would repeatedly challenge over the next two centuries.\""
+    },
+    {
+      "id": "wh-mixed-4-s5",
+      "title": "Liminal Illustrative Historical Document Summary: Meiji Victory at Tsushima (1905) and Global Anti-Colonial Reactions",
+      "text": "Note: Original Liminal historical summary of the Russo-Japanese War's worldwide impact.\n\n\"When Japan's modern steel battleships annihilated Russia's Baltic Fleet at the Battle of Tsushima in May 1905, news flashed by undersea telegraph from Calcutta and Cairo to Istanbul and Hanoi. For the first time in the modern industrial era, an Asian state had defeated a major European empire—electrifying nationalist intellectuals from Sun Yat-sen to young Jawaharlal Nehru.\""
+    },
+    {
+      "id": "wh-mixed-4-s6",
+      "title": "Liminal Illustrative Historical Document Summary: Post-1945 Feminist Movements and Global Cultural Change (1945–2010)",
+      "text": "Note: Original Liminal historical summary of twentieth-century social and gender transformations.\n\n\"Following women's massive wartime factory labor and decolonization struggles, women's political suffrage expanded globally, while second-wave feminists from Simone de Beauvoir and Betty Friedan to Indian, Latin American, and African women's collectives challenged workplace pay disparities, family-law inequalities, and restricted access to higher education and credit.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions at exam pace (1 minute per item). No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-mixed-4-mc01",
+              "prompt": "What overarching macroeconomic trend between 1950 and 2008 is documented by the global merchandise export graph?",
+              "choices": [
+                "Global trade shrank steadily as a share of GDP after 1965",
+                "Trade peaked in 1950 before declining steadily through the late twentieth century",
+                "International trade grew more than three times faster relative to world GDP",
+                "Merchandise exports exceeded 80% of total global GDP by 1995"
+              ],
+              "key": "C",
+              "rationale": "Rising from 7% of world GDP in 1950 to 25% in 2008, the graph quantifies postwar trade liberalization under GATT/WTO, containerization, East Asian export growth, and post-Cold War integration.",
+              "distractorNotes": {
+                "A": "Merchandise exports climbed steeply from 7% in 1950 and 9% in 1965 to a 25% peak in 2008.",
+                "B": "1950 represents the lowest point shown (7%), right after World War II's trade disruption.",
+                "D": "In 1995, merchandise exports stood at 18% of world GDP, peaking at 25% in 2008."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-mixed-4-s1"
+            },
+            {
+              "id": "wh-mixed-4-mc02",
+              "prompt": "Which institutional milestones best explain the steep upward acceleration from 18% in 1995 to 25% in 2008 shown on the graph?",
+              "choices": [
+                "Outbreak of World War II disrupting Atlantic shipping lanes",
+                "Founding of the World Trade Organization (1995), regional blocs, and China's 2001 WTO entry",
+                "Collapse of all ocean container shipping companies in 1998",
+                "Adoption of the 1930 Smoot-Hawley tariff walls during the Great Depression"
+              ],
+              "key": "B",
+              "rationale": "The 1995 launch of the WTO, regional trade agreements (EU, NAFTA), post-Soviet market openings, and China's 2001 accession to the WTO drove a historic surge in global merchandise trade.",
+              "distractorNotes": {
+                "A": "World War II ended in 1945, half a century before the 1995–2008 trade surge.",
+                "C": "Mega-container vessels and digital logistics expanded dramatically between 1995 and 2008.",
+                "D": "Smoot-Hawley occurred sixty-five years earlier and sharply contracted international trade."
+              },
+              "topics": [
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE",
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-mixed-4-s1"
+            },
+            {
+              "id": "wh-mixed-4-mc03",
+              "prompt": "What major global economic shock helps explain why the curve stopped rising after 2008 and dipped slightly from 25% to 23% by 2015?",
+              "choices": [
+                "The 2008 Global Financial Crisis followed by slower trade growth and protectionism",
+                "Global shift away from merchandise production toward pre-industrial barter",
+                "The 1929 New York stock-market crash triggering the Great Depression",
+                "Abolition of international banking under the 1944 Bretton Woods conference"
+              ],
+              "key": "A",
+              "rationale": "Triggered by the 2008 U.S. subprime mortgage collapse cascading through interconnected global banks, the Global Financial Crisis slowed trade expansion and boosted economic nationalism.",
+              "distractorNotes": {
+                "B": "Trade remained historically high at 23% of GDP in 2015, simply plateauing ('slowbalization') after the 2008 shock.",
+                "C": "The 1929 crash took place nearly eighty years prior to the 2008 peak.",
+                "D": "Bretton Woods actually rebuilt international finance via the IMF and World Bank in 1944."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-mixed-4-s1"
+            },
+            {
+              "id": "wh-mixed-4-mc04",
+              "prompt": "Why was the 1950 starting point on the graph relatively low (7% of GDP) compared with late-twentieth-century levels?",
+              "choices": [
+                "No nation possessed oceangoing cargo ships or overseas trade prior to 1950",
+                "The World Trade Organization had imposed a 100% global tariff in 1948",
+                "Global GDP was zero across Europe and Asia until 1960",
+                "Depression tariffs, World War II, and early Cold War barriers curbed trade"
+              ],
+              "key": "D",
+              "rationale": "Three decades of World War I, 1930s protectionist tariffs, World War II destruction, and communist autarky had depressed international trade relative to GDP by 1950.",
+              "distractorNotes": {
+                "A": "The first era of globalization (1870–1914) had featured thriving trade before WWI, depression, and WWII shattered it.",
+                "B": "The 1947 GATT agreement actually began steadily lowering tariffs after World War II.",
+                "C": "Postwar reconstruction quickly lifted European and Japanese output while tariff cuts gradually reopened trade."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY",
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES"
+              ],
+              "stimulusId": "wh-mixed-4-s1"
+            },
+            {
+              "id": "wh-mixed-4-mc05",
+              "prompt": "What broad pattern of cultural interaction is illustrated by Sufi teachers blending Islam with Javanese shadow theater and West African monarchs honoring both mosques and ancestral traditions?",
+              "choices": [
+                "Exclusive spread of Islam through maritime naval invasions directed from Rome",
+                "Muslim rulers rejected trade across Sumatra",
+                "Syncretism blending universal faiths smoothly with local customs",
+                "Complete destruction of indigenous arts whenever Islam entered a new region"
+              ],
+              "key": "C",
+              "rationale": "Across both island Southeast Asia and West Africa, peaceful merchant-and-Sufi diffusion fostered creative syncretism that made Islam accessible without immediately erasing local identity.",
+              "distractorNotes": {
+                "A": "Islam spread into island Southeast Asia and West Africa chiefly through merchants, scholars, and Sufi brotherhoods.",
+                "B": "Converting to Islam actually strengthened rulers' diplomatic and commercial standing among Indian Ocean and Saharan Muslim merchants.",
+                "D": "Sufi mystics and local rulers deliberately integrated Islamic teachings with familiar artistic and ceremonial idioms."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE",
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-mixed-4-s2"
+            },
+            {
+              "id": "wh-mixed-4-mc06",
+              "prompt": "Prior to Islam's rapid spread across maritime Southeast Asia after 1300, which two belief systems had already shaped earlier kingdoms such as Srivijaya, Khmer, and Majapahit?",
+              "choices": [
+                "Aztec solar worship carried across the Pacific Ocean",
+                "Hinduism and Buddhism carried via Indian Ocean trade links",
+                "Protestant Lutheranism and Calvinism brought by Dutch printers",
+                "Zoroastrianism and Eastern Orthodoxy brought by Russian Cossacks"
+              ],
+              "key": "B",
+              "rationale": "Indian Ocean merchants and priests had introduced Sanskrit script, Hindu kingship, and Buddhist monasticism across Southeast Asia centuries before Muslim traders anchored port sultanates like Aceh and Malacca.",
+              "distractorNotes": {
+                "A": "Pre-1492 Mesoamerican societies had no sustained contact with Southeast Asia.",
+                "C": "The Protestant Reformation occurred in sixteenth-century Europe, centuries after Srivijaya and Angkor.",
+                "D": "Hinduism and Buddhism from South Asia anchored pre-Islamic Southeast Asian temple kingdoms."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-mixed-4-s2"
+            },
+            {
+              "id": "wh-mixed-4-mc07",
+              "prompt": "How did Buddhism itself similarly transform through syncretism as it spread along the Silk Roads into China and Japan between 200 and 1450?",
+              "choices": [
+                "Fusing with Daoism to form Chan/Zen and Mahayana branches",
+                "Prohibiting translation of Buddhist texts out of classical Sanskrit",
+                "Banning monastic communities across East Asia to enforce nomadic herding",
+                "Adopting European Catholic papal authority over Kyoto temples"
+              ],
+              "key": "A",
+              "rationale": "Just as Islam adapted locally in Java and Mali, Indian Buddhism synthesized with Chinese Daoism and Confucian ethics to produce Chan (Japanese Zen) and Pure Land traditions.",
+              "distractorNotes": {
+                "B": "Translating sutras into Chinese, Korean, Japanese, and Tibetan—often using Daoist vocabulary—enabled wide adoption.",
+                "C": "Buddhist monasteries became major centers of literacy, charity, printing, and art across Tang-Song China and Japan.",
+                "D": "East Asian Buddhism evolved within Asian philosophical frameworks completely independent of the European papacy."
+              },
+              "topics": [
+                "WH.2.CULTURAL_ENVIRONMENTAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-mixed-4-s2"
+            },
+            {
+              "id": "wh-mixed-4-mc08",
+              "prompt": "What does Jesuit astronomers' service in the Ming and early Qing calendar bureaus reveal about seventeenth-century global intellectual exchange?",
+              "choices": [
+                "Europeans conquered Beijing in 1610",
+                "Scientific Revolution thinkers rejected observation in favor of pure medieval astrology",
+                "Ming and Qing emperors lacked any prior interest in astronomical calendars or mathematics",
+                "Missionaries used European astronomy to earn Ming and Qing respect"
+              ],
+              "key": "D",
+              "rationale": "Recognizing Confucian scholars' esteem for astronomy and learning, Jesuits like Matteo Ricci mastered classical Chinese and shared European telescopes, maps, and geometry to build intellectual credibility.",
+              "distractorNotes": {
+                "A": "Jesuits entered China strictly as unarmed guests admitted by imperial court permission.",
+                "B": "Galileo, Kepler, and Newton rooted the Scientific Revolution in mathematical laws and empirical observation.",
+                "C": "Accurate imperial calendars were central to China's Mandate of Heaven, making precise eclipse prediction deeply valued."
+              },
+              "topics": [
+                "WH.4.MARITIME_TECH_EXPLORATION",
+                "WH.3.BELIEF_SYSTEMS_REFORMATION"
+              ],
+              "stimulusId": "wh-mixed-4-s3"
+            },
+            {
+              "id": "wh-mixed-4-mc09",
+              "prompt": "Why did Qing Emperor Kangxi later restrict Catholic missionary work in China during the early eighteenth-century Rites Controversy?",
+              "choices": [
+                "Qing China converted to Protestantism under Dutch colonial influence",
+                "Jesuit astronomers struggled to read Chinese characters or calculate eclipses",
+                "Papal bans on Confucian ancestor rites clashed with Qing norms",
+                "Britain invaded China in 1705 over religion"
+              ],
+              "key": "C",
+              "rationale": "While Jesuits initially treated ancestral veneration as a civil custom compatible with Catholicism, papal edicts condemning Chinese rites as idolatry outraged Kangxi, who restricted missionary activity.",
+              "distractorNotes": {
+                "A": "Qing rulers defended traditional Confucian filial rituals and imperial sovereignty over all religious orders.",
+                "B": "Jesuits were actually famed for their fluency and astronomy, yet papal decrees overruled Jesuit accommodation.",
+                "D": "Britain did not fight Qing China until the First Opium War (1839–1842)."
+              },
+              "topics": [
+                "WH.3.BELIEF_SYSTEMS_REFORMATION",
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-4-s3"
+            },
+            {
+              "id": "wh-mixed-4-mc10",
+              "prompt": "How did Isaac Newton's 1687 mathematical laws of motion and gravity directly inspire the eighteenth-century European Enlightenment?",
+              "choices": [
+                "Newtonian science persuaded philosophers to defend divine-right royal absolutism",
+                "Thinkers reasoned that human society and government could also be studied through rational natural laws",
+                "Newton proved the Earth sat stationary at the center of the solar system",
+                "Newton's Principia banned experimental academies across Britain and France"
+              ],
+              "key": "B",
+              "rationale": "Newton's demonstration that rational mathematical laws governed the physical cosmos convinced Enlightenment thinkers that human reason could similarly uncover natural rights and optimal political and economic laws.",
+              "distractorNotes": {
+                "A": "Enlightenment thinkers like Locke and Montesquieu invoked universal natural laws to challenge arbitrary absolutism.",
+                "C": "Newton mathematically confirmed Copernicus's and Kepler's heliocentric planetary orbits.",
+                "D": "Royal academies of science expanded across London, Paris, and Berlin following Newton's triumph."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS",
+                "WH.3.BELIEF_SYSTEMS_REFORMATION"
+              ],
+              "stimulusId": "wh-mixed-4-s3"
+            },
+            {
+              "id": "wh-mixed-4-mc11",
+              "prompt": "How did nineteenth-century industrial and commercial developments temporarily overcome Thomas Malthus's 1798 prediction of recurring mass famine in Europe?",
+              "choices": [
+                "Rails, steamships, guano, and overseas grain prairies boosted food",
+                "Britain outlawed grain imports through 1900 to protect rural landlords",
+                "Factory workers stopped eating agricultural foods in favor of synthetic pills in 1850",
+                "European populations declined by nearly 80% during the nineteenth century"
+              ],
+              "key": "A",
+              "rationale": "Steam transport connected industrial European cities to vast frontier grain and beef regions in the Americas and Australia, while guano fertilizers, steel plows, and refrigeration expanded per-capita food availability.",
+              "distractorNotes": {
+                "B": "Britain repealed the protectionist Corn Laws in 1846, opening markets to cheap American, Canadian, and Argentine grain.",
+                "C": "Industrial transport unlocked vast temperate farmland in North America, Russia, and Argentina while guano and farm machinery boosted yields.",
+                "D": "Europe's population more than doubled during the nineteenth century alongside falling famine mortality."
+              },
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS",
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "stimulusId": "wh-mixed-4-s4"
+            },
+            {
+              "id": "wh-mixed-4-mc12",
+              "prompt": "What political victory for British industrialists over landed aristocrats was marked by Parliament's 1846 repeal of the Corn Laws?",
+              "choices": [
+                "Nationalizing all private Manchester textile mills under Marxist worker councils",
+                "Restoring strict sixteenth-century mercantilist monopolies across the Caribbean",
+                "Granting Ireland and India independence in 1846",
+                "Cutting grain tariffs backed urban factory interests over landlords"
+              ],
+              "key": "D",
+              "rationale": "Repealing tariffs on imported grain lowered bread prices for urban factory workers (easing wage pressures on industrialists) and signaled the political triumph of industrial capitalism over landed gentry.",
+              "distractorNotes": {
+                "A": "Free-trade industrial manufacturers like Richard Cobden championed private capitalist competition, not state socialism.",
+                "B": "Repealing the Corn Laws dismantled agricultural protectionism and inaugurated Britain's mid-Victorian free-trade era.",
+                "C": "Ireland remained inside the United Kingdom (suffering the catastrophic Potato Famine) and India stayed under British control."
+              },
+              "topics": [
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "stimulusId": "wh-mixed-4-s4"
+            },
+            {
+              "id": "wh-mixed-4-mc13",
+              "prompt": "Which twentieth-century scientific breakthrough—later pairing with Green Revolution crop breeding—allowed global population to pass eight billion while defying Malthusian collapse?",
+              "choices": [
+                "Returning to medieval three-field crop rotation without synthetic nutrients",
+                "Replacing global cereal harvests with deep-sea coral and kelp harvesting",
+                "The Haber-Bosch process synthesizing nitrogen fertilizer directly from atmospheric air",
+                "Banning agricultural irrigation pumps across Asia and Latin America"
+              ],
+              "key": "C",
+              "rationale": "Invented in Germany in the early twentieth century, the Haber-Bosch nitrogen synthesis broke natural soil fertility limits and powered massive modern agricultural yields—even as fertilizer runoff created new ecological costs.",
+              "distractorNotes": {
+                "A": "Synthetic ammonia fertilizers today sustain roughly half of the world's human food supply.",
+                "B": "High-yielding wheat, rice, and maize fueled by synthetic nitrogen and irrigation remain humanity's caloric foundation.",
+                "D": "Expanded mechanized irrigation paired with synthetic fertilizer drove post-1950 cereal yield leaps."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-mixed-4-s4"
+            },
+            {
+              "id": "wh-mixed-4-mc14",
+              "prompt": "Why did Japan's 1905 naval victory over Russia at Tsushima electrify anti-colonial nationalists across India, China, Egypt, and Vietnam?",
+              "choices": [
+                "Because Russia ceded Siberia to the Ottoman Empire after defeat",
+                "It shattered racist imperial myths of permanent European military superiority",
+                "Because European armies withdrew voluntarily from all African colonies in 1906",
+                "Because Japan liberated Korea and Taiwan as sovereign democracies in 1905"
+              ],
+              "key": "B",
+              "rationale": "As the first decisive modern victory of an industrialized Asian state over a major European empire, Tsushima proved Western dominance rested on industrial institutions rather than innate racial superiority, inspiring nationalists worldwide.",
+              "distractorNotes": {
+                "A": "Russia ceded southern Sakhalin and Manchurian rail concessions to Japan in the Treaty of Portsmouth.",
+                "C": "European colonial rule over Africa actually reached its peak in the decade following 1905.",
+                "D": "Japan actually tightened control over Korea—annexing it in 1910—proving Japan had joined the ranks of imperial powers."
+              },
+              "topics": [
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE",
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-mixed-4-s5"
+            },
+            {
+              "id": "wh-mixed-4-mc15",
+              "prompt": "What domestic political crisis erupted inside the Russian Empire immediately following military humiliation by Japan in 1905?",
+              "choices": [
+                "The 1905 Revolution forced Tsar Nicholas II to create the Duma",
+                "Russia abandoned Eastern Europe to join the British Commonwealth",
+                "Vladimir Lenin established the Stalinist Five-Year Plans in Moscow in 1905",
+                "Tsar Nicholas II abolished Russian serfdom for the very first time in 1905"
+              ],
+              "key": "A",
+              "rationale": "Defeat by Japan combined with Bloody Sunday protests sparked strikes and mutinies across Russia in 1905, forcing Nicholas II to issue the October Manifesto creating the Duma—though his later rollbacks left deep revolutionary anger for 1917.",
+              "distractorNotes": {
+                "B": "Tsarist Russia remained an autocratic empire entering World War I on the Allied side in 1914.",
+                "C": "Bolshevik seizure of power came twelve years later in 1917, and Stalin's Five-Year Plans began in 1928.",
+                "D": "Tsar Alexander II had already emancipated Russian serfs forty-four years earlier in 1861."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-mixed-4-s5"
+            },
+            {
+              "id": "wh-mixed-4-mc16",
+              "prompt": "What darker imperial trajectory emerged from Japan's 1905 victory over the following four decades (1905–1945)?",
+              "choices": [
+                "Japan renounced armed forces under a 1906 pacifist imperial constitution",
+                "Japan formed an anti-imperial federation granting equal citizenship to Koreans and Chinese",
+                "Japan severed all industrial production to return to Tokugawa isolation",
+                "Japanese militarism expanded brutally into Korea, China, and SE Asia"
+              ],
+              "key": "D",
+              "rationale": "Ironically, the same industrial strength that inspired anti-colonial observers in 1905 fueled Imperial Japan's aggressive conquest of Korea (1910), Manchuria (1931), eastern China (1937), and Southeast Asia (1941–1942).",
+              "distractorNotes": {
+                "A": "Japan's pacifist Article 9 constitution was enacted only after its 1945 World War II defeat.",
+                "B": "Japanese colonial governance imposed brutal forced assimilation, resource extraction, and wartime atrocities across occupied Asia.",
+                "C": "Japan rapidly expanded heavy steel, shipbuilding, and military production through 1945."
+              },
+              "topics": [
+                "WH.6.IMPERIAL_IDEOLOGIES_EXPANSION",
+                "WH.7.WORLD_WAR_II_TOTAL_WAR"
+              ],
+              "stimulusId": "wh-mixed-4-s5"
+            },
+            {
+              "id": "wh-mixed-4-mc17",
+              "prompt": "What major global milestone in women's political participation occurred across South Asia during the 1960s and 1970s?",
+              "choices": [
+                "European colonial governors continued appointing South Asian prime ministers through 1980",
+                "Women were excluded from political parties across Asia while dominating every European premiership",
+                "Voters elected the world's earliest female heads of government in Sri Lanka and India",
+                "South Asian constitutions barred women from voting or attending public universities until 2000"
+              ],
+              "key": "C",
+              "rationale": "Sirimavo Bandaranaike of Ceylon/Sri Lanka (1960), Indira Gandhi of India (1966), Golda Meir of Israel (1969), and later Benazir Bhutto of Pakistan (1988) broke historic global barriers in national executive leadership.",
+              "distractorNotes": {
+                "A": "Sri Lanka (Sirimavo Bandaranaike, 1960) and India (Indira Gandhi, 1966) elected women leaders as independent democratic republics.",
+                "B": "Asian nations elected female heads of government years before Britain (Thatcher, 1979) or Germany (Merkel, 2005).",
+                "D": "India, Pakistan, and Sri Lanka granted universal adult suffrage immediately upon independence."
+              },
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-mixed-4-s6"
+            },
+            {
+              "id": "wh-mixed-4-mc18",
+              "prompt": "How did early Chinese Communist legislation such as the 1950 Marriage Law seek to alter traditional patriarchal family structures?",
+              "choices": [
+                "By granting husbands absolute legal authority to prevent wives from learning to read",
+                "Outlawing arranged marriage and concubinage while backing women's rights",
+                "By reviving elite Song Dynasty foot binding across rural communes",
+                "By prohibiting women from working outside the home in factories or collective farms"
+              ],
+              "key": "B",
+              "rationale": "The 1950 Marriage Law dismantled legal concubinage and forced marriages while expanding women's education and employment—though women still remained underrepresented in top party leadership.",
+              "distractorNotes": {
+                "A": "Mass literacy campaigns dramatically expanded female schooling and workforce participation across China.",
+                "C": "Both Republican reformers and the Communist government firmly outlawed foot binding as feudal oppression.",
+                "D": "Mao's slogan 'Women hold up half the sky' mobilized women extensively into agricultural and industrial labor."
+              },
+              "topics": [
+                "WH.8.COMMUNISM_CHINA_LAND_REFORM",
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-mixed-4-s6"
+            },
+            {
+              "id": "wh-mixed-4-mc19",
+              "prompt": "How did microfinance programs pioneered in South Asia (such as Bangladesh's Grameen Bank founded by Muhammad Yunus) expand economic opportunity after the 1970s?",
+              "choices": [
+                "Small collateral-free loans funding rural women's enterprises",
+                "Requiring poor villagers to mortgage industrial steel factories before borrowing funds",
+                "Restricting rural credit to Western multinational firms",
+                "Abolishing local markets across Bangladesh in favor of central Soviet planning"
+              ],
+              "key": "A",
+              "rationale": "Providing small peer-supported loans without physical collateral—overwhelmingly to rural women—expanded household incomes, schooling, and female economic autonomy across Bangladesh and the Global South.",
+              "distractorNotes": {
+                "B": "Microcredit deliberately removed traditional collateral hurdles that locked impoverished women out of formal banking.",
+                "C": "Microfinance targeted low-income rural artisans, weavers, and shopkeepers ignored by commercial banks.",
+                "D": "Microfinance empowered small-scale household entrepreneurship integrated into local cash markets."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY",
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-mixed-4-s6"
+            },
+            {
+              "id": "wh-mixed-4-mc20",
+              "prompt": "How did the 1960s global youth and student protests—spanning Paris, Prague, Mexico City, Tokyo, and U.S. campuses in 1968—reflect an increasingly interconnected world?",
+              "choices": [
+                "Protesters worldwide demanded escalation of the Vietnam War and tighter press censorship",
+                "Unifying NATO and Warsaw Pact into one state",
+                "Each 1968 protest stayed isolated inside one nation with little media awareness abroad",
+                "Television and shared anti-war and rights ideals linked global protests"
+              ],
+              "key": "D",
+              "rationale": "Connected by global television news and expanding university enrollments, the worldwide 1968 protests challenged Cold War militarism, racial exclusion, bureaucratic authoritarianism, and traditional gender norms simultaneously.",
+              "distractorNotes": {
+                "A": "1968 youth movements widely opposed the Vietnam War, Soviet intervention in Prague, racial segregation, and rigid state hierarchies.",
+                "B": "Cold War blocs persisted for another two decades even as cultural and generational politics transformed worldwide.",
+                "C": "Television broadcasts and international student publications carried slogans and tactics rapidly across continents."
+              },
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-4-s6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

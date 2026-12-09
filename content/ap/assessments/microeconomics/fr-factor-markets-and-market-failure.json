@@ -1,0 +1,275 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "fr-factor-markets-and-market-failure",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Factor Markets and Market Failure",
+  "author": "mic-fr-author",
+  "directions": "This workshop pairs 1 Long free-response question (10 points, 30 minutes) and 2 Short free-response questions (5 points, 15 minutes each) for 20 raw points in 60 minutes, matching AP® Microeconomics Section II pacing. A four-function calculator is permitted; no formula sheet is provided. Totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "mic-fr-factor-markets-and-market-failure-f1",
+      "alt": "Completed answer monopsony graph for Northern Timber Mill showing S_L from (0, 14), dashed MRC = 14 + L, MRP_L = 50 − 0.5L, unregulated monopsony at L = 24 and W = $26 (MRC = $38), competitive intersection at (36, $32), shaded DWL triangle, and dotted minimum wage line W_min = $30 intersecting S_L at L = 32.",
+      "caption": "Answer model for Question 1: monopsony equilibrium, deadweight loss, and $30 minimum wage"
+    },
+    {
+      "id": "mic-fr-factor-markets-and-market-failure-f2",
+      "alt": "Completed answer negative production externality graph for coal-fired brick kilns showing MPB = MSB = 75 − Q, MPC = 15 + Q, dashed MSC = 35 + Q, market outcome (30, $45), social optimum (20, $55), MSC(30) = $65, and shaded DWL triangle pointing left to (20, $55).",
+      "caption": "Answer model for Question 2: negative production externality and deadweight loss"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 60,
+          "calculator": "four-function",
+          "directions": "Answer all 3 free-response questions (1 Long, 2 Short). Show all MRC, DWL, and vertical-summation calculations clearly.",
+          "items": [
+            {
+              "id": "mic-fr-factor-markets-and-market-failure-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS",
+                "MIC.5.LEAST_COST_INPUT_COMBINATION"
+              ],
+              "prompt": "Northern Timber Mill is the sole employer of sawmill technicians in an isolated valley (a monopsony). The valley's labor supply curve is W = 14 + 0.5L (giving marginal resource cost MRC = 14 + L), and the mill's marginal revenue product of labor is MRP_L = 50 − 0.5L, where L is workers and W is dollars per hour.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate the unregulated monopsony's profit-maximizing employment L_m, hourly wage W_m, and marginal resource cost MRC(L_m), along with the competitive labor market benchmark L_c and W_c. Show your work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets MRC = MRP_L (14 + L = 50 − 0.5L) to find L_m = 24 workers and MRC(24) = $38."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Substitutes L_m = 24 into labor supply S_L to obtain monopsony wage W_m = 14 + 0.5(24) = $26/hr."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Sets S_L = MRP_L (14 + 0.5L = 50 − 0.5L) to obtain competitive benchmark L_c = 36 workers and W_c = $32/hr."
+                    }
+                  ],
+                  "answer": "Monopsony: L_m = 24 workers, W_m = $26/hr, MRC = $38/hr. Competitive benchmark: L_c = 36 workers, W_c = $32/hr.",
+                  "steps": [
+                    "Monopsony: 14 + L = 50 − 0.5L → 1.5L = 36 → L_m = 24; MRC(24) = $38; W_m = 14 + 0.5(24) = $26.",
+                    "Competitive: 14 + 0.5L = 50 − 0.5L → L_c = 36; W_c = 14 + 18 = $32."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Draw a correctly labeled graph for Northern Timber Mill showing S_L, MRC, and MRP_L. Label L_m, W_m, MRC(L_m), L_c, and W_c using your values from part (a), and shade the deadweight loss (DWL) triangle. Calculate the exact dollar value of DWL per hour.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws upward-sloping S_L, steeper MRC strictly above S_L, and downward-sloping MRP_L with L_m = 24, W_m = $26, MRC = $38, L_c = 36, and W_c = $32 accurately marked."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shades the DWL triangle with vertices (24, 26), (24, 38), and (36, 32)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates DWL = 0.5 × ($38 − $26) × (36 − 24) = 0.5 × $12 × 12 = $72 per hour."
+                    }
+                  ],
+                  "answer": "Graph with S_L, MRC above S_L, MRP_L, and shaded DWL triangle pointing right to (36, $32) (see answer figure). Hourly DWL = $72.",
+                  "steps": [
+                    "Plot S_L, MRC, MRP_L and locate (24, 26), (24, 38), (36, 32).",
+                    "Compute DWL = 0.5 × ($38 − $26) × (36 − 24) = $72/hr."
+                  ],
+                  "answerFigureIds": [
+                    "mic-fr-factor-markets-and-market-failure-f1"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Now suppose the state establishes a binding minimum wage of $30 per hour (shown as W_min on your graph). Determine the mill's new profit-maximizing employment and explain why employment increases rather than decreases.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates new employment along S_L at $30: 14 + 0.5L = 30 → L = 32 workers (an increase of 8 workers), noting MRP_L(32) = $34 > $30."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the $30 minimum wage flattens effective MRC at $30 up to L = 32 (below the unregulated MRC of $38), making hiring workers 25 through 32 profitable."
+                    }
+                  ],
+                  "answer": "Employment increases by 8 workers, from 24 to 32 workers. At $30/hr, MRC becomes horizontal at $30 up to the 32 workers willing to supply labor (and MRP_L(32) = $34 > $30), so the mill hires all 32 available workers.",
+                  "steps": [
+                    "Find S_L at $30: 14 + 0.5L = 30 → L_sup = 32; check MRP_L(32) = 50 − 16 = $34 > $30.",
+                    "Because W_min ($30) < unregulated MRC ($38), flattening MRC expands hiring from 24 to 32."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "At a separate competitive plant, Northern Timber Mill buys lumber at a competitive price and hires sawmill labor ($30/hr, MP_L = 15 boards) and hydraulic saws ($60/hr, MP_K = 42 boards). State whether this combination minimizes cost, and specify which input to increase and which to decrease.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes MP_L/P_L = 15/$30 = 0.50 boards/$ and MP_K/P_K = 42/$60 = 0.70 boards/$ and concludes cost is NOT minimized."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recommends using MORE hydraulic saws (capital) and LESS sawmill labor until MP_L/P_L = MP_K/P_K."
+                    }
+                  ],
+                  "answer": "No, cost is not minimized because MP_K/P_K = 42/$60 = 0.70 boards/$ exceeds MP_L/P_L = 15/$30 = 0.50 boards/$. The mill should use more hydraulic saws and less labor.",
+                  "steps": [
+                    "Compare MP/P: labor = 15/30 = 0.50 vs. saws = 42/60 = 0.70 → shift spending from labor to saws."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-fr-factor-markets-and-market-failure-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.6.EXTERNALITIES_PIGOUVIAN_POLICY",
+                "MIC.6.ANTITRUST_REGULATION_INFO"
+              ],
+              "prompt": "Coal-fired brick kilns emit particulate soot that damages nearby neighborhoods, creating a negative production externality. In the regional brick market (quantity in pallets per day, price in dollars per pallet), MPB = MSB = 75 − Q, MPC = 15 + Q, and MSC = 35 + Q.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled graph showing MPB = MSB, MPC, and MSC. Identify Q_m, P_m, Q_s, P_s, and shade the deadweight loss (DWL) triangle.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws MPB = MSB, MPC, and MSC $20 above MPC, labeling Q_m = 30, P_m = $45 and Q_s = 20, P_s = $55."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shades the DWL triangle pointing leftward toward Q_s = 20 with vertices (20, 55), (30, 45), and (30, 65)."
+                    }
+                  ],
+                  "answer": "Market equilibrium: Q_m = 30, P_m = $45; Social optimum: Q_s = 20, P_s = $55; DWL triangle shaded between Q = 20 and Q = 30 pointing to (20, $55) (see answer figure).",
+                  "steps": [
+                    "MPB = MPC: 75 − Q = 15 + Q → Q_m = 30, P_m = $45.",
+                    "MSB = MSC: 75 − Q = 35 + Q → Q_s = 20, P_s = $55; MSC(30) = $65."
+                  ],
+                  "answerFigureIds": [
+                    "mic-fr-factor-markets-and-market-failure-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the unregulated deadweight loss and state the exact per-pallet Pigouvian tax required to restore allocative efficiency.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates DWL = 0.5 × ($65 − $45) × (30 − 20) = $100."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the required Pigouvian tax is $20 per pallet (equal to marginal external cost MSC − MPC)."
+                    }
+                  ],
+                  "answer": "Unregulated deadweight loss = $100. A $20 per-pallet Pigouvian tax shifts MPC up to MSC and restores Q_s = 20.",
+                  "steps": [
+                    "MEC = $35 − $15 = $20/pallet → DWL = 0.5 × $20 × 10 = $100; Pigouvian tax = $20/pallet."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why a binding price ceiling set below $45 would worsen market failure in this brick market.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that although a binding ceiling might cut quantity supplied, it fails to align marginal private incentives with MSC, creates a shortage with inefficient rationing, and does not internalize external pollution costs."
+                    }
+                  ],
+                  "answer": "A binding price ceiling below $45 creates a persistent brick shortage and inefficient non-price rationing rather than raising price to $55 (reflecting true marginal social cost) to allocate bricks to the highest-valuation buyers.",
+                  "steps": [
+                    "A ceiling drops price below $45 instead of raising buyer price to $55, misallocating scarce bricks among buyers."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-fr-factor-markets-and-market-failure-fr3",
+              "type": "SHORT",
+              "topics": [
+                "MIC.6.PUBLIC_COMMON_CLUB_GOODS",
+                "MIC.6.INCOME_INEQUALITY_LORENZ_GINI"
+              ],
+              "prompt": "A rural hamlet of three households (A, B, and C) is deciding how many solar streetlights (a pure public good) to install along its single road. Each streetlight has a constant marginal social cost of $40. Individual marginal benefits ($) are below:\n\n| Streetlight | Household A MB | Household B MB | Household C MB |\n| --- | --- | --- | --- |\n| 1st | $30 | $25 | $20 |\n| 2nd | $22 | $18 | $15 |\n| 3rd | $14 | $11 | $10 |\n| 4th | $6 | $4 | $5 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why streetlights are a pure public good, compute the marginal social benefit (MSB) of each streetlight by vertical summation, and find the socially optimal number of streetlights.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies streetlights as non-rivalrous and non-excludable (pure public good) and vertically sums MBs to get MSB = $75 (1st), $55 (2nd), $35 (3rd), and $15 (4th)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 2 streetlights as socially optimal because MSB_2 ($55) ≥ MSC ($40) while MSB_3 ($35) < MSC ($40)."
+                    }
+                  ],
+                  "answer": "Streetlights are non-rivalrous and non-excludable. Vertical summation gives MSB = $75, $55, $35, $15. Optimal quantity is 2 streetlights (MSB_2 = $55 ≥ $40 > MSB_3 = $35).",
+                  "steps": [
+                    "Sum across rows (vertical summation): 1st = $75, 2nd = $55, 3rd = $35, 4th = $15.",
+                    "Install while MSB ≥ $40 → 2 streetlights."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain why voluntary private provision would likely result in ZERO streetlights being installed.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Notes that no individual household's private MB exceeds the $40 cost of even the 1st light (max $30 < $40) AND non-excludability creates a free-rider incentive to wait for neighbors to pay."
+                    }
+                  ],
+                  "answer": "No single household values the 1st streetlight at $40 (the highest individual MB is $30), and non-excludability creates a free-rider problem where each household withholds payment hoping neighbors fund the lights.",
+                  "steps": [
+                    "Individual MBs ($30, $25, $20) are each below $40, and non-excludability triggers free riding."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Suppose the hamlet funds the 2 streetlights ($80 total) by taxing Household A ($100,000 income) $50, Household B ($50,000 income) $20, and Household C ($25,000 income) $10. Calculate each household's average tax rate and classify this tax structure (progressive, proportional, or regressive).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes average tax rates: Household A = 0.05%, Household B = 0.04%, Household C = 0.04% (or $50/$100k = 0.0005 vs. $20/$50k = 0.0004 and $10/$25k = 0.0004)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Classifies the structure as progressive (specifically progressive between B/C and A) because the highest-income household pays a higher share of income (0.05%) than lower-income households (0.04%)."
+                    }
+                  ],
+                  "answer": "Average tax rates: A = $50/$100,000 = 0.05%, B = $20/$50,000 = 0.04%, C = $10/$25,000 = 0.04%. Because the average tax rate rises at the highest income bracket (0.05% > 0.04%), the tax structure is progressive.",
+                  "steps": [
+                    "A: 50/100,000 = 0.05%; B: 20/50,000 = 0.04%; C: 10/25,000 = 0.04%.",
+                    "Rising share of income paid in tax at higher income → progressive."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

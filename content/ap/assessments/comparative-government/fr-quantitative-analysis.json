@@ -1,0 +1,314 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-quantitative-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Quantitative Analysis (QA)",
+  "author": "cgov-fr-author",
+  "directions": "This workshop contains 3 Quantitative Analysis (QA) free-response questions (5 raw points each, 20 minutes per question, 60 minutes total). No calculator is permitted. Always read axes and units carefully, report exact numerical differences before explaining political causes, and evaluate methodological limits honestly. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "cgov-fr-quantitative-analysis-f1",
+      "alt": "Grouped bar chart of a Comparative Practice Dataset comparing Urban Districts (%) and Rural Districts (%) voter turnout in national elections across five core countries: UK 58% and 64%, Mexico 63% and 57%, Nigeria 24% and 32%, Iran 32% and 54%, and Russia 54% and 74%.",
+      "caption": "Comparative Practice Dataset: Urban versus rural voter turnout in national elections."
+    },
+    {
+      "id": "cgov-fr-quantitative-analysis-f2",
+      "alt": "Multi-line chart of a Comparative Practice Dataset plotting Average Annual Real GDP per Capita Growth (5-year averages, %) across 2002, 2008, 2016, and 2022 periods for four countries: China 8.6, 9.4, 6.2, 4.4; Russia 6.4, 3.2, 0.8, 1.6; Mexico 0.8, 0.4, 1.4, 1.2; Nigeria 5.2, 4.0, −0.6, 0.4.",
+      "caption": "Comparative Practice Dataset: Average annual real GDP per capita growth (2000–2024)."
+    },
+    {
+      "id": "cgov-fr-quantitative-analysis-f3",
+      "alt": "Scatterplot with upward dashed trend line plotting Judicial Independence Index (0–100) on x-axis against Foreign Investor Property-Rights Confidence (0–100) on y-axis across six core countries: UK (88, 86), Mexico (54, 58), Nigeria (46, 44), China (20, 56), Russia (16, 26), and Iran (12, 20).",
+      "caption": "Comparative Practice Dataset: Judicial independence versus foreign investor property-rights confidence."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer all three Quantitative Analysis questions (5 points each; suggested pace 20 minutes per question). Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-fr-quantitative-analysis-fr1",
+              "type": "QA",
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "prompt": "Refer to the grouped bar chart showing the Comparative Practice Dataset—Urban versus Rural Voter Turnout (%) in National Elections across five core countries—to answer parts (a)–(e).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the country with the highest Rural District voter turnout (%) AND the country where Urban District turnout exceeds Rural District turnout.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies Russia (74% rural turnout) AND Mexico (63% urban vs. 57% rural, the only country where urban exceeds rural)."
+                    }
+                  ],
+                  "answer": "Russia has the highest rural voter turnout (74%), and Mexico is the only country plotted where urban turnout (63%) exceeds rural turnout (57%).",
+                  "steps": [
+                    "Scan dark bars for max (Russia, 74%) and compare paired light vs. dark bars to find Mexico (63% > 57%)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the urban-to-rural turnout gap (Rural minus Urban) in Iran AND in Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately calculates Iran: 54% − 32% = +22 percentage points higher in rural districts, AND Russia: 74% − 54% = +20 percentage points higher in rural districts."
+                    }
+                  ],
+                  "answer": "In Iran, rural turnout (54%) exceeds urban turnout (32%) by 22 percentage points. In Russia, rural turnout (74%) exceeds urban turnout (54%) by 20 percentage points.",
+                  "steps": [
+                    "Compute 54 − 32 = 22 pct pts for Iran and 74 − 54 = 20 pct pts for Russia."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how the urban-rural turnout pattern in authoritarian Iran and Russia compares with democratic UK and Mexico in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes clearly that authoritarian Iran (+22 pct pts) and Russia (+20 pct pts) display very large rural-over-urban turnout gaps, whereas democratic UK (+6 pct pts) and Mexico (−6 pct pts) show much narrower gaps (6 percentage points) between urban and rural districts."
+                    }
+                  ],
+                  "answer": "Iran (+22 percentage points) and Russia (+20 percentage points) exhibit steep rural-over-urban turnout gaps, whereas the democratic United Kingdom (+6 percentage points) and Mexico (−6 percentage points, urban higher) show much smaller, balanced 6-point urban-rural differences.",
+                  "steps": [
+                    "Contrast the large 20–22 pct-pt rural skew in Iran/Russia against the tight 6 pct-pt gaps in UK/Mexico."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one political mechanism that helps produce the wide rural-over-urban turnout gap observed in either Iran or Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains an accurate country-specific mechanism—e.g., in Iran, disillusioned urban youth boycott vetted elections after Guardian Council disqualifications while rural/conservative networks mobilize higher turnout; OR in Russia, state administrative mobilization, employer pressure, and patronage in rural republics/regions produce far higher reported turnout than in more skeptical large cities like Moscow and St. Petersburg."
+                    }
+                  ],
+                  "answer": "In Russia, regional governors and public-sector employers in rural districts rely heavily on administrative mobilization and patronage pressure to deliver high turnout for United Russia and the Kremlin, whereas voters in major cities like Moscow show greater political skepticism and lower mobilization (similarly, in Iran, urban reform-minded voters often abstain after Guardian Council disqualifications while rural conservative turnout remains higher).",
+                  "steps": [
+                    "Link rural administrative mobilization/patronage OR urban reformist abstention directly to the 20–22 point gap."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain why Nigeria's low turnout across both urban (24%) and rural (32%) districts does NOT necessarily indicate a lack of political competition or civic interest.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains accurately that low Nigerian turnout reflects practical barriers—such as polling-station logistics, security concerns, electoral skepticism/vote-buying frustration, and bloated voter rolls—while Nigeria still maintains vigorous multiparty competition (APC, PDP, Labour Party) and active civic/religious participation."
+                    }
+                  ],
+                  "answer": "Nigeria's low recorded turnout (24% urban, 32% rural) stems heavily from polling logistics, security fears, voter-registry inflation, and distrust over vote-buying—yet Nigeria still features intense multiparty competition and active civic and youth engagement outside the ballot box.",
+                  "steps": [
+                    "Distinguish turnout barriers (logistics, insecurity, voter-roll accuracy) from absence of democratic competition."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "cgov-fr-quantitative-analysis-f1"
+              ]
+            },
+            {
+              "id": "cgov-fr-quantitative-analysis-fr2",
+              "type": "QA",
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "prompt": "Refer to the line chart showing the Comparative Practice Dataset—Average Annual Real GDP per Capita Growth (5-Year Period Averages, %) from 2000 to 2024 across China, Russia, Mexico, and Nigeria—to answer parts (a)–(e).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the country with the highest single period growth rate AND the only country to record a negative 5-year average real GDP per capita growth rate in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies China (9.4% in the 2008 period) as highest AND Nigeria (−0.6% in the 2016 period) as the only negative growth rate."
+                    }
+                  ],
+                  "answer": "China recorded the highest single period average real GDP per capita growth (9.4% in the 2008 period), and Nigeria recorded the only negative average (−0.6% in the 2016 period).",
+                  "steps": [
+                    "Locate peak value (China, 9.4% at 2008) and any point below 0% (Nigeria, −0.6% at 2016)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the decline in China's average annual real GDP per capita growth rate from its 2008 peak (9.4%) to the 2022 period (4.4%), AND calculate the drop in Nigeria's rate from 2002 (5.2%) to 2016 (−0.6%).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately computes China: 9.4% − 4.4% = 5.0 percentage points decline, AND Nigeria: 5.2% − (−0.6%) = 5.8 percentage points decline."
+                    }
+                  ],
+                  "answer": "China's average annual growth slowed by 9.4 − 4.4 = 5.0 percentage points from 2008 to 2022. Nigeria's growth dropped by 5.2 − (−0.6) = 5.8 percentage points from 2002 to 2016.",
+                  "steps": [
+                    "Compute 9.4 − 4.4 = 5.0 pct pts and 5.2 − (−0.6) = 5.8 pct pts (careful with negative subtraction!)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how Mexico's trajectory across the four periods differs from the trajectories of both China and Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes clearly that Mexico remained consistently low and stable within a narrow band (0.4% to 1.4%), whereas China began very high (8.6%–9.4%) before moderating downward to 4.4% and Russia began strong (6.4%) before dropping sharply to 0.8%–1.6%."
+                    }
+                  ],
+                  "answer": "Mexico experienced modest, steady per-capita growth within a tight 0.4%–1.4% band across all four periods, whereas both China (falling from 9.4% to 4.4%) and Russia (falling from 6.4% to 0.8%–1.6%) began with rapid 2000s booms followed by steep decelerations.",
+                  "steps": [
+                    "Contrast Mexico's flat low-variance band (0.4%–1.4%) with China's high-to-moderate decline and Russia's boom-to-slowdown drop."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one political-economy factor accounting for EITHER China's deceleration from 9.4% to 4.4% OR Nigeria's plunge to −0.6% in the 2016 period.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains an accurate country-specific mechanism—e.g., for China: maturing middle-income economy, shrinking/aging labor force, local-government/property debt, and external trade tariffs slowing catch-up growth; OR for Nigeria: the 2014–2016 global crude-oil price crash slashing hydrocarbon export revenues while rapid population growth outpaced total GDP."
+                    }
+                  ],
+                  "answer": "Nigeria's drop to −0.6% real GDP per capita growth in the 2016 period reflects classic rentier vulnerability: a sharp collapse in global crude-oil prices slashed export earnings and government budgets while rapid population growth outstripped slow non-oil output.",
+                  "steps": [
+                    "Connect China's aging/debt/maturing-economy shift OR Nigeria's oil-price crash + rapid population growth directly to per-capita GDP."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain how sustained slower real GDP per capita growth (such as China moving from 9.4% to 4.4% or Russia dropping from 6.4% to 1.6%) affects performance legitimacy in authoritarian regimes.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly that authoritarian regimes relying heavily on output/performance legitimacy (rising living standards and jobs) face heightened youth unemployment, middle-class frustration, and pressure to pivot toward nationalism, tighter censorship, or targeted welfare to preserve stability."
+                    }
+                  ],
+                  "answer": "Because authoritarian regimes like China and Russia lean heavily on economic performance legitimacy rather than free elections, slower per-capita income growth reduces job opportunities and household optimism—prompting leaders to lean more heavily on nationalist appeals, targeted welfare, and stricter information control to maintain regime stability.",
+                  "steps": [
+                    "Connect slower income growth → weakened performance legitimacy → greater reliance on nationalism, welfare buffers, or coercion."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "cgov-fr-quantitative-analysis-f2"
+              ]
+            },
+            {
+              "id": "cgov-fr-quantitative-analysis-fr3",
+              "type": "QA",
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW",
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "prompt": "Refer to the scatterplot showing the Comparative Practice Dataset—Judicial Independence Index (0–100) on the x-axis versus Foreign Investor Property-Rights Confidence (0–100) on the y-axis across all six core countries—to answer parts (a)–(e).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the country scoring highest on BOTH indices AND the country scoring lowest on BOTH indices in the scatterplot.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the United Kingdom (88 judicial independence, 86 property-rights confidence) as highest on both AND Iran (12 judicial independence, 20 property-rights confidence) as lowest on both."
+                    }
+                  ],
+                  "answer": "The United Kingdom scores highest on both indices (88 judicial independence, 86 property-rights confidence), and Iran scores lowest on both (12 judicial independence, 20 property-rights confidence).",
+                  "steps": [
+                    "Read top-right anchor (UK: 88, 86) and bottom-left anchor (Iran: 12, 20)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the gap in Property-Rights Confidence between China (56) and Russia (26), AND compare that with their small gap in Judicial Independence (20 vs. 16).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately calculates Property-Rights Confidence gap = 56 − 26 = 30 points higher for China, versus a Judicial Independence gap of only 20 − 16 = 4 points."
+                    }
+                  ],
+                  "answer": "China outscores Russia by 56 − 26 = 30 points in Foreign Investor Property-Rights Confidence despite scoring only 20 − 16 = 4 points higher in Judicial Independence.",
+                  "steps": [
+                    "Compute 56 − 26 = 30 pts and 20 − 16 = 4 pts cleanly."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe the overall relationship shown by the scatterplot and dashed trend line, and identify which country stands out as the largest positive outlier above the trend.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a strong positive association (higher judicial independence generally corresponds to higher investor property-rights confidence, from Iran 12/20 and Russia 16/26 up to Mexico 54/58 and UK 88/86) AND identifies China (20 judicial independence, 56 property-rights confidence) as the prominent outlier well above the trend line."
+                    }
+                  ],
+                  "answer": "Overall, the scatterplot displays a strong positive relationship—countries with more independent courts generally inspire much greater investor confidence in property rights. However, China (20 judicial independence, 56 property-rights confidence) stands out markedly above the trend line compared with Russia (16, 26) and Iran (12, 20).",
+                  "steps": [
+                    "State positive relationship + identify China (20, 56) as the standout upward outlier."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why China achieves moderate investor property-rights confidence (56) despite low overall judicial independence (20).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains accurately that China built specialized commercial courts, predictable contract enforcement inside coastal Special Economic Zones/WTO frameworks, and strong state commitment to manufacturing investment—offering business predictability in routine commercial cases even while keeping politically sensitive cases strictly under CCP control."
+                    }
+                  ],
+                  "answer": "Although China's courts lack independence in political cases under CCP oversight, Beijing established specialized commercial and intellectual-property tribunals, SEZ investment guarantees, and WTO-aligned contract rules that give foreign manufacturers predictable business enforcement in non-political disputes.",
+                  "steps": [
+                    "Distinguish commercial/contract predictability in SEZs from political judicial subordination under CCP rule."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain why independent judicial review and rule of law matter economically for a democratic developing state such as Mexico or Nigeria.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly that independent courts enforcing contracts, impartial arbitration, and transparent regulatory rules lower expropriation and corruption risk—attracting long-term FDI and domestic business investment—whereas weak judicial enforcement or politicized court changes raise investor uncertainty."
+                    }
+                  ],
+                  "answer": "In Mexico or Nigeria, independent courts that impartially enforce contracts, protect private assets from arbitrary seizure, and check regulatory overreach lower risk premiums for domestic and foreign investors—directly supporting job-creating capital inflows and long-term economic development.",
+                  "steps": [
+                    "Connect independent contract/regulatory enforcement directly to lower investment risk and stronger long-term capital inflows."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "cgov-fr-quantitative-analysis-f3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

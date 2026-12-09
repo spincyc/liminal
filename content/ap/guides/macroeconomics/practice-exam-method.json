@@ -1,0 +1,114 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "mac-author",
+  "summary": "How to simulate May 2027 testing conditions with Practice exam A and B, score raw points accurately without converting to the 1–5 scale, rework misses cold before reading solutions, and route every error to targeted unit reviews and FR workshops.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "simulation",
+      "title": "Simulate exam conditions cleanly",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A practice exam yields useful diagnostic evidence only when taken under realistic timing and tool constraints. Use only a basic four-function calculator, keep all formula notes out of sight, and work on paper for Section II so you practice drawing crisp labeled graphs by hand."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Set a 70-minute timer for Section I (60 five-choice questions). Put a small star next to any item where you guessed between two options.",
+            "Take a 10-minute break, then set a 60-minute timer for Section II: use the first 10 minutes strictly to read all three prompts and sketch shift arrows on scratch paper, then write for 50 minutes (25 min Long + 12.5 min per Short).",
+            "Before opening the answer key, estimate your raw total out of 60 MC and 20 FR points so you calibrate your confidence.",
+            "Score Section I strictly (1 point each) and score Section II honestly against every atomic rubric row — award zero points for unlabeled axes or skipped causal links.",
+            "Before reading full explanations on missed questions, rework each missed MC item and redraw each missed FR graph completely cold on blank paper."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Raw points only — never guess a 1–5 AP® score conversion",
+          "text": "Liminal practice exams track raw points by section (out of 60 MC and 20 FR) and by unit (Units 1–6). Comparing raw unit accuracy between Form A and Form B reveals exact content gaps; do not convert practice totals to a 1–5 score."
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Route every error cause to an exact next action",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Action routing table for your practice-exam error log.",
+          "head": [
+            "Error cause",
+            "Example symptom",
+            "Exact follow-up task"
+          ],
+          "rows": [
+            [
+              "Formula memory lapse",
+              "Inverted GDP deflator or used spending multiplier for a tax cut",
+              "Drill the formulas table in Key Graphs & Formulas and complete Unit 2 or Unit 3 recall checks cold."
+            ],
+            [
+              "Regime confusion (Unit 4)",
+              "Used open-market operations on an ample-reserves graph",
+              "Work Unit 4 review checks and complete the Money, Banking & Monetary Policy FR workshop."
+            ],
+            [
+              "Axis or shift error",
+              "Labeled AD-AS axes P and Q, or shifted SRPC on an AD shock",
+              "Redraw all seven core graphs from blank paper and complete the corresponding FR workshop."
+            ],
+            [
+              "Skipped causal link",
+              "Jumped from deficit to currency appreciation without real interest rates",
+              "Practice model causal sentences in the Free-Response Writing guide and Open Economy workshop."
+            ],
+            [
+              "Pacing overrun",
+              "Rushed the last 10 MC items or left Short FR3 unfinished",
+              "Run two timed 23-minute Mixed sets back-to-back to lock in 70-second MC rhythm."
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-practice-exam-method-c1",
+          "prompt": "After scoring Practice exam A, you find you earned 11/13 on Unit 3, 5/12 on Unit 4 (mostly missing ample-reserves and T-account items), and lost 3 FR points for missing FX axis labels. What should your next three study sessions target instead of rereading the entire textbook?",
+          "hint": "Match each specific weakness to its targeted unit review and workshop set.",
+          "answer": "Session 1: Work Unit 4 review checks cold (banking T-accounts, money multiplier, ample-reserves reserve market). Session 2: Complete the Money, Banking, and Monetary Policy FR workshop timed at 60 minutes. Session 3: Drill FX axis labels and causal chains in Unit 6 review and Mixed set 2 before taking Practice exam B.",
+          "steps": [
+            "Prioritize the highest-leverage deficit first: Unit 4 (5/12 = 42%) carries 18–23% of Section I.",
+            "Fix mechanical FR label leaks (FX vertical ratio vs. horizontal currency) through targeted graphing practice.",
+            "Verify improvement under exam timing on Practice exam B ten days to two weeks before exam day."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Score Practice exam A with the answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B (fresh form)",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Review Mixed set 3 (23 min)",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

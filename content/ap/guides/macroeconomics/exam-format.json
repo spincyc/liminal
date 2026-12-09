@@ -1,0 +1,195 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "mac-author",
+  "summary": "May 2027 hybrid-digital AP® Macroeconomics Exam structure, five-choice A–E pacing for 60 multiple-choice questions in 70 minutes, Long/Short free-response timing in 60 minutes (with 10-minute reading period), four-function calculator rules, and why no formula sheet is supplied.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The May 2027 exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The May 2027 AP® Macroeconomics Exam runs 2 hours 10 minutes (130 minutes total) across six content units. Unlike four-choice STEM exams, AP® Macroeconomics retains five multiple-choice options (A–E) in Section I, which carries two-thirds of exam weight, followed by three graphing and analytical free-response questions in Section II carrying one-third of exam weight."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Macroeconomics Exam structure. Source: College Board's AP® Macroeconomics exam pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Exam weight"
+          ],
+          "rows": [
+            [
+              "Section I, multiple choice",
+              "60 five-choice (A–E) questions",
+              "70",
+              "Four-function only",
+              "66.7%"
+            ],
+            [
+              "Section II, free response",
+              "3 questions (1 Long + 2 Short)",
+              "60 (incl. 10-min reading period)",
+              "Four-function only",
+              "33.3%"
+            ],
+            [
+              "Whole exam",
+              "60 multiple choice, 3 free response",
+              "130 (2 hr 10 min)",
+              "Four-function on both sections",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Delivery is hybrid digital in Bluebook: you answer the 60 five-choice multiple-choice questions inside Bluebook and hand-draw all economic graphs and written explanations in a paper free-response booklet. Liminal practice exams are printable so you can practice sketching graphs on paper.",
+            "Calculator policy: only a basic four-function calculator is permitted on both sections (Bluebook provides a built-in four-function calculator; scientific and graphing calculators are not allowed). Confirm College Board's current calculator policy each fall.",
+            "No formula sheet is provided on exam day. You must recall GDP, deflator, CPI, unemployment, spending/tax/money multipliers, Fisher equation, quantity theory, and Balance of Payments identities from memory.",
+            "Liminal practice exams award 1 raw point per multiple-choice question (60 raw points), 10 raw points for the Long FR, and 5 raw points for each Short FR (20 raw FR points). Raw totals track progress across forms and never convert to the 1–5 AP® scale."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Six-unit exam weighting and Liminal practice-exam Section I counts. Source: College Board's AP® Macroeconomics course overview, checked 2026-12-09.",
+          "head": [
+            "Unit",
+            "Topic scope",
+            "Exam MC weight",
+            "Practice-exam MC count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Basic Economic Concepts",
+              "5–10%",
+              "5 of 60"
+            ],
+            [
+              "Unit 2",
+              "Economic Indicators and the Business Cycle",
+              "12–17%",
+              "9 of 60"
+            ],
+            [
+              "Unit 3",
+              "National Income and Price Determination",
+              "17–27%",
+              "13 of 60"
+            ],
+            [
+              "Unit 4",
+              "Financial Sector",
+              "18–23%",
+              "12 of 60"
+            ],
+            [
+              "Unit 5",
+              "Long-Run Consequences of Stabilization Policies",
+              "20–30%",
+              "14 of 60"
+            ],
+            [
+              "Unit 6",
+              "Open Economy—International Trade and Finance",
+              "10–13%",
+              "7 of 60"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-exam-format-c1",
+          "prompt": "Decide whether each statement about the May 2027 AP® Macroeconomics Exam is true or false, and correct every false one: (a) Section I contains 60 five-choice (A–E) questions in 70 minutes. (b) A graphing calculator is permitted in Section II. (c) Section II includes a 10-minute reading period inside the 60-minute total. (d) College Board supplies a formula reference sheet for multipliers and CPI. (e) Units 3, 4, and 5 together make up more than half of Section I.",
+          "hint": "Check calculator type, reading period inclusion, formula reference policy, and unit weights in the tables above.",
+          "answer": "(a) True. (b) False: only a four-function calculator is permitted; scientific and graphing calculators are prohibited. (c) True. (d) False: no formula sheet is supplied. (e) True: Units 3 (17–27%), 4 (18–23%), and 5 (20–30%) account for roughly two-thirds of Section I.",
+          "steps": [
+            "(a) Section I is 60 five-choice MC questions in 70 minutes (66.7% weight).",
+            "(b) Only a basic four-function calculator is allowed across both sections.",
+            "(c) Section II lasts 60 minutes total, beginning with a 10-minute reading and planning period followed by 50 minutes of writing.",
+            "(d) All macro formulas must be memorized; no formula sheet is provided.",
+            "(e) Units 3, 4, and 5 account for 39 of 60 questions (65%) on each Liminal practice exam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing Section I and Section II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I moves briskly: 70 minutes for 60 five-choice questions leaves 1 minute 10 seconds per question on average. Because five-option stems often test multi-step causal chains or arithmetic, getting stuck for 3 minutes on a single T-account or multiplier item can cost three easy questions near the end."
+        },
+        {
+          "type": "table",
+          "caption": "Recommended timing checkpoints for Section I and Section II.",
+          "head": [
+            "Section / Task",
+            "Average pace",
+            "Checkpoints"
+          ],
+          "rows": [
+            [
+              "Section I: 60 MC (70 min)",
+              "1 min 10 sec per item",
+              "Q20 done by minute 22; Q40 done by minute 45; first pass finished by minute 62; 8 min for flagged items"
+            ],
+            [
+              "Section II: Reading period",
+              "10 min",
+              "Read all 3 FRs, sketch tiny scratch-paper arrows for every graph shift, note ample vs. limited reserves"
+            ],
+            [
+              "Section II: Question 1 (Long)",
+              "25 min writing",
+              "Half of Section II points; spend ~25 min drawing clean, fully labeled graphs and writing causal steps"
+            ],
+            [
+              "Section II: Questions 2 & 3 (Short)",
+              "12.5 min writing each",
+              "One-quarter of Section II points each; do not overrun Question 1 past minute 35 of the 60-minute clock"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 40 minutes polishing the Long FR question and leaving Question 3 half blank.",
+          "fix": "Enforce a hard stop on Question 1 at 35 minutes elapsed (10 min reading + 25 min writing). Every Short FR part awards fast points for clean graphs, quick arithmetic, and concise directional claims."
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice methods for 5-option items",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response graphing and writing rules",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Core graphs and formulas to memorize",
+              "ref": "guide:key-graphs-and-formulas"
+            },
+            {
+              "label": "Take Practice exam A under full timing",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

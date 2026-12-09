@@ -1,0 +1,1495 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B: AP® U.S. Government and Politics",
+  "author": "usgov-exam-author",
+  "directions": "Full-length Form B practice examination aligned with the May 2027 AP® United States Government and Politics format: Section I has 55 four-choice multiple-choice questions (80 minutes, 50% of exam weight), and Section II has 4 free-response questions—Concept Application (3 pts, ~20 min), Quantitative Analysis (4 pts, ~20 min), SCOTUS Comparison (4 pts, ~20 min), and Argument Essay (6 pts, ~40 min)—in 100 minutes (50% of exam weight; 180 minutes total). No calculator is permitted on either section. Record raw points by section and unit only; they are practice tallies, not AP® scores. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "usgov-peb-f1",
+      "alt": "Grouped bar chart of simulated median days to confirmation for U.S. Courts of Appeals nominees across three two-year congressional terms. Same-Party Senate: Term 1 = 95 days, Term 2 = 110 days, Term 3 = 120 days. Opposition-Party Senate: Term 1 = 165 days, Term 2 = 190 days, Term 3 = 215 days.",
+      "caption": "Simulated judicial confirmation dataset: median wait times under same-party versus opposition-party Senate control."
+    },
+    {
+      "id": "usgov-peb-f2",
+      "alt": "Grouped bar chart comparing Electoral Votes and August-to-November presidential campaign visits across six simulated states. Safe states: State A (54 EV, 2 visits), State B (40 EV, 3 visits), State C (28 EV, 1 visit). Competitive swing states: State D (19 EV, 38 visits), State E (15 EV, 32 visits), State F (10 EV, 26 visits).",
+      "caption": "Simulated six-state general-election comparison: Electoral Votes versus candidate campaign visits."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-peb-s1",
+      "title": "Simulated U.S. Courts of Appeals Confirmation Wait Times",
+      "text": "Note: Simulated judicial confirmation dataset created for practice. Values report the median calendar days from presidential nomination to final Senate floor confirmation vote across three representative two-year congressional terms.",
+      "figureIds": [
+        "usgov-peb-f1"
+      ]
+    },
+    {
+      "id": "usgov-peb-s2",
+      "title": "Public-Domain Excerpt: Declaration of Independence (July 4, 1776)",
+      "text": "\"We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.—That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed,—That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government...\""
+    },
+    {
+      "id": "usgov-peb-s3",
+      "title": "Public-Domain Excerpt: Justice Hugo Black Concurrence, New York Times Co. v. United States (1971)",
+      "text": "\"In the First Amendment, the Founding Fathers gave the free press the protection it must have to fulfill its essential role in our democracy. The press was to serve the governed, not the governors. The Government's power to censor the press was abolished so that the press would remain forever free to censure the Government.\""
+    },
+    {
+      "id": "usgov-peb-s4",
+      "title": "Simulated National Survey on Federal Minimum-Wage Policy by Age Cohort",
+      "text": "Note: Simulated public-opinion poll created for practice. Probability survey of n = 950 adult citizens, overall margin of error ±3.2 percentage points at the 95% confidence level.\n\n| Age Cohort | Favor Raising Federal Minimum Wage | Oppose | Unsure |\n| --- | --- | --- | --- |\n| 18–29 | 74% | 21% | 5% |\n| 30–49 | 63% | 31% | 6% |\n| 50–64 | 54% | 40% | 6% |\n| 65+ | 48% | 45% | 7% |"
+    },
+    {
+      "id": "usgov-peb-s5",
+      "title": "Simulated U.S. House Election Results and Campaign Fundraising",
+      "text": "Note: Simulated congressional election dataset created for practice.\n\n| District | Race Type | Winner Spending | Runner-Up Spending | Winning Vote Share |\n| --- | --- | --- | --- | --- |\n| District 1 | Incumbent Running | $2.4M | $0.8M | 62% |\n| District 2 | Incumbent Running | $3.1M | $1.1M | 58% |\n| District 3 | Open Seat (No Incumbent) | $2.9M | $2.8M | 51% |"
+    },
+    {
+      "id": "usgov-peb-s6",
+      "title": "Simulated Six-State Comparison: Electoral Votes vs. General-Election Campaign Visits",
+      "text": "Note: Simulated electoral dataset created for practice. All six states award their presidential electoral votes on a winner-take-all basis. Campaign visits tally combined appearances by both major-party presidential and vice-presidential nominees between August and Election Day.",
+      "figureIds": [
+        "usgov-peb-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 55 questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-peb-mc01",
+              "prompt": "In the Declaration of Independence excerpt, what does Thomas Jefferson assert citizens have the right to do when a government becomes destructive of natural rights?",
+              "choices": [
+                "Petition Parliament for lifetime royal governors",
+                "Alter or abolish that government and institute a new one",
+                "Surrender unalienable rights to ensure domestic tax collection under monarchy",
+                "Appeal to the federal Supreme Court for judicial review"
+              ],
+              "key": "B",
+              "rationale": "Under Enlightenment social-contract theory, whenever any form of government destroys natural rights, the people hold the right to alter or abolish it and establish new governance.",
+              "distractorNotes": {
+                "A": "Jefferson explicitly rejects royal absolutism and asserts the people's sovereign right to replace abusive rule.",
+                "C": "The excerpt holds natural rights unalienable and justifies replacing—not submitting to—tyrannical government.",
+                "D": "No federal Supreme Court existed in 1776; the Declaration appeals to natural law and popular sovereignty."
+              },
+              "topics": [
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ],
+              "stimulusId": "usgov-peb-s2"
+            },
+            {
+              "id": "usgov-peb-mc02",
+              "prompt": "Which later constitutional feature most directly operationalizes the Declaration's principle that governments derive just powers from the consent of the governed?",
+              "choices": [
+                "Lifetime appointment of cabinet officers by governors",
+                "Hereditary succession for seats in the United States Senate across states",
+                "Regular popular elections and state-ratified amendments",
+                "Unilateral taxation by federal executive decrees"
+              ],
+              "key": "C",
+              "rationale": "Recurring popular elections (including House every two years and Seventeenth Amendment Senate elections) and state-ratified amendments ground federal authority in ongoing citizen consent.",
+              "distractorNotes": {
+                "A": "Cabinet officers serve at the president's pleasure and are never appointed for life by governors.",
+                "B": "Article I prohibits titles of nobility and requires elected representation.",
+                "D": "Article I places taxing power strictly in elected representatives in Congress."
+              },
+              "topics": [
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS",
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ],
+              "stimulusId": "usgov-peb-s2"
+            },
+            {
+              "id": "usgov-peb-mc03",
+              "prompt": "Based on the judicial confirmation bar chart, how many more median days did appellate confirmations take under an opposition-party Senate than under a same-party Senate in Term 3?",
+              "choices": [
+                "50 days",
+                "70 days",
+                "80 days",
+                "95 days"
+              ],
+              "key": "D",
+              "rationale": "In Term 3, opposition-party Senate confirmations averaged a median wait of 215 days compared with 120 days under a same-party Senate: 215 − 120 = 95 days.",
+              "distractorNotes": {
+                "A": "Computes the increase in opposition-party wait times from Term 1 (165) to Term 3 (215) rather than the Term 3 gap between parties.",
+                "B": "Computes the Term 1 difference (165 − 95 = 70 days) instead of the Term 3 difference.",
+                "C": "Computes the Term 2 difference (190 − 110 = 80 days) instead of Term 3."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ],
+              "stimulusId": "usgov-peb-s1"
+            },
+            {
+              "id": "usgov-peb-mc04",
+              "prompt": "Which constitutional check directly accounts for the much longer confirmation delays during opposition-party Senates shown across all three terms?",
+              "choices": [
+                "The House Judiciary Committee's sole power to confirm judges",
+                "The Senate's Article II advice-and-consent confirmation power over federal judges",
+                "A constitutional rule barring presidents from naming judges during divided government",
+                "The Supreme Court's authority to veto lower appellate nominees"
+              ],
+              "key": "B",
+              "rationale": "Because federal judicial nominees require Senate confirmation, an opposition-party Senate majority can use Judiciary Committee delays, blue slips, or floor votes to resist a president's ideological picks.",
+              "distractorNotes": {
+                "A": "The House plays no constitutional role in confirming federal judicial nominees; only the Senate confirms.",
+                "C": "Presidents retain full nominating power during divided government, though opposition Senates often slow or reject nominees.",
+                "D": "Sitting Supreme Court justices hold no constitutional veto over presidential appellate nominations."
+              },
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET",
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ],
+              "stimulusId": "usgov-peb-s1"
+            },
+            {
+              "id": "usgov-peb-mc05",
+              "prompt": "Why has the median confirmation time climbed upward from Term 1 to Term 3 even under a same-party Senate (from 95 to 120 days)?",
+              "choices": [
+                "Rising partisan scrutiny and vetting have slowed confirmations.",
+                "The Constitution doubled the Senate confirmation vote threshold to 75 votes.",
+                "Federal circuit courts merged into state courts.",
+                "Presidents stopped nominating lawyers with prior judicial bench experience."
+              ],
+              "key": "A",
+              "rationale": "Heightened ideological polarization, intense outside interest-group lobbying, and minority procedural delays (such as requiring full post-cloture debate hours) have lengthened confirmation timelines even under unified control.",
+              "distractorNotes": {
+                "B": "Senate rules actually lowered judicial confirmation thresholds to a simple majority (51 votes), not 75 votes.",
+                "C": "Federal Courts of Appeals remain completely distinct Article III federal courts.",
+                "D": "Rising confirmation wait times reflect ideological polarization and floor procedural friction, not unqualified nominees."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT",
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ],
+              "stimulusId": "usgov-peb-s1"
+            },
+            {
+              "id": "usgov-peb-mc06",
+              "prompt": "In Justice Hugo Black's concurrence from New York Times Co. v. United States (1971), why does he insist that the First Amendment abolished government power to censor the press?",
+              "choices": [
+                "So private newspapers can pass binding national defense appropriations.",
+                "So federal agencies can classify routine domestic budgets permanently from public view.",
+                "So a free press can expose government deception and inform the governed.",
+                "So journalists may avoid paying federal corporate income taxes."
+              ],
+              "key": "C",
+              "rationale": "Justice Black emphasized that the press was protected so that it could bare the secrets of government and inform the people—serving the governed rather than the governors.",
+              "distractorNotes": {
+                "A": "Press freedom enables scrutiny and public debate; appropriations belong strictly to Congress.",
+                "B": "Black specifically argued against executive secrecy shielding mistakes from citizens.",
+                "D": "Press freedom protects editorial independence against censorship, not exemption from neutral general taxes."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ],
+              "stimulusId": "usgov-peb-s3"
+            },
+            {
+              "id": "usgov-peb-mc07",
+              "prompt": "Which First Amendment legal doctrine did the Supreme Court reinforce in New York Times Co. v. United States (1971) by refusing to enjoin publication of the Pentagon Papers?",
+              "choices": [
+                "The clear-and-present-danger restriction on wartime speeches",
+                "The substantial-disruption standard for public school dress codes",
+                "The exclusionary rule barring unlawfully seized criminal trial evidence",
+                "A heavy constitutional presumption against prior restraint"
+              ],
+              "key": "D",
+              "rationale": "Prior restraint—halting speech or publication before it reaches the public—faces the heaviest presumption against constitutional validity under First Amendment press doctrine.",
+              "distractorNotes": {
+                "A": "Clear and present danger came from Schenck (1919) upholding convictions, whereas Pentagon Papers rejected prior restraint.",
+                "B": "Substantial disruption governs public school student expression under Tinker v. Des Moines (1969).",
+                "C": "The exclusionary rule enforces the Fourth Amendment against unlawful police searches."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ],
+              "stimulusId": "usgov-peb-s3"
+            },
+            {
+              "id": "usgov-peb-mc08",
+              "prompt": "Based on the simulated age-cohort public-opinion table, what is the percentage-point gap between ages 18–29 and ages 65+ in support for raising the federal minimum wage?",
+              "choices": [
+                "11 percentage points",
+                "15 percentage points",
+                "20 percentage points",
+                "26 percentage points"
+              ],
+              "key": "D",
+              "rationale": "Support among ages 18–29 is 74% compared with 48% among ages 65+, a spread of 74% − 48% = 26 percentage points.",
+              "distractorNotes": {
+                "A": "Computes the gap between ages 18–29 (74%) and ages 30–49 (63%) instead of ages 65+ (48%).",
+                "B": "Computes the gap between ages 30–49 (63%) and ages 65+ (48%).",
+                "C": "Computes the gap between ages 18–29 (74%) and ages 50–64 (54%) rather than ages 65+ (48%)."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ],
+              "stimulusId": "usgov-peb-s4"
+            },
+            {
+              "id": "usgov-peb-mc09",
+              "prompt": "Given the ±3.2 percentage-point overall margin of error in the table, which statement about the 65+ age cohort's support for raising the federal minimum wage (48%) is most accurate?",
+              "choices": [
+                "True senior support could sit above or below 50% due to sampling error.",
+                "A clear majority of adults 65+ definitely oppose raising the minimum wage.",
+                "Age has zero statistical relationship with attitudes toward minimum-wage policy.",
+                "Pollsters must discard the 65+ cohort whenever support drops below 50%."
+              ],
+              "key": "A",
+              "rationale": "At 48% with an overall ±3.2% margin of error (and a wider subgroup margin), the confidence interval straddles 50%, preventing a definitive claim that under half of seniors support the policy.",
+              "distractorNotes": {
+                "B": "Because 48% ± 3.2% spans 44.8% to 51.2% (and the 65+ subgroup margin is even wider), true support could exceed 50%.",
+                "C": "Support declines steadily across all four age tiers from 74% down to 48%, showing a clear age gradient.",
+                "D": "Legitimate surveys report all sampled demographic groups transparently regardless of whether support crosses 50%."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA",
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ],
+              "stimulusId": "usgov-peb-s4"
+            },
+            {
+              "id": "usgov-peb-mc10",
+              "prompt": "Based on the simulated U.S. House race table, what pattern best explains why incumbents won both District 1 and District 2 despite facing organized challengers?",
+              "choices": [
+                "Challengers were barred by federal statute from accepting individual donations.",
+                "Incumbents raised roughly triple the funding with high name recognition.",
+                "Both incumbents ran completely unopposed.",
+                "Incumbents automatically received 20% bonus votes under state election rules."
+              ],
+              "key": "B",
+              "rationale": "Incumbents enjoy massive fundraising edges ($2.4M vs. $0.8M and $3.1M vs. $1.1M) plus established constituent recognition, making unseating a House incumbent very difficult.",
+              "distractorNotes": {
+                "A": "Challengers face the exact same individual FEC contribution limits as incumbents; donors simply favor likely winners.",
+                "C": "The table explicitly lists funded challengers who captured 38% and 42% of the vote.",
+                "D": "Every voter's ballot counts equally; incumbents win through fundraising, name recognition, and constituency outreach."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ],
+              "stimulusId": "usgov-peb-s5"
+            },
+            {
+              "id": "usgov-peb-mc11",
+              "prompt": "In District 3 (an open seat with no incumbent), both candidates raised nearly equal funds and the margin narrowed to 2 percentage points. What broader rule of congressional elections does District 3 illustrate?",
+              "choices": [
+                "Open-seat elections are filled by governors.",
+                "Open-seat candidates are banned from receiving Super PAC independent spending.",
+                "Open seats attract stronger candidates, balanced funds, and close races.",
+                "Open-seat races always yield landslide 30-point victories for minor parties."
+              ],
+              "key": "C",
+              "rationale": "Without an incumbent's built-in fundraising and name-recognition shield, open seats draw experienced candidates, heavy party/PAC investment, and the closest general-election competition.",
+              "distractorNotes": {
+                "A": "Open congressional seats are decided by voters in primary and general elections.",
+                "B": "Outside groups and Super PACs actually pour heavy independent spending into competitive open seats.",
+                "D": "District 3 produced a tight 51%–49% contest between major-party candidates, not a minor-party landslide."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ],
+              "stimulusId": "usgov-peb-s5"
+            },
+            {
+              "id": "usgov-peb-mc12",
+              "prompt": "Why did Anti-Federalists in Brutus No. 1 criticize the proposed Constitution's power to lay and collect taxes without state intermediaries?",
+              "choices": [
+                "They preferred British parliamentary tariffs.",
+                "They feared national taxes would starve states of needed revenue.",
+                "They argued only lifetime federal judges should set national tariff schedules.",
+                "They claimed federal taxes violated the Sixteenth Amendment ratified in 1787."
+              ],
+              "key": "B",
+              "rationale": "Brutus argued that concurrent unlimited federal taxation—backed by the Supremacy Clause—would leave states starved of resources needed to sustain independent local governance.",
+              "distractorNotes": {
+                "A": "Anti-Federalists fought for American independence and wanted taxation kept close to state legislatures.",
+                "C": "Brutus deeply distrusted an independent federal judiciary and never wanted judges setting taxes.",
+                "D": "The Sixteenth Amendment (federal income tax) was ratified over a century later in 1913."
+              },
+              "topics": [
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc13",
+              "prompt": "How did Federalist No. 10 define a 'faction' within a free republic?",
+              "choices": [
+                "Citizens united by a passion or interest adverse to rights or public good",
+                "An unconstitutional foreign army occupying coastal port cities during wartime",
+                "A bicameral conference panel reconciling competing federal spending bills",
+                "A state militia mobilized by a governor to enforce local property decrees"
+              ],
+              "key": "A",
+              "rationale": "Madison defines a faction as a number of citizens—whether a majority or minority—actuated by a common impulse of passion or interest adverse to the rights of other citizens or permanent community interests.",
+              "distractorNotes": {
+                "B": "Madison defined factions as internal groups of citizens—majority or minority—motivated by shared political or economic passions.",
+                "C": "Conference committees are formal legislative bodies rather than civic factions.",
+                "D": "Factions are civic or political coalitions driven by shared interests, not state militias."
+              },
+              "topics": [
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST",
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc14",
+              "prompt": "Which weakness of the Articles of Confederation directly prevented the national government from resolving interstate border disputes uniformly?",
+              "choices": [
+                "Excessive presidential executive orders overriding state court charters",
+                "A bicameral Senate vetoed boundary maps.",
+                "Supreme Court judicial review invalidating all state property laws",
+                "No national judiciary existed to resolve interstate disputes."
+              ],
+              "key": "D",
+              "rationale": "Without an independent national judiciary, disputes between states over borders, trade, and debts went unresolved or relied on ad hoc committees with no enforcement power.",
+              "distractorNotes": {
+                "A": "There was no national executive or president under the Articles of Confederation.",
+                "B": "The Articles established a unicameral Congress with no Senate.",
+                "C": "There was no federal Supreme Court under the Articles."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc15",
+              "prompt": "Why did the framers place the power to propose constitutional amendments and ratify them above simple majorities in Article V?",
+              "choices": [
+                "To halt all amendments after the year 1800",
+                "To allow any sitting president to rewrite Article I by executive proclamation",
+                "To ensure constitutional changes reflect broad consensus.",
+                "To require unanimous consent of all fifty state governors before changes pass"
+              ],
+              "key": "C",
+              "rationale": "Requiring two-thirds congressional proposal and three-fourths state ratification balances constitutional stability against the flexibility needed for enduring reforms like the Bill of Rights and suffrage amendments.",
+              "distractorNotes": {
+                "A": "Article V permitted 27 constitutional amendments across American history rather than banning changes.",
+                "B": "The president has zero formal role in proposing or ratifying Article V constitutional amendments.",
+                "D": "Ratification requires three-fourths (38 of 50) of state legislatures or conventions, not unanimous governors."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES",
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc16",
+              "prompt": "Which power is classified as a 'concurrent power' shared simultaneously by both the federal government and state governments under U.S. federalism?",
+              "choices": [
+                "Coining national currency and declaring war",
+                "Levying taxes and establishing court systems",
+                "Negotiating formal treaties with foreign nations",
+                "Issuing state public-school teacher licenses"
+              ],
+              "key": "B",
+              "rationale": "Both federal and state governments collect taxes, borrow funds, build roads, enforce criminal laws, and operate court systems—making them concurrent powers.",
+              "distractorNotes": {
+                "A": "Coining money and declaring war are exclusive enumerated powers of the national government.",
+                "C": "Article I bars states from entering treaties; treaty power is exclusively federal.",
+                "D": "Professional licensing and local schooling are traditional reserved state powers under the Tenth Amendment."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc17",
+              "prompt": "Why is the Supreme Court's ruling in United States v. Lopez (1995) paired with McCulloch v. Maryland (1819) when studying constitutional federalism?",
+              "choices": [
+                "McCulloch broadened implied power while Lopez bounded Commerce reach.",
+                "Both ended congressional railroad oversight.",
+                "Both rulings relied on the Second Amendment to strike down state taxes.",
+                "Lopez overruled McCulloch and eliminated the federal central banking system."
+              ],
+              "key": "A",
+              "rationale": "Together, McCulloch (broadening federal reach via Necessary and Proper + Supremacy) and Lopez (bounding federal reach under the Commerce Clause) illustrate the ongoing constitutional balance of federalism.",
+              "distractorNotes": {
+                "B": "Neither decision touched interstate railroads; McCulloch upheld broad implied powers while Lopez curbed non-economic school-zone regulation.",
+                "C": "McCulloch rested on Necessary & Proper/Supremacy Clauses, and Lopez rested on the Commerce Clause.",
+                "D": "Lopez left McCulloch and federal implied fiscal powers completely intact."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc18",
+              "prompt": "Under Article IV of the U.S. Constitution, what does the Full Faith and Credit Clause require states to do regarding sister states?",
+              "choices": [
+                "Adopt identical income tax brackets everywhere",
+                "Transfer control of municipal police forces to federal cabinet secretaries",
+                "Allow out-of-state residents to vote in local school-board elections",
+                "Honor valid civil records and court judgments of sister states"
+              ],
+              "key": "D",
+              "rationale": "Full Faith and Credit promotes interstate legal unity by ensuring contracts, marriages, driver's licenses, and civil court judgments issued in one state are honored in others.",
+              "distractorNotes": {
+                "A": "States remain completely free to set differing income or sales tax rates.",
+                "B": "Local policing stays a state and municipal reserved power.",
+                "C": "Residency requirements for local voting are permitted and unaffected by Full Faith and Credit."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc19",
+              "prompt": "Which example best illustrates how 'elite democracy' critiques describe decision-making in contemporary American national politics?",
+              "choices": [
+                "Voters approve every federal law by phone.",
+                "Thousands of grassroots parent groups defeat well-funded lobbyists effortlessly.",
+                "Wealthy donors and executives gain outsized access to policymaking.",
+                "State legislatures randomly draw ordinary citizens to serve as cabinet heads."
+              ],
+              "key": "C",
+              "rationale": "Elite democratic theory highlights how concentrated wealth, specialized credentials, and institutional filters allow a small strata of leaders and major donors disproportionate influence over policy outcomes.",
+              "distractorNotes": {
+                "A": "Direct citizen voting on laws describes participatory democracy, not elite concentration.",
+                "B": "Competing civic groups winning policy battles illustrates pluralist democracy rather than elite dominance.",
+                "D": "Random lottery selection of ordinary citizens is the antithesis of elite governance."
+              },
+              "topics": [
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS",
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc20",
+              "prompt": "How does the constitutional apportionment of U.S. House seats differ from the constitutional apportionment of U.S. Senate seats?",
+              "choices": [
+                "House seats stay fixed at eight per state; Senate seats adjust every two years.",
+                "House seats shift by census; every state keeps two senators.",
+                "Both chambers apportion purely by land area.",
+                "Senate seats are awarded strictly to the ten most populous states by census count."
+              ],
+              "key": "B",
+              "rationale": "House seats (capped at 435 by statute) are reapportioned across states after each ten-year census based on population shifts, whereas every state receives exactly two senators.",
+              "distractorNotes": {
+                "A": "Every state has two senators permanently, whereas House seats are reapportioned by population every ten years.",
+                "C": "Neither chamber apportions seats by geographic land area.",
+                "D": "Article I and Article V guarantee equal suffrage of two senators for every single state."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc21",
+              "prompt": "What happens inside the House of Representatives when the House Rules Committee issues a 'closed rule' for a major tax bill?",
+              "choices": [
+                "Debate time is capped and floor amendments are prohibited.",
+                "Cameras are barred from the floor roll call.",
+                "Only U.S. Senators are invited to debate and vote inside the House chamber.",
+                "Any single House member may speak indefinitely to filibuster the tax measure."
+              ],
+              "key": "A",
+              "rationale": "Majority leadership uses the House Rules Committee to issue closed rules that protect carefully negotiated committee bills from hostile or poison-pill floor amendments.",
+              "distractorNotes": {
+                "B": "A closed rule restricts floor amendments, not public observation of House floor debate.",
+                "C": "House floor proceedings are restricted solely to House members.",
+                "D": "House rules prohibit unlimited filibusters; closed rules tighten floor control even further."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc22",
+              "prompt": "Why is 'pork-barrel legislation' (or targeted local earmarks) often attached to broad national infrastructure or defense bills?",
+              "choices": [
+                "The Constitution requires every federal statute to fund at least fifty county bridges.",
+                "Pork-barrel projects bypass House and Senate voting via unilateral agency memos.",
+                "Earmarks automatically reduce total federal budget deficits to zero each October.",
+                "Lawmakers win visible local projects to build bills and aid reelection."
+              ],
+              "key": "D",
+              "rationale": "Directed local funding lets incumbents claim tangible credit with constituents while helping party leaders assemble winning bipartisan coalitions for larger bills.",
+              "distractorNotes": {
+                "A": "No constitutional requirement mandates local projects in national statutes.",
+                "B": "Targeted appropriations are inserted into congressional spending bills voted on by both chambers.",
+                "C": "Local projects represent targeted spending choices rather than deficit elimination."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc23",
+              "prompt": "Which role belongs to majority and minority party 'whips' inside both the House of Representatives and the U.S. Senate?",
+              "choices": [
+                "Presiding over presidential impeachment trials instead of the Chief Justice",
+                "Drafting Supreme Court majority opinions on federal federalism cases",
+                "Counting likely member votes and enforcing party discipline",
+                "Confirming state governors whenever a state experiences a close election"
+              ],
+              "key": "C",
+              "rationale": "Whips serve as the communication link between party leaders and rank-and-file lawmakers, tracking vote counts ahead of roll calls and building party discipline.",
+              "distractorNotes": {
+                "A": "Article I mandates that the Chief Justice of the United States presides over a presidential impeachment trial.",
+                "B": "Party whips are congressional officers with zero role inside the judicial branch.",
+                "D": "State governors are elected by state voters, never confirmed by congressional whips."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc24",
+              "prompt": "Why do presidents frequently prefer issuing an executive order rather than pushing a brand-new statute through Congress during divided government?",
+              "choices": [
+                "Executive orders permanently amend the U.S. Constitution without state consent.",
+                "Orders act quickly without Congress, though successors may revoke them.",
+                "Executive orders remain immune from review.",
+                "Executive orders let presidents levy new federal income taxes unilaterally."
+              ],
+              "key": "B",
+              "rationale": "During legislative gridlock, executive orders let presidents direct executive agencies immediately—trading durability (a future president can rescind them) for speed.",
+              "distractorNotes": {
+                "A": "Executive orders cannot amend the Constitution or contradict valid federal statutes.",
+                "C": "Federal courts routinely strike down executive orders that exceed statutory or constitutional limits.",
+                "D": "Only Congress holds Article I taxing and appropriations power."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc25",
+              "prompt": "Which presidential action requires formal two-thirds Senate ratification under Article II of the Constitution?",
+              "choices": [
+                "Ratifying a binding international treaty with a foreign nation",
+                "Delivering the annual State of the Union address before Congress",
+                "Appointing a White House Chief of Staff to manage daily schedules",
+                "Issuing a federal pardon for a convicted former cabinet officer"
+              ],
+              "key": "A",
+              "rationale": "Article II, Section 2 empowers the president to make treaties provided two-thirds of the Senators present concur—a major legislative check on executive foreign policy.",
+              "distractorNotes": {
+                "B": "The State of the Union requires no Senate vote or ratification.",
+                "C": "White House Office staff are appointed solely by the president without Senate confirmation.",
+                "D": "Federal pardons are unilateral presidential acts requiring no Senate vote."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc26",
+              "prompt": "Under the Twenty-Fifth Amendment, what happens if a sitting president becomes temporarily unable to discharge executive duties during surgery?",
+              "choices": [
+                "The Speaker of the House immediately assumes a new four-year presidential term.",
+                "The Supreme Court holds an emergency nationwide special presidential election.",
+                "The Senate Majority Leader suspends all federal executive agencies until recovery.",
+                "Written presidential notice makes the Vice President Acting President."
+              ],
+              "key": "D",
+              "rationale": "Section 3 of the Twenty-Fifth Amendment provides a clear, voluntary written transfer of executive authority to the Vice President as Acting President until the president declares readiness to resume.",
+              "distractorNotes": {
+                "A": "The Vice President stands first in succession; temporary transfers restore power to the president upon recovery.",
+                "B": "No constitutional provision calls a special midterm presidential election.",
+                "C": "Government continuity is preserved seamlessly via the Vice President serving as Acting President."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc27",
+              "prompt": "In what way does a Supreme Court dissenting opinion matter even though it does not determine the immediate winner of the case?",
+              "choices": [
+                "It legally nullifies the majority opinion inside the dissenting justice's home state.",
+                "It triggers an automatic nationwide ballot referendum overturning the ruling.",
+                "It preserves rival legal reasoning future Courts may adopt later.",
+                "It fines the winning party's attorneys for raising disputed constitutional issues."
+              ],
+              "key": "C",
+              "rationale": "Famous dissents—such as Justice Harlan's lone dissent in Plessy v. Ferguson—often lay the intellectual groundwork for future majorities to overturn flawed precedents.",
+              "distractorNotes": {
+                "A": "The majority opinion binds the entire nation uniformly; dissents carry no immediate binding legal force.",
+                "B": "Dissents do not trigger referendums; overruling requires a future Court decision or Article V amendment.",
+                "D": "Dissents explain legal disagreement respectfully and impose no fines."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc28",
+              "prompt": "How does Congress's authority under Article III to establish and structure lower federal courts act as a check on the judicial branch?",
+              "choices": [
+                "Congress may reduce sitting Supreme Court justices' salaries whenever rulings displease leaders.",
+                "Congress creates lower courts, funds operations, and shapes appellate review.",
+                "Congress reviews and rewrites every federal trial verdict every December.",
+                "Congress appoints all nine Supreme Court justices directly without presidential input."
+              ],
+              "key": "B",
+              "rationale": "While the Constitution establishes one Supreme Court, Article III empowers Congress to create lower federal courts, determine the number of justices, fund court operations, and regulate appellate jurisdiction.",
+              "distractorNotes": {
+                "A": "Article III's Compensation Clause explicitly forbids lowering federal judges' pay while in office.",
+                "C": "Congress cannot overturn specific completed judicial verdicts in individual cases.",
+                "D": "The president nominates all Article III judges; the Senate's role is confirmation."
+              },
+              "topics": [
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT",
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc29",
+              "prompt": "Why are federal bureaucratic agencies often described as possessing 'quasi-judicial' authority in addition to rulemaking?",
+              "choices": [
+                "Agencies hold hearings and levy civil fines for rule violations.",
+                "Agency directors automatically sit on the U.S. Supreme Court every spring term.",
+                "Agencies sentence corporate executives to federal prison without jury trials.",
+                "Agency rulings cannot be appealed to any federal court under any circumstance."
+              ],
+              "key": "A",
+              "rationale": "Agencies such as the SEC, FTC, and EPA use administrative law judges to adjudicate regulatory compliance disputes and levy civil penalties, subject to subsequent federal court review.",
+              "distractorNotes": {
+                "B": "Executive-branch agency heads never sit as Article III Supreme Court justices.",
+                "C": "Criminal imprisonment requires federal prosecution in Article III courts with full Fifth and Sixth Amendment protections.",
+                "D": "Affected parties can appeal final agency adjudications to federal appellate courts."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc30",
+              "prompt": "Which congressional oversight tool involves lawmakers waiting for citizens, journalists, or interest groups to alert committees to an agency scandal rather than constantly auditing every bureau?",
+              "choices": [
+                "Police-patrol oversight",
+                "Budget reconciliation",
+                "Senatorial courtesy",
+                "Fire-alarm oversight"
+              ],
+              "key": "D",
+              "rationale": "Political scientists contrast proactive 'police-patrol' oversight with reactive 'fire-alarm' oversight, where Congress designs open procedures letting affected citizens and groups sound the alarm when agencies err.",
+              "distractorNotes": {
+                "A": "Police-patrol oversight refers to routine, proactive, scheduled committee inspections and audits regardless of complaints.",
+                "B": "Reconciliation is a fast-track Senate fiscal procedure, not a reactive citizen-triggered oversight mechanism.",
+                "C": "Senatorial courtesy involves consulting home-state senators on district-court nominations."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc31",
+              "prompt": "Why is reducing the federal budget deficit politically harder when mandatory entitlement spending accounts for more than 60% of total federal outlays?",
+              "choices": [
+                "Mandatory spending is constitutionally prohibited from ever being amended by Congress.",
+                "Mandatory spending is funded solely by state sales taxes outside congressional reach.",
+                "Cutting entitlements alienates high-turnout seniors, narrowing targets.",
+                "Discretionary spending exceeds 85% of outlays and automatically covers all deficits."
+              ],
+              "key": "C",
+              "rationale": "Because seniors vote at the highest rates and rely on Social Security and Medicare, lawmakers hesitate to cut mandatory formulas, squeezing deficit battles onto a shrinking discretionary slice.",
+              "distractorNotes": {
+                "A": "Congress created Social Security and Medicare by statute and legally CAN amend them, though doing so carries steep electoral risk.",
+                "B": "Federal entitlements are funded through federal payroll taxes and general federal revenues.",
+                "D": "Discretionary spending has shrunk to roughly one-quarter of outlays, not 85%."
+              },
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET",
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc32",
+              "prompt": "When Congress and the president fail to enact annual appropriations bills before the October 1 fiscal-year start, what stopgap measure prevents an immediate government shutdown?",
+              "choices": [
+                "An executive pocket veto activating emergency tariff funds",
+                "A continuing resolution extending prior funding levels temporarily",
+                "A Supreme Court writ of mandamus printing new currency",
+                "A Senate filibuster freezing all mandatory Social Security checks"
+              ],
+              "key": "B",
+              "rationale": "Continuing resolutions (CRs) temporarily keep discretionary agencies open at prior-year funding levels while Congress and the White House negotiate full-year appropriations.",
+              "distractorNotes": {
+                "A": "A pocket veto kills a bill at adjournment rather than funding executive agencies.",
+                "C": "Courts cannot appropriate federal funds; Article I restricts Treasury withdrawals to appropriations made by law.",
+                "D": "Mandatory entitlement checks continue uninterrupted; continuing resolutions cover discretionary appropriations."
+              },
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc33",
+              "prompt": "How does a president's constitutional role as Chief Diplomat interact with Congress's constitutional role in foreign affairs?",
+              "choices": [
+                "Presidents lead diplomacy; Congress funds aid and ratifies treaties.",
+                "The House negotiates bilateral peace treaties while the president votes in Senate hearings.",
+                "State governors appoint foreign ambassadors subject to House Ways and Means votes.",
+                "Congress holds zero constitutional power over foreign aid or defense treaties."
+              ],
+              "key": "A",
+              "rationale": "Foreign policy is an 'invitation to struggle': the president leads diplomacy and negotiates accords, while Congress checks executive foreign policy through appropriations, Senate confirmation, and treaty ratification.",
+              "distractorNotes": {
+                "B": "The president negotiates foreign accords and does not sit or vote inside Senate committee hearings.",
+                "C": "The president nominates ambassadors subject to confirmation by the U.S. Senate.",
+                "D": "Congress controls foreign-aid appropriations, trade tariffs, war declarations, and Senate treaty ratification."
+              },
+              "topics": [
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET",
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc34",
+              "prompt": "Why are 'obscenity,' 'defamation' (libel/slander), and 'true threats' treated differently under First Amendment doctrine than peaceful political criticism?",
+              "choices": [
+                "They are reviewed strictly under the Second Amendment instead of the First.",
+                "They enjoy absolute immunity from both civil lawsuits and criminal prosecution.",
+                "Only federal judges—never state courts—may hear defamation disputes.",
+                "They fall into narrow unprotected speech categories that government may regulate or penalize."
+              ],
+              "key": "D",
+              "rationale": "First Amendment speech freedom is broad but not absolute: historically defined narrow categories such as incitement to imminent lawless action, true threats, fraud, obscenity, and malicious defamation receive no constitutional shield.",
+              "distractorNotes": {
+                "A": "Speech exceptions are defined within First Amendment jurisprudence, not the Second Amendment.",
+                "B": "Unprotected categories lack First Amendment shield against valid civil defamation suits or criminal threat statutes.",
+                "C": "Defamation is predominantly a state tort claim litigated in state courts subject to First Amendment actual-malice limits for public figures."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc35",
+              "prompt": "How did the Supreme Court's decision in Gideon v. Wainwright (1963) reshape the constitutional meaning of the Fourteenth Amendment Due Process Clause?",
+              "choices": [
+                "It held that indigent defendants must represent themselves unless charged with federal treason.",
+                "It eliminated the Fourth Amendment warrant requirement during criminal appeals.",
+                "It confirmed that Sixth Amendment trial counsel is fundamental and binds state felony courts.",
+                "It shifted all criminal defense funding solely onto private charitable foundations."
+              ],
+              "key": "C",
+              "rationale": "By selectively incorporating the Sixth Amendment Assistance of Counsel Clause through the Fourteenth Amendment, Gideon transformed state criminal justice and spurred nationwide public-defender systems.",
+              "distractorNotes": {
+                "A": "Gideon overturned Betts v. Brady precisely to require state-appointed counsel for all indigent felony defendants.",
+                "B": "Gideon expanded Sixth Amendment counsel rights and did not weaken Fourth Amendment warrant rules.",
+                "D": "Gideon placed an affirmative constitutional duty on states to provide public defenders or appointed attorneys."
+              },
+              "topics": [
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS",
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc36",
+              "prompt": "Before McDonald v. Chicago (2010), why did Chicago argue that the Supreme Court's earlier ruling in District of Columbia v. Heller (2008) did not invalidate Chicago's municipal handgun ban?",
+              "choices": [
+                "Chicago claimed the Second Amendment applied solely to federal military bases.",
+                "Heller bound federal D.C. law, leaving state incorporation unsettled.",
+                "Chicago argued that Illinois had never ratified the Fourteenth Amendment in 1868.",
+                "Chicago maintained that municipal mayors are exempt from federal judicial review."
+              ],
+              "key": "B",
+              "rationale": "Because Washington, D.C., is a federal enclave, Heller did not directly settle whether the Second Amendment bound states; McDonald closed that question via Fourteenth Amendment selective incorporation.",
+              "distractorNotes": {
+                "A": "Heller had already recognized an individual self-defense right; Chicago's distinct legal defense centered on non-incorporation against states.",
+                "C": "Once ratified by three-fourths of states, the Fourteenth Amendment binds every state equally.",
+                "D": "Municipalities are subdivisions of state government fully subject to federal constitutional review."
+              },
+              "topics": [
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc37",
+              "prompt": "Under Miranda v. Arizona (1966), which two constitutional triggers must BOTH be present before police are required to issue Miranda warnings to a suspect?",
+              "choices": [
+                "The suspect must be in police custody and subjected to interrogation.",
+                "The suspect must already be convicted and awaiting appellate sentencing.",
+                "The suspect must be stopped for speeding and handed a written parking ticket.",
+                "The suspect must volunteer a spontaneous confession before officers ask any question."
+              ],
+              "key": "A",
+              "rationale": "Miranda safeguards Fifth Amendment self-incrimination rights specifically during the inherently coercive combination of custody (not free to leave) plus active police interrogation.",
+              "distractorNotes": {
+                "B": "Miranda applies before custodial questioning during criminal investigation, well before conviction.",
+                "C": "Brief routine traffic stops without custodial arrest generally do not trigger Miranda interrogation warnings.",
+                "D": "Voluntary unprompted statements made without police interrogation remain admissible even without prior warnings."
+              },
+              "topics": [
+                "USGOV.3.PRIVACY_DEFENDANTS_RIGHTS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc38",
+              "prompt": "Which congressional constitutional power did the Supreme Court uphold in Heart of Atlanta Motel v. United States (1964) to validate Title II of the Civil Rights Act banning racial segregation in private hotels and restaurants?",
+              "choices": [
+                "The Second Amendment individual right to bear arms",
+                "The Eighth Amendment prohibition against excessive fines",
+                "The Third Amendment bar against quartering soldiers",
+                "Congress's Article I Interstate Commerce Clause power"
+              ],
+              "key": "D",
+              "rationale": "Because private motels and restaurants were not state actors under the Fourteenth Amendment, Congress anchored Title II of the 1964 Civil Rights Act in its Commerce Clause authority over interstate travel.",
+              "distractorNotes": {
+                "A": "The Second Amendment has no connection to banning racial discrimination in public accommodations.",
+                "B": "Title II addressed civil-rights access to motels and restaurants serving interstate travelers, not criminal fines.",
+                "C": "Private hospitality nondiscrimination rested on Congress's Commerce Clause power over interstate travel."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS",
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc39",
+              "prompt": "In the conceptual framework of Martin Luther King Jr.'s Letter from Birmingham Jail, why did King reject the argument that civil-rights demonstrators were 'outside agitators' interfering in local municipal affairs?",
+              "choices": [
+                "He claimed municipal police held absolute authority under the Tenth Amendment.",
+                "He argued civil-rights groups should confine protests solely to federal buildings in Washington.",
+                "He emphasized civic interdependence across communities and constitutional brotherhood nationwide.",
+                "He urged Congress to abolish all local city councils across southern states."
+              ],
+              "key": "C",
+              "rationale": "King answered the 'outsider' criticism conceptually by stressing that citizens across the United States share an inescapable civic bond—unchecked injustice in one city threatens constitutional justice everywhere.",
+              "distractorNotes": {
+                "A": "King argued the exact opposite: local ordinances cannot legitimately uphold racial injustice against human dignity and national citizenship.",
+                "B": "King defended direct nonviolent presence wherever racial segregation denied citizens equal rights.",
+                "D": "King sought equal justice and integration within democratic communities rather than abolishing local self-government."
+              },
+              "topics": [
+                "USGOV.3.SOCIAL_MOVEMENTS_LITIGATION"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc40",
+              "prompt": "Why does globalization and rapid digital communication increasingly act as an agent of political socialization alongside family and schools?",
+              "choices": [
+                "Global treaties legally require American teenagers to join European political parties.",
+                "Young citizens encounter global political movements and peers instantly across online networks.",
+                "Digital communication eliminated family influence on party identification completely.",
+                "Federal schools replaced all U.S. civics lessons with international tariff law."
+              ],
+              "key": "B",
+              "rationale": "Cross-border news, international economic shifts, and social media expose citizens—especially younger cohorts—to global norms, civic movements, and ideological frames beyond local communities.",
+              "distractorNotes": {
+                "A": "No international treaty regulates domestic American party affiliation.",
+                "C": "Family remains the strongest early socialization agent; digital media acts as an influential additional channel.",
+                "D": "State and local schools continue to teach U.S. government and constitutional civics."
+              },
+              "topics": [
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc41",
+              "prompt": "Which polling practice best explains why Election Day exit polls can sometimes project statewide outcomes incorrectly if reported prematurely?",
+              "choices": [
+                "Early and mail-in voters often differ politically from evening voters.",
+                "Exit pollsters are legally banned from interviewing anyone over age forty.",
+                "State election boards change candidate names on ballots at noon.",
+                "Exit polls never include any sampling margin of error."
+              ],
+              "key": "A",
+              "rationale": "When mail-in ballots, early in-person votes, and late-day voters lean differently from morning precinct voters, raw early exit-poll snapshots can misstate final tallied counts.",
+              "distractorNotes": {
+                "B": "Exit polls sample voters of all adult ages leaving selected precincts.",
+                "C": "Ballots remain identical throughout Election Day; unrepresentative early waves cause skewed early exit tallies.",
+                "D": "Like all probability surveys, exit polls carry sampling error alongside nonresponse and mail-ballot coverage challenges."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc42",
+              "prompt": "On which policy area would a modern American liberal and a libertarian be MOST likely to agree despite disagreeing sharply over tax policy?",
+              "choices": [
+                "Expanding federal progressive income tax brackets to fund new welfare grants",
+                "Increasing federal regulatory oversight over private energy and tech firms",
+                "Enacting strict government bans on controversial adult speech and films",
+                "Protecting personal privacy and opposing warrantless government surveillance"
+              ],
+              "key": "D",
+              "rationale": "Liberals and libertarians frequently align on civil liberties and personal autonomy—such as Fourth Amendment privacy against surveillance and criminal-justice reform—while clashing on economic intervention.",
+              "distractorNotes": {
+                "A": "Liberals support progressive taxation and social programs, whereas libertarians strongly oppose both.",
+                "B": "Libertarians favor sharp deregulation of private markets, diverging from modern liberals.",
+                "C": "Both modern liberals and libertarians generally oppose government censorship of speech."
+              },
+              "topics": [
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc43",
+              "prompt": "What core claim distinguishes supply-side fiscal theory from demand-side Keynesian fiscal theory?",
+              "choices": [
+                "Supply-siders favor raising business tax rates to finance federal public-works jobs.",
+                "Supply-siders call for replacing the U.S. dollar with state-issued local currencies.",
+                "Supply-siders argue lower marginal tax rates and deregulation expand production and job growth.",
+                "Supply-siders oppose private capital investment in favor of federal factories."
+              ],
+              "key": "C",
+              "rationale": "Supply-side economics focuses on boosting long-run aggregate supply by incentivizing work, savings, and business investment through lower marginal tax rates and lighter regulation.",
+              "distractorNotes": {
+                "A": "Raising taxes to fund public-works stimulus reflects demand-side fiscal expansion, not supply-side theory.",
+                "B": "Supply-side theory operates within the U.S. dollar system, focusing on tax incentives and regulatory relief.",
+                "D": "Supply-side economics champions private capital investment and free enterprise."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc44",
+              "prompt": "How does open-market bond trading by the Federal Reserve alter interest rates and economic activity?",
+              "choices": [
+                "Buying Treasury bonds raises federal income taxes automatically across all states.",
+                "Buying bonds injects reserves to cut rates; selling bonds raises rates.",
+                "Selling Treasury bonds doubles Social Security benefit formulas for retired workers.",
+                "The Federal Reserve buys bonds solely to pay congressional salaries during shutdowns."
+              ],
+              "key": "B",
+              "rationale": "Through open-market operations—its primary monetary tool—the Federal Reserve purchases Treasury securities to expand credit during downturns and sells them to cool inflationary demand.",
+              "distractorNotes": {
+                "A": "Open-market operations adjust bank reserves and interest rates without touching congressional tax rates.",
+                "C": "Social Security formulas are set by federal statute, not Federal Reserve bond sales.",
+                "D": "Open-market operations are monetary tools managing liquidity, inflation, and employment."
+              },
+              "topics": [
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc45",
+              "prompt": "Which constitutional amendment prohibited denying or abridging the right to vote on account of sex in 1920?",
+              "choices": [
+                "The Nineteenth Amendment",
+                "The Fifteenth Amendment",
+                "The Twenty-Fourth Amendment",
+                "The Twenty-Sixth Amendment"
+              ],
+              "key": "A",
+              "rationale": "Following decades of state-level organizing and national advocacy by suffragists, the Nineteenth Amendment guaranteed women the constitutional right to vote nationwide in 1920.",
+              "distractorNotes": {
+                "B": "The Fifteenth Amendment (1870) prohibited voting discrimination based on race, color, or previous servitude.",
+                "C": "The Twenty-Fourth Amendment (1964) abolished poll taxes in federal elections.",
+                "D": "The Twenty-Sixth Amendment (1971) lowered the voting age floor to 18."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc46",
+              "prompt": "A citizen concludes that voting costs little time and supports the candidate whose tax and college-aid plan offers her family the greatest personal benefit. Which voting model best fits?",
+              "choices": [
+                "Habitual party-line voting",
+                "Retrospective punishment voting",
+                "Non-voting civic abstention",
+                "Rational-choice voting"
+              ],
+              "key": "D",
+              "rationale": "Rational-choice theory models voters as self-interested decision-makers who weigh expected policy benefits against participation costs to back the candidate serving their best interests.",
+              "distractorNotes": {
+                "A": "Party-line voting follows longstanding partisan identity automatically rather than calculating personal policy utility.",
+                "B": "Retrospective voting evaluates past incumbent performance rather than weighing expected self-interested policy benefits.",
+                "C": "Abstention means staying home on Election Day rather than casting a calculated ballot."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc47",
+              "prompt": "What happens when a citizen possesses low 'political efficacy'?",
+              "choices": [
+                "The citizen votes twice in both primary and general elections legally.",
+                "The citizen automatically becomes chair of a local county party committee.",
+                "The citizen doubts voting makes a difference and is less likely to participate.",
+                "The citizen loses constitutional First Amendment protection to petition Congress."
+              ],
+              "key": "C",
+              "rationale": "Internal and external political efficacy measure whether citizens feel capable of understanding politics and believe officeholders respond to ordinary voters; low efficacy depresses voter turnout.",
+              "distractorNotes": {
+                "A": "Voting twice in one election is illegal and unrelated to political efficacy.",
+                "B": "Low efficacy reduces civic engagement rather than inspiring party leadership.",
+                "D": "Political efficacy is an attitude about one's influence, not a legal restriction on rights."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc48",
+              "prompt": "Why are American national political parties often described as decentralized coalitions rather than rigid European-style ideological parties?",
+              "choices": [
+                "National party committees are banned from adopting written quadrennial platforms.",
+                "Federalism and state-run primaries let state parties and candidates tailor positions locally.",
+                "Federal statutes require every state party to nominate three rival presidential tickets.",
+                "Members of Congress lose their seats immediately if they disagree with party chairs."
+              ],
+              "key": "B",
+              "rationale": "Because elections are run state by state under federalism and voters choose nominees in primaries, American parties function as decentralized coalitions spanning national, state, and local committees.",
+              "distractorNotes": {
+                "A": "Both major parties draft and ratify detailed national platforms at their conventions every four years.",
+                "C": "Each major party nominates one unified presidential ticket at its national convention.",
+                "D": "Unlike strict parliamentary whips who can expel MPs, U.S. representatives answer to district primary and general voters."
+              },
+              "topics": [
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc49",
+              "prompt": "In presidential nomination contests, how does a party 'caucus' differ from a state-run 'primary election'?",
+              "choices": [
+                "Caucuses use public local meetings; primaries use secret ballots.",
+                "Caucuses allow online voting for six months; primaries last fifteen minutes.",
+                "Caucuses pick U.S. Supreme Court justices; primaries pick federal cabinet heads.",
+                "Caucuses always yield higher turnout than open primary elections."
+              ],
+              "key": "A",
+              "rationale": "Caucuses are party-run neighborhood gatherings requiring active in-person deliberation and lower overall participation, whereas primaries are state-administered secret-ballot elections.",
+              "distractorNotes": {
+                "B": "Primaries allow quick private voting all day (or early by mail), whereas caucuses demand multi-hour in-person evening attendance.",
+                "C": "Neither caucuses nor primaries select federal judges or cabinet secretaries.",
+                "D": "Because caucuses require substantial evening time and public debate, caucus turnout is consistently much LOWER than primary turnout."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc50",
+              "prompt": "How do 'superdelegates' (unpledged party leaders) inside Democratic national nomination rules differ from pledged convention delegates?",
+              "choices": [
+                "Superdelegates cast electoral votes directly in December instead of state electors.",
+                "Pledged delegates are appointed solely by the Supreme Court Chief Justice.",
+                "Superdelegates outnumber pledged delegates five to one on every convention vote.",
+                "Pledged reflect primary votes; superdelegates are unpledged party leaders."
+              ],
+              "key": "D",
+              "rationale": "Parties created unpledged party-leader delegates to preserve institutional peer review alongside grassroots primary voters, later curbing first-ballot superdelegate influence to boost grassroots legitimacy.",
+              "distractorNotes": {
+                "A": "Superdelegates participate only in party nominating conventions, never in the constitutional Electoral College.",
+                "B": "Pledged delegates are earned proportionally through state primaries and caucuses.",
+                "C": "Pledged delegates make up roughly 85% of convention delegates, and modern party rules restrict superdelegates from voting on a decisive first ballot."
+              },
+              "topics": [
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE",
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc51",
+              "prompt": "Which interest-group category is illustrated by an organization like the League of Women Voters or the Sierra Club advocating for broad non-commercial civic or environmental goals?",
+              "choices": [
+                "A single-industry corporate trade association",
+                "A federal independent regulatory commission",
+                "A public-interest group",
+                "A congressional standing appropriations panel"
+              ],
+              "key": "C",
+              "rationale": "Public-interest groups pursue collective goods—such as clean air, voting access, or consumer safety—that benefit society broadly rather than conferring narrow economic gains solely on their members.",
+              "distractorNotes": {
+                "A": "Corporate trade associations represent specific commercial sectors (such as airlines or automakers) rather than broad non-commercial public goods.",
+                "B": "Regulatory commissions are government agencies, not private voluntary interest groups.",
+                "D": "Standing committees are formal legislative bodies inside Congress."
+              },
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc52",
+              "prompt": "Why do lawmakers and congressional staff often welcome reputable lobbyists into policy discussions despite public skepticism of lobbying?",
+              "choices": [
+                "Lobbyists hold legal power to cast proxy votes on the House floor.",
+                "Lobbyists supply specialized technical data, bill drafts, and feedback on district impacts.",
+                "Lobbyists pay federal lawmakers' personal annual congressional salaries directly.",
+                "House rules forbid committees from holding hearings without ten paid lobbyists."
+              ],
+              "key": "B",
+              "rationale": "Because members of Congress cover dozens of complex technical areas with modest staff sizes, lobbyists act as vital information subsidies—providing policy research, legislative language, and coalition tracking.",
+              "distractorNotes": {
+                "A": "Only elected representatives may cast floor votes; lobbyists provide information and persuasion.",
+                "C": "Congressional salaries are paid from the U.S. Treasury; paying lawmakers directly for votes is illegal bribery.",
+                "D": "Committees freely choose witnesses including agency experts, academics, citizens, and lobbyists."
+              },
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc53",
+              "prompt": "Under Federal Election Commission (FEC) disclosure rules after Citizens United v. FEC (2010), why are certain 501(c)(4) social-welfare advocacy groups sometimes labeled 'dark money' organizations?",
+              "choices": [
+                "They can spend heavily on issue advocacy without publicly disclosing all individual donors.",
+                "They are exempt from First Amendment speech protections during election years.",
+                "They receive secret cash transfers directly from the Federal Reserve Board.",
+                "They operate strictly outside the United States under foreign parliamentary charters."
+              ],
+              "key": "A",
+              "rationale": "Unlike candidate committees and Super PACs—which must file itemized donor lists with the FEC—501(c)(4) nonprofits are not required to disclose donors publicly so long as electoral politics is not their primary purpose.",
+              "distractorNotes": {
+                "B": "Nonprofit advocacy groups enjoy robust First Amendment political speech protections.",
+                "C": "501(c)(4) organizations raise private donations from individuals and firms, not central-bank cash.",
+                "D": "501(c)(4) entities are domestic U.S. tax-exempt nonprofit organizations regulated under the Internal Revenue Code."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc54",
+              "prompt": "Why did the Federal Communications Commission (FCC) repeal of the Fairness Doctrine in 1987 become a turning point in American political media?",
+              "choices": [
+                "Repealing the doctrine banned all political advertisements from local television stations.",
+                "Repealing the doctrine required every newspaper to print identical front-page editorials.",
+                "Repealing the doctrine granted the president power to censor critical evening anchors.",
+                "Ending balanced-airtime rules spurred partisan talk radio and cable."
+              ],
+              "key": "D",
+              "rationale": "Once broadcasters were no longer obligated to devote equal airtime to contrasting views on public controversies, niche ideological talk radio—and later partisan cable news—expanded rapidly.",
+              "distractorNotes": {
+                "A": "Political ads expanded dramatically across broadcast and cable outlets after 1987.",
+                "B": "The Fairness Doctrine applied strictly to licensed broadcast airwaves, never print newspapers.",
+                "C": "Deregulation loosened federal broadcast content obligations rather than expanding presidential censorship."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS"
+              ]
+            },
+            {
+              "id": "usgov-peb-mc55",
+              "prompt": "How can algorithmic social-media curation create 'selective exposure' and lower cross-party civic trust?",
+              "choices": [
+                "Algorithms randomly assign every citizen to read opposing party newsletters daily.",
+                "Social-media firms are constitutionally required to verify every political meme for accuracy.",
+                "Engagement algorithms prioritize outrage-inducing posts confirming users' existing partisan beliefs.",
+                "Online news feeds eliminated all partisan disagreement between Congress and the president."
+              ],
+              "key": "C",
+              "rationale": "Because platforms optimize for clicks and shares, emotionally charged partisan content spreads rapidly within ideologically homogeneous feeds, reinforcing selective exposure and distrust of rival media.",
+              "distractorNotes": {
+                "A": "Engagement-driven feeds tend to reinforce existing user clicks rather than forcing balanced opposing viewpoints.",
+                "B": "Private platforms face no constitutional accuracy mandate under the First Amendment.",
+                "D": "Digital fragmentation and algorithmic amplification have coincided with sharper, not weaker, political polarization."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 100,
+          "calculator": "none",
+          "directions": "Answer all four free-response questions clearly by labeled subpart: Q1 Concept Application (3 pts, ~20 min), Q2 Quantitative Analysis (4 pts, ~20 min), Q3 SCOTUS Comparison (4 pts, ~20 min), and Q4 Argument Essay (6 pts, ~40 min). Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-peb-fr1",
+              "type": "CA",
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES",
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ],
+              "prompt": "A populous western state enacts a strict state tailpipe-emissions rule requiring automakers to sell 65% zero-emission passenger vehicles within its borders by 2032, and eleven other states announce plans to copy that standard under a statutory waiver provision in the federal Clean Air Act. A newly elected president instructs the Environmental Protection Agency (EPA) to revoke the state waiver and impose one uniform, less stringent national standard so automakers face a single nationwide manufacturing rule. The coalition of twelve states immediately files suit in federal court while environmental advocacy groups mobilize grassroots campaigns.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe how the twelve states' adoption of stricter tailpipe rules reflects a key principle of American federalism.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes federalism's division of authority / 'laboratories of democracy' (or reserved state police/health powers), explaining how states can innovate with stricter environmental standards tailored to regional preferences and influence peer states before national adoption."
+                    }
+                  ],
+                  "answer": "The states' action reflects federalism's role as 'laboratories of democracy': operating under reserved state public-health powers and a statutory waiver, one state piloted ambitious clean-vehicle rules that eleven peer states voluntarily chose to emulate rather than waiting for uniform national legislation.",
+                  "steps": [
+                    "Identify federalism / laboratories of democracy.",
+                    "Connect it specifically to states testing and copying stricter tailpipe standards."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the constitutional basis supporting the president's and EPA's claim that a single federal Clean Air standard can override conflicting state rules.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains federal preemption rooted in the Article VI Supremacy Clause combined with Congress's Article I Interstate Commerce Clause power over national automotive markets—meaning a valid federal statute or duly delegated EPA rule overrides conflicting state standards."
+                    }
+                  ],
+                  "answer": "Because passenger vehicles move across interstate markets under Congress's Article I Commerce Clause authority, the Article VI Supremacy Clause allows valid federal Clean Air statutes and properly delegated EPA rules to preempt conflicting state regulations to maintain one uniform national standard.",
+                  "steps": [
+                    "Cite the Supremacy Clause (preemption) and Commerce Clause jurisdiction over national vehicle sales."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one way the federal judiciary or Congress could resolve the dispute described in the scenario.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid institutional resolution—either federal courts using judicial review to determine whether the Clean Air Act permits the EPA to revoke an already granted state waiver (and whether the revocation followed Administrative Procedure Act procedures), OR Congress amending the Clean Air Act to clarify whether states may set stricter emissions standards."
+                    }
+                  ],
+                  "answer": "Federal courts could resolve the lawsuit by examining the text of the Clean Air Act to rule whether the EPA exceeded its statutory authority or acted arbitrarily in revoking the waiver; alternatively, Congress could pass an amendment to the Clean Air Act explicitly clarifying or permanently settling state emissions-waiver authority.",
+                  "steps": [
+                    "Identify judicial statutory review OR congressional statutory amendment as the definitive institutional check."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-peb-fr2",
+              "type": "QA",
+              "stimulusId": "usgov-peb-s6",
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ],
+              "prompt": "Use the bar chart comparing Electoral Votes and August-to-November general-election campaign visits across six states to answer parts (a)–(d).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the state with the most Electoral Votes and the state with the most general-election campaign visits in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies BOTH State A (Safe) as having the most Electoral Votes (54) AND State D (Swing) as having the most campaign visits (38)."
+                    }
+                  ],
+                  "answer": "State A (Safe) holds the most Electoral Votes (54), whereas State D (Swing) received the most campaign visits (38).",
+                  "steps": [
+                    "Check tallest light/dashed bar (Electoral Votes): State A = 54.",
+                    "Check tallest dark bar (Campaign Visits): State D = 38."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compare total Electoral Votes and total campaign visits received by the three Safe states (States A–C) versus the three Swing states (States D–F) using exact totals from the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately calculates totals for both groups: the three Safe states hold 122 Electoral Votes (54 + 40 + 28) yet received only 6 visits (2 + 3 + 1), whereas the three Swing states hold just 44 Electoral Votes (19 + 15 + 10) yet received 96 visits (38 + 32 + 26)—94.1% of all 102 visits."
+                    }
+                  ],
+                  "answer": "The three Safe states combined hold 122 Electoral Votes (54 + 40 + 28) but received only 6 total campaign visits (2 + 3 + 1). By contrast, the three Swing states hold only 44 Electoral Votes (19 + 15 + 10) yet attracted 96 total visits (38 + 32 + 26), representing 94.1% of all 102 visits across the six states.",
+                  "steps": [
+                    "Safe states: 54 + 40 + 28 = 122 EV; 2 + 3 + 1 = 6 visits.",
+                    "Swing states: 19 + 15 + 10 = 44 EV; 38 + 32 + 26 = 96 visits (96 / 102 = 94.1%)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the winner-take-all Electoral College rule used by these states produces the dramatic imbalance in campaign visits shown in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under winner-take-all allocation, winning a state by 1 vote or by 2 million votes awards the exact same bloc of electors—so campaigns rationally skip huge Safe states whose electoral outcomes are already certain (States A–C) and pour visits and ads into close Swing states (States D–F) that decide reaching 270 electoral votes."
+                    }
+                  ],
+                  "answer": "Because winner-take-all rules award 100% of a state's electoral votes to whichever ticket wins a bare statewide plurality, gaining extra votes in already Safe States A, B, or C earns zero additional electors. Rational campaigns therefore concentrate visits almost exclusively in competitive Swing States D, E, and F where narrow persuasion can flip decisive blocks of electoral votes toward 270.",
+                  "steps": [
+                    "Connect winner-take-all electoral allocation directly to zero marginal electoral payoff in Safe states versus high payoff in Swing states."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one effect this campaign pattern may have on voter turnout or federal policy priorities.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a plausible civic consequence—such as higher voter mobilization and turnout in heavily targeted Swing states while Safe-state voters feel ignored (lower efficacy), OR presidential candidates and presidents prioritizing economic/trade policies favored by key Swing-state industries over non-competitive states."
+                    }
+                  ],
+                  "answer": "Intense visits, rallies, and get-out-the-vote drives boost voter awareness and turnout in Swing States D–F while leaving voters in Safe States A–C feeling sidelined, and can also steer presidential policy promises toward regional industries important in battleground states.",
+                  "steps": [
+                    "Link concentrated battleground visits to either turnout/efficacy gaps or policy responsiveness toward swing states."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-peb-fr3",
+              "type": "SCOTUS",
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES",
+                "USGOV.3.SELECTIVE_INCORPORATION_DUE_PROCESS"
+              ],
+              "prompt": "In 1964, a leader of an extremist group invited a local television crew to film a small rally on a private Ohio farm where he made hateful remarks and spoke vaguely about possible future 'revengeance' if federal policies continued. No violence occurred, and no immediate criminal act was urged or planned. Ohio convicted him under a state Criminal Syndicalism statute banning advocacy of crime or violence for political reform. In Brandenburg v. Ohio (1969), the U.S. Supreme Court unanimously reversed the conviction, striking down the Ohio law and holding that government may not punish abstract advocacy of force unless the speech is directed to inciting imminent lawless action and is likely to produce such action.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the constitutional provision common to both Brandenburg v. Ohio (1969) and Schenck v. United States (1919).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the First Amendment Free Speech Clause (applied to Ohio via the Fourteenth Amendment Due Process Clause in Brandenburg)."
+                    }
+                  ],
+                  "answer": "Both Brandenburg v. Ohio (1969) and Schenck v. United States (1919) interpret the First Amendment Free Speech Clause (applied to states through the Fourteenth Amendment in Brandenburg).",
+                  "steps": [
+                    "Name the First Amendment Free Speech Clause."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the Supreme Court's constitutional standard in Brandenburg v. Ohio (1969) differed from its holding and standard in Schenck v. United States (1919).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states Schenck v. United States (1919): the Court upheld Charles Schenck's World War I Espionage Act conviction for anti-draft leaflets, adopting a 'clear and present danger' test that gave government broad latitude to restrict speech posing potential wartime disruption."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly contrasts Schenck with Brandenburg (1969): unlike Schenck, the Brandenburg Court overturned the conviction and replaced broader danger tests with a far more speech-protective two-part standard requiring BOTH intent to incite IMMINENT lawless action AND likelihood of producing it—protecting abstract or vague future advocacy."
+                    }
+                  ],
+                  "answer": "In Schenck v. United States (1919), the Supreme Court upheld convictions for mailing peaceful anti-draft pamphlets during World War I, announcing the 'clear and present danger' standard that allowed government significant room to punish political speech perceived as threatening wartime order. By contrast, in Brandenburg v. Ohio (1969), the Court reached the opposite outcome and sharply narrowed government censorship power: abstract or hateful advocacy of future violence remains protected First Amendment speech unless it is specifically directed to inciting imminent lawless action and is likely to produce that immediate lawless act.",
+                  "steps": [
+                    "State Schenck's holding (upheld Espionage Act conviction) and 'clear and present danger' standard.",
+                    "Contrast explicitly with Brandenburg's opposite outcome (overturned conviction) and strict imminent-lawless-action test."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the constitutional shift from Schenck to Brandenburg affects the balance between individual liberty and public order in modern American politics.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Brandenburg shifts the constitutional balance strongly toward protecting controversial, radical, or unpopular political dissent—limiting government prosecutions for dissent even during crises—while still allowing police to intervene against genuine immediate incitement to violence or true threats."
+                    }
+                  ],
+                  "answer": "Moving from Schenck to Brandenburg shifts the balance firmly toward individual free expression by shielding harsh, unpopular, or radical dissent from prosecution—even in tense political periods—while preserving government authority to halt speech that intentionally sparks immediate, likely violence.",
+                  "steps": [
+                    "Connect Brandenburg's narrow incitement threshold directly to greater liberty for political dissent balanced against immediate public-safety intervention."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-peb-fr4",
+              "type": "ARG",
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING",
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST"
+              ],
+              "prompt": "Thousands of organized interest groups—ranging from labor unions and industry trade associations to environmental and civil-rights organizations—actively lobby Congress, executive agencies, and courts. Develop an argument about whether organized interest groups primarily strengthen American representative democracy by giving citizens diverse channels of participation or primarily undermine democracy by skewing policy toward well-funded elites. Use at least one piece of evidence from one of the following foundational documents: Federalist No. 10, Brutus No. 1, the U.S. Constitution (First Amendment), or Federalist No. 51, plus a second specific piece of evidence from another listed document or course knowledge.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Articulate a defensible claim or thesis responding directly to the prompt and establishing a clear line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States a clear, defensible claim arguing either that interest groups primarily strengthen pluralist democracy OR primarily distort equal representation toward wealthy elites, paired with a specific line of reasoning ('because...')."
+                    }
+                  ],
+                  "answer": "Although interest groups expand channels for civic advocacy, they primarily undermine equal democratic representation because stark disparities in wealth, full-time lobbying staff, and independent Super PAC spending give concentrated economic elites far greater policy influence than ordinary voters.",
+                  "steps": [
+                    "State a clear position (strengthen democracy OR undermine equal representation) with a 'because...' line of reasoning."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Provide two specific, relevant pieces of supporting evidence—at least one grounded in a listed foundational document and a second from another listed document or course knowledge.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately cites one specific piece of evidence from a listed foundational document (e.g., Federalist No. 10's recognition that unequal property distribution generates powerful economic factions seeking to bend policy to their self-interest, OR Brutus No. 1's warning that distant national lawmakers become insulated from ordinary citizens, OR First Amendment petition/association protections)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately develops and applies that foundational-document evidence directly to interest-group influence in U.S. policymaking."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides and accurately describes a second distinct piece of specific evidence from another listed document or course knowledge (e.g., iron triangles / revolving-door access favoring industry trade groups, the free-rider problem weakening broad consumer groups, Citizens United v. FEC [2010] enabling unlimited Super PAC spending, OR amicus curiae / civil-rights litigation expanding minority representation)."
+                    }
+                  ],
+                  "answer": "First, in Federalist No. 10, James Madison observed that the most common and durable source of faction is the various and unequal distribution of property—a dynamic visible today as concentrated corporate trade associations easily fund full-time lobbyists while broad public-interest groups struggle against the free-rider problem. Second, following Citizens United v. FEC (2010), Super PACs and outside groups backed by corporations, unions, and wealthy donors can spend unlimited sums independently in federal elections, reinforcing tight iron triangles among congressional committees, regulatory agencies, and wealthy industry lobbyists.",
+                  "steps": [
+                    "Cite one required foundational document accurately and connect its logic to interest groups.",
+                    "Provide a second concrete piece of course evidence (Citizens United, free-rider asymmetry, iron triangles, or civil-rights/public-interest litigation)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Use an explicit line of reasoning to explain how and why your evidence supports your thesis.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly connects both pieces of evidence back to the thesis, showing clearly why resource inequality and institutional access skew policymaking away from equal citizen representation (or alternatively why rival competing groups safeguard pluralist voice)."
+                    }
+                  ],
+                  "answer": "Together, Madison's insight into property-driven factions and the post-Citizens United surge in uncapped outside spending demonstrate that organized pluralism does not operate on a level playing field: when well-resourced groups dominate committee access and election airtime while ordinary consumers face collective-action barriers, policy outcomes tilt steadily away from equal representation.",
+                  "steps": [
+                    "Synthesize both pieces of evidence into a clear causal argument proving the thesis."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Respond to an opposing or alternate perspective through refutation, concession, or rebuttal.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a strong alternate perspective (e.g., pluralist defenders citing the First Amendment right to petition and Federalist No. 10's competing-factions balance—pointing to groups like the NAACP, AARP, or environmental coalitions giving underrepresented citizens vital leverage through amicus briefs and lobbying) and effectively refutes, rebuts, or qualifies it."
+                    }
+                  ],
+                  "answer": "Pluralist defenders rightly point to the First Amendment right to petition and assemble, noting that civic organizations such as the NAACP Legal Defense Fund, labor unions, and senior-citizen groups have historically given marginalized citizens crucial legal and legislative voice through test-case litigation and amicus briefs. Yet acknowledging these vital civic victories does not erase structural imbalance: outside rare mass-membership coalitions, industry and financial trade associations still outspend public-interest groups by wide margins year after year, ensuring unequal access in everyday committee markups and agency rulemaking.",
+                  "steps": [
+                    "Present the strongest competing pluralist/First Amendment argument fairly.",
+                    "Qualify or rebut it with institutional reasoning supporting your thesis."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

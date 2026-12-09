@@ -1,0 +1,550 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Political Culture and Participation",
+  "author": "cgov-units-author",
+  "directions": "This Unit 3 practice test contains 15 multiple-choice questions (15 minutes) and 2 free-response questions—1 Quantitative Analysis (5 points, 20 minutes) and 1 Argument Essay (5 points, 35 minutes)—for 70 minutes total. No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "cgov-u3-f1",
+      "alt": "Grouped bar chart of a Comparative Practice Survey Dataset comparing Recent National Election Turnout (%) and Autonomous Civic Organization Membership (%) across five core countries: UK 60% and 52%, Mexico 61% and 34%, Nigeria 27% and 31%, Iran 41% and 11%, and Russia 68% and 9%.",
+      "caption": "Comparative Practice Survey Dataset: National election turnout versus autonomous civic-organization membership."
+    },
+    {
+      "id": "cgov-u3-f2",
+      "alt": "Multi-line graph of a Comparative Practice Dataset plotting Digital Media Freedom Index (0–100) from 2012 to 2024 across four countries: UK moves from 82 to 80 to 79 to 78; Nigeria moves from 62 to 64 to 56 to 58; Russia drops from 48 to 36 to 28 to 16; China declines from 16 to 12 to 10 to 9.",
+      "caption": "Comparative Practice Dataset: Digital Media Freedom Index (2012–2024) across four core countries."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-u3-s1",
+      "title": "Electoral Turnout and Autonomous Civil Society across Five Core Countries",
+      "text": "Political participation includes both formal voting in national elections and voluntary engagement in autonomous non-governmental organizations, trade unions, and community associations operating independently of state control.",
+      "figureIds": [
+        "cgov-u3-f1"
+      ]
+    },
+    {
+      "id": "cgov-u3-s2",
+      "title": "Scholarly Excerpt: Coinciding and Cross-Cutting Cleavages",
+      "text": "All complex societies contain social divisions rooted in ethnicity, language, religion, region, and socioeconomic class. Political scientists emphasize that the pattern of those divisions matters as much as their sheer number. When identity boundaries reinforce one another—so that citizens who share a religion also share a region, language, and lower average income—cleavages are coinciding, raising the risk of polarized, zero-sum competition. When identity lines overlap across groups—so that voters of different regions or faiths share class interests inside the same political parties—cleavages are cross-cutting, encouraging compromise and multi-group coalitions."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 15,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-u3-mc01",
+              "prompt": "Based on the comparative practice survey chart, what is the percentage-point gap between Russia's recent national election turnout and its autonomous civic-organization membership?",
+              "choices": [
+                "30 percentage points",
+                "41 percentage points",
+                "59 percentage points",
+                "68 percentage points"
+              ],
+              "key": "C",
+              "rationale": "Russia's plotted national turnout is 68% and its autonomous civic membership is 9%, yielding a gap of 68 − 9 = 59 percentage points.",
+              "distractorNotes": {
+                "A": "Computes Iran's turnout-to-civic gap (41% − 11% = 30 percentage points) rather than Russia's values.",
+                "B": "Reports Iran's voter turnout percentage rather than calculating the difference for Russia.",
+                "D": "Reports Russia's turnout bar alone without subtracting its 9% autonomous civic-organization share."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "stimulusId": "cgov-u3-s1"
+            },
+            {
+              "id": "cgov-u3-mc02",
+              "prompt": "Which comparative inference best explains why Russia shows the highest election turnout in the chart (68%) alongside the lowest autonomous civic-organization membership (9%)?",
+              "choices": [
+                "Authoritarian states mobilize voting while curbing independent civic groups.",
+                "High voter turnout automatically ends voluntary civic associations.",
+                "Russia's federal constitution legally requires every adult citizen to join an opposition labor union.",
+                "Civic groups exist only where national turnout falls below 35 percent."
+              ],
+              "key": "A",
+              "rationale": "High turnout in authoritarian or heavily managed elections can reflect administrative mobilization, patronage, or state encouragement rather than thriving autonomous civil society.",
+              "distractorNotes": {
+                "B": "The UK (60% turnout, 52% civic membership) shows high turnout coexisting with robust autonomous civil society.",
+                "C": "Russia has tightened 'foreign agent' and registration laws that restrict independent NGOs rather than mandating union membership.",
+                "D": "Both the UK (60% turnout, 52% civic) and Mexico (61% turnout, 34% civic) disprove that inverse threshold."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ],
+              "stimulusId": "cgov-u3-s1"
+            },
+            {
+              "id": "cgov-u3-mc03",
+              "prompt": "Comparing Nigeria (27% turnout, 31% civic membership) with the United Kingdom (60% turnout, 52% civic membership) in the chart highlights which comparative insight?",
+              "choices": [
+                "Voter turnout always exceeds voluntary civic-organization membership in every country surveyed.",
+                "Nigeria has legally banned all non-governmental religious, professional, and community organizations.",
+                "The United Kingdom prohibits voters from participating in voluntary advocacy groups between elections.",
+                "Civic association life can remain active even where security or trust barriers depress electoral turnout."
+              ],
+              "key": "D",
+              "rationale": "In Nigeria, religious bodies, professional associations, and grassroots civic groups sustain social participation even when logistical hurdles, insecurity, or skepticism dampen voter turnout.",
+              "distractorNotes": {
+                "A": "Nigeria's plotted autonomous civic membership (31%) is 4 percentage points higher than its recent turnout (27%).",
+                "B": "Nigeria's 31% autonomous civic membership exceeds both Iran and Russia, reflecting vibrant religious and community networks.",
+                "C": "UK civil society is active (52%) alongside regular multiparty parliamentary participation."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION"
+              ],
+              "stimulusId": "cgov-u3-s1"
+            },
+            {
+              "id": "cgov-u3-mc04",
+              "prompt": "According to the passage, why do coinciding social cleavages pose a greater threat to political stability than cross-cutting cleavages?",
+              "choices": [
+                "Cross-cutting cleavages force every region to adopt separate currencies and autonomous armed forces.",
+                "Coinciding cleavages erase all linguistic and religious identities through rapid national assimilation.",
+                "Stacked divisions reinforce zero-sum conflict along one fault line.",
+                "Coinciding cleavages occur exclusively in small unitary monarchies with uniform household incomes."
+              ],
+              "key": "C",
+              "rationale": "When religion, ethnicity, region, and socioeconomic class align on the same dividing line (coinciding cleavages), political compromises become harder because disputes pit the same opposing blocs repeatedly.",
+              "distractorNotes": {
+                "A": "Cross-cutting cleavages moderate polarization because individuals share overlapping ties with other groups.",
+                "B": "Coinciding cleavages sharpen and harden group boundaries rather than assimilating them.",
+                "D": "Coinciding cleavages frequently divide large federal and multiethnic states across regional wealth disparities."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ],
+              "stimulusId": "cgov-u3-s2"
+            },
+            {
+              "id": "cgov-u3-mc05",
+              "prompt": "Which core-country pattern best illustrates the coinciding cleavage dynamic described in the passage?",
+              "choices": [
+                "China's uniform household income levels across eastern coastal metropolises and western rural counties.",
+                "The UK's shifting class coalitions across Labour and Conservative parties.",
+                "Nigeria's north-south overlaps of region, religion, and major ethnic groups.",
+                "Iran's mandatory presidential rotation between Shia and Sunni clerics."
+              ],
+              "key": "C",
+              "rationale": "In Nigeria, geography (north vs. south), religion (predominantly Muslim north vs. predominantly Christian south), ethnicity, and economic resources frequently overlap, creating intense coinciding cleavages.",
+              "distractorNotes": {
+                "A": "China exhibits sharp coastal-urban versus inland-rural disparities reinforced by the hukou system, not uniform incomes.",
+                "B": "Class and regional alignments cutting across party lines exemplify cross-cutting rather than strictly coinciding cleavages.",
+                "D": "Iran's Constitution requires the President to be a Twelver Shia Muslim rather than rotating the office across sects."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ],
+              "stimulusId": "cgov-u3-s2"
+            },
+            {
+              "id": "cgov-u3-mc06",
+              "prompt": "How does political socialization in China primarily reinforce regime norms among younger generations?",
+              "choices": [
+                "Through independent opposition newspapers distributed freely on university campuses nationwide.",
+                "State curricula, Youth League groups, and CCP-supervised media.",
+                "Through mandatory multi-party primary debates televised ahead of direct national presidential ballots.",
+                "Through decentralized provincial school boards elected by rival national political parties."
+              ],
+              "key": "B",
+              "rationale": "Agents of political socialization in China—schools, the Communist Youth League, and party-supervised media—cultivate patriotism, party legitimacy, and civic compliance.",
+              "distractorNotes": {
+                "A": "China strictly regulates print and digital media under party supervision rather than permitting independent opposition papers.",
+                "C": "China holds neither direct national presidential ballots nor multiparty campaign debates.",
+                "D": "Education standards and ideological guidelines remain centrally directed by the CCP and Ministry of Education."
+              },
+              "topics": [
+                "CGOV.3.POLITICAL_CULTURE_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc07",
+              "prompt": "What political ideology defines the governing doctrine of the Islamic Republic of Iran following the 1979 Revolution?",
+              "choices": [
+                "Secular social democracy modeled on European parliamentary states.",
+                "Laissez-faire liberalism minimizing state economic and religious roles.",
+                "Marxist-Leninist democratic centralism abolishing religious institutions from public governance.",
+                "Shia political Islam pairing clerical supervision with republican offices."
+              ],
+              "key": "D",
+              "rationale": "Iran's post-1979 governing ideology centers on Shia political Islam and velayat-e faqih, embedding clerical supervision inside a formal republican state.",
+              "distractorNotes": {
+                "A": "Iran's Constitution explicitly subordinates secular statutes to Sharia principles reviewed by the Guardian Council.",
+                "B": "Iran's post-1979 state combined revolutionary Islamic law with extensive state enterprises and clerical bonyads.",
+                "C": "Marxist-Leninist party-state ideology characterizes China's CCP rather than Iran's theocratic republic."
+              },
+              "topics": [
+                "CGOV.3.POLITICAL_CULTURE_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc08",
+              "prompt": "Why do populist movements in Mexico and the United Kingdom often challenge established political parties and technocratic institutions?",
+              "choices": [
+                "They reject direct referenda and mass rallies in favor of closed bureaucratic negotiations.",
+                "They advocate abolishing popular elections in favor of hereditary aristocratic rule.",
+                "They uniformly demand transferring domestic tax policy to supranational regional courts.",
+                "They frame politics as a moral struggle between ordinary citizens and corrupt or unresponsive elites."
+              ],
+              "key": "D",
+              "rationale": "Populism is a thin-centered political approach pitting 'the pure people' against 'corrupt elites,' visible in both anti-establishment campaigns in Mexico and Brexit-era rhetoric in the UK.",
+              "distractorNotes": {
+                "A": "Populist leaders frequently favor direct appeals, rallies, and referenda to bypass traditional party intermediaries.",
+                "B": "Populism appeals directly to the 'will of the people' and majoritarian legitimacy rather than aristocratic privilege.",
+                "C": "Populist movements typically emphasize national sovereignty and skepticism toward supranational bodies."
+              },
+              "topics": [
+                "CGOV.3.POLITICAL_CULTURE_IDEOLOGY",
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc09",
+              "prompt": "How did the United Kingdom's 2014 Scottish independence referendum and 2016 EU membership (Brexit) referendum affect British political culture and governance?",
+              "choices": [
+                "Both expanded direct-democracy demands while deepening regional divisions.",
+                "Both abolished the House of Commons and created a federal charter.",
+                "Both produced unanimous regional majorities across England, Scotland, Wales, and Northern Ireland.",
+                "Both barred Parliament from delegating domestic authority to Edinburgh."
+              ],
+              "key": "A",
+              "rationale": "High-stakes national and regional referenda introduced direct popular mandates alongside parliamentary supremacy, intensifying territorial cleavages—especially because Scotland and Northern Ireland voted Remain while the UK overall voted Leave.",
+              "distractorNotes": {
+                "B": "Westminster parliamentary sovereignty and the uncodified constitution remained in place after both votes.",
+                "C": "Scotland and Northern Ireland voted to Remain in the EU while England and Wales voted Leave, sharpening territorial tensions.",
+                "D": "Devolved parliaments in Scotland and Wales continued operating after both referenda."
+              },
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc10",
+              "prompt": "Which state strategy best characterizes how Russian authorities have constrained independent NGOs and critical news outlets since 2012?",
+              "choices": [
+                "Closing state television networks to promote private media competition.",
+                "Granting investigative newspapers immunity from registration rules.",
+                "Outsourcing broadcast licensing to a coalition of independent European civil-society monitors.",
+                "Expanding 'foreign agent' and 'undesirable' laws with heavy fines and closures."
+              ],
+              "key": "D",
+              "rationale": "Russia used legalistic tools—expanding 'foreign agent' designations, 'undesirable' bans, and media censorship statutes—to marginalize autonomous NGOs and independent outlets.",
+              "distractorNotes": {
+                "A": "State-aligned broadcast networks remain the primary information channel for a large share of Russian citizens.",
+                "B": "Russian law tightened registration, labeling, and criminal penalties for critical reporting rather than granting immunity.",
+                "C": "Russia's state communications regulator (Roskomnadzor) tightened domestic licensing and blocked foreign platforms."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc11",
+              "prompt": "How does the Chinese state frequently distinguish between localized economic or environmental protests and nationwide political movements?",
+              "choices": [
+                "Leaders ban local petitions while welcoming national opposition parties.",
+                "Local officials may settle narrow complaints while crushing national organizing.",
+                "Courts routinely overturn central security directives whenever rural residents march in provincial capitals.",
+                "Officials permit national labor strikes while banning neighborhood complaints."
+              ],
+              "key": "B",
+              "rationale": "Scholars describe China's approach as 'responsive' or 'consultative' authoritarianism: tolerating or resolving isolated local economic/pollution complaints to preserve stability while strictly crushing cross-regional political mobilization.",
+              "distractorNotes": {
+                "A": "The CCP strictly bars rival national parties while maintaining formal petition channels and selective local concessions.",
+                "C": "Chinese courts operate under CCP authority and do not invalidate central security directives.",
+                "D": "Cross-provincial independent labor mobilization is closely policed, whereas narrow localized disputes sometimes receive targeted redress."
+              },
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST",
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc12",
+              "prompt": "What role did the hukou (household registration) system historically play in shaping social cleavages inside China?",
+              "choices": [
+                "It mandated equal central-government oil dividends for residents of Xinjiang, Tibet, and Shanghai.",
+                "It gave rural migrants automatic voting control over coastal cities.",
+                "It tied welfare and schooling to birthplace, widening rural-urban gaps.",
+                "It created ethnic parliaments empowered to veto CCP industrial plans."
+              ],
+              "key": "C",
+              "rationale": "By linking local welfare, public schooling, and residency privileges to urban versus rural household registration, the hukou system entrenched socioeconomic disparities between urban residents and rural migrant workers.",
+              "distractorNotes": {
+                "A": "Hukou is a population-registration and welfare-entitlement institution, not a hydrocarbon dividend scheme.",
+                "B": "Rural migrants working in cities historically lacked urban hukou status and faced restricted access to urban social benefits.",
+                "D": "Autonomous regions remain under unitary CCP leadership without independent legislative vetoes."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc13",
+              "prompt": "Which social cleavage most strongly shaped indigenous mobilization such as the 1994 Zapatista uprising in Chiapas, Mexico?",
+              "choices": [
+                "Rivalry between Shia and Sunni clerical councils over court rulings.",
+                "Poverty and land grievances in Mexico's indigenous south versus the north.",
+                "Disputes over oil-export royalties distributed exclusively to northern border maquiladora factories.",
+                "Mexico City banks seeking to end Senate seats for northern states."
+              ],
+              "key": "B",
+              "rationale": "Mexico exhibits a pronounced north-south regional and ethnic cleavage: indigenous communities in southern states like Chiapas have long experienced higher poverty and weaker state services than the industrialized north.",
+              "distractorNotes": {
+                "A": "Shia-Sunni clerical institutions belong to Iran; Mexico's population is predominantly Catholic with a secular state.",
+                "C": "Maquiladoras are export-assembly manufacturing plants along the northern border rather than oil-royalty districts.",
+                "D": "The Chiapas movement centered on indigenous land rights, poverty, and opposition to NAFTA's rural impacts."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY",
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc14",
+              "prompt": "How has the Nigerian federal system attempted to accommodate religious and legal diversity across its northern and southern states?",
+              "choices": [
+                "Establishing a single national religious council with authority to veto all National Assembly laws.",
+                "Allowing twelve northern states Sharia courts alongside common law.",
+                "Banning religious organizations from operating schools, charities, or civic associations anywhere in Nigeria.",
+                "Requiring every northern and southern state to use identical secular municipal statutes without local courts."
+              ],
+              "key": "B",
+              "rationale": "Nigeria balances religious diversity within federalism through legal pluralism—allowing 12 predominantly Muslim northern states to apply Sharia law while maintaining constitutional supremacy and secular federal institutions.",
+              "distractorNotes": {
+                "A": "Nigeria's Constitution prohibits adopting a state religion at the federal level; religious vetting characterizes Iran's Guardian Council.",
+                "C": "Faith-based organizations are among the largest and most active civil-society actors across Nigeria.",
+                "D": "Nigeria practices legal pluralism combining English common law, customary law, and state-level Sharia courts in 12 northern states."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-u3-mc15",
+              "prompt": "In Iran, what recurring grievance linked major protest waves such as the 2009 Green Movement and the 2022–2023 nationwide demonstrations?",
+              "choices": [
+                "Citizen demands for expanded civil liberties, accountability, and limits on state coercion and vetting.",
+                "Popular petitions calling for the Majles to abolish direct presidential elections altogether.",
+                "Provincial governors seeking to join the European Union's single customs market.",
+                "Rural farmers protesting the privatization of state-owned semiconductor factories."
+              ],
+              "key": "A",
+              "rationale": "Across successive Iranian protest waves—from disputed 2009 presidential results to 2022–2023 women's rights demonstrations—citizens challenged clerical restrictions on civil liberties and demanded political accountability.",
+              "distractorNotes": {
+                "B": "Protesters challenged election integrity, compulsory social restrictions, and authoritarian coercion rather than seeking to end elections.",
+                "C": "European Union membership debates belong to the United Kingdom, not Iran.",
+                "D": "Iran's protest waves centered on disputed elections, fuel/economic strain, women's rights, and political freedoms."
+              },
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Quantitative Analysis, 5 points, ~20 min) and Question 2 (Argument Essay, 5 points, ~35 min) in clearly labeled subparts. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-u3-fr1",
+              "type": "QA",
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST",
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "prompt": "Refer to the line chart showing the Digital Media Freedom Index (0 = tightest state control, 100 = freest) from 2012 to 2024 across four core countries in the Comparative Practice Dataset to answer parts (a)–(e).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the country with the highest Digital Media Freedom score in 2024 and the country with the largest total point drop between 2012 and 2024.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the United Kingdom (78) as highest in 2024 AND Russia (dropping from 48 to 16, a 32-point decline) as having the largest total drop."
+                    }
+                  ],
+                  "answer": "The United Kingdom recorded the highest Digital Media Freedom score in 2024 (78), while Russia experienced the largest total drop from 2012 to 2024 (falling 32 points from 48 to 16).",
+                  "steps": [
+                    "Compare 2024 endpoints (UK 78) and calculate 2012→2024 drops: UK −4, Nigeria −4, Russia −32, China −7."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the percent decrease in Russia's Digital Media Freedom score from 2012 to 2024.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately computes ((48 − 16) / 48) × 100% = (32 / 48) × 100% = 66.7% (accept 66.6%–67% or two-thirds)."
+                    }
+                  ],
+                  "answer": "Russia's score fell from 48 in 2012 to 16 in 2024—a decrease of 32 points, which equals (32 / 48) × 100% = 66.7% (two-thirds).",
+                  "steps": [
+                    "Compute (48 − 16) / 48 = 32 / 48 = 2/3 ≈ 66.7%."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how China's trend from 2012 to 2024 differs from Russia's trend over the same period.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes clearly that China started already very low (16 in 2012) and declined gradually by 7 points to 9, whereas Russia began near the middle of the scale (48) and dropped steeply across every interval down to 16."
+                    }
+                  ],
+                  "answer": "China began the period already tightly controlled at 16 in 2012 and tightened modestly further to 9 by 2024 (−7 points), whereas Russia started much higher at 48 in 2012 and plunged continuously by 32 points to 16 by 2024.",
+                  "steps": [
+                    "Contrast starting baseline (16 vs. 48) and slope/magnitude of decline (−7 vs. −32)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one specific mechanism by which either China or Russia restricts digital media and civil-society participation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains an accurate country-specific mechanism—e.g., China's Great Firewall blocking foreign platforms, keyword filtering, real-name registration, and state platform censorship; OR Russia's Roskomnadzor website blocking, sovereign-internet filtering, 'foreign agent' media designations, and criminal penalties for independent reporting."
+                    }
+                  ],
+                  "answer": "China operates the Great Firewall alongside real-name registration and automated keyword filtering, blocking foreign social-media platforms and directing domestic platforms to delete politically sensitive posts before grassroots mobilization can spread nationwide.",
+                  "steps": [
+                    "Name a real institutional/technical censorship mechanism in China or Russia and connect it directly to limiting civic coordination."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain why Nigeria's Digital Media Freedom score fluctuates in the middle range (56–64) rather than matching either the United Kingdom or China.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains accurately that Nigeria combines an active independent press, vibrant social-media activism, and democratic competition with periodic state restrictions (such as temporary platform suspensions, cybercrime-law arrests, or security crackdowns during protests like #EndSARS)."
+                    }
+                  ],
+                  "answer": "As an electoral democracy with a lively independent press and widespread youth social-media activism, Nigeria stays far freer than China; however, periodic government platform suspensions, cybercrime prosecutions of journalists, and crackdowns around protests prevent it from matching the UK's stronger legal press protections.",
+                  "steps": [
+                    "Balance Nigeria's active independent media/civil society against episodic state restrictions and security-law pressures."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "cgov-u3-f2"
+              ]
+            },
+            {
+              "id": "cgov-u3-fr2",
+              "type": "ARG",
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST",
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ],
+              "prompt": "Develop an argument that evaluates whether an autonomous civil society strengthens or threatens political stability across democratic and authoritarian regimes. Use specific evidence from at least TWO of the six core course countries (China, Iran, Mexico, Nigeria, Russia, or the United Kingdom).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State a clear, defensible claim (thesis) establishing a line of reasoning that responds directly to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Establishes a defensible claim with a line of reasoning—e.g., arguing that autonomous civil society strengthens long-term stability in democracies by channeling grievances peacefully while threatening short-term control in authoritarian regimes that lack competitive outlets (or an equally defensible alternative position)."
+                    }
+                  ],
+                  "answer": "An autonomous civil society strengthens long-term political stability in democracies by channeling citizen grievances into peaceful accountability, whereas in authoritarian regimes it often destabilizes centralized control by exposing governance failures outside party-approved channels.",
+                  "steps": [
+                    "Take a clear evaluative stance with a 'because' / mechanism clause distinguishing how civil society interacts with regime type."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim with specific evidence from ONE core country and explain clearly how that evidence advances your line of reasoning.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence about civil society in a first named core country (e.g., UK interest groups, NGOs, and unions lobbying Parliament and shaping peaceful policy adjustments; OR Nigeria's civic/religious groups mediating community disputes and election observation; OR Mexico's independent civic NGOs supporting post-2000 democratic transition)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly connects the country-specific evidence to the thesis by explaining HOW autonomous organizations channel conflict peacefully or challenge regime control."
+                    }
+                  ],
+                  "answer": "In the United Kingdom, independent trade unions, business federations, and advocacy NGOs freely lobby Members of Parliament, testify before select committees, and organize lawful demonstrations. Because citizens can contest policies openly through autonomous groups and replace governments at the ballot box, policy disputes rarely threaten the survival of the constitutional regime itself.",
+                  "steps": [
+                    "Cite concrete UK (or Mexico/Nigeria) civil-society actors and institutions.",
+                    "Explain the causal link back to long-term regime stability."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Support your claim with specific evidence from a SECOND distinct core country and link it explicitly to your line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a second distinct core country (e.g., Iran's grassroots protests and civic activism challenging clerical authority, Russia's 'foreign agent' crackdown on NGOs perceived as regime threats, or China's strict NGO supervision and state corporatism) AND explains how it supports the claim."
+                    }
+                  ],
+                  "answer": "By contrast, in Russia, independent anti-corruption organizations, election monitors, and critical media outlets exposed patronage and electoral irregularities that directly threatened United Russia's dominance. Perceiving autonomous civil society as a destabilizing check on executive control, authorities enacted 'foreign agent' and 'undesirable organization' statutes to shut down independent groups—demonstrating why authoritarian leaders view autonomous civic networks as threats to regime control.",
+                  "steps": [
+                    "Provide specific second-country evidence (Russia, Iran, or China) and tie it explicitly to the thesis."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify an alternative perspective to your claim and respond to it using refutation, rebuttal, or concession.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific alternative perspective—e.g., that autonomous civil society can deepen polarization or destabilize democracies when sectarian/extremist groups mobilize coinciding cleavages, OR that bounded local civic groups can actually aid authoritarian stability by giving leaders early warning of local corruption—AND responds thoughtfully via concession or rebuttal."
+                    }
+                  ],
+                  "answer": "An alternative view holds that bounded civic associations can actually enhance authoritarian stability, as seen when Chinese authorities allow localized environmental or consumer petitions to alert central leaders to local administrative misconduct. While this concession explains why the CCP tolerates narrow local feedback, Beijing's rapid suppression of cross-regional NGOs and labor unions confirms that truly autonomous, self-organizing civil society still clashes with single-party control.",
+                  "steps": [
+                    "State a nuanced opposing perspective clearly, then concede or rebut it with specific comparative reasoning."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions for SAQ, DBQ, and LEQ",
+  "author": "wh-strategy-author",
+  "summary": "High-leverage writing habits that earn points reliably on Section II: ACE paragraphs for SAQs, defensible evaluative theses, grounded contextualization, seamless document weaving without 'laundry lists', and concrete multi-regional evidence.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "core-writing-rules",
+      "title": "Universal writing habits across Section II",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "History readers do not award points for flowery vocabulary or five-paragraph fluff—they check specific analytical moves against atomic rubric criteria. Clear, direct sentences packed with concrete named historical evidence beat vague eloquence every time."
+        },
+        {
+          "type": "rule",
+          "title": "Thesis formula: Claim + Extent + Line of Reasoning",
+          "text": "Every DBQ and LEQ thesis must sit in the opening paragraph (or conclusion) as one or two explicit sentences that answer the prompt directly, evaluate extent ('profoundly', 'primarily... though limited by...'), and preview your specific analytical categories.",
+          "conditions": [
+            "Never simply restate the prompt ('Industrialization transformed global economic relationships in many ways' earns 0 points).",
+            "Use an 'Although X, Y because A and B' frame to build instant qualification and complexity into your thesis from sentence one."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Contextualization formula: 3–4 sentences of concrete before-the-curtain history",
+          "text": "Contextualization sets the broader global stage in the decades immediately preceding or framing the prompt—linking specific historical developments causally into your thesis topic rather than dropping a single vague buzzword."
+        },
+        {
+          "type": "model",
+          "prompt": "Model high-scoring Contextualization + Thesis opening (DBQ on Industrialization, 1750–1900):",
+          "text": "Prior to 1750, Asian empires such as Qing China and Mughal India led the world in handicraft manufacturing, exporting prized silk, porcelain, and cotton textiles in exchange for American and Japanese silver. During the late eighteenth century, however, Britain's convergence of abundant coal, enclosure-freed labor, steam power, and colonial cotton supply launched factory mechanization that reshaped global production. Although sovereign states like Meiji Japan proved rapid industrial catch-up remained possible, industrialization fundamentally inverted global economic relationships between 1750 and 1900 by shifting manufacturing dominance to Western Europe and binding colonized and independent societies into asymmetric raw-material export roles."
+        }
+      ]
+    },
+    {
+      "id": "avoiding-traps",
+      "title": "Highest-cost Section II writing errors and quick fixes",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Quoting long sentences verbatim from DBQ documents ('Document 1 says \"...\"') instead of paraphrasing and analyzing how the document proves your claim.",
+          "fix": "Never copy multi-line quotes. Summarize each document's core point in your own words, cite it cleanly '(Doc 2)', and immediately explain HOW it proves your paragraph's topic sentence."
+        },
+        {
+          "type": "trap",
+          "text": "Using the word 'bias' without explaining WHY the author holds that specific viewpoint ('Document 1 is biased because he is a British merchant').",
+          "fix": "Name the concrete stake: 'As Manchester cotton merchants lobbying Parliament during the 1820s, the authors invoked free-trade rhetoric specifically to abolish rival monopolies and open global markets for their cheaper machine-woven cloth (Purpose/POV).'"
+        },
+        {
+          "type": "trap",
+          "text": "Writing vague nameless generalizations on SAQs and LEQs ('governments used new weapons and taxes to expand').",
+          "fix": "Always anchor every claim with proper nouns: name the empire (Ottoman, Inca, Meiji Japan), the exact institution (devshirme, mit'a, Single Whip Law, Berlin Conference), and the concrete causal mechanism."
+        },
+        {
+          "type": "text",
+          "text": "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "SAQ Workshop Guide",
+              "ref": "guide:fr-short-answer"
+            },
+            {
+              "label": "DBQ Workshop Guide",
+              "ref": "guide:fr-document-based"
+            },
+            {
+              "label": "LEQ Workshop Guide",
+              "ref": "guide:fr-long-essay"
+            },
+            {
+              "label": "Historical thinking skills & rubrics",
+              "ref": "guide:historical-thinking-and-rubrics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

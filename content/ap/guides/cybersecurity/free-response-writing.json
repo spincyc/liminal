@@ -1,0 +1,86 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing concise Device Security Analysis responses",
+  "author": "cybersecurity-author",
+  "summary": "How to read a multi-source Device Security Analysis packet, connect concrete evidence to security policies, and justify layered hardening recommendations cleanly within 50 minutes.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "packet-method",
+      "title": "Structuring a 50-minute DSA response",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II presents one multi-source Device Security Analysis packet—combining a written security policy, ordered firewall rules, host permissions or user roles, and brief event logs. Strong responses anchor every claim to specific artifacts rather than generic advice."
+        },
+        {
+          "type": "table",
+          "caption": "Three-part evidence structure for Device Security Analysis prompts.",
+          "head": [
+            "Component",
+            "What to cite",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Finding",
+              "Exact rule number, file path/mode, account, or timestamp",
+              "Proves the weakness exists in the given packet"
+            ],
+            [
+              "Impact",
+              "Violated policy clause and affected CIA property",
+              "Links technical evidence to organizational risk"
+            ],
+            [
+              "Control",
+              "Specific preventive, detective, or corrective fix",
+              "Demonstrates actionable defensive hardening"
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Template for connecting a firewall or host finding to policy and hardening.",
+          "text": "Artifact [Rule/Path/Timestamp] permits [unintended action], violating Policy [Section] and threatening [Confidentiality/Integrity/Availability]. Remediate by [specific rule/permission/account fix] so [least-privilege outcome]."
+        },
+        {
+          "type": "trap",
+          "text": "Writing vague recommendations such as 'improve firewall security' or 'use stronger permissions' without naming rules, subnets, or modes.",
+          "fix": "Specify exact targets—such as restricting SSH to the designated Admin VPN subnet or setting private key files to owner-only `600`."
+        },
+        {
+          "type": "check",
+          "id": "cyb-free-response-writing-c1",
+          "prompt": "Why does naming both the specific log artifact and the violated policy clause strengthen a Device Security Analysis recommendation?",
+          "hint": "Think about the difference between generic advice and verifiable evidence.",
+          "answer": "Citing the exact artifact (such as a rule number, timestamp, user account, or file mode) proves that the exposure actually occurs on the device rather than being a generic claim, while naming the violated policy clause establishes organizational impact and links the proposed technical fix directly to the root cause and compliance requirement.",
+          "steps": [
+            "Tying each recommendation to an observed misconfiguration and policy mandate demonstrates exact root-cause reasoning and ensures controls solve the actual exposure rather than unrelated risks."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop guide: Log and Attack Detection",
+              "ref": "guide:fr-log-and-attack-detection"
+            },
+            {
+              "label": "Workshop guide: Device Hardening and Policies",
+              "ref": "guide:fr-hardening-and-policies"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a practice exam",
+  "author": "cybersecurity-author",
+  "summary": "Repeatable protocol for Liminal's Forms A and B: simulating no-calculator timing, tracking confidence, redoing misses cold, and routing gaps to targeted unit reviews and workshops.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "sitting-protocol",
+      "title": "Running a realistic sitting and routing errors",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Run Section I (60 MC) for 80 minutes and Section II (1 DSA) for 50 minutes with no calculator or external notes.",
+            "Mark each MC answer `C` (certain), `U` (unsure), or `G` (guess), and predict your raw totals before viewing the key.",
+            "Redo every missed item and low-confidence guess cold on paper before reading rationales, then route each recurring error cause below."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Routing practice-exam misses to targeted follow-up materials.",
+          "head": [
+            "Recurring error area",
+            "Concrete next step"
+          ],
+          "rows": [
+            [
+              "CIA triad, risk math, auth, or governance",
+              "Complete `guide:review-u1` checks cold and retry `test:unit-1`."
+            ],
+            [
+              "Physical zones, UPS/HVAC, media disposal",
+              "Complete `guide:review-u2` checks cold and retry `test:unit-2`."
+            ],
+            [
+              "CIDR subnets, first-match ACLs, TLS/DNS",
+              "Study `guide:logs-firewalls-and-defense-reference` and `guide:review-u3`."
+            ],
+            [
+              "Unix permissions, endpoint logs, IR phases",
+              "Complete `guide:review-u4` and `test:fr-log-and-attack-detection`."
+            ],
+            [
+              "Cryptography, web flaws, backups, cloud IAM",
+              "Complete `guide:review-u5` and `test:fr-hardening-and-policies`."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Space Practice exam B two to three weeks after Form A",
+          "text": "Taking Form B immediately repeats unfixed habits. Complete targeted unit reviews, mixed sets, and both DSA workshops first so Form B measures real gains in raw points."
+        },
+        {
+          "type": "check",
+          "id": "cyb-practice-exam-method-c1",
+          "prompt": "Why should you treat lucky `G` guesses on Practice exam A the same as misses when building your review plan?",
+          "hint": "Consider reliability across two independent exam forms.",
+          "answer": "A lucky guess marked G reflects an unmastered concept that succeeded by chance rather than reliable reasoning. Because a fresh exam form tests the same objective with different artifacts and distractors, treating lucky guesses as misses forces cold retrieval and closes hidden gaps before you sit for Form B.",
+          "steps": [
+            "Correct guesses mask conceptual uncertainty that rarely repeats reliably on a new exam form; routing guessed items to retrieval review closes hidden gaps."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format guide",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

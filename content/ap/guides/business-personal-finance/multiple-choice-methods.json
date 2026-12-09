@@ -1,0 +1,99 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for business and finance sets",
+  "author": "bpf-author",
+  "summary": "A repeatable workflow for 3–4 item stimulus sets: scanning financial tables and charts before choices, avoiding classic denominator traps (markup vs. margin, ROA vs. ROE, APR vs. APY), and pacing cleanly without rushing.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "stimulus-workflow",
+      "title": "How to read a 3–4 question business exhibit",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Almost every multiple-choice question on AP® Business with Personal Finance belongs to a 3- or 4-item cluster sharing one exhibit—a Business Canvas, break-even chart, CAC/LTV dashboard, income statement and balance sheet, personal budget, or operations capacity table. Treating each question in isolation wastes time re-reading the exhibit four times."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Scan the exhibit title, time period (monthly vs. annual, per-shift vs. per-hour), and units ($ vs. $k, units vs. boxes) before looking at the first question.",
+            "Underline or jot two anchor facts right away: e.g., Price − VC = CM for a break-even chart, Total Assets − Total Liabilities = Equity for a balance sheet, or the lowest station rate for a capacity table.",
+            "Read the question stem carefully for exact wording—especially whether it asks for Gross Margin vs. Markup, Operating Cash Flow vs. Net Income, or Total Interest vs. Extra Interest.",
+            "Compute your numeric answer independently on your calculator before inspecting choices A–D so plausible distractor errors do not pull you off track.",
+            "On conceptual trade-off questions, eliminate options that violate an accounting identity, contradict exhibit numbers, or make extreme 'always/eliminates all risk' claims."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classic-traps",
+      "title": "High-frequency multiple-choice traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Dividing fixed costs by Selling Price (or Variable Cost) instead of Unit Contribution Margin (P − VC) in break-even questions.",
+          "fix": "Always subtract first: CM = Price − Variable Cost. Every unit sold must pay its own variable cost before any dollar goes toward Fixed Costs."
+        },
+        {
+          "type": "trap",
+          "text": "Swapping Markup on Cost ((P − C)/C) with Gross Profit Margin ((P − C)/P).",
+          "fix": "Remember the denominator rule: Markup divides by Cost (and can exceed 100%); Margin divides by Selling Price (and is always under 100%)."
+        },
+        {
+          "type": "trap",
+          "text": "Using the simple average of workstation speeds instead of the slowest station (bottleneck) to compute sequential line output.",
+          "fix": "A sequential line can never run faster than its slowest single workstation: Output = min(all station rates) × shift hours."
+        },
+        {
+          "type": "trap",
+          "text": "Adding Accounts Receivable or Inventory increases when reconciling Net Income to Operating Cash Flow.",
+          "fix": "Growing current assets (AR, Inventory) consume cash (−); growing current operating liabilities (AP) conserve cash (+). Non-cash depreciation always adds back (+)."
+        },
+        {
+          "type": "check",
+          "id": "bpf-multiple-choice-methods-c1",
+          "prompt": "A shop sells ceramic mugs for $24 that cost $8 to make. Before checking answer choices, write both the Gross Profit Margin (%) and the Markup on Cost (%). Which denominator trap separates the two?",
+          "hint": "Find gross profit ($24 − $8 = $16) first, then divide once by price and once by cost.",
+          "answer": "Gross Profit Margin = $16 / $24 = 66.7%; Markup on Cost = $16 / $8 = 200.0%. Margin divides by selling price ($24), while markup divides by unit cost ($8).",
+          "steps": [
+            "Gross profit = $24 − $8 = $16 per mug.",
+            "Gross Margin = $16 / $24 = 66.7%; Markup = $16 / $8 = 200.0%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-multiple-choice-methods-c2",
+          "prompt": "A bakery reports $30,000 Net Income, $8,000 non-cash depreciation, a $10,000 rise in Accounts Receivable, and a $3,000 rise in Accounts Payable. Without looking at choices, compute Operating Cash Flow and explain the sign on each working-capital item.",
+          "hint": "Start with NI, add depreciation, subtract current-asset increases, add current-liability increases.",
+          "answer": "Operating Cash Flow = $30,000 + $8,000 − $10,000 + $3,000 = $31,000. Rising AR (−$10k) means sales were billed without cash collected yet; rising AP (+$3k) means vendor bills were deferred, keeping cash in the bank.",
+          "steps": [
+            "NI ($30k) + Depreciation ($8k) = $38k before working-capital changes.",
+            "Subtract ΔAR ($10k) and add ΔAP ($3k): $38k − $10k + $3k = $31,000."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice Mixed set 1 under 24-minute timing",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practice Mixed set 2 under 24-minute timing",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Memorize core formulas and statements",
+              "ref": "guide:financial-formulas-and-statements"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

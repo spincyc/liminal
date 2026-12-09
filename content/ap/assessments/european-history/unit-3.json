@@ -1,0 +1,538 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Absolutism and Constitutionalism (c. 1648–1815)",
+  "author": "eh-units-author",
+  "directions": "Unit 3 practice test covering English and Dutch constitutionalism, French and Eastern European absolutism, mercantilism, and balance-of-power diplomacy: 15 stimulus-based multiple-choice questions (18 minutes) and 2 Short-Answer Questions (27 minutes; 45 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-u3-f1",
+      "alt": "Grouped bar chart titled Expansion of European Armies During the Fiscal-Military Shift comparing wartime mobilization in c. 1660 versus c. 1710 (thousands): France 72k to 340k, Habsburg Austria 33k to 100k, Dutch Republic 30k to 100k, Britain 15k to 75k, and Brandenburg-Prussia 8k to 40k.",
+      "caption": "Estimated wartime military mobilization of five European powers, c. 1660 vs. c. 1710."
+    },
+    {
+      "id": "eh-u3-f2",
+      "alt": "Dual-series line graph titled Dutch vs. British Merchant Shipping Capacity (1670–1780) in thousands of metric tons: Great Britain climbs from 260k in 1670 to 323k in 1700, 609k in 1750, and 820k in 1780, while the Dutch Republic declines from 568k in 1670 to 520k in 1700, 450k in 1750, and 400k in 1780.",
+      "caption": "Illustrative historical estimates of British and Dutch merchant marine tonnage, 1670–1780."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-u3-s1",
+      "title": "Public-Domain Excerpt: English Bill of Rights (1689)",
+      "text": "Context: English parliamentary statute enacted at Westminster, December 1689.\n\n\"That the pretended power of suspending of laws or the execution of laws by regal authority without consent of Parliament is illegal... That levying money for or to the use of the Crown by pretence of prerogative, without grant of Parliament, for longer time, or in other manner than the same is or shall be granted, is illegal... That the raising or keeping a standing army within the kingdom in time of peace, unless it be with consent of Parliament, is against law... That the freedom of speech and debates or proceedings in Parliament ought not to be impeached or questioned in any court or place out of Parliament.\""
+    },
+    {
+      "id": "eh-u3-s2",
+      "title": "Liminal Historical Summary: Jean-Baptiste Colbert, Memorandum on Trade to King Louis XIV (c. 1664)",
+      "text": "Context: Jean-Baptiste Colbert, Controller-General of Finances under King Louis XIV, France, c. 1664.\n\nAdvising Louis XIV on state wealth and foreign rivalry, Colbert argued that a realm's grandeur and military strength depend directly on the stock of gold and silver held within its borders, since commerce supplies state finance and finance sustains war. To draw bullion into France and undercut Dutch commercial dominance, Colbert urged the crown to subsidize domestic manufactures, levy protective tariffs on foreign textiles, expand France's merchant marine, and charter state-backed overseas trading companies."
+    },
+    {
+      "id": "eh-u3-s3",
+      "title": "Public-Domain Excerpt: Bishop Jacques-Benigne Bossuet, Politics Drawn from the Very Words of Holy Scripture (written 1670s, published 1709)",
+      "text": "Context: Serving as court preacher and tutor to Louis XIV's son at Versailles, Bossuet articulated the theoretical justification for Bourbon royal absolutism.\n\n\"The royal throne is not the throne of a man, but the throne of God himself... Kings are gods and share in some way the divine independence. The prince need render account of his acts to no one... Without this absolute authority the king could neither do good nor repress evil. It is necessary that his power be such that no one can hope to escape him.\""
+    },
+    {
+      "id": "eh-u3-s4",
+      "title": "Visual Data: European Army Expansion, c. 1660 vs. c. 1710",
+      "text": "Note: Illustrative historical estimates comparing mobilized army sizes of five European powers between the start of Louis XIV's personal rule (c. 1660) and the height of the War of the Spanish Succession (c. 1710).",
+      "figureIds": [
+        "eh-u3-f1"
+      ]
+    },
+    {
+      "id": "eh-u3-s5",
+      "title": "Liminal Historical Summary: Tsar Peter the Great, Table of Ranks (1722) & Westernization Decrees",
+      "text": "Context: Tsar Peter I of Russia, imperial decrees issued in St. Petersburg, 1722.\n\nUnder the 1722 Table of Ranks, Peter I required Russian nobles to serve in the state military or civil bureaucracy, advancing through fourteen graded ranks on the basis of service and competence rather than inherited lineage alone, while granting hereditary noble status to commoners who reached the eighth civil rank or commissioned officer grades. Companion westernization edicts ordered noble youths to study mathematics, navigation, and European engineering and mandated Western attire and shaven beards at the St. Petersburg court."
+    },
+    {
+      "id": "eh-u3-s6",
+      "title": "Liminal Historical Summary: Treaty of Utrecht (1713) — European Diplomatic Settlement",
+      "text": "Context: Multilateral peace treaties signed at Utrecht in the Dutch Republic, 1713, ending the War of the Spanish Succession.\n\nInvoking the preservation of Europe's balance of power, the Treaty of Utrecht permitted Louis XIV's grandson Philip V to keep the Spanish throne only on condition that the French and Spanish crowns could never be united under a single sovereign. In territorial and commercial redistributions, Habsburg Austria acquired the Spanish Netherlands and Milan, while Great Britain gained Gibraltar, Minorca, Newfoundland, and the asiento contract to supply enslaved Africans to Spanish America."
+    },
+    {
+      "id": "eh-u3-s7",
+      "title": "Visual Data: Dutch vs. British Merchant Shipping Tonnage (1670–1780)",
+      "text": "Note: Illustrative historical estimates comparing total merchant fleet capacity of the Dutch Republic and Great Britain across a century of maritime rivalry.",
+      "figureIds": [
+        "eh-u3-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u3-mc01",
+              "prompt": "Which immediate seventeenth-century political crisis prompted Parliament to draft the 1689 Bill of Rights?",
+              "choices": [
+                "James II's suspension of laws and Catholic absolutist ambitions",
+                "Charles I's imposition of Ship Money taxes during the 1630s Personal Rule",
+                "Oliver Cromwell's 1653 expulsion of the Rump Parliament under the Protectorate",
+                "Charles II's 1660 Restoration settlement reopening Anglican cathedral courts"
+              ],
+              "key": "A",
+              "rationale": "James II bypassed Parliamentary anti-Catholic statutes, maintained a standing army, and fathered a Catholic heir, uniting Whig and Tory elites to invite William of Orange and codify Parliamentary sovereignty.",
+              "distractorNotes": {
+                "B": "Charles I's Ship Money disputes helped spark the 1642 English Civil War nearly five decades before the 1689 Bill of Rights.",
+                "C": "Cromwell's military Protectorate ended with his death in 1658 and the Stuart Restoration of 1660, thirty years prior to 1689.",
+                "D": "The 1660 Restoration returned the Stuart monarchy with broad Anglican parliamentary backing rather than prompting the 1689 Bill of Rights."
+              },
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "stimulusId": "eh-u3-s1"
+            },
+            {
+              "id": "eh-u3-mc02",
+              "prompt": "Which political theorist's Two Treatises of Government (1689) provided the strongest philosophical rationale for the settlement reflected in the Bill of Rights?",
+              "choices": [
+                "Thomas Hobbes's demand for an undivided sovereign unchecked by subjects",
+                "Jean Bodin's doctrine of indivisible crown lawmaking above estates",
+                "John Locke's argument for consent of the governed and right of resistance",
+                "Cardinal Richelieu's blueprint for royal intendants replacing local councils"
+              ],
+              "key": "C",
+              "rationale": "Locke argued that legitimate governments rest on a social contract protecting life, liberty, and property, and that citizens may replace rulers who violate constitutional trusts.",
+              "distractorNotes": {
+                "A": "Hobbes wrote Leviathan (1651) to defend absolute undivided sovereignty to prevent civil anarchy, opposing revolution.",
+                "B": "Sixteenth-century French jurist Jean Bodin laid intellectual foundations for royal absolutism, not Parliamentary supremacy.",
+                "D": "Richelieu centralized royal administration in France to strengthen crown absolutism rather than representative limits."
+              },
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "stimulusId": "eh-u3-s1"
+            },
+            {
+              "id": "eh-u3-mc03",
+              "prompt": "Which limitation remained part of Britain's constitutional monarchy immediately after 1689?",
+              "choices": [
+                "Catholic and Jewish subjects swiftly gained equal seats in Parliament.",
+                "Political representation stayed restricted to wealthy propertied Protestant men.",
+                "Parliament abolished the hereditary monarchy in favor of a republic.",
+                "The monarch retained unchecked power to levy direct land taxes unilaterally."
+              ],
+              "key": "B",
+              "rationale": "The Glorious Revolution established constitutional oligarchy rather than mass democracy: Parliament represented landed gentry and wealthy merchants while maintaining legal bars on Catholics and non-propertied citizens.",
+              "distractorNotes": {
+                "A": "The 1689 Toleration Act excluded Catholics and non-Christians from full civil officeholding until the nineteenth century.",
+                "C": "Britain retained a constitutional monarchy under William and Mary, unlike Cromwell's earlier 1649–1660 Commonwealth.",
+                "D": "The Bill of Rights explicitly outlawed royal taxation without Parliamentary grant."
+              },
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "stimulusId": "eh-u3-s1"
+            },
+            {
+              "id": "eh-u3-mc04",
+              "prompt": "Which core assumption of seventeenth-century mercantilism underpins Colbert's memorandum to Louis XIV?",
+              "choices": [
+                "Private merchants should set foreign policy independently of royal ministers.",
+                "Free markets without tariffs enrich trading partners simultaneously.",
+                "Global wealth is fixed, so states must maximize bullion via trade surpluses.",
+                "Agricultural serfdom generates more tax revenue than overseas commerce."
+              ],
+              "key": "C",
+              "rationale": "Mercantilists treated world trade as a zero-sum contest for finite gold and silver, urging high import tariffs, subsidized domestic industries, and colonial trade monopolies.",
+              "distractorNotes": {
+                "A": "Mercantilism subordinated commercial companies and guilds directly to state fiscal and military goals.",
+                "B": "Free-trade mutual-benefit theory was articulated a century later by Adam Smith in The Wealth of Nations (1776).",
+                "D": "Colbert specifically prioritized manufacturing, shipping, and maritime trade over traditional agrarian estates."
+              },
+              "topics": [
+                "EH.3.MERCANTILISM_GLOBAL_TRADE"
+              ],
+              "stimulusId": "eh-u3-s2"
+            },
+            {
+              "id": "eh-u3-mc05",
+              "prompt": "Which English legislative measure of the 1650s–1660s pursued a mercantilist goal directly analogous to Colbert's policies against the Dutch?",
+              "choices": [
+                "The Act of Toleration granting religious dissenters free worship rights",
+                "The repeal of the Corn Laws opening British ports to duty-free grain",
+                "The Pragmatic Sanction guaranteeing imperial succession in Vienna",
+                "The Navigation Acts requiring colonial trade on English-crewed ships"
+              ],
+              "key": "D",
+              "rationale": "England's Navigation Acts barred Dutch middlemen from carrying English colonial cargoes, provoking the Anglo-Dutch Wars and boosting British merchant shipping.",
+              "distractorNotes": {
+                "A": "The 1689 Toleration Act addressed Protestant dissenters' worship, not maritime protectionism.",
+                "B": "Parliament repealed the Corn Laws in 1846 during the industrial free-trade era, nearly two centuries later.",
+                "C": "The Pragmatic Sanction (1713) concerned Habsburg dynastic succession under Maria Theresa."
+              },
+              "topics": [
+                "EH.3.MERCANTILISM_GLOBAL_TRADE"
+              ],
+              "stimulusId": "eh-u3-s2"
+            },
+            {
+              "id": "eh-u3-mc06",
+              "prompt": "What major obstacle ultimately undermined Colbert's goal of balancing French royal finances under Louis XIV?",
+              "choices": [
+                "Louis XIV's wars and tax exemptions for nobles and clergy",
+                "Parliamentary refusal in Paris to charter royal luxury workshops",
+                "Rapid loss of French sugar colonies in the Caribbean during 1670",
+                "Complete absence of fertile farmland or river transport inside France"
+              ],
+              "key": "A",
+              "rationale": "Despite Colbert's tariff, road, and luxury-manufacture reforms, Louis XIV's four costly wars and the structural tax immunity of the First and Second Estates left France deeply indebted.",
+              "distractorNotes": {
+                "B": "France had no national Parliament blocking royal charters; Colbert successfully founded Gobelins tapestries and glassworks.",
+                "C": "French Caribbean sugar colonies like Saint-Domingue expanded profitably well into the eighteenth century.",
+                "D": "France possessed Europe's largest population and rich agriculture; its fiscal crisis was institutional and military, not geographic."
+              },
+              "topics": [
+                "EH.3.MERCANTILISM_GLOBAL_TRADE",
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s2"
+            },
+            {
+              "id": "eh-u3-mc07",
+              "prompt": "How did Louis XIV translate Bossuet's divine-right theory into practical political control over the French aristocracy?",
+              "choices": [
+                "He stripped nobles of land titles and redistributed estates to peasants.",
+                "He granted provincial parlements unrestricted power to veto royal edicts.",
+                "He drew nobles to Versailles court ritual while governing via intendants.",
+                "He summoned the Estates-General annually to share royal military budgets."
+              ],
+              "key": "C",
+              "rationale": "By turning Versailles into the sole arena for noble prestige and pensions while relying on salaried middle-class intendants in the provinces, Louis XIV neutralized noble rebellions like the earlier Fronde.",
+              "distractorNotes": {
+                "A": "Louis XIV preserved noble social privileges, manorial dues, and tax exemptions in exchange for political obedience.",
+                "B": "Louis XIV curbed the Paris Parlement's right of remonstrance rather than expanding judicial vetoes.",
+                "D": "Louis XIV never once convened the Estates-General during his 72-year reign."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s3"
+            },
+            {
+              "id": "eh-u3-mc08",
+              "prompt": "Which seventeenth-century French crisis convinced young Louis XIV that noble independence posed a mortal threat to crown authority?",
+              "choices": [
+                "The 1789 Storming of the Bastille by Parisian urban crowds",
+                "The Swedish defeat of Russia at the Battle of Narva in 1700",
+                "The English Gunpowder Plot against King James I in 1605",
+                "The Fronde rebellions of nobles and magistrates during his childhood"
+              ],
+              "key": "D",
+              "rationale": "Forced to flee Paris during the Fronde (1648–1653), Louis XIV resolved never again to let aristocratic factions or defiant parlements dictate royal policy.",
+              "distractorNotes": {
+                "A": "The Storming of the Bastille occurred in 1789 during the reign of Louis XVI, more than seventy years after Louis XIV's death.",
+                "B": "The Battle of Narva took place during the Great Northern War between Charles XII of Sweden and Peter I of Russia.",
+                "C": "The Gunpowder Plot was an English conspiracy against James I, unrelated to French noble unrest."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s3"
+            },
+            {
+              "id": "eh-u3-mc09",
+              "prompt": "Why do many modern historians describe Louis XIV's absolutism as 'negotiated' rather than literally total power?",
+              "choices": [
+                "Crown authority still relied on local cooperation, laws, and tax bargains.",
+                "Without modern telegraphs, French kings could not collect national taxes.",
+                "The French Catholic Church rejected divine-right monarchy throughout his reign.",
+                "Louis XIV permitted French towns to elect royal provincial governors freely."
+              ],
+              "key": "A",
+              "rationale": "Without modern surveillance or uniform codes, Louis XIV still had to respect provincial customs, tax exemptions, and noble social dominance to keep his vast kingdom governable.",
+              "distractorNotes": {
+                "B": "Despite slow communications, Bourbon monarchs collected heavy national taxes—especially the taille—from commoners.",
+                "C": "French Gallican clergy largely supported Louis XIV's crown authority, as Bossuet's own treatise demonstrates.",
+                "D": "Royal intendants were appointed directly by the crown, not elected by townspeople."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s3"
+            },
+            {
+              "id": "eh-u3-mc10",
+              "prompt": "Based on the chart, by what factor did France's wartime army expand between c. 1660 and c. 1710?",
+              "choices": [
+                "Tenfold (from 34,000 to 340,000 troops)",
+                "Roughly twofold (from 72,000 to 150,000 troops)",
+                "Exactly threefold (from 100,000 to 300,000 troops)",
+                "Nearly fivefold (from 72,000 to 340,000 troops)"
+              ],
+              "key": "D",
+              "rationale": "France's mobilized military grew from 72,000 troops in c. 1660 to 340,000 in c. 1710 (340 / 72 ≈ 4.7, nearly fivefold).",
+              "distractorNotes": {
+                "A": "34,000 misreads France's 1660 bar (72k) as one-tenth of its 1710 peak.",
+                "B": "150,000 understates France's 1710 mobilization by more than half; the chart displays 340k.",
+                "C": "100,000 was the 1710 figure for Austria and the Dutch Republic, not France's 1660 baseline."
+              },
+              "topics": [
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY",
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s4"
+            },
+            {
+              "id": "eh-u3-mc11",
+              "prompt": "Why did Britain, Austria, the Dutch Republic, and Prussia all expand their armies dramatically alongside France by 1710?",
+              "choices": [
+                "Ottoman armies had occupied Paris and Amsterdam simultaneously in 1705.",
+                "The Treaty of Westphalia required major European kingdoms to keep 100,000 troops.",
+                "Coalition warfare aimed to stop Louis XIV from achieving European hegemony.",
+                "Five European states united to partition France's American fur territories."
+              ],
+              "key": "C",
+              "rationale": "Fearing that a Franco-Spanish Bourbon union would dominate Europe, rival powers forged the Grand Alliance to preserve the continental balance of power, forcing mass fiscal-military mobilization.",
+              "distractorNotes": {
+                "A": "Ottoman expansion had already been turned back at the 1683 Siege of Vienna, never reaching Western Europe.",
+                "B": "Westphalia contained no minimum army-size mandates; army growth resulted from competitive state rivalry.",
+                "D": "The War of the Spanish Succession centered primarily on preventing Bourbon hegemony in Europe and the Spanish Empire."
+              },
+              "topics": [
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY"
+              ],
+              "stimulusId": "eh-u3-s4"
+            },
+            {
+              "id": "eh-u3-mc12",
+              "prompt": "How did Hohenzollern rulers in Brandenburg-Prussia fund the fivefold military buildup shown in the chart (8,000 to 40,000 troops)?",
+              "choices": [
+                "They abolished noble estates and freed rural serfs to expand urban factory wages.",
+                "They traded Junker landlords full control over serfs for permanent military taxes.",
+                "They relied on an elected national parliament modeled on the British House of Commons.",
+                "They financed standing regiments through Caribbean sugar-plantation profits."
+              ],
+              "key": "B",
+              "rationale": "Frederick William the Great Elector struck a durable bargain with the Prussian Junkers: in return for permanent excise taxes and officer-corps service, nobles retained near-total authority over peasant serfs.",
+              "distractorNotes": {
+                "A": "Prussian serfdom actually hardened during the seventeenth century and was abolished only after 1807 during the Napoleonic era.",
+                "C": "Hohenzollern rulers sidelined provincial estates rather than establishing British-style parliamentary rule.",
+                "D": "Brandenburg-Prussia possessed no significant Caribbean plantation empire in the seventeenth century."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s4"
+            },
+            {
+              "id": "eh-u3-mc13",
+              "prompt": "What primary objective drove Peter the Great to enact the Table of Ranks (1722) and Western technical reforms?",
+              "choices": [
+                "Emancipating Russian serfs to establish constitutional village self-government",
+                "Building a modern military-bureaucratic state rivaling Western powers",
+                "Granting the Russian Orthodox patriarch supreme veto power over tsarist decrees",
+                "Withdrawing Russia from Baltic diplomacy to focus primarily on Siberia"
+              ],
+              "key": "B",
+              "rationale": "Peter's reforms subordinated hereditary boyars to lifelong state service and imported Western naval, artillery, and administrative techniques so Russia could win Baltic access and Great Power status.",
+              "distractorNotes": {
+                "A": "Peter actually deepened serfdom, binding peasants to state factories and mines and imposing a universal soul tax.",
+                "C": "Peter abolished the independent patriarchate and placed the Church under a crown-appointed Holy Synod.",
+                "D": "Peter fought the 21-year Great Northern War specifically to win a 'window on the West' at St. Petersburg on the Baltic."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s5"
+            },
+            {
+              "id": "eh-u3-mc14",
+              "prompt": "How did Eastern European absolutism in Russia, Prussia, and Habsburg Austria differ structurally from Western European society during this era?",
+              "choices": [
+                "Eastern monarchs consolidated power by strengthening noble serfdom over peasants.",
+                "Eastern states relied primarily on wealthy urban burghers and joint-stock banks.",
+                "Eastern empires lacked standing armies and relied heavily on naval militias.",
+                "Eastern monarchs granted constitutional bills of rights to elected peasant chambers."
+              ],
+              "key": "A",
+              "rationale": "With smaller commercial middle classes than Britain or the Netherlands, Eastern absolutists secured aristocratic loyalty by confirming landlord control over enserfed agrarian populations.",
+              "distractorNotes": {
+                "B": "Urban merchant burghers and commercial credit markets were far stronger in the Dutch Republic and Britain than in Russia or Prussia.",
+                "C": "Prussia, Russia, and Austria built massive land armies rather than relying primarily on naval forces.",
+                "D": "Eastern European autocrats sidelined representative estates and offered no constitutional rights to serfs."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-u3-s5"
+            },
+            {
+              "id": "eh-u3-mc15",
+              "prompt": "What happened to neighboring Poland-Lithuania later in the eighteenth century because its monarchy failed to centralize like Russia, Prussia, and Austria?",
+              "choices": [
+                "Poland industrialized rapidly ahead of England using Baltic silver mines.",
+                "Poland formed an unbreakable constitutional federation with Great Britain.",
+                "Poland's liberum veto enabled it to conquer St. Petersburg and Berlin.",
+                "Russia, Prussia, and Austria erased Poland through three territorial partitions."
+              ],
+              "key": "D",
+              "rationale": "Weakened by an elected king and the noble liberum veto that paralyzed its Diet, Poland-Lithuania was partitioned in 1772, 1793, and 1795 by its three centralized absolutist neighbors.",
+              "distractorNotes": {
+                "A": "Poland remained overwhelmingly agrarian and was partitioned decades before continental industrialization.",
+                "B": "Britain remained diplomatically distant and did not form a military federation to save Poland.",
+                "C": "The liberum veto let a single noble deputy halt legislation, paralyzing Polish military defense rather than fueling conquest."
+              },
+              "topics": [
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY"
+              ],
+              "stimulusId": "eh-u3-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions (parts a, b, and c for each). Write concise, historically specific responses using complete sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u3-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY",
+                "EH.3.MERCANTILISM_GLOBAL_TRADE"
+              ],
+              "prompt": "Using the summary of the 1713 Treaty of Utrecht and your knowledge of early eighteenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how the Treaty of Utrecht's dynastic terms reflected the diplomatic principle of balance of power.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that although Louis XIV's grandson Philip V kept the Spanish throne, Utrecht barred any future union of the French and Spanish crowns and transferred Spanish Netherlands/Italian lands to Austria, preventing Bourbon continental domination."
+                    }
+                  ],
+                  "answer": "Utrecht balanced European power by allowing Bourbon Philip V to keep Spain only on the strict condition that France and Spain could never unite under one monarch, while transferring the Spanish Netherlands and Milan to Habsburg Austria to counterbalance France.",
+                  "steps": [
+                    "Cite the ban on unifying the French and Spanish thrones.",
+                    "Explain how redistributing European Spanish lands to Austria checked French hegemony."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way the Treaty of Utrecht advanced Great Britain's commercial and maritime dominance during the eighteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how gaining Gibraltar and Minorca gave Britain strategic Mediterranean naval bases, gaining Newfoundland/Nova Scotia strengthened North Atlantic fisheries/trade, OR gaining the asiento contract gave British merchants direct access to Spanish American slave and silver markets."
+                    }
+                  ],
+                  "answer": "By securing Gibraltar and Minorca as strategic Mediterranean naval bases alongside Newfoundland and the lucrative asiento contract to supply enslaved Africans to Spanish America, Britain expanded both its naval chokepoints and its Atlantic commercial reach.",
+                  "steps": [
+                    "Cite a specific British gain from Utrecht (Gibraltar/Minorca, Newfoundland, or asiento).",
+                    "Connect it directly to British naval or Atlantic trade expansion."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE long-term consequence of Louis XIV's wars (culminating at Utrecht) for the French monarchy during the eighteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that decades of expensive warfare left the French crown heavily indebted, exacerbated by noble and clerical tax exemptions, creating structural fiscal strains that persisted under Louis XV and Louis XVI toward the 1789 financial crisis."
+                    }
+                  ],
+                  "answer": "Louis XIV's prolonged wars left France with crushing sovereign debt that its regressive tax system—exempting wealthy nobles and clergy—could not easily retire, setting a lasting pattern of crown fiscal crisis that deepened through the eighteenth century.",
+                  "steps": [
+                    "Link the cost of Louis XIV's wars to chronic French state debt.",
+                    "Note how privileged tax exemptions kept that fiscal vulnerability unresolved.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u3-s6"
+            },
+            {
+              "id": "eh-u3-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.3.MERCANTILISM_GLOBAL_TRADE",
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "prompt": "Using the line graph comparing Dutch and British merchant shipping capacity (1670–1780) and your knowledge of seventeenth- and eighteenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major shift shown in the graph between 1670 and 1780, citing specific tonnage figures from both series.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Great Britain overtook the Dutch Republic in merchant shipping capacity during the eighteenth century, citing specific figures (e.g., Britain rising from 260,000 tons in 1670 to 820,000 tons in 1780 while the Dutch Republic fell from 568,000 tons to 400,000 tons)."
+                    }
+                  ],
+                  "answer": "Between 1670 and 1780, maritime leadership reversed decisively: Dutch merchant tonnage declined steadily from 568,000 to 400,000 tons, while British shipping more than tripled from 260,000 to 820,000 tons, surpassing the Dutch by 1750.",
+                  "steps": [
+                    "Identify the crossover / reversal of maritime leadership.",
+                    "Include concrete tonnage numbers from both curves."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE political or economic factor that enabled the Dutch Republic to achieve its remarkable early maritime lead shown in 1670.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete factor of the Dutch Golden Age—such as low-cost fluyt cargo ships, Amsterdam's financial innovations (Bank of Amsterdam, VOC joint-stock capital, low interest rates), decentralized merchant-oligarchy governance prioritizing commerce, or religious toleration attracting skilled refugees."
+                    }
+                  ],
+                  "answer": "During the Dutch Golden Age, efficient fluyt cargo vessels, cheap credit from the Bank of Amsterdam, and the permanent joint-stock Dutch East India Company (VOC)—backed by a merchant-led republic tolerant of skilled religious migrants—made the Dutch Europe's premier carrying trade power.",
+                  "steps": [
+                    "Cite a specific Dutch Golden Age advantage (fluyt ships, Bank of Amsterdam, VOC, or religious toleration).",
+                    "Explain how it lowered trade costs or attracted capital and skills."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE reason why Great Britain surpassed the Dutch Republic in maritime trade during the eighteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete British advantage or Dutch handicap—such as English Navigation Acts and Anglo-Dutch naval wars displacing Dutch carriers, the Bank of England (1694) and Parliamentary public credit funding the Royal Navy, larger British domestic population/colonial markets, OR costly Dutch land wars against Louis XIV's France draining Dutch finances."
+                    }
+                  ],
+                  "answer": "Great Britain combined mercantilist Navigation Acts with superior fiscal capacity—using Parliamentary taxation and the Bank of England (1694) to fund a dominant Royal Navy—while the smaller Dutch Republic exhausted its finances defending its land borders against Louis XIV's France.",
+                  "steps": [
+                    "Identify either a British strength (Navigation Acts, Bank of England, Royal Navy, larger Atlantic empire) or Dutch strain (wars against Louis XIV).",
+                    "Explain causally why it shifted carrying trade to Britain.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u3-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

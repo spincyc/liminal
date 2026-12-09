@@ -1,0 +1,173 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Factor Markets",
+  "author": "mic-review-author",
+  "summary": "Retrieval-first review of Unit 5 for AP® Microeconomics: derived labor demand, MRP = MP × MR for competitive vs. imperfect sellers, side-by-side competitive labor markets, monopsony wage-setting (MRC > S_L) and minimum wages, and least-cost vs. profit-maximizing input rules.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "mic-review-u5-g1",
+      "alt": "Monopsony labor market graph showing S_L = 10 + 0.5L, dashed MRC = 10 + L, MRP_L = 46 − 0.5L, monopsony hiring at L = 24 and W = $22 (MRC = $34), competitive benchmark at (36, $28), and shaded DWL triangle.",
+      "caption": "Monopsony employer: MRC > S_L restricts hiring (L_m < L_c) and depresses wages (W_m < W_c)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your recall on paper before checking any answer."
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Define marginal revenue product (MRP) and marginal resource cost (MRC), and explain how MRP differs between a competitive product seller and a monopolist selling output on a downward-sloping demand curve.",
+          "hint": "Compare MP × P against MP × MR = ΔTR/ΔL.",
+          "answer": "MRP = ΔTR/ΔL = MP × MR is the extra revenue from one additional input unit; MRC = ΔTC/ΔL is the extra cost of hiring that input. For a competitive seller, MR = P (constant), so MRP = MP × P; for an imperfect competitor, MR < P and declines with output, so MRP = ΔTR/ΔL falls more steeply.",
+          "steps": [
+            "Always use ΔTR/ΔL when product price changes with output.",
+            "Competitive seller simplifies to MP × P because price is constant."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Name three factors that shift a firm's labor demand (MRP_L) curve and three factors that shift market labor supply (S_L).",
+          "hint": "Recall MRP = MP × P for demand shifters, and worker willingness/qualifications for supply shifters.",
+          "answer": "Labor demand (MRP_L) shifts from changes in (1) product demand/output price, (2) worker productivity/technology (MP_L), and (3) prices of substitute or complementary inputs. Market labor supply (S_L) shifts from (1) wages in alternative occupations, (2) training/licensing barriers, and (3) demographics/worker preferences.",
+          "steps": [
+            "Remember: own wage changes cause MOVEMENTS along D_L and S_L, never shifts."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Explain why a monopsony's MRC curve lies strictly above its labor supply curve S_L, how a monopsony chooses L_m and W_m, and when a minimum wage INCREASES monopsony employment.",
+          "hint": "Think about raising pay for existing workers too, and what a wage floor does to MRC.",
+          "answer": "Paying one uniform wage along upward-sloping S_L forces the monopsony to raise wages for all prior hires whenever hiring another worker, making MRC > W. It sets MRC = MRP_L to choose L_m < L_c and drops down to S_L for W_m < W_c. Any minimum wage strictly between W_m and MRC(L_m) flattens MRC below MRC(L_m) and increases employment (maximizing employment at W_min = W_c).",
+          "steps": [
+            "MRC > S_L → L_m < L_c and W_m < W_c.",
+            "Binding W_min ∈ (W_m, W_c] lowers effective MRC and raises employment."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u5-c4",
+          "see": "worked-examples",
+          "prompt": "Write both (a) the least-cost input combination rule for labor and capital and (b) the profit-maximizing multi-input hiring rule, and explain how to adjust inputs when MP_L/P_L > MP_K/P_K.",
+          "hint": "Check output per dollar first, then revenue per dollar.",
+          "answer": "(a) Least-cost: MP_L/P_L = MP_K/P_K. (b) Profit-maximizing: MRP_L/P_L = MRP_K/P_K = 1. When MP_L/P_L > MP_K/P_K, labor yields more output per dollar, so hire MORE labor and LESS capital until diminishing returns equate the ratios.",
+          "steps": [
+            "Least-cost equates MP/P; profit-max equates MRP/P to 1.",
+            "Expand the higher-ratio input and cut the lower-ratio input."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-checks",
+      "title": "Applied Unit 5 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "mic-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "A monopsony faces W = 10 + 0.5L (MRC = 10 + L) and MRP_L = 46 − 0.5L. Find L_m, W_m, L_c, W_c, and hourly DWL.",
+          "hint": "Equate MRC = MRP for L_m, then plug L_m into S_L for W_m.",
+          "answer": "L_m = 24, W_m = $22 (MRC = $34); L_c = 36, W_c = $28; DWL = $72/hr.",
+          "steps": [
+            "Monopsony: 10 + L = 46 − 0.5L → 1.5L = 36 → L_m = 24; MRC = $34; W_m = 10 + 12 = $22.",
+            "Competitive: 10 + 0.5L = 46 − 0.5L → L_c = 36; W_c = $28.",
+            "DWL = 0.5 × ($34 − $22) × (36 − 24) = $72/hr."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-review-u5-c6",
+          "see": "model-wording-and-traps",
+          "prompt": "A competitive bakery sells loaves at $3 each and hires labor at $18/hr (MP_L = 8) and ovens at $30/hr (MP_K = 10). Is cost minimized? Should the bakery hire more or fewer of each input to maximize profit?",
+          "hint": "Compute both MP/P and MRP/P for labor and ovens.",
+          "answer": "Cost is NOT minimized (MP_L/P_L = 8/18 = 0.44 > MP_K/P_K = 10/30 = 0.33). For profit maximization: MRP_L = 8×$3 = $24 > $18 (hire MORE labor); MRP_K = 10×$3 = $30 = $30 (ovens are currently at MRP_K = P_K, though hiring more labor may raise MP_K if complementary).",
+          "steps": [
+            "Check MP/P: labor = 0.444 > ovens = 0.333 → not least-cost.",
+            "Check MRP vs. P: labor $24 > $18 (expand labor); ovens $30 = $30."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mic-review-u5-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Side-by-side competitive labor market vs. monopsony",
+          "text": "A competitive labor firm takes W* from the market as a horizontal S = MRC line and hires where W* = MRP_L. A monopsony faces upward-sloping S_L with steeper MRC strictly above S_L, hires at MRC = MRP_L, and pays the lower wage off S_L."
+        }
+      ]
+    },
+    {
+      "id": "model-wording-and-traps",
+      "title": "Model wording and common traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Using MP × P for an imperfectly competitive product seller's MRP table.",
+          "fix": "Whenever product price drops as output rises, ALWAYS compute TR = P × Q at every worker row first, then take MRP = ΔTR / ΔL."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why a binding minimum wage equal to W_c increases employment in a monopsony labor market.",
+          "text": "At W_min = W_c, the monopsony can hire up to L_c workers at a flat marginal resource cost of W_c without having to raise wages on previously hired workers. Because W_c lies below the unregulated monopsony's MRC(L_m), MRP_L exceeds the new flat MRC for workers between L_m and L_c, prompting the monopsony to expand employment from L_m to L_c."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A monopsony faces hourly wages [$12, $15, $18, $21] for L = 1..4 workers and has MRP_L = [$40, $32, $26, $18]. Find optimal hiring and wage.",
+          "answer": "Hire 3 workers at $18/hr.",
+          "steps": [
+            "Total labor cost (W × L): $12, $30, $54, $84.",
+            "MRC = ΔTLC: $12 (1st), $18 (2nd), $24 (3rd), $30 (4th).",
+            "Compare MRP to MRC: 3rd worker gives $26 ≥ $24 (hire); 4th gives $18 < $30 (stop). Wage for 3 workers off S_L is $18/hr."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "FR workshop: Factor Markets and Market Failure",
+              "ref": "guide:fr-factor-markets-and-market-failure"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

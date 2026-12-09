@@ -1,0 +1,177 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Cities and Urban Land-Use Patterns and Processes",
+  "author": "hg-author",
+  "summary": "Retrieval-first review of AP® Human Geography Unit 6: global cities and megacities, Christaller Central Place Theory, Rank-Size vs. Primate City, North American and global urban internal-structure models, redlining and gentrification, and smart growth.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "hg-review-u6-g1",
+      "alt": "Three side-by-side global urban structure models: Latin American Griffin-Ford (CBD, commercial spine, periferico squatter ring), Southeast Asian McGee (colonial port zone, alien and Western commercial districts, market-ag fringe), and Sub-Saharan African De Blij (three CBDs: colonial, traditional, periodic market).",
+      "caption": "Comparing the three major global urban models outside North America."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 6 recall check cold on paper before revealing the solution. Follow the linked section whenever you miss a definition, formula, or spatial distinction."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "Define threshold and range in Christaller's Central Place Theory, and explain why hexagonal market areas outperform circular ones geometrically.",
+          "hint": "Link minimum viable customer base and maximum travel radius to gap-free plane tiling.",
+          "answer": "Threshold is the minimum customer population required to support a business or service profitably; range is the maximum distance consumers will travel to purchase it. Regular hexagons tile a flat plain without leaving unserved triangular gaps (as tangent circles do) or overlapping competitive zones, approximating equal travel radii closely.",
+          "steps": [
+            "Threshold = minimum supporting customer count; Range = maximum travel distance.",
+            "Hexagons eliminate gaps and overlaps cleanly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "State the Rank-Size Rule formula and the Primate City criterion, and explain ONE national benefit and ONE challenge of primate-city dominance.",
+          "hint": "Compare P_n = P_1 / n against P_1 > 2 × P_2.",
+          "answer": "Rank-Size Rule: P_n = P_1 / n. Primate City: largest city is more than twice the second-largest city (P_1 > 2 × P_2) and dominates politics, culture, and finance. Benefit: strong agglomeration economies attracting global talent and FDI. Challenge: severe metropolitan congestion, housing shortages/informal settlements, and regional neglect of secondary provinces.",
+          "steps": [
+            "Formulas: P_n = P_1 / n vs. P_1 > 2 × P_2.",
+            "Weigh agglomeration power against congestion and uneven regional development."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u6-c3",
+          "see": "what-to-know",
+          "prompt": "Identify the defining visual signature of each of the three non-North American global urban models: Griffin-Ford (Latin American), McGee (Southeast Asian), and De Blij (Sub-Saharan African).",
+          "hint": "Match Spine + Periferico, Colonial Port Zone, and Three CBDs.",
+          "answer": "Griffin-Ford (Latin American): historic plaza/CBD linked to an elite Commercial Spine ending at a suburban mall, surrounded by concentric zones descending outward to peripheral squatter rings (periferico). McGee (Southeast Asian): anchored on a colonial port zone flanked by alien commercial and Western commercial zones rather than a classic CBD. De Blij (Sub-Saharan African): features three distinct CBDs (colonial, traditional, periodic market) encircled by ethnic neighborhoods and outer informal zones.",
+          "steps": [
+            "Latin American = Spine + Mall + Periferico.",
+            "Southeast Asian = Port Zone + Alien/Western commercial.",
+            "Sub-Saharan African = 3 CBDs + ethnic rings."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u6-c4",
+          "see": "traps-and-models",
+          "prompt": "Distinguish redlining, blockbusting, exclusionary zoning, and gentrification, and name two New Urbanism/smart-growth tools.",
+          "hint": "Track mortgage denial, racial fear-selling, large-lot bans on apartments, and upscale inner-city reinvestment.",
+          "answer": "Redlining denied insured mortgages to minority neighborhoods; blockbusting used racial fear to buy homes cheaply and flip them at markups; exclusionary zoning bans multi-family housing via large minimum lots; gentrification renovates disinvested urban neighborhoods, raising tax revenue while displacing lower-income residents. Smart-growth tools include transit-oriented mixed-use infill, urban growth boundaries (greenbelts), brownfield remediation, and inclusionary zoning.",
+          "steps": [
+            "Define each housing-segregation or redevelopment mechanism crisply.",
+            "List concrete smart-growth design tools."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 6 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply concepts to concrete scenarios and calculations before reading the worked summary below."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u6-c5",
+          "see": "what-to-know",
+          "prompt": "Country A's top three cities hold 10M, 5M, and 3.3M residents; Country B's top three hold 11M, 2.2M, and 1.4M residents. Classify both urban systems numerically and compute Country B's primate ratio.",
+          "hint": "Test P_1 / 2 and P_1 / 3 on Country A, and compute P_1 / P_2 on Country B.",
+          "answer": "Country A follows the Rank-Size Rule closely (10/2 = 5M, 10/3 ≈ 3.33M). Country B has an extreme Primate City distribution with a primate ratio of 11 / 2.2 = 5.0× (far above the >2× primate threshold).",
+          "steps": [
+            "Country A: 10M -> 5M -> 3.3M = Rank-Size.",
+            "Country B: 11M / 2.2M = 5.0 -> Primate City."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u6-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain why pairing an urban growth boundary (greenbelt) with inclusionary multi-family upzoning inside the city prevents affordability crises better than a growth boundary alone.",
+          "hint": "Think about housing supply when outward greenfield land is capped.",
+          "answer": "A growth boundary alone restricts outward land supply while keeping low-density caps intact, causing urban rents and home prices to spike sharply. Pairing it with upzoning and inclusionary affordability mandates expands vertical transit-oriented supply so working-class families can still afford housing inside the compact city.",
+          "steps": [
+            "Growth boundary alone -> constrained land supply -> price spike.",
+            "Paired with upzoning + inclusionary units -> compact affordable housing growth."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "hg-review-u6-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Bid-rent logic across urban zones",
+          "text": "Land prices peak at the most accessible CBD intersection and fall outward. Commercial retail/offices have the steepest bid-rent curve (needing peak pedestrian/transit visibility), followed by industrial/warehousing, and then residential housing (flattest curve, trading longer commutes for larger lots)."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Confusing 'megacity' (population > 10 million) with 'world/global city' (functional command node of global finance and culture).",
+          "fix": "Many megacities (such as Kinshasa or Dhaka) are not top-tier global financial centers, while major world cities like Zurich, Singapore, or London may sit well below metacity (20M+) populations."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why urban heat islands hit historically redlined low-income neighborhoods hardest.",
+          "text": "Decades of mortgage redlining and municipal disinvestment left minority urban districts with dense asphalt streets, industrial warehouses, highways, and sparse street-tree canopy; dark low-albedo surfaces absorb solar heat all day and radiate it at night, producing noticeably hotter summer microclimates than shaded suburbs."
+        },
+        {
+          "type": "example",
+          "prompt": "Under the Gravity Model I = (P_1 × P_2) / d², compare interaction between Cities A & B (populations 2M and 3M, 100 km apart) versus Cities C & D (populations 2M and 3M, 200 km apart).",
+          "answer": "A & B generate 4 times greater spatial interaction than C & D because doubling distance squares the denominator: (1/100²) / (1/200²) = 4.",
+          "steps": [
+            "Equal numerators (2M × 3M).",
+            "Distance ratio 200/100 = 2 -> squared = 4× stronger interaction for the closer pair."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Unit 6 test (15 MC + 1 FR)",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Review North American urban models diagram",
+              "ref": "guide:geographic-models-and-formulas"
+            },
+            {
+              "label": "Continue to Unit 7 review",
+              "ref": "guide:review-u7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

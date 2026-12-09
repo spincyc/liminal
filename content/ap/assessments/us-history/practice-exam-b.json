@@ -1,0 +1,1641 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B: AP® United States History",
+  "author": "ush-exam-b-author",
+  "directions": "Second complete full-length practice examination aligned with the May 2027 AP® United States History format (195 minutes total): Section I Part A contains 55 fresh stimulus-based multiple-choice questions (55 minutes, 40% of exam weight); Section II Part A contains 3 required Short-Answer Questions—secondary text, primary text, and non-text visual source (40 minutes, 20% of exam weight); Section II Part B contains 1 seven-document Document-Based Question (60 minutes including a 15-minute reading period, 25% of exam weight) and 1 mandatory broad-scope Long Essay Question (40 minutes, 15% of exam weight). No calculator or reference sheet is permitted. Record raw points by section and unit only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-peb-f1",
+      "alt": "Two-panel bar chart comparing Buffalo to New York City freight before and after the 1825 Erie Canal from New York Canal Commission records: left panel shows freight cost per ton dropping from $100 in 1817 (wagon) to $10 in 1830 (canal); right panel shows transit time dropping from 20 days in 1817 (wagon) to 8 days in 1830 (canal).",
+      "caption": "Buffalo to New York City freight cost and transit time before and after completion of the Erie Canal (1817 vs. 1830)."
+    },
+    {
+      "id": "ush-peb-f2",
+      "alt": "Grouped bar chart of Black voter registration rates in six Southern states in March 1965 before the Voting Rights Act versus September 1967 after passage (U.S. Commission on Civil Rights): Alabama 19% to 52%; Georgia 27% to 53%; Louisiana 32% to 59%; Mississippi 7% to 60%; South Carolina 37% to 51%; Virginia 38% to 56%.",
+      "caption": "Black voter registration rates across six Southern states before and after the Voting Rights Act of 1965."
+    },
+    {
+      "id": "ush-peb-f3",
+      "alt": "Grouped bar chart of European immigration to the United States by region per decade from 1880 to 1929 in millions: Northern and Western Europe 3.7M (1880-89), 1.6M (1890-99), 1.9M (1900-09), 1.1M (1910-19), 1.3M (1920-29); Southern and Eastern Europe 0.9M (1880-89), 1.9M (1890-99), 6.1M (1900-09), 3.3M (1910-19), 1.1M (1920-29).",
+      "caption": "European immigration arrivals to the United States by region of origin, 1880–1929 (U.S. Immigration and Census records)."
+    },
+    {
+      "id": "ush-peb-f4",
+      "alt": "Grouped bar chart of the 1860 U.S. presidential election comparing share of electoral vote versus popular vote for four candidates (303 total electoral votes): Lincoln (Republican) 59% electoral vs 40% popular; Breckinridge (Southern Democrat) 24% vs 18%; Bell (Constitutional Union) 13% vs 13%; Douglas (Northern Democrat) 4% vs 30%.",
+      "caption": "Document 7 (DBQ): Popular vote share versus Electoral College vote share in the four-way 1860 presidential election."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-peb-s1",
+      "title": "Adapted Public-Domain Excerpt: Juan Ginés de Sepúlveda, Democrates Alter (c. 1547)",
+      "text": "Context: A royal Spanish chronicler and Aristotelian scholar, Juan Ginés de Sepúlveda defended Spanish military dominion in the Americas during the intellectual debates culminating at Valladolid in 1550.\n\n\"Compare these gifts of prudence, talent, magnanimity, temperance, humanity, and religion with those little men in whom you will scarcely find even vestiges of humanity... They have neither written laws nor private property, and their nations are torn by wars and superstition. Therefore, by natural law itself, it is just and beneficial that those who excel in wisdom and virtue should rule over those who are less capable, bringing them gently or by necessary force into Christian order.\""
+    },
+    {
+      "id": "ush-peb-s2",
+      "title": "Primary Source: Maryland Act Concerning Religion ('Toleration Act,' April 1649)",
+      "text": "Context: Enacted by the Maryland Assembly under Catholic proprietor Cecilius Calvert (Lord Baltimore) as Protestant settlers began outnumbering Catholics in the Chesapeake colony.\n\n\"Be it therefore also by the Lord Proprietary with the advice and consent of this Assembly ordered and enacted... that no person or persons whatsoever within this Province... professing to believe in Jesus Christ, shall from henceforth be any ways troubled, molested or discountenanced for or in respect of his or her religion nor in the free exercise thereof within this Province... Provided always that whoever shall blaspheme God, or deny our Savior Jesus Christ to be the Son of God, shall be punished with death.\""
+    },
+    {
+      "id": "ush-peb-s3",
+      "title": "Primary Source: Benjamin Franklin, Examination Before the British House of Commons (February 1766)",
+      "text": "Context: Serving as colonial agent in London during parliamentary debate over repealing the Stamp Act, Benjamin Franklin answered lawmakers' questions on American attitudes toward Britain.\n\n\"Question: What was the temper of America towards Great Britain before the year 1763?\nFranklin: The best in the world. They submitted willingly to the government of the Crown, and paid, in all their courts, obedience to acts of parliament... They considered the parliament as the great bulwark and security of their liberties and privileges.\nQuestion: And what is their temper now?\nFranklin: O, very much altered... They find by the late acts that parliament claims a power to tax them at pleasure without their consent, and they will never submit to an internal tax imposed where they have no representative.\""
+    },
+    {
+      "id": "ush-peb-s4",
+      "title": "Primary Source: James Madison, The Virginia Resolution (December 21, 1798)",
+      "text": "Context: Adopted by the Virginia General Assembly in protest against the Federalist-backed Alien and Sedition Acts during the Quasi-War with France.\n\n\"That this Assembly doth explicitly and peremptorily declare, that it views the powers of the federal government, as resulting from the compact, to which the states are parties; as limited by the plain sense and intention of the instrument constituting the compact... That the General Assembly doth particularly protest against the palpable and alarming infractions of the Constitution, in the two late cases of the 'Alien and Sedition Acts,' passed at the last session of Congress; the first of which exercises a power nowhere delegated to the federal government, and the second of which is expressly forbidden by the First Amendment.\""
+    },
+    {
+      "id": "ush-peb-s5",
+      "title": "Erie Canal Impact: Buffalo to New York City Freight Cost and Transit Time (1817 vs. 1830)",
+      "text": "Examine the two-panel bar chart showing overland wagon freight costs and travel times in 1817 compared with Erie Canal barge transport in 1830.",
+      "figureIds": [
+        "ush-peb-f1"
+      ]
+    },
+    {
+      "id": "ush-peb-s6",
+      "title": "Primary Source: Senator John C. Calhoun, 'Slavery a Positive Good' Speech (February 6, 1837)",
+      "text": "Context: Responding to northern abolitionist petitions flooding Congress demanding an end to slavery in the District of Columbia, South Carolina Senator John C. Calhoun delivered a landmark pro-slavery defense.\n\n\"I hold that in the present state of civilization, where two races of different origin, and distinguished by color, and other physical differences, as well as intellectual, are brought together, the relation now existing in the slaveholding States between the two, is, instead of an evil, a good—a positive good... Never before has the black race of Central Africa, from the dawn of history to the present day, attained a condition so civilized and so improved... Compare his condition with the tenants of the poor houses in the more civilized portions of Europe—look at the sick, and the old and infirm slave, on one hand, in the midst of his family and friends, under the kind superintending care of his master and mistress, and compare it with the forlorn and wretched condition of the pauper in the poorhouse.\""
+    },
+    {
+      "id": "ush-peb-s7",
+      "title": "Primary Source: Frederick Douglass, 'What to the Slave Is the Fourth of July?' (July 5, 1852)",
+      "text": "Context: Invited by the Rochester Ladies' Anti-Slavery Society in New York to deliver an Independence Day oration two years after the Compromise of 1850, Frederick Douglass confronted his audience directly.\n\n\"What, to the American slave, is your 4th of July? I answer: a day that reveals to him, more than all other days in the year, the gross injustice and cruelty to which he is the constant victim. To him, your celebration is a sham; your boasted liberty, an unholy license; your national greatness, swelling vanity... There is not a nation on the earth guilty of practices, more shocking and bloody, than are the people of these United States, at this very hour.\""
+    },
+    {
+      "id": "ush-peb-s8",
+      "title": "Primary Source: The Civil Rights Act of 1866 (U.S. Federal Statute, Enacted Over Presidential Veto, April 9, 1866)",
+      "text": "Context: Passed by Congressional Republicans over President Andrew Johnson's veto to counter Southern Black Codes, this statute became the nation's first federal civil-rights law.\n\n\"Be it enacted... That all persons born in the United States and not subject to any foreign power, excluding Indians not taxed, are hereby declared to be citizens of the United States; and such citizens, of every race and color, without regard to any previous condition of slavery or involuntary servitude... shall have the same right, in every State and Territory in the United States, to make and enforce contracts, to sue, be parties, and give evidence, to inherit, purchase, lease, sell, hold, and convey real and personal property, and to full and equal benefit of all laws and proceedings for the security of person and property, as is enjoyed by white citizens.\""
+    },
+    {
+      "id": "ush-peb-s9",
+      "title": "Primary Source: William Jennings Bryan, 'Cross of Gold' Speech, Democratic National Convention (July 9, 1896)",
+      "text": "Context: Addressing Democratic delegates in Chicago in 1896 amid severe farm depression, Nebraska orator William Jennings Bryan championed free silver coinage and won both the Democratic and Populist nominations.\n\n\"You come to us and tell us that the great cities are in favor of the gold standard; we reply that the great cities rest upon our broad and fertile prairies. Burn down your cities and leave our farms, and your cities will spring up again as if by magic; but destroy our farms and the grass will grow in the streets of every city in the country... Having behind us the producing masses of this nation and the world... we will answer their demand for a gold standard by saying to them: You shall not press down upon the brow of labor this crown of thorns, you shall not crucify mankind upon a cross of gold.\""
+    },
+    {
+      "id": "ush-peb-s10",
+      "title": "Primary Source: The Chinese Exclusion Act (U.S. Federal Statute, May 6, 1882)",
+      "text": "Context: Enacted by Congress amid fierce western labor agitation and anti-Asian nativism following the completion of the transcontinental railroad, this statute became the first federal law barring immigration by a specific nationality.\n\n\"Whereas, in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof: Therefore, Be it enacted... That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended... And hereafter no State court or court of the United States shall admit Chinese to citizenship.\""
+    },
+    {
+      "id": "ush-peb-s11",
+      "title": "Primary Source: President Woodrow Wilson, 'Fourteen Points' Address to Congress (January 8, 1918)",
+      "text": "Context: Seeking to rally Allied morale and outline liberal peace aims ten months before World War I ended, President Wilson presented fourteen war objectives to Congress.\n\n\"I. Open covenants of peace, openly arrived at, after which there shall be no private international understandings of any kind... II. Absolute freedom of navigation upon the seas... III. The removal, so far as possible, of all economic barriers... IV. Adequate guarantees given and taken that national armaments will be reduced to the lowest point consistent with domestic safety... XIV. A general association of nations must be formed under specific covenants for the purpose of affording mutual guarantees of political independence and territorial integrity to great and small states alike.\""
+    },
+    {
+      "id": "ush-peb-s12",
+      "title": "Primary Source: President Franklin D. Roosevelt, 'Arsenal of Democracy' Fireside Chat (December 29, 1940)",
+      "text": "Context: Six months after Nazi Germany conquered France and while German bombers pounded Great Britain, President Roosevelt addressed the American public by radio to build support for massive Allied material aid.\n\n\"If Great Britain goes down, the Axis powers will control the continents of Europe, Asia, Africa, Australasia, and the high seas—and they will be in a position to bring enormous military and naval resources against this hemisphere. It is no exaggeration to say that all of us, in all the Americas, would be living at the point of a gun... We must be the great arsenal of democracy. For us this is an emergency as serious as war itself. We must apply ourselves to our task with the same resolution, the same sense of urgency, the same spirit of patriotism and sacrifice as we would show were we at war.\""
+    },
+    {
+      "id": "ush-peb-s13",
+      "title": "Black Voter Registration Rates in Six Southern States Before and After the Voting Rights Act (1965 vs. 1967)",
+      "text": "Examine the grouped bar chart compiled from U.S. Commission on Civil Rights data tracking registered voting-age Black citizens in six Southern states.",
+      "figureIds": [
+        "ush-peb-f2"
+      ]
+    },
+    {
+      "id": "ush-peb-s14",
+      "title": "Primary Source: The Gulf of Tonkin Resolution (Public Law 88-408, August 7, 1964)",
+      "text": "Context: Enacted nearly unanimously by Congress (416–0 in the House, 88–2 in the Senate) after disputed naval clashes off North Vietnam, this joint resolution underpinned major U.S. escalation in Southeast Asia.\n\n\"Resolved by the Senate and House of Representatives of the United States of America in Congress assembled, That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression... The United States is, therefore, prepared, as the President determines, to take all necessary steps, including the use of armed force, to assist any member or protocol state of the Southeast Asia Collective Defense Treaty requesting assistance in defense of its freedom.\""
+    },
+    {
+      "id": "ush-peb-s15",
+      "title": "Data Summary: Changing Origin of U.S. Foreign-Born Population (1960 vs. 2010)",
+      "text": "Historical U.S. Census Bureau statistics illustrating demographic transformation following the Immigration and Nationality Act of 1965 and late-twentieth-century globalization.\n\n| Region of Birth | Share of U.S. Foreign-Born (1960) | Share of U.S. Foreign-Born (2010) |\n| --- | --- | --- |\n| Europe | 75% | 12% |\n| Latin America & Caribbean | 9% | 53% |\n| Asia | 5% | 28% |\n| Africa, Northern America & Other | 11% | 7% |"
+    },
+    {
+      "id": "ush-peb-s16",
+      "title": "Liminal Practice Secondary Sources: 'Captains of Industry' vs. 'Robber Barons' (1865–1898)",
+      "text": "Note: Original Liminal practice secondary interpretations contrasting historical assessments of Gilded Age corporate titans.\n\nInterpretation A: \"Late-nineteenth-century entrepreneurs such as Andrew Carnegie, John D. Rockefeller, and Gustavus Swift were genuine 'Captains of Industry' who reorganized fragmented local workshops into efficient national enterprises. By scaling up Bessemer steel, kerosene refining, and refrigerated shipping, they cut consumer prices dramatically, funded world-class universities and libraries, and propelled the United States to global industrial leadership.\"\n\nInterpretation B: \"Behind gleaming industrial statistics stood ruthless 'Robber Barons' who crushed competitors through secret railroad rebates, suppressed wages across dangerous twelve-hour factory shifts, broke unions violently with private detectives and federal troops, and corroded democratic governance by lobbying state legislatures and the Senate for favorable tariffs and land grants.\""
+    },
+    {
+      "id": "ush-peb-s17",
+      "title": "Primary Source: The Declaration of Independence (July 4, 1776)",
+      "text": "Context: Adopted by the Second Continental Congress in Philadelphia and drafted principally by Thomas Jefferson, the Declaration announced colonial separation from Great Britain.\n\n\"We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.—That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed,—That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government.\""
+    },
+    {
+      "id": "ush-peb-s18",
+      "title": "European Immigration to the United States by Region of Origin (1880–1929)",
+      "text": "Examine the grouped bar chart tracking decade-by-decade immigration arrivals from Northern/Western Europe versus Southern/Eastern Europe between 1880 and 1929.",
+      "figureIds": [
+        "ush-peb-f3"
+      ]
+    },
+    {
+      "id": "ush-peb-s19",
+      "title": "DBQ Document Packet (Documents 1–7): Territorial Expansion and the Breakdown of the Union (1844–1861)",
+      "text": "Directions: Read Documents 1 through 7 carefully—including the electoral graph in Document 7—to plan and write your Document-Based Question essay.\n\nDocument 1 — President James K. Polk, War Message to Congress (May 11, 1846): \"The cup of forbearance had been exhausted even before the recent information from the frontier of the Del Norte [Rio Grande]. But now, after reiterated menaces, Mexico has passed the boundary of the United States, has invaded our territory and shed American blood upon the American soil... As war exists, and, notwithstanding all our efforts to avoid it, exists by the act of Mexico herself, we are called upon by every consideration of duty and patriotism to vindicate with decision the honor, the rights, and the interests of our country.\"\n\nDocument 2 — Representative David Wilmot (Democrat, Pennsylvania), Amendment to the Mexican War Appropriations Bill ('Wilmot Proviso,' August 8, 1846): \"Provided, That, as an express and fundamental condition to the acquisition of any territory from the Republic of Mexico by the United States, by virtue of any treaty which may be negotiated between them, and to the use by the Executive of the moneys herein appropriated, neither slavery nor involuntary servitude shall ever exist in any part of said territory, except for crime, whereof the party shall first be duly convicted.\"\n\nDocument 3 — Senator John C. Calhoun (Democrat, South Carolina), Final Speech on the Compromise of 1850 (Read in the U.S. Senate, March 4, 1850): \"How can the Union be saved?... The South asks for justice, simple justice, and less she ought not to take. She has no compromise to offer, but the Constitution; and no concession or surrender to make... The equilibrium between the two sections, in the Government as it stood when the Constitution was ratified and the Government put in action, has been destroyed... If you admit California under all the difficulties that oppose her admission, you compel us to infer that you intend to exclude us from the whole of the acquired territories, with the intention of destroying irretrievably the equilibrium between the two sections.\"\n\nDocument 4 — Senator Salmon P. Chase, Senator Charles Sumner, and Free-Soil Lawmakers, 'Appeal of the Independent Democrats' Against the Kansas-Nebraska Bill (January 19, 1854): \"We arraign this bill as a gross violation of a sacred pledge; as a criminal betrayal of precious rights; as part and parcel of an atrocious plot to exclude from a vast unoccupied region immigrants from the Old World and free laborers from our own States, and convert it into a dreary region of despotism, inhabited by masters and slaves... Whatever apologies may be offered for the toleration of slavery in the States, none can be urged for its extension into Territories where it does not exist.\"\n\nDocument 5 — Republican Senate Candidate Abraham Lincoln, 'House Divided' Speech, Springfield, Illinois (June 16, 1858): \"A house divided against itself cannot stand. I believe this government cannot endure, permanently half slave and half free. I do not expect the Union to be dissolved—I do not expect the house to fall—but I do expect it will cease to be divided. It will become all one thing, or all the other. Either the opponents of slavery, will arrest the further spread of it, and place it where the public mind shall rest in the belief that it is in course of ultimate extinction; or its advocates will push it forward, till it shall become alike lawful in all the States, old as well as new—North as well as South.\"\n\nDocument 6 — Republican Party National Platform (Chicago, May 17, 1860): \"4. That the maintenance inviolate of the rights of the states, and especially the right of each state to order and control its own domestic institutions according to its own judgment exclusively, is essential to that balance of powers on which the perfection and endurance of our political fabric depends... 8. That the normal condition of all the territory of the United States is that of freedom... and we deny the authority of Congress, of a territorial legislature, or of any individuals, to give legal existence to slavery in any territory of the United States... 12. That while providing revenue for the support of the general government by duties upon imports, sound policy requires such an adjustment of these imposts as to encourage the development of the industrial interests of the whole country... 13. We protest against any sale or alienation to others of the public lands held by actual settlers, and demand the passage by Congress of the complete and satisfactory homestead measure.\"\n\nDocument 7 — 1860 U.S. Presidential Election: Popular Vote Share vs. Electoral College Vote Share (Federal Election Records): Examine the grouped bar chart below comparing the four major candidates' popular vote percentages against their Electoral College percentages (Lincoln won 180 of 303 electoral votes by sweeping Northern and Western free states while appearing on almost no Deep South ballots).",
+      "figureIds": [
+        "ush-peb-f4"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer all 55 stimulus-based multiple-choice questions in 55 minutes. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-peb-mc01",
+              "stimulusId": "ush-peb-s1",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "How did Spanish colonists and imperial administrators use arguments like Sepúlveda's in the sixteenth century?",
+              "choices": [
+                "To justify military conquest, forced conversion, and coerced encomienda labor",
+                "To persuade King Philip II to turn Mexico over to Protestant Dutch merchants",
+                "To outlaw the transatlantic slave trade across the Spanish Caribbean in 1550",
+                "To negotiate equal diplomatic treaties preserving sovereign Inca and Aztec monarchies"
+              ],
+              "key": "A",
+              "rationale": "Claiming Indigenous peoples lacked 'prudence' and proper laws allowed apologists like Sepúlveda to rationalize conquest and coerced tribute as a civilizing Christian duty.",
+              "distractorNotes": {
+                "B": "Sepúlveda championed militant Catholic Spanish dominion, strongly opposing Protestant rivals.",
+                "C": "Spanish colonial mines and sugar estates expanded enslaved African labor throughout the sixteenth century.",
+                "D": "Sepúlveda portrayed Indigenous societies as inferior specifically to reject equal sovereignty and justify Spanish rule."
+              }
+            },
+            {
+              "id": "ush-peb-mc02",
+              "stimulusId": "ush-peb-s1",
+              "topics": [
+                "USH.1.NATIVE_SOCIETIES_DIVERSITY"
+              ],
+              "prompt": "Which historical reality of pre-contact Mesoamerica and North America directly refutes Sepúlveda's assertion that Indigenous societies lacked laws, governance, or complex civilization?",
+              "choices": [
+                "English common-law courts established in New Mexico prior to Columbus's voyage",
+                "A single continental Spanish-speaking empire stretching from Alaska to Chile in 1491",
+                "Transcontinental railroads and European-style steel mills across pre-1492 Mexico",
+                "Aztec, Inca, Cahokia, Pueblo, and Haudenosaunee cities and confederacies"
+              ],
+              "key": "D",
+              "rationale": "Tenochtitlán rivaled Europe's largest cities in population and engineering, while North American groups like the Haudenosaunee Confederacy and Ancestral Puebloans maintained sophisticated governance and trade.",
+              "distractorNotes": {
+                "A": "English common law arrived in North America only in the seventeenth century along the Atlantic coast.",
+                "B": "Spanish arrived only after 1492; pre-contact America held hundreds of distinct, independent Indigenous societies.",
+                "C": "Railroads and industrial steel mills were nineteenth-century inventions, not pre-contact American institutions."
+              }
+            },
+            {
+              "id": "ush-peb-mc03",
+              "stimulusId": "ush-peb-s1",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Which Spanish religious critic famously opposed Sepúlveda at the 1550–1551 Valladolid Debate, defending Indigenous rationality and protesting colonial atrocities?",
+              "choices": [
+                "Quaker proprietor William Penn",
+                "Conquistador Hernán Cortés",
+                "Dominican friar Bartolomé de las Casas",
+                "Puritan minister Jonathan Edwards"
+              ],
+              "key": "C",
+              "rationale": "Drawing on decades in the Caribbean and New Spain, Las Casas debated Sepúlveda directly, insisting Indigenous peoples were rational humans who should be converted only through peaceful persuasion.",
+              "distractorNotes": {
+                "A": "William Penn founded Pennsylvania over a century later in 1681.",
+                "B": "Cortés led the military conquest of the Aztec Empire rather than challenging Sepúlveda at Valladolid.",
+                "D": "Jonathan Edwards was an eighteenth-century British colonial revivalist in New England."
+              }
+            },
+            {
+              "id": "ush-peb-mc04",
+              "stimulusId": "ush-peb-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "Why did Catholic proprietor Lord Baltimore promote the 1649 Maryland Toleration Act shown in the excerpt?",
+              "choices": [
+                "To enforce strict Puritan Congregationalism modeled on John Winthrop's Massachusetts Bay",
+                "To abolish tobacco plantations and convert Maryland into a French fur-trading outpost",
+                "To extend complete religious freedom to Jewish, Muslim, and non-Christian residents equally",
+                "To protect Maryland's Catholic minority as Protestant settlers grew numerous"
+              ],
+              "key": "D",
+              "rationale": "Facing rising numbers of English Protestant indentured servants and Puritan migrants during England's Civil War, Lord Baltimore sought statutory protection for Trinitarian Christians, especially Catholics.",
+              "distractorNotes": {
+                "A": "Maryland was founded by English Catholics as a Chesapeake proprietary colony, not a Puritan settlement.",
+                "B": "Maryland's economy centered on export tobacco plantations tied to the British Atlantic market.",
+                "C": "The closing sentence explicitly mandated the death penalty for anyone denying the divinity of Jesus Christ."
+              }
+            },
+            {
+              "id": "ush-peb-mc05",
+              "stimulusId": "ush-peb-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "How did Rhode Island's religious policy under founder Roger Williams compare with Maryland's 1649 Toleration Act?",
+              "choices": [
+                "Rhode Island went further, separating church and state for non-Christians too.",
+                "Rhode Island executed Quakers and Catholics who settled near Providence.",
+                "Rhode Island banned elected assemblies in favor of direct Spanish viceroys.",
+                "Rhode Island mandated Anglican tax tithes across every coastal town."
+              ],
+              "key": "A",
+              "rationale": "Banished from Massachusetts Bay in 1636, Roger Williams established 'soul liberty' in Rhode Island, welcoming Quakers, Jews, and dissenting Protestants without state religious tests.",
+              "distractorNotes": {
+                "B": "Massachusetts Bay—not Rhode Island—banished and executed Quakers such as Mary Dyer.",
+                "C": "Rhode Island operated under a self-governing English charter with broad religious liberty.",
+                "D": "Roger Williams firmly opposed state-collected church taxes and established denominations."
+              }
+            },
+            {
+              "id": "ush-peb-mc06",
+              "stimulusId": "ush-peb-s2",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY",
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "How did early seventeenth-century Chesapeake planters in Virginia and Maryland initially attract European labor before chattel slavery predominated?",
+              "choices": [
+                "By adopting the Spanish encomienda to conscript local Powhatan towns for labor",
+                "By paying industrial factory wages higher than London shipyards",
+                "By passing federal homestead acts awarding free family tracts in the Ohio Valley",
+                "By using the headright system granting fifty acres per sponsored indentured servant"
+              ],
+              "key": "D",
+              "rationale": "Awarding fifty acres to anyone paying an immigrant's transatlantic passage enriched wealthy planters while bringing thousands of young English indentured servants to work tobacco fields.",
+              "distractorNotes": {
+                "A": "English Chesapeake colonists failed to subordinate the Powhatan into encomienda labor and fought bitter Anglo-Powhatan Wars instead.",
+                "B": "Chesapeake plantations relied on bound multi-year indentured contracts rather than high industrial wages.",
+                "C": "The Homestead Act passed in 1862, and colonial Britain restricted Ohio Valley settlement after 1763."
+              }
+            },
+            {
+              "id": "ush-peb-mc07",
+              "stimulusId": "ush-peb-s2",
+              "topics": [
+                "USH.2.AWAKENING_ENLIGHTENMENT_SOCIETY",
+                "USH.2.INDIGENOUS_RELATIONS_CONFLICT"
+              ],
+              "prompt": "Which seventeenth-century colonial upheaval—triggered in part by England's 1688 Glorious Revolution—reshaped political and religious power in Maryland, New York, and New England?",
+              "choices": [
+                "Parliament dissolved every colonial assembly across North America in 1689.",
+                "All thirteen colonies signed the Declaration of Independence and expelled British troops.",
+                "France conquered Massachusetts and converted Boston into a Catholic province.",
+                "Colonists ousted the Dominion of New England and Protestant rebels took Maryland."
+              ],
+              "key": "D",
+              "rationale": "News of William and Mary's accession toppled King James II's autocratic Dominion of New England, sparked Leisler's Rebellion in New York, and led Protestant insurgents in Maryland to overturn Catholic proprietary control.",
+              "distractorNotes": {
+                "A": "Following the 1688 Glorious Revolution, William and Mary actually restored elected assemblies in New England and New York.",
+                "B": "American independence occurred nearly ninety years later in 1776.",
+                "C": "Britain retained Massachusetts; Anglo-French colonial wars erupted repeatedly until 1763."
+              }
+            },
+            {
+              "id": "ush-peb-mc08",
+              "stimulusId": "ush-peb-s3",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "Why does Benjamin Franklin identify the year 1763 as the exact turning point in American attitudes toward Great Britain?",
+              "choices": [
+                "Ending the Seven Years' War prompted Britain to tax colonies and curb western land.",
+                "King George III repealed all Navigation Acts in 1763, ruining colonial shipbuilders.",
+                "Britain lost the Seven Years' War and ceded Boston to French Canada in 1763.",
+                "Colonists began demanding independence in 1763 because Parliament abolished slavery."
+              ],
+              "key": "A",
+              "rationale": "Victory in 1763 eliminated the French threat on colonial borders while saddleing Britain with massive war debt, triggering new revenue taxes and the Proclamation Line that alienated loyal colonists.",
+              "distractorNotes": {
+                "B": "Britain tightened—not repealed—customs enforcement alongside the Sugar Act and Stamp Act.",
+                "C": "Britain won the Seven Years' War decisively, gaining Canada and lands east of the Mississippi.",
+                "D": "Parliament did not abolish British colonial slavery until 1833, seventy years later."
+              }
+            },
+            {
+              "id": "ush-peb-mc09",
+              "stimulusId": "ush-peb-s3",
+              "topics": [
+                "USH.3.SEVEN_YEARS_IMPERIAL_CRISIS"
+              ],
+              "prompt": "How did Franklin's distinction between 'internal' taxes and external trade regulation break down between 1767 and 1774?",
+              "choices": [
+                "Colonists also boycotted external Townshend and Tea duties levied to raise revenue.",
+                "Colonial assemblies dissolved themselves voluntarily to join the British House of Lords.",
+                "Colonists accepted internal stamp duties enthusiastically once Parliament lowered tea prices.",
+                "Parliament pledged not to levy customs duties or statutes affecting the colonies."
+              ],
+              "key": "A",
+              "rationale": "As John Dickinson argued in Letters from a Farmer in Pennsylvania, external duties levied expressly to raise revenue—not regulate trade—violated colonial consent just as much as internal stamp taxes, escalating toward the Boston Tea Party and Coercive Acts.",
+              "distractorNotes": {
+                "B": "Colonists instead formed Committees of Correspondence and the First Continental Congress (1774).",
+                "C": "Patriots rejected the 1773 Tea Act despite cheaper tea precisely because paying the duty conceded Parliament's taxing right.",
+                "D": "Parliament passed the Declaratory Act (1766), Townshend Duties (1767), Tea Act (1773), and Coercive Acts (1774)."
+              }
+            },
+            {
+              "id": "ush-peb-mc10",
+              "stimulusId": "ush-peb-s3",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE"
+              ],
+              "prompt": "What crucial diplomatic role did Benjamin Franklin later perform in Paris between 1776 and 1783?",
+              "choices": [
+                "Persuading Spain to purchase New England from Great Britain in 1781",
+                "Securing the 1778 Franco-American Alliance and negotiating the 1783 Treaty of Paris",
+                "Leading the Continental Army's winter campaign across the Delaware River at Trenton",
+                "Drafting the Articles of Confederation and commanding the French Navy at Yorktown"
+              ],
+              "key": "B",
+              "rationale": "Leveraging his fame as an Enlightenment scientist and diplomat, Franklin charmed the French court, sealed the decisive 1778 French alliance after Saratoga, and helped secure generous peace terms in 1783.",
+              "distractorNotes": {
+                "A": "Franklin negotiated U.S. independence and western borders to the Mississippi River in 1783.",
+                "C": "George Washington commanded the Continental Army at Trenton in December 1776.",
+                "D": "John Dickinson led drafting of the Articles, and Admiral de Grasse commanded the French fleet at Yorktown."
+              }
+            },
+            {
+              "id": "ush-peb-mc11",
+              "stimulusId": "ush-peb-s3",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE"
+              ],
+              "prompt": "How did the American Revolution influence broader political developments across the Atlantic World between 1776 and 1825?",
+              "choices": [
+                "It inspired republican upheavals in France, Haiti, and Spanish Latin America.",
+                "It led France to cut taxes and pay off its royal treasury debts by 1788.",
+                "It led Spanish American elites to tighten their colonial ties with Madrid.",
+                "It ended European monarchy everywhere in Western Europe within five years of Yorktown."
+              ],
+              "key": "A",
+              "rationale": "Both the ideological example of written republican constitutionalism and French war debts helped trigger the French Revolution (1789), Haitian Revolution (1791–1804), and Latin American wars of independence.",
+              "distractorNotes": {
+                "B": "France's heavy spending to help the American Revolution deepened the fiscal crisis that helped spark the 1789 French Revolution.",
+                "C": "Leaders like Simón Bolívar drew inspiration from U.S. and Enlightenment ideals to launch Latin American independence movements.",
+                "D": "Monarchies persisted across Britain, Spain, Austria, and Prussia well into the nineteenth and twentieth centuries."
+              }
+            },
+            {
+              "id": "ush-peb-mc12",
+              "stimulusId": "ush-peb-s4",
+              "topics": [
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "What constitutional theory did James Madison and Thomas Jefferson introduce in the 1798 Virginia and Kentucky Resolutions?",
+              "choices": [
+                "The president could suspend the First Amendment during national emergencies.",
+                "Congress could ban foreign immigrants from settling anywhere west of Virginia.",
+                "States formed the constitutional compact and could interpose or nullify invalid laws.",
+                "Federal circuit judges held sole authority to draft state criminal statutes."
+              ],
+              "key": "C",
+              "rationale": "Viewing the Sedition Act as a partisan assault on Democratic-Republican newspapers, Madison and Jefferson advanced state 'compact theory'—a doctrine later revived by Southern nullifiers and secessionists.",
+              "distractorNotes": {
+                "A": "Madison and Jefferson wrote the resolutions specifically to defend First Amendment press freedoms against the Sedition Act.",
+                "B": "The resolutions protested Federalist restrictions on immigrants under the Alien Acts.",
+                "D": "The resolutions argued states—not federal courts alone—could judge extreme federal overreach."
+              }
+            },
+            {
+              "id": "ush-peb-mc13",
+              "stimulusId": "ush-peb-s4",
+              "topics": [
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION",
+                "USH.3.EARLY_REPUBLIC_PARTIES"
+              ],
+              "prompt": "Why did Federalist leaders enact the Naturalization, Alien, and Sedition Acts in 1798 during John Adams's presidency?",
+              "choices": [
+                "To fulfill a formal requirement of the 1795 Pinckney's Treaty with Spain",
+                "To curb French-leaning immigrant voters and silence Democratic-Republican editors",
+                "To carry out George Washington's 1796 call for abolishing the First Amendment",
+                "To protect abolitionist newspapers publishing antislavery pamphlets in Virginia"
+              ],
+              "key": "B",
+              "rationale": "Amid war fever following the XYZ Affair, Federalists extended citizenship residency from five to fourteen years and criminalized 'false, scandalous, and malicious' criticism of the federal government.",
+              "distractorNotes": {
+                "A": "Pinckney's Treaty settled Mississippi navigation with Spain and had no connection to domestic speech laws.",
+                "C": "Washington never sought to abolish the First Amendment; the acts arose during the 1798 Quasi-War scare after the XYZ Affair.",
+                "D": "Federalist prosecutors targeted partisan Democratic-Republican editors criticizing President Adams."
+              }
+            },
+            {
+              "id": "ush-peb-mc14",
+              "stimulusId": "ush-peb-s4",
+              "topics": [
+                "USH.3.MIGRATION_IDENTITY_NORTHWEST"
+              ],
+              "prompt": "How did westward migration across the Appalachians between 1783 and 1800 create diplomatic challenges for the early republic?",
+              "choices": [
+                "Congress banned Kentucky and Tennessee from applying for admission as U.S. states.",
+                "Western farmers enjoyed unhindered steamboat and rail shipping to New Orleans from 1785 onward.",
+                "Settlers clashed with Indigenous nations while Britain held forts and Spain blocked trade.",
+                "Great Britain withdrew from all Great Lakes posts in 1783 without border disputes."
+              ],
+              "key": "C",
+              "rationale": "Securing frontier trade and territory required military action at Fallen Timbers (1794) plus diplomatic breakthroughs in Jay's Treaty with Britain and Pinckney's Treaty with Spain (1795).",
+              "distractorNotes": {
+                "A": "Kentucky (1792) and Tennessee (1796) joined the Union rapidly during Washington's presidency.",
+                "B": "Steamboats and railroads did not yet exist, and Spain closed New Orleans to U.S. deposits until Pinckney's Treaty (1795).",
+                "D": "Britain retained northwest fur-trading forts and supplied Indigenous confederacies until Jay's Treaty (1794–95)."
+              }
+            },
+            {
+              "id": "ush-peb-mc15",
+              "stimulusId": "ush-peb-s5",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT"
+              ],
+              "prompt": "Based on the two-panel Erie Canal chart, by what percentage did freight cost per ton between Buffalo and New York City decline from 1817 to 1830?",
+              "choices": [
+                "40%",
+                "60%",
+                "90%",
+                "95%"
+              ],
+              "key": "C",
+              "rationale": "Freight cost per ton plunged from $100 by overland wagon in 1817 to $10 by Erie Canal barge in 1830: ($100 − $10) / $100 = 90%.",
+              "distractorNotes": {
+                "A": "A 40% reduction would lower $100 to $60 rather than $10; transit days dropped 60% (from 20 to 8 days).",
+                "B": "60% is the percentage drop in transit days (from 20 days down to 8 days), not freight cost per ton.",
+                "D": "A 95% drop would reduce $100 to $5; the chart shows freight falling from $100 to $10 (a $90, or 90%, cut)."
+              }
+            },
+            {
+              "id": "ush-peb-mc16",
+              "stimulusId": "ush-peb-s5",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT"
+              ],
+              "prompt": "Which major economic and geographic realignment resulted directly from the cost and time drop illustrated in the Erie Canal chart?",
+              "choices": [
+                "Charleston and Savannah surpassed New York City in European grain imports by 1835.",
+                "New York City became America's top port and Midwestern grain flowed east.",
+                "New England textile mills relocated to western Montana along the canal route.",
+                "Midwestern farmers quit growing commercial wheat and returned to local barter."
+              ],
+              "key": "B",
+              "rationale": "Linking the Great Lakes directly to the Hudson River turned New York City into the nation's premier commercial and financial capital while tying the Old Northwest economically to the Northeast.",
+              "distractorNotes": {
+                "A": "The Erie Canal diverted Midwestern trade away from Mississippi/Southern outlets toward New York Harbor.",
+                "C": "The Erie Canal linked the Hudson River to Lake Erie across upstate New York, far east of Montana.",
+                "D": "Cheap water transport incentivized Ohio, Michigan, and Illinois farmers to specialize aggressively in market grain."
+              }
+            },
+            {
+              "id": "ush-peb-mc17",
+              "stimulusId": "ush-peb-s5",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "How was the Erie Canal primarily financed—and what broader antebellum constitutional debate did it illustrate?",
+              "choices": [
+                "Congress paid the entire cost out of Social Security payroll revenues in 1820.",
+                "New York State bonds funded it amid federal disputes over internal improvements.",
+                "Andrew Jackson mandated federal construction of canals in every Southern state in 1830.",
+                "British Parliament financed the Erie Canal to lower tariffs on Canadian timber."
+              ],
+              "key": "B",
+              "rationale": "Because Presidents Madison, Monroe, and Jackson questioned federal power to fund local infrastructure (like the Maysville Road veto), state governments led early canal financing.",
+              "distractorNotes": {
+                "A": "Social Security did not exist until 1935, and Presidents Madison and Monroe vetoed federal canal funding bills.",
+                "C": "Jackson actually vetoed the Maysville Road Bill (1830), opposing federal funding for intrastate internal improvements.",
+                "D": "Governor DeWitt Clinton rallied New York State taxpayers and private bond investors to build 'Clinton's Ditch.'"
+              }
+            },
+            {
+              "id": "ush-peb-mc18",
+              "stimulusId": "ush-peb-s5",
+              "topics": [
+                "USH.4.MARKET_REVOLUTION_TRANSPORT",
+                "USH.4.REFORM_ABOLITION_WOMEN"
+              ],
+              "prompt": "What striking cultural phenomenon emerged along the Erie Canal corridor of upstate New York ('the Burned-Over District') during the 1820s–1840s?",
+              "choices": [
+                "Intense religious revivals, utopian communes, abolitionism, and women's rights",
+                "Military secession conventions opposing the Mexican-American War in 1828",
+                "Large-scale plantation cotton estates worked by enslaved African Americans",
+                "Complete secular abandonment of churches in favor of laissez-faire Social Darwinism"
+              ],
+              "key": "A",
+              "rationale": "Rapid commercial upheaval along the Erie Canal fostered Charles Finney's revivals, the Oneida Community, Mormonism's origins, abolitionist rallies, and the 1848 Seneca Falls Convention.",
+              "distractorNotes": {
+                "B": "The Mexican-American War did not begin until 1846, and upstate New York never held secession conventions.",
+                "C": "New York abolished slavery completely by 1827 and grew dairy, wheat, and manufactured goods.",
+                "D": "Market disruption along the canal sparked fervent evangelical revivalism rather than secular indifference."
+              }
+            },
+            {
+              "id": "ush-peb-mc19",
+              "stimulusId": "ush-peb-s6",
+              "topics": [
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE"
+              ],
+              "prompt": "How does John C. Calhoun try to undermine Northern antislavery criticism in the closing sentence of the 1837 speech?",
+              "choices": [
+                "By proposing federal minimum-wage laws to aid impoverished European and Northern workers",
+                "By contrasting alleged planter paternalism against industrial wage-labor poverty",
+                "By admitting slavery violated natural law and urging gradual emancipation by 1850",
+                "By arguing that Northern factory owners should adopt enslaved labor in Boston mills"
+              ],
+              "key": "B",
+              "rationale": "Southern pro-slavery theorists like Calhoun and George Fitzhugh argued paternalistic plantation care was more humane than ruthless Northern/European wage capitalism—a claim refuted sharply by formerly enslaved witnesses.",
+              "distractorNotes": {
+                "A": "Calhoun was a fierce states'-rights advocate who opposed expanding federal social or economic legislation.",
+                "C": "Calhoun emphatically rejected calling slavery an evil, branding it instead 'a positive good.'",
+                "D": "Calhoun defended Southern racial slavery as uniquely suited to the South while attacking Northern 'wage slavery' hypocrisy."
+              }
+            },
+            {
+              "id": "ush-peb-mc20",
+              "stimulusId": "ush-peb-s6",
+              "topics": [
+                "USH.4.REFORM_ABOLITION_WOMEN",
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE"
+              ],
+              "prompt": "Which congressional measure did Southern lawmakers pass between 1836 and 1844 to block the very abolitionist petitions that provoked Calhoun's speech?",
+              "choices": [
+                "The House 'Gag Rule' tabling antislavery petitions without debate",
+                "The Wilmot Proviso banning slavery in newly acquired southwestern territories",
+                "The Sedition Act criminalizing Whig criticism of Andrew Jackson's Bank War",
+                "The Tenure of Office Act barring presidents from dismissing cabinet officers"
+              ],
+              "key": "A",
+              "rationale": "Alarmed by hundreds of thousands of antislavery petitions (many gathered by women), Southern Democrats imposed the Gag Rule until former president John Quincy Adams led its repeal in 1844 as a violation of First Amendment petition rights.",
+              "distractorNotes": {
+                "B": "The Wilmot Proviso (1846) was an antislavery measure strongly opposed by Southern Democrats.",
+                "C": "The Sedition Act belonged to 1798 under President John Adams and expired in 1801.",
+                "D": "The Tenure of Office Act was passed in 1867 during Reconstruction."
+              }
+            },
+            {
+              "id": "ush-peb-mc21",
+              "stimulusId": "ush-peb-s6",
+              "topics": [
+                "USH.4.SOUTHERN_SLAVERY_RESISTANCE"
+              ],
+              "prompt": "Which fact about antebellum Southern white society complicates the image of a South composed solely of wealthy plantation owners like Calhoun?",
+              "choices": [
+                "A majority of white yeoman farmers joined William Lloyd Garrison's abolitionist society.",
+                "Plantation elites held zero political power in Southern state legislatures after 1830.",
+                "Small white farmers lived mainly in coastal cities rather than backcountry counties.",
+                "Roughly three-quarters of white Southern families owned no enslaved people."
+              ],
+              "key": "D",
+              "rationale": "Although roughly 75% of white Southern families owned no enslaved people, white racial solidarity, fear of emancipation, and aspirations for upward mobility bound most yeomen to the planter-led social order.",
+              "distractorNotes": {
+                "A": "Most non-slaveholding white Southerners still backed slavery out of racial hierarchy, economic aspirations, and cotton-market ties.",
+                "B": "Wealthy planters dominated Southern state assemblies, courts, and congressional delegations disproportionately.",
+                "C": "Yeoman farmers lived mainly across rural backcountry and hill regions practicing subsistence and small-scale market farming."
+              }
+            },
+            {
+              "id": "ush-peb-mc22",
+              "stimulusId": "ush-peb-s6",
+              "topics": [
+                "USH.4.WESTWARD_EXPANSION_REMOVAL",
+                "USH.4.DEMOCRACY_PARTIES_JUDICIARY"
+              ],
+              "prompt": "What earlier constitutional crisis during Andrew Jackson's presidency had already elevated John C. Calhoun as the chief theorist of Southern states' rights?",
+              "choices": [
+                "The 1832–1833 Nullification Crisis over federal protective tariffs",
+                "The 1854 Kansas-Nebraska debate over repealing the Missouri Compromise",
+                "The 1814 Hartford Convention protesting New England shipping embargoes",
+                "The 1803 Marbury v. Madison dispute over midnight federal judgeships"
+              ],
+              "key": "A",
+              "rationale": "Authoring the South Carolina Exposition and Protest, Calhoun argued states could nullify unconstitutional tariffs—anticipating his broader defense of Southern minority veto rights over slavery.",
+              "distractorNotes": {
+                "B": "Calhoun died in 1850, four years before the Kansas-Nebraska Act.",
+                "C": "New England Federalists—not Southern Democrats—held the Hartford Convention during the War of 1812.",
+                "D": "Marbury v. Madison occurred long before Calhoun entered national leadership."
+              }
+            },
+            {
+              "id": "ush-peb-mc23",
+              "stimulusId": "ush-peb-s7",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "What rhetorical strategy makes Frederick Douglass's 1852 Rochester speech especially piercing toward his Northern audience?",
+              "choices": [
+                "He urges free Black Northerners to stop protesting until Congress completes western railroads.",
+                "He assures Northern listeners that passing the Compromise of 1850 eliminated Northern complicity.",
+                "He calls the 1776 Declaration of Independence worthless and urges abandoning the U.S. Constitution.",
+                "He contrasts proud Independence Day ideals against ongoing slavery and Fugitive laws."
+              ],
+              "key": "D",
+              "rationale": "Addressing white Northerners who congratulated themselves on American liberty ('your 4th of July'), Douglass forced them to confront national hypocrisy two years after the 1850 Fugitive Slave Act.",
+              "distractorNotes": {
+                "A": "Douglass demanded 'scorching irony' and relentless public agitation against slavery immediately.",
+                "B": "Douglass condemned the 1850 Fugitive Slave Act fiercely for making Northern citizens active participants in slave catching.",
+                "C": "Unlike William Lloyd Garrison, Douglass praised the founding principles and argued the Constitution could be read as an antislavery document."
+              }
+            },
+            {
+              "id": "ush-peb-mc24",
+              "stimulusId": "ush-peb-s7",
+              "topics": [
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES"
+              ],
+              "prompt": "Which other landmark antislavery publication released in the exact same year as Douglass's speech (1852) galvanized Northern opposition to the Fugitive Slave Act?",
+              "choices": [
+                "Ida B. Wells's investigative pamphlet Southern Horrors",
+                "Upton Sinclair's muckraking novel The Jungle",
+                "Thomas Paine's Revolutionary pamphlet Common Sense",
+                "Harriet Beecher Stowe's novel Uncle Tom's Cabin"
+              ],
+              "key": "D",
+              "rationale": "Selling hundreds of thousands of copies across the North and Britain, Stowe's depiction of family separation and plantation cruelty humanized slavery's horror for broad audiences while outraging Southern defenders.",
+              "distractorNotes": {
+                "A": "Southern Horrors exposed post-Reconstruction Jim Crow lynching in 1892.",
+                "B": "The Jungle exposed Chicago meatpacking abuses in 1906 during the Progressive Era.",
+                "C": "Common Sense was published seventy-six years earlier in 1776."
+              }
+            },
+            {
+              "id": "ush-peb-mc25",
+              "stimulusId": "ush-peb-s7",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR"
+              ],
+              "prompt": "How did Northern opposition to the Mexican-American War (1846–1848) foreshadow the moral arguments expressed in Douglass's 1852 oration?",
+              "choices": [
+                "Abraham Lincoln supported President Polk's claim that Mexico fired first on U.S. soil.",
+                "Antiwar abolitionists persuaded Congress to return Texas to Mexico in 1847.",
+                "Conscience Whigs and Thoreau condemned the war as an aggressive grab for slave states.",
+                "Northern Democrats broadly opposed annexing Texas or California in 1846."
+              ],
+              "key": "C",
+              "rationale": "Critics from Henry David Thoreau ('Civil Disobedience') to Frederick Douglass and Conscience Whigs viewed Polk's war as an unjust expansion of the 'Slave Power.'",
+              "distractorNotes": {
+                "A": "As an Illinois Whig congressman, Lincoln introduced his 'Spot Resolutions' questioning whether blood had truly been shed on American soil.",
+                "B": "Congress funded the war through victory and ratified the Treaty of Guadalupe Hidalgo in 1848.",
+                "D": "Expansionist Democrats led by Polk championed Manifest Destiny, though Northern Democrats like David Wilmot soon fought to keep slavery out of new lands."
+              }
+            },
+            {
+              "id": "ush-peb-mc26",
+              "stimulusId": "ush-peb-s7",
+              "topics": [
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "During the Civil War a decade after his 1852 speech, how did Frederick Douglass influence Union war policy?",
+              "choices": [
+                "He opposed Black enlistment in the Union Army unless Congress first compensated planters.",
+                "He pressed Lincoln for emancipation and recruited Black soldiers for the Union Army.",
+                "He served as President Lincoln's Secretary of War overseeing General Grant's campaigns.",
+                "He urged letting the Confederacy secede peacefully to concentrate on Northern suffrage."
+              ],
+              "key": "B",
+              "rationale": "Meeting personally with Lincoln at the White House, Douglass pushed relentlessly for emancipation, Black enlistment, and equal military pay and protection for Black troops.",
+              "distractorNotes": {
+                "A": "Douglass actively recruited regiments—including two of his own sons—into the 54th Massachusetts Infantry.",
+                "C": "Edwin Stanton served as Lincoln's Secretary of War; Douglass advised Lincoln as an independent Black leader and orator.",
+                "D": "Douglass insisted Union victory was the decisive path to destroying slavery permanently."
+              }
+            },
+            {
+              "id": "ush-peb-mc27",
+              "stimulusId": "ush-peb-s8",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS"
+              ],
+              "prompt": "Why did Congressional Republicans follow the Civil Rights Act of 1866 almost immediately by drafting the Fourteenth Amendment?",
+              "choices": [
+                "To exempt white Southern Confederate leaders from any limits on federal officeholding",
+                "Because the 1866 statute had been signed enthusiastically by President Andrew Johnson",
+                "To narrow the 1866 law so Southern Black Codes could legally remain in force",
+                "To shield birthright citizenship and equal rights from future repeal or judicial reversal"
+              ],
+              "key": "D",
+              "rationale": "Fearing that a future Democratic Congress might repeal the 1866 statute or the Supreme Court might strike it down under Dred Scott, Republicans wrote citizenship and equal protection directly into the Constitution.",
+              "distractorNotes": {
+                "A": "Section 3 of the Fourteenth Amendment actually barred former oath-breaking Confederates from holding office unless pardoned by two-thirds of Congress.",
+                "B": "Johnson vetoed the Civil Rights Act of 1866, forcing Congress to enact it by the first major presidential veto override in U.S. history.",
+                "C": "The Fourteenth Amendment strengthened constitutional protection specifically to invalidate Black Codes."
+              }
+            },
+            {
+              "id": "ush-peb-mc28",
+              "stimulusId": "ush-peb-s8",
+              "topics": [
+                "USH.5.RECONSTRUCTION_AMENDMENTS"
+              ],
+              "prompt": "Which federal agency operated alongside the Civil Rights Act of 1866 to assist formerly enslaved people with schools, labor contracts, and emergency relief?",
+              "choices": [
+                "The Works Progress Administration (WPA)",
+                "The Freedmen's Bureau (Refugees and Freedmen)",
+                "The Equal Employment Opportunity Commission (EEOC)",
+                "The Interstate Commerce Commission (ICC)"
+              ],
+              "key": "B",
+              "rationale": "Though chronically understaffed and opposed by President Johnson, the Freedmen's Bureau established over 3,000 schools, supported Black colleges, mediated plantation contracts, and aided war refugees.",
+              "distractorNotes": {
+                "A": "The WPA was a Great Depression New Deal employment agency established in 1935.",
+                "C": "The EEOC was created nearly a century later by Title VII of the Civil Rights Act of 1964.",
+                "D": "The ICC was created in 1887 to regulate interstate railroad rates."
+              }
+            },
+            {
+              "id": "ush-peb-mc29",
+              "stimulusId": "ush-peb-s8",
+              "topics": [
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "Notice the explicit phrase 'excluding Indians not taxed' in the 1866 statute. What did this exclusion reflect about federal policy toward Indigenous nations during Reconstruction?",
+              "choices": [
+                "Native American communities paid higher federal income taxes than urban white workers.",
+                "Tribal citizens remained outside U.S. birthright citizenship while Plains wars intensified.",
+                "The federal government withdrew army regiments from the West to garrison Georgia.",
+                "Congress granted immediate voting rights and reservation sovereignty to all Plains tribes in 1866."
+              ],
+              "key": "B",
+              "rationale": "Even as Reconstruction expanded constitutional citizenship for African Americans, federal policy simultaneously escalated military conquest and forced assimilation against western Indigenous nations.",
+              "distractorNotes": {
+                "A": "The phrase referred to Indigenous people living under separate tribal jurisdictions outside state tax rolls.",
+                "C": "After Appomattox, Union veterans and generals like Sheridan and Sherman moved west to subdue Plains nations.",
+                "D": "Full U.S. citizenship for all Native Americans arrived only with the Indian Citizenship Act of 1924."
+              }
+            },
+            {
+              "id": "ush-peb-mc30",
+              "stimulusId": "ush-peb-s8",
+              "topics": [
+                "USH.5.RECONSTRUCTION_FAILURE_REDEMPTION"
+              ],
+              "prompt": "How did the Supreme Court's 1883 Civil Rights Cases undermine the broader egalitarian trajectory initiated in the 1866 Civil Rights Act?",
+              "choices": [
+                "The Court expanded federal oversight over private hotels and theaters across every state.",
+                "The Court convicted Ku Klux Klan leaders nationwide under federal military tribunals.",
+                "The Court ruled the Fourteenth Amendment barred state discrimination, not private bias.",
+                "The Court ordered states to integrate public elementary schools with 'all deliberate speed.'"
+              ],
+              "key": "C",
+              "rationale": "By confining Fourteenth Amendment enforcement strictly to 'state action,' the 1883 Civil Rights Cases left private businesses free to segregate and paved the way for Plessy v. Ferguson (1896).",
+              "distractorNotes": {
+                "A": "The 1883 decision struck down the Civil Rights Act of 1875's ban on private public-accommodations segregation.",
+                "B": "Earlier in United States v. Cruikshank (1876), the Court had already curtailed federal prosecution of private racial violence.",
+                "D": "School desegregation orders came seventy years later in Brown v. Board of Education (1954–1955)."
+              }
+            },
+            {
+              "id": "ush-peb-mc31",
+              "stimulusId": "ush-peb-s9",
+              "topics": [
+                "USH.6.GILDED_AGE_POPULISM"
+              ],
+              "prompt": "What deep socioeconomic divide in 1890s America does William Jennings Bryan dramatize in his 'Cross of Gold' speech?",
+              "choices": [
+                "Suburban Sun Belt homeowners versus Rust Belt automobile unions over NAFTA",
+                "Indebted rural agricultural regions versus eastern industrial and banking centers",
+                "New England Puritan towns versus Chesapeake tobacco planters over Navigation Acts",
+                "Anti-imperialist journalists versus overseas naval commanders over the Philippines"
+              ],
+              "key": "B",
+              "rationale": "Pitting 'our broad and fertile prairies' against 'the great cities [that] are in favor of the gold standard,' Bryan captured the bitter clash between deflation-hit farmers and eastern creditors.",
+              "distractorNotes": {
+                "A": "Sun Belt suburbanization and NAFTA belong to Periods 8–9 in the late twentieth century.",
+                "C": "Those colonial regional conflicts belonged to Period 2, two centuries before Bryan.",
+                "D": "Bryan's 1896 speech centered on currency policy (gold vs. silver) and agrarian distress, two years before the Spanish-American War."
+              }
+            },
+            {
+              "id": "ush-peb-mc32",
+              "stimulusId": "ush-peb-s9",
+              "topics": [
+                "USH.6.GILDED_AGE_POPULISM"
+              ],
+              "prompt": "Why did Republican William McKinley defeat Bryan decisively in the 1896 presidential election despite Bryan's energetic campaigning?",
+              "choices": [
+                "Urban factory workers feared silver inflation would raise food costs and hurt jobs.",
+                "McKinley promised immediate free coinage of silver and federal ownership of railroads.",
+                "Congress barred Populist voters in Kansas and Nebraska from casting ballots in 1896.",
+                "Southern white voters abandoned the Democratic Party overwhelmingly to back McKinley."
+              ],
+              "key": "A",
+              "rationale": "Backed by corporate financier Mark Hanna, McKinley convinced urban industrial wage-earners that inflationary 'free silver' meant higher grocery prices and business layoffs, inaugurating decades of Republican dominance.",
+              "distractorNotes": {
+                "B": "McKinley ran firmly on the gold standard, protective tariffs, and business prosperity.",
+                "C": "Western voters turned out heavily for Bryan; McKinley won because urban-industrial states held larger electoral majorities and massive Mark Hanna funding.",
+                "D": "Bryan carried the Solid South and Plains/Mountain West; McKinley swept the populous industrial Northeast and Midwest."
+              }
+            },
+            {
+              "id": "ush-peb-mc33",
+              "stimulusId": "ush-peb-s9",
+              "topics": [
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR"
+              ],
+              "prompt": "Which major 1894 labor conflict—just two years before Bryan's speech—demonstrated the federal government's willingness to break strikes with court injunctions and troops?",
+              "choices": [
+                "The 1902 Anthracite Coal Strike mediated neutrally by Theodore Roosevelt",
+                "The 1981 PATCO air-traffic controllers strike during Ronald Reagan's first term",
+                "The Pullman Rail Strike led by Eugene V. Debs's American Railway Union",
+                "The 1937 Flint Sit-Down Strike securing UAW union recognition at General Motors"
+              ],
+              "key": "C",
+              "rationale": "When railway workers boycotted Pullman sleeping cars after wage cuts without rent reductions, President Grover Cleveland invoked mail interference, secured a federal injunction (upheld in In re Debs), and dispatched U.S. troops.",
+              "distractorNotes": {
+                "A": "Roosevelt mediated the 1902 coal strike six years after 1896 without crushing the miners.",
+                "B": "The PATCO strike occurred in 1981 during Period 9.",
+                "D": "The Flint Sit-Down Strike occurred forty-three years later during the New Deal."
+              }
+            },
+            {
+              "id": "ush-peb-mc34",
+              "stimulusId": "ush-peb-s9",
+              "topics": [
+                "USH.6.GILDED_AGE_POPULISM",
+                "USH.6.NEW_SOUTH_JIM_CROW"
+              ],
+              "prompt": "Why did efforts to build a biracial agrarian coalition between white and Black farmers in the Southern Populist movement largely collapse during the 1890s?",
+              "choices": [
+                "Black farmers in Georgia refused to join the Colored Farmers' Alliance.",
+                "Rising cotton prices after 1892 ended sharecropping debt across Alabama and Mississippi.",
+                "Southern Democrats used race-baiting, violence, and new disfranchisement laws.",
+                "Federal troops occupied Southern polling stations through 1898 to enforce Populist wins."
+              ],
+              "key": "C",
+              "rationale": "Alarmed by biracial Populist-Republican fusion tickets (as in North Carolina, culminating in the 1898 Wilmington coup), white Democratic Redeemers weaponized racial fear and enacted sweeping voter-disfranchisement laws.",
+              "distractorNotes": {
+                "A": "Over one million Black Southerners organized actively in the Colored Farmers' Alliance.",
+                "B": "Severe 1893 depression deepened sharecropper poverty; white-supremacist election fraud and poll taxes crushed the biracial fusion threat.",
+                "D": "Federal troops had withdrawn in 1877, and Senate Democrats blocked Henry Cabot Lodge's 1890 Federal Elections Bill."
+              }
+            },
+            {
+              "id": "ush-peb-mc35",
+              "stimulusId": "ush-peb-s10",
+              "topics": [
+                "USH.6.IMMIGRATION_URBANIZATION",
+                "USH.6.WESTERN_FRONTIER_INDIGENOUS_POLICY"
+              ],
+              "prompt": "Which western economic and social pressures directly prompted Congress to pass the Chinese Exclusion Act of 1882?",
+              "choices": [
+                "White labor resentment and racial hostility following rail completion and recessions",
+                "Fear that Chinese immigrants dominated New York City's Tammany Hall ward machinery",
+                "A diplomatic demand from Imperial China asking Washington to keep skilled workers home",
+                "A shortage of Asian laborers willing to build the Central Pacific Railroad in the 1860s"
+              ],
+              "key": "A",
+              "rationale": "Once the transcontinental rail link finished (1869) and the Panic of 1873 squeezed western wages, white labor groups and politicians scapegoated Chinese workers, securing a ban renewed repeatedly until 1943.",
+              "distractorNotes": {
+                "B": "Anti-Chinese agitation centered in California and the Pacific West (such as Denis Kearney's Workingmen's Party), not Tammany Hall.",
+                "C": "The U.S. unilaterally curtailed migration over Chinese diplomatic objections, violating earlier Burlingame Treaty principles.",
+                "D": "Roughly 12,000 Chinese workers built the rugged Sierra Nevada section of the Central Pacific Railroad."
+              }
+            },
+            {
+              "id": "ush-peb-mc36",
+              "stimulusId": "ush-peb-s10",
+              "topics": [
+                "USH.6.IMMIGRATION_URBANIZATION"
+              ],
+              "prompt": "How did the Supreme Court's landmark 1898 ruling in United States v. Wong Kim Ark limit the citizenship restriction in the 1882 Chinese Exclusion Act?",
+              "choices": [
+                "It affirmed Fourteenth Amendment birthright citizenship for U.S.-born children of immigrants.",
+                "It transferred authority over national immigration visas from Congress to California towns.",
+                "It ruled that only European-ancestry children born in America qualified as U.S. citizens.",
+                "It struck down the Chinese Exclusion Act of 1882 and opened unrestricted Pacific immigration."
+              ],
+              "key": "A",
+              "rationale": "Even though the 1882 statute barred Chinese immigrants from naturalizing, the Court held that Wong Kim Ark—born in San Francisco to Chinese parents—was a full U.S. citizen by birth under the Fourteenth Amendment.",
+              "distractorNotes": {
+                "B": "Immigration policy remained an exclusive federal plenary power.",
+                "C": "The Court decisively rejected racial ancestry tests for native-born Americans under the Fourteenth Amendment.",
+                "D": "The Exclusion Act stayed in force until 1943; Wong Kim Ark guaranteed citizenship strictly to persons born on U.S. soil."
+              }
+            },
+            {
+              "id": "ush-peb-mc37",
+              "stimulusId": "ush-peb-s10",
+              "topics": [
+                "USH.6.WESTERN_FRONTIER_INDIGENOUS_POLICY"
+              ],
+              "prompt": "Alongside Asian exclusion, how did the growth of western mining, cattle ranching, and commercial agriculture reshape the American West between 1865 and 1898?",
+              "choices": [
+                "Homesteaders faced zero environmental obstacles on the semi-arid Great Plains.",
+                "Railroads, barbed wire, and corporate capital turned the West into a national market.",
+                "Open-range cattle drives expanded endlessly across unfenced prairies through 1920.",
+                "Individual gold prospectors kept corporate mining firms out of Montana and Colorado."
+              ],
+              "key": "B",
+              "rationale": "Far from mythic solitary pioneers, post-Civil War western expansion integrated mines, ranches, and bonanza wheat farms tightly into eastern corporate capital and rail networks.",
+              "distractorNotes": {
+                "A": "Drought, blizzards, locusts, and scarce timber forced Plains sodbusters to rely on steel plows, windmills, and dry farming.",
+                "C": "Barbed wire, winter blizzards (1886–87), and rail spur lines brought the era of long open-range drives to a swift end.",
+                "D": "Deep-shaft quartz and copper mining rapidly became capital-intensive corporate operations relying on wage miners."
+              }
+            },
+            {
+              "id": "ush-peb-mc38",
+              "stimulusId": "ush-peb-s11",
+              "topics": [
+                "USH.7.WORLD_WAR_I_HOMEFRONT"
+              ],
+              "prompt": "How did the final Treaty of Versailles (1919) depart from the liberal vision Woodrow Wilson outlined in his Fourteen Points?",
+              "choices": [
+                "Britain and France freed their Asian and African colonies in 1919 under self-determination.",
+                "Allies imposed harsh German war guilt and reparations while keeping overseas colonies.",
+                "The treaty omitted any international organization resembling Point XIV's League of Nations.",
+                "Germany retained its prewar navy and Alsace-Lorraine in exchange for free trade."
+              ],
+              "key": "B",
+              "rationale": "At Paris, British and French leaders prioritized wartime security and punishment over Wilson's 'peace without victory,' leaving Wilson clinging to the League of Nations as his primary hope.",
+              "distractorNotes": {
+                "A": "Self-determination applied mainly to parts of defeated European empires, while Britain and France absorbed German/Ottoman colonies as mandates.",
+                "C": "Wilson compromised on reparations and colonies specifically to preserve the League of Nations covenant inside the treaty.",
+                "D": "Germany was stripped of its colonies, Alsace-Lorraine, military capacity, and forced to pay heavy reparations."
+              }
+            },
+            {
+              "id": "ush-peb-mc39",
+              "stimulusId": "ush-peb-s11",
+              "topics": [
+                "USH.7.WORLD_WAR_I_HOMEFRONT"
+              ],
+              "prompt": "Which domestic postwar crisis in 1919–1920 collided with the Versailles ratification fight and fueled conservative calls for 'Return to Normalcy'?",
+              "choices": [
+                "The Watergate break-in and Arab OPEC oil embargo rationing gasoline",
+                "The Wall Street stock market crash and Dust Bowl droughts across Oklahoma",
+                "The Mexican-American War and California Gold Rush migration surge",
+                "Nationwide labor strikes, the First Red Scare, and violent 'Red Summer' race riots"
+              ],
+              "key": "D",
+              "rationale": "Wartime inflation, 4 million striking workers (Seattle, Boston police, steel), anarchist bombings triggering Attorney General Palmer's raids, and racial mob violence in Chicago and dozens of cities exhausted Americans.",
+              "distractorNotes": {
+                "A": "Watergate and OPEC oil shocks occurred fifty-four years later in 1972–1974.",
+                "B": "The stock crash began in October 1929 and Dust Bowl storms devastated the Plains during the 1930s.",
+                "C": "Those events took place seventy years earlier in 1846–1849."
+              }
+            },
+            {
+              "id": "ush-peb-mc40",
+              "stimulusId": "ush-peb-s11",
+              "topics": [
+                "USH.7.TWENTIES_CULTURE_MIGRATION"
+              ],
+              "prompt": "How did consumer credit, assembly-line production, and commercial radio reshape everyday middle-class American life during the 1920s?",
+              "choices": [
+                "Agricultural farmers enjoyed record income gains matching Wall Street corporate profits.",
+                "Radio broadcasts reinforced rural isolation by blocking urban music from farm towns.",
+                "Installment buying spread automobiles, appliances, and shared national mass culture.",
+                "Strict federal rationing banned passenger car sales throughout the entire decade."
+              ],
+              "key": "C",
+              "rationale": "Mass production (Ford's Model T), consumer installment credit, cinema, and national radio forged a booming urban consumer economy—even while masking deep farm distress and cultural divides.",
+              "distractorNotes": {
+                "A": "Postwar crop surpluses and European recovery left American farmers in chronic depression throughout the 1920s.",
+                "B": "National radio networks like NBC and CBS carried jazz, sports, and ads into millions of rural and urban living rooms alike.",
+                "D": "Wartime auto rationing occurred during WWII (1942–45); in the 1920s car registrations tripled to over 23 million."
+              }
+            },
+            {
+              "id": "ush-peb-mc41",
+              "stimulusId": "ush-peb-s11",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Before World War I, how had President Wilson's 'New Freedom' domestic program (1913–1916) advanced Progressive economic reform?",
+              "choices": [
+                "It integrated all federal Washington offices and passed a federal antilynching law.",
+                "It launched Social Security old-age pensions and federal bank deposit insurance.",
+                "It repealed the graduated federal income tax and ended corporate antitrust prosecutions.",
+                "It created the Federal Reserve, FTC, lower Underwood tariff, and Clayton Antitrust Act."
+              ],
+              "key": "D",
+              "rationale": "Attacking what he called the 'triple wall of privilege' (tariffs, banks, and trusts), Wilson enacted landmark structural reforms that reshaped modern federal finance and competition policy.",
+              "distractorNotes": {
+                "A": "Wilson actually segregated federal Washington departments and declined to back federal civil-rights legislation.",
+                "B": "Social Security and FDIC insurance were created twenty years later under Franklin D. Roosevelt.",
+                "C": "Wilson's Underwood Tariff lowered import duties and implemented the first permanent income tax under the Sixteenth Amendment."
+              }
+            },
+            {
+              "id": "ush-peb-mc42",
+              "stimulusId": "ush-peb-s12",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "Which landmark 1941 statute—enacted three months after FDR's 'Arsenal of Democracy' broadcast—directly implemented his pledge to arm Britain?",
+              "choices": [
+                "The Neutrality Act of 1935 forbidding arms exports to all belligerent countries",
+                "The Smoot-Hawley Tariff raising import duties across European industrial goods",
+                "The Lend-Lease Act supplying war matériel to nations vital to U.S. defense",
+                "The Marshall Plan funding postwar civilian factories across Western Europe"
+              ],
+              "key": "C",
+              "rationale": "Passed in March 1941 over America First opposition, Lend-Lease supplied roughly $50 billion in planes, ships, tanks, and food to Britain, the Soviet Union, and China.",
+              "distractorNotes": {
+                "A": "The 1935 Neutrality Act reflected peak isolationism five years earlier; Lend-Lease dismantled its arms embargo.",
+                "B": "Smoot-Hawley was enacted in 1930 under Herbert Hoover.",
+                "D": "The Marshall Plan began in 1947–1948 after World War II ended."
+              }
+            },
+            {
+              "id": "ush-peb-mc43",
+              "stimulusId": "ush-peb-s12",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "What domestic political obstacle forced President Roosevelt to frame aid to Britain as essential to hemisphere self-defense rather than requesting an immediate war declaration in December 1940?",
+              "choices": [
+                "Complete lack of idle factory capacity after ten years of booming full employment",
+                "A Supreme Court decision ruling Congress lacked authority to build naval destroyers",
+                "Widespread popular enthusiasm to invade the Soviet Union alongside Germany",
+                "Powerful non-interventionist sentiment led by groups like the America First Committee"
+              ],
+              "key": "D",
+              "rationale": "Scarred by World War I and the 1930s Nye Committee hearings blaming arms merchants, non-interventionists like Charles Lindbergh opposed entering foreign wars until Japan attacked Pearl Harbor on December 7, 1941.",
+              "distractorNotes": {
+                "A": "In late 1940, Depression unemployment still exceeded 14%, leaving vast idle industrial capacity ready to mobilize.",
+                "B": "No court ruling barred naval construction; the barrier was fierce public and congressional antiwar sentiment.",
+                "C": "Most Americans strongly opposed entering any European war after WWI disillusionment and the Nye Committee report."
+              }
+            },
+            {
+              "id": "ush-peb-mc44",
+              "stimulusId": "ush-peb-s12",
+              "topics": [
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER"
+              ],
+              "prompt": "How did wartime labor shortages during World War II transform the experiences of Mexican immigrants and Mexican Americans in the Southwest?",
+              "choices": [
+                "The federal government barred Mexican citizens from entering U.S. agriculture until 1950.",
+                "The Bracero Program recruited Mexican workers amid tensions like the Zoot Suit Riots.",
+                "California banned segregated housing and school practices across the state in 1942.",
+                "Mexican Americans were exempt from military service and barred from Pacific combat."
+              ],
+              "key": "B",
+              "rationale": "Wartime mobilization brought hundreds of thousands of Bracero farm and rail workers north while simultaneously exposing urban racial tensions in defense hubs like Los Angeles.",
+              "distractorNotes": {
+                "A": "Unlike 1930s Depression deportations, WWII labor shortages led the U.S. and Mexico to sign the 1942 Bracero guest-worker agreement.",
+                "C": "Anti-Mexican prejudice persisted sharply, erupting in the 1943 Los Angeles Zoot Suit Riots before later court wins like Mendez v. Westminster (1947).",
+                "D": "Hundreds of thousands of Mexican Americans served with distinction across every theater of World War II."
+              }
+            },
+            {
+              "id": "ush-peb-mc45",
+              "stimulusId": "ush-peb-s12",
+              "topics": [
+                "USH.7.GREAT_DEPRESSION_NEW_DEAL"
+              ],
+              "prompt": "How did the wartime emergency Roosevelt invokes in his 1940 address compare with his earlier 1933–1938 New Deal domestic policies?",
+              "choices": [
+                "Private corporations ceased earning profits because Washington nationalized all factories.",
+                "Massive war deficits finally erased joblessness and ended several New Deal relief bureaus.",
+                "Congress eliminated federal income taxes on middle-class households throughout WWII.",
+                "War mobilization led FDR to repeal Social Security and federal minimum-wage rules."
+              ],
+              "key": "B",
+              "rationale": "As 'Dr. New Deal' gave way to 'Dr. Win-the-War,' temporary Depression relief agencies (CCC, WPA) wound down while booming defense contracts brought full employment and expanded federal revenue.",
+              "distractorNotes": {
+                "A": "Cost-plus defense contracts boosted corporate profits enormously while keeping factories privately owned.",
+                "C": "The 1942 Revenue Act expanded federal income taxes from a wealthy minority to most working Americans via payroll withholding.",
+                "D": "Core structural reforms like Social Security, FDIC, SEC, and minimum-wage standards survived WWII intact."
+              }
+            },
+            {
+              "id": "ush-peb-mc46",
+              "stimulusId": "ush-peb-s13",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT"
+              ],
+              "prompt": "According to the six-state voter registration chart, which state recorded the largest percentage-point jump in Black voter registration between March 1965 and September 1967?",
+              "choices": [
+                "Mississippi (rising 53 percentage points, from 7% to 60%)",
+                "Alabama (rising 33 percentage points, from 19% to 52%)",
+                "Louisiana (rising 27 percentage points, from 32% to 59%)",
+                "Virginia (rising 18 percentage points, from 38% to 56%)"
+              ],
+              "key": "A",
+              "rationale": "Mississippi—long the epicenter of violent disfranchisement and the 1964 Freedom Summer campaign—vaulted from just 7% registered in March 1965 to 60% by September 1967 (+53 percentage points).",
+              "distractorNotes": {
+                "B": "Alabama's 33-point surge was large, yet smaller than Mississippi's extraordinary 53-point leap.",
+                "C": "Louisiana rose 27 percentage points, roughly half the gain recorded in Mississippi.",
+                "D": "Virginia started at the highest 1965 baseline (38%) and rose 18 points."
+              }
+            },
+            {
+              "id": "ush-peb-mc47",
+              "stimulusId": "ush-peb-s13",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT"
+              ],
+              "prompt": "Which enforcement mechanism inside the Voting Rights Act of 1965 directly produced the rapid two-year gains shown on the graph?",
+              "choices": [
+                "Eliminating state governments across the Deep South until 1975",
+                "Relying on voluntary county-by-county compliance without federal voting registrars",
+                "Paying cash bonuses to Southern governors who ended segregated schools voluntarily",
+                "Suspending literacy tests and deploying federal examiners with preclearance oversight"
+              ],
+              "key": "D",
+              "rationale": "Banning literacy tests and empowering the Justice Department to dispatch federal examiners and review new voting laws broke seventy-five years of systematic Jim Crow disfranchisement.",
+              "distractorNotes": {
+                "A": "State governments remained intact, though covered jurisdictions had to submit election-rule changes for federal preclearance.",
+                "B": "Earlier 1957 and 1960 civil rights acts had relied on slow case-by-case lawsuits and failed; the 1965 act sent federal registrars directly.",
+                "C": "The Voting Rights Act enforced Fifteenth Amendment voting access directly through statutory bans and federal examiners."
+              }
+            },
+            {
+              "id": "ush-peb-mc48",
+              "stimulusId": "ush-peb-s13",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT"
+              ],
+              "prompt": "Which grassroots voting-rights campaign in early 1965 directly catalyzed congressional passage of the Voting Rights Act?",
+              "choices": [
+                "The Selma-to-Montgomery marches and televised 'Bloody Sunday' assault",
+                "The 1955–1956 Montgomery Bus Boycott led by Rosa Parks and local women",
+                "The 1947 integration of Major League Baseball by Jackie Robinson",
+                "The 1973 American Indian Movement occupation of Wounded Knee, South Dakota"
+              ],
+              "key": "A",
+              "rationale": "When Alabama state troopers beat peaceful voting-rights marchers on live national television at Selma's Edmund Pettus Bridge on March 7, 1965, President Johnson went before Congress demanding swift voting legislation.",
+              "distractorNotes": {
+                "B": "The Montgomery Bus Boycott desegregated city buses nine years earlier in 1956.",
+                "C": "Jackie Robinson broke baseball's color barrier eighteen years before the 1965 Voting Rights Act.",
+                "D": "Wounded Knee occurred eight years after the 1965 Voting Rights Act."
+              }
+            },
+            {
+              "id": "ush-peb-mc49",
+              "stimulusId": "ush-peb-s13",
+              "topics": [
+                "USH.8.CIVIL_RIGHTS_MOVEMENT",
+                "USH.8.GREAT_SOCIETY_YOUTH_MOVEMENTS"
+              ],
+              "prompt": "Which 1964 constitutional amendment worked alongside the 1965 Voting Rights Act to dismantle financial barriers to voting in federal elections?",
+              "choices": [
+                "The Twenty-First Amendment ending nationwide Prohibition of alcohol",
+                "The Twenty-Sixth Amendment lowering the national voting age to eighteen",
+                "The Twenty-Second Amendment limiting presidents to two elected terms",
+                "The Twenty-Fourth Amendment outlawing poll taxes in federal elections"
+              ],
+              "key": "D",
+              "rationale": "Ratified in January 1964, the Twenty-Fourth Amendment banned poll taxes in federal elections, and the Supreme Court soon struck down state poll taxes in Harper v. Virginia Board of Elections (1966).",
+              "distractorNotes": {
+                "A": "The Twenty-First Amendment (1933) repealed Prohibition thirty-one years earlier.",
+                "B": "The Twenty-Sixth Amendment (1971) enfranchised eighteen-year-olds during the Vietnam War era.",
+                "C": "The Twenty-Second Amendment (1951) addressed presidential term limits, not voting barriers."
+              }
+            },
+            {
+              "id": "ush-peb-mc50",
+              "stimulusId": "ush-peb-s14",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "How did the 1964 Gulf of Tonkin Resolution alter the constitutional balance of war powers during the Vietnam War?",
+              "choices": [
+                "It gave presidents broad military authority without a formal declaration of war.",
+                "It cut off U.S. financial aid to South Vietnam after the August 1964 naval clash.",
+                "It forced President Johnson to seek monthly congressional roll-call renewal for airstrikes.",
+                "It transferred field command of U.S. troops in Vietnam to the United Nations Security Council."
+              ],
+              "key": "A",
+              "rationale": "Acting without a formal Article I declaration of war, Presidents Johnson and Nixon cited the sweeping 'all necessary measures' clause to wage an eight-year Southeast Asian conflict.",
+              "distractorNotes": {
+                "B": "Following the resolution, Johnson launched Rolling Thunder bombing and deployed over 500,000 ground troops.",
+                "C": "The resolution contained no expiration date or troop cap, serving as a sweeping blank check for escalation.",
+                "D": "Unlike Korea (1950), Vietnam was not a UN peacekeeping command."
+              }
+            },
+            {
+              "id": "ush-peb-mc51",
+              "stimulusId": "ush-peb-s14",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM",
+                "USH.8.SEVENTIES_STAGFLATION_CONSERVATISM"
+              ],
+              "prompt": "After revelations about secret bombing in Cambodia and the Pentagon Papers, how did Congress attempt in 1973 to reassert checks over executive war-making?",
+              "choices": [
+                "By adopting the Truman Doctrine extending open-ended aid to Southeast Asian armies",
+                "By passing the Neutrality Act of 1973 barring U.S. membership in NATO",
+                "By passing the War Powers Resolution over President Nixon's veto",
+                "By ratifying a constitutional amendment abolishing the office of Commander in Chief"
+              ],
+              "key": "C",
+              "rationale": "Overriding Nixon's veto, Congress required presidents to notify lawmakers within 48 hours of troop deployments and withdraw forces after 60–90 days absent explicit congressional approval.",
+              "distractorNotes": {
+                "A": "The Truman Doctrine dated back to 1947 and expanded—rather than checked—Cold War commitments.",
+                "B": "The United States remained firmly anchored in NATO throughout the 1970s.",
+                "D": "No amendment altered the president's Commander-in-Chief title; Congress acted by statute in 1973."
+              }
+            },
+            {
+              "id": "ush-peb-mc52",
+              "stimulusId": "ush-peb-s14",
+              "topics": [
+                "USH.8.GREAT_SOCIETY_YOUTH_MOVEMENTS",
+                "USH.8.SEVENTIES_STAGFLATION_CONSERVATISM"
+              ],
+              "prompt": "How did mounting domestic opposition to the Vietnam War fracture the liberal Democratic coalition by 1968?",
+              "choices": [
+                "Environmental groups abandoned conservation laws to focus on escalating the war.",
+                "Antiwar youths clashed with party leaders, helping Nixon win with a 'Silent Majority.'",
+                "Campus protests persuaded Congress to double military draft calls through 1976.",
+                "Antiwar protesters and conservative Southern Democrats united harmoniously behind Hubert Humphrey."
+              ],
+              "key": "B",
+              "rationale": "Televised chaos outside the 1968 Chicago Democratic Convention—paired with urban riots and Wallace's backlash campaign—enabled Republican Richard Nixon to appeal to socially conservative 'Silent Majority' voters.",
+              "distractorNotes": {
+                "A": "The first Earth Day (1970) and creation of the EPA and Clean Air/Water Acts surged right alongside antiwar activism.",
+                "C": "Public exhaustion pushed Nixon toward Vietnamization, ending the draft in 1973 and passing the 26th Amendment (voting at 18).",
+                "D": "Both the Chicago convention street clashes and George Wallace's third-party bid tore the Democratic coalition apart."
+              }
+            },
+            {
+              "id": "ush-peb-mc53",
+              "stimulusId": "ush-peb-s15",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "What primary legislative change accounts for the dramatic shift in the table from 75% European-born immigrants in 1960 to 81% combined Latin American and Asian origins by 2010?",
+              "choices": [
+                "The 1986 Immigration Reform and Control Act banning all European citizens from U.S. entry",
+                "The 1924 Johnson-Reed Act reserving 90% of visas for Asian and Latin American applicants",
+                "The 1965 Immigration and Nationality Act repealing national-origins quotas",
+                "The 1882 Chinese Exclusion Act expanding Pacific family-reunification visas"
+              ],
+              "key": "C",
+              "rationale": "Abolishing racial and national-origins quotas in favor of family reunification and skilled employment transformed U.S. immigration from overwhelmingly European to predominantly Latin American and Asian.",
+              "distractorNotes": {
+                "A": "Europeans remained fully eligible to immigrate; European migration simply declined as Western Europe grew prosperous while non-European channels opened.",
+                "B": "The 1924 act did the exact opposite—barring Asian migration and heavily favoring Northern/Western Europe.",
+                "D": "The 1882 Exclusion Act halted Chinese labor immigration for over sixty years."
+              }
+            },
+            {
+              "id": "ush-peb-mc54",
+              "stimulusId": "ush-peb-s15",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH",
+                "USH.9.REAGAN_CONSERVATISM_POLITICS"
+              ],
+              "prompt": "How have demographic shifts like those in the table interacted with U.S. politics and public policy since 1980?",
+              "choices": [
+                "Post-1980 immigrants settled largely in rural northeastern Vermont and Maine.",
+                "Immigration declined to zero after NAFTA raised Mexican manufacturing wages above U.S. levels.",
+                "Border security, legal status, and Sun Belt growth became central partisan issues.",
+                "Both major parties stopped debating immigration after Congress passed the 1986 IRCA law."
+              ],
+              "key": "C",
+              "rationale": "From Reagan's 1986 Immigration Reform and Control Act (combining employer sanctions and legalization) through 2000s–2020s border and DACA debates, immigration shaped both national elections and regional growth.",
+              "distractorNotes": {
+                "A": "Immigrants clustered heavily in Sun Belt and metropolitan hubs across California, Texas, Florida, New York, and growing suburbs.",
+                "B": "Total U.S. foreign-born population rose substantially across the 1990s and 2000s.",
+                "D": "Immigration enforcement, border policy, and pathways to legal status (including DACA) remained fiercely contested into the 2020s."
+              }
+            },
+            {
+              "id": "ush-peb-mc55",
+              "stimulusId": "ush-peb-s15",
+              "topics": [
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH",
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Alongside demographic diversity, which global economic and environmental challenges increasingly shaped U.S. policy debates in the early twenty-first century?",
+              "choices": [
+                "Reopening the western homestead frontier and rebuilding transcontinental steam railroads",
+                "Preventing Soviet nuclear missiles from deploying in Cuba during the Berlin Airlift",
+                "Enforcing British mercantilist Navigation Acts across Caribbean sugar ports",
+                "Supply-chain vulnerability, energy transition, climate accords, and digital competition"
+              ],
+              "key": "D",
+              "rationale": "Early twenty-first-century debates revolved around globalized supply chains, competition with China, domestic energy production versus climate treaties (Paris Agreement), and digital privacy/automation.",
+              "distractorNotes": {
+                "A": "Homesteading and steam railroads belonged to nineteenth-century Period 6.",
+                "B": "The Berlin Airlift (1948–49) and Cuban Missile Crisis (1962) took place during the Cold War (Period 8).",
+                "C": "The Navigation Acts belonged to the colonial era (Period 2)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer all THREE mandatory Short-Answer Questions (Question 1: Secondary Source; Question 2: Primary Source; Question 3: Non-Text Visual Source) in 40 minutes total (~13 minutes each). Label parts (a), (b), and (c) clearly. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-peb-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-peb-s16",
+              "topics": [
+                "USH.6.INDUSTRIAL_CAPITALISM_LABOR"
+              ],
+              "prompt": "Question 1 (Short Answer — Secondary Source). Use the two Liminal practice secondary interpretations of Gilded Age industrial leaders (1865–1898) to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe one major difference between Interpretation A and Interpretation B regarding Gilded Age corporate leaders.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Interpretation A portrays industrialists as innovative 'Captains of Industry' whose efficiency lowered prices, funded philanthropy, and built U.S. industrial strength, whereas Interpretation B portrays them as exploitative 'Robber Barons' who crushed competitors, exploited workers, broke unions violently, and corrupted politics."
+                    }
+                  ],
+                  "answer": "Interpretation A credits Gilded Age corporate leaders as constructive innovators who cut consumer prices, modernized production, and endowed public philanthropy, whereas Interpretation B condemns them as 'Robber Barons' who monopolized markets unfairly, exploited factory workers, and corrupted democratic politics.",
+                  "steps": [
+                    "Summarize Interpretation A's 'Captains of Industry' thesis.",
+                    "Contrast directly with Interpretation B's 'Robber Barons' thesis."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how ONE specific historical development from 1865 to 1898 not explicitly named in Interpretation A supports Interpretation A.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete supportive fact not named in Interpretation A—such as Thomas Edison's Menlo Park research lab / Westinghouse alternating-current electrification transforming factories and cities, vertical/horizontal integration slashing steel rail and kerosene costs dramatically, Alexander Graham Bell's telephone network speeding commerce, or Andrew Carnegie's 'Gospel of Wealth' endowing thousands of public libraries."
+                    }
+                  ],
+                  "answer": "Thomas Edison's Menlo Park research laboratory and George Westinghouse's alternating-current electric power systems support Interpretation A by showing how corporate-backed technological research revolutionized urban transit, night shifts, and industrial productivity across the nation.",
+                  "steps": [
+                    "Name a concrete 1865–1898 technological, efficiency, or philanthropic fact not explicitly named in Interpretation A.",
+                    "Link it to economic growth or consumer gains."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how ONE specific historical development from 1865 to 1898 not explicitly named in Interpretation B supports Interpretation B.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete supportive fact not named in Interpretation B—such as the 1892 Homestead Steel Strike (Pinkerton detectives and state militia breaking the steel union), the 1894 Pullman Strike (federal injunction and troops), Credit Mobilier railroad bribery scandal, or Standard Oil's horizontal trust monopoly prompting the Sherman Antitrust Act (1890)."
+                    }
+                  ],
+                  "answer": "During the 1892 Homestead Strike at Carnegie Steel, manager Henry Clay Frick locked out union workers, hired armed Pinkerton guards, and relied on state militia to break the Amalgamated iron and steel union—directly supporting Interpretation B's argument that industrialists crushed labor ruthlessly.",
+                  "steps": [
+                    "Name a concrete 1865–1898 labor, monopoly, or political-corruption event not named in Interpretation B.",
+                    "Tie it directly to worker exploitation or anti-democratic power.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-peb-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-peb-s17",
+              "topics": [
+                "USH.3.REVOLUTION_INDEPENDENCE",
+                "USH.3.ARTICLES_CONSTITUTION_RATIFICATION"
+              ],
+              "prompt": "Question 2 (Short Answer — Primary Source). Use the 1776 Declaration of Independence excerpt to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly explain ONE Enlightenment political idea reflected in the excerpt and identify a European thinker associated with it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies natural rights (life, liberty, property/pursuit of happiness), social contract, consent of the governed, or the right of revolution against tyranny—linking it directly to John Locke (Two Treatises of Government) or Jean-Jacques Rousseau."
+                    }
+                  ],
+                  "answer": "The excerpt directly reflects John Locke's Enlightenment doctrines of natural rights and the social contract: individuals possess innate rights prior to government, governments derive legitimacy solely from consent of the governed, and citizens hold the right to abolish a regime that violates those rights.",
+                  "steps": [
+                    "Name a specific Enlightenment concept in the text (natural rights / social contract / consent).",
+                    "Link it to John Locke (or Rousseau)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how ONE specific imperial policy or event between 1763 and 1776 convinced Patriot leaders that Britain had become 'destructive of these ends.'",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete 1763–1776 catalyst—such as the Stamp Act / Townshend Duties (taxation without colonial consent), the Coercive/Intolerable Acts (closing Boston Harbor, revoking Massachusetts self-government, quartering troops), suspension of colonial assemblies, or King George III's rejection of the Olive Branch Petition and armed clashes at Lexington and Concord."
+                    }
+                  ],
+                  "answer": "Following the Boston Tea Party, Parliament's 1774 Coercive (Intolerable) Acts shut down Boston Harbor, curtailed Massachusetts town meetings, and allowed royal officials to be tried outside the colony—convincing Patriots that Britain intended to strip colonial self-government permanently.",
+                  "steps": [
+                    "Name one concrete 1763–1776 British measure or clash.",
+                    "Explain why Patriots saw it as a violation of consent or rights."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain ONE way the new United States fell short of fully applying the phrase 'all men are created equal' between 1776 and 1800.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete exclusion—such as continuing chattel slavery across Southern states and writing the Three-Fifths and Fugitive Slave clauses into the 1787 Constitution; denying women suffrage and legal autonomy under coverture; restricting voting by property/race in most states; or seizing Indigenous lands (e.g., Treaty of Greenville, 1795)."
+                    }
+                  ],
+                  "answer": "Despite proclaiming that 'all men are created equal,' the 1787 Constitution preserved chattel slavery—counting enslaved people as three-fifths of a person for apportionment and protecting the Atlantic slave trade until 1808—while states denied women voting rights and white settlers expanded onto Indigenous lands.",
+                  "steps": [
+                    "Identify a specific excluded group (enslaved people, women, Indigenous nations, or propertyless men).",
+                    "Give a concrete 1776–1800 institutional example.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-peb-fr3",
+              "type": "SAQ",
+              "stimulusId": "ush-peb-s18",
+              "topics": [
+                "USH.6.IMMIGRATION_URBANIZATION",
+                "USH.7.TWENTIES_CULTURE_MIGRATION"
+              ],
+              "prompt": "Question 3 (Short Answer — Visual Data Source). Use the grouped bar chart of European Immigration to the United States by Region (1880–1929) to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe the major shift in the regional origins of European immigrants between 1880–1889 and 1900–1909 shown in the chart, citing exact figures.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that immigration shifted sharply from predominantly Northern and Western Europe (3.7M vs. 0.9M Southern/Eastern in 1880–89) to overwhelmingly Southern and Eastern Europe ('New Immigrants'), which surged nearly sevenfold to 6.1M in 1900–09 compared with 1.9M from Northern and Western Europe."
+                    }
+                  ],
+                  "answer": "Between 1880–1889 and 1900–1909, European immigration shifted decisively from 'Old' Northern and Western European origins (which fell from 3.7 million to 1.9 million) to 'New' Southern and Eastern European arrivals, which surged from 0.9 million to 6.1 million per decade.",
+                  "steps": [
+                    "Contrast Northern/Western Europe with Southern/Eastern Europe.",
+                    "Quote exact values from 1880–89 and 1900–09."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain ONE economic OR cultural impact of the 1900–1909 surge in Southern and Eastern European immigration on American cities.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete urban impact—such as supplying vast unskilled labor for industrial steel, meatpacking, mining, and garment factories; creating vibrant ethnic neighborhoods ('Little Italy,' Lower East Side Jewish enclaves) with mutual-aid societies, Catholic/Orthodox parishes, and foreign-language presses; OR fueling urban political machines and reform efforts like Jane Addams's Hull House."
+                    }
+                  ],
+                  "answer": "Arriving in record numbers, Southern and Eastern European immigrants provided the vital industrial workforce for northeastern garment shops, Pittsburgh steel mills, and Chicago packinghouses while establishing dense ethnic neighborhoods anchored by parishes, synagogues, mutual-aid societies, and foreign-language newspapers.",
+                  "steps": [
+                    "Identify one concrete urban economic or cultural effect.",
+                    "Link it directly to 1900–1909 Southern/Eastern European newcomers."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain the specific federal policy change that accounts for the steep drop in Southern and Eastern European arrivals from 6.1 million (1900–1909) to 1.1 million (1920–1929).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately explains the Emergency Quota Act of 1921 and especially the National Origins Act (Immigration Act) of 1924 (Johnson-Reed Act), which capped annual European visas at 2% of each nationality's 1890 U.S. Census population—deliberately slashing Southern and Eastern European quotas while favoring Northern/Western Europe."
+                    }
+                  ],
+                  "answer": "Driven by postwar nativism and the First Red Scare, Congress enacted the Emergency Quota Act (1921) and the Immigration Act of 1924 (Johnson-Reed Act), pegging annual national quotas to 2% of each group's 1890 U.S. Census count—deliberately slashing Italian, Polish, and Russian Jewish arrivals while preserving larger shares for Northern and Western Europe.",
+                  "steps": [
+                    "Name the 1921 Emergency Quota Act and/or 1924 National Origins (Johnson-Reed) Act.",
+                    "Explain why the 1890 Census formula targeted Southern/Eastern Europe specifically.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Document-Based & Long Essay",
+          "minutes": 100,
+          "calculator": "none",
+          "directions": "Complete BOTH mandatory essays in 100 minutes total: Question 4 is a 7-document Document-Based Question (7 raw points; suggested time 60 minutes including a 15-minute reading period) and Question 5 is a single broad-scope Long Essay Question (6 raw points; suggested time 40 minutes). Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-peb-fr4",
+              "type": "DBQ",
+              "stimulusId": "ush-peb-s19",
+              "topics": [
+                "USH.5.MANIFEST_DESTINY_MEXICAN_WAR",
+                "USH.5.SECTIONAL_CRISIS_COMPROMISES",
+                "USH.5.SECESSION_CIVIL_WAR_EMANCIPATION"
+              ],
+              "prompt": "Question 4 (Document-Based Question — suggested time: 60 minutes, including a 15-minute reading period). Carefully read Documents 1 through 7 in the packet above, including the 1860 election chart in Document 7.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which debates over westward territorial expansion caused the breakdown of the American Union between 1844 and 1861.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible thesis evaluating the extent to which westward territorial expansion drove the breakdown of the Union from 1844 to 1861 (e.g., arguing it was the decisive catalyst that destroyed national party coalitions and Senate balance, while weighing deeper moral, constitutional, and economic rifts over slavery itself)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates 1844–1861 in broader antebellum context—such as the cotton boom, the 1820 Missouri Compromise's temporary 36°30' truce, Market Revolution divergence between free-labor North and slave-labor South, and rising immediate abolitionism alongside Manifest Destiny."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Description (1 pt): Accurately describes the content of at least THREE documents from Documents 1–7 relevant to the Mexican-American War, Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Lincoln's warnings, the 1860 Republican platform, or the 1860 election results."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence from Documents — Argument Support (1 pt): Uses at least FOUR documents analytically to sustain a coherent line of reasoning showing how territorial controversies shattered sectional equilibrium and national parties."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Incorporates at least ONE specific piece of additional historical evidence outside the packet (such as the Treaty of Guadalupe Hidalgo, 1850 Fugitive Slave Act and Uncle Tom's Cabin, 'Bleeding Kansas' / Sack of Lawrence, Dred Scott v. Sandford 1857, John Brown's raid on Harpers Ferry 1859, or Fort Sumter) and ties it explicitly to the argument."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Sourcing — HIPP (1 pt): Explains how Historical Situation, Intended Audience, Purpose, or Point of View shapes at least TWO documents (for instance, Polk's 1846 framing of disputed border blood to rally a reluctant Congress into declaring war in Doc 1, OR Republicans' careful 1860 platform in Doc 6 reassuring moderate Northern voters on state sovereignty while adding tariffs and homesteads alongside free soil)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates sophisticated historical reasoning throughout—such as explaining why territorial disputes proved fatal only because they intersected with deeper ideological and economic clashes over slavery (e.g., contrasting Calhoun's defensive Senate-equilibrium fears in Doc 3 with Northern free-labor fears in Docs 4 and 6, and analyzing how Doc 7's four-way split handed Lincoln 59% of electoral votes with 40% of the popular vote)."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis:\nDebates over westward territorial expansion were the primary catalyst that shattered the American Union between 1844 and 1861 because each new acquisition reopened the existential question of slavery's survival, destroyed the 1820 Missouri Compromise truce, and collapsed the national Whig and Democratic parties into rival sectional blocs—though territorial clashes proved fatal precisely because they collided with deeper moral, economic, and constitutional conflicts over slavery itself.\n\nModel Contextualization:\nFor nearly a quarter-century after 1820, the Missouri Compromise's 36°30' line and cross-sectional national parties (Whigs and Democrats) contained disputes over slavery even as Eli Whitney's cotton gin tied the Deep South to plantation agriculture and the Market Revolution linked Northern cities and Midwestern farms into an expanding free-labor economy. Once 1840s 'Manifest Destiny' revived aggressive expansion into Texas and Mexican lands, however, that fragile sectional truce collapsed.\n\nModel Line-of-Reasoning & Document Synthesis Outline:\n1. War with Mexico Shatters the Sectional Truce (1844–1850; Docs 1, 2, 3):\n   - Use Doc 1 (Polk's May 1846 War Message): Polk justified military conflict by claiming Mexico shed 'American blood upon the American soil' along the disputed Rio Grande. Sourcing (HIPP): Seeking swift congressional war authorization while deflecting Whig skepticism (such as Lincoln's Spot Resolutions—outside evidence), Polk cast an expansionist border clash as defensive necessity.\n   - Pair Doc 2 (Wilmot Proviso, August 1846) and Doc 3 (Calhoun, March 1850): Even before the Treaty of Guadalupe Hidalgo (1848—outside evidence) ceded California and the Southwest, Northern Democrat David Wilmot moved to bar slavery from any Mexican territory, splitting Congress along strictly sectional lines. Four years later, Calhoun warned that admitting free California permanently broke Senate 'equilibrium' and signaled Northern intent to encircle the South. Sourcing (HIPP): Dying and speaking as the veteran spokesman of Deep South planters, Calhoun's stark point of view rejected compromise to mobilize Southern unity.\n\n2. Repealing 36°30' Destroys National Parties and Polarizes Free-Labor Ideology (1854–1860; Docs 4, 5, 6):\n   - Cite Doc 4 (Chase and Sumner's 1854 'Appeal of the Independent Democrats'): Denouncing the Kansas-Nebraska Act as a 'criminal betrayal' of the 1820 'sacred pledge,' antislavery lawmakers framed territorial slavery as an assault on free white laborers and European immigrants—a rallying cry that sparked 'Bleeding Kansas' and Dred Scott v. Sandford (1857—outside evidence), which ruled Congress powerless to exclude slavery anywhere in federal territories.\n   - Cite Doc 5 (Lincoln's 1858 'House Divided' speech): Reacting directly to Kansas-Nebraska and Dred Scott, Lincoln warned that territorial rulings threatened to nationalize slavery everywhere unless opponents arrested its spread and placed it in 'ultimate extinction.'\n   - Cite Doc 6 (1860 Republican Platform): Notice how Republicans broadened free-soil containment (Plank 8) by pairing it with protective tariffs (Plank 12) and free western homesteads (Plank 13), while reassuring moderates that existing state institutions remained untouched (Plank 4). Sourcing (HIPP): Addressing skeptical swing voters in Pennsylvania, Illinois, and Indiana, Chicago convention delegates deliberately tempered radical abolitionism to build a winning Northern electoral coalition.\n\n3. The 1860 Electoral Rupture and Deeper Non-Territorial Complexity (Doc 7 + Outside Evidence):\n   - Analyze Doc 7 (1860 Election Chart): Because territorial disputes fractured the last national party—splitting Democrats between Northern candidate Stephen Douglas (30% popular, 4% electoral) and Southern Democrat John Breckinridge (18% popular, 24% electoral)—Lincoln captured 59% of the Electoral College (180 votes) with just 40% of the popular vote and virtually zero Southern ballots, convincing Deep South leaders they had lost national political agency permanently.\n   - Complexity Qualification: While territorial expansion was the decisive trigger, non-territorial flashpoints—including Northern defiance of the 1850 Fugitive Slave Act, Harriet Beecher Stowe's Uncle Tom's Cabin (1852), and John Brown's 1859 raid on Harpers Ferry inside Virginia itself—convinced Southerners that even existing Southern slavery faced mortal danger, sealing secession before Lincoln's inauguration.",
+                  "steps": [
+                    "Audit Thesis & Context (2 pts): Did you set up the pre-1844 Missouri Compromise/cotton context and evaluate the EXTENT to which territorial expansion drove disunion?",
+                    "Audit Document Usage (2 pts): Did you accurately integrate at least 4–6 documents (including Doc 7's 1860 electoral vs. popular vote split) into analytical arguments?",
+                    "Audit Outside Evidence & HIPP (2 pts): Did you cite concrete outside facts (Treaty of Guadalupe Hidalgo, Fugitive Slave Act, Bleeding Kansas, Dred Scott, John Brown) AND apply HIPP to at least 2 documents?",
+                    "Audit Complexity (1 pt): Did you weigh territorial triggers against deeper moral/constitutional conflicts over slavery inside the states themselves (Fugitive Slave Act, Harpers Ferry, Senate balance)?",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-peb-fr5",
+              "type": "LEQ",
+              "topics": [
+                "USH.7.IMPERIALISM_PROGRESSIVISM",
+                "USH.7.WORLD_WAR_II_GLOBAL_POWER",
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM",
+                "USH.9.POST_COLD_WAR_FOREIGN_POLICY"
+              ],
+              "prompt": "Question 5 (Long Essay Question — suggested time: 40 minutes; single mandatory broad-scope prompt). Plan your argument carefully across multiple periods before writing.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which United States foreign policy shifted from hemispheric non-entanglement to global interventionism between 1890 and 1991.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible claim evaluating the extent of change AND continuity in U.S. foreign policy between 1890 and 1991, establishing a clear line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates 1890–1991 in broader historical developments—such as George Washington's 1796 Farewell Address warning against permanent alliances, the 1823 Monroe Doctrine, continental expansion through 1890, and late-nineteenth-century industrial export surpluses."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specific Historical Evidence (1 pt): Identifies concrete, named historical events and policies across the century (e.g., 1898 Spanish-American War, Roosevelt Corollary, WWI/League of Nations debate, 1930s Neutrality Acts, WWII/NATO, Truman Doctrine, Korea/Vietnam, détente, 1987 INF Treaty, 1991 Gulf War)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Argumentative Support with Evidence (1 pt): Deploys specific evidence across multiple periods (Periods 7, 8, and early 9) to prove how and why U.S. foreign policy evolved unevenly rather than in one simple straight line."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Historical Reasoning Process (1 pt): Uses Continuity and Change Over Time (CCOT) explicitly—identifying major turning points (1898, 1919–1920, 1941–1949) alongside persistent underlying motives or recurring isolationist pullbacks."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates nuanced historical synthesis—distinguishing 1920s–1930s selective withdrawal from post-1945 permanent alliances, OR showing persistent continuities (economic market access, ideological exceptionalism, executive war power) running from 1898 imperialism through Cold War containment."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis:\nBetween 1890 and 1991, United States foreign policy underwent a sweeping transformation from nineteenth-century hemispheric non-entanglement to permanent global superpower interventionism—accelerated first by 1898 overseas empire and decisively locked in by World War II and Cold War containment—yet this shift unfolded unevenly, marked by sharp interwar non-interventionist pullbacks (1919–1940) and persistent underlying continuities in commercial expansion and ideological exceptionalism.\n\nModel Contextualization:\nFor nearly a century after George Washington's 1796 Farewell Address and the 1823 Monroe Doctrine, the United States focused overwhelmingly on continental expansion across North America while steering clear of permanent European military alliances. By 1890, however, the Census declaration of a closed frontier, booming industrial exports, and Alfred Thayer Mahan's naval advocacy pushed American leaders to look overseas.\n\nModel Body Paragraph Plan (Continuity & Change Over Time Across Periods 7–9):\n1. Initial Break — Overseas Empire and Selective Global Entry (1890–1919):\n   - Victory in the 1898 Spanish-American War brought Puerto Rico, Guam, and the Philippines (alongside Hawaii's annexation and Open Door Notes in China), while Theodore Roosevelt's 1904 Corollary turned the Monroe Doctrine into active U.S. policing across Latin America.\n   - Entry into World War I (1917) sent two million U.S. troops to Europe for the first time, as Woodrow Wilson championed liberal internationalism in his Fourteen Points.\n2. Partial Retreat & Continuity of Non-Entanglement (1919–1940):\n   - Qualify simple linear change: the Senate's rejection of the Treaty of Versailles and League of Nations (1919–1920), 1930s Neutrality Acts, and the America First movement demonstrated the enduring power of anti-entanglement sentiment—even as 1920s leaders stayed economically and diplomatically engaged via the Washington Naval Conference (1921) and Dawes Plan loans.\n3. Permanent Turning Point — World War II and Global Cold War Containment (1941–1991):\n   - Pearl Harbor (1941) shattered isolationism permanently. Unlike 1919, the U.S. in 1945 led the United Nations, IMF, and World Bank, then broke Washington's Farewell Address permanently by signing NATO (1949), funding the Marshall Plan, and enforcing global containment under the Truman Doctrine and NSC-68.\n   - Global intervention expanded into major shooting wars in Korea (1950–53) and Vietnam (1964–73), covert CIA interventions (Iran 1953, Guatemala 1954), nuclear brinkmanship (1962 Cuban Missile Crisis), Nixon's pragmatic détente, Reagan's military buildup and INF Treaty diplomacy, and the 1991 Persian Gulf War coalition as the Soviet Union dissolved.\n4. Complexity — Persistent Underlying Continuities:\n   - Connect across the entire century: whether justifying Philippine annexation (1898), Wilson's 'safe for democracy' (1917), or Truman's 'free peoples' (1947), U.S. intervention consistently blended genuine ideological rhetoric with strategic pursuit of open global trade markets and defense access—and repeatedly sparked domestic constitutional debates (Anti-Imperialist League, America First, Vietnam antiwar protests and the 1973 War Powers Resolution).",
+                  "steps": [
+                    "Check Thesis Scope (1 pt): Does your thesis evaluate BOTH the massive shift to permanent global alliances AND key continuities or interwar pullbacks between 1890 and 1991?",
+                    "Check Cross-Period Coverage (2 pts): Did you weave concrete evidence from 1898–1919, 1920s–1930s interwar years, WWII/Cold War (1941–1975), AND late Cold War/1991?",
+                    "Check CCOT & Complexity (2 pts): Did you identify exact turning points (1898, 1919, 1941–49) while tracing recurring continuities in economic motives and domestic dissent?",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

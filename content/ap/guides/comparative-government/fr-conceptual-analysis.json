@@ -1,0 +1,135 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-conceptual-analysis",
+  "kind": "fr-archetype",
+  "title": "Conceptual Analysis (Q1) workshop guide",
+  "author": "cgov-fr-author",
+  "summary": "Blueprint for Question 1 of Section II (4 points, 15 minutes): defining core political-science concepts cleanly without circularity, tracing institutional mechanisms, and explaining causes, trade-offs, and regime implications.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "What Q1 asks and the 4-point Liminal rubric map",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the May 2027 AP® Comparative Government and Politics Exam (checked 2026-12-09), Question 1 of Section II is Conceptual Analysis (4 points, suggested 15 minutes, no calculator). Unlike Q3 and Q4, Conceptual Analysis focuses on political-science concepts and causal mechanisms generally (though accurate country examples can clarify an explanation when requested)."
+        },
+        {
+          "type": "text",
+          "text": "Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Four atomic 1-point rubric rows practiced in Liminal Conceptual Analysis sets.",
+          "head": [
+            "Subpart",
+            "Typical task",
+            "What earns the 1 point"
+          ],
+          "rows": [
+            [
+              "(a) Define",
+              "Define the anchor political-science concept",
+              "Non-circular definition naming the core institutional rule, relationship, or condition."
+            ],
+            [
+              "(b) Describe",
+              "Describe a specific mechanism, subtype, or institutional feature",
+              "Concrete operational detail showing how the concept works in practice (2 sentences)."
+            ],
+            [
+              "(c) Explain cause/effect",
+              "Explain how the concept affects legitimacy, accountability, or stability",
+              "Explicit causal bridge ('because...', 'which leads to...') connecting mechanism to political outcome."
+            ],
+            [
+              "(d) Explain trade-off or constraint",
+              "Explain a limit, vulnerability, or counter-pressure",
+              "Clear analytical complication showing why the concept creates tension or can break down."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worked-and-traps",
+      "title": "Worked model, phrasing, and traps",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Model prompt: Define 'transparency' in governance, describe one institution that promotes transparency in a democracy, and explain one reason authoritarian regimes restrict government transparency.",
+          "answer": "Definition: Government transparency is the openness of state decision-making, budgets, and public records to scrutiny by citizens, journalists, and oversight bodies. Institution: Independent legislative audit offices and freedom-of-information statutes allow journalists and citizens to examine public contracts and ministerial spending. Authoritarian restriction: Authoritarian leaders restrict transparency because exposing corruption, fiscal waste, or electoral manipulation could erode performance legitimacy and help independent critics mobilize protest.",
+          "steps": [
+            "Define transparency without repeating the word 'transparent' (use openness/public scrutiny of records and decisions).",
+            "Name a concrete mechanism (audit offices, FOI laws) and state what it does.",
+            "Close the causal loop for authoritarianism: hidden flaws → avoids eroding legitimacy / blocks protest mobilization."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "High-scoring causal-explanation frame:",
+          "text": "[Mechanism] restricts [institutional check], which lowers [accountability/legitimacy outcome] because citizens or peer branches cannot verify [specific state action]."
+        },
+        {
+          "type": "trap",
+          "text": "Writing a circular definition like 'Political legitimacy is when a government is legitimate and accepted.'",
+          "fix": "Define the exact substance: 'citizens' belief that a regime or governing authority holds the rightful power to rule and enforce binding laws.'"
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Quick Conceptual Analysis self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "cgov-fr-conceptual-analysis-c1",
+          "see": "anatomy",
+          "prompt": "Draft a crisp 1-sentence non-circular definition of 'sovereignty' that earns full definition credit.",
+          "hint": "Include both supreme internal authority inside territory and independence from outside control.",
+          "answer": "Sovereignty is a state's recognized supreme legal authority to govern its territory and population independently without external interference.",
+          "steps": [
+            "Verify you stated supreme internal rule AND external independence without using the word 'sovereign.'"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-fr-conceptual-analysis-c2",
+          "see": "worked-and-traps",
+          "prompt": "Explain in two sentences why a 'rubber-stamp legislature' can still be useful to an authoritarian regime.",
+          "hint": "Think about procedural legitimacy, elite co-optation, and policy-feedback signals.",
+          "answer": "Even without independent veto power, a controlled legislature provides procedural legitimacy by projecting public consent and gives ruling elites a controlled arena to co-opt regional leaders and gather technical feedback on policy implementation.",
+          "steps": [
+            "Identify a specific regime benefit (co-optation, legitimacy signaling, or local information) and link it clearly to stability."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Start the timed Conceptual Analysis workshop (3 CON, 45 min)",
+              "ref": "test:fr-conceptual-analysis"
+            },
+            {
+              "label": "Quantitative Analysis (Q2) workshop guide",
+              "ref": "guide:fr-quantitative-analysis"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

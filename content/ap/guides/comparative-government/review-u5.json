@@ -1,0 +1,227 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Political and Economic Changes and Development",
+  "author": "cgov-review-author",
+  "summary": "Retrieval-first review of AP® Comparative Government Unit 5 (16–24% of MC): economic liberalization, FDI, privatization, state capitalism, rentier economies and the resource curse, welfare and environmental trade-offs, demographic shifts, and supranational pressures.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "cgov-review-u5-g1",
+      "alt": "Four-step cyclical diagram of the Rentier-State and Resource-Curse Mechanism: 1. State Captures External Oil/Gas Export Rents -> 2. Lower Reliance on Broad Domestic Taxation -> 3. Patronage, Weakened Citizen Accountability, and Dutch Disease -> 4. Severe Fiscal Shock When Global Prices Drop -> dashed arrow back to step 1 labeled Weak Diversification.",
+      "caption": "The rentier-state feedback loop linking external hydrocarbon rents to weak diversification and fiscal shocks."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 5 check from memory before checking answers. Connect every economic policy back to political legitimacy and sovereignty."
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u5-c1",
+          "see": "political-economy",
+          "prompt": "Contrast China's post-1978 gradual economic liberalization (SEZs, dual-track SOEs) with Russia's 1990s 'shock therapy' privatization.",
+          "hint": "Compare speed of asset sales, role of the state, and resulting economic stability/oligarchs.",
+          "answer": "China pursued gradual, state-guided liberalization under Deng Xiaoping—piloting coastal Special Economic Zones (SEZs), family farming (Household Responsibility System), and WTO export integration while keeping strategic SOEs and CCP control intact. Russia adopted abrupt 1990s 'shock therapy' price deregulation and rapid voucher/loans-for-shares privatization, triggering deep recession and oligarch concentration before the Kremlin reasserted energy state capitalism in the 2000s.",
+          "steps": [
+            "Contrast China's gradual SEZ/SOE dual track against Russia's abrupt 1990s privatization and 2000s state-capitalist swing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u5-c2",
+          "see": "political-economy",
+          "prompt": "Explain three symptoms of the 'resource curse' (including Dutch disease) and identify the three most hydrocarbon-dependent core countries.",
+          "hint": "Think Nigeria, Iran, and Russia; exchange-rate effects, tax accountability, and price-crash budgets.",
+          "answer": "Nigeria, Iran, and Russia face classic rentier resource-curse pressures: (1) Dutch disease—commodity export inflows appreciate the currency and crowd out non-oil manufacturing and farming; (2) weaker citizen-state tax bargaining and entrenched patronage/corruption; and (3) acute budget volatility whenever global oil/gas prices plunge.",
+          "steps": [
+            "Name Nigeria, Iran, Russia and all three distinct resource-curse channels."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u5-c3",
+          "see": "political-economy",
+          "prompt": "Trace Mexico's shift from Import Substitution Industrialization (ISI) to NAFTA/USMCA neoliberal integration, and explain why PEMEX remains politically contested.",
+          "hint": "Contrast tariff protection with export maquiladoras and state-energy nationalism.",
+          "answer": "After the 1982 debt crisis, Mexico abandoned high-tariff ISI protectionism in favor of privatization, lower tariffs, and NAFTA (1994)/USMCA (2020), expanding northern maquiladora manufacturing exports and FDI. Yet PEMEX symbolizes national resource sovereignty (1938 nationalization), driving recurring disputes between pro-market energy reformers and Morena-era state-energy nationalists.",
+          "steps": [
+            "Connect ISI → NAFTA/USMCA export diversification → ongoing PEMEX state-vs-private tension."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u5-c4",
+          "see": "traps-and-examples",
+          "prompt": "Compare the demographic challenge confronting Nigeria with the demographic challenge confronting China, Russia, and the United Kingdom.",
+          "hint": "Contrast youth bulge (<25) versus rapid aging (65+) and shrinking workforces.",
+          "answer": "Nigeria faces a massive youth bulge (~62% under age 25) and rapid urbanization, requiring urgent expansion of schools, electricity, housing, and formal jobs to prevent youth unemployment and unrest. Conversely, China (legacy of the One-Child Policy), Russia (low fertility and skilled emigration), and the UK face aging populations that raise pension and healthcare (NHS) spending relative to shrinking working-age tax bases.",
+          "steps": [
+            "Pair Nigeria's youth/urban job demands against aging pension/healthcare pressures in China, Russia, and the UK."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u5-c5",
+          "see": "traps-and-examples",
+          "prompt": "Explain how supranational bodies or external pressures (WTO, EU, IMF, USMCA, ECOWAS, or multilateral sanctions) constrain domestic sovereignty in two core countries.",
+          "hint": "Pick any two concrete examples: UK Brexit/EU, Nigeria IMF SAPs/ECOWAS, Mexico USMCA, China WTO, or Iran/Russia sanctions.",
+          "answer": "In the UK, EU single-market rules, ECJ supremacy, and free movement limited Westminster regulatory autonomy—triggering the 2016 Brexit vote. In Iran and Russia, multilateral financial and energy sanctions restrict banking access, technology imports, and Western FDI, driving inflation and forcing trade rerouting (similarly, IMF Structural Adjustment conditions squeezed Nigerian public spending in the 1980s).",
+          "steps": [
+            "Cite specific supranational bodies/rules and link them directly to domestic policy constraints."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u5-c6",
+          "see": "worked-examples",
+          "prompt": "Explain one social-welfare OR environmental policy trade-off in China, Nigeria, or the United Kingdom.",
+          "hint": "Think China smog vs. industrial growth, Nigeria Niger Delta spills/fuel subsidies, or UK NHS funding vs. taxes/austerity.",
+          "answer": "In Nigeria, removing costly gasoline subsidies relieves severe fiscal deficits but spikes household food and transit costs overnight, triggering mass protests; meanwhile Niger Delta oil extraction funds the federal budget while causing severe local water/soil pollution. (In China, rapid coal-powered industrialization lifted incomes while causing urban smog that pushed massive green-energy investment.)",
+          "steps": [
+            "State both sides of the concrete policy trade-off cleanly for one named core country."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "political-economy",
+      "title": "Core Unit 5 political-economy trajectories",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cgov-review-u5-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Economic models, global integration, and policy tensions across the six core countries.",
+          "head": [
+            "Country",
+            "Economic model",
+            "Global integration / pressures",
+            "Key social, demographic & environmental issues"
+          ],
+          "rows": [
+            [
+              "United Kingdom",
+              "Mixed market economy (post-1979 privatization + welfare state)",
+              "Exited EU in 2020 (Brexit); global financial hub",
+              "NHS funding & aging population (19% 65+), regional inequality, post-Brexit immigration & N. Ireland trade"
+            ],
+            [
+              "Mexico",
+              "Mixed export market + state energy firms (PEMEX, CFE)",
+              "Deep USMCA integration; steady nearshoring FDI",
+              "High Gini inequality (45), large informal labor sector, cash transfers, north-south gap, remittances"
+            ],
+            [
+              "Nigeria",
+              "Oil-dependent rentier mixed economy (NNPC)",
+              "OPEC, ECOWAS, historical IMF SAPs, global oil swings",
+              "Youth bulge (62% <25), Lagos urbanization, Niger Delta oil pollution, fuel-subsidy protests, brain drain"
+            ],
+            [
+              "Russia",
+              "Energy-led state capitalism (Gazprom, Rosneft)",
+              "Severe Western sanctions; trade pivot to Asia",
+              "Aging/shrinking workforce, skilled emigration, pension-age backlash, commodity budget exposure"
+            ],
+            [
+              "China",
+              "State capitalism ('socialism with Chinese characteristics': SEZs + SOEs)",
+              "WTO (2001), top goods exporter, foreign tariff/tech curbs",
+              "Rapid aging (end of One-Child Policy), urban migration/hukou, urban smog vs. solar/EV transition"
+            ],
+            [
+              "Iran",
+              "Sanctioned oil rentier economy + clerical bonyads & IRGC firms",
+              "OPEC; heavy multilateral sanctions limiting banking/oil",
+              "High inflation, youth unemployment, subsidy cuts, water scarcity, skilled emigration"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Economic liberalization rarely maps neatly onto political democratization",
+          "text": "Modernization theory predicted that trade openness and middle-class growth would automatically produce democracy, yet China demonstrates that a strong party-state can sustain decades of market liberalization and global trade while retaining strict single-party authoritarian rule.",
+          "conditions": [
+            "Always separate economic liberalization (markets, FDI, privatization) from political liberalization (civil liberties, competitive elections).",
+            "Neoliberal reforms often widen short-run inequality even while raising aggregate GDP."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-examples",
+      "title": "Common Unit 5 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming Mexico is just as oil-dependent as Nigeria or Iran because Mexico owns PEMEX.",
+          "fix": "NAFTA/USMCA diversified Mexico heavily into export manufacturing (autos, electronics), leaving oil around ~15–20% of central revenue—far below Nigeria (~60%+) and Iran (~50%+)."
+        },
+        {
+          "type": "trap",
+          "text": "Equating 'privatization' with 'total deregulation' or claiming Margaret Thatcher abolished the UK's NHS.",
+          "fix": "Thatcher privatized state industries (telecoms, energy, airlines) and curbed union power, yet the publicly tax-funded National Health Service remained a core pillar of UK social policy."
+        },
+        {
+          "type": "model",
+          "prompt": "Model rentier-accountability explanation:",
+          "text": "Because external petroleum rents finance the majority of central government spending in a rentier state, rulers face weaker pressure to negotiate transparent public services in exchange for broad domestic personal taxation."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 5 example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why international sanctions against Iran and Russia create different political-economy outcomes than IMF Structural Adjustment Programs (SAPs) in developing democracies like Nigeria.",
+          "answer": "IMF Structural Adjustment loans enter by government agreement during debt crises, trading emergency foreign currency for explicit domestic austerity, devaluation, and privatization rules that often provoke democratic protest and electoral backlash. Multilateral sanctions against Iran and Russia are coercive external restrictions barring banking, technology, and energy sales without host consent—inflicting inflation and FDI flight while often prompting authoritarian regimes to deepen state control, build shadow trade networks, and rally nationalist solidarity.",
+          "steps": [
+            "Contrast negotiated loan conditionality (IMF SAPs) with coercive external embargoes (sanctions).",
+            "Trace each mechanism's distinct domestic political-economy impact."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Review Unit 5 plan objectives",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test (15 MC + QA & ARG)",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Complete Mixed set 4 (all 5 units)",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

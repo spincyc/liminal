@@ -1,0 +1,493 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Imperial Power, Ideology, and Resistance (Units 1–9)",
+  "author": "wh-mixed-author",
+  "directions": "Timed cumulative multiple-choice drill (20 stimulus-based four-choice questions in 20 minutes) spanning multiple units of AP® World History: Modern (c. 1200–Present). No calculator is permitted. Record raw points by unit to identify gaps.",
+  "figures": [
+    {
+      "id": "wh-mixed-2-f1",
+      "alt": "Bar chart of estimated population base in millions of subjects across six major Eurasian empires c. 1700: Mughal India 155M, Qing China 145M, Ottoman Empire 28M, France 21M, Russian Empire 15M, and Safavid Persia 9M.",
+      "caption": "Estimated population under imperial rule across six major Eurasian states, c. 1700."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-mixed-2-s1",
+      "title": "Estimated Population Base of Major Eurasian Empires (c. 1700)",
+      "text": "Examine the bar chart comparing estimated populations governed by Mughal India, Qing China, the Ottoman Empire, France, the Russian Empire, and Safavid Persia around 1700.",
+      "figureIds": [
+        "wh-mixed-2-f1"
+      ]
+    },
+    {
+      "id": "wh-mixed-2-s2",
+      "title": "Adapted Historical Primary-Source Summary: Incan Highway Chroniclers and Mexica Tribute Rolls (15th Century)",
+      "text": "Context: Before European arrival, complex imperial networks spanned Mesoamerica and the Andes without draft horses or wheeled carts.\n\n\"Along the twenty-five-thousand-mile Qhapaq Nan highland road network, relay runners carried knotted quipu records between stone storehouses stocked with freeze-dried potatoes and maize. Far to the north, the Codex Mendoza recorded annual tribute quotas of woven cotton mantles, cacao beans, jade, and eagle feathers owed to Tenochtitlan.\""
+    },
+    {
+      "id": "wh-mixed-2-s3",
+      "title": "Public-Domain Excerpt: Jean-Jacques Rousseau, The Social Contract (1762; G.D.H. Cole Translation, 1913)",
+      "text": "Context: French-Genevan Enlightenment philosopher Jean-Jacques Rousseau challenged monarchical legitimacy by rooting lawful governance in the collective 'general will' of citizens.\n\n\"Man is born free; and everywhere he is in chains... Since no man has a natural authority over his fellow, and force creates no right, we must conclude that conventions form the basis of all legitimate authority among men.\""
+    },
+    {
+      "id": "wh-mixed-2-s4",
+      "title": "Adapted Historical Primary-Source Summary: Tupac Amaru II (1780) and Indian Rebellion Proclamations (1857)",
+      "text": "Context: Across both the late colonial Americas and nineteenth-century South Asia, indigenous uprisings challenged intrusive imperial taxes and cultural grievances.\n\n\"In Peru, Jose Gabriel Condorcanqui—claiming Inca royal lineage as Tupac Amaru II—rallied Andean peasants against abusive Spanish corregidores, forced goods purchases, and Potosi mit'a drafts. Seventy-seven years later in northern India, the Azamgarh Proclamation called upon Hindu and Muslim soldiers, zamindars, and weavers alike to unite against British East India Company annexations.\""
+    },
+    {
+      "id": "wh-mixed-2-s5",
+      "title": "Liminal Illustrative Historical Document Summary: Fascist Mobilization and Soviet Totalitarianism in Interwar Europe (1928–1939)",
+      "text": "Note: Original Liminal historical summary of interwar authoritarian states.\n\n\"During the 1930s, both Nazi Germany and Stalin's Soviet Union deployed radio broadcasts, youth leagues (Hitler Youth, Komsomol), secret police (Gestapo, NKVD), and massive public rallies to enforce ideological loyalty—yet they pursued sharply antagonistic geopolitical and racial visions culminating in the brutal Eastern Front war after June 1941.\""
+    },
+    {
+      "id": "wh-mixed-2-s6",
+      "title": "Liminal Illustrative Historical Document Summary: African Pan-Africanism, Chinese Post-1978 Growth, and Global Trade Blocs (1960–2010)",
+      "text": "Note: Original Liminal historical summary of late-twentieth-century political and economic transformations.\n\n\"While post-colonial leaders founded the Organization of African Unity (1963) to uphold sovereign borders and oppose South African apartheid, East Asian 'Tiger' economies and post-1978 China rode export-led industrialization into the top tier of global commerce, joined by regional trade agreements such as the European Union (1993) and NAFTA (1994).\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions at exam pace (1 minute per item). No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-mixed-2-mc01",
+              "prompt": "What global economic reality around 1700 is strongly underscored by the population chart?",
+              "choices": [
+                "Mughal India and Qing China dwarfed Europe in population and output",
+                "Safavid Persia ruled the largest population",
+                "European states already commanded demographic majorities over Asia before 1700",
+                "France and Russia governed larger combined populations than Mughal India and Qing China"
+              ],
+              "key": "A",
+              "rationale": "Around 1700, Mughal India (155M) and Qing China (145M) each ruled roughly seven times France's population, explaining why Asian textiles, porcelain, and silver demand anchored the early modern global economy.",
+              "distractorNotes": {
+                "B": "Safavid Persia had the smallest population among the six powers shown (9M).",
+                "C": "Asia remained overwhelmingly the demographic and manufacturing center of the world in 1700.",
+                "D": "Mughal India (155M) and Qing China (145M) totaled 300M—nearly ten times France (21M) and Russia (15M) combined."
+              },
+              "topics": [
+                "WH.3.COMPARATIVE_IMPERIAL_POWER"
+              ],
+              "stimulusId": "wh-mixed-2-s1"
+            },
+            {
+              "id": "wh-mixed-2-mc02",
+              "prompt": "Why did Qing China's population reach roughly 145 million by 1700 and continue climbing past 300 million over the eighteenth century?",
+              "choices": [
+                "Fifty million Russians settled southern China",
+                "Widespread adoption of British steam tractors across Manchurian farms in 1690",
+                "Complete elimination of domestic farming in favor of importing French wheat",
+                "Internal peace, irrigation, and New World crops like sweet potatoes"
+              ],
+              "key": "D",
+              "rationale": "Combining long domestic stability under Kangxi and Qianlong with high-calorie American crops (sweet potatoes, maize, peanuts) grown on upland hills fueled China's dramatic eighteenth-century demographic boom.",
+              "distractorNotes": {
+                "A": "Russian expansion moved across thinly populated Siberia rather than into southern Qing China.",
+                "B": "Steam agricultural mechanization did not exist anywhere in the world in 1690.",
+                "C": "Qing population growth was sustained overwhelmingly by intensive domestic agriculture."
+              },
+              "topics": [
+                "WH.3.ADMINISTRATION_TAX_LEGITIMACY"
+              ],
+              "stimulusId": "wh-mixed-2-s1"
+            },
+            {
+              "id": "wh-mixed-2-mc03",
+              "prompt": "Despite governing far fewer people (28M) than Mughal India or Qing China in 1700, why did the Ottoman Empire command immense geopolitical weight across Afro-Eurasia?",
+              "choices": [
+                "Its sole control over transatlantic silver fleets departing Peru for Seville",
+                "Its complete isolation from European warfare, trade, and diplomacy",
+                "Straddling Mediterranean, Black Sea, Red Sea, and Balkan crossroads",
+                "Its elimination of all non-Muslim merchants across Cairo and Istanbul"
+              ],
+              "key": "C",
+              "rationale": "Spanning Anatolia, the Balkans, the Levant, Egypt, and North Africa, the Ottoman Empire commanded major maritime chokepoints and overland trade arteries between Europe, Asia, and Africa.",
+              "distractorNotes": {
+                "A": "Spain—not the Ottoman Empire—controlled colonial American silver mines and Atlantic fleets.",
+                "B": "Ottoman territories bordered Habsburg Austria, Venice, Russia, and Safavid Persia, sitting directly at the crossroads of Afro-Eurasian commerce.",
+                "D": "Greek, Armenian, and Jewish merchants inside the millet system played central roles in Ottoman Mediterranean commerce."
+              },
+              "topics": [
+                "WH.3.GUNPOWDER_EMPIRES_EXPANSION"
+              ],
+              "stimulusId": "wh-mixed-2-s1"
+            },
+            {
+              "id": "wh-mixed-2-mc04",
+              "prompt": "How did relatively small Western European kingdoms like France (21M), Britain, and the Dutch Republic compensate economically against huge Asian land empires around 1700?",
+              "choices": [
+                "By pulling back from oceanic voyages to focus on rural subsistence",
+                "Through armed maritime shipping, American colonies, and joint-stock trade finance",
+                "By adopting Mughal zamindar land taxation across rural France and Holland",
+                "By conquering and directly governing Beijing and Delhi before 1700"
+              ],
+              "key": "B",
+              "rationale": "Although smaller in population than Asian land giants, Atlantic maritime powers leveraged colonial silver and sugar, joint-stock finance, and armed oceanic shipping to expand commercial leverage worldwide.",
+              "distractorNotes": {
+                "A": "Western European states aggressively built merchant marines, Atlantic plantation colonies, and naval banks.",
+                "C": "European crowns financed fleets through mercantilist customs, national debt banks, and joint-stock corporations.",
+                "D": "Qing China and Mughal India remained independent imperial superpowers in 1700."
+              },
+              "topics": [
+                "WH.4.MARITIME_EMPIRES_MERCANTILISM"
+              ],
+              "stimulusId": "wh-mixed-2-s1"
+            },
+            {
+              "id": "wh-mixed-2-mc05",
+              "prompt": "What key geographic constraint did both Inca and Mexica state builders overcome successfully before 1492?",
+              "choices": [
+                "Governing vast empires without Old World horses or wheeled carts",
+                "Competing directly with Portuguese naval garrisons along Lake Texcoco",
+                "Running steel steamships on American rivers",
+                "Translating Arabic legal treatises imported across the Atlantic Ocean"
+              ],
+              "key": "A",
+              "rationale": "Without Old World horses or draft oxen (using only Andean llamas as light pack animals), the Inca built suspension bridges and paved mountain roads while the Mexica used canoes, causeways, and human porters.",
+              "distractorNotes": {
+                "B": "Portuguese and Spanish mariners did not reach the Americas until 1492–1519.",
+                "C": "Neither pre-Columbian empire used iron steamships or ruled the Mississippi basin.",
+                "D": "The Eastern and Western Hemispheres remained ecologically and commercially separated prior to 1492."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-mixed-2-s2"
+            },
+            {
+              "id": "wh-mixed-2-mc06",
+              "prompt": "What vital ecological purpose did the Inca state storehouses (qullqa) stocked with freeze-dried potatoes (chuno) serve along the Qhapaq Nan road system?",
+              "choices": [
+                "Exporting surplus potatoes via Manila galleons to Ming China before 1450",
+                "Replacing mandatory mit'a labor with free-market European coin wages",
+                "Housing Spanish colonial viceroys governing Peru from Lima and Potosi",
+                "Preventing highland frost famines and feeding traveling armies"
+              ],
+              "key": "D",
+              "rationale": "Because Andean highland microclimates risked sudden frosts or droughts, Inca storehouses redistributed freeze-dried food during lean years while feeding imperial soldiers and mit'a construction crews.",
+              "distractorNotes": {
+                "A": "Trans-Pacific potato exports did not begin until Spanish colonial links after 1571.",
+                "B": "The Inca redistributed food and cloth directly from state storehouses in reciprocal exchange for mit'a labor.",
+                "C": "Qullqa storehouses were indigenous Inca state logistics depots built long before Spanish conquest."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-mixed-2-s2"
+            },
+            {
+              "id": "wh-mixed-2-mc07",
+              "prompt": "How did Mexica pochteca merchants compare functionally with Eurasian Silk Road caravan merchants between 1200 and 1450?",
+              "choices": [
+                "Silk Road merchants rejected all political protection from regional empires",
+                "Neither group traded high-value luxury commodities across regional borders",
+                "Both conducted luxury long-distance trade and political intelligence",
+                "Pochteca traders sailed monsoon dhows across the Indian Ocean to Calicut"
+              ],
+              "key": "C",
+              "rationale": "Operating in hereditary guilds, Mexica pochteca moved exotic luxury goods across Mesoamerica and served as royal spies, paralleling the commercial and diplomatic roles of Eurasian long-distance traders.",
+              "distractorNotes": {
+                "A": "Silk Road caravans relied closely on imperial caravanserai, passports, and road policing under Mongol and oasis rulers.",
+                "B": "Both specialized in portable high-prestige items prized by royal courts and urban elites.",
+                "D": "Pochteca were overland Mesoamerican merchants moving cacao, jade, obsidian, and quetzal feathers across valleys."
+              },
+              "topics": [
+                "WH.2.SILK_ROADS_COMMERCE",
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-mixed-2-s2"
+            },
+            {
+              "id": "wh-mixed-2-mc08",
+              "prompt": "Which radical political conclusion did Atlantic revolutionaries draw directly from Rousseau's claim that 'conventions form the basis of all legitimate authority'?",
+              "choices": [
+                "Industrial factories should be directed by foreign joint-stock companies",
+                "Citizens may replace tyrants with governments rooted in consent",
+                "Hereditary monarchs hold divinely ordained sovereignty immune from citizen challenge",
+                "Only nobles and clergy should ratify laws"
+              ],
+              "key": "B",
+              "rationale": "Rousseau's social-contract theory stripped hereditary kings of divine entitlement and provided intellectual fuel for the French Revolution's popular sovereignty and republican experiments across the Atlantic world.",
+              "distractorNotes": {
+                "A": "Rousseau addressed political legitimacy and civic equality in 1762, prior to large corporate factory systems.",
+                "C": "Rousseau explicitly attacked divine-right monarchy and insisted no person holds natural authority over another.",
+                "D": "Rousseau championed popular sovereignty rooted in the collective general will of citizens."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "stimulusId": "wh-mixed-2-s3"
+            },
+            {
+              "id": "wh-mixed-2-mc09",
+              "prompt": "How did Baron de Montesquieu's Enlightenment work The Spirit of the Laws (1748) complement Rousseau's ideas in shaping constitutions such as the 1787 U.S. Constitution?",
+              "choices": [
+                "Separating legislative, executive, and judicial powers against tyranny",
+                "By demanding complete abolition of courts and constitutions in favor of absolute kings",
+                "By designing socialist Five-Year Plans for state-owned urban industries",
+                "By arguing that Atlantic colonies should remain tied to royal mercantilism"
+              ],
+              "key": "A",
+              "rationale": "Montesquieu argued liberty survives only when legislative, executive, and judicial powers check one another—directly inspiring the structure of the U.S. Constitution and subsequent liberal republics.",
+              "distractorNotes": {
+                "B": "Montesquieu feared concentrated absolute power and proposed balanced institutional checks.",
+                "C": "Montesquieu focused on constitutional checks and balances in the eighteenth century, long before Soviet planning.",
+                "D": "American and Latin American constitutional framers invoked Montesquieu specifically to design balanced sovereign republics."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "stimulusId": "wh-mixed-2-s3"
+            },
+            {
+              "id": "wh-mixed-2-mc10",
+              "prompt": "How did the spread of Enlightenment secularism and empiricism simultaneously transform European views of religion and science during the eighteenth century?",
+              "choices": [
+                "Europeans abandoned Christianity by 1770",
+                "Enlightenment thinkers rejected Isaac Newton's physics in favor of medieval alchemy",
+                "Enlightenment philosophers banned printing presses and astronomy across France and Britain",
+                "Deism and empiricism challenged church dogma and backed toleration"
+              ],
+              "key": "D",
+              "rationale": "Thinkers like Voltaire and Diderot challenged clerical censorship and superstition, advancing Deism, freedom of thought, and scientific empiricism across salons and print culture.",
+              "distractorNotes": {
+                "A": "While Deists like Voltaire critiqued clerical intolerance, Christianity remained deeply practiced across Europe and the Americas.",
+                "B": "Enlightenment thinkers revered Newton's natural laws as the model for rational social and political inquiry.",
+                "C": "Enlightenment salons, encyclopedias (Diderot), and academies championed scientific inquiry and open publishing."
+              },
+              "topics": [
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "stimulusId": "wh-mixed-2-s3"
+            },
+            {
+              "id": "wh-mixed-2-mc11",
+              "prompt": "What important continuity connects the 1780 Tupac Amaru II uprising in Peru and the 1857 Indian Rebellion against the British East India Company?",
+              "choices": [
+                "Both rejected traditional historical symbols in favor of twentieth-century communism",
+                "Both won instant democracy within one year",
+                "Both rallied broad coalitions against colonial taxes and intrusion",
+                "Both were led by European aristocrats seeking to expand mercantilism"
+              ],
+              "key": "C",
+              "rationale": "Separated by an ocean and nearly a century, both uprisings united diverse aggrieved local groups around traditional royal legitimacy to challenge abusive foreign tax and labor regimes.",
+              "distractorNotes": {
+                "A": "Both mobilized powerful local historical legitimacy—Inca imperial heritage in Peru and the Mughal Emperor in Delhi.",
+                "B": "Both revolts were brutally suppressed militarily, though each forced major colonial administrative reorganizations afterward.",
+                "D": "Tupac Amaru II was an Indigenous Andean kuraka noble, and 1857 united Indian sepoys, princes, artisans, and peasants."
+              },
+              "topics": [
+                "WH.4.SOCIAL_HIERARCHIES_RESISTANCE",
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-2-s4"
+            },
+            {
+              "id": "wh-mixed-2-mc12",
+              "prompt": "What major institutional change in British governance of South Asia directly followed the suppression of the 1857 Rebellion?",
+              "choices": [
+                "Britain granted India full sovereign parliamentary independence in 1858",
+                "Parliament ended Company rule and imposed direct British Crown Raj",
+                "Britain handed control of Bengal back to the Mughal Emperor in Delhi",
+                "Britain disbanded all railways and telegraphs across northern India"
+              ],
+              "key": "B",
+              "rationale": "The Government of India Act (1858) ended British East India Company rule, exiled the last Mughal emperor, instituted a Crown Viceroy, and reorganized the Indian Army to deter future mutinies.",
+              "distractorNotes": {
+                "A": "India remained under direct British Crown rule (the British Raj) for nearly ninety more years until 1947.",
+                "C": "Britain exiled the last Mughal Emperor, Bahadur Shah II, formally ending the Mughal Dynasty.",
+                "D": "Britain rapidly expanded Indian railways and telegraph lines afterward to move troops swiftly and prevent future revolts."
+              },
+              "topics": [
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-2-s4"
+            },
+            {
+              "id": "wh-mixed-2-mc13",
+              "prompt": "Which other major mid-nineteenth-century anti-imperial movement in North America saw Native American nations resisting forced removal and frontier annexation?",
+              "choices": [
+                "Cherokee legal action and Plains Ghost Dance",
+                "The Sepoy Mutiny in Bengal",
+                "The Xhosa Cattle-Killing Movement",
+                "The Boxer Uprising around Beijing"
+              ],
+              "key": "A",
+              "rationale": "Confronting U.S. continental expansion, the Cherokee built a constitutional nation and contested removal in court while Plains peoples resisted militarily (e.g., Little Bighorn, 1876) and spiritually through the Ghost Dance.",
+              "distractorNotes": {
+                "B": "The Sepoy Rebellion occurred in British India in 1857.",
+                "C": "The Xhosa movement took place in British-pressured southern Africa in 1856–1857.",
+                "D": "The Boxer Uprising took place in northern China in 1899–1901."
+              },
+              "topics": [
+                "WH.6.INDIGENOUS_RESPONSES_RESISTANCE"
+              ],
+              "stimulusId": "wh-mixed-2-s4"
+            },
+            {
+              "id": "wh-mixed-2-mc14",
+              "prompt": "What political technique did both Nazi Germany and Stalin's Soviet Union rely on heavily during the 1930s as noted in the summary?",
+              "choices": [
+                "Peaceful disarmament policies dismantling standing armies under League treaties",
+                "Competitive elections and free press",
+                "Strict adherence to Adam Smith's laissez-faire non-intervention in economic planning",
+                "Mass media, youth leagues, and secret police crushing dissent"
+              ],
+              "key": "D",
+              "rationale": "Although ideologically opposed, both Hitler's fascist dictatorship and Stalin's communist regime forged totalitarian control via propaganda radios, youth organizations, labor/prison camps, and ruthless secret police.",
+              "distractorNotes": {
+                "A": "Both regimes militarized society massively throughout the 1930s.",
+                "B": "Both regimes eliminated rival political parties, independent unions, and free journalism completely.",
+                "C": "Stalin ran total state Five-Year Plans while Hitler directed rearmament and corporate cartels toward total war."
+              },
+              "topics": [
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-mixed-2-s5"
+            },
+            {
+              "id": "wh-mixed-2-mc15",
+              "prompt": "What shocked European diplomats in August 1939 just days before Germany invaded Poland, temporarily pausing open Nazi–Soviet hostility?",
+              "choices": [
+                "The signing of the North Atlantic Treaty Organization (NATO) alliance",
+                "The formal dissolution of the Soviet Union into fifteen independent republics",
+                "The 1939 Nazi–Soviet Pact secretly partitioning Poland",
+                "Japan's unconditional surrender following atomic bombings"
+              ],
+              "key": "C",
+              "rationale": "Despite bitter ideological hatred, Hitler and Stalin signed the August 1939 non-aggression pact—secretly carving Poland and the Baltic states between them—to avoid an immediate two-front war until Hitler broke it in June 1941.",
+              "distractorNotes": {
+                "A": "NATO was formed ten years later in April 1949 as an anti-Soviet Cold War alliance.",
+                "B": "The Soviet Union dissolved in December 1991, over fifty years after 1939.",
+                "D": "Japan surrendered in August 1945 at the end of World War II."
+              },
+              "topics": [
+                "WH.7.WORLD_WAR_II_TOTAL_WAR"
+              ],
+              "stimulusId": "wh-mixed-2-s5"
+            },
+            {
+              "id": "wh-mixed-2-mc16",
+              "prompt": "Why did Nazi Germany's June 1941 invasion of the Soviet Union (Operation Barbarossa) mark a catastrophic escalation of the Holocaust?",
+              "choices": [
+                "Germany withdrew peacefully from Poland to restore pre-1914 borders",
+                "Einsatzgruppen squads and death camps began systematic extermination",
+                "Western Allied armies liberated the Auschwitz camp complex in July 1941",
+                "Hitler suspended anti-Semitic persecution to win Soviet civilian allies"
+              ],
+              "key": "B",
+              "rationale": "Conquering territories home to millions of Eastern European Jews, the Nazi regime unleashed mobile Einsatzgruppen shooting squads and built dedicated extermination camps like Auschwitz-Birkenau and Treblinka ('Final Solution').",
+              "distractorNotes": {
+                "A": "Nazi occupation intensified brutal racial violence against Jews, Soviet POWs, and Slavic civilians.",
+                "C": "Soviet Red Army troops did not liberate Auschwitz until January 1945 after over a million people were murdered there.",
+                "D": "Instead of easing persecution, the invasion launched industrialized mass extermination across Eastern Europe."
+              },
+              "topics": [
+                "WH.7.MASS_ATROCITIES_GENOCIDE"
+              ],
+              "stimulusId": "wh-mixed-2-s5"
+            },
+            {
+              "id": "wh-mixed-2-mc17",
+              "prompt": "Why did the newly founded Organization of African Unity (OAU, 1963) decide to respect inherited colonial state borders despite their arbitrary ethnic divisions?",
+              "choices": [
+                "To prevent devastating continent-wide wars over redrawing dozens of disputed boundaries",
+                "Because the OAU merged all fifty African nations into one federal republic in 1963",
+                "Because European colonial borders followed ancient pre-colonial kingdoms faithfully",
+                "Because African leaders planned to return sovereignty to France and Britain"
+              ],
+              "key": "A",
+              "rationale": "Fearing that reopening arbitrary Berlin-era borders would trigger catastrophic continental warfare, OAU founders agreed in 1963–1964 to uphold existing frontiers while uniting diplomatically to end remaining white-minority and colonial rule.",
+              "distractorNotes": {
+                "B": "Kwame Nkrumah's dream of an immediate United States of Africa was rejected in favor of respecting individual state sovereignty.",
+                "C": "OAU leaders knew borders were arbitrary, yet judged preserving them safer than sparking endless irredentist wars.",
+                "D": "The OAU fiercely championed full African sovereignty and actively backed liberation movements against apartheid and Portuguese colonialism."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-mixed-2-s6"
+            },
+            {
+              "id": "wh-mixed-2-mc18",
+              "prompt": "Which combination of domestic and international pressures ultimately forced South Africa's government to release Nelson Mandela (1990) and dismantle apartheid?",
+              "choices": [
+                "A direct military invasion of Pretoria by United States and Soviet joint armies in 1989",
+                "Voluntary dissolution of the African National Congress in 1976",
+                "Discovery that South Africa possessed zero gold or diamond export reserves",
+                "Township protests, strikes, ANC pressure, and global divestment"
+              ],
+              "key": "D",
+              "rationale": "Sustained strikes, Soweto youth activism, Desmond Tutu's moral leadership, international economic divestment, and the end of Cold War anti-communist cover led President F.W. de Klerk to negotiate democratic transition with Nelson Mandela.",
+              "distractorNotes": {
+                "A": "No foreign superpower invaded South Africa; internal mass resistance combined with international economic sanctions forced negotiations.",
+                "B": "Following the 1976 Soweto Uprising, domestic youth, union, and ANC resistance intensified sharply through the 1980s.",
+                "C": "South Africa remained rich in minerals, yet international financial divestment and capital flight crippled its economy."
+              },
+              "topics": [
+                "WH.8.GLOBAL_RESISTANCE_END_COLD_WAR",
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-mixed-2-s6"
+            },
+            {
+              "id": "wh-mixed-2-mc19",
+              "prompt": "What shared economic strategy propelled the four 'Asian Tigers' (South Korea, Taiwan, Hong Kong, and Singapore) into high-income prosperity between 1960 and 1995?",
+              "choices": [
+                "Adopting Maoist rural people's communes and backyard iron smelting",
+                "Relying primarily on exporting domestic crude oil via OPEC pipelines",
+                "High investment in education paired with export-oriented manufacturing for global markets",
+                "Closing national ports to foreign commerce to focus on subsistence rice farming"
+              ],
+              "key": "C",
+              "rationale": "Lacking abundant raw minerals, the Asian Tigers invested heavily in STEM literacy, port infrastructure, and state-guided export industries (textiles, ships, semiconductors, finance), transforming living standards within one generation.",
+              "distractorNotes": {
+                "A": "They embraced market-linked export industrialization (electronics, shipping, finance) rather than Maoist communes.",
+                "B": "None of the four Asian Tigers was a major crude-oil producer; human capital and manufacturing drove growth.",
+                "D": "All four economies lacked vast natural resources and prospered precisely through aggressive global export trade."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-mixed-2-s6"
+            },
+            {
+              "id": "wh-mixed-2-mc20",
+              "prompt": "How has the European Union (EU) gone further in regional integration than North America's NAFTA/USMCA or Southeast Asia's ASEAN?",
+              "choices": [
+                "It formed primarily as a rival military counter-alliance to NATO",
+                "A single market with free travel, a parliament, and shared Euro",
+                "It dissolved Europe's sovereign national governments after 1993",
+                "It barred commercial trade with non-European countries after 1999"
+              ],
+              "key": "B",
+              "rationale": "Evolving from postwar coal-and-steel cooperation to prevent another European war, the EU achieved deep supranational integration—combining a single market, Schengen free travel, EU Parliament, and shared Euro currency for most members.",
+              "distractorNotes": {
+                "A": "Most EU states overlap with NATO; the EU evolved primarily from the 1957 EEC economic common market to prevent future European wars.",
+                "C": "EU member states remain sovereign nations cooperating through pooled institutions, with states like Britain even exiting (Brexit).",
+                "D": "The EU operates as one of the world's largest global trading blocs alongside China and the United States."
+              },
+              "topics": [
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE",
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-mixed-2-s6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

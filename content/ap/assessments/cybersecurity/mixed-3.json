@@ -1,0 +1,437 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: threats, segmentation, and recovery",
+  "author": "cybersecurity-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all five units of AP® Cybersecurity at exam pace: 27 minutes, no calculator permitted. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "cyb-mixed-3-s1",
+      "title": "Admin Jump-Host ACL",
+      "text": "Evaluated top-down on first match:\n```text\nRule  Action  Proto  Source            Destination        Dst Port\n1     ALLOW   TCP    172.20.5.10/32    172.20.9.4/32      22\n2     DENY    TCP    172.20.5.0/24     172.20.9.4/32      22\n3     ALLOW   TCP    ANY               203.0.113.50/32    443\n4     DENY    ANY    ANY               ANY                ANY\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer all 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-mixed-3-mc01",
+              "prompt": "A bank requires every wire transfer over $10,000 to be cryptographically signed by the initiating officer so the officer cannot later deny approving the transfer. Which security property is enforced?",
+              "choices": [
+                "Data compression efficiency.",
+                "Physical resilience.",
+                "Network anonymization.",
+                "Non-repudiation."
+              ],
+              "key": "D",
+              "rationale": "Digital signatures bind an action to a unique private key holder, preventing credible denial of authorship.",
+              "distractorNotes": {
+                "A": "Cryptographic signatures add verification metadata rather than compressing wire-transfer data.",
+                "B": "Physical resilience concerns facility barriers, power, and cooling rather than signing financial transactions.",
+                "C": "Digital signatures bind actions directly to a verified signer's identity rather than anonymizing network traffic."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc02",
+              "prompt": "A risk review computes SLE = $60,000 and ARO = 0.2 per year for a regional warehouse fire affecting local servers. What is the Annualized Loss Expectancy?",
+              "choices": [
+                "$12,000",
+                "$24,000",
+                "$30,000",
+                "$60,000"
+              ],
+              "key": "A",
+              "rationale": "ALE = $60,000 * 0.2 = $12,000 expected yearly exposure.",
+              "distractorNotes": {
+                "B": "$24,000 corresponds to ARO = 0.4 ($60,000 × 0.4), twice the stated 0.2 annual occurrence rate.",
+                "C": "$30,000 corresponds to ARO = 0.5 ($60,000 × 0.5) rather than 0.2 events per year.",
+                "D": "$60,000 equals the unscaled single-event SLE (ARO = 1.0) instead of multiplying by 0.2."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc03",
+              "prompt": "An attacker calls a help desk pretending to be a traveling executive locked out before a board meeting and pressures the clerk to bypass identity verification. Which human factor is targeted?",
+              "choices": [
+                "Intimidation paired with urgency.",
+                "Physical lock-picking of a rack door.",
+                "Passive sniffing of encrypted VPN packets.",
+                "Automated scanning of external web headers."
+              ],
+              "key": "A",
+              "rationale": "Combining apparent authority, pressure, and deadline urgency nudges staff to skip standard verification rules.",
+              "distractorNotes": {
+                "B": "Lock-picking is a physical intrusion technique on hardware cabinets rather than a phone-based social engineering call.",
+                "C": "Passive network sniffing intercepts packets on the wire rather than coercing a help-desk clerk by telephone.",
+                "D": "Automated header scanning probes public web servers technically without manipulating human staff."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc04",
+              "prompt": "What distinguishes authentication from authorization in an identity-management workflow?",
+              "choices": [
+                "Authorization checks passwords; authentication sets file ownership.",
+                "Authentication proves identity; authorization sets rights.",
+                "Authentication encrypts hard drives; authorization signs TLS certs.",
+                "Authorization runs only physically; authentication runs only online."
+              ],
+              "key": "B",
+              "rationale": "Authentication proves who a principal is, while authorization enforces what resources that verified principal may access.",
+              "distractorNotes": {
+                "A": "This reverses the two concepts: authentication verifies credentials, whereas authorization determines permitted actions.",
+                "C": "Disk encryption and TLS signing are cryptographic operations rather than the distinction between identity proof and permissions.",
+                "D": "Both authentication and authorization apply across physical spaces (badge verification + door permissions) and digital systems."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc05",
+              "prompt": "Why do sensitive facilities use proximity smart cards paired with a personal PIN keypad at server-room doorways rather than a proximity card alone?",
+              "choices": [
+                "Smart cards cannot log entry timestamps without a PIN.",
+                "PIN keypads prevent utility voltage drops on server racks.",
+                "A stolen or dropped badge alone cannot unlock the room.",
+                "Adding a keypad disables the need for door-ajar alarms."
+              ],
+              "key": "C",
+              "rationale": "Combining possession (badge) with knowledge (PIN) enforces physical two-factor authentication.",
+              "distractorNotes": {
+                "A": "Proximity card readers record badge-swipe timestamps automatically even without a second-factor PIN keypad.",
+                "B": "Doorway PIN keypads enforce physical access control and provide no electrical surge or brownout protection.",
+                "D": "Door-ajar alarms detect propped doors after a valid entry and remain necessary alongside card-plus-PIN readers."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc06",
+              "prompt": "When designing a secondary hot-site disaster recovery data center, why is it located hundreds of miles away from the primary facility?",
+              "choices": [
+                "To avoid maintaining hardware inventories at either site.",
+                "To increase latency for everyday office web browsing.",
+                "To prevent staff from using VPN authentication remotely.",
+                "To avoid shared regional disasters affecting both sites."
+              ],
+              "key": "D",
+              "rationale": "Geographic separation protects availability against regional power grid failures, floods, or severe weather.",
+              "distractorNotes": {
+                "A": "Both primary and hot-site disaster recovery facilities still require complete hardware asset inventories.",
+                "B": "Higher latency is a replication trade-off of geographic distance, not the goal of placing a recovery site far away.",
+                "C": "Remote staff still authenticate through corporate VPNs when failing over to a geographically distant recovery site."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc07",
+              "prompt": "An office retires 12 multi-function network printers containing internal hard drives that cached scanned HR forms. What lifecycle action is required before returning the leased printers?",
+              "choices": [
+                "Sanitize or remove and destroy the internal printer drives.",
+                "Unplug the Ethernet cables and erase paper tray counters.",
+                "Reset only the front-panel language display settings.",
+                "Place a privacy screen over the copier glass cover."
+              ],
+              "key": "A",
+              "rationale": "Embedded printer storage retains sensitive document images and must follow media sanitization rules prior to disposal or lease return.",
+              "distractorNotes": {
+                "B": "Unplugging network cables and clearing page counters leaves cached scanned HR images intact on the internal drive.",
+                "C": "Resetting display language preferences does not purge or overwrite confidential document files stored internally.",
+                "D": "A glass cover privacy screen shields active copying from onlookers without removing stored images from retired drives."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc08",
+              "prompt": "How many usable host IPv4 addresses are available inside a `/23` campus wireless subnet?",
+              "choices": [
+                "254",
+                "510",
+                "512",
+                "1,022"
+              ],
+              "key": "B",
+              "rationale": "A /23 subnet leaves 9 host bits (512 total addresses); subtracting 2 reserved addresses yields 510 usable hosts.",
+              "distractorNotes": {
+                "A": "254 usable hosts corresponds to a /24 subnet (2^8 − 2), which is half the size of a /23 block.",
+                "C": "512 is the total IP address count of a /23 block (2^9) before subtracting the network and broadcast addresses.",
+                "D": "1,022 usable hosts corresponds to a /22 subnet (2^10 − 2), which leaves 10 host bits instead of 9."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc09",
+              "prompt": "Using the Admin Jump-Host ACL, how does the firewall handle an SSH packet (TCP 22) sent from jump host `172.20.5.10` to server `172.20.9.4`?",
+              "choices": [
+                "Denied by Rule 2 because `172.20.5.10` lies in `/24`.",
+                "Allowed by Rule 1 before Rule 2 is evaluated.",
+                "Denied by Rule 4 after scanning every rule.",
+                "Allowed by Rule 3 because TCP traffic is permitted."
+              ],
+              "key": "B",
+              "rationale": "Because the host-specific allow rule sits above the broader subnet deny rule, `172.20.5.10` matches Rule 1 and is allowed.",
+              "distractorNotes": {
+                "A": "Rule 2 is never evaluated for 172.20.5.10 because specific host Rule 1 above it matches first and permits the packet.",
+                "C": "First-match evaluation stops immediately at Rule 1 instead of falling through to catch-all Rule 4.",
+                "D": "Rule 3 applies only to destination 203.0.113.50/32 on port 443 and is never reached for this SSH flow."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-mixed-3-s1"
+            },
+            {
+              "id": "cyb-mixed-3-mc10",
+              "prompt": "Why should guest wireless networks always enable client isolation (preventing wireless clients from communicating directly with one another)?",
+              "choices": [
+                "It enables guest laptops to reach internal finance databases.",
+                "It blocks external DNS lookups.",
+                "It blocks peer scanning and lateral attacks on guests.",
+                "It automatically patches browser flaws on guest smartphones."
+              ],
+              "key": "C",
+              "rationale": "Wireless client isolation stops one compromised visitor device from probing or attacking other devices on the same guest SSID.",
+              "distractorNotes": {
+                "A": "Guest Wi-Fi segmentation blocks guests from reaching internal finance databases regardless of client isolation.",
+                "B": "Client isolation stops peer-to-peer wireless traffic while still allowing guests to resolve public DNS through the gateway.",
+                "D": "Wireless AP client isolation controls Layer 2 forwarding and cannot patch web browsers on visitors' personal phones."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc11",
+              "prompt": "During packet-capture analysis, a responder sees hundreds of outbound HTTP POST connections to an unrecognized external IP carrying large base64-encoded blobs at 03:00 UTC. What incident stage does this most likely reflect?",
+              "choices": [
+                "Passive internal ARP broadcast.",
+                "Routine NTP clock alignment.",
+                "Normal local printer discovery.",
+                "Suspected data exfiltration."
+              ],
+              "key": "D",
+              "rationale": "Large off-hours outbound uploads to unfamiliar external hosts strongly indicate unauthorized data staging or exfiltration.",
+              "distractorNotes": {
+                "A": "ARP broadcasts stay strictly inside the local LAN subnet and do not send large HTTP POSTs to external IPs.",
+                "B": "NTP clock synchronization uses tiny periodic UDP port 123 packets rather than large encoded HTTP POST transfers.",
+                "C": "Local printer discovery uses internal multicast or LAN protocols rather than uploading base64 data externally at 03:00 UTC."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc12",
+              "prompt": "Why does certificate pinning or Certificate Transparency monitoring help security teams detect fraudulent TLS certificates issued for their domains?",
+              "choices": [
+                "Public append-only logs expose unexpected certificates rapidly.",
+                "Monitoring removes the need to renew leaf server certificates.",
+                "Transparency logs encrypt user passwords stored in SQL tables.",
+                "Pinning disables hostname verification inside modern browsers."
+              ],
+              "key": "A",
+              "rationale": "Certificate Transparency logs make misissued certificates publicly visible so domain owners can revoke fraudulent issuances quickly.",
+              "distractorNotes": {
+                "B": "Certificate Transparency monitors issuances but leaf certificates still expire and require routine renewal.",
+                "C": "Public CT logs track issued X.509 certificates and do not encrypt or hash application passwords in SQL tables.",
+                "D": "Pinning tightens certificate validation rather than disabling browser hostname verification."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc13",
+              "prompt": "An administrator checks a configuration file showing symbolic mode `-rw-r--r--`. What numeric `chmod` octal mode corresponds to these permissions?",
+              "choices": [
+                "600",
+                "640",
+                "644",
+                "744"
+              ],
+              "key": "C",
+              "rationale": "Owner `rw-` (6), group `r--` (4), and others `r--` (4) equal octal 644.",
+              "distractorNotes": {
+                "A": "600 corresponds to -rw-------, which omits the read permissions granted to group and others.",
+                "B": "640 corresponds to -rw-r-----, which denies read access to others even though the final triplet is r--.",
+                "D": "744 corresponds to -rwxr--r--, which adds an owner execute bit absent from -rw-r--r--."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc14",
+              "prompt": "Why should newly discovered critical software patches be tracked with SLA deadlines (such as 7–14 days) and verified by follow-up scans?",
+              "choices": [
+                "Follow-up scans disable firewalls.",
+                "Verification confirms patches actually installed.",
+                "SLA deadlines replace the need for endpoint backups.",
+                "Tracking removes the need to test patches in staging."
+              ],
+              "key": "B",
+              "rationale": "Patch deployment can fail silently on offline or reboot-pending hosts; verification scans confirm true remediation.",
+              "distractorNotes": {
+                "A": "Vulnerability verification scans inspect patched versions without turning off host or perimeter firewalls.",
+                "C": "Patching SLAs reduce breach likelihood while backups remain indispensable for recovery from outages or ransomware.",
+                "D": "Testing patches in staging before production rollout remains vital even when strict SLA deadlines apply."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc15",
+              "prompt": "Why are default firmware passwords on office VoIP phones and networked printers a frequent entry point for lateral movement?",
+              "choices": [
+                "Printers disable AES encryption on nearby employee laptops.",
+                "VoIP phones share root passwords.",
+                "Known defaults let attackers pivot onto internal VLANs.",
+                "Default firmware blocks badge readers from logging hallway doors."
+              ],
+              "key": "C",
+              "rationale": "Vendor factory credentials are widely known and allow easy administrative takeover if embedded devices stay unsegmented.",
+              "distractorNotes": {
+                "A": "Unchanged phone or printer passwords do not disable full-disk encryption on separate employee laptops.",
+                "B": "Default factory logins are vendor-set credentials on embedded firmware, not shared OS root passwords across corporate servers.",
+                "D": "Embedded printer passwords affect network-layer device takeover rather than stopping physical doorway badge logging."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc16",
+              "prompt": "During an active breach investigation, why is maintaining a written chain of custody for every collected disk image and log archive mandatory?",
+              "choices": [
+                "It replaces SHA-256 hashing of cloned hard drives.",
+                "It speeds up operating-system reinstallation during recovery.",
+                "It automatically blocks future phishing emails to finance staff.",
+                "It documents who handled evidence and preserves legal integrity."
+              ],
+              "key": "D",
+              "rationale": "Chain-of-custody records establish unbroken accountability for evidence handling in legal or regulatory proceedings.",
+              "distractorNotes": {
+                "A": "Chain of custody documents human handling and complements—never replaces—SHA-256 hash verification of bit integrity.",
+                "B": "Custody paperwork protects evidentiary admissibility and has no effect on OS reimaging speed during recovery.",
+                "C": "Evidence-handling logs establish forensic accountability rather than filtering inbound phishing emails."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc17",
+              "prompt": "Increasing a binary cryptographic nonce from 8 bits to 12 bits multiplies the number of distinct nonce values by what factor?",
+              "choices": [
+                "4",
+                "8",
+                "12",
+                "16"
+              ],
+              "key": "D",
+              "rationale": "Adding 4 bits multiplies the space of values by 2^4 = 16.",
+              "distractorNotes": {
+                "A": "4 is the number of bits added (12 − 8), whereas each binary bit doubles combinations, giving 2^4 = 16.",
+                "B": "8 corresponds to adding only 3 bits (2^3 = 8), understating a 4-bit binary nonce expansion.",
+                "C": "12 is the new total bit length rather than the multiplicative factor 2^(12 − 8) = 16."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc18",
+              "prompt": "Why should developers avoid rolling their own custom encryption algorithms instead of using vetted public standards such as AES-GCM or ChaCha20-Poly1305?",
+              "choices": [
+                "Custom ciphers often hide flaws avoided by peer review.",
+                "Public standards stay secret.",
+                "AES-GCM cannot be implemented in modern programming languages.",
+                "Custom ciphers automatically fail to compile on Linux servers."
+              ],
+              "key": "A",
+              "rationale": "Cryptographic strength rests on open mathematical review and proven implementations rather than algorithm secrecy.",
+              "distractorNotes": {
+                "B": "Vetted standards like AES-GCM and ChaCha20-Poly1305 are publicly published and openly analyzed, relying on key secrecy instead.",
+                "C": "AES-GCM is widely implemented with hardware acceleration across standard libraries in all modern languages.",
+                "D": "Custom encryption routines can compile cleanly on Linux while still harboring subtle mathematical or side-channel flaws."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI",
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc19",
+              "prompt": "Why should web applications regenerate a fresh session identifier immediately upon successful user authentication?",
+              "choices": [
+                "It removes the need for HTTPS transport encryption.",
+                "It prevents session-fixation attacks using a pre-login token.",
+                "It compresses browser cookies to zero bytes.",
+                "It allows users to share active sessions across devices."
+              ],
+              "key": "B",
+              "rationale": "Rotating the session ID upon login invalidates any attacker-supplied identifier established before authentication.",
+              "distractorNotes": {
+                "A": "Session-ID rotation stops session fixation at the application layer and never replaces HTTPS encryption in transit.",
+                "C": "Regenerating a session ID issues a fresh random cookie token rather than shrinking cookie storage to zero bytes.",
+                "D": "Sharing active sessions across devices undermines authentication boundaries rather than improving security."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-mixed-3-mc20",
+              "prompt": "A SaaS healthcare vendor stores patient records in a multi-tenant cloud database. Why must access-control queries always scope records by verified tenant ID?",
+              "choices": [
+                "To eliminate the need for TLS on public login pages.",
+                "To accelerate physical hard-drive degaussing on vendor racks.",
+                "To stop cross-tenant leakage between customers.",
+                "To allow anonymous browsing of aggregated clinical charts."
+              ],
+              "key": "C",
+              "rationale": "Strict tenant isolation at the application and data layers prevents one organization's request from reading another's data.",
+              "distractorNotes": {
+                "A": "Database tenant scoping isolates customer data at rest/in queries and never replaces TLS on public login forms.",
+                "B": "Query-level tenant filtering governs software access control and has no effect on physical hard-drive degaussing.",
+                "D": "Tenant scoping strictly restricts records to authenticated tenant owners rather than enabling anonymous browsing."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE",
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: banking, ample reserves, and credit markets",
+  "author": "mac-author",
+  "directions": "This original timed mixed set interleaves 20 five-choice questions across all six units in 23 minutes with a four-function calculator, highlighting distinctions between limited-reserves money markets, ample-reserves reserve markets, T-accounts, and loanable funds. Raw points are practice diagnostics only, not AP® scores.",
+  "figures": [
+    {
+      "id": "mac-mixed-2-f1",
+      "alt": "Reserve market diagram with Policy Rate on vertical axis and Quantity of Reserves on horizontal axis. Demand D_R has ceiling DR (6.0%) and floor IORB (4.0%). Vertical supply S_{Lim} at Q_A intersects the downward-sloping portion of D_R at point A; dashed supply S_{Amp} at Q_B intersects the flat floor of D_R at point B."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 23,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each of the 20 questions. Pace at roughly 1 minute 9 seconds per question. Only a four-function calculator is allowed.",
+          "items": [
+            {
+              "id": "mac-mixed-2-mc01",
+              "prompt": "Refer to the reserve-market graph above. How does the central bank's primary tool for lowering the policy rate differ between equilibrium A (S_{Lim}) and equilibrium B (S_{Amp})?",
+              "choices": [
+                "At both A and B, small open-market sales lower the policy rate by expanding excess reserves.",
+                "At A it lowers IORB along the flat floor; at B it uses small open-market bond purchases.",
+                "At A it buys bonds on the open market; at B it lowers IORB and the discount rate.",
+                "At A it raises the required reserve ratio; at B it raises the discount rate to cut market yields.",
+                "At neither A nor B can the central bank alter the policy rate without congressional tax bills."
+              ],
+              "key": "C",
+              "rationale": "At A (limited reserves), shifting S_{Lim} rightward via open-market bond purchases moves the equilibrium down the sloped demand segment. At B (ample reserves), shifting S_{Amp} stays on the flat floor, so the central bank lowers IORB (and the discount rate).",
+              "distractorNotes": {
+                "A": "Open-market sales shrink reserves and raise rates at A, and leave the rate unchanged along the flat floor at B.",
+                "B": "Reverses the two regimes: A sits on the downward limited-reserves segment (OMOs work), while B sits on the flat ample-reserves floor (administered rates work).",
+                "D": "Raising either the reserve ratio or the discount rate is contractionary rather than lowering the policy rate.",
+                "E": "Central banks control short-term policy rates independently using OMOs (at A) or administered rates (at B)."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ],
+              "figureIds": [
+                "mac-mixed-2-f1"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc02",
+              "prompt": "Oakridge Bank holds $200,000 in demand deposits and $45,000 in total reserves when the required reserve ratio is 15%. What is Oakridge Bank's current excess reserves?",
+              "choices": [
+                "$15,000",
+                "$30,000",
+                "$45,000",
+                "$100,000",
+                "$170,000"
+              ],
+              "key": "A",
+              "rationale": "Required reserves = 0.15 × $200,000 = $30,000. Excess reserves = Total reserves − Required reserves = $45,000 − $30,000 = $15,000.",
+              "distractorNotes": {
+                "B": "Calculates required reserves (15% × $200,000 = $30,000) rather than excess reserves.",
+                "C": "Reports total reserves without subtracting the $30,000 in legally required reserves.",
+                "D": "Applies the banking system multiplier ($15,000 / 0.15) instead of reporting Oakridge Bank's own excess reserves.",
+                "E": "Subtracts required reserves from total deposits ($200,000 − $30,000) instead of from total reserves."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc03",
+              "prompt": "A five-year bond pays a fixed 6.5% nominal interest rate while annual inflation averages 4.0%. What is the approximate real rate of return earned by the bondholder?",
+              "choices": [
+                "2.5%",
+                "4.0%",
+                "6.5%",
+                "10.5%",
+                "16.2%"
+              ],
+              "key": "A",
+              "rationale": "By the Fisher equation, real interest rate r = nominal rate i − inflation π = 6.5% − 4.0% = 2.5%.",
+              "distractorNotes": {
+                "B": "Reports the inflation rate rather than subtracting inflation from the nominal return.",
+                "C": "Reports the nominal interest rate without removing inflation's erosion of purchasing power.",
+                "D": "Adds inflation to the nominal rate (6.5% + 4.0%) instead of subtracting inflation.",
+                "E": "Divides nominal interest by inflation (6.5 / 0.40) instead of taking r = i − π."
+              },
+              "topics": [
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc04",
+              "prompt": "An economy with MPC = 0.75 faces a $120 billion recessionary gap. Assuming a constant price level and no crowding out, what minimum increase in government purchases closes the gap?",
+              "choices": [
+                "$24 billion",
+                "$30 billion",
+                "$40 billion",
+                "$90 billion",
+                "$120 billion"
+              ],
+              "key": "B",
+              "rationale": "Spending multiplier = 1 / (1 − 0.75) = 4. Minimum ΔG = $120B / 4 = $30 billion.",
+              "distractorNotes": {
+                "A": "Divides $120B by 5 (correct for MPC = 0.80) instead of dividing by 4 (for MPC = 0.75).",
+                "C": "Divides $120B by the lump-sum tax multiplier magnitude (3) instead of the spending multiplier (4).",
+                "D": "Multiplies $120B by MPC (0.75) instead of dividing by the spending multiplier (4).",
+                "E": "Ignores the spending multiplier and assumes ΔG must equal the full $120B gap."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc05",
+              "prompt": "Using M × V = P × Y, if the money supply is $600 billion, velocity is 3, and real GDP is 900 billion units, what is the aggregate price level P?",
+              "choices": [
+                "2.0",
+                "3.0",
+                "4.5",
+                "6.0",
+                "9.0"
+              ],
+              "key": "A",
+              "rationale": "P = (M × V) / Y = (600 × 3) / 900 = 1,800 / 900 = 2.0.",
+              "distractorNotes": {
+                "B": "Reports velocity directly rather than solving P = (M × V) / Y.",
+                "C": "Divides 900 by 200 instead of computing (600 × 3) / 900.",
+                "D": "Multiplies 2.0 by velocity again instead of solving M × V = P × Y.",
+                "E": "Divides real GDP by 100 rather than computing (600 × 3) / 900."
+              },
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc06",
+              "prompt": "Why does the bowed-out shape of a production possibilities curve imply increasing opportunity costs?",
+              "choices": [
+                "Every unit of land and equipment performs identically across all industries.",
+                "Technology degrades steadily every time workers manufacture capital machinery instead of food.",
+                "Total labor hours shrink automatically as factories rebalance production mixes.",
+                "Consumers grow tired of additional units of a good, lowering its retail price.",
+                "Resources differ in suitability, so expanding one good shifts progressively less-adapted inputs."
+              ],
+              "key": "E",
+              "rationale": "Because land, labor, and machinery are specialized rather than equally suited to every good, expanding output of one good forces reliance on less-adapted inputs, increasing opportunity cost.",
+              "distractorNotes": {
+                "A": "Identical resource adaptability produces constant opportunity cost and a straight-line PPC.",
+                "B": "Along a fixed PPC, technology stays constant; rising opportunity cost reflects imperfect resource substitutability.",
+                "C": "Total resources stay fully employed and constant along the PPC.",
+                "D": "Diminishing marginal utility explains demand curves, not the concave shape of a production frontier."
+              },
+              "topics": [
+                "MAC.1.PPC_PRODUCTION_FRONTIERS"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc07",
+              "prompt": "Suppose a retail worker accepts a part-time 12-hour-per-week job even though she strongly wants a 40-hour full-time job. How does the national labor survey classify her?",
+              "choices": [
+                "Cyclically unemployed inside the labor force",
+                "A discouraged worker outside the labor force",
+                "Structurally unemployed inside the labor force",
+                "Employed inside the labor force",
+                "Half employed and half unemployed in the headline rate"
+              ],
+              "key": "D",
+              "rationale": "Any adult working at least one paid hour during the survey reference week is counted as employed — one reason the headline unemployment rate can understate labor underutilization.",
+              "distractorNotes": {
+                "A": "Anyone working any paid hours during the survey week is classified as employed, not unemployed.",
+                "B": "Discouraged workers hold zero paid hours and have stopped searching; holding a 12-hour job makes her employed.",
+                "C": "Involuntary part-time workers are counted as employed in the headline unemployment rate.",
+                "E": "Standard labor-force statistics classify individuals binarily as employed, unemployed, or not in the labor force."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc08",
+              "prompt": "In the market for loanable funds, suppose the federal government cuts its large annual budget deficit in half by reducing non-essential outlays. What happens to equilibrium real interest rates and private business investment?",
+              "choices": [
+                "Real interest rates rise and private business investment falls (crowding out).",
+                "Real interest rates fall and private business investment also falls sharply.",
+                "Both demand and supply of loanable funds shift right simultaneously.",
+                "Real interest rates stay unchanged while private household saving drops to zero.",
+                "Real interest rates fall and private business investment increases."
+              ],
+              "key": "E",
+              "rationale": "Smaller budget deficits reduce government borrowing in credit markets (D_{LF} left or S_{LF} right), lowering real interest rates and crowding in private capital investment.",
+              "distractorNotes": {
+                "A": "Cutting the deficit lowers Treasury borrowing (D_{LF} left / S_{LF} right), reducing r rather than raising r.",
+                "B": "Lower real interest rates reduce firms' borrowing costs, stimulating MORE private investment.",
+                "C": "Shrinking a budget deficit shifts D_{LF} left (or S_{LF} right via higher public saving), not both right.",
+                "D": "Lower government credit demand lowers equilibrium r along the loanable funds supply curve."
+              },
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS",
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc09",
+              "prompt": "Which transaction is recorded as a CREDIT (positive inflow) in Canada's Current Account?",
+              "choices": [
+                "A Canadian bank purchases $15 million in newly issued U.S. Treasury bills.",
+                "Canadian tourists spend $15 million on hotels and restaurants in Florida.",
+                "A Japanese automaker buys $15 million of shares in a Canadian mining corporation.",
+                "An American firm pays a Canadian company $15 million for routing software.",
+                "Canadian residents send $15 million in charitable disaster aid to overseas relief agencies."
+              ],
+              "key": "D",
+              "rationale": "Exporting software services to a U.S. buyer brings export payments into Canada, recorded as a positive credit in Canada's Current Account.",
+              "distractorNotes": {
+                "A": "Canadian purchases of foreign financial assets enter as a DEBIT in Canada's Capital and Financial Account.",
+                "B": "Canadian tourist spending abroad is a service import (DEBIT) in Canada's Current Account.",
+                "C": "Foreign purchases of Canadian equities enter Canada's Capital and Financial Account, not its Current Account.",
+                "E": "Unilateral transfers sent abroad are a DEBIT in Canada's Current Account."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc10",
+              "prompt": "In the short-run money market (limited reserves), what happens to the equilibrium nominal interest rate if real GDP surges during an economic boom while the central bank holds the money supply fixed?",
+              "choices": [
+                "Money demand shifts left, lowering the equilibrium nominal interest rate.",
+                "Money supply shifts right automatically, lowering the equilibrium nominal interest rate.",
+                "Money demand shifts right, raising the equilibrium nominal interest rate.",
+                "The nominal interest rate stays fixed while equilibrium money quantity doubles.",
+                "Money supply shifts left, raising the equilibrium nominal interest rate."
+              ],
+              "key": "C",
+              "rationale": "Higher real GDP raises household and firm transactions, increasing transactions demand for money (MD shifts right) against fixed vertical MS and lifting the nominal interest rate.",
+              "distractorNotes": {
+                "A": "Higher real GDP increases transaction volume, shifting money demand RIGHTWARD rather than leftward.",
+                "B": "Vertical money supply is held fixed by the central bank; higher income shifts private money demand (MD).",
+                "D": "Because vertical MS is fixed, a rightward shift of MD pushes the nominal interest rate upward at unchanged money quantity.",
+                "E": "An economic boom shifts transactions demand for money (MD) right rather than shifting central-bank MS left."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc11",
+              "prompt": "An economy begins in long-run equilibrium when a sharp rise in nominal energy costs shifts SRAS leftward. If policymakers want to fight inflation FIRST rather than unemployment, which action would they choose?",
+              "choices": [
+                "Expansionary monetary policy shifting AD right, lowering both inflation and unemployment together",
+                "Contractionary policy shifting AD left, lowering prices while deepening recession",
+                "Expansionary fiscal stimulus checks shifting AD right, returning PL immediately to its initial level",
+                "Cutting IORB sharply so lower interest rates push vertical LRAS immediately to the right",
+                "Imposing price floors on retail gasoline to pull SRAS back rightward instantaneously"
+              ],
+              "key": "B",
+              "rationale": "Stagflation presents a policy dilemma: shifting AD leftward via contractionary policy restrains inflation toward its prior level, but reduces real GDP further and raises cyclical unemployment.",
+              "distractorNotes": {
+                "A": "Shifting AD right lowers unemployment but pushes the price level EVEN HIGHER, worsening inflation.",
+                "C": "Stimulus checks shift AD right and push inflation up further above the stagflation price level.",
+                "D": "Cutting IORB boosts short-run AD and worsens inflation without shifting LRAS right.",
+                "E": "Price floors set above equilibrium keep energy prices elevated rather than restoring lower input costs."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc12",
+              "prompt": "When commercial banks choose to hold substantial VOLUNTARY excess reserves rather than lending every excess dollar, what happens to the actual money multiplier compared with 1 / rr?",
+              "choices": [
+                "The actual money multiplier becomes larger than 1 / rr.",
+                "The required reserve ratio automatically drops to 0% to compensate.",
+                "The actual money multiplier stays equal to 1 / rr regardless of bank lending.",
+                "The actual money multiplier turns negative, destroying existing vault cash.",
+                "The actual money multiplier becomes smaller than 1 / rr."
+              ],
+              "key": "E",
+              "rationale": "Every dollar kept as voluntary excess reserves fails to generate a new loan and subsequent deposit round, reducing the actual money multiplier strictly below 1 / rr.",
+              "distractorNotes": {
+                "A": "Holding idle excess reserves halts lending rounds, shrinking rather than enlarging the actual money multiplier.",
+                "B": "Bank lending choices do not automatically rewrite statutory reserve ratios.",
+                "C": "The simple formula 1 / rr assumes 100% of excess reserves are lent and redeposited; idle excess reserves break that upper bound.",
+                "D": "Voluntary excess reserves reduce new deposit creation toward 1 rather than turning the multiplier negative."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc13",
+              "prompt": "Which statement accurately contrasts nominal GDP and real GDP during a year in which physical output stays completely unchanged while all product prices rise by 8%?",
+              "choices": [
+                "Both nominal GDP and real GDP increase by 8% simultaneously.",
+                "Nominal GDP increases by 8%, while real GDP stays unchanged.",
+                "Real GDP increases by 8%, while nominal GDP remains unchanged.",
+                "Nominal GDP stays unchanged, while real GDP falls by 8%.",
+                "The GDP deflator stays at 100 while real GDP rises by 8%."
+              ],
+              "key": "B",
+              "rationale": "With unchanged physical quantities and 8% higher current prices, nominal GDP rises 8% while real GDP (measured at constant base-year prices) stays unchanged.",
+              "distractorNotes": {
+                "A": "Real GDP values output at fixed base-year prices, so pure inflation does not raise real GDP.",
+                "C": "Reverses the two measures: nominal GDP rises with current prices while real GDP tracks physical volume.",
+                "D": "Higher prices raise nominal GDP by 8%, leaving real output unchanged (0% real change).",
+                "E": "An 8% across-the-board price increase raises the GDP deflator by 8% while real GDP is flat."
+              },
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc14",
+              "prompt": "How does a strong increase in a country's domestic inflation rate relative to its trading partners affect the country's floating currency in foreign exchange markets?",
+              "choices": [
+                "Foreign demand for the currency rises and domestic supply falls, appreciating the currency.",
+                "Only domestic supply shifts left because residents stop buying cheaper foreign imports.",
+                "Foreigners demand more of the currency to pay higher domestic sticker prices, appreciating it.",
+                "Foreign demand for the currency falls and domestic supply rises, depreciating the currency.",
+                "Floating exchange rates ignore inflation differences entirely unless gold is traded."
+              ],
+              "key": "D",
+              "rationale": "Higher domestic inflation erodes price competitiveness: foreigners buy fewer domestic exports (demand for currency shifts left) and domestic buyers buy more cheaper imports (supply of currency shifts right), depreciating the currency.",
+              "distractorNotes": {
+                "A": "Higher relative domestic inflation makes domestic goods LESS price-competitive, weakening currency demand.",
+                "B": "Relatively cheaper foreign imports cause domestic residents to buy MORE imports, shifting currency supply RIGHT.",
+                "C": "Buyers switch away from overpriced goods toward cheaper substitutes abroad, lowering demand for the high-inflation currency.",
+                "E": "Relative price levels and inflation differentials are core shifters of FX demand and supply."
+              },
+              "topics": [
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc15",
+              "prompt": "In the long run, if actual inflation stays persistently above expected inflation because policymakers keep stimulating AD, what happens to the short-run Phillips curve (SRPC)?",
+              "choices": [
+                "SRPC shifts downward and to the left as firms accept smaller nominal margins.",
+                "Vertical LRPC shifts leftward as tight labor markets eliminate frictional search.",
+                "SRPC shifts upward and to the right as expected inflation adjusts upward.",
+                "SRPC remains fixed permanently while unemployment stays below NRU forever.",
+                "SRPC flattens into a horizontal line at 0% inflation."
+              ],
+              "key": "C",
+              "rationale": "When actual inflation persistently exceeds expected inflation, households and firms revise expected inflation upward and negotiate higher nominal wages, shifting SRPC upward/rightward.",
+              "distractorNotes": {
+                "A": "Higher realized inflation raises expected inflation, shifting SRPC UPWARD/rightward, not downward.",
+                "B": "Inflation expectations shift SRPC rather than shifting vertical LRPC.",
+                "D": "Once workers revise inflation expectations upward, SRPC shifts right and unemployment returns to NRU.",
+                "E": "Higher inflation expectations shift the entire SRPC vertically upward without flattening it to 0%."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc16",
+              "prompt": "Two countries have constant opportunity costs. Country X can produce 100 tons of copper or 50 tons of coffee; Country Y can produce 60 tons of copper or 60 tons of coffee. Which trade ratio benefits BOTH countries?",
+              "choices": [
+                "1.5 tons of copper per ton of coffee",
+                "0.75 tons of copper per ton of coffee",
+                "1.0 ton of copper per ton of coffee",
+                "2.0 tons of copper per ton of coffee",
+                "2.5 tons of copper per ton of coffee"
+              ],
+              "key": "A",
+              "rationale": "OC(1 ton coffee): Country X = 100/50 = 2 tons copper; Country Y = 60/60 = 1 ton copper. Mutually beneficial trade requires strictly between 1 and 2 tons of copper per ton of coffee (1.5).",
+              "distractorNotes": {
+                "B": "Falls below Country Y's domestic opportunity cost of 1 ton of copper per ton of coffee, so Y will not export coffee.",
+                "C": "Equals Country Y's domestic opportunity cost, giving Country Y zero gain from trade.",
+                "D": "Equals Country X's domestic opportunity cost (100/50 = 2), giving Country X zero gain from trade.",
+                "E": "Exceeds Country X's domestic cost of 2 tons of copper per ton of coffee, so X prefers producing coffee itself."
+              },
+              "topics": [
+                "MAC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc17",
+              "prompt": "Which component of aggregate demand is MOST directly sensitive to a change in real interest rates triggered by monetary policy?",
+              "choices": [
+                "Federal transfer payments such as Social Security retirement benefits",
+                "Gross private domestic investment (I) in equipment and housing",
+                "Government purchases of routine municipal sanitation and fire services",
+                "Household purchases of essential weekly staple groceries and utilities",
+                "Existing secondhand sales of vintage automobiles between neighbors"
+              ],
+              "key": "B",
+              "rationale": "Business investment in plants, machinery, and new housing (I) — along with credit-financed durable goods — relies heavily on borrowing and opportunity cost of capital, making I the primary interest-rate channel of monetary policy.",
+              "distractorNotes": {
+                "A": "Transfer payments are set by fiscal statute rather than borrowing costs, and transfers do not enter G directly.",
+                "C": "Local public operating budgets respond primarily to tax revenues and legislative budgets rather than interest rates.",
+                "D": "Non-durable necessities are financed out of current income and show low interest-rate sensitivity compared with investment.",
+                "E": "Secondhand sales are excluded from GDP and aggregate demand altogether."
+              },
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS",
+                "MAC.3.AGGREGATE_DEMAND"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc18",
+              "prompt": "Why does the Aggregate Demand curve NOT shift rightward when a favorable drop in crude oil prices lowers the aggregate price level?",
+              "choices": [
+                "Oil price drops always reduce household real wealth and offset lower energy bills.",
+                "Aggregate demand responds only to fiscal tax laws and never to price levels.",
+                "Lower oil prices shift AD leftward simultaneously by shrinking domestic energy stocks.",
+                "Crude oil is excluded from consumer baskets so falling oil prices leave PL unchanged.",
+                "A lower price level moves the economy downward along the existing AD curve."
+              ],
+              "key": "E",
+              "rationale": "A supply-side drop in oil prices shifts SRAS rightward; the resulting lower equilibrium price level induces a downward movement along the existing AD curve rather than shifting AD itself.",
+              "distractorNotes": {
+                "A": "Lower aggregate prices INCREASE real wealth, which causes movement downward along AD rather than shifting AD.",
+                "B": "Quantity of real GDP demanded responds to the price level via movement along AD (wealth, interest-rate, exchange-rate effects).",
+                "C": "Lower input costs shift SRAS right; moving along AD raises equilibrium real GDP as PL falls.",
+                "D": "Lower energy costs shift SRAS right and visibly lower the equilibrium price level along AD."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.AGGREGATE_DEMAND"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc19",
+              "prompt": "If an economy runs a $90 billion Capital and Financial Account surplus under floating exchange rates with zero statistical discrepancy, what must be true of its Current Account?",
+              "choices": [
+                "Its Current Account must also show a surplus of +$90 billion.",
+                "Its Current Account must equal exactly $0 billion.",
+                "Its Current Account must show a deficit of −$90 billion.",
+                "Its exports must exceed its imports by at least $90 billion.",
+                "Its central bank must have sold $90 billion in gold reserves abroad."
+              ],
+              "key": "C",
+              "rationale": "By the Balance of Payments identity CA + CFA = 0 under floating exchange rates, a +$90B CFA surplus corresponds to a −$90B Current Account deficit.",
+              "distractorNotes": {
+                "A": "Under floating exchange rates, CA + CFA = 0, so the two accounts carry equal magnitude and opposite signs.",
+                "B": "If CFA = +$90B and CA = $0, the Balance of Payments would fail to sum to zero.",
+                "D": "A CFA surplus requires a Current Account DEFICIT (typically imports exceeding exports), not an export surplus.",
+                "E": "Under floating exchange rates, private financial inflows finance the offsetting −$90B Current Account deficit automatically."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS",
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            },
+            {
+              "id": "mac-mixed-2-mc20",
+              "prompt": "Suppose a nation expands public preschool and community-college technical apprenticeships across its population. Over the next two decades, which long-run shift captures this investment in human capital?",
+              "choices": [
+                "Only AD shifts rightward while vertical LRAS remains stationary.",
+                "SRPC shifts upward permanently while real GDP per capita falls.",
+                "Vertical LRAS shifts leftward because students temporarily delay factory shifts.",
+                "Vertical LRAS shifts rightward and the PPC shifts outward.",
+                "Only nominal GDP rises while real GDP per capita remains completely unchanged."
+              ],
+              "key": "D",
+              "rationale": "Investments in education and technical apprenticeships raise human capital and labor productivity, shifting vertical LRAS rightward and the PPC outward in the long run.",
+              "distractorNotes": {
+                "A": "Education and skill training permanently expand worker productivity and potential real GDP (LRAS right).",
+                "B": "Higher human capital raises productivity and real GDP per capita rather than causing stagflation.",
+                "C": "Over decades, higher worker skill and productivity clearly expand potential capacity (LRAS right).",
+                "E": "Human capital raises real output per worker, increasing real GDP per capita."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

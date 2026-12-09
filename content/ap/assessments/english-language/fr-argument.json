@@ -1,0 +1,128 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "fr-argument",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Argument Essay (Q3)",
+  "author": "elang-fr-author",
+  "directions": "This Argument workshop contains 2 open-ended AP® Language argument prompts (80 minutes total; 40 minutes each, roughly 6 minutes planning and 34 minutes drafting). Ground every claim in concrete evidence from history, science, civic life, literature, or lived observation—never vague hypotheticals. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Argument Essays",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Spend about 40 minutes on each Argument prompt. Commit to a clear, ideally qualified thesis, support it with specific contrasting evidence, and address the strongest counterargument fairly.",
+          "items": [
+            {
+              "id": "elang-fr-argument-fr1",
+              "type": "ARG",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS",
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION",
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Democratic societies rely simultaneously on public trust in shared institutions—such as courts, scientific agencies, elections, and the press—and on citizens' willingness to question established authority when it errs. Some observers celebrate skepticism as democracy's indispensable safeguard, whereas others warn that pervasive doubt corrodes the civic trust needed to solve collective crises.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay that argues your position on the role of skepticism in strengthening—or undermining—public life. Support your claim with appropriate, specific evidence from your reading, historical or contemporary knowledge, or personal observation.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Takes a defensible, specific—ideally qualified—position on skepticism in public life (for instance, distinguishing evidence-grounded civic inquiry from blanket cynicism) rather than stating vaguely that skepticism has good and bad sides."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Offers topic-relevant examples or general reasoning with minimal development."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Evidence (2 of 4): Introduces concrete historical, scientific, civic, or literary cases rather than generic hypotheticals, though commentary remains uneven or partially developed."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Consistent Commentary (3 of 4): Explains clearly HOW specific cases prove the thesis and advance a cohesive line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Nuanced Evidence & Counterargument (4 of 4): Pairs concrete evidence across distinct domains with thorough causal commentary AND engages a strong counterexample or boundary condition without contradicting the thesis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains genuine intellectual nuance throughout—drawing clear epistemic boundaries between constructive accountability and corrosive nihilism, examining broader democratic stakes, or writing with crisp persuasive style."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Skepticism strengthens democratic public life only when it operates as disciplined, evidence-seeking inquiry bound by shared standards of verification; when skepticism mutates into indiscriminate cynicism toward every institution, it paralyzes collective action and leaves citizens vulnerable to manipulation.\n\nModel Line of Reasoning Outline:\n1. Disciplined Skepticism as Institutional Self-Correction (Science / Public Health): Analyze physician John Snow's 1854 Broad Street cholera investigation—questioning London's reigning miasma consensus through block-by-block mapping rather than rumor—or investigative journalist Ida Tarbell's documented exposure of Standard Oil monopolies. Show how rigorous doubt repaired blind spots because the skeptic accepted transparent, testable standards of proof.\n2. Constitutional & Civic Accountability (History / Law): Examine investigative reporting during the Pentagon Papers or Watergate, where questioning official secrecy compelled democratic oversight without abandoning constitutional courts or journalistic verification.\n3. Concession & Boundary Condition — When Doubt Becomes Corrosive Cynicism: Address the counter-risk seriously using public-health vaccine hesitancy or election-administration distrust, where rejecting verifiable audits and peer-reviewed evidence altogether erodes baseline civic coordination. Conclude that mature citizenship requires cultivating 'calibrated trust': demanding transparent proof from institutions while honoring evidence once established.",
+                  "steps": [
+                    "Check Row A: Did you define a clear boundary or stance rather than writing 'skepticism is sometimes good and sometimes bad'?",
+                    "Check Evidence Specificity: Are your examples concrete named cases (historical, scientific, civic, literary) with specific details rather than 'nowadays people don't trust the media'?",
+                    "Check Counterargument: Did you seriously examine the opposing danger (either blind conformity or paralyzing cynicism) and fold it into your line of reasoning?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elang-fr-argument-fr2",
+              "type": "ARG",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS",
+                "ELANG.3.METHODS_OF_DEVELOPMENT",
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "Modern economies often reward geographic mobility, rapid adaptation, and participation in standardized global networks. Yet writers, ecologists, and civic thinkers increasingly warn that constant uprooting weakens local stewardship, regional craft traditions, and durable neighborly responsibility.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay that argues your position on the value of rootedness in a specific physical place or local tradition in an era of high mobility. Develop your position with specific, well-explained evidence from your reading, observation, or experience.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Establishes a defensible, specific stance on rootedness versus mobility (for example, arguing that deep place-based stewardship fosters ecological and civic responsibility that mobility cannot replicate, while recognizing mobility's liberating necessity for those seeking safety or opportunity)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Connects broadly to themes of community, mobility, or tradition with sparse or generic support."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Evidence (2 of 4): Supplies concrete cases from history, ecology, literature, craft, or lived civic observation, with partial analytical linkage."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Consistent Commentary (3 of 4): Explains consistently HOW concrete cases prove the value—or limits—of rootedness along a coherent progression of ideas."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Nuanced Evidence & Counterargument (4 of 4): Integrates contrasting concrete domains seamlessly and grapples fairly with the strongest objection (such as mobility escaping economic stagnation or parochial exclusion) to fortify the thesis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains complex analysis throughout—distinguishing open, stewardship-minded rootedness from rigid insularity, widening implications in a purposeful conclusion, or displaying resonant rhetorical style."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Although geographic mobility remains an indispensable lifeline for individuals escaping economic hardship or social restriction, deliberate rootedness in a physical place and its living traditions cultivates ecological accountability and civic trust that transient, standardized networks cannot reproduce.\n\nModel Line of Reasoning Outline:\n1. Ecological Stewardship Requires Multi-Year Attention (Ecology / Agriculture): Draw on watershed restoration projects (such as Chesapeake oyster-reef cooperatives or Indigenous controlled-burn forest management in California) showing that caring for soil, rivers, and microclimates depends on long-horizon local observation—people who expect to stay for decades bear the consequences of neglect and reap the fruits of patience.\n2. Living Craft and Civic Mutual Aid (Culture / Community): Examine regional culinary, architectural, or musical traditions (such as Appalachian dry-stone masonry, Japanese woodworking guilds, or neighborhood mutual-aid libraries) where tacit knowledge passes face-to-face across generations and turns anonymous consumers into invested neighbors.\n3. Concession & Qualification — Mobility as Liberation, Not Enemy (History / Literature): Honestly acknowledge why millions—from the Great Migration of Black Americans leaving Jim Crow repression to immigrants and first-generation college students—needed mobility to claim dignity and opportunity. Reconcile the tension by distinguishing coercive immobility or exclusionary parochialism from chosen, welcoming stewardship: even those who move can practice 'portable rootedness' by committing deeply to the watershed, civic life, and neighbors wherever they settle.",
+                  "steps": [
+                    "Check Row A: Does your thesis clearly evaluate the value of rootedness rather than describing mobility neutrally?",
+                    "Check Contrasting Domains: Did you pair at least two distinct arenas (for example, ecological stewardship plus historical migration or local craft)?",
+                    "Check Conclusion: Does your closing paragraph broaden the civic implication instead of repeating paragraph 1 verbatim?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the AP® Comparative Government and Politics Exam runs and how to pace it",
+  "author": "cgov-strategy-author",
+  "summary": "May 2027 five-unit AP® Comparative Government and Politics structure across the six core countries, 55 four-choice multiple-choice questions, four typed free-response archetypes (CON, QA, COMP, ARG), no-calculator policy, raw-points scoring conventions, and working clock checkpoints.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "Exam structure and six core countries",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Effective for May 2027 (checked 2026-12-09), the AP® Comparative Government and Politics Exam lasts 2 hours 30 minutes (150 minutes total) and evaluates five thematic units applied across six core course countries: China, Iran, Mexico, Nigeria, Russia, and the United Kingdom. No calculator and no external reference sheet are permitted on either section."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Comparative Government and Politics Exam format. Source: College Board AP® Comparative Government and Politics exam overview pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Share of exam weight"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "55 four-choice (A–D) items: 3 quantitative sets, 2 secondary-source sets, plus standalone items",
+              "60",
+              "None",
+              "50%"
+            ],
+            [
+              "Section II: Free response",
+              "4 typed items: Q1 Conceptual (4 pts), Q2 Quantitative (5 pts), Q3 Comparative (5 pts), Q4 Argument (5 pts)",
+              "90",
+              "None",
+              "50%"
+            ],
+            [
+              "Whole exam",
+              "55 multiple choice, 4 free response",
+              "150 (2 hr 30 min)",
+              "No calculator on either section",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Published unit weighting ranges and Liminal practice-exam item allocation (55 MC total).",
+          "head": [
+            "Unit",
+            "Title",
+            "Published MC weight",
+            "Liminal practice exam count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Political Systems, Regimes, and Governments",
+              "18–27%",
+              "12 of 55 (21.8%)"
+            ],
+            [
+              "Unit 2",
+              "Political Institutions",
+              "22–33%",
+              "15 of 55 (27.3%)"
+            ],
+            [
+              "Unit 3",
+              "Political Culture and Participation",
+              "11–18%",
+              "8 of 55 (14.5%)"
+            ],
+            [
+              "Unit 4",
+              "Party and Electoral Systems and Citizen Organizations",
+              "13–18%",
+              "9 of 55 (16.4%)"
+            ],
+            [
+              "Unit 5",
+              "Political and Economic Changes and Development",
+              "16–24%",
+              "11 of 55 (20.0%)"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Digital delivery: the actual examination is delivered digitally in College Board's Bluebook app; Liminal practice exams are formatted for clean printed or screen practice.",
+            "No reference sheet: country institutions, regime types, electoral rules, and political-economy facts must be recalled directly; Quantitative Analysis stimuli supply the data chart or table you analyze.",
+            "Raw points only: Liminal tallies Section I out of 55 raw points and Section II out of 19 raw points (4 + 5 + 5 + 5). Practice tallies never convert to 1–5 AP® scores.",
+            "Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and where timing breaks down",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Working clock checkpoints for a 150-minute sitting.",
+          "head": [
+            "Part",
+            "Target pace",
+            "Midpoint check",
+            "Finish line"
+          ],
+          "rows": [
+            [
+              "Section I (55 MC, 60 min)",
+              "~1.05 min per item (~14 items every 15 min)",
+              "Item 28 by 30 min",
+              "Item 55 by 56 min (4 min review)"
+            ],
+            [
+              "Section II Q1: Conceptual Analysis (4 pts)",
+              "15 min total (~3–4 min per part)",
+              "Parts (a)–(b) by 7 min",
+              "Move on strictly at 15 min"
+            ],
+            [
+              "Section II Q2: Quantitative Analysis (5 pts)",
+              "20 min total (3 min chart read + 17 min write)",
+              "Parts (a)–(c) by 11 min",
+              "Move on strictly at 35 min"
+            ],
+            [
+              "Section II Q3: Comparative Analysis (5 pts)",
+              "20 min total (3 min outline + 17 min write)",
+              "Parts (a)–(c) by 46 min",
+              "Move on strictly at 55 min"
+            ],
+            [
+              "Section II Q4: Argument Essay (5 pts)",
+              "35 min total (6 min plan + 26 min write + 3 min check)",
+              "Claim + Country 1 by 73 min",
+              "Finish Country 2 + alternate view by 90 min"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Spending 25 minutes writing paragraph-long essays for Conceptual Analysis (Q1) and leaving barely 20 minutes for the 5-point Argument Essay (Q4).",
+          "fix": "Enforce the 15 / 20 / 20 / 35 minute split across Section II. Concise, exact two-sentence subparts earn full credit on Q1–Q3 while protecting your 35-minute Argument Essay window."
+        },
+        {
+          "type": "trap",
+          "text": "Stalling for four minutes on one unfamiliar country detail in Section I and rushing the final two stimulus sets.",
+          "fix": "Eliminate obviously wrong country attributions, pick your best candidate, flag the item, and return only after finishing Question 55."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Six core countries master comparison guide",
+              "ref": "guide:six-countries-comparison-guide"
+            },
+            {
+              "label": "How to take and log a practice exam",
+              "ref": "guide:practice-exam-method"
+            },
+            {
+              "label": "Multiple-choice strategy guide",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Scientific, Philosophical, and Political Developments (c. 1648–1815)",
+  "author": "eh-review-author",
+  "summary": "Retrieval-first review of AP® European History Unit 4: Scientific Revolution astronomy/anatomy/methods, Enlightenment philosophes and salons, Agricultural Revolution and demographic boom, and the reforms and limits of enlightened absolutism.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these four cold recall checks from memory before reading the tables and models below. Every missed check points straight to the review section you should study."
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Summarize the distinct contributions of Copernicus, Kepler, Galileo, and Isaac Newton to dismantling the Ptolemaic-Aristotelian cosmos.",
+          "hint": "Heliocentrism -> elliptical orbits -> telescope/Jupiter's moons -> universal gravitation.",
+          "answer": "Copernicus proposed a mathematical sun-centered cosmos (1543); Kepler proved planets move in elliptical orbits at varying speeds using Brahe's data; Galileo supplied direct telescopic proof (lunar craters, Jupiter's moons); and Newton's Principia (1687) united earthly and celestial motion under universal gravitation.",
+          "steps": [
+            "Sequence Copernicus -> Kepler -> Galileo -> Newton cleanly.",
+            "Note Newton's synthesis of terrestrial and celestial physics."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Contrast Montesquieu's, Voltaire's, and Rousseau's core prescriptions for reforming eighteenth-century European government and society.",
+          "hint": "Separated branches vs. toleration/enlightened monarchy vs. popular sovereignty/general will.",
+          "answer": "Montesquieu advocated dividing legislative, executive, and judicial powers (modeled on Britain) to check despotism; Voltaire championed civil toleration, press freedom, and deism while favoring strong enlightened monarchs over mobs; Rousseau located sovereignty in the collective citizenry governed by the democratic 'general will.'",
+          "steps": [
+            "Pair Montesquieu -> Spirit of the Laws (separation of powers).",
+            "Pair Voltaire -> toleration, anti-clerical satire, enlightened reform.",
+            "Pair Rousseau -> Social Contract (popular sovereignty & general will)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "Identify three concrete factors that caused Europe's dramatic population expansion across the eighteenth century (1700–1800).",
+          "hint": "Think Columbian crop adoption, crop rotation, and disease/transport changes.",
+          "answer": "Widespread adoption of the high-calorie American potato, four-course crop rotation (clover and turnips restoring soil nitrogen and feeding livestock), and the disappearance of bubonic plague after 1720 alongside improved grain roads sharply reduced famine and epidemic mortality.",
+          "steps": [
+            "Name an agricultural productivity innovation (four-course rotation / enclosure).",
+            "Name a dietary gain (potato) and a mortality reducer (receding plague / grain transport / Jenner's 1796 smallpox vaccine)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u4-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain why historians describe Frederick II of Prussia and Catherine the Great of Russia as selective 'enlightened absolutists' rather than true liberals.",
+          "hint": "Weigh religious/legal reforms against autocracy, noble privilege, and serfdom (including Pugachev's Rebellion).",
+          "answer": "Both rulers courted philosophes, curbed judicial torture, and widened religious toleration to boost administrative efficiency—yet both defended unchecked autocracy, relied on noble officers, partitioned Poland, and preserved or expanded serfdom (especially Catherine after the 1773–1775 Pugachev Rebellion).",
+          "steps": [
+            "Credit their genuine reforms (toleration, legal codification, curbing torture).",
+            "Highlight their strict limits (autocracy intact, serfdom preserved, aggressive expansion)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 4 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "Why did Habsburg Emperor Joseph II's sweeping abolition of serfdom and uniform noble land taxes fail to survive his reign in 1790?",
+          "hint": "Think about how many entrenched estates and ethnic groups he alienated simultaneously.",
+          "answer": "Unlike cautious Frederick II, Joseph II tried to abolish serfdom, tax noble estates, curtail Catholic monasteries, and enforce German administrative uniformity across Hungary and Belgium all at once—sparking noble and provincial revolts that forced his brother Leopold II to rescind most decrees.",
+          "steps": [
+            "Identify Joseph II's unusually radical top-down reforms.",
+            "Explain the aristocratic and Hungarian backlash forcing Leopold II's rollback."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "How did eighteenth-century religious revivals like German Pietism and English Methodism both react against AND coexist with the Enlightenment?",
+          "hint": "Contrast emotional personal faith with cold deism while noting shared emphasis on literacy and social charity.",
+          "answer": "Methodism (John Wesley) and Pietism rejected cool Enlightenment deism and rigid state churches in favor of heartfelt personal conversion and open-air preaching to working people—yet like the Enlightenment, they encouraged individual spiritual responsibility, literacy, and practical charity.",
+          "steps": [
+            "Contrast emotional revivalism against Enlightenment rational deism.",
+            "Note shared emphasis on personal engagement and moral improvement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Empirical science, Enlightenment public sphere, and enlightened absolutists",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Core thinkers, breakthroughs, and state experiments of Unit 4.",
+          "head": [
+            "Domain / Thinker",
+            "Key Work / Contribution",
+            "Broader Historical Impact"
+          ],
+          "rows": [
+            [
+              "Astronomy & Physics",
+              "Copernicus (1543), Kepler (1609), Galileo (1610), Newton (1687)",
+              "Overturned Ptolemaic geocentrism; unified universe under mathematical gravitation"
+            ],
+            [
+              "Method & Anatomy",
+              "Bacon (induction), Descartes (deduction/dualism), Harvey (blood)",
+              "Replaced Aristotelian/Galenic authority with repeatable experiment & academies"
+            ],
+            [
+              "Enlightenment Politics",
+              "Montesquieu (1748), Voltaire (1763), Rousseau (1762), Beccaria (1764)",
+              "Separation of powers, religious toleration/deism, general will, penal reform"
+            ],
+            [
+              "Political Economy & Gender",
+              "Physiocrats, Adam Smith (1776), Mary Wollstonecraft (1792)",
+              "Attacked mercantilism via laissez-faire; demanded equal rational education for women"
+            ],
+            [
+              "Agricultural & Demographic Shift",
+              "Four-course rotation, enclosure, potato, receding plague",
+              "Surging 18th-century population, cottage putting-out industry, urban consumer boom"
+            ],
+            [
+              "Enlightened Absolutism",
+              "Frederick II (Prussia), Joseph II (Austria), Catherine II (Russia)",
+              "Top-down legal/toleration reforms preserving autocracy & (outside Joseph II) serfdom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 4 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming Enlightenment philosophes generally supported democratic republics or full women's equality.",
+          "fix": "Most philosophes (including Voltaire and Montesquieu) distrusted uneducated crowds and favored constitutional or enlightened monarchy, and Rousseau himself advocated separate domestic roles for women—provoking Mary Wollstonecraft's 1792 critique."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing Francis Bacon's inductive method with Rene Descartes's deductive rationalism.",
+          "fix": "Bacon = inductive empiricism (start from observations/experiments -> build general laws); Descartes = deductive rationalism (start from systematic doubt/'Cogito' -> reason geometrically)."
+        },
+        {
+          "type": "model",
+          "prompt": "Model analytical sentence connecting the Scientific Revolution to the Enlightenment:",
+          "text": "By proving that universal natural laws governed the physical cosmos without constant miraculous intervention, Isaac Newton's Principia inspired Enlightenment philosophes to scrutinize absolute monarchy, judicial torture, and mercantilist monopolies through secular empirical reason."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 4 reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Contrast Adam Smith's laissez-faire argument in The Wealth of Nations (1776) with Jean-Baptiste Colbert's seventeenth-century mercantilism.",
+          "answer": "Colbert treated global commerce as a zero-sum battle for finite gold bullion requiring protective tariffs, state monopolies, and guild controls; Adam Smith countered that wealth grows through specialized division of labor and free market competition guided by self-interest ('invisible hand'), limiting government to defense, impartial justice, and essential public works.",
+          "steps": [
+            "Contrast Colbert's zero-sum bullionism/regulation with Smith's productive wealth creation/free competition.",
+            "Note that Smith still retained defense, courts, and basic public works—he was not an anarchist."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test (15 MC + 2 SAQs)",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Unit 5 review: French Revolution & Napoleon",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Mixed set 2 (20 MC)",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

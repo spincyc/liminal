@@ -1,0 +1,146 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions for CA, QA, SCOTUS, and ARG",
+  "author": "usgov-strategy-author",
+  "summary": "How to earn every rubric point across all four AP® U.S. Government free-response archetypes: exact task verbs (Identify, Describe, Explain, Draw a conclusion), naming constitutional mechanisms, avoiding vague civics generalities, and self-scoring honestly.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "four-archetypes",
+      "title": "Four distinct free-response tasks in 100 minutes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II accounts for half of the exam and tests four sharply distinct writing tasks. Every Liminal rubric breaks each question into atomic 1-point rows so you can verify exactly which constitutional link, numerical comparison, case holding, or rebuttal earned credit."
+        },
+        {
+          "type": "text",
+          "text": "Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Side-by-side overview of the four AP® U.S. Government free-response archetypes.",
+          "head": [
+            "Question",
+            "Type",
+            "Points",
+            "Suggested time",
+            "Core demand"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "Concept Application (CA)",
+              "3",
+              "20 min",
+              "Apply political concepts, constitutional powers, and institutional checks directly to a real-world scenario"
+            ],
+            [
+              "Q2",
+              "Quantitative Analysis (QA)",
+              "4",
+              "20 min",
+              "Read exact data from a chart/table/map, describe a trend, draw a conclusion, and link it to a course concept"
+            ],
+            [
+              "Q3",
+              "SCOTUS Comparison (SCOTUS)",
+              "4",
+              "20 min",
+              "Name the shared constitutional clause, compare a non-required case to a required landmark case, and trace an institutional response"
+            ],
+            [
+              "Q4",
+              "Argument Essay (ARG)",
+              "6",
+              "40 min",
+              "Defensible thesis (1) + Evidence from a listed foundational doc & second specific source (3) + Line of reasoning (1) + Counterargument (1)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "task-verbs",
+      "title": "Decode the exact task verbs",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What each AP® U.S. Government prompt verb requires for credit.",
+          "head": [
+            "Task verb",
+            "Minimum needed to earn the point",
+            "Common failure mode"
+          ],
+          "rows": [
+            [
+              "Identify",
+              "Name the exact clause, case, category, or data point cleanly in 1 sentence",
+              "Naming two conflicting concepts hoping one sticks"
+            ],
+            [
+              "Describe",
+              "Give specific characteristics, exact numbers, or relevant factual details from the stimulus",
+              "Giving only a bare one-word label without characterizing the trend or feature"
+            ],
+            [
+              "Explain",
+              "Show HOW or WHY—connect cause to effect using explicit reasoning ('because...', 'therefore...')",
+              "Stopping after a textbook definition without closing the logical loop back to the scenario"
+            ],
+            [
+              "Compare / Contrast",
+              "Explicitly state BOTH cases or groups side by side using comparative phrasing ('similarly', 'whereas')",
+              "Describing only the required case and forgetting to link it explicitly to the non-required case"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Name concrete constitutional mechanisms—never settle for vague civics phrases",
+          "text": "Writing 'Congress checks the president because of checks and balances' earns zero points. Writing 'The Senate checks the president by refusing to confirm a judicial nominee under Article II advice and consent' earns full credit immediately.",
+          "conditions": [
+            "Always name the exact institution (House Appropriations Committee, Senate confirmation, Federal Reserve, state legislature).",
+            "Label subparts (a), (b), (c), (d) visibly on Q1–Q3 so neither you nor a reviewer hunts for your answer."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Skipping the 'closing the loop' sentence on Explain prompts—defining a concept accurately without applying it to the specific actors in the scenario.",
+          "fix": "Follow the 'Define -> Anchor -> Link' rhythm: name the constitutional tool, plug in the exact actors from the stimulus, and finish with a 'because / which causes...' clause."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Concept Application (Q1) workshop guide",
+              "ref": "guide:fr-concept-application"
+            },
+            {
+              "label": "Quantitative Analysis (Q2) workshop guide",
+              "ref": "guide:fr-quantitative-analysis"
+            },
+            {
+              "label": "SCOTUS Comparison (Q3) workshop guide",
+              "ref": "guide:fr-scotus-comparison"
+            },
+            {
+              "label": "Argument Essay (Q4) workshop guide",
+              "ref": "guide:fr-argument-essay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

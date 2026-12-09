@@ -1,0 +1,184 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Securing Networks",
+  "author": "cybersecurity-author",
+  "summary": "Retrieval-first review of Unit 3: CIDR subnetting, DMZ/VLAN segmentation, first-match firewall ACL ordering, wireless/VPN security, intrusion triage, and TLS/DNS protections.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "cyb-review-u3-g1",
+      "alt": "Horizontal segmentation diagram flowing from External through Outer FW (allows 443 to DMZ), DMZ Subnet, Inner FW (blocks direct external inbound), to internal LAN DB.",
+      "caption": "Dual-firewall DMZ isolation separating public hosts from internal databases."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work every check below cold on paper before consulting the summary tables and diagram."
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Compute the usable host counts for `/25`, `/26`, `/27`, and `/28` IPv4 subnets and name the secure replacements for HTTP (80) and Telnet (23).",
+          "hint": "Use 2^(32−prefix) − 2 and recall ports 443 and 22.",
+          "answer": "Using 2^(32 − prefix) − 2: /25 yields 126 usable hosts (2^7 − 2), /26 yields 62 (2^6 − 2), /27 yields 30 (2^5 − 2), and /28 yields 14 (2^4 − 2). The encrypted replacements are HTTPS (TCP port 443) for HTTP (80) and SSH (TCP port 22) for Telnet (23).",
+          "steps": [
+            "Subnet sizing governs address-space boundaries for segmentation, while replacing cleartext services with HTTPS and SSH protects credentials and payloads in transit."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u3-c2",
+          "see": "traps-and-patterns",
+          "prompt": "Explain rule shadowing in a top-down first-match firewall ACL and state how to repair a broad `ALLOW ANY` rule placed above a specific `DENY` rule.",
+          "hint": "Trace which entry matches first when a packet matches both lines.",
+          "answer": "Rule shadowing happens when an earlier broad rule matches packets intended for a narrower rule farther down the table, stopping evaluation before the lower rule is ever reached. Repair it by placing the specific DENY rule above the broader ALLOW rule—or, following least privilege, replacing ALLOW ANY with narrow allow rules for required subnets above a final default-deny rule.",
+          "steps": [
+            "First-match evaluation halts on the earliest matching entry, so specific deny or host rules must precede broader subnet or wildcard entries to take effect."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "Compare a passive NIDS with an inline NIPS and explain why synchronized NTP clocks matter during traffic-log triage.",
+          "hint": "Contrast passive alerting versus active inline blocking.",
+          "answer": "A passive NIDS observes a mirrored copy of network traffic out of band and raises detective alerts without dropping packets, whereas an inline NIPS sits directly in the forwarding path and can actively block or reset malicious flows in real time. Synchronized NTP clocks keep timestamps aligned across firewalls, IDS sensors, DNS servers, and hosts so analysts can reconstruct the true chronological attack sequence.",
+          "steps": [
+            "Passive IDS monitors mirrored traffic for detective alerting while inline IPS blocks malicious flows directly; aligned timestamps enable accurate cross-device correlation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u3-c4",
+          "see": "traps-and-patterns",
+          "prompt": "Contrast WPA3-Enterprise, WPA3-Personal (SAE), and hiding an SSID beacon in terms of wireless authentication strength.",
+          "hint": "Evaluate per-user server verification versus shared passphrases versus obscurity.",
+          "answer": "WPA3-Enterprise offers the strongest authentication by validating unique per-user credentials or certificates through an 802.1X/RADIUS server, supporting individual revocation and auditing. WPA3-Personal uses SAE to protect a shared passphrase against offline dictionary attacks, though every client still shares one secret. Hiding an SSID beacon adds no real authentication or security because probe frames and management traffic still expose the network name to passive sniffers.",
+          "steps": [
+            "WPA3-Enterprise enforces individual credential validation via RADIUS, SAE protects personal handshakes against offline cracking, and hidden SSIDs provide no real secrecy."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "Distinguish what DNSSEC protects versus what DNS over HTTPS (DoH) protects during domain name resolution.",
+          "hint": "Map integrity/authenticity versus confidentiality.",
+          "answer": "DNSSEC protects the integrity and origin authenticity of DNS responses using cryptographic signatures so resolvers can reject forged or poisoned records, while leaving query contents readable on the wire. DNS over HTTPS (DoH) protects query confidentiality and transport integrity by encrypting DNS lookups inside an HTTPS tunnel so local network eavesdroppers cannot see or tamper with domain requests.",
+          "steps": [
+            "DNSSEC signs records to guarantee authenticity and integrity, whereas DoH encrypts lookups in transit to protect query confidentiality from local observers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cyb-review-u3-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Segmentation, zero trust, and encrypted transport",
+          "text": "Place public-facing services in a DMZ, isolate internal user groups and IoT devices into separate VLANs, verify every connection under zero-trust principles, and protect traffic in transit with TLS 1.2/1.3, VPNs, and HSTS."
+        },
+        {
+          "type": "table",
+          "caption": "Common network attacks and primary mitigations.",
+          "head": [
+            "Threat",
+            "Observable signal",
+            "Primary mitigation"
+          ],
+          "rows": [
+            [
+              "Port scanning / brute force",
+              "Sequential SYNs or repeated auth failures",
+              "Default-deny ACLs, rate limiting, MFA"
+            ],
+            [
+              "ARP spoofing / rogue DHCP",
+              "Unexpected LAN gateway redirection",
+              "Dynamic ARP Inspection and DHCP snooping"
+            ],
+            [
+              "SYN flood / reflection DoS",
+              "Half-open TCP queues or spoofed replies",
+              "SYN cookies, rate limiting, upstream scrubbing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-patterns",
+      "title": "Common traps and patterns",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming DNSSEC encrypts DNS queries from local Wi-Fi eavesdroppers.",
+          "fix": "DNSSEC validates integrity via signatures only; use DoH or DoT for query confidentiality."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting to subtract 2 (network and broadcast addresses) when calculating usable IPv4 hosts in a CIDR block.",
+          "fix": "Always compute 2^(32 − prefix) − 2 for standard host subnets."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked conceptual example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An edge ACL places `ALLOW TCP ANY -> DMZ:22` at Rule 2 and `DENY TCP 198.51.100.0/24 -> DMZ:22` at Rule 3. Explain the flaw and fix.",
+          "answer": "Under top-down first-match evaluation, Rule 2 matches all inbound SSH traffic—including packets from 198.51.100.0/24—so Rule 3 is completely shadowed and DMZ SSH remains exposed to the entire internet. Fix: replace Rule 2 with an explicit ALLOW limited strictly to the designated Admin VPN subnet (and keep any host-specific DENY entries above broader ALLOW rules), letting the trailing default-deny rule block all other external SSH sources.",
+          "steps": [
+            "Rule 2 shadows Rule 3 under first-match evaluation, leaving SSH open globally; replacing Rule 2 with an allow strictly for the designated Admin VPN subnet removes the exposure."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Unit 3 test key",
+              "ref": "key:unit-3"
+            },
+            {
+              "label": "Logs and defense reference",
+              "ref": "guide:logs-firewalls-and-defense-reference"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

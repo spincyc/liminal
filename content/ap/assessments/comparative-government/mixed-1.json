@@ -1,0 +1,459 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Institutions, Integrity, and Comparative Patterns",
+  "author": "cgov-mixed-author",
+  "directions": "This mixed multiple-choice set contains 20 questions spanning all five units and all six core countries in 22 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; practice tallies are not AP® scores.",
+  "figures": [
+    {
+      "id": "cgov-mixed-1-f1",
+      "alt": "Bar chart of a Comparative Practice Dataset showing Public-Sector Integrity Index (0–100, higher equals cleaner governance) across six core countries: UK 72, China 42, Mexico 30, Nigeria 25, Iran 24, and Russia 22.",
+      "caption": "Comparative Practice Dataset: Public-Sector Integrity Index across six core countries."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-mixed-1-s1",
+      "title": "Public-Sector Integrity across Six Core Countries",
+      "text": "Comparative governance indices track perceived control of public-sector corruption on a 0–100 scale, where higher scores reflect cleaner bureaucratic enforcement and stronger anti-corruption checks.",
+      "figureIds": [
+        "cgov-mixed-1-f1"
+      ]
+    },
+    {
+      "id": "cgov-mixed-1-s2",
+      "title": "Scholarly Excerpt: Opposition Fragmentation and Electoral Coordination",
+      "text": "Even in systems holding competitive multiparty elections, incumbent governing parties frequently hold a structural advantage when challengers split along regional, personal, or ideological lines. In plurality contests, a cohesive governing party winning a modest plurality can retain office easily against three divided rivals—until opposition leaders overcome coordination barriers to forge a unified national coalition ticket."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-mixed-1-mc01",
+              "prompt": "Based on the Public-Sector Integrity Index bar chart, how many index points separate the United Kingdom from Russia?",
+              "choices": [
+                "30 points",
+                "42 points",
+                "47 points",
+                "50 points"
+              ],
+              "key": "D",
+              "rationale": "The United Kingdom scores 72 and Russia scores 22 on the 0–100 scale, giving a gap of 72 − 22 = 50 points.",
+              "distractorNotes": {
+                "A": "Subtracts China's score (42) from the United Kingdom's score (72) rather than Russia's score.",
+                "B": "Subtracts Mexico's score (30) from the United Kingdom's score (72) instead of Russia's score.",
+                "C": "Subtracts Nigeria's score (25) from the United Kingdom's score (72) rather than Russia's score."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "stimulusId": "cgov-mixed-1-s1"
+            },
+            {
+              "id": "cgov-mixed-1-mc02",
+              "prompt": "Which institutional combination best helps explain why Nigeria (25), Iran (24), and Russia (22) cluster at the bottom of the integrity chart?",
+              "choices": [
+                "Pure proportional legislative rules forbidding executive cabinet oversight.",
+                "Concentrated hydrocarbon rents paired with patronage networks and weak enforcement.",
+                "Strict separation of oil revenues from central government treasuries nationwide.",
+                "Mandatory merit-based civil-service audits overseen by independent opposition judges."
+              ],
+              "key": "B",
+              "rationale": "Heavy rentier oil/gas revenues flowing through state agencies alongside patron-clientelism, prebendalism, or limited judicial accountability increase corruption risks.",
+              "distractorNotes": {
+                "A": "Neither Nigeria nor Iran uses proportional legislative lists, and weak oversight—not PR—drives patronage.",
+                "C": "All three states channel massive oil and gas export revenues directly through central state enterprises and treasuries.",
+                "D": "Transparent merit audits and autonomous courts raise integrity scores rather than depressing them."
+              },
+              "topics": [
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE",
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ],
+              "stimulusId": "cgov-mixed-1-s1"
+            },
+            {
+              "id": "cgov-mixed-1-mc03",
+              "prompt": "Why does China (42) outscore Mexico (30) and Russia (22) on this practice integrity chart despite lacking competitive multiparty elections?",
+              "choices": [
+                "Investigative papers freely audit top CCP family wealth.",
+                "China's independent multiparty parliament routinely impeaches corrupt Politburo members publicly.",
+                "CCP anti-corruption drives punished cadres, though oversight stays internal.",
+                "China eliminated all state-owned enterprises in 2012 to remove bureaucratic procurement."
+              ],
+              "key": "C",
+              "rationale": "High-profile top-down CCDI anti-corruption campaigns curbed overt petty and ministerial graft relative to some peers, even without independent courts or a free press.",
+              "distractorNotes": {
+                "A": "Chinese media operate under strict party supervision rather than independent investigative press freedom.",
+                "B": "China has no multiparty parliament; discipline is enforced internally by the CCP's CCDI and National Supervisory Commission.",
+                "D": "Strategic SOEs remain major economic actors alongside intensified central party discipline."
+              },
+              "topics": [
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ],
+              "stimulusId": "cgov-mixed-1-s1"
+            },
+            {
+              "id": "cgov-mixed-1-mc04",
+              "prompt": "According to the passage, why can fragmented multiparty oppositions struggle to unseat an entrenched governing party even in competitive elections?",
+              "choices": [
+                "Fragmented opposition parties automatically merge under law whenever voter turnout passes 50%.",
+                "Splitting opposition votes lets a cohesive plurality party stay in power.",
+                "Constitutions award bonus executive seats exclusively to whichever opposition bloc finishes third.",
+                "Voters in democracies cannot legally back opposition coalitions."
+              ],
+              "key": "B",
+              "rationale": "In plurality races (such as UK constituencies, Mexico's single-round presidency, or Nigeria's presidential race), a divided opposition splits anti-incumbent votes and hands victory to the largest cohesive bloc.",
+              "distractorNotes": {
+                "A": "Opposition parties rarely merge automatically; ideological and personal rivalries frequently keep them divided.",
+                "C": "Plurality rules reward the largest single vote-getter, penalizing divided opposition fields.",
+                "D": "Voters may freely back opposition coalitions when rival parties coordinate joint tickets."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ],
+              "stimulusId": "cgov-mixed-1-s2"
+            },
+            {
+              "id": "cgov-mixed-1-mc05",
+              "prompt": "Which real-world electoral outcome illustrates the passage's point about opposition coordination?",
+              "choices": [
+                "China's NPC unanimously backing CCP economic plans.",
+                "Nigeria's 2015 APC opposition merger uniting blocs to defeat the PDP.",
+                "Iran's Guardian Council disqualifying reformist contenders prior to Majles registration.",
+                "The UK House of Lords voting to block a House of Commons budget appropriation."
+              ],
+              "key": "B",
+              "rationale": "Several Nigerian opposition parties merged in 2013 to form the All Progressives Congress (APC), overcoming vote-splitting to win Nigeria's first peaceful opposition presidential victory in 2015.",
+              "distractorNotes": {
+                "A": "China does not allow rival opposition parties to merge and defeat the CCP at the polls.",
+                "C": "Pre-election vetting by unelected clerics reflects authoritarian filtering rather than voluntary opposition coalition-building.",
+                "D": "The House of Lords cannot veto Commons money bills and does not reflect electoral opposition mergers."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION",
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION"
+              ],
+              "stimulusId": "cgov-mixed-1-s2"
+            },
+            {
+              "id": "cgov-mixed-1-mc06",
+              "prompt": "Which distinction separates a state's internal sovereignty from its external sovereignty?",
+              "choices": [
+                "Internal sovereignty governs at home; external means foreign recognition.",
+                "Internal sovereignty applies only to federal states; external sovereignty applies only to unitary monarchies.",
+                "Internal requires WTO entry; external requires two chambers.",
+                "Internal sovereignty measures domestic oil output; external sovereignty measures annual merchandise exports."
+              ],
+              "key": "A",
+              "rationale": "Internal sovereignty means holding supreme legal authority inside borders, while external sovereignty means other states recognize the government as independent from foreign control.",
+              "distractorNotes": {
+                "B": "Every recognized state claims both internal domestic supremacy and external legal independence.",
+                "C": "Neither WTO trade accession nor bicameralism defines legal state sovereignty.",
+                "D": "Oil output and merchandise trade are macroeconomic indicators rather than legal sovereignty concepts."
+              },
+              "topics": [
+                "CGOV.1.STATES_NATIONS_REGIMES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc07",
+              "prompt": "How does the United Kingdom's asymmetric devolution treat England compared with Scotland, Wales, and Northern Ireland?",
+              "choices": [
+                "England lacks a separate assembly, so Westminster governs English affairs.",
+                "England runs a federal senate that vetoes Scottish health laws.",
+                "English voters elect twice as many MPs per capita as Scottish voters under statutory weighting.",
+                "England delegates all policing and public schooling to municipal mayors elected outside Westminster."
+              ],
+              "key": "A",
+              "rationale": "Asymmetric devolution granted distinct legislatures to Scotland, Wales, and Northern Ireland while leaving England governed directly by the UK Parliament (sparking the 'West Lothian question').",
+              "distractorNotes": {
+                "B": "The UK has no federal senate, and the Scottish Parliament governs devolved Scottish health services.",
+                "C": "Constituency apportionment aims for roughly comparable populations across UK districts rather than doubling English seats.",
+                "D": "Westminster ministers and Parliament continue setting national education and policing legislation for England."
+              },
+              "topics": [
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc08",
+              "prompt": "Which comparative statement accurately classifies the current regime types of Iran, Mexico, and Russia?",
+              "choices": [
+                "Iran is a federal liberal democracy, whereas Mexico and Russia are unitary military juntas.",
+                "All three are liberal monarchies sharing ceremonial kings.",
+                "Russia and Mexico are single-party communist states, whereas Iran is a federal democracy.",
+                "Iran and Russia are authoritarian regimes, whereas Mexico is an electoral democracy."
+              ],
+              "key": "D",
+              "rationale": "Among the six core countries, the UK, Mexico, and Nigeria are democracies (with varying consolidation), while China, Iran, and Russia are authoritarian regimes.",
+              "distractorNotes": {
+                "A": "Iran is a unitary authoritarian theocracy, and neither Mexico nor Russia is ruled by a military junta.",
+                "B": "None of the three is a parliamentary monarchy, and Iran and Russia are authoritarian regimes.",
+                "C": "Single-party communist rule applies to China; Iran is a unitary authoritarian theocracy."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc09",
+              "prompt": "In the United Kingdom, what constitutional role does the Leader of the Opposition's Shadow Cabinet perform?",
+              "choices": [
+                "Critiquing cabinet ministries and presenting a ready alternative government.",
+                "Approving all civil-service promotions alongside the Prime Minister in joint executive sessions.",
+                "Voting in the House of Lords to block Commons tax bills.",
+                "Appointing UK Supreme Court justices whenever the sitting Prime Minister loses a by-election."
+              ],
+              "key": "A",
+              "rationale": "The Shadow Cabinet mirrors each government ministry, sharpening parliamentary scrutiny and ensuring voters see a coherent alternative cabinet team.",
+              "distractorNotes": {
+                "B": "The Shadow Cabinet holds no executive appointment power and sits strictly in opposition.",
+                "C": "Senior Shadow Cabinet members sit primarily in the House of Commons to debate government ministers directly.",
+                "D": "Judicial appointments occur through an independent commission separate from partisan opposition leaders."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI",
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc10",
+              "prompt": "Which body in Iran holds authority to command the armed forces, appoint the head of state broadcasting, and name six clerical members of the Guardian Council?",
+              "choices": [
+                "The Supreme Leader",
+                "The directly elected President",
+                "The Speaker of the Majles",
+                "The Expediency Council Chair"
+              ],
+              "key": "A",
+              "rationale": "Under Iran's Constitution, the Supreme Leader controls the military/IRGC, state broadcasting, the judiciary chief, and the six clerical jurists on the Guardian Council.",
+              "distractorNotes": {
+                "B": "Iran's President manages cabinet administration and domestic budgets within limits set by the Supreme Leader.",
+                "C": "The Speaker presides over legislative debates in the 290-seat Majles without commanding the military or appointing Guardian Council jurists.",
+                "D": "The Expediency Council advises the Supreme Leader and arbitrates Majles-Guardian Council deadlocks rather than commanding the military."
+              },
+              "topics": [
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc11",
+              "prompt": "Why do comparative scholars describe Russia's Constitutional Court as having limited practical judicial independence today?",
+              "choices": [
+                "Constitutional Court rulings are automatically subject to override by provincial peasant assemblies.",
+                "Russia's Constitution abolished all federal courts in 2020 and delegated legal trials to the State Duma.",
+                "Presidential appointment influence and removal rules deter rulings against major Kremlin priorities.",
+                "Russian judges are appointed solely by opposition parties inside the State Duma."
+              ],
+              "key": "C",
+              "rationale": "Presidential nomination, 2020 powers to initiate judicial dismissal via the Federation Council, and broader authoritarian pressure prevent Russia's courts from checking Kremlin core policies.",
+              "distractorNotes": {
+                "A": "Central presidential authority—not provincial assemblies—constrains Russia's Constitutional Court.",
+                "B": "Russia retains its Constitutional Court and Supreme Court formally, though 2020 amendments expanded presidential removal power via the Federation Council.",
+                "D": "The President nominates Constitutional Court judges for confirmation by the Kremlin-aligned Federation Council."
+              },
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc12",
+              "prompt": "How does political socialization in democratic states like the UK and Mexico typically differ from socialization in China and Iran?",
+              "choices": [
+                "Democratic socialization features diverse, competing media and schools; authoritarian states standardize messaging.",
+                "Democracies prohibit families and churches from discussing politics with school-age children.",
+                "Authoritarian regimes eliminate public schooling entirely to prevent youth from learning history.",
+                "Citizens in democracies never disagree about national identity or economic policy."
+              ],
+              "key": "A",
+              "rationale": "While families, schools, and media socialize citizens everywhere, democracies allow competing narratives whereas authoritarian states actively align curricula and broadcast media with regime ideology.",
+              "distractorNotes": {
+                "B": "Families, religious bodies, schools, and independent media all participate freely in democratic political socialization.",
+                "C": "Authoritarian regimes invest heavily in public schooling specifically to instill patriotic and ideological loyalty.",
+                "D": "Pluralist socialization in democracies fosters open disagreement and partisan competition."
+              },
+              "topics": [
+                "CGOV.3.POLITICAL_CULTURE_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc13",
+              "prompt": "Which cleavage most sharply divides contemporary Mexican politics and economic opportunity?",
+              "choices": [
+                "Linguistic tensions between English-speaking northern provinces and Russian-speaking border cities.",
+                "Sectarian battles between Shia and Sunni clerical armies competing for parliamentary seats.",
+                "Constitutional disputes over hereditary monarchs governing coastal Special Economic Zones.",
+                "The prosperous, export-linked urban north versus poorer, more indigenous southern states."
+              ],
+              "key": "D",
+              "rationale": "Mexico's regional north-south gap—overlapping with urban-rural and mestizo-indigenous inequalities—shapes party coalitions, social-welfare debates, and economic policy.",
+              "distractorNotes": {
+                "A": "Spanish is spoken nationwide alongside diverse indigenous languages concentrated heavily in southern states.",
+                "B": "Shia-Sunni clerical dynamics are irrelevant to predominantly Catholic, constitutionally secular Mexico.",
+                "C": "Mexico is a republic without a monarchy or CCP-style Special Economic Zones."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc14",
+              "prompt": "What role do faith-based religious organizations play inside Nigeria's civil society?",
+              "choices": [
+                "Federal law bans Christian and Muslim charities from running clinics, schools, or voter drives.",
+                "Churches and mosques provide welfare services and civic mobilization while sometimes mirroring regional divides.",
+                "Religious leaders hold reserved veto seats inside the Nigerian Senate over federal budgets.",
+                "All religious groups were merged into one state-run bureau modeled on Iran's Guardian Council."
+              ],
+              "key": "B",
+              "rationale": "In a country with uneven public infrastructure, religious networks serve as vital pillars of Nigerian civil society—delivering community services while also reflecting north-south religious boundaries.",
+              "distractorNotes": {
+                "A": "Religious bodies are major legal providers of schooling, health clinics, and community assistance across Nigeria.",
+                "C": "Nigeria's 109-seat Senate is directly elected without reserved clerical veto seats.",
+                "D": "Nigeria's Constitution forbids a federal state religion and allows autonomous faith organizations."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION",
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc15",
+              "prompt": "How does the use of public referenda in the United Kingdom compare with protest mobilization in Iran?",
+              "choices": [
+                "Both countries require a unanimous vote of regional monarchs to schedule national ballots.",
+                "Iran holds frequent binding national referenda to select the Supreme Leader directly.",
+                "The UK prohibits citizens from marching peacefully whenever Parliament authorizes a referendum.",
+                "UK referenda offer peaceful legal channels for major choices; Iranian dissent often relies on risky street protests."
+              ],
+              "key": "D",
+              "rationale": "Democracies like the UK can channel high-stakes constitutional disputes into regulated referenda (such as 2014 Scotland and 2016 Brexit), whereas closed avenues in Iran push reform demands into high-risk street demonstrations.",
+              "distractorNotes": {
+                "A": "Neither country uses regional monarchs to schedule ballots.",
+                "B": "Iran's Supreme Leader is chosen by the vetted Assembly of Experts, not direct popular referenda.",
+                "C": "Peaceful marches and campaign rallies operate legally alongside UK parliamentary elections and referenda."
+              },
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc16",
+              "prompt": "In a single-member district plurality system like Nigeria's House of Representatives (360 seats), what happens when a candidate wins 34% of votes while three rivals split the remaining 66%?",
+              "choices": [
+                "The seat stays vacant until one candidate crosses a fifty-percent absolute majority.",
+                "The top two finishers automatically advance to a nationwide proportional party-list recount.",
+                "The 34% candidate wins the district seat outright without needing a majority runoff.",
+                "Each of the four candidates shares voting power inside the chamber proportionally to vote share."
+              ],
+              "key": "C",
+              "rationale": "Under SMD plurality (first-past-the-post), whichever candidate receives the largest share of votes in the constituency wins the seat immediately, even well below 50%.",
+              "distractorNotes": {
+                "A": "First-past-the-post requires only a plurality (most votes), not an absolute majority over 50%.",
+                "B": "SMD plurality awards each seat to the first-place finisher in one round without a runoff or PR recount.",
+                "D": "Each single-member constituency elects exactly one representative."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc17",
+              "prompt": "Which contrast accurately distinguishes interest-group pluralism in the UK from state corporatism in China?",
+              "choices": [
+                "Neither country permits business federations to communicate policy views to cabinet ministries.",
+                "The UK licenses one single monopoly union for every industry; China allows unrestricted rival labor strikes.",
+                "UK groups compete freely; China charters peak federations under CCP control.",
+                "Both systems bar trade unions from endorsing economic proposals or meeting legislators."
+              ],
+              "key": "C",
+              "rationale": "Pluralism lets autonomous groups compete freely to influence policy (UK), while state corporatism channels groups into state-chartered peak bodies supervised by the ruling party (China).",
+              "distractorNotes": {
+                "A": "Business chambers engage policymakers in both systems—autonomously in the UK and within party-supervised channels in China.",
+                "B": "Reverses the two countries: China relies on the state-chartered ACFTU, while the UK features pluralist unions and lobbies.",
+                "D": "UK trade unions actively lobby MPs and hold historic institutional ties to the Labour Party."
+              },
+              "topics": [
+                "CGOV.4.PLURALISM_CORPORATISM"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc18",
+              "prompt": "Why did China's 1978 Household Responsibility System represent a pivotal first step in economic liberalization?",
+              "choices": [
+                "It merged all private family farms into centralized state grain factories run by foreign banks.",
+                "Letting farms sell surplus crops on open markets lifted rural output fast.",
+                "It ended all agricultural production in China so coastal cities could import grain from Europe.",
+                "It created direct multiparty elections for provincial agricultural governors across China."
+              ],
+              "key": "B",
+              "rationale": "By leasing collective land to families and letting households keep profits above state grain quotas, the Household Responsibility System sparked surging rural productivity and early market growth.",
+              "distractorNotes": {
+                "A": "The Household Responsibility System dismantled Mao-era communes and restored family farming incentives.",
+                "C": "Agricultural yields surged dramatically after family market incentives replaced collective communes.",
+                "D": "Deng's reforms liberalized economic production incentives while preserving CCP political authority."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc19",
+              "prompt": "How does rapid population aging in China differ in policy urgency from Nigeria's population structure?",
+              "choices": [
+                "Both countries have identical median ages above forty-five requiring urgent nursing-home expansion.",
+                "China faces a massive youth bulge under age 25, while Nigeria confronts severe elderly depopulation.",
+                "China faces rising pension strain; Nigeria needs jobs for young cohorts.",
+                "Neither country experiences rural-to-urban migration affecting municipal infrastructure budgets."
+              ],
+              "key": "C",
+              "rationale": "Divergent demographic curves drive opposite fiscal priorities: aging China focuses on pensions, eldercare, and automation, whereas youthful Nigeria prioritizes education, infrastructure, and formal job creation.",
+              "distractorNotes": {
+                "A": "Nigeria's median age is under twenty, contrasting sharply with China's aging demographic profile.",
+                "B": "Reverses the two countries: Nigeria has a massive youth bulge (~62% under 25), whereas China is aging rapidly.",
+                "D": "Both China and Nigeria have undergone dramatic rural-to-urban migration over recent decades."
+              },
+              "topics": [
+                "CGOV.5.DEMOGRAPHIC_URBAN_SHIFTS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-1-mc20",
+              "prompt": "How did replacing NAFTA with the United States–Mexico–Canada Agreement (USMCA) in 2020 affect Mexico's domestic labor and trade policy?",
+              "choices": [
+                "USMCA transferred ownership of PEMEX directly to a joint Canadian-US energy commission.",
+                "USMCA dissolved Mexico's trade with the United States and erected fifty-percent border tariffs.",
+                "USMCA required Mexico to adopt the US dollar and abolish its independent central bank.",
+                "USMCA kept North American tariff-free trade while adding stricter auto-wage and union-democracy rules."
+              ],
+              "key": "D",
+              "rationale": "USMCA preserved regional market access vital to Mexican manufacturing while introducing rapid-response labor enforcement and higher regional wage-content rules—illustrating supranational policy influence.",
+              "distractorNotes": {
+                "A": "Mexico retained sovereign ownership of its petroleum reserves and state enterprise PEMEX.",
+                "B": "USMCA preserved duty-free regional commerce across North America with updated rules of origin.",
+                "C": "Mexico kept the Mexican peso and the autonomous Bank of Mexico."
+              },
+              "topics": [
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

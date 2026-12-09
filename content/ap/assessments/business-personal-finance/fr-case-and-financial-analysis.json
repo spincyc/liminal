@@ -1,0 +1,326 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "fr-case-and-financial-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Business & Personal Finance Case Analysis (CASE)",
+  "author": "bpf-author",
+  "directions": "This workshop practises Business and Personal Finance Case Analysis (CASE) free-response questions with 3 original 8-point prompts paced at 21 minutes each (63 minutes total; work one prompt per sitting and score immediately against the rubric). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted; no formula sheet is supplied. Show every formula setup and intermediate calculation clearly. Raw points are practice tallies only and do not convert to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-fr-case-and-financial-analysis-f1",
+      "alt": "Monthly break-even coordinate graph for Cobalt Audio Earbuds comparing Manual vs. Automated cost structures across 0 to 1400 Monthly Units Sold and $0 to $70k Dollars. Solid Total Revenue ($50/unit) intersects dashed Manual Total Cost (FC $15,000, VC $30) at (750, $37,500) and dotted Automated Total Cost (FC $24,000, VC $20) at (800, $40,000); the two cost lines cross at 900 units.",
+      "caption": "Cobalt Audio Earbuds break-even comparison of Manual versus Automated assembly (Question 1)."
+    },
+    {
+      "id": "bpf-fr-case-and-financial-analysis-f2",
+      "alt": "Grouped vertical bar chart for RiverBend Kayaks comparing weekly capacity in Kayaks per Week from 0 to 100 before versus after cross-training across four stations: Hull Molding (80 vs. 80), Trimming (65 vs. 65), Outfitting (45 vs. 65), and Quality Check (75 vs. 70).",
+      "caption": "RiverBend Kayaks workstation weekly capacity before and after cross-training (Question 3)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response — Case Analysis",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "CASE Workshop (Calculator allowed)",
+          "minutes": 63,
+          "calculator": "four-function",
+          "directions": "Answer all parts of each 8-point Case Analysis question (suggested pace: 21 minutes per question). Connect every recommendation directly to calculated ratios, margins, or operational constraints.",
+          "items": [
+            {
+              "id": "bpf-fr-case-and-financial-analysis-fr1",
+              "type": "CASE",
+              "prompt": "Cobalt Audio sells wired studio monitor earbuds for $50 per pair. Currently Cobalt uses Manual Assembly ($15,000/month fixed overhead, $30/unit variable cost). Management is evaluating leasing an Automated Assembly Line ($24,000/month fixed overhead, $20/unit variable cost), shown together on the break-even graph. Marketing expects steady sales of 1,200 pairs/month during strong quarters, though slow seasonal months can dip to 600 pairs/month.",
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Verify from the exhibit and graph (i) the unit contribution margin and monthly break-even quantity for Manual Assembly, and (ii) the unit contribution margin and monthly break-even quantity for Automated Assembly.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Manual CM = $50 − $30 = $20/unit and BEQ = $15,000 / $20 = 750 units/month ($37,500 break-even revenue)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Automated CM = $50 − $20 = $30/unit and BEQ = $24,000 / $30 = 800 units/month ($40,000 break-even revenue)."
+                    }
+                  ],
+                  "answer": "Manual Assembly has a $20 contribution margin and 750-unit break-even; Automated Assembly has a $30 contribution margin and 800-unit break-even.",
+                  "steps": [
+                    "Manual: CM = $50 − $30 = $20 → BEQ = $15,000 / $20 = 750 pairs.",
+                    "Automated: CM = $50 − $20 = $30 → BEQ = $24,000 / $30 = 800 pairs."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Find the exact monthly indifference quantity Q where Manual Assembly and Automated Assembly yield the exact same total cost and operating profit. Show the algebraic setup.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Sets total costs equal: $15,000 + $30Q = $24,000 + $20Q (or equates profits $20Q − $15,000 = $30Q − $24,000)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Solves $10Q = $9,000 → Q = 900 pairs/month (where both options earn $3,000 operating profit)."
+                    }
+                  ],
+                  "answer": "The indifference volume is 900 pairs/month (where both options incur $42,000 total cost and earn $3,000 profit).",
+                  "steps": [
+                    "$15,000 + $30Q = $24,000 + $20Q → $10Q = $9,000 → Q = 900 units/month.",
+                    "Above 900 units, Automated earns $10 more per extra pair; below 900 units, Manual loses less or earns more."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Compute monthly operating profit or loss under BOTH assembly structures at (i) peak volume of 1,200 pairs/month and (ii) slow-season volume of 600 pairs/month.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "At 1,200 pairs: Manual profit = (1,200 × $20) − $15,000 = $9,000; Automated profit = (1,200 × $30) − $24,000 = $12,000 (+$3,000 advantage)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "At 600 pairs: Manual loss = (600 × $20) − $15,000 = −$3,000; Automated loss = (600 × $30) − $24,000 = −$6,000 ($3,000 deeper loss)."
+                    }
+                  ],
+                  "answer": "At 1,200 pairs/month, Automated earns $12,000 vs. Manual's $9,000. At 600 pairs/month, Automated loses −$6,000 vs. Manual's −$3,000.",
+                  "steps": [
+                    "1,200 units: Manual $24,000 − $15,000 = $9,000; Automated $36,000 − $24,000 = $12,000.",
+                    "600 units: Manual $12,000 − $15,000 = −$3,000; Automated $18,000 − $24,000 = −$6,000."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain the operating-leverage trade-off shown by your Part (c) results and recommend what demand condition Cobalt Audio must validate before signing a multi-year automated equipment lease.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains operating leverage: higher fixed cost / lower variable cost (Automated) amplifies profits above 900 units (+$3,000 at 1,200 units) but doubles losses below break-even (−$6,000 vs. −$3,000 at 600 units)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a concrete validation condition before signing the lease (e.g., confirm sustainable average demand comfortably above 900 units/month through signed retail/B2B purchase orders or repeat DTC history, and confirm working-capital cash reserves can survive slow 600-unit months)."
+                    }
+                  ],
+                  "answer": "Automated Assembly increases operating leverage: its $30 unit contribution generates $3,000 more profit in 1,200-unit months, yet its $24,000 fixed burden doubles losses (−$6,000 vs. −$3,000) during 600-unit slumps. Cobalt should stay Manual until multi-quarter sales data or binding B2B studio-retail contracts prove average monthly volume will reliably exceed the 900-unit indifference point while cash reserves cover slow months.",
+                  "steps": [
+                    "Connect higher fixed costs + higher CM to greater profit upside AND greater downside risk.",
+                    "Tie lease approval to validated demand > 900 units/month and liquidity buffers."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-fr-case-and-financial-analysis-f1"
+              ]
+            },
+            {
+              "id": "bpf-fr-case-and-financial-analysis-fr2",
+              "type": "CASE",
+              "prompt": "Mateo owns BrightLeaf Landscape Supply (an LLC) and wants to improve his personal debt health while evaluating a $36,000 flatbed delivery truck for the business.\n\n| Mateo's Personal Profile | Amount | BrightLeaf Annual Financials | Amount |\n| --- | --- | --- | --- |\n| Monthly gross salary | $5,400 | Revenue | $450,000 |\n| Monthly recurring debt payments | $1,080 | Cost of Goods Sold (COGS) | $270,000 |\n| Personal credit card balance & APR | $5,000 at 18.0% APR | Operating Expenses (incl. $18,000 depr.) | $126,000 |\n| | | Interest Expense / Income Tax | $9,000 / $9,000 |\n| | | Current Assets / Current Liabilities | $108,000 / $60,000 |\n| | | Total Assets / Total Liabilities | $270,000 / $150,000 |\n| | | Working-Capital Changes (AR / Inv / AP) | +$16,000 / +$8,000 / +$6,000 |",
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Compute Mateo's personal Debt-to-Income (DTI) ratio and the Month 1 interest charge on his $5,000 credit card at 18.0% APR. State one action Mateo can take to cut personal borrowing costs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes DTI = $1,080 / $5,400 = 20.0% and Month 1 card interest = $5,000 × (0.18 / 12) = $5,000 × 0.015 = $75.00."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recommends a concrete cost-cutting action (e.g., use Debt Avalanche to direct surplus personal cash toward the 18% card above minimums, stop new revolving charges, or transfer to a lower-APR installment payoff plan)."
+                    }
+                  ],
+                  "answer": "Mateo's DTI is 20.0% ($1,080 / $5,400) and Month 1 credit card interest is $75.00. Directing extra personal budget dollars onto the 18% APR card first (Debt Avalanche) eliminates high compounding interest and lowers credit utilization.",
+                  "steps": [
+                    "DTI = $1,080 / $5,400 = 20.0%.",
+                    "Month 1 interest = $5,000 × (18% / 12) = $75.00."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "From BrightLeaf's annual statements, compute (i) Gross Profit Margin, (ii) Net Income, (iii) Net Profit Margin, and (iv) Owner's Equity.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Gross Profit = $450k − $270k = $180k (40.0% GM), Net Income = $180k − $126k − $9k − $9k = $36,000, and Net Profit Margin = $36k / $450k = 8.0%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Owner's Equity = $270,000 − $150,000 = $120,000."
+                    }
+                  ],
+                  "answer": "Gross Profit Margin is 40.0%, Net Income is $36,000, Net Profit Margin is 8.0%, and Owner's Equity is $120,000.",
+                  "steps": [
+                    "Gross Profit = $180k → GM = 40.0%; Net Income = $180k − $126k − $9k − $9k = $36k → NM = 8.0%.",
+                    "Owner's Equity = $270k − $150k = $120,000."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate BrightLeaf's (i) Current Ratio, (ii) Debt-to-Equity Ratio, (iii) Return on Equity (ROE), and (iv) Operating Cash Flow.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Current Ratio = $108k / $60k = 1.80, Debt-to-Equity = $150k / $120k = 1.25, and ROE = $36k / $120k = 30.0%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Operating Cash Flow = $36,000 + $18,000 − $16,000 − $8,000 + $6,000 = $36,000."
+                    }
+                  ],
+                  "answer": "Current Ratio is 1.80, Debt-to-Equity is 1.25, ROE is 30.0%, and Operating Cash Flow is $36,000.",
+                  "steps": [
+                    "Current Ratio = $108k / $60k = 1.80; D/E = $150k / $120k = 1.25; ROE = $36k / $120k = 30.0%.",
+                    "OCF = $36k NI + $18k Depr − $16k ΔAR − $8k ΔInv + $6k ΔAP = $36,000."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "To acquire the $36,000 flatbed truck, BrightLeaf compares a 7.5% commercial truck loan against selling 20% LLC equity for $36,000. Recommend one financing option using BrightLeaf's ratios and cash flow.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends the 7.5% truck loan supported by explicit math: post-loan D/E stays manageable at $186k / $120k = 1.55, healthy Current Ratio (1.80) and $36,000 OCF easily service $2,700 Year 1 interest plus principal, and borrowing retains 100% of a high-ROE (30%) business."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contrasts equity dilution clearly: giving away 20% of $36,000 Net Income ($7,200/year permanently) costs nearly triple the loan's annual interest, though equity would avoid fixed payments during slow winter months."
+                    }
+                  ],
+                  "answer": "Recommend the 7.5% commercial truck loan. BrightLeaf's healthy 1.80 Current Ratio, $36,000 Operating Cash Flow, and manageable post-loan Debt-to-Equity (1.55) comfortably handle ~$2,700 in Year 1 tax-deductible interest plus principal—whereas selling 20% equity would surrender $7,200/year of current Net Income permanently (and even more as BrightLeaf grows at 30% ROE).",
+                  "steps": [
+                    "Check post-loan leverage: $186k / $120k = 1.55 D/E; Year 1 interest = $36,000 × 7.5% = $2,700.",
+                    "Contrast against permanently yielding 20% of $36,000+ earnings ($7,200+/yr)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bpf-fr-case-and-financial-analysis-fr3",
+              "type": "CASE",
+              "prompt": "RiverBend Kayaks manufactures composite touring kayaks across four sequential plant stations shown in the grouped bar chart: Hull Molding, Trimming, Outfitting, and Quality Check. Management cross-trained one Quality Check technician to assist Outfitting, shifting weekly capacities from (80, 65, 45, 75) to (80, 65, 65, 70) kayaks/week. Additional supply-chain data appear below:\n\n| Supply-Chain Exhibit | Value |\n| --- | --- |\n| Weekly fiberglass resin usage | 12 drums / week |\n| Primary resin supplier delivery lead time | 3 weeks |\n| Policy safety stock for fiberglass resin | 14 drums |\n| Single-source resin price (600 drums/yr) vs. Dual-source blended price | $240/drum single vs. $252/drum dual |\n| Estimated annual single-source chemical-plant outage risk | 18% probability; $60,000 assembly-halt loss |",
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY",
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR",
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.4.PROJECT_RISK_CONTINGENCY",
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the RiverBend Kayaks capacity bar chart, identify (i) the original bottleneck and weekly plant output, (ii) the new bottleneck and weekly plant output after cross-training, and (iii) the percentage increase in total weekly kayak output.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Outfitting (45 kayaks/wk) as original bottleneck and Trimming/Outfitting tied at 65 kayaks/wk as the new bottleneck after cross-training."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates percentage output increase = (65 − 45) / 45 = 20 / 45 = 44.4% (note: sacrificing 5 units at non-bottleneck QC lifted entire plant output by 20 kayaks/wk)."
+                    }
+                  ],
+                  "answer": "Original bottleneck was Outfitting at 45 kayaks/week. After cross-training, Trimming and Outfitting tie as the new bottleneck at 65 kayaks/week, raising total plant output by 44.4% (+20 kayaks/week).",
+                  "steps": [
+                    "Original min(80, 65, 45, 75) = 45 kayaks/week; New min(80, 65, 65, 70) = 65 kayaks/week.",
+                    "Gain = (65 − 45) / 45 = 44.4%."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate RiverBend's Reorder Point (ROP) for fiberglass resin drums, and explain what happens to safety stock if a storm delays one resin truck by 1 full week.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates ROP = (12 drums/week × 3 weeks) + 14 safety stock = 36 + 14 = 50 drums."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a 1-week delay consumes 12 of the 14 safety-stock drums, leaving 2 drums remaining when the delayed truck arrives so assembly avoids a shutdown."
+                    }
+                  ],
+                  "answer": "The Reorder Point is 50 drums. If a truck runs 1 week late (consuming 12 extra drums), the 14-drum safety stock covers the delay and leaves 2 drums on hand—preventing a costly production halt.",
+                  "steps": [
+                    "ROP = (12 × 3) + 14 = 50 drums.",
+                    "4-week usage during delay = 48 drums ≤ 50 ROP → 2 drums left in safety buffer."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the annual cost premium of dual-sourcing resin versus the expected annual outage loss under single-sourcing, and recommend which sourcing strategy RiverBend should choose.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes dual-source annual premium = ($252 − $240) × 600 = $12 × 600 = $7,200/year."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes expected single-source outage loss = 0.18 × $60,000 = $10,800/year and recommends dual-sourcing because paying $7,200 saves $3,600/year in expected cost while preventing catastrophic plant stoppages."
+                    }
+                  ],
+                  "answer": "Recommend dual-sourcing resin. The $7,200 annual premium ($12 × 600 drums) is $3,600 cheaper than the $10,800 expected annual outage loss (18% × $60,000) of relying on one chemical plant.",
+                  "steps": [
+                    "Dual-source premium = $12 × 600 = $7,200/year.",
+                    "Expected single-source loss = 0.18 × $60,000 = $10,800/year → net expected savings $3,600/year."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Because moving a technician out of Quality Check lowered QC capacity from 75 to 70 kayaks/week (just 5 kayaks above the new 65/week pace), name two KPIs RiverBend should monitor weekly to ensure higher volume does not hurt kayak quality or customer satisfaction.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names a quality/defect KPI (e.g., First-Pass Hull/Outfitting Defect Rate or Warranty Return Rate) detecting whether hurried outfitting or strained QC lets defects slip through."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Names a second distinct operational KPI (e.g., QC Station Utilization / Queue Backlog as QC runs at 65/70 = 92.9% utilization, or On-Time Dealer Delivery Rate) explaining how management intervenes early."
+                    }
+                  ],
+                  "answer": "First, track First-Pass Outfitting & QC Defect Rate (% of kayaks requiring hull/seat rework) to verify cross-training and faster outfitting do not erode craftsmanship. Second, monitor Quality Check Utilization & Queue Backlog (currently 65/70 = 92.9% utilized) so supervisors add overtime or training before QC stalls dealer deliveries.",
+                  "steps": [
+                    "Monitor defect/rework rates to protect quality during the +44.4% output jump.",
+                    "Monitor QC utilization (92.9%) to spot emerging bottlenecks early."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-fr-case-and-financial-analysis-f2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

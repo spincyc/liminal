@@ -1,0 +1,193 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for Reading and Writing passages",
+  "author": "elang-strategy-author",
+  "summary": "Systematic methods for Section I of the AP® English Language Exam: mapping nonfiction passages on the first read, switching cleanly into editor mode for numbered-sentence Writing drafts, diagnosing the four classic distractor traps, and knowing when quick heuristics fail.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "reading-passages",
+      "title": "Reading passages: read for moves, not just facts",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Roughly half of Section I (23 to 25 questions across two passages) asks you to read published nonfiction rhetorically. Do not memorize trivia or highlight every memorable sentence. Instead, finish your first read with a crisp mental map of what each paragraph DOES in the writer's argument."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the brief italicized or bracketed context line first: author, date, occasion, and venue immediately constrain the audience and tone.",
+            "Summarize each paragraph's rhetorical function in 3 to 5 words in the margin (for example: 'concedes objection', 'contrasts two views', 'pivots to personal anecdote', 'broadens civic stake').",
+            "Mark every shift word ('yet', 'however', 'but', 'nevertheless', 'on the contrary') — AP Language questions concentrate heavily around tonal pivots and qualified claims.",
+            "Predict the answer in your own plain words BEFORE reading choices A through D so plausible-sounding distractors cannot hijack your interpretation."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Always verify scope and tone against the exact cited lines",
+          "text": "When a stem points to a specific sentence or paragraph, read at least two sentences before and two sentences after it. Writers routinely state an opponent's position in one sentence and undercut it in the next; reading the cited clause in isolation produces false reversals.",
+          "conditions": [
+            "Watch for free indirect discourse and ironic concession in 18th- and 19th-century essays (such as Wollstonecraft, Mill, or Thoreau): an author may ventriloquize a critic before dismantling that view.",
+            "Never assume a dramatic metaphor means the author's overall tone is hostile; check whether the surrounding prose is earnest, reflective, or satiric."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-multiple-choice-methods-c1",
+          "prompt": "A nonfiction author writes in paragraph 2: 'Practical critics insist that studying astronomy puts no bread on the table, and indeed a telescope never harvested a single bushel of wheat. Yet the very calendars that govern planting owe their precision to stargazers who asked impractical questions.' A student picks a choice saying the author 'agrees with practical critics that astronomy lacks tangible utility.' What reading error caused this miss?",
+          "hint": "Look at the word 'Yet' and distinguish a temporary concession from the author's controlling claim.",
+          "answer": "The student mistook a strategic concession (a telescope does not literally harvest wheat) for the author's main stance, ignoring the pivot ('Yet') that refutes the critics by showing astronomy's foundational role in agricultural calendars.",
+          "steps": [
+            "Identify the shift word 'Yet', which marks the transition from concession to rebuttal.",
+            "Verify the author's controlling claim across the whole pair of sentences rather than stopping at the conceded premise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-passages",
+      "title": "Writing passages: read like a purposeful editor",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The remaining 20 to 22 questions across three passages present early-stage drafts with numbered sentences ([1], [2], [3]...). Here you are not analyzing a polished masterwork; you are deciding which thesis revision, transition, evidence insertion, sentence placement, or phrasing edit best serves a stated rhetorical goal."
+        },
+        {
+          "type": "table",
+          "caption": "High-frequency Writing-question types and the exact test for each.",
+          "head": [
+            "Question type",
+            "What the stem asks",
+            "Decision rule"
+          ],
+          "rows": [
+            [
+              "Add, keep, or delete",
+              "Should the writer add or delete sentence X?",
+              "Check the stated rhetorical goal and immediate paragraph focus. Even a true, interesting fact must be deleted if it derails the paragraph's claim or repeats prior phrasing."
+            ],
+            [
+              "Sentence placement",
+              "Where should sentence N be placed?",
+              "Track pronoun antecedents ('this policy', 'such shifts'), chronological cues, and old-to-new information bridges between neighboring sentences."
+            ],
+            [
+              "Transition & cohesion",
+              "Which opening phrase best connects paragraph 2 to paragraph 3?",
+              "Read the final claim of the previous paragraph and the main claim of the new paragraph first; pick the connector that accurately names their relationship (contrast, causation, extension, concession)."
+            ],
+            [
+              "Thesis & audience framing",
+              "Which version of sentence 3 best establishes the writer's line of reasoning?",
+              "Verify that the thesis accounts for ALL major body paragraphs in the draft—not just paragraph 2—and matches the audience's register."
+            ],
+            [
+              "Style, syntax & concision",
+              "Which revision best combines sentences 6 and 7 for emphasis?",
+              "Eliminate wordiness, dangling modifiers, and faulty parallelism first, then check which clause deserves main-clause emphasis vs. subordination."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Choosing the longest or most formally worded option on a Writing question because it 'sounds academic,' even when it bloats a crisp sentence or shifts the tone into stiff jargon.",
+          "fix": "AP Language favors precision, active verbs, and register matched to the draft's audience. Eliminate choices with redundant pairs ('basic fundamentals', 'each and every'), vague passive constructions, or mismatched slang/bureaucratese."
+        },
+        {
+          "type": "check",
+          "id": "elang-multiple-choice-methods-c2",
+          "prompt": "A draft argues that neighborhood seed libraries protect regional crop biodiversity. In paragraph 3 (which explains how local gardeners adapt seeds to microclimates), the writer considers adding: 'The world's largest commercial seed vault sits inside an Arctic permafrost mountain in Svalbard, Norway, storing over a million samples.' Should the writer add this sentence here?",
+          "hint": "Test the proposed sentence against paragraph 3's specific focus—local microclimate adaptation—rather than asking whether the fact is true or interesting.",
+          "answer": "No — although the Svalbard fact is accurate and seed-related, it shifts focus from local neighborhood microclimate adaptation to a centralized global freezer, interrupting paragraph 3's line of reasoning.",
+          "steps": [
+            "Check topic alignment: paragraph 3 focuses on decentralized local adaptation by community gardeners.",
+            "A tangentially related global trivia fact weakens paragraph cohesion unless explicitly framed as a contrast to local seed sharing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-patterns",
+      "title": "Diagnosing the four classic distractor patterns",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Four recurring AP® English Language distractor patterns and how to spot them fast.",
+          "head": [
+            "Distractor type",
+            "How it traps readers",
+            "Elimination check"
+          ],
+          "rows": [
+            [
+              "Half-right, half-wrong",
+              "First half accurately quotes or paraphrases the text; second half slips in an unsupported motive or extreme claim.",
+              "Verify EVERY clause of a choice—especially the second half after 'in order to', 'because', or 'while'."
+            ],
+            [
+              "Extreme or absolute tone",
+              "Uses 'entirely', 'solely', 'scornful', 'unconditional', or 'condemns without exception' when the writer is qualified.",
+              "Match the intensity of the answer's adjective to the actual passage. Most nonfiction prose is measured rather than absolute."
+            ],
+            [
+              "Misattributed voice (reversal)",
+              "Attributes an opponent's claim or an outdated assumption to the author.",
+              "Ask: WHO holds this view in the passage—the author, a quoted source, or a hypothetical critic?"
+            ],
+            [
+              "True elsewhere, wrong scope",
+              "Describes something true in paragraph 4 when the stem asks for the function of paragraph 1, or describes a single detail as the passage's primary purpose.",
+              "Re-read the exact target of the stem ('primarily', 'in the second paragraph', 'in sentence 8') before finalizing."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "When quick elimination heuristics fail",
+          "text": "Never blindly cross out a choice solely because it is short, long, or contains a strong word like 'never' or 'completely.' On rare passages—such as Douglass condemning slavery or Mill denying any legitimate right to censor dissent—the author genuinely takes an uncompromising moral stance.",
+          "conditions": [
+            "Always judge extreme language against the actual text, not by mechanical keyword bans.",
+            "Likewise, never pick a choice simply because it uses technical rhetorical vocabulary ('anaphora', 'synecdoche') unless that device actually appears in the cited lines and serves the stated function."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-multiple-choice-methods-c3",
+          "prompt": "In a Reading question about a speaker's tone toward a city council's budget delay, you narrow choices down to: (i) 'measured skepticism tempered by procedural respect' and (ii) 'unrelenting hostility toward municipal governance as a whole.' Suppose the speaker criticizes the council's six-month delay sharply while praising the clerks' transparent audits. Which choice fits, and which distractor pattern eliminates the other?",
+          "hint": "Check both scope ('municipal governance as a whole') and intensity ('unrelenting hostility').",
+          "answer": "Choice (i) fits because the speaker pairs criticism of the delay with praise for the clerks' audits; choice (ii) commits both the extreme-tone and overbroad-scope distractor errors.",
+          "steps": [
+            "The speaker's praise for transparent audits directly disproves 'unrelenting hostility'.",
+            "Targeting one six-month delay does not attack 'municipal governance as a whole'."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Exam format and pacing checkpoints",
+              "ref": "guide:exam-format"
+            },
+            {
+              "label": "Unit 1 review: Rhetorical Situation",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 3 review: Reasoning and Organization",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Practise Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

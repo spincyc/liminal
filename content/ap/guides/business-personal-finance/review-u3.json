@@ -1,0 +1,234 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Personal Saving & Borrowing and Business Finance & Accounting",
+  "author": "bpf-author",
+  "summary": "A retrieval-first review of Unit 3—the heaviest assessed unit (25–35% of Section I). Drill personal budgeting, compounding, credit/loans, three-statement accounting, working capital, financial ratios, and debt-vs.-equity funding cold before studying the reference rules.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "bpf-review-u3-g1",
+      "alt": "Dual-curve savings growth graph for $1,000 at 8% over 0 to 20 years with Balance ($) from $0 to $5,000 on the vertical axis. Solid annual compounding climbs through $2,159 at Year 10 to $4,661 at Year 20, while dashed simple interest rises linearly through $1,800 at Year 10 to $2,600 at Year 20.",
+      "caption": "Twenty-year compounding versus simple interest growth on $1,000 at 8% for Check 6."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 3 carries 25–35% of Section I and anchors at least one full Case Analysis FR. Test all five core concepts from memory before reading below."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c1",
+          "see": "what-to-know",
+          "hint": "Recall how n (compounding periods per year) enters both formulas.",
+          "prompt": "Write the formulas for (a) Compound Interest balance A, (b) Annual Percentage Yield (APY), and (c) Monthly Debt-to-Income (DTI) ratio. State whether DTI uses gross or net monthly income.",
+          "answer": "(a) A = P(1 + r/n)^(n·t). (b) APY = (1 + r/n)^n − 1. (c) DTI = Total Monthly Debt Payments / Gross Monthly Income (uses GROSS income).",
+          "steps": [
+            "With monthly compounding (n = 12), APY always exceeds stated APR because monthly interest earns interest in subsequent months."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c2",
+          "see": "what-to-know",
+          "hint": "Think about highest APR vs. smallest dollar balance, and the two heaviest credit-score components.",
+          "prompt": "Contrast Debt Avalanche with Debt Snowball, and name the two largest factors driving a personal credit score.",
+          "answer": "Debt Avalanche pays minimums on all debts and directs extra cash to the highest-APR debt first (minimizing total interest); Debt Snowball targets the smallest balance first (building quick momentum). The two largest credit-score drivers are Payment History (~35%) and Credit Utilization / Amounts Owed (~30%).",
+          "steps": [
+            "Avalanche = mathematically cheapest; Snowball = behavioral wins.",
+            "On-time payments + revolving utilization under 10–30% drive score health."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c3",
+          "see": "what-to-know",
+          "hint": "Trace Revenue down to Net Income, and connect Assets, Liabilities, and Equity.",
+          "prompt": "State the fundamental Balance Sheet identity and list the step-by-step order of an Income Statement from Total Revenue down to Net Income.",
+          "answer": "Balance Sheet identity: Assets = Liabilities + Owner's Equity. Income Statement order: Total Revenue − COGS = Gross Profit − Operating Expenses = Operating Income − Interest Expense − Income Tax Expense = Net Income.",
+          "steps": [
+            "Distinguish Gross Profit (after COGS) from Operating Income (after OpEx) and Net Income (after interest & taxes)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c4",
+          "see": "traps",
+          "hint": "Remember what happens to bank cash when customers take 60 days to pay invoices or when depreciation is expensed.",
+          "prompt": "Write the indirect Operating Cash Flow (OCF) formula starting from Net Income, and explain how a business with positive Net Income can still experience a severe cash shortage.",
+          "answer": "OCF = Net Income + Non-Cash Depreciation − ΔAccounts Receivable − ΔInventory + ΔAccounts Payable. A profitable business suffers a cash crunch when rapid growth ties up cash in unpaid customer Accounts Receivable or expanded Inventory faster than supplier Accounts Payable stretches.",
+          "steps": [
+            "Current-asset increases drain cash (−); current-liability increases conserve cash (+); depreciation adds back (+)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c5",
+          "see": "what-to-know",
+          "hint": "Balance ownership dilution against fixed repayment obligations.",
+          "prompt": "State the core trade-off between financing a business expansion with Debt (a bank loan) versus Equity (selling common shares to an investor).",
+          "answer": "Debt preserves 100% owner control/upside and offers tax-deductible interest, but mandates fixed principal/interest payments that raise Debt-to-Equity and insolvency risk during downturns. Equity requires no mandatory monthly cash payouts and strengthens the balance sheet, but permanently dilutes ownership and shares all future earnings.",
+          "steps": [
+            "Match debt to stable, high-OCF, high-ROE firms; match equity to volatile early-stage firms with thin cash cushions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 3 finance and accounting problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work these three calculation checks with a calculator before revealing the solutions."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c6",
+          "see": "what-to-know",
+          "hint": "Compare the Year 20 compound endpoint with the Year 20 simple endpoint on the graph.",
+          "prompt": "Using the $1,000 savings graph at 8% over 20 years, find how much MORE total interest annual compounding ($4,661) earns than simple interest ($2,600), and explain why the gap accelerates in Years 10–20.",
+          "figureIds": [
+            "bpf-review-u3-g1"
+          ],
+          "answer": "Compounding earns $4,661 − $2,600 = $2,061 more in interest. Simple interest adds a flat $80/year forever, whereas compound interest earns 8% on a steadily growing balance of principal plus prior interest.",
+          "steps": [
+            "Compound: $1,000(1.08)^20 = $4,660.96; Simple: $1,000(1 + 0.08 × 20) = $2,600.",
+            "Compounding advantage = $4,661 − $2,600 = $2,061."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c7",
+          "see": "worked-examples",
+          "hint": "Divide 12% by 12 to get the 1% monthly periodic rate, then raise 1.01 to the 12th power.",
+          "prompt": "Compute the Annual Percentage Yield (APY) of a 12.0% APR rate compounded monthly, rounded to two decimal places.",
+          "answer": "12.68%.",
+          "steps": [
+            "r/n = 0.12 / 12 = 0.01.",
+            "APY = (1.01)^12 − 1 = 0.126825 = 12.68%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u3-c8",
+          "see": "worked-examples",
+          "hint": "Add non-cash depreciation, subtract rising AR and Inventory, and add rising AP.",
+          "prompt": "A manufacturer records $50,000 Net Income, $14,000 non-cash depreciation, a $12,000 increase in Accounts Receivable, an $8,000 increase in Inventory, and a $6,000 increase in Accounts Payable. Compute Operating Cash Flow.",
+          "answer": "$50,000.",
+          "steps": [
+            "OCF = $50,000 + $14,000 − $12,000 − $8,000 + $6,000 = $50,000."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Personal budgeting, emergency liquidity, and credit math",
+          "text": "Hold 3–6 months of essential living expenses in an FDIC-insured, penalty-free liquid savings account before locking cash into illiquid terms. Compare loan quotes by BOTH monthly cash flow AND cumulative total interest paid over the full term.",
+          "conditions": [
+            "Longer loan terms (e.g., 60 vs. 36 months) cut monthly payments but substantially raise total interest paid and prolong negative equity on depreciating assets like cars.",
+            "Keep personal checking/emergency funds strictly separated from business LLC accounts."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Core financial ratios",
+          "text": "Liquidity ratios (Working Capital = CA − CL; Current Ratio = CA / CL) test short-term bill-paying safety. Solvency ratios (Debt-to-Equity = Total Liabilities / Owner's Equity) test leverage risk. Profitability ratios (Gross Margin, Net Margin, ROA = NI / Assets, ROE = NI / Equity, ROI = (Gain − Cost) / Cost) test operating and capital efficiency.",
+          "conditions": [
+            "Prepaid expenses (like 12-month insurance paid upfront) sit as Current Assets until each month is used; upfront customer cash before delivery sits as Unearned Revenue (Current Liability)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Unit 3 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Omitting a Short-Term Bank Note or Credit Line from Current Liabilities when computing Current Ratio.",
+          "fix": "Include EVERY liability due within 12 months (Accounts Payable + Short-Term Notes + Unearned Revenue) inside Current Liabilities."
+        },
+        {
+          "type": "trap",
+          "text": "Dividing Net Income by Total Assets when asked for ROE (Return on Equity).",
+          "fix": "Check the last word of the ratio: ROA divides by Total Assets; ROE divides by Owner's Equity (= Assets − Liabilities); Net Profit Margin divides by Revenue."
+        },
+        {
+          "type": "trap",
+          "text": "Applying the full annual APR to one month of credit card interest without dividing by 12.",
+          "fix": "Always convert annual APR to the monthly periodic rate first: Monthly Interest = Balance × (APR / 12)."
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model justifications",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Explaining an accrual revenue entry and its working-capital cash effect.",
+          "text": "Under accrual accounting, delivering $12,000 of goods on December 28 records $12,000 in December Revenue and $12,000 in Accounts Receivable even though cash arrives in January. On the Statement of Cash Flows, that $12,000 increase in Accounts Receivable is subtracted from Net Income because the cash has not yet reached the bank."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A service firm reports $48,000 Net Income, $320,000 Total Assets ($120,000 Current Assets), and $160,000 Total Liabilities ($60,000 Current Liabilities). Compute Owner's Equity, Current Ratio, Debt-to-Equity, ROA, and ROE.",
+          "answer": "Owner's Equity = $160,000; Current Ratio = 2.00; Debt-to-Equity = 1.00; ROA = 15.0%; ROE = 30.0%.",
+          "steps": [
+            "Owner's Equity = $320,000 − $160,000 = $160,000.",
+            "Current Ratio = $120,000 / $60,000 = 2.00 (Working Capital = $60,000).",
+            "Debt-to-Equity = $160,000 / $160,000 = 1.00.",
+            "ROA = $48,000 / $320,000 = 15.0%; ROE = $48,000 / $160,000 = 30.0%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Financial formulas and statements guide",
+              "ref": "guide:financial-formulas-and-statements"
+            },
+            {
+              "label": "Mixed set 2 (credit card & ratios)",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

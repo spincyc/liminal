@@ -1,0 +1,491 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Foundations of American Democracy",
+  "author": "usgov-units-author",
+  "directions": "This Unit 1 practice test contains 15 multiple-choice questions (22 minutes) and 2 free-response questions: 1 Concept Application (3 points) and 1 SCOTUS Comparison (4 points) in 40 minutes (62 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "usgov-u1-f1",
+      "alt": "Line graph of simulated federal grants-in-aid to state and local governments from 2016 to 2024 in billions of constant dollars. Categorical grants rise steadily from $540B in 2016 to $600B in 2018, $720B in 2020, $780B in 2022, and $840B in 2024. Block grants (dashed line) rise slowly from $90B in 2016 to $95B in 2018, $105B in 2020, $110B in 2022, and $120B in 2024.",
+      "caption": "Simulated fiscal federalism dataset: federal categorical grants versus block grants, 2016–2024."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-u1-s1",
+      "title": "Federal Grants-in-Aid to State and Local Governments",
+      "text": "Note: Simulated fiscal federalism dataset created for practice. Congress uses both categorical grants (narrowly designated funds carrying strict compliance conditions) and block grants (broader funds giving states discretion over program design) to finance state and local services.",
+      "figureIds": [
+        "usgov-u1-f1"
+      ]
+    },
+    {
+      "id": "usgov-u1-s2",
+      "title": "Public-Domain Excerpt: James Madison, Federalist No. 10 (1787)",
+      "text": "\"Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens; or if such a common motive exists, it will be more difficult for all who feel it to discover their own strength, and to act in unison with each other.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-u1-mc01",
+              "prompt": "Based on the federal grants-in-aid graph, what percentage of combined categorical and block grant funding in 2024 came from categorical grants?",
+              "choices": [
+                "12.5%",
+                "70.0%",
+                "87.5%",
+                "92.5%"
+              ],
+              "key": "C",
+              "rationale": "In 2024, categorical grants ($840B) and block grants ($120B) summed to $960B, so categorical grants represented 840 / 960 = 87.5% of the combined total.",
+              "distractorNotes": {
+                "A": "Computes the block-grant share ($120B of $960B) rather than the categorical-grant share.",
+                "B": "Understates the 2024 categorical share by using an arbitrary ratio rather than $840B divided by $960B.",
+                "D": "Overstates the categorical proportion by overlooking $120B in block-grant funds."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ],
+              "stimulusId": "usgov-u1-s1"
+            },
+            {
+              "id": "usgov-u1-mc02",
+              "prompt": "Which constitutional and fiscal federalism trend is best illustrated by the widening gap between categorical grants and block grants from 2016 to 2024?",
+              "choices": [
+                "States surrendered their constitutional authority to levy local income and property taxes.",
+                "The Tenth Amendment forced Congress to shift most federal dollars into unrestricted block grants.",
+                "Federal courts prohibited Congress from attaching compliance rules to highway or health funding.",
+                "Congress increasingly relied on targeted spending with strict conditions to steer state policy."
+              ],
+              "key": "D",
+              "rationale": "Categorical grants carry narrow purposes and federal strings; their sharp growth relative to block grants shows Congress leveraging the power of the purse to shape state implementation.",
+              "distractorNotes": {
+                "A": "Taxing power remains a concurrent authority under federalism; federal grants supplement rather than abolish state taxation.",
+                "B": "The graph shows the opposite pattern: categorical grants grew by $300B while block grants rose by only $30B.",
+                "C": "Under Spending Clause precedent, Congress may attach germane, non-coercive conditions to categorical grant funds."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ],
+              "stimulusId": "usgov-u1-s1"
+            },
+            {
+              "id": "usgov-u1-mc03",
+              "prompt": "In the Federalist No. 10 excerpt, why does James Madison argue that a large republic controls the mischief of faction better than a small direct democracy?",
+              "choices": [
+                "A large republic removes faction causes by equalizing wealth and views.",
+                "Diverse competing interests prevent any single majority faction from uniting.",
+                "State legislatures in a large republic may veto any federal statute.",
+                "Direct popular assemblies meet regularly to defend minority political rights."
+              ],
+              "key": "B",
+              "rationale": "Madison reasons that extending the sphere encompasses so many distinct parties and interests that forming an unjust, cohesive majority coalition becomes far more difficult.",
+              "distractorNotes": {
+                "A": "Madison explicitly rejects removing the causes of faction as either destroying liberty or being impracticable.",
+                "C": "Federalist No. 10 argues for national representative filtration rather than state-level legislative nullification.",
+                "D": "Madison specifically contrasts representative republics with pure democracies, warning against unmediated majority passions."
+              },
+              "topics": [
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST",
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ],
+              "stimulusId": "usgov-u1-s2"
+            },
+            {
+              "id": "usgov-u1-mc04",
+              "prompt": "Which argument from Brutus No. 1 most directly challenges Madison's reasoning in the excerpt above?",
+              "choices": [
+                "A lifelong president is needed to preserve unity across sovereign states.",
+                "The Articles gave Congress excessive taxing power over frontier farmers.",
+                "Lifetime federal judges provide the strongest check on federal overreach.",
+                "Representatives grow distant from voters and consolidate unchecked power."
+              ],
+              "key": "D",
+              "rationale": "Brutus No. 1 drew on Montesquieu to contend that a free republic can survive only in a small, homogeneous territory where citizens know and monitor their lawmakers closely.",
+              "distractorNotes": {
+                "A": "Brutus opposed centralized national authority and warned against strong federal consolidation, never advocating a lifelong executive.",
+                "B": "Under the Articles of Confederation, Congress lacked the power to levy direct taxes, which was a central weakness.",
+                "C": "Brutus warned that an independent federal judiciary would expand national power at the expense of state courts and legislatures."
+              },
+              "topics": [
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST"
+              ],
+              "stimulusId": "usgov-u1-s2"
+            },
+            {
+              "id": "usgov-u1-mc05",
+              "prompt": "Which philosophical principle in the Declaration of Independence asserts that legitimate governmental authority derives from the consent of the governed?",
+              "choices": [
+                "Popular sovereignty rooted in the social contract",
+                "Divine right of hereditary parliamentary monarchs",
+                "Unitary parliamentary supremacy over local charters",
+                "Elite trusteeship insulating rulers from elections"
+              ],
+              "key": "A",
+              "rationale": "Drawing on Enlightenment social-contract theory, the Declaration states that governments are instituted among people and derive their just powers from the consent of the governed.",
+              "distractorNotes": {
+                "B": "The Declaration explicitly rejects hereditary absolutism in favor of natural rights and civic consent.",
+                "C": "Unitary parliamentary supremacy centralizes unchecked power in a legislature rather than basing authority on popular consent.",
+                "D": "Elite theory emphasizes concentrated decision-making rather than broad consent of the governed."
+              },
+              "topics": [
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc06",
+              "prompt": "A city holds neighborhood budget assemblies where any resident may propose and vote directly on sidewalk and park projects. Which model of democracy does this process best illustrate?",
+              "choices": [
+                "Elite representative democracy",
+                "Participatory democracy",
+                "Pluralist interest-group democracy",
+                "Confederal legislative oligarchy"
+              ],
+              "key": "B",
+              "rationale": "Participatory democracy emphasizes broad, direct civic engagement by ordinary citizens in making public decisions, as seen in open town meetings and ballot initiatives.",
+              "distractorNotes": {
+                "A": "Elite democracy restricts key political decisions to a small circle of highly resourced or specialized decision-makers.",
+                "C": "Pluralist democracy operates primarily through competing organized interest groups bargaining for policy influence.",
+                "D": "A confederal oligarchy describes a loose league ruled by a tiny privileged faction, not open resident voting."
+              },
+              "topics": [
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc07",
+              "prompt": "Why did Shays' Rebellion in western Massachusetts accelerate calls to replace the Articles of Confederation in 1787?",
+              "choices": [
+                "The federal Supreme Court overturned state contracts without juries.",
+                "A directly elected president deployed armies without legislative funds.",
+                "Congress lacked power to tax or raise troops to restore domestic order.",
+                "Proportional House seats gave populous states unchecked tariff power."
+              ],
+              "key": "C",
+              "rationale": "Because Congress under the Articles could neither tax citizens directly nor maintain a national army, Massachusetts had to suppress the uprising with a privately funded state militia, alarming national leaders.",
+              "distractorNotes": {
+                "A": "There was no national judiciary or Supreme Court under the Articles of Confederation.",
+                "B": "The Articles created no separate executive branch or president at all.",
+                "D": "Under the Articles, Congress was unicameral with one vote per state and lacked authority over interstate tariffs."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc08",
+              "prompt": "How did the Great (Connecticut) Compromise resolve the Constitutional Convention dispute between the Virginia Plan and the New Jersey Plan?",
+              "choices": [
+                "A unicameral Congress requiring unanimous state consent on taxes.",
+                "A bicameral Congress with a proportional House and equal Senate.",
+                "A single national council casting state votes weighted by acreage.",
+                "Exclusive Senate tax power paired with House judicial confirmations."
+              ],
+              "key": "B",
+              "rationale": "The Connecticut Compromise blended large-state demands (proportional House representation) with small-state demands (two senators per state regardless of population).",
+              "distractorNotes": {
+                "A": "Unicameral equal representation with near-unanimous thresholds resembled the Articles of Confederation, not the Great Compromise.",
+                "C": "Representation in the House depends on population census counts, not geographic land area or gubernatorial votes.",
+                "D": "Revenue bills must originate in the House, and judicial confirmation belongs to the Senate."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc09",
+              "prompt": "Which compromise at the 1787 Constitutional Convention counted enslaved persons as a fraction of free residents when apportioning both House seats and direct federal taxes?",
+              "choices": [
+                "The Three-Fifths Compromise",
+                "The Electoral College Compromise",
+                "The Commerce and Importation Compromise",
+                "The Missouri Territorial Compromise"
+              ],
+              "key": "A",
+              "rationale": "Southern delegates sought to count enslaved people for House seats while Northern delegates resisted; the Three-Fifths Compromise counted three-fifths of the enslaved population for apportionment and direct taxes.",
+              "distractorNotes": {
+                "B": "The Electoral College resolved how the president would be chosen rather than how enslaved populations were counted for apportionment.",
+                "C": "The Commerce Compromise barred export taxes and delayed federal prohibition of the transatlantic slave trade until 1808.",
+                "D": "The Missouri Compromise was an 1820 congressional statute addressing western territories, not a 1787 Convention compromise."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc10",
+              "prompt": "Under Article V of the U.S. Constitution, what minimum legislative supermajority in both chambers of Congress is required to propose a constitutional amendment?",
+              "choices": [
+                "Simple majority (more than 50%)",
+                "Three-fifths (60%)",
+                "Two-thirds (66.7%)",
+                "Three-fourths (75%)"
+              ],
+              "key": "C",
+              "rationale": "Article V requires a two-thirds vote in both the House and Senate (or a national convention called by two-thirds of state legislatures) to propose an amendment, followed by three-fourths of states to ratify.",
+              "distractorNotes": {
+                "A": "A simple majority passes ordinary federal statutes, not constitutional amendment proposals.",
+                "B": "Three-fifths is the modern Senate cloture rule to end debate, not an Article V constitutional threshold.",
+                "D": "Three-fourths of the states is required to ratify a proposed amendment, not for Congress to propose it."
+              },
+              "topics": [
+                "USGOV.1.SEPARATION_CHECKS_BALANCES",
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc11",
+              "prompt": "In Federalist No. 51, what does James Madison mean by writing that ambition must be made to counteract ambition?",
+              "choices": [
+                "Parties should merge legislative and executive leaders in one cabinet.",
+                "Voters should replace federal judges biennially to match public opinion.",
+                "State militias should block tax collectors whenever laws grow unpopular.",
+                "Interbranch checks let officeholders resist encroachments by rival branches."
+              ],
+              "key": "D",
+              "rationale": "Madison argues that parchment barriers alone cannot restrain power; dividing authority among branches with mutual checks links each branch's constitutional rights to the personal motives of its officeholders.",
+              "distractorNotes": {
+                "A": "Madison argued for separate constitutional branches with independent bases of selection, not fused parliamentary rule.",
+                "B": "Federalist No. 51 and No. 78 explicitly defend independent judicial tenure rather than biennial judicial elections.",
+                "C": "Madison favored internal institutional checks within the Constitution rather than armed state resistance."
+              },
+              "topics": [
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc12",
+              "prompt": "Which scenario best illustrates a legislative check on the executive branch embedded in Articles I and II of the U.S. Constitution?",
+              "choices": [
+                "The Supreme Court invalidates an executive order in a civil lawsuit.",
+                "The Senate rejects a president's nominee for Secretary of State.",
+                "A state governor mobilizes the National Guard during winter floods.",
+                "The president uses a pocket veto after Congress adjourns early."
+              ],
+              "key": "B",
+              "rationale": "The Senate's advice-and-consent confirmation power over cabinet officers, ambassadors, and federal judges is an explicit legislative check on executive appointment power.",
+              "distractorNotes": {
+                "A": "Judicial review is a check exercised by the judicial branch on the executive, not a legislative check.",
+                "C": "State emergency management reflects federalism and state executive power, not a congressional check on the president.",
+                "D": "A pocket veto is an executive check on Congress, not a legislative check on the executive."
+              },
+              "topics": [
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc13",
+              "prompt": "Which pair of constitutional provisions did Chief Justice John Marshall rely on in McCulloch v. Maryland (1819) to uphold the Second Bank of the United States and strike down Maryland's tax?",
+              "choices": [
+                "The Necessary and Proper Clause and the Supremacy Clause",
+                "The Full Faith and Credit Clause and the Tenth Amendment",
+                "The Privileges and Immunities Clause and the Eighth Amendment",
+                "The Establishment Clause and the Equal Protection Clause"
+              ],
+              "key": "A",
+              "rationale": "Marshall held that the Necessary and Proper Clause implies congressional power to charter a national bank to carry out enumerated fiscal powers, and the Supremacy Clause bars states from taxing a federal institution.",
+              "distractorNotes": {
+                "B": "Full Faith and Credit governs interstate recognition of public records, and the Tenth Amendment reserves powers to states rather than expanding implied federal powers.",
+                "C": "Neither interstate citizen privileges nor protection against cruel punishment decided congressional banking authority.",
+                "D": "First Amendment religious neutrality and the post-Civil War Fourteenth Amendment were not at issue in 1819."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc14",
+              "prompt": "How did the Supreme Court's ruling in United States v. Lopez (1995) reshape the constitutional balance between federal and state power?",
+              "choices": [
+                "It expanded the Necessary and Proper Clause so Congress could criminalize any local conduct affecting state budgets.",
+                "It overturned McCulloch v. Maryland by allowing states to tax federal courthouses and post offices.",
+                "It held that the Second Amendment bars state legislatures from regulating firearms inside public schools.",
+                "It limited Congress's Commerce Clause reach by ruling that carrying a gun near a school is not economic activity."
+              ],
+              "key": "D",
+              "rationale": "In striking down the Gun-Free School Zones Act of 1990, the Court reaffirmed that the Commerce Clause has judicially enforceable limits and does not convert Congress into a general police power over local schools.",
+              "distractorNotes": {
+                "A": "Lopez narrowed rather than expanded federal regulatory authority under the Commerce Clause.",
+                "B": "Lopez left McCulloch and federal supremacy untouched, focusing strictly on the outer bounds of the Commerce Clause.",
+                "C": "Lopez was decided under Article I's Commerce Clause and federalism, not the Second Amendment."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-u1-mc15",
+              "prompt": "Congress passes a clean-air statute requiring every state to install new emissions testing equipment within three years but appropriates zero federal funds to pay for the program. What fiscal federalism tool does this represent?",
+              "choices": [
+                "A revenue-sharing block grant",
+                "A categorical project grant",
+                "An unfunded mandate",
+                "An interstate compact clause"
+              ],
+              "key": "C",
+              "rationale": "An unfunded mandate obligates state or local governments to comply with federal rules or standards without providing federal money to cover the compliance costs.",
+              "distractorNotes": {
+                "A": "Block grants transfer broad federal funds to states with flexible spending rules rather than imposing unpaid obligations.",
+                "B": "Categorical grants supply targeted federal dollars tied to conditions, whereas this statute provides no federal funding.",
+                "D": "Interstate compacts are voluntary agreements negotiated between two or more states with congressional consent."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Concept Application, 3 points, ~20 minutes) and Question 2 (SCOTUS Comparison, 4 points, ~20 minutes) clearly by labeled subpart. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-u1-fr1",
+              "type": "CA",
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES",
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ],
+              "prompt": "Concerned about rising commuter rail delays across metropolitan corridors, Congress enacts the Safe Rail Modernization Act. Rather than directly ordering state transit agencies to change local operating rules, the statute establishes a $4 billion categorical grant program and stipulates that any state refusing to adopt uniform automated braking inspections within four years will forfeit 10% of its federal highway maintenance grants. Several state governors protest that transit inspection is a traditional state responsibility and threaten to challenge the statute in federal court.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe a constitutional power Congress is exercising through the Safe Rail Modernization Act's funding structure.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Congress using its Article I Spending Clause (taxing and spending / power of the purse) via conditional categorical grants—or its Interstate Commerce power over regional transit—to incentivize state compliance without directly commandeering state legislatures."
+                    }
+                  ],
+                  "answer": "Congress is exercising its Article I Spending Clause power (the power of the purse) by attaching policy conditions to categorical federal grants so states have a strong financial incentive to adopt uniform braking inspections.",
+                  "steps": [
+                    "Identify the Spending Clause / conditional categorical grant mechanism in the scenario.",
+                    "Connect that fiscal lever specifically to withholding 10% of highway funds unless states adopt braking standards."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the governors' objection reflects the constitutional tension between national authority and reserved state powers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under the Tenth Amendment, powers not delegated to the federal government (such as local transit inspection and police powers) are reserved to the states, creating tension when conditional federal grants pressure states to follow national rules rather than local preferences."
+                    }
+                  ],
+                  "answer": "Under the Tenth Amendment, local transit safety and traditional police powers are reserved to the states; by threatening to withhold existing highway grants, Congress pressures states into adopting uniform national standards that limit state policy autonomy.",
+                  "steps": [
+                    "Cite the Tenth Amendment reserved powers of states.",
+                    "Explain why conditional grant penalties squeeze state autonomy in traditional local policy areas."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how a state legislature or governor could check or respond to this federal policy within the constitutional system.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid constitutional response—such as filing suit in federal court arguing the 10% penalty is unconstitutionally coercive or unrelated to highway funding, declining the categorical grant funds, or lobbying members of Congress to replace the categorical grant with a flexible block grant."
+                    }
+                  ],
+                  "answer": "Governors could file suit in federal court arguing that withholding highway maintenance funds for rail inspections violates federalism limits by coercing states or lacking a close connection to highway safety, or they could refuse the grant funds and lobby Congress to convert the program into a flexible block grant.",
+                  "steps": [
+                    "Name one concrete constitutional or political check available to states (federal litigation, opting out of grant funds, or lobbying congressional delegations).",
+                    "Explain clearly how that action counters or modifies the federal condition."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-u1-fr2",
+              "type": "SCOTUS",
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ],
+              "prompt": "In 1994, Congress passed the Violence Against Women Act (VAWA), which included a federal civil remedy allowing victims of gender-motivated violence to sue their attackers in federal court. Congress defended the provision by citing extensive hearings showing that gender-motivated violence reduced victims' productivity and deterred interstate travel and business activity. After Christy Brzonkala sued Antonio Morrison under VAWA in federal court, the U.S. Supreme Court in United States v. Morrison (2000) struck down the civil-remedy provision in a 5–4 decision, ruling that gender-motivated crimes are not economic activity and that the Constitution reserves ordinary violent-crime remedies to state courts.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the constitutional clause that is common to both United States v. Morrison (2000) and United States v. Lopez (1995).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the Interstate Commerce Clause (Article I, Section 8, Clause 3) of the U.S. Constitution."
+                    }
+                  ],
+                  "answer": "Both United States v. Morrison (2000) and United States v. Lopez (1995) center on the Interstate Commerce Clause (Article I, Section 8).",
+                  "steps": [
+                    "Name the exact constitutional clause shared by both federalism disputes: the Commerce Clause."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the facts and constitutional reasoning in United States v. Lopez (1995) led to a similar holding in United States v. Morrison (2000).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes the holding and reasoning of United States v. Lopez (1995): the Court struck down the Gun-Free School Zones Act because possessing a firearm near a school was non-economic local activity whose link to interstate commerce was too attenuated."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly connects Lopez's reasoning to Morrison (2000): just as gun possession near schools was non-economic crime reserved to state police power, gender-motivated violence in Morrison was non-economic violent crime despite congressional findings about aggregate economic effects, so Congress exceeded its Commerce Clause authority in both cases."
+                    }
+                  ],
+                  "answer": "In United States v. Lopez (1995), the Supreme Court struck down the federal Gun-Free School Zones Act because carrying a gun in a school zone was not an economic activity and accepting an indirect chain of reasoning (crime hurts education, which hurts the economy) would erase all limits on federal power. The Court applied that same reasoning in Morrison (2000): even though Congress gathered data linking violence to lost productivity, gender-motivated violence remained non-economic local crime properly governed by state law, so the federal civil remedy likewise exceeded Congress's Commerce Clause power.",
+                  "steps": [
+                    "State the specific holding and Commerce Clause reasoning of United States v. Lopez (1995).",
+                    "Draw an explicit parallel explaining why the non-economic nature of the regulated conduct produced the same limit on congressional power in Morrison (2000)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how Congress could respond to the ruling in United States v. Morrison (2000) while staying within constitutional federalism boundaries.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid constitutional workaround—such as using the Spending Clause to provide federal grants funding state victim-assistance programs and state courts, or narrowing federal criminal provisions strictly to perpetrators who physically cross state lines to commit abuse."
+                    }
+                  ],
+                  "answer": "Congress could respond within constitutional limits by using its Spending Clause authority to award federal grants supporting state-level victim services and specialized state courts, or by limiting federal statutes strictly to offenses involving actual interstate travel across state borders.",
+                  "steps": [
+                    "Identify a concrete congressional response permitted under federalism (Spending Clause grants or tying jurisdiction directly to interstate movement).",
+                    "Explain why that approach respects the holding in Morrison."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

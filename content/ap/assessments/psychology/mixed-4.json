@@ -1,0 +1,449 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Factorial Designs, Lifespan Shifts, Personality, and Clinical Treatments",
+  "author": "psy-mixed-author",
+  "directions": "Timed cumulative practice set: 20 four-choice multiple-choice questions spanning all five AP® Psychology units (4 per unit) in 24 minutes (1.2 minutes per item, matching May 2027 Section I pace). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "psy-mixed-4-f1",
+      "alt": "Interaction line graph of mean words recalled (out of 25) across Encoding Condition (Shallow Font vs. Deep Semantic) for two retrieval settings: solid Same Study Room rises from 10 (Shallow) to 21 (Deep), while dashed Different Room rises from 8 (Shallow) to 16 (Deep).",
+      "caption": "2 × 2 memory study results: encoding depth by retrieval environment."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-mixed-4-s1",
+      "title": "Encoding Depth and Retrieval Context Factorial Experiment",
+      "text": "Cognitive psychologists randomly assigned 80 undergraduates across four conditions in a 2 × 2 design: encoding a 25-word list either shallowly (checking font style) or deeply (rating pleasantness of meaning), then taking a free-recall quiz 24 hours later either in the Same Study Room or in a Different Room.",
+      "figureIds": [
+        "psy-mixed-4-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 interleaved questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-mixed-4-mc01",
+              "prompt": "According to the 2 × 2 memory graph, what is the overall average number of words recalled in the Deep (Semantic) encoding condition collapsed across both retrieval environments?",
+              "choices": [
+                "9.0 words",
+                "16.0 words",
+                "18.5 words",
+                "21.0 words"
+              ],
+              "key": "C",
+              "rationale": "Averaging the two Deep (Semantic) means gives (21 + 16) / 2 = 37 / 2 = 18.5 words recalled.",
+              "distractorNotes": {
+                "A": "Computes the overall average for the Shallow (Font) encoding condition ((10 + 8)/2 = 9.0) rather than the Deep condition.",
+                "B": "Reads only the Deep / Different Room data point without averaging it with the 21 words recalled in Deep / Same Room.",
+                "D": "Reads only the Deep / Same Room peak without averaging it with the 16 words recalled in the Different Room."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE"
+              ],
+              "stimulusId": "psy-mixed-4-s1"
+            },
+            {
+              "id": "psy-mixed-4-mc02",
+              "prompt": "Notice that returning to the Same Study Room boosted recall by 5 words under Deep encoding (21 vs. 16) compared with only 2 words under Shallow encoding (10 vs. 8). What statistical and cognitive pattern do the non-parallel lines illustrate?",
+              "choices": [
+                "Proof that shallow font checking produces stronger environmental cues than deep encoding",
+                "Retroactive interference eliminating recall whenever rooms match",
+                "Complete absence of any main effect of semantic processing depth",
+                "An interaction between encoding depth and context-dependent retrieval"
+              ],
+              "key": "D",
+              "rationale": "When the effect of one independent variable (retrieval room match) depends on the level of a second independent variable (encoding depth), the non-parallel lines reveal a factorial interaction.",
+              "distractorNotes": {
+                "A": "Same-room context added 5 words in the Deep condition versus only 2 words in the Shallow condition.",
+                "B": "Matching rooms IMPROVED recall in both conditions rather than interfering with memory.",
+                "C": "Deep encoding strongly outperforms Shallow encoding in BOTH rooms (21 vs. 10 and 16 vs. 8), showing a large main effect."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ],
+              "stimulusId": "psy-mixed-4-s1"
+            },
+            {
+              "id": "psy-mixed-4-mc03",
+              "prompt": "Which experimental procedure was necessary in this 2 × 2 study to ensure that neither baseline vocabulary differences nor testing-room lighting confounded the four group means?",
+              "choices": [
+                "Allowing participants to choose whichever encoding strategy and room they preferred",
+                "Random assignment to all four conditions while holding room lighting constant",
+                "Omitting informed consent so volunteers remained unaware they were taking a memory quiz",
+                "Using a single case study of one participant tested once in one room"
+              ],
+              "key": "B",
+              "rationale": "Random assignment across the four cells balances baseline vocabulary and ability, while standardizing room lighting controls extraneous environmental confounds.",
+              "distractorNotes": {
+                "A": "Self-selection destroys internal validity by confounding participant ability with group assignment.",
+                "C": "Omitting informed consent violates APA ethics and does not control baseline vocabulary differences.",
+                "D": "A single case study cannot estimate group means or test a 2 × 2 factorial interaction."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE"
+              ],
+              "stimulusId": "psy-mixed-4-s1"
+            },
+            {
+              "id": "psy-mixed-4-mc04",
+              "prompt": "When a person falls asleep abruptly during midday conversations, experiences sudden brief muscle collapse (cataplexy) triggered by laughter, and enters REM sleep almost instantaneously, which sleep disorder is indicated?",
+              "choices": [
+                "Night terrors",
+                "Insomnia",
+                "Narcolepsy",
+                "Sleep apnea"
+              ],
+              "key": "C",
+              "rationale": "Narcolepsy—linked to loss of hypothalamic orexin (hypocretin) neurons—causes sudden daytime sleep attacks, rapid REM intrusion, and emotional cataplexy.",
+              "distractorNotes": {
+                "A": "Night terrors occur during early-night slow-wave sleep (mainly in children) with intense autonomic panic rather than daytime cataplexy.",
+                "B": "Insomnia involves persistent difficulty falling or staying asleep rather than sudden irresistible daytime REM attacks.",
+                "D": "Sleep apnea involves repeated nighttime airway pauses and loud snoring rather than sudden daytime REM cataplexy."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc05",
+              "prompt": "A patient with selective bilateral damage to the amygdala shows intact IQ, normal speech, and normal declarative memory for facts, yet fails to show a conditioned startle response to a tone paired with a loud horn and struggles to recognize fearful facial expressions. What role of the amygdala does this confirm?",
+              "choices": [
+                "Threat salience, fear conditioning, and emotion recognition",
+                "Regulating involuntary heart rhythm and breathing rate",
+                "Consolidating grammatical syntax rules during speech production",
+                "Coordinating fine visual-motor balance along a narrow beam"
+              ],
+              "key": "A",
+              "rationale": "The limbic amygdala is central to emotional appraisal, rapid fear conditioning, and decoding threat cues such as fearful facial expressions.",
+              "distractorNotes": {
+                "B": "Vital cardiorespiratory rhythms are governed by the brainstem medulla rather than the amygdala.",
+                "C": "Expressive syntax relies on left frontal regions (Broca's area), which remain intact in this patient.",
+                "D": "Fine balance and motor timing are governed primarily by the cerebellum."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc06",
+              "prompt": "Why does the autonomic nervous system include BOTH a sympathetic division and a parasympathetic division innervating the same internal organs (such as the heart and digestive tract)?",
+              "choices": [
+                "Parasympathetic nerves carry sensory visual signals while sympathetic nerves carry voluntary arm commands",
+                "Dual autonomic control enables rapid emergency mobilization and smooth recovery",
+                "One division operates strictly during childhood while the other activates only after puberty",
+                "Sympathetic nerves control only the left half of the body while parasympathetic nerves control only the right"
+              ],
+              "key": "B",
+              "rationale": "Dual opposing control (sympathetic accelerator vs. parasympathetic brake) lets the body respond swiftly to emergencies and efficiently return to energy-conserving baseline afterward.",
+              "distractorNotes": {
+                "A": "Visual senses use cranial optic pathways and voluntary arm movement uses the somatic nervous system.",
+                "C": "Both autonomic branches operate continuously from birth through old age.",
+                "D": "Both divisions innervate organs bilaterally rather than splitting left and right sides."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc07",
+              "prompt": "A researcher studies genetic similarity among siblings and notes that dizygotic (fraternal) twins share approximately 50% of their segregating genes—the exact same average genetic overlap as ordinary non-twin full siblings. Why are dizygotic twins STILL a far better comparison group for monozygotic twins than ordinary siblings?",
+              "choices": [
+                "Dizygotic twins share 100% of their chromosomes when raised inside the same household",
+                "Dizygotic twins always experience identical nonshared peer friendships at school",
+                "Dizygotic twins share the exact same prenatal womb timing and birth-cohort age",
+                "Ordinary siblings cannot be tested on standardized cognitive or personality scales"
+              ],
+              "key": "C",
+              "rationale": "Comparing MZ and DZ twins holds age, gestational timing, and family historical era constant while varying genetic relatedness (~100% vs. ~50%).",
+              "distractorNotes": {
+                "A": "Dizygotic twins develop from two separate eggs and sperm and share ~50% of segregating genes regardless of household.",
+                "B": "All siblings and twins still experience unique nonshared peer and classroom environments.",
+                "D": "Ordinary siblings are easily tested, yet differing birth years introduce age and historical cohort confounds."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc08",
+              "prompt": "A witness confidently claims she is 100% certain she selected the right suspect from a photo lineup, yet DNA evidence later proves the suspect was innocent. What research finding on eyewitness memory does this highlight?",
+              "choices": [
+                "Double-blind lineups prevent witnesses from identifying genuine perpetrators accurately",
+                "High emotional stress creates permanent, error-free flashbulb photographs of perpetrators' faces",
+                "Eyewitness memory improves automatically every month as extraneous memories decay",
+                "Eyewitness confidence correlates weakly with accuracy after confirming feedback"
+              ],
+              "key": "D",
+              "rationale": "Confirming remarks from investigators and repeated retellings artificially inflate eyewitness confidence even when the underlying memory is inaccurate.",
+              "distractorNotes": {
+                "A": "Double-blind lineups reduce false administrator cues while protecting accurate identifications.",
+                "B": "High stress and weapon focus often impair encoding of peripheral details and perpetrators' facial features.",
+                "C": "Retention accuracy declines over time and becomes more vulnerable to post-event contamination."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc09",
+              "prompt": "When teaching a 9-year-old basic fractions, a teacher uses physical pizza slices and measuring cups rather than abstract algebraic variables because the child reasons logically about tangible objects but struggles with purely abstract hypotheses. Which Piagetian stage describes this child?",
+              "choices": [
+                "Formal operational stage",
+                "Concrete operational stage",
+                "Preoperational stage",
+                "Sensorimotor stage"
+              ],
+              "key": "B",
+              "rationale": "During Piaget's concrete operational stage (~ages 7–11), children master conservation, classification, and logical operations applied to tangible concrete materials.",
+              "distractorNotes": {
+                "A": "Formal operational thinkers (~age 12+) handle abstract algebraic hypotheses without needing physical manipulatives.",
+                "C": "Preoperational children (~ages 2–6) lack conservation and logical reversibility even with tangible props.",
+                "D": "Sensorimotor infants (~ages 0–2) explore through immediate sensory actions and motor reflexes."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc10",
+              "prompt": "According to Erikson's psychosocial stages, a 46-year-old architect who coaches youth robotics teams, mentors junior engineers, and cares deeply about leaving a positive legacy for younger generations is demonstrating which healthy outcome?",
+              "choices": [
+                "Ego integrity",
+                "Autonomy",
+                "Generativity",
+                "Identity role"
+              ],
+              "key": "C",
+              "rationale": "Middle adulthood (Generativity vs. Stagnation) focuses on contributing productively to family, work, and future generations.",
+              "distractorNotes": {
+                "A": "Integrity versus despair is Erikson's late-adulthood reflection stage rather than midlife mentoring.",
+                "B": "Autonomy versus shame and doubt occurs during toddlerhood (~ages 1–3).",
+                "D": "Identity versus role confusion is Erikson's adolescent task rather than middle adulthood."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc11",
+              "prompt": "A teenager watches an older sibling receive a $50 speeding ticket after running a red light and thereafter always stops completely at yellow lights. Which observational learning mechanism discouraged the teenager from speeding?",
+              "choices": [
+                "Latent insight learning",
+                "Direct negative reinforcement",
+                "Classical stimulus generalization",
+                "Vicarious punishment"
+              ],
+              "key": "D",
+              "rationale": "Seeing a social model penalized for a behavior reduces the observer's likelihood of imitating that behavior—Bandura's concept of vicarious punishment.",
+              "distractorNotes": {
+                "A": "The teenager explicitly observed the punishing consequence rather than discovering a sudden novel puzzle solution.",
+                "B": "The teenager never received a ticket personally and stopping increased rather than escaping an immediate aversive noise.",
+                "C": "Learning from watching a model suffer a consequence is social-cognitive observational learning rather than involuntary Pavlovian reflexes."
+              },
+              "topics": [
+                "PSY.3.OBSERVATIONAL_COGNITIVE_LEARNING"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc12",
+              "prompt": "Which pairing correctly matches a language concept with its real-world example?",
+              "choices": [
+                "Morpheme — putting adjectives before nouns in English phrases",
+                "Semantics — using context to distinguish 'bark' on a tree vs. a dog",
+                "Syntax — distinguishing the single consonant sound /k/ from /g/",
+                "Phoneme — knowing that adding '-s' turns one 'book' into multiple 'books'"
+              ],
+              "key": "B",
+              "rationale": "Semantics is the system of rules governing how words, morphemes, and contextual clues convey meaning.",
+              "distractorNotes": {
+                "A": "Word-order rules governing phrase structure belong to syntax rather than morphemes.",
+                "C": "Distinguishing individual speech sounds belongs to phonology (phonemes), not syntax.",
+                "D": "Adding '-s' for plural meaning is a morpheme, whereas phonemes are meaningless contrastive sounds."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc13",
+              "prompt": "A committee of four equally capable engineers divides into two teams: Team A discusses a risky bridge blueprint together for an hour, while Team B stays isolated with a strict chief who ridicules anyone raising safety concerns. Which social process poses the greatest danger to Team B's judgment?",
+              "choices": [
+                "Groupthink",
+                "Social loafing",
+                "Apathy",
+                "Mere exposure"
+              ],
+              "key": "A",
+              "rationale": "Directive leadership, insulation from outside experts, and pressure against dissent are classic antecedents of groupthink.",
+              "distractorNotes": {
+                "B": "Social loafing is slacking on pooled labor rather than suppressing safety dissent under a directive boss.",
+                "C": "Bystander apathy applies to uncoordinated strangers witnessing emergencies rather than an intimidated engineering committee.",
+                "D": "Mere exposure increases liking for familiar neutral stimuli rather than causing flawed authoritative group consensus."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc14",
+              "prompt": "According to the frustration-aggression principle and Berkowitz's cognitive neoassociation update, when is frustration most likely to spill over into overt hostile aggression?",
+              "choices": [
+                "Exclusively when two rival groups cooperate on a shared superordinate task",
+                "When frustrating blockages combine with negative affect and aggressive cues",
+                "Only when individuals possess high agreeableness and internal locus of control",
+                "Whenever a person resolves cognitive dissonance through central-route reading"
+              ],
+              "key": "B",
+              "rationale": "Blocked goals create aversive frustration and negative affect; presence of aggressive cues (such as weapons or hostile models) increases the likelihood of overt aggression.",
+              "distractorNotes": {
+                "A": "Superordinate cooperative goals reduce intergroup hostility rather than igniting aggression.",
+                "C": "High agreeableness correlates negatively with hostile aggression.",
+                "D": "Central-route reasoning evaluates factual evidence calmly rather than triggering aggressive hostility."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc15",
+              "prompt": "An athlete who trains vigorously because she loves mastering complex footwork and pushing her personal limits displays intrinsic motivation; by contrast, an athlete who trains solely to avoid losing a lucrative sponsor contract displays what?",
+              "choices": [
+                "Optimal arousal",
+                "Drive reduction",
+                "Extrinsic motivation",
+                "Self-actualization"
+              ],
+              "key": "C",
+              "rationale": "Extrinsic motivation drives behavior to obtain external rewards (money, trophies) or avoid external penalties rather than for inherent enjoyment.",
+              "distractorNotes": {
+                "A": "Optimal arousal describes task performance across alertness levels rather than external versus internal reward sources.",
+                "B": "Drive-reduction addresses physiological survival deficits like hunger or thirst rather than financial contracts.",
+                "D": "Self-actualization pursues authentic personal potential rather than external financial avoidance."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc16",
+              "prompt": "Longitudinal Big Five studies tracking adults from age 20 to age 65 consistently find what pattern regarding personality development?",
+              "choices": [
+                "Traits stay fairly stable in rank order as conscientiousness slowly rises",
+                "Neuroticism climbs steeply in every decade after age 30 while conscientiousness drops to zero",
+                "Only projective inkblots can detect adult personality traits reliably",
+                "Personality traits scramble randomly every two years so adult traits correlate near zero over time"
+              ],
+              "key": "A",
+              "rationale": "Adult Big Five traits remain relatively stable in rank order over decades while displaying gentle normative maturation—higher conscientiousness and agreeableness and lower neuroticism with age.",
+              "distractorNotes": {
+                "B": "On average, adults show the maturity principle: conscientiousness and agreeableness rise while neuroticism gently declines.",
+                "C": "Longitudinal stability findings come predominantly from validated self- and peer-report Big Five trait inventories.",
+                "D": "Test-retest rank-order correlations across decades remain solidly positive (often r = +0.50 to +0.75)."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc17",
+              "prompt": "In a clinical pilot measuring social anxiety ratings (0–40 scale) across six clients, the recorded values are 12, 15, 18, 18, 22, and 29. What is the mean anxiety rating for these six clients?",
+              "choices": [
+                "15",
+                "17",
+                "18",
+                "19"
+              ],
+              "key": "D",
+              "rationale": "Summing all six values yields 12 + 15 + 18 + 18 + 22 + 29 = 114; dividing by 6 gives a mean of 19.",
+              "distractorNotes": {
+                "A": "Underestimates the mean by leaving out the highest client rating of 29 from the calculation.",
+                "B": "Calculates the total range (29 − 12 = 17) instead of dividing the sum of all six values by six.",
+                "C": "Reports both the median and the mode of the dataset rather than the arithmetic mean pulled up by 29."
+              },
+              "topics": [
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc18",
+              "prompt": "A patient with Bipolar I disorder who stops taking prescribed mood-stabilizing medication during a joyful euphoric phase stops sleeping for four straight nights, speaks so rapidly friends cannot interrupt, and drains her retirement savings on an impulsive business scheme. Which clinical episode is occurring?",
+              "choices": [
+                "Manic episode",
+                "Panic attack",
+                "Generalized anxiety flare",
+                "Persistent dysthymic slump"
+              ],
+              "key": "A",
+              "rationale": "Decreased need for sleep, pressured rapid speech, elevated euphoric/irritable mood, and reckless impulsive spending are hallmark features of a Bipolar I manic episode.",
+              "distractorNotes": {
+                "B": "A panic attack peaks within minutes with overwhelming dread of dying rather than four days of sleepless euphoria and impulsive spending.",
+                "C": "Generalized anxiety centers on chronic apprehension and worry rather than grandiosity and decreased need for sleep.",
+                "D": "Dysthymia involves chronic low energy and sadness rather than hyperactive pressured speech and euphoria."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc19",
+              "prompt": "Why do antipsychotic medications that block postsynaptic D2 dopamine receptors often reduce hallucinations and delusions in schizophrenia, yet carry a risk of involuntary motor side effects such as tardive dyskinesia with long-term use?",
+              "choices": [
+                "Antipsychotics double serotonin synthesis inside the spinal cord reflex arc",
+                "Blocking dopamine immediately destroys the cerebral cortex and corpus callosum",
+                "Antipsychotics act strictly as herbal placebos without crossing the blood-brain barrier",
+                "Dopamine blockade calms limbic psychosis while dampening basal motor pathways"
+              ],
+              "key": "D",
+              "rationale": "Antipsychotics antagonize dopamine receptors broadly—calming hyperactive limbic pathways linked to positive symptoms while risking extrapyramidal motor side effects in nigrostriatal circuits.",
+              "distractorNotes": {
+                "A": "Classic antipsychotics act primarily as dopamine receptor antagonists rather than doubling spinal serotonin.",
+                "B": "Motor side effects stem from functional nigrostriatal dopamine receptor blockade rather than cortical destruction.",
+                "C": "Antipsychotics actively cross the blood-brain barrier to bind central dopamine receptors."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT",
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-mixed-4-mc20",
+              "prompt": "Which finding best illustrates the protective role of cognitive reappraisal in stress management?",
+              "choices": [
+                "Viewing a tough interview as a learning challenge rather than threat lowers cortisol",
+                "Suppressing all awareness of unpaid bills until utilities are shut off eliminates stress physiology",
+                "Isolating oneself completely from supportive friends strengthens cardiovascular immunity",
+                "Believing every setback proves permanent personal inadequacy speeds recovery from job loss"
+              ],
+              "key": "A",
+              "rationale": "Reframing a stressor as a manageable challenge rather than a catastrophic threat (cognitive reappraisal) shifts primary appraisal and dampens physiological stress reactivity.",
+              "distractorNotes": {
+                "B": "Chronic avoidance ignores solvable problems and ultimately increases crisis stress rather than reducing cortisol.",
+                "C": "Social isolation raises stress vulnerability and mortality risk rather than protecting health.",
+                "D": "Global, stable self-blame reflects a pessimistic explanatory style linked to depression, not adaptive reappraisal."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH",
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

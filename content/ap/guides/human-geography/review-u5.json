@@ -1,0 +1,197 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Agriculture and Rural Land-Use Patterns and Processes",
+  "author": "hg-author",
+  "summary": "Retrieval-first review of AP® Human Geography Unit 5: intensive vs. extensive and commercial vs. subsistence systems, rural survey patterns, First/Second/Green Revolutions, Von Thünen rings and modern modifiers, environmental hazards, and women in agriculture.",
+  "minutes": 40,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 5 recall check cold on paper before revealing the solution. Follow the linked section whenever you miss a definition, formula, or spatial distinction."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Classify wet-rice farming, shifting cultivation, pastoral nomadism, Mediterranean horticulture, commercial grain, and cattle ranching along BOTH axes: intensive vs. extensive AND subsistence vs. commercial.",
+          "hint": "Ask how much labor/capital goes onto each hectare, and whether output feeds the family or commercial markets.",
+          "answer": "Intensive subsistence: wet-rice terracing. Extensive subsistence: shifting cultivation (tropical rainforest) and pastoral nomadism (drylands). Intensive commercial: Mediterranean horticulture, truck farming, commercial dairy. Extensive commercial: mechanized grain farming and cattle ranching.",
+          "steps": [
+            "Intensive = high inputs/yield per hectare; Extensive = vast acreage, low input per hectare.",
+            "Subsistence = family consumption; Commercial = market sale."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Compare the three North American rural land-survey patterns (metes and bounds, township and range, long-lot) by visual parcel geometry and historical origin.",
+          "hint": "Link British eastern colonies, US federal western grid, and French colonial riverfront access.",
+          "answer": "Metes and bounds (eastern British colonies) uses natural landmarks to draw irregular polygons. Township and range (US Public Land Survey across the Midwest/West) imposes a rectangular 6-mile-square checkerboard aligned to latitude/longitude, fostering dispersed farmsteads. Long-lot (French Quebec/Louisiana) draws narrow parallel strips perpendicular to rivers so every farm holds water/transport frontage.",
+          "steps": [
+            "Metes & bounds = irregular landmarks.",
+            "Township & range = rectangular grid.",
+            "Long-lot = narrow riverfront ribbons."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u5-c3",
+          "see": "traps-and-models",
+          "prompt": "List Von Thünen's four concentric agricultural rings in order outward from the central market city, and state TWO modern innovations that weaken its classic concentric layout.",
+          "hint": "Move from most perishable/bulky near town out to extensive grazing, then think of cold chains and fuel changes.",
+          "answer": "Ring 1: Dairy & market gardening (perishable/daily shipping). Ring 2: Forestry/timber (heavy bulky firewood). Ring 3: Extensive grains & field crops (lighter, durable). Ring 4: Livestock ranching (vast cheap pasture, walked to market). Modern cold-chain refrigeration/container shipping (enabling global produce sourcing) and fossil fuels/electricity (eliminating inner firewood rings) modify classic rings dramatically.",
+          "steps": [
+            "Order: 1 Dairy/Produce -> 2 Timber -> 3 Grains -> 4 Ranching.",
+            "Modifiers: refrigeration/highways/containerization + non-wood energy."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u5-c4",
+          "see": "what-to-know",
+          "prompt": "Explain TWO ecological trade-offs of the Green Revolution and commercial monoculture, and explain ONE structural barrier causing farm yield gaps for women farmers.",
+          "hint": "Connect irrigation/fertilizer runoff to salinization, overdraft, and eutrophication; connect land title to credit access.",
+          "answer": "Green Revolution trade-offs include groundwater aquifer depletion, soil salinization from heavy arid irrigation, fertilizer eutrophication ('dead zones'), loss of crop biodiversity, and smallholder debt from costly chemical/seed inputs. Women farmers frequently experience yield gaps because discriminatory customary/legal land-tenure rules deny them formal deeds needed as bank collateral for credit, irrigation, and improved inputs.",
+          "steps": [
+            "Ecological trade-offs: aquifer drawdown, salinization, eutrophication, biodiversity loss.",
+            "Gender yield gap: lack of legal land title -> blocked credit and inputs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 5 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply concepts to concrete scenarios and calculations before reading the worked summary below."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u5-c5",
+          "see": "traps-and-models",
+          "prompt": "Around one market city, perishable vegetables earn net rent R_veg = 80 − 4d ($/acre at distance d km), while wheat earns R_wheat = 50 − d. Find the exact distance boundary where wheat outbids vegetables.",
+          "hint": "Set 80 − 4d = 50 − d and solve for d.",
+          "answer": "80 − 4d = 50 − d → 30 = 3d → d = 10 km. Vegetables dominate 0–10 km; beyond 10 km, wheat outbids vegetables.",
+          "steps": [
+            "Equate rents: 80 − 4d = 50 − d.",
+            "3d = 30 -> d = 10 km (where both earn $40/acre)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u5-c6",
+          "see": "what-to-know",
+          "prompt": "Distinguish soil salinization, desertification, and eutrophication by physical location and primary agricultural cause.",
+          "hint": "Separate arid irrigated topsoil, semi-arid overgrazed drylands, and nutrient-polluted rivers/estuaries.",
+          "answer": "Soil salinization precipitates dissolved salts in arid irrigated topsoil when evaporation outpaces drainage. Desertification degrades semi-arid grasslands (like the Sahel) into desert through overgrazing, deforestation, and drought. Eutrophication occurs in lakes and coastal estuaries when excess agricultural nitrogen/phosphorus fertilizer runoff triggers oxygen-depleting algal blooms.",
+          "steps": [
+            "Salinization = salt buildup in arid irrigated soils.",
+            "Desertification = dryland range degradation.",
+            "Eutrophication = aquatic algal dead zones from fertilizer runoff."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing the Three Agricultural Revolutions.",
+          "head": [
+            "Revolution",
+            "Era & Hearth",
+            "Core innovations",
+            "Primary impact"
+          ],
+          "rows": [
+            [
+              "First (Neolithic)",
+              "~10,000 BCE; Fertile Crescent, Mesoamerica, Andes, East Asia, W. Africa",
+              "Plant and animal domestication, selective breeding",
+              "Permanent sedentary villages, food surplus, rising carrying capacity"
+            ],
+            [
+              "Second",
+              "1700s–1800s; Britain & Western Europe",
+              "Enclosure, Norfolk 4-crop rotation, seed drill, iron/steam machinery",
+              "Fueled Industrial Revolution urbanization and rural labor release"
+            ],
+            [
+              "Third (Green)",
+              "1950s–1970s; Mexico, India, Southeast Asia",
+              "High-yielding dwarf hybrids, synthetic fertilizers/pesticides, motorized irrigation",
+              "Tripled cereal harvests in Asia/Latin America; ecological/smallholder trade-offs"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Columbian Exchange crop directions",
+          "text": "Americas to Old World: maize (corn), potatoes, cassava, tomatoes, squash, beans, cacao. Old World to Americas: wheat, barley, rice, sugarcane, coffee, bananas, olives, horses, cattle, sheep, pigs."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Placing timber in Ring 4 of Von Thünen's 1826 model because modern lumber comes from remote forests.",
+          "fix": "In 1826 Germany, heavy firewood moved by horse wagon was cities' vital daily fuel, putting Forestry in Ring 2—closer than Ring 3 grains and Ring 4 ranching."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how fair-trade certification supports both economic equity and ecological sustainability in tropical coffee regions.",
+          "text": "Fair-trade agreements guarantee democratic smallholder cooperatives a minimum price floor above volatile raw-commodity crashes plus a community social premium for local schools and water, while requiring shade-grown, lower-chemical farming standards that protect highland watersheds and biodiversity."
+        },
+        {
+          "type": "example",
+          "prompt": "Why do refrigerated air-cargo planes allow Kenyan farms to supply fresh roses to European supermarkets overnight?",
+          "answer": "Cold-chain air freight overcomes perishability and distance friction, allowing high-value equatorial greenhouse farms with lower labor costs and year-round sunlight to compete directly in distant European markets—modifying Von Thünen's Ring 1 locally to a global scale.",
+          "steps": [
+            "Identify cold-chain air transport + year-round equatorial growing conditions.",
+            "Link directly to globalizing Von Thünen's perishable horticulture ring."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Unit 5 test (15 MC + 1 FR)",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Practice Two-Stimuli FR (includes agricultural water/export synthesis)",
+              "ref": "test:fr-two-stimuli"
+            },
+            {
+              "label": "Continue to Unit 6 review",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

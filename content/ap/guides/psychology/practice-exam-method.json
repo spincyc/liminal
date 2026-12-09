@@ -1,0 +1,106 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a full practice exam",
+  "author": "psy-strategy-author",
+  "summary": "A concrete protocol for sitting Practice Exam A and Practice Exam B under realistic timing, tracking confidence, reworking missed items cold before checking explanations, self-scoring AAQ/EBQ rows honestly, and routing error causes to targeted review.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "before-and-during",
+      "title": "Sitting a realistic 160-minute exam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A full-length practice exam teaches far more when taken as a realistic diagnostic simulation rather than an open-book worksheet. Sit in a quiet space without notes, phone, or calculator, set a 90-minute timer for Section I (75 MC), take a brief 10-minute break, and set a 70-minute timer for Section II (25 min AAQ + 45 min EBQ)."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Mark uncertain MC items lightly with a small '?' beside the item number as you go—this captures metacognitive calibration without slowing you down.",
+            "Before opening the answer key, write down your predicted raw MC count out of 75 and predicted AAQ/EBQ totals out of 7 each. Comparing prediction against reality exposes overconfidence bias directly.",
+            "Do NOT read full explanations on the first pass. Mark only which MC items were wrong, close the key, and attempt every missed MC item cold a second time before studying its rationale and distractor notes.",
+            "Score the AAQ and EBQ strictly row by row using the 7 atomic criteria: award a point only when your written sentence explicitly states the required variable, number, guideline, source, or psychological mechanism—never give 'mental credit' for what you meant to write."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Turn your error log into concrete next actions",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Route every missed item from your error log to a specific remediation step.",
+          "head": [
+            "Error cause",
+            "How to spot it",
+            "Immediate next action"
+          ],
+          "rows": [
+            [
+              "Confused terminology pair",
+              "Picked a closely related sibling term (e.g., proactive vs. retroactive, Broca vs. Wernicke)",
+              "Open that unit's retrieval review guide and build a 2-column contrast flashcard tested cold 48 hours later."
+            ],
+            [
+              "Research-method or statistics slip",
+              "Missed causation vs. correlation, sampling vs. assignment, skew, or p > 0.05",
+              "Study the Research Methods & Ethics guide and drill Mixed set 1 or Mixed set 3."
+            ],
+            [
+              "Vague AAQ or EBQ response",
+              "Wrote general definitions without quoting the study's operational definition, p-value, or distinct concept",
+              "Rewrite only the missed rubric rows cleanly using model sentences from the AAQ or EBQ workshop guide."
+            ],
+            [
+              "Rushed reading / misread stem",
+              "Fixed the item easily on the cold second try",
+              "Slow Section I pace by 5–8 seconds per item and underline direction words ('increases,' 'most limits,' 'except')."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Taking Practice Exam A and Practice Exam B back-to-back on consecutive days without completing remediation in between.",
+          "fix": "Space Form A and Form B at least 2 to 4 weeks apart so unit reviews, mixed sets, and FR rewrites convert diagnostic feedback into durable long-term memory before retesting."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Score Practice exam A",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format and pacing guide",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

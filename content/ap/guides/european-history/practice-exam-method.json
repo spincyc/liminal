@@ -1,0 +1,101 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and analyze a full practice exam",
+  "author": "eh-strategy-author",
+  "summary": "Protocol for sitting full 195-minute timed exams (Forms A and B), scoring Section I and Section II strictly in raw points, diagnosing root error causes, and routing misses into targeted unit reviews and workshops.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "sitting-protocol",
+      "title": "Simulating exam conditions honestly",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Block a quiet 3-hour-25-minute window (195 testing minutes plus a 10-minute break between Section I/II Part A and Section II Part B, or between Section I and Section II) with zero notes, textbooks, phones, or calculators.",
+            "Enforce section clocks strictly: stop Section I at 55 minutes, stop SAQs at 40 minutes, and transition from DBQ to LEQ right at minute 60 of the 100-minute essay block.",
+            "Mark uncertain multiple-choice items with a tiny dot as you go so your post-exam log separates lucky guesses from confident mastery."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scoring-and-logging",
+      "title": "Strict raw-point scoring and root-cause error logging",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Score Section I out of 55 raw points and self-score Section II strictly out of 22 raw points (9 SAQ + 7 DBQ + 6 LEQ) using each rubric's exact 1-point rows. Never guess a 1–5 scaled score from raw practice totals; track raw points by unit and rubric row to measure real improvement from Form A to Form B. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Diagnosing every missed multiple-choice or rubric point by root cause.",
+          "head": [
+            "Error category",
+            "What happened",
+            "Targeted fix"
+          ],
+          "rows": [
+            [
+              "Chronology / Period drift",
+              "Confused eras (e.g., 1648 vs. 1815, or 1848 vs. 1871)",
+              "Redo the unit review's cold recall checks and anchor table"
+            ],
+            [
+              "Source misreading / HIPP miss",
+              "Missed attribution date/speaker or summarized instead of sourcing",
+              "Drill 10-minute HIPP tagging on 4 primary documents"
+            ],
+            [
+              "Visual / Data misread",
+              "Misread chart unit, legend, or map boundary",
+              "Rework SAQ 3 and visual mixed sets aloud, citing exact numbers"
+            ],
+            [
+              "Rubric omission (DBQ/LEQ)",
+              "Wrote good history but missed Context, EBD, or explicit thesis claim",
+              "Rewrite only the missing paragraph cleanly within 8 minutes"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Taking Practice exam A and Practice exam B back to back on consecutive weekends without fixing weak units in between.",
+          "fix": "Space Form A and Form B at least 3 to 5 weeks apart, using unit reviews, mixed sets, and FR workshops in between so Form B genuinely tests your progress."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A answer key & rubrics",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Exam format and pacing checkpoints",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

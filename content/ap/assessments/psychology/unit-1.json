@@ -1,0 +1,493 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Biological Bases of Behavior",
+  "author": "psy-units-author",
+  "directions": "This Unit 1 practice test contains 15 multiple-choice questions (20 minutes) and 1 Article Analysis Question (AAQ, 7 points, 25 minutes; 45 minutes total). No calculator is permitted. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-u1-f1",
+      "alt": "Line graph of neuronal membrane potential in mV from −90 to +50 against time from 0 to 6 ms. The curve stays flat at resting potential −70 mV until 0.8 ms, crosses a dashed threshold line at −55 mV near 1.2 ms, rises sharply during depolarization to a peak of +35 mV at 2.0 ms, drops during repolarization to a hyperpolarization trough of −80 mV at 3.5 ms, and returns to −70 mV by 5.5 ms.",
+      "caption": "Membrane potential recorded from a single myelinated axon during a firing event."
+    },
+    {
+      "id": "psy-u1-f2",
+      "alt": "Bar chart of simulated evening light exposure and slow-wave N3 sleep duration in minutes (mean plus or minus 1 SD, n = 20 per group): Dim Warm (50 lux) 84 plus or minus 9 min, Standard (300 lux) 76 plus or minus 10 min, and Bright Blue (900 lux) 58 plus or minus 11 min.",
+      "caption": "Simulated study results: mean N3 slow-wave sleep duration (±1 SD) across three evening lighting conditions."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-u1-s1",
+      "title": "Intracellular Recording of a Neuronal Impulse",
+      "text": "Neurophysiologists recorded membrane voltage (in millivolts) across an axon before, during, and after a brief excitatory stimulus delivered at t = 0.8 ms.",
+      "figureIds": [
+        "psy-u1-f1"
+      ]
+    },
+    {
+      "id": "psy-u1-s2",
+      "title": "Simulated Study Summary: Pre-Bedtime Blue-Enriched Light and Slow-Wave Sleep",
+      "text": "Note: This is an original simulated peer-reviewed study summary created for practice.\n\nBackground: Researchers at a regional university sleep laboratory investigated whether two hours of pre-bedtime exposure to blue-enriched light suppresses subsequent slow-wave (N3) sleep via circadian melatonin signaling.\n\nParticipants and Sampling: Sixty healthy undergraduate volunteers (ages 18–22, 68% female) recruited from introductory psychology courses for course credit participated after signing written informed consent forms reviewed by the university's Institutional Review Board (IRB). Students with diagnosed sleep disorders or shift-work schedules were excluded.\n\nProcedure and Measures: Using a random number generator, researchers assigned 20 participants each to sit in a quiet lounge from 9:00 PM to 11:00 PM reading printed magazines under one of three overhead lighting conditions: Dim Warm light (50 lux), Standard Office light (300 lux), or Bright Blue-Enriched light (900 lux). At 11:00 PM, all participants slept in individual sound-attenuated bedrooms wearing electroencephalography (EEG) sensors. Slow-wave (N3) sleep was operationally defined as total minutes during the 8-hour recording window exhibiting high-amplitude delta waves (0.5–4 Hz) occupying at least 20% of each 30-second scoring epoch. Participants were debriefed the next morning and compensated with course credit.\n\nResults: Mean N3 sleep duration was 84 min (SD = 9) in the Dim Warm group, 76 min (SD = 10) in the Standard group, and 58 min (SD = 11) in the Bright Blue-Enriched group. Statistical comparison showed that the Bright Blue-Enriched group had significantly fewer minutes of N3 sleep than both the Dim Warm group (p = 0.002) and the Standard group (p = 0.011), whereas Dim Warm and Standard did not differ significantly (p = 0.14). Researchers concluded that bright blue-enriched evening light reduces restorative deep sleep across adults.",
+      "figureIds": [
+        "psy-u1-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-u1-mc01",
+              "prompt": "Based on the membrane voltage graph, what is the total voltage change in millivolts from the resting potential to the peak of the action potential?",
+              "choices": [
+                "35 mV",
+                "70 mV",
+                "90 mV",
+                "105 mV"
+              ],
+              "key": "D",
+              "rationale": "The resting potential is −70 mV and the peak is +35 mV, yielding a total depolarization swing of 35 − (−70) = 105 mV.",
+              "distractorNotes": {
+                "A": "Reports only the positive peak above 0 mV and ignores the 70 mV climb from resting potential to zero.",
+                "B": "Measures only the climb from resting potential (−70 mV) up to 0 mV, ignoring the additional +35 mV overshoot.",
+                "C": "Measures from threshold (−55 mV) to peak (+35 mV) rather than starting from the resting potential (−70 mV)."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ],
+              "stimulusId": "psy-u1-s1"
+            },
+            {
+              "id": "psy-u1-mc02",
+              "prompt": "Which ion movement across the axonal membrane directly produces the rapid upward voltage spike between 1.2 ms and 2.0 ms?",
+              "choices": [
+                "Sodium ions rushing rapidly inward through voltage-gated channels",
+                "Calcium ions pumping outward across the myelin sheath segments",
+                "Chloride ions diffusing inward to hyperpolarize the resting cell",
+                "Potassium ions exiting the axon into the extracellular fluid"
+              ],
+              "key": "A",
+              "rationale": "Once threshold (−55 mV) is crossed, voltage-gated Na+ channels open and positively charged sodium ions rush into the axon, depolarizing it to +35 mV.",
+              "distractorNotes": {
+                "B": "Calcium entry at the axon terminal triggers vesicle release; myelin insulates the axon rather than pumping calcium.",
+                "C": "Negative chloride influx inhibits firing by making the interior more negative rather than positive.",
+                "D": "Outward potassium flow drives repolarization after 2.0 ms, pulling membrane voltage back down."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ],
+              "stimulusId": "psy-u1-s1"
+            },
+            {
+              "id": "psy-u1-mc03",
+              "prompt": "During the dip to −80 mV near 3.5 ms, a neuron requires a stronger-than-usual excitatory input to fire again. What does this phase represent?",
+              "choices": [
+                "All-or-none dendritic summation",
+                "Saltatory axonal conduction",
+                "Relative refractory period",
+                "Presynaptic vesicle reuptake"
+              ],
+              "key": "C",
+              "rationale": "Hyperpolarization below resting potential (−80 mV vs. −70 mV) creates the relative refractory period, during which a stronger stimulus is needed to reach threshold.",
+              "distractorNotes": {
+                "A": "The all-or-none principle states that action potentials fire at full amplitude once threshold is met, not post-spike hyperpolarization.",
+                "B": "Saltatory conduction refers to impulses jumping between Nodes of Ranvier, not temporary post-spike inhibition.",
+                "D": "Reuptake clears chemical messengers from the synaptic cleft rather than lowering axonal voltage below resting."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ],
+              "stimulusId": "psy-u1-s1"
+            },
+            {
+              "id": "psy-u1-mc04",
+              "prompt": "A twin study finds a 0.72 concordance rate for a sleep trait in monozygotic twins raised apart and 0.28 in dizygotic twins raised together. What does this pattern most strongly suggest?",
+              "choices": [
+                "Random measurement error produced identical ratings",
+                "Substantial genetic contribution to trait variance across pairs",
+                "Individual behavioral choices have zero influence on sleep",
+                "Shared household routines fully determine the sleep trait"
+              ],
+              "key": "B",
+              "rationale": "Because monozygotic twins share ~100% of their genes (versus ~50% for dizygotic twins), higher similarity even when reared apart indicates strong heritability.",
+              "distractorNotes": {
+                "A": "Random error would dilute correlations toward zero rather than producing a consistent monozygotic-over-dizygotic gap.",
+                "C": "A 0.72 concordance rate is well below 1.00, leaving considerable room for non-genetic environmental factors.",
+                "D": "If shared home environment drove the trait, dizygotic twins raised together would show higher similarity than identical twins raised apart."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-u1-mc05",
+              "prompt": "Two genetically identical mice inherit the same stress-reactivity allele, yet only the mouse exposed to early maternal neglect shows persistent methylation silencing of a glucocorticoid receptor gene. Which mechanism explains this divergence?",
+              "choices": [
+                "Natural selection replacing the allele within one lifetime",
+                "Epigenetic regulation switching gene expression on or off",
+                "Spontaneous deletion of the stress-gene chromosome",
+                "Mendelian dominance masking between fraternal alleles"
+              ],
+              "key": "B",
+              "rationale": "Epigenetics describes environmental influences (such as early stress) attaching chemical tags like methyl groups that switch gene expression on or off without changing DNA bases.",
+              "distractorNotes": {
+                "A": "Natural selection operates across generations through differential reproductive success, not within one individual's lifespan.",
+                "C": "Epigenetic methylation modifies whether a gene is transcribed without deleting the underlying DNA sequence.",
+                "D": "Identical mice carry the exact same alleles, so classic Mendelian dominance cannot explain why they diverge."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-u1-mc06",
+              "prompt": "In behavioral genetics, a heritability estimate of h^2 = 0.60 for adult height in a well-nourished population means that 60% of what quantity is attributable to genetic differences?",
+              "choices": [
+                "Variation in adult height across individuals in that population",
+                "Environmental nutrition differences between separate countries",
+                "Mutations accumulated during adolescence due to growth hormones",
+                "Any single individual's total physical height in centimeters"
+              ],
+              "key": "A",
+              "rationale": "Heritability (h^2) represents the proportion of observed phenotypic variation among individuals in a given population that is linked to genetic variation.",
+              "distractorNotes": {
+                "B": "Heritability quantifies variance within a specific sampled population and cannot explain mean differences across distinct environments.",
+                "C": "Heritability reflects inherited genetic variation across a group rather than acquired somatic mutations.",
+                "D": "Heritability is a population-level variance statistic and never describes the percentage of one person's trait caused by genes."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-u1-mc07",
+              "prompt": "While hiking, a student spots a rattlesnake coiled on the trail; her heart pounds, pupils dilate, and digestion slows within seconds. Which nervous system division directly coordinates this rapid mobilization?",
+              "choices": [
+                "Sympathetic nervous system",
+                "Enteric resting feedback circuit",
+                "Parasympathetic nervous system",
+                "Somatic nervous system"
+              ],
+              "key": "A",
+              "rationale": "The sympathetic division of the autonomic nervous system triggers the fight-or-flight response, increasing heart rate, dilating pupils, and inhibiting digestion.",
+              "distractorNotes": {
+                "B": "Digestive motility slows during emergency mobilization rather than driving heart-rate acceleration and pupil dilation.",
+                "C": "The parasympathetic division conserves energy by slowing heart rate and resuming digestion once threat passes.",
+                "D": "The somatic division governs voluntary skeletal muscle movement rather than involuntary autonomic arousal."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ]
+            },
+            {
+              "id": "psy-u1-mc08",
+              "prompt": "Why do endocrine hormone messages typically sustain behavioral changes longer than fast synaptic signals between neurons?",
+              "choices": [
+                "Hormones cross synaptic clefts faster than electrical impulses",
+                "Hormones travel exclusively along myelinated spinal motor axons",
+                "Hormones travel via the bloodstream and clear out gradually",
+                "Hormones bypass target receptors and directly rewrite brain DNA"
+              ],
+              "key": "C",
+              "rationale": "Because endocrine glands release hormones into the circulatory system, signals take longer to reach targets and remain active in the bloodstream far longer than rapidly cleared neurotransmitters.",
+              "distractorNotes": {
+                "A": "Endocrine transport via circulation is slower to arrive than synaptic transmission, though its effects persist longer.",
+                "B": "Endocrine glands secrete chemical messengers into blood vessels rather than along myelinated neural tracts.",
+                "D": "Hormones act by binding specific target receptors throughout the body rather than rewriting neural genomes."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ]
+            },
+            {
+              "id": "psy-u1-mc09",
+              "prompt": "When a person accidentally touches a hot stove, the hand jerks back milliseconds before conscious pain is felt in the cortex. Which neural pathway mediates this immediate withdrawal?",
+              "choices": [
+                "A spinal reflex arc routing directly through spinal interneurons",
+                "A pituitary-adrenal hormone cascade activating arm muscles",
+                "Prefrontal executive planning relayed downward to the cerebellum",
+                "Parasympathetic inhibition shutting down sensory pain receptors"
+              ],
+              "key": "A",
+              "rationale": "In a spinal reflex arc, sensory neurons synapse onto spinal interneurons that immediately activate motor neurons, withdrawing the limb before sensory messages finish traveling to the brain.",
+              "distractorNotes": {
+                "B": "Endocrine cascades take seconds to act and cannot execute a millisecond withdrawal reflex.",
+                "C": "Prefrontal processing occurs after the spinal reflex has already contracted the arm flexor muscles.",
+                "D": "The parasympathetic system governs internal organs rather than rapid skeletal withdrawal."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ]
+            },
+            {
+              "id": "psy-u1-mc10",
+              "prompt": "After a localized stroke, a patient understands spoken questions easily and can follow complex instructions, yet speaks in slow, halting two-word fragments lacking grammar. Damage most likely affected which brain region?",
+              "choices": [
+                "Hippocampus in the medial temporal lobe",
+                "Primary visual cortex in the occipital lobe",
+                "Wernicke's area in the left temporal lobe",
+                "Broca's area in the left frontal lobe"
+              ],
+              "key": "D",
+              "rationale": "Broca's area in the left inferior frontal lobe coordinates speech production and grammatical articulation; damage leaves comprehension largely intact while making speech effortful.",
+              "distractorNotes": {
+                "A": "Hippocampal damage impairs forming new explicit memories rather than motor speech articulation.",
+                "B": "Occipital damage impairs visual processing rather than expressive speech production.",
+                "C": "Wernicke's aphasia impairs language comprehension while producing fluent, grammatically structured but nonsensical speech."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-u1-mc11",
+              "prompt": "A cognitive neuroscientist wants to map which subcortical and cortical regions show increased oxygenated blood flow second by second while volunteers solve mental-rotation puzzles. Which neuroimaging technique is most appropriate?",
+              "choices": [
+                "Electroencephalography (EEG) scalp recording",
+                "Structural magnetic resonance imaging (MRI)",
+                "Functional magnetic resonance imaging (fMRI)",
+                "Computed tomography (CT) scan"
+              ],
+              "key": "C",
+              "rationale": "fMRI detects localized changes in blood oxygenation (BOLD signal), providing strong spatial localization of active cortical and subcortical areas during cognitive tasks.",
+              "distractorNotes": {
+                "A": "EEG offers millisecond timing of surface electrical waves but has poor spatial resolution for deep subcortical structures.",
+                "B": "Standard structural MRI reveals detailed tissue anatomy without measuring task-linked metabolic activity over time.",
+                "D": "CT uses X-rays to capture static anatomical cross-sections and cannot track dynamic blood-flow changes during a task."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-u1-mc12",
+              "prompt": "A split-brain patient whose corpus callosum was severed fixates on a central dot while the word KEY flashes briefly in the left visual field and RING flashes in the right visual field. What will the patient most likely say when asked what word appeared?",
+              "choices": [
+                "Neither word, because severing the corpus callosum causes cortical blindness",
+                "RING, because the right visual field projects to the verbal left hemisphere",
+                "KEY, because the left visual field feeds directly into left-hemisphere speech centers",
+                "Both KEY and RING simultaneously, because the thalamus merges both visual fields"
+              ],
+              "key": "B",
+              "rationale": "Information from the right visual field travels to the left hemisphere (dominant for speech in most people), so the patient verbally reports RING while the left hand could select a key by touch.",
+              "distractorNotes": {
+                "A": "Split-brain patients retain intact primary vision in both hemispheres; only interhemispheric transfer is disrupted.",
+                "C": "Visual pathways cross at the optic chiasm: the left visual field projects to the right hemisphere, which lacks primary speech production.",
+                "D": "Without the corpus callosum, hemispheric visual information does not transfer across hemispheres for unified verbal reporting."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-u1-mc13",
+              "prompt": "A researcher studies a participant who has slept for 5.5 hours. Polysomnography shows rapid sawtooth brain waves resembling wakefulness, darting eye movements, and near-total skeletal muscle paralysis. Which sleep stage is occurring?",
+              "choices": [
+                "NREM-2 spindle sleep",
+                "REM paradoxical sleep",
+                "NREM-3 slow-wave sleep",
+                "NREM-1 onset sleep"
+              ],
+              "key": "B",
+              "rationale": "REM (paradoxical) sleep combines active, desynchronized brain waves and vivid dreaming with brainstem-mediated muscle atonia that prevents acting out dreams.",
+              "distractorNotes": {
+                "A": "NREM-2 features periodic sleep spindles and K-complexes without rapid eye movements or paradoxical muscle atonia.",
+                "C": "NREM-3 is marked by large, slow delta waves and occurs predominantly during the first third of the night.",
+                "D": "NREM-1 is a brief, light onset stage characterized by theta waves and occasional hypnic jerks."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-u1-mc14",
+              "prompt": "A student lifting a 100-gram weight notices when 4 grams are added, consistent with Weber's law (k = 0.04). According to Weber's law, how many grams must be added to a 500-gram weight for the student to detect a just-noticeable difference?",
+              "choices": [
+                "4 grams",
+                "10 grams",
+                "16 grams",
+                "20 grams"
+              ],
+              "key": "D",
+              "rationale": "Weber's law states that the just-noticeable difference is a constant fraction of stimulus intensity: 0.04 × 500 g = 20 g.",
+              "distractorNotes": {
+                "A": "Assumes the difference threshold is a fixed absolute mass rather than a constant proportion of the starting weight.",
+                "B": "Uses half the proportional Weber constant (0.02 instead of 0.04) when scaling up to 500 grams.",
+                "C": "Applies 4% to the 400-gram difference (500 − 100) rather than to the full 500-gram baseline weight."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-u1-mc15",
+              "prompt": "While walking from bright afternoon sunlight into a dimly lit movie theater, a viewer initially sees almost nothing but gradually distinguishes empty seats over 15 minutes. Which retinal receptors primarily drive this recovery of low-light sensitivity?",
+              "choices": [
+                "Hair cells lining the semicircular vestibular canals",
+                "Cones concentrated tightly inside the central fovea",
+                "Rods distributed across the peripheral retina",
+                "Ganglion cells encoding opponent color pairs"
+              ],
+              "key": "C",
+              "rationale": "Rods contain rhodopsin, which regenerates slowly in darkness to enable sensitive achromatic peripheral vision in dim environments (dark adaptation).",
+              "distractorNotes": {
+                "A": "Vestibular hair cells detect head motion and balance, not retinal light sensitivity.",
+                "B": "Cones support sharp color vision in bright light but have low light sensitivity during dark adaptation.",
+                "D": "Retinal ganglion cells relay signals to the optic nerve but do not contain the rhodopsin photopigment driving dark adaptation."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all parts (a)–(g) of the Article Analysis Question clearly in complete sentences. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-u1-fr1",
+              "type": "AAQ",
+              "stimulusId": "psy-u1-s2",
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION",
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ],
+              "prompt": "Refer to the simulated study summary and bar chart on pre-bedtime light exposure and slow-wave sleep to answer parts (a)–(g).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the research method used in this study.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the method as an experiment (or randomized controlled laboratory experiment), noting manipulation of an independent variable and random assignment to conditions."
+                    }
+                  ],
+                  "answer": "The researchers conducted a laboratory experiment because they manipulated the evening light condition (independent variable) and randomly assigned participants to the three lighting groups.",
+                  "steps": [
+                    "Check for active IV manipulation (three lighting conditions) plus random assignment → experiment."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the operational definition of the dependent variable used by the researchers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that slow-wave (N3) sleep was operationally defined as total minutes during the 8-hour EEG recording showing high-amplitude delta waves (0.5–4 Hz) in at least 20% of each 30-second epoch."
+                    }
+                  ],
+                  "answer": "Slow-wave (N3) sleep was operationally defined as the total number of minutes during the 8-hour EEG sleep window containing high-amplitude delta waves (0.5–4 Hz) in at least 20% of each 30-second epoch.",
+                  "steps": [
+                    "Quote the exact measurable procedure for the dependent variable from the study text."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Interpret the statistical significance and magnitude of the difference between the Bright Blue-Enriched group and the Dim Warm group using both the means and the p-value.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Reports the 26-minute reduction (from 84 min to 58 min, a 31.0% decrease) AND explains that p = 0.002 (< 0.05) indicates the difference is statistically significant and unlikely due to random chance alone."
+                    }
+                  ],
+                  "answer": "Participants in the Bright Blue-Enriched group averaged 26 fewer minutes of N3 sleep than those in the Dim Warm group (58 min vs. 84 min, a 31.0% drop). Because p = 0.002 is well below the 0.05 threshold, this difference is statistically significant and unlikely to have occurred by chance alone.",
+                  "steps": [
+                    "Compare group means (84 − 58 = 26 min) and interpret p = 0.002 < 0.05."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one APA ethical guideline explicitly upheld in this study and explain how the researchers met it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies one ethical guideline demonstrated in the summary (informed consent, IRB ethical review, or debriefing) and links it accurately to the procedure described."
+                    }
+                  ],
+                  "answer": "The researchers upheld informed consent by having volunteers sign written consent forms prior to participation (they also obtained IRB review beforehand and debriefed participants the next morning).",
+                  "steps": [
+                    "Name a specific APA guideline (informed consent, IRB review, or debriefing) and cite the matching procedural action."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain the extent to which the researchers' conclusion can be generalized to all adults.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that generalizability to all adults is limited because the study used a small convenience sample (n = 60) of healthy 18–22-year-old undergraduates (68% female) sleeping in an unfamiliar laboratory rather than a random, age-diverse sample at home."
+                    }
+                  ],
+                  "answer": "Generalizability to all adults is limited because researchers recruited a small convenience sample of 60 healthy college undergraduates aged 18–22 (mostly female) rather than randomly sampling diverse age groups, and sleeping with EEG sensors in a lab may differ from home environments.",
+                  "steps": [
+                    "Connect sampling method (convenience sample of college undergraduates) and setting to limited population generalizability."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain whether the results support or refute the researchers' claim regarding the difference between Dim Warm light and Standard Office light.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the results do NOT support a reliable difference between Dim Warm (84 min) and Standard Office light (76 min) because p = 0.14 exceeds 0.05, meaning the 8-minute difference could plausibly reflect chance variation."
+                    }
+                  ],
+                  "answer": "The data do not support a statistically reliable difference between Dim Warm light (84 min) and Standard Office light (76 min) because p = 0.14 is greater than 0.05, indicating the observed 8-minute gap could reasonably arise from random chance.",
+                  "steps": [
+                    "Evaluate the nonsignificant comparison (p = 0.14 > 0.05) rather than relying solely on raw mean difference."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Apply a biological concept involving the suprachiasmatic nucleus (SCN) and pineal gland to explain why bright blue-enriched evening light reduced deep N3 sleep.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that light-sensitive retinal cells signal the hypothalamic suprachiasmatic nucleus (SCN), which instructs the pineal gland to suppress melatonin secretion, delaying circadian sleep drive and reducing deep N3 sleep."
+                    }
+                  ],
+                  "answer": "Light-sensitive retinal photoreceptors send signals to the suprachiasmatic nucleus (SCN) in the hypothalamus, which inhibits the pineal gland from releasing melatonin. Suppressed melatonin delays circadian sleep onset and dampens slow-wave N3 architecture.",
+                  "steps": [
+                    "Trace retinal light detection → SCN → pineal gland → reduced melatonin → disrupted sleep depth."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

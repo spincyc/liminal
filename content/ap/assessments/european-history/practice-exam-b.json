@@ -1,0 +1,1661 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B: AP® European History",
+  "author": "eh-exam-b-author",
+  "directions": "Second full-length practice examination aligned with the May 2027 AP® European History format (195 minutes total): Section I Part A contains 55 stimulus-based four-choice multiple-choice questions (55 minutes, 40% of exam weight). Section II Part A contains 3 required Short-Answer Questions (40 minutes, 20% of exam weight: secondary text, primary text, and non-text visual source). Section II Part B contains 1 seven-document Document-Based Question (60 minutes suggested including 15-minute reading period, 25%) and 1 broad mandatory Long Essay Question (40 minutes suggested, 15%) in 100 minutes. No calculator or external reference sheet is permitted. Record raw points by section and unit only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-peb-f1",
+      "alt": "Grouped bar chart titled Reformation Pamphlet Surge in German-Speaking Lands (1518–1524) comparing annual German vernacular editions versus Latin editions: 1518 (46 vernacular vs. 71 Latin), 1520 (208 vs. 112), 1522 (380 vs. 88), and 1524 (940 vs. 75).",
+      "caption": "Illustrative bibliography estimates of annual vernacular German versus Latin pamphlet editions, 1518–1524."
+    },
+    {
+      "id": "eh-peb-f2",
+      "alt": "Vertical bar chart titled Growth of European Integration Membership (1951–2007) showing member-state counts expanding from 6 (1951/57 ECSC/EEC) to 9 (1973), 12 (1986/92 Maastricht), 15 (1995), 25 (2004 Eastern Enlargement), and 27 (2007 Romania and Bulgaria).",
+      "caption": "Expansion of European Community and European Union member states, 1951–2007."
+    },
+    {
+      "id": "eh-peb-f3",
+      "alt": "Multi-series line graph titled Weimar German Reichstag Election Vote Shares (1924–Nov. 1932) showing the Democratic Bloc (SPD/Z/DDP) declining from 45.9% (Dec 1924) and 46.8% (May 1928) to 40.1% (Sep 1930), 35.1% (Jul 1932), and 33.3% (Nov 1932), while the Nazi Party surges from 3.0% and 2.6% to 18.3%, 37.3%, and 33.1%, and the Communist Party climbs from 9.0% to 16.9%.",
+      "caption": "Popular vote percentages won by democratic and extremist blocs in Weimar Reichstag elections, 1924–1932."
+    },
+    {
+      "id": "eh-peb-f4",
+      "alt": "Grouped bar chart titled Doc 7: Shifting Sectoral Employment in Great Britain (1801–1881) showing labor-force shares: Agriculture and Forestry dropping from 36% (1801) to 22% (1841), 19% (1861), and 13% (1881); Manufacturing and Mining rising from 30% to 41%, 44%, and 45%; Trade, Transport, and Services rising from 34% to 37%, 37%, and 42%.",
+      "caption": "Document 7 (DBQ): Estimated shares of the British labor force by economic sector, 1801–1881."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-peb-s1",
+      "title": "Public-Domain Excerpt: Francesco Petrarch, Letter to Posterity (c. 1351–1374) & Lorenzo Valla Philology Note",
+      "text": "Context: Celebrated as an early founder of Italian humanism, Petrarch broke with medieval scholastic habits by turning directly to classical Roman authors such as Cicero.\n\nPetrarch: \"In order to forget my own time, I have constantly striven to place myself in spirit in other ages, and consequently I delighted in history... Among the many subjects that interested me, I dwelt especially upon antiquity, for our own age has always repelled me.\"\n\nLiminal historical note: A century later, Italian humanist Lorenzo Valla applied critical Latin philology to prove that the 'Donation of Constantine'—long cited to justify papal territorial sovereignty in Italy—contained medieval vocabulary and was an eighth-century forgery."
+    },
+    {
+      "id": "eh-peb-s2",
+      "title": "Liminal Historical Summary: Tudor Court of Star Chamber (1487) & Portuguese Oceanic Route to India (1497–1499)",
+      "text": "Context: Royal governance in Tudor England (1487) and Portuguese maritime expeditions (1497–1499).\n\nLiminal historical summary: After the Wars of the Roses (1455–1485), England's first Tudor king Henry VII banned private aristocratic livery armies, expanded the royal Court of Star Chamber to prosecute rebellious nobles beyond local baronial intimidation, and avoided costly continental wars to build a royal treasury surplus. Meanwhile, Portuguese navigator Vasco da Gama rounded the Cape of Good Hope in 1497–1499, reaching Calicut in India and opening a direct oceanic sea route to Asian markets."
+    },
+    {
+      "id": "eh-peb-s3",
+      "title": "Visual Data: Reformation Pamphlet Surge in German-Speaking Lands (1518–1524)",
+      "text": "Note: Illustrative historical bibliography estimates tracking annual pamphlet editions printed in German vernacular versus scholarly Latin during the first seven years of Martin Luther's Reformation.",
+      "figureIds": [
+        "eh-peb-f1"
+      ]
+    },
+    {
+      "id": "eh-peb-s4",
+      "title": "Public-Domain Excerpt: Ignatius of Loyola, Spiritual Exercises (1548) & Jesuit Rules for Thinking with the Church",
+      "text": "Context: Founded by former Spanish soldier Ignatius of Loyola and recognized by Pope Paul III in 1540, the Society of Jesus (Jesuits) became the premier educational and missionary arm of the Catholic Reformation.\n\n\"Rule 1: Always to be ready to obey with mind and heart, setting aside all judgment of one's own, the true spouse of Jesus Christ, our holy mother, our infallible and orthodox mistress, the Catholic Church... Rule 13: If she shall have defined anything to be black which appears to our eyes to be white, we ought in like manner to pronounce it to be black.\""
+    },
+    {
+      "id": "eh-peb-s5",
+      "title": "Public-Domain Excerpt: King James I of England, Speech to Parliament (1610) & Petition of Right Summary (1628)",
+      "text": "Context: Early Stuart monarchs clashed repeatedly with the English House of Commons over royal prerogatives, taxation, and religious policy.\n\nJames I (1610): \"The state of monarchy is the supremest thing upon earth: for kings are not only God's lieutenants upon earth, and sit upon God's throne, but even by God himself they are called gods... As to dispute what God may do is blasphemy, so is it sedition in subjects to dispute what a king may do in the height of his power.\"\n\nLiminal historical note: Eighteen years later, Parliament forced James's son Charles I to sign the Petition of Right (1628), barring taxation without parliamentary consent, arbitrary imprisonment without cause, and peacetime quartering of troops."
+    },
+    {
+      "id": "eh-peb-s6",
+      "title": "Liminal Illustrative Historical Summary: Habsburg Austria and Brandenburg-Prussia After 1648",
+      "text": "Note: Original Liminal comparative overview of two rival Central European absolutist monarchies emerging after the Peace of Westphalia.\n\n- Habsburg Austria: Blocked from unifying the Holy Roman Empire in 1648, Emperors Leopold I and Charles VI turned eastward—breaking the 1683 Ottoman Siege of Vienna, absorbing Hungary and Transylvania, and issuing the 1713 Pragmatic Sanction to ensure Maria Theresa's undivided succession across diverse ethnic lands.\n- Brandenburg-Prussia: Scattered across northern Germany without natural borders, Frederick William (the Great Elector) and Frederick William I ('the Soldiers' King') built an austere bureaucracy (General Directory) and Europe's most disciplined standing army, making Prussia a formidable military state."
+    },
+    {
+      "id": "eh-peb-s7",
+      "title": "Public-Domain Excerpt: Rene Descartes, Discourse on the Method (1637)",
+      "text": "Context: Seeking an indubitable rational foundation for science and philosophy amid seventeenth-century religious wars, French mathematician Rene Descartes applied systematic methodological doubt.\n\n\"I resolved to reject as absolutely false everything in which I could imagine the least doubt... Yet immediately afterward I noticed that whilst I thus wished to think all things false, it was absolutely essential that the 'I' who thought this should be somewhat; and remarking that this truth 'I think, therefore I am' [Cogito, ergo sum] was so certain and so assured, I judged that I might receive it without scruple as the first principle of the philosophy for which I was seeking.\""
+    },
+    {
+      "id": "eh-peb-s8",
+      "title": "Liminal Historical Summary: Immanuel Kant, 'What Is Enlightenment?' (1784)",
+      "text": "Context: Immanuel Kant, Prussian philosopher, Konigsberg, 1784.\n\nIn his landmark 1784 essay, Kant defined enlightenment as humanity's release from self-incurred immaturity—the inability to use one's own understanding without external guardianship—summarized in the classical motto Sapere aude! (Dare to know!). Kant argued that enlightenment requires above all the freedom to make public use of one's reason in print and scholarship, praising Prussian monarch Frederick the Great for combining broad freedom of public debate with strict insistence on civic obedience."
+    },
+    {
+      "id": "eh-peb-s9",
+      "title": "Liminal Historical Summary: Civil Constitution of the Clergy (July 1790)",
+      "text": "Context: National Assembly religious legislation in revolutionary France, July 1790.\n\nCivil Constitution of the Clergy (1790): Seeking to retire France's national debt and bring the Catholic Church under national sovereignty, the National Assembly confiscated Church estates (backing assignat paper notes), turned bishops and parish priests into salaried civil servants elected by local citizens, and required clergy to swear an oath of loyalty to the nation and constitution rather than recognizing papal administrative jurisdiction.\n\nLiminal historical note: Roughly half of French parish priests ('refractory clergy') refused the oath after Pope Pius VI condemned it, opening a deep schism between devout rural provinces (such as the Vendee) and radical revolutionary Paris."
+    },
+    {
+      "id": "eh-peb-s10",
+      "title": "Liminal Historical Summary: Toussaint Louverture, Letter to the French Directory (November 1797)",
+      "text": "Context: Toussaint Louverture, commander of republican forces in Saint-Domingue, November 1797.\n\nWriting to conservative politicians in the French Directory three years after revolutionary France abolished slavery across its colonies, Louverture warned against any attempt to reimpose bondage on Saint-Domingue's freed population. He reminded Paris that formerly enslaved people who had endured chains when they knew no other existence would now sacrifice everything rather than submit passively to re-enslavement after experiencing liberty."
+    },
+    {
+      "id": "eh-peb-s11",
+      "title": "Liminal Historical Summary: Alexis de Tocqueville, Manchester Travel Notes (1835)",
+      "text": "Context: Alexis de Tocqueville, French political observer traveling in Manchester, England, 1835.\n\nObserving Britain's booming cotton-manufacturing hub during his 1835 tour, Tocqueville captured the stark contrast of early industrial capitalism: out of Manchester's polluted rivers, soot-darkened skies, and squalid working-class quarters flowed unmatched industrial productivity and global wealth. He marveled that in the same city human civilization achieved astonishing material progress while driving laboring populations into severe physical degradation."
+    },
+    {
+      "id": "eh-peb-s12",
+      "title": "Liminal Historical Summary: Friedrich List, The National System of Political Economy (1841) & Zollverein",
+      "text": "Context: Friedrich List, German political economist, Stuttgart, 1841.\n\nList (1841): Challenging British classical free-trade doctrine on behalf of late-industrializing German states, List argued that opening domestic markets unconditionally to Britain's mature mechanized factories would crush young continental industries before they could compete. He advocated temporary protective tariffs alongside a unified internal German customs union as the essential foundation for national industrial independence.\n\nLiminal historical note: Prussia launched the Zollverein customs union in 1834, eliminating internal tariffs across most German states (excluding Austria) and laying economic foundations for German unification."
+    },
+    {
+      "id": "eh-peb-s13",
+      "title": "Liminal Historical Summary: Russian Serf Emancipation (1861) & Austro-Hungarian Ausgleich (1867)",
+      "text": "Context: Imperial reforms in Tsarist Russia (March 1861) and the Habsburg Monarchy (1867).\n\nTsar Alexander II (1861): Following Russia's defeat in the Crimean War, Alexander II declared twenty-two million privately owned serfs legally free—yet required former serfs to pay 49-year redemption installments for inadequate plots managed collectively by village communes (mirs).\n\nAusgleich Compromise (1867): After losing leadership in Germany and Italy following the Austro-Prussian War, Habsburg Emperor Franz Joseph restructured his realm into the Dual Monarchy of Austria-Hungary, granting Hungarian Magyars domestic self-rule while leaving Slavic Czechs, Poles, and Croats subordinate."
+    },
+    {
+      "id": "eh-peb-s14",
+      "title": "Liminal Historical Summary: Sigmund Freud (1899/1900) & Modern Subatomic Physics",
+      "text": "Context: Psychoanalysis in Vienna (1899–1900) and modern physics across Paris, Berlin, and Bern (1898–1905).\n\nFreud (1900): Argued that human consciousness is only the visible tip of the mind, shaped continuously by repressed childhood desires, unconscious drives, and internal conflict between instinctual urges and civilized social norms.\n\nLiminal historical note: Simultaneously, Marie and Pierre Curie's discovery of radium and polonium radioactivity (1898), Max Planck's quantum packets (1900), and Albert Einstein's 1905 relativity papers proved that atoms were neither solid nor immutable."
+    },
+    {
+      "id": "eh-peb-s15",
+      "title": "Liminal Historical Summary: Woodrow Wilson, Fourteen Points Address (January 1918) & Post-1919 Borders",
+      "text": "Context: U.S. President Woodrow Wilson, address to Congress, Washington, D.C., January 1918.\n\nWilson (1918): Outlining a postwar peace program during the final year of World War I, Wilson called for open diplomacy without secret treaties, freedom of the seas, reductions in armaments, national self-determination for peoples of the Austro-Hungarian and Ottoman empires, an independent Poland with sea access, and a general association of nations to guarantee mutual independence.\n\nLiminal historical note: Applying linguistic self-determination cleanly across multi-ethnic Central and Eastern Europe proved impossible in 1919, leaving tens of millions of people as ethnic minorities inside newly created successor states and fueling bitter interwar border disputes."
+    },
+    {
+      "id": "eh-peb-s16",
+      "title": "Liminal Illustrative Historical Summary: The Spanish Civil War (1936–1939) as a Dress Rehearsal for World War II",
+      "text": "Note: Original Liminal historical overview of ideological polarization during the Spanish Civil War.\n\n- Outbreak (1936): General Francisco Franco led conservative Nationalist army officers, monarchists, and Catholic traditionalists in a coup against Spain's elected left-wing Popular Front Republic.\n- Foreign Intervention: Nazi Germany (Condor Legion) and Fascist Italy supplied modern aircraft, tanks, and tens of thousands of troops to Franco—notably bombing the Basque town of Guernica in 1937 (immortalized in Pablo Picasso's anti-war mural)—while the Soviet Union sent arms to the Republic and Western democracies Britain and France pursued 'non-intervention.'\n- Outcome (1939): Franco's victory established a right-wing authoritarian dictatorship lasting until 1975 and deepened fascist confidence before September 1939."
+    },
+    {
+      "id": "eh-peb-s17",
+      "title": "Public-Domain Document Summary: Nikita Khrushchev's 'Secret Speech' (February 1956) & De-Stalinization Limits",
+      "text": "Context: Addressing the Twentieth Congress of the Soviet Communist Party three years after Stalin's death, First Secretary Nikita Khrushchev stunned delegates by denouncing Stalin's 'cult of personality.'\n\nLiminal historical summary: Khrushchev condemned Stalin's Great Purge executions of loyal communists, Gulag mass arrests, and military blunders in 1941, releasing hundreds of thousands of political prisoners and easing literary censorship (a cultural 'Thaw' permitting Aleksandr Solzhenitsyn's One Day in the Life of Ivan Denisovich in 1962). Yet Khrushchev preserved Communist Party monopoly power intact and ordered Soviet tanks into Budapest in November 1956 when Hungarian reformers tried to exit the Warsaw Pact."
+    },
+    {
+      "id": "eh-peb-s18",
+      "title": "Visual Data: Growth of European Integration Membership (1951–2007)",
+      "text": "Note: Examine the bar chart tracking the stepwise membership expansion of the European Coal and Steel Community (1951), European Economic Community (1957), and European Union through 2007.",
+      "figureIds": [
+        "eh-peb-f2"
+      ]
+    },
+    {
+      "id": "eh-peb-s19",
+      "title": "SAQ 1 Secondary Sources: Alexis de Tocqueville (1856) vs. Liminal Practice Historian B on the French Revolution",
+      "text": "Source 1 (Liminal Historical Summary — Alexis de Tocqueville, The Old Regime and the Revolution, 1856): Analyzing the long-term evolution of French government, Tocqueville argued that the French Revolution did not invent administrative centralization from scratch; instead, it cleared away surviving feudal privileges that obstructed a centralized bureaucracy already constructed under Cardinal Richelieu and King Louis XIV. In place of royal intendants, Napoleon Bonaparte installed departmental prefects wielding even more uniform state authority.\n\nSource 2 (Liminal Practice Secondary Source — Historian B): \"Emphasizing bureaucratic continuity underplays the genuinely revolutionary ideological break of 1789. Abolishing legal estates, proclaiming universal male civic equality, transferring sovereignty from a sacred monarch to the nation, and creating mass political citizenship reshaped European political culture irreversibly—even when conservative kings briefly returned in 1815.\""
+    },
+    {
+      "id": "eh-peb-s20",
+      "title": "SAQ 2 Liminal Historical Summary: Twelve Articles of the Swabian Peasants (March 1525) & Martin Luther's Reply (May 1525)",
+      "text": "Context: Swabian peasant representatives (March 1525) and Protestant reformer Martin Luther (May 1525), southern and central Germany.\n\nTwelve Articles of the Swabian Peasants (March 1525): Circulated in print amid rising noble rents and lost common woodlands, the peasants petitioned that every parish community have the right to elect and dismiss its own pastor to preach the Gospel purely. Invoking Christian Scripture, they argued that because Christ had redeemed all believers equally with his blood, holding fellow Christians as hereditary serfs violated the Gospel and ought to be abolished.\n\nMartin Luther, Against the Robbing and Murdering Hordes of Peasants (May 1525): Condemning the spreading rural insurrection, Luther denounced armed rebellion as far worse than ordinary murder—likening it to a destructive fire ravaging an entire land. He urged secular rulers and magistrates to crush the insurgents without mercy, insisting that nothing was more poisonous or devilish than a rebel defying divinely ordained civil authority."
+    },
+    {
+      "id": "eh-peb-s21",
+      "title": "SAQ 3 Non-Text Visual Source: Weimar German Reichstag Election Vote Shares (1924–November 1932)",
+      "text": "Note: Examine the line graph below showing popular vote percentages won by the pro-republic Weimar Democratic Coalition (SPD, Center, DDP), the Nazi Party (NSDAP), and the Communist Party (KPD) across five Reichstag elections.",
+      "figureIds": [
+        "eh-peb-f3"
+      ]
+    },
+    {
+      "id": "eh-peb-s22",
+      "title": "DBQ Document Packet (Documents 1–7): Industrialization, Social Hierarchies, and Debates Over State Intervention in Western Europe (1815–1890)",
+      "text": "Note: Documents 1, 2, 4, and 6 are original Liminal historical summaries; Documents 3 and 5 are pre-1931 public-domain historical excerpts; Document 7 is an original Liminal visual chart based on historical British census labor-force estimates.\n\nDocument 1 — Source: Liminal Historical Summary of Andrew Ure, Scottish physician and manufacturing advocate, The Philosophy of Manufactures (London, 1835): Defending mechanized British cotton mills, Ure argued that scientific machinery served a philanthropic purpose by relieving workers of exhausting manual precision and repetitive physical strain. He contended that steam power multiplied employment and inexpensive goods across society while warning that parliamentary limits on factory hours would hobble capital investment and drive British export orders abroad.\n\nDocument 2 — Source: Liminal Historical Summary of Louis Blanc, French journalist and socialist reformer, The Organization of Work (Paris, 1839): Denouncing unregulated industrial competition as ruinous for propertyless wage earners forced to sell their labor for bare subsistence while rival employers slashed wages, Blanc urged the state to act as banker of the poor. He proposed raising public credit to establish cooperative social workshops managed by workers themselves, replacing cutthroat laissez-faire competition with fraternal solidarity.\n\nDocument 3 — Source: Testimony of Betty Harris, age 37, coal drawer in a Lancashire mine, before the British Royal Commission on the Employment of Children and Women in Mines (1842): \"I have a belt round my waist, and a chain passing between my legs, and I go on my hands and feet... The road is very steep, and we have to hold by a rope... My clothes are wet through almost all day long... I have drawn till I have had the skin off me.\"\n\nDocument 4 — Source: Liminal Historical Summary of Friedrich Engels, German textile-mill owner's son and social critic, The Condition of the Working Class in England (1845): Surveying industrial Manchester, Engels observed that the city's layout allowed wealthy merchants and manufacturers to commute daily from airy suburban villas into commercial avenues without glimpsing the overcrowded, polluted working-class alleys concealed behind the main streets. He concluded that industrial capitalism had forged a distinct wage proletariat whose daily living conditions, mortality rates, and class interests diverged sharply from the bourgeoisie.\n\nDocument 5 — Source: Samuel Smiles, British author and former railway secretary, Self-Help (London, 1859): \"The spirit of self-help is the root of all genuine growth in the individual; and, exhibited in the lives of many, it constitutes the true source of national vigor and strength. Help from without is often enfeebling in its effects, but help from within invariably invigorates. Whatever is done for men or classes, to a certain extent takes away the stimulus and necessity of doing for themselves... No laws, however stringent, can make the idle industrious, the thriftless provident, or the drunken sober.\"\n\nDocument 6 — Source: Liminal Historical Summary of Chancellor Otto von Bismarck, speech to the German Reichstag during debates linking renewal of the Anti-Socialist Law to national workers' insurance (May 1884): Urging deputies to guarantee industrial workers support in sickness, workplace injury, and old age alongside renewed restrictions on socialist agitation, Bismarck argued that active state social concern would undercut the revolutionary appeal of Social Democracy. By providing mandatory national insurance, he maintained, the German Empire would earn working-class loyalty as a protective institution worth defending.\n\nDocument 7 — Source: Historical British Labor Force Shares by Economic Sector (1801–1881, Visual Chart): Examine the grouped bar chart below tracking the shifting percentage of Great Britain's working population employed in Agriculture & Forestry, Manufacturing & Mining, and Trade, Transport & Services from 1801 through 1881.",
+      "figureIds": [
+        "eh-peb-f4"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer all 55 stimulus-based multiple-choice questions in 55 minutes. Choose the single best option (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-peb-mc01",
+              "prompt": "How did Petrarch's intellectual attitude toward classical antiquity lay foundations for the Renaissance?",
+              "choices": [
+                "He rejected Latin eloquence in favor of strict scholastic Aristotelian logic.",
+                "He framed medieval centuries as an age of decline before a classical revival.",
+                "He insisted that contemporary feudal politics surpassed ancient Roman civilization.",
+                "He urged Italian scholars to burn ancient Roman writings by Cicero and Livy."
+              ],
+              "key": "B",
+              "rationale": "Petrarch invented the historical divide between classical antiquity, a 'Dark Age' in between, and a renewed modern age recovering classical Latin texts and moral philosophy.",
+              "distractorNotes": {
+                "A": "Petrarch explicitly mocked dense medieval scholastic syllogisms in favor of persuasive classical rhetoric and moral letters.",
+                "C": "The excerpt states clearly that 'our own age has always repelled me,' elevating antiquity as his cultural touchstone.",
+                "D": "Petrarch avidly hunted monastic libraries to rediscover lost manuscripts of Cicero's letters and classical poetry."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-peb-s1"
+            },
+            {
+              "id": "eh-peb-mc02",
+              "prompt": "Why was Lorenzo Valla's philological proof exposing the Donation of Constantine historically significant?",
+              "choices": [
+                "Textual criticism could overturn entrenched institutional claims.",
+                "It led the papacy to cede Rome to Ottoman forces in 1453.",
+                "It proved that Constantine had founded the Medici Bank in Florence.",
+                "It halted the spread of classical Latin grammar inside Italian schools."
+              ],
+              "key": "A",
+              "rationale": "By proving linguistically that a cornerstone papal legal claim was forged centuries after Emperor Constantine's death, Valla demonstrated the explosive critical power of humanist philology—later echoed by Erasmus and Reformers.",
+              "distractorNotes": {
+                "B": "The papacy retained control of Rome and the Papal States for four more centuries until 1870.",
+                "C": "The Donation of Constantine was a forged imperial grant of Western territorial authority to the pope, unrelated to Medici banking.",
+                "D": "Valla's triumph actually elevated classical Latin philology as the premier scholarly discipline of Renaissance Europe."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-peb-s1"
+            },
+            {
+              "id": "eh-peb-mc03",
+              "prompt": "Why did northern Italian cities like Florence, Venice, and Milan serve as the primary birthplace of the artistic and humanist Renaissance?",
+              "choices": [
+                "The Black Death spared Italian port cities during the mid-fourteenth century.",
+                "Northern Italy possessed Europe's largest coal deposits and steam textile mills.",
+                "Mediterranean commercial wealth funded competing civic and princely patrons.",
+                "Italy had already unified under a single centralized royal monarchy in 1400."
+              ],
+              "key": "C",
+              "rationale": "Commercial banking and Levantine trade generated vast urban wealth in fiercely competitive city-states, where merchants like the Medici, guilds, and popes commissioned art and scholarship to display civic prestige.",
+              "distractorNotes": {
+                "A": "Italian maritime ports such as Venice, Genoa, and Florence were hit first and hardest by the 1347–1351 Black Death.",
+                "B": "Coal-powered steam factories emerged in late eighteenth-century Britain, not fifteenth-century Italy.",
+                "D": "Italy remained politically fragmented among rival city-states and duchies until 1861."
+              },
+              "topics": [
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY",
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-peb-s1"
+            },
+            {
+              "id": "eh-peb-mc04",
+              "prompt": "How did King Henry VII's Court of Star Chamber advance Tudor state centralization in England?",
+              "choices": [
+                "It invited papal judges from Rome to overturn English common-law verdicts.",
+                "It established universal manhood suffrage for English county sheriffs.",
+                "Royal councilors disciplined mighty nobles beyond intimidated local juries.",
+                "It transferred crown taxing authority directly to hereditary feudal barons."
+              ],
+              "key": "C",
+              "rationale": "Because powerful lords routinely bribed or intimidated local juries during the Wars of the Roses, the Star Chamber used crown ministers to enforce order and weaken private aristocratic militias.",
+              "distractorNotes": {
+                "A": "Tudor monarchs guarded royal judicial jurisdiction fiercely, culminating in Henry VIII's 1534 break from Rome.",
+                "B": "Tudor England remained a hierarchical monarchy with narrow propertied parliamentary voting.",
+                "D": "Henry VII curbed baronial armies and relied on loyal gentry Justices of the Peace rather than empowering feudal barons."
+              },
+              "topics": [
+                "EH.1.NEW_MONARCHIES_STATECRAFT"
+              ],
+              "stimulusId": "eh-peb-s2"
+            },
+            {
+              "id": "eh-peb-mc05",
+              "prompt": "What primary economic motive drove Portugal under Prince Henry and Vasco da Gama to pioneer the sea route around Africa to India?",
+              "choices": [
+                "Bypassing Venetian and Ottoman Asian spice middlemen",
+                "Converting European Protestants back to Catholicism across Scandinavia",
+                "Exporting Portuguese coal and steel locomotives to Ming Chinese ports",
+                "Establishing vast settler grain farms across the central Sahara Desert"
+              ],
+              "key": "A",
+              "rationale": "Following the 1453 Ottoman conquest of Constantinople, overland Asian pepper and clove prices rose sharply; direct Atlantic-Indian caravel routes let Lisbon cut out Mediterranean middlemen and erect fortified Indian Ocean trading posts.",
+              "distractorNotes": {
+                "B": "Portuguese voyages in the 1490s predated Martin Luther's Protestant Reformation by two decades.",
+                "C": "Coal-powered locomotives were nineteenth-century industrial inventions absent in the 1490s.",
+                "D": "Portugal built coastal maritime trading forts (feitorias) along West Africa, Goa, and Malacca rather than Saharan grain farms."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "stimulusId": "eh-peb-s2"
+            },
+            {
+              "id": "eh-peb-mc06",
+              "prompt": "Which technological combination made Iberian oceanic voyages like Vasco da Gama's and Columbus's feasible by the late fifteenth century?",
+              "choices": [
+                "Ironclad steamships, submarine telegraph cables, and diesel turbines",
+                "Caravel ships, lateen sails, magnetic compasses, and astrolabes",
+                "Oar-powered Roman triremes navigating close to familiar coastal landmarks",
+                "Hot-air observation balloons, steel railways, and radar navigation"
+              ],
+              "key": "B",
+              "rationale": "Borrowing and refining Islamic, Asian, and Mediterranean maritime tools—especially lateen triangular sails for tacking into wind, sternpost rudders, portolan charts, and astrolabes—enabled open-ocean navigation.",
+              "distractorNotes": {
+                "A": "Iron steamships, telegraph cables, and diesel engines emerged during the nineteenth and twentieth centuries.",
+                "C": "Mediterranean oar-driven galleys were poorly suited to rough open Atlantic waters compared with ocean-going caravels.",
+                "D": "Balloons, steel rails, and radar belonged to modern industrial and military eras centuries later."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES",
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY"
+              ],
+              "stimulusId": "eh-peb-s2"
+            },
+            {
+              "id": "eh-peb-mc07",
+              "prompt": "Based on the pamphlet chart, what dramatic shift in German print culture occurred between 1518 and 1524?",
+              "choices": [
+                "German-language printing collapsed after the 1521 Diet of Worms.",
+                "Latin pamphlet editions steadily outnumbered German editions through 1524.",
+                "Total annual pamphlet output fell by half between 1520 and 1524.",
+                "Vernacular German pamphlets surged twentyfold, eclipsing Latin editions."
+              ],
+              "key": "D",
+              "rationale": "German vernacular pamphlet editions exploded from 46 (1518) to 940 (1524)—more than twelve times the 75 Latin editions published in 1524—turning theological dispute into Europe's first mass-media movement.",
+              "distractorNotes": {
+                "A": "Following the 1521 Diet of Worms, German vernacular output skyrocketed from 208 (1520) to 380 (1522) and 940 (1524).",
+                "B": "Latin led only in 1518 (71 vs. 46); by 1520 vernacular German editions already nearly doubled Latin (208 vs. 112).",
+                "C": "Combined annual editions rose dramatically from 320 in 1520 to over 1,015 in 1524."
+              },
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS"
+              ],
+              "stimulusId": "eh-peb-s3"
+            },
+            {
+              "id": "eh-peb-mc08",
+              "prompt": "How did Protestant Reformers make the vernacular pamphlet boom shown in the chart accessible even to illiterate German townspeople and villagers?",
+              "choices": [
+                "By banning public sermons and hymns in favor of silent private reading",
+                "By requiring peasants to decode Greek New Testament manuscripts independently",
+                "By distributing universal free university Latin tuition across rural parishes",
+                "By pairing short pamphlets with woodcut illustrations and public reading"
+              ],
+              "key": "D",
+              "rationale": "Artists like Lucas Cranach produced vivid woodcut caricatures (contrasting humble Christ with ornate popes), while literate artisans read pamphlets aloud in taverns and sang vernacular Lutheran hymns.",
+              "distractorNotes": {
+                "A": "Protestants elevated vernacular preaching and congregational hymn-singing to the very center of worship.",
+                "B": "Luther translated the New Testament into accessible vernacular German (1522) so commoners could hear scripture in their native tongue.",
+                "C": "Reformation mass reach did not depend on university Latin education for peasants; it intentionally bypassed Latin."
+              },
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS"
+              ],
+              "stimulusId": "eh-peb-s3"
+            },
+            {
+              "id": "eh-peb-mc09",
+              "prompt": "Which radical Reformation group alarmed both Lutherans and Catholics during the 1520s–1530s by rejecting infant baptism and secular oaths?",
+              "choices": [
+                "Anabaptists urging adult baptism and church-state separation",
+                "Anglicans upholding King Henry VIII's royal Act of Supremacy",
+                "Politiques favoring royal pragmatism over confessional civil warfare",
+                "Jesuits taking special vows of direct missionary obedience to the pope"
+              ],
+              "key": "A",
+              "rationale": "Anabaptists argued scripture supported voluntary adult baptism, refused military service and civic oaths, and—after a brief apocalyptic takeover in Munster (1534–1535)—faced fierce persecution from both Protestant and Catholic magistrates.",
+              "distractorNotes": {
+                "B": "Anglicans firmly tied church governance to the English monarch rather than separating from secular authority.",
+                "C": "Politiques were late sixteenth-century statesmen like Henry IV prioritizing secular political unity over religious warfare.",
+                "D": "Jesuits were the premier Catholic Counter-Reformation order committed to papal obedience."
+              },
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS",
+                "EH.2.FAMILY_GENDER_POPULAR_CULTURE"
+              ],
+              "stimulusId": "eh-peb-s3"
+            },
+            {
+              "id": "eh-peb-mc10",
+              "prompt": "Which core Protestant principle is Ignatius of Loyola directly rejecting in Rules 1 and 13 above?",
+              "choices": [
+                "The existence of Catholic diocesan bishops and monastic vows",
+                "Individual scriptural interpretation independent of Church teaching",
+                "Using missionary education to reach non-European populations in Asia",
+                "Maintaining Latin liturgy inside Roman Catholic cathedrals"
+              ],
+              "key": "B",
+              "rationale": "Directly countering Luther's sola scriptura and individual conscience, Loyola demanded disciplined intellectual obedience to the teaching authority (magisterium) of the Catholic Church and the papacy.",
+              "distractorNotes": {
+                "A": "Jesuits staunchly defended Catholic episcopal hierarchy and papal supremacy rather than rejecting bishops.",
+                "C": "Jesuit missionaries like Francis Xavier and Matteo Ricci famously pioneered Catholic missions across India, Japan, China, and Latin America.",
+                "D": "Jesuits upheld the Latin Tridentine Mass reaffirmed by the Council of Trent."
+              },
+              "topics": [
+                "EH.2.CATHOLIC_COUNTER_REFORMATION"
+              ],
+              "stimulusId": "eh-peb-s4"
+            },
+            {
+              "id": "eh-peb-mc11",
+              "prompt": "By which principal strategy did the Jesuits successfully win back large parts of Poland, Bavaria, and Austria to Catholicism between 1550 and 1648?",
+              "choices": [
+                "Founding elite humanist schools and serving as royal confessors",
+                "Closing Catholic monasteries in favor of lay urban merchant councils",
+                "Distributing Lutheran vernacular Bibles across German princely courts",
+                "Adopting Calvinist predestination inside Central European universities"
+              ],
+              "key": "A",
+              "rationale": "Blending Renaissance humanist classical pedagogy with strict Catholic orthodoxy, Jesuit colleges educated aristocratic elites across Central Europe while Jesuit advisors counseled Catholic Habsburg and Polish monarchs.",
+              "distractorNotes": {
+                "B": "The Catholic Reformation revitalized monastic and apostolic orders (Jesuits, Ursulines, Carmelites) rather than abolishing them.",
+                "C": "Jesuits promoted Tridentine Catholic catechisms and Latin Vulgate authority rather than Lutheran translations.",
+                "D": "Jesuits fiercely opposed Calvinist predestination, upholding human free will and Catholic sacramental grace."
+              },
+              "topics": [
+                "EH.2.CATHOLIC_COUNTER_REFORMATION"
+              ],
+              "stimulusId": "eh-peb-s4"
+            },
+            {
+              "id": "eh-peb-mc12",
+              "prompt": "How did Catholic France under Cardinal Richelieu complicate the religious map during the final phase of the Thirty Years' War (1635–1648)?",
+              "choices": [
+                "Catholic France allied with Protestant Sweden against Catholic Habsburgs.",
+                "France converted to Lutheranism to qualify for the Peace of Augsburg.",
+                "France united militarily with Spain and Austria to crush Lutheran Saxony.",
+                "France maintained armed neutrality throughout the seventeenth century."
+              ],
+              "key": "A",
+              "rationale": "Prioritizing dynastic raison d'etat over confessional solidarity, Richelieu subsidized Lutheran Sweden and entered the war directly against Catholic Spain and Austria to break Habsburg encirclement.",
+              "distractorNotes": {
+                "B": "France remained firmly Catholic domestically (Richelieu crushed Huguenot fortresses at La Rochelle in 1628) while allying with Protestants abroad.",
+                "C": "Bourbon France viewed Habsburg Spain and Austria as its greatest dynastic threat and fought directly against them.",
+                "D": "France intervened heavily from 1635 to 1648 and emerged from Westphalia as Europe's preeminent land power."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA"
+              ],
+              "stimulusId": "eh-peb-s4"
+            },
+            {
+              "id": "eh-peb-mc13",
+              "prompt": "Which fundamental constitutional clash separated King James I (and Charles I) from England's House of Commons during the early seventeenth century?",
+              "choices": [
+                "Whether women should serve in the House of Lords alongside Anglican bishops",
+                "Whether England should join the Catholic Holy Roman Empire under Vienna",
+                "Royal divine-right prerogative versus Parliamentary consent over taxes and laws",
+                "Whether industrial textile factories should adopt an eight-hour workday"
+              ],
+              "key": "C",
+              "rationale": "The Stuart kings claimed divine-right authority to collect extra-parliamentary levies (such as Ship Money) and govern church ceremony, while gentry-dominated Parliaments defended statutory consent to taxation and common-law liberties.",
+              "distractorNotes": {
+                "A": "Both crown and Parliament confined seventeenth-century political officeholding strictly to propertied men.",
+                "B": "Neither James I nor Parliament sought annexation into the Catholic Habsburg Holy Roman Empire.",
+                "D": "Mechanized industrial factories and eight-hour workday debates belonged to the nineteenth century, not 1610–1628."
+              },
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "stimulusId": "eh-peb-s5"
+            },
+            {
+              "id": "eh-peb-mc14",
+              "prompt": "What religious tension simultaneously intensified the constitutional conflict between Charles I and Parliament prior to the 1642 English Civil War?",
+              "choices": [
+                "Puritans feared Archbishop Laud's rituals signaled Catholic return.",
+                "Charles I tried to abolish the Anglican bishopric and install Geneva Calvinism.",
+                "English Quakers controlled the royal cavalry defending Charles I in 1642.",
+                "Parliament demanded reuniting the Church of England with Pope Urban VIII."
+              ],
+              "key": "A",
+              "rationale": "When Charles I and Archbishop William Laud imposed ornate Anglican ceremony and tried forcing the English Prayer Book onto Presbyterian Scotland, Scots rebelled—forcing Charles to summon the Long Parliament in 1640.",
+              "distractorNotes": {
+                "B": "Charles I staunchly defended episcopal bishops ('No bishop, no king'), clashing sharply with Presbyterian and Puritan reformers.",
+                "C": "Cavalier royalists were predominantly Anglican and Catholic aristocrats, while Quakers emerged as pacifists later in the 1650s.",
+                "D": "Parliamentary opposition was heavily Puritan and fiercely anti-Catholic, the opposite of seeking reunion with Rome."
+              },
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "stimulusId": "eh-peb-s5"
+            },
+            {
+              "id": "eh-peb-mc15",
+              "prompt": "How did Oliver Cromwell's Protectorate (1653–1658) following Charles I's execution shape English political attitudes by 1660?",
+              "choices": [
+                "Cromwell restored Catholic papal authority across Ireland and England.",
+                "Unpopular military rule paved the way for the 1660 Restoration.",
+                "Cromwell's republic endured peacefully as Britain's permanent government forever.",
+                "Cromwell invited Louis XIV to rule England directly from Versailles."
+              ],
+              "key": "B",
+              "rationale": "Weary of military rule, heavy taxes, and strict Puritan moral bans on theaters and sports, England welcomed Charles II back in 1660—yet Parliament's power remained permanently strengthened.",
+              "distractorNotes": {
+                "A": "Cromwell ruthlessly suppressed Irish Catholic royalists at Drogheda and Wexford rather than restoring papal rule.",
+                "C": "The Commonwealth and Protectorate collapsed shortly after Cromwell's death in 1658, restoring monarchy in 1660.",
+                "D": "Cromwell pursued assertive English naval nationalism (Navigation Act of 1651), never submitting to French Bourbon rule."
+              },
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "stimulusId": "eh-peb-s5"
+            },
+            {
+              "id": "eh-peb-mc16",
+              "prompt": "What major structural challenge distinguished Habsburg Austria's absolutism from both Louis XIV's France and Hohenzollern Prussia?",
+              "choices": [
+                "Austria possessed Europe's largest Atlantic sugar and slave-trade empire.",
+                "Austria adopted a single unified national language across Hungary and Bohemia.",
+                "Austria abolished its landed nobility after breaking the 1683 Ottoman siege.",
+                "Habsburg rulers governed a patchwork of rival languages, diets, and customs."
+              ],
+              "key": "D",
+              "rationale": "Ruling German Austria, Czech Bohemia, Magyar Hungary, and later Italian and Belgian lands, Habsburg emperors never achieved France's cultural uniformity or Prussia's centralized obedience—especially facing proud Hungarian nobles.",
+              "distractorNotes": {
+                "A": "Landlocked Central European Austria had no major Atlantic plantation empire comparable to Britain, France, or Spain.",
+                "B": "Multi-ethnic linguistic diversity persisted inside the Habsburg realm all the way until its 1918 collapse.",
+                "C": "Habsburg rulers relied heavily on loyal Catholic Bohemian and Austrian aristocrats while negotiating compromises with Hungarian magnates."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-peb-s6"
+            },
+            {
+              "id": "eh-peb-mc17",
+              "prompt": "How did King Frederick II ('the Great') of Prussia immediately test the 1713 Pragmatic Sanction upon ascending the Prussian throne in 1740?",
+              "choices": [
+                "He voluntarily ceded Brandenburg to Maria Theresa to preserve German unity.",
+                "He seized rich Habsburg Silesia, igniting the War of the Austrian Succession.",
+                "He reduced Prussia's standing army to invest in Dutch merchant shipping.",
+                "He allied with Ottoman forces to conquer London and Amsterdam in 1741."
+              ],
+              "key": "B",
+              "rationale": "Ignoring Prussia's earlier signature on the Pragmatic Sanction, Frederick II exploited Maria Theresa's accession to seize industrial Silesia—doubling Prussia's population and turning Prussia into a rival German Great Power.",
+              "distractorNotes": {
+                "A": "Frederick II aggressively expanded Prussian territory at Habsburg expense rather than ceding Brandenburg.",
+                "C": "Frederick II wielded the disciplined army inherited from his father Frederick William I immediately upon becoming king.",
+                "D": "Prussia fought continental balance-of-power wars against Austria, never invading Britain or the Netherlands with Ottoman troops."
+              },
+              "topics": [
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY"
+              ],
+              "stimulusId": "eh-peb-s6"
+            },
+            {
+              "id": "eh-peb-mc18",
+              "prompt": "What dramatic 1756 alliance shift—known as the Diplomatic Revolution—occurred because Austria was determined to recover Silesia from Prussia?",
+              "choices": [
+                "Historic rivals Austria and France allied while Britain backed Prussia.",
+                "Britain and France merged into a single Atlantic empire against Russia.",
+                "Spain and the Dutch Republic partitioned Great Britain during the 1750s.",
+                "Prussia and Austria dissolved their borders into one unified German Republic."
+              ],
+              "key": "A",
+              "rationale": "Ending two centuries of Bourbon-Habsburg enmity, Austria allied with France and Russia to encircle Prussia, prompting Britain to shift to Prussia's side—setting the stage for the global Seven Years' War (1756–1763).",
+              "distractorNotes": {
+                "B": "Britain and France remained bitter global colonial enemies fighting across North America, the Caribbean, and India.",
+                "C": "Britain emerged from the Seven Years' War as the world's supreme naval and colonial power, never facing partition.",
+                "D": "Austro-Prussian rivalry actually sharpened across the Seven Years' War and lasted until Prussia defeated Austria in 1866."
+              },
+              "topics": [
+                "EH.3.MERCANTILISM_GLOBAL_TRADE",
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY"
+              ],
+              "stimulusId": "eh-peb-s6"
+            },
+            {
+              "id": "eh-peb-mc19",
+              "prompt": "Which philosophical principle introduced by Rene Descartes shaped modern scientific conceptions of the physical world?",
+              "choices": [
+                "Cartesian dualism separating thinking mind from mechanical physical matter",
+                "Blind faith in ancient Galen's four bodily humors without dissection",
+                "Aristotelian teleology asserting stones fall because they desire earth's center",
+                "Rejection of mathematical geometry as unreliable for describing motion"
+              ],
+              "key": "A",
+              "rationale": "By dividing reality into non-material thinking mind (res cogitans) and purely mechanical extended matter (res extensa), Descartes cleared away mystical spirits from physics and invited geometric, mechanical explanation of nature.",
+              "distractorNotes": {
+                "B": "Seventeenth-century anatomy (William Harvey's 1628 circulation of blood) and Descartes's mechanical physiology overturned Galen's four humors.",
+                "C": "Descartes helped dismantle Aristotelian qualitative physics in favor of mathematical mechanical laws.",
+                "D": "Descartes invented analytic geometry (Cartesian coordinates), treating mathematics as the highest standard of certainty."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-peb-s7"
+            },
+            {
+              "id": "eh-peb-mc20",
+              "prompt": "Which persistent cultural continuity coexisted alongside breakthroughs by Descartes, Galileo, and Newton during the seventeenth century?",
+              "choices": [
+                "European peasants widely adopted Newtonian calculus before 1690.",
+                "Medical bloodletting vanished from European hospitals by 1650.",
+                "European churches closed university astronomy faculties across the continent.",
+                "Astrology, alchemy, and folk magic still attracted scientific interest."
+              ],
+              "key": "D",
+              "rationale": "The Scientific Revolution transformed elite natural philosophy gradually: Johannes Kepler cast horoscopes for patrons, Isaac Newton wrote extensively on alchemy and biblical prophecy, and traditional humoral medicine persisted for generations.",
+              "distractorNotes": {
+                "A": "Higher mathematics remained confined to a small literate circle of scholars and academies, not rural peasants.",
+                "B": "Traditional humoral bleeding and purging remained standard medical practice well into the nineteenth century.",
+                "C": "Jesuit astronomers and European universities taught mathematical astronomy actively even while debating heliocentrism."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-peb-s7"
+            },
+            {
+              "id": "eh-peb-mc21",
+              "prompt": "How did Dutch scientist Baruch Spinoza push Cartesian rationalism even further in the late seventeenth century?",
+              "choices": [
+                "He proved experimentally that planets orbit a stationary Earth.",
+                "He defended divine-right monarchy and strict censorship of Jewish scholars.",
+                "He rejected rationalism in favor of ecstatic pietist revivalism.",
+                "He equated God with Nature itself, rejecting miracles and clerical authority."
+              ],
+              "key": "D",
+              "rationale": "Excommunicated by Amsterdam's synagogue for his radical pantheism (Deus sive Natura), Spinoza argued that God and the lawful universe are one substance—helping inspire the Radical Enlightenment.",
+              "distractorNotes": {
+                "A": "Spinoza was a philosopher and lens grinder who accepted modern Copernican astronomy.",
+                "B": "Spinoza championed freedom of thought, democratic tolerance, and critical biblical history against censorship.",
+                "C": "Spinoza constructed his Ethics in rigorous geometric proofs, representing the height of rationalism rather than emotional revivalism."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-peb-s7"
+            },
+            {
+              "id": "eh-peb-mc22",
+              "prompt": "What specific political bargain under Frederick the Great of Prussia is Immanuel Kant describing in his closing account of Prussian royal policy?",
+              "choices": [
+                "Broader public scholarly debate paired with strict obedience to royal authority",
+                "Immediate abolition of Prussian taxes whenever newspaper editors protested",
+                "Total ban on philosophical publishing inside Prussian universities",
+                "Replacement of the Hohenzollern monarchy with an elected German senate"
+              ],
+              "key": "A",
+              "rationale": "Kant captured the exact compromise of Frederick II's enlightened absolutism: scholars and clergy enjoyed wide intellectual freedom in print ('public use of reason'), while subjects owed strict civic and military obedience to the state.",
+              "distractorNotes": {
+                "B": "Frederick II never allowed public criticism to override royal taxation or military conscription.",
+                "C": "Frederick II relaxed literary and religious censorship noticeably relative to neighboring courts, inviting Voltaire to Potsdam.",
+                "D": "Frederick II preserved autocratic Hohenzollern rule without creating a national elected senate."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS",
+                "EH.4.ENLIGHTENED_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-peb-s8"
+            },
+            {
+              "id": "eh-peb-mc23",
+              "prompt": "How did eighteenth-century religious movements like German Pietism and English Methodism (led by John Wesley) relate to the Enlightenment rationalism Kant praised?",
+              "choices": [
+                "They sought to restore papal authority over Lutheran Prussia and Anglican Britain.",
+                "They prohibited ordinary artisans and women from attending open-air sermons.",
+                "They rejected Christian scripture in favor of atheist materialism.",
+                "They emphasized heartfelt personal conversion rather than cold deist reason."
+              ],
+              "key": "D",
+              "rationale": "Reacting against both stiff state-church orthodoxy and cool Enlightenment deism, Pietism and Methodism revitalized popular Protestantism through emotional devotion, Bible study, and practical charity.",
+              "distractorNotes": {
+                "A": "Both movements arose within Protestant Lutheranism and Anglicanism without seeking reunion with Rome.",
+                "B": "John Wesley famously preached outdoors to coal miners, industrial workers, and women excluded from elite pews.",
+                "C": "Pietists and Methodists were intensely devout Christians rather than atheist materialists like Baron d'Holbach."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-peb-s8"
+            },
+            {
+              "id": "eh-peb-mc24",
+              "prompt": "How did changing attitudes toward childhood and family life evolve among eighteenth-century Western European middle classes, influenced by thinkers like Locke and Rousseau?",
+              "choices": [
+                "Lower infant mortality fostered warmer parenting and practical child education.",
+                "Middle-class families began sending seven-year-olds into aristocratic monasteries.",
+                "Foundling hospitals vanished because illegitimacy rates dropped to zero.",
+                "Wet-nursing increased across wealthy homes after Rousseau praised hired nurses."
+              ],
+              "key": "A",
+              "rationale": "Influenced by Locke's tabula rasa ('blank slate') and Rousseau's Emile—alongside slightly improving survival rates—bourgeois parents gradually favored affectionate child-rearing, maternal nursing, and age-appropriate books.",
+              "distractorNotes": {
+                "B": "Bourgeois families increasingly favored secular tutors, academies, and commercial training over monastic oblates.",
+                "C": "Urban migration actually raised eighteenth-century illegitimacy rates and packed urban foundling hospitals across Paris and London.",
+                "D": "Rousseau fiercely criticized aristocratic wet-nursing and urged upper-class mothers to nurse their own infants."
+              },
+              "topics": [
+                "EH.4.DEMOGRAPHICS_AGRICULTURAL_SHIFT"
+              ],
+              "stimulusId": "eh-peb-s8"
+            },
+            {
+              "id": "eh-peb-mc25",
+              "prompt": "Why did historians call the 1790 Civil Constitution of the Clergy the single greatest strategic blunder of the French Revolution's moderate phase?",
+              "choices": [
+                "It unified Pope Pius VI and Parisian sans-culottes into one coalition.",
+                "It persuaded King Louis XVI to embrace radical Jacobin republicanism eagerly.",
+                "It alienated millions of devout peasants and fueled counterrevolutionary war.",
+                "It restored feudal tithes and returned confiscated church estates to bishops."
+              ],
+              "key": "C",
+              "rationale": "Forcing parish priests to swear loyalty to the secular state split France religiously, drove devout Louis XVI toward his failed 1791 Flight to Varennes, and ignited ferocious Catholic peasant insurgency in the Vendee.",
+              "distractorNotes": {
+                "A": "Pope Pius VI condemned the Civil Constitution explicitly, deepening conflict between Rome and revolutionary Paris.",
+                "B": "Devoutly Catholic Louis XVI felt deep religious anguish over the measure, hastening his attempt to flee France in June 1791.",
+                "D": "The National Assembly abolished clerical tithes in 1789 and sold confiscated church land as biens nationaux."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-peb-s9"
+            },
+            {
+              "id": "eh-peb-mc26",
+              "prompt": "How did radical revolutionaries during 1793–1794 push the religious rupture begun in 1790 even further through 'de-Christianization'?",
+              "choices": [
+                "They restored Sunday church bells as the sole legal measure of French time.",
+                "They crowned Maximilien Robespierre as Catholic Archbishop of Notre-Dame.",
+                "They closed churches, renamed streets, and created a decimal secular calendar.",
+                "They re-established the Jesuit order to run Parisian primary schools."
+              ],
+              "key": "C",
+              "rationale": "Seeking to remake everyday culture from scratch, radicals turned Notre-Dame into a 'Temple of Reason,' adopted a 10-day metric Republican Calendar erasing Sundays and Christian years (Year I = 1792), and later promoted Robespierre's deist Cult of the Supreme Being.",
+              "distractorNotes": {
+                "A": "The Republican Calendar deliberately replaced seven-day weeks and Sunday worship with ten-day decadi cycles.",
+                "B": "Robespierre actually opposed atheist excesses and promoted a deistic civic 'Cult of the Supreme Being,' never a Catholic archbishopric.",
+                "D": "Radical revolutionaries abolished monastic orders and viewed Catholic education as a bastion of royalism."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-peb-s9"
+            },
+            {
+              "id": "eh-peb-mc27",
+              "prompt": "Why did issuing paper assignats backed by confiscated Catholic Church lands initially help—yet later destabilize—the revolutionary French economy?",
+              "choices": [
+                "Assignats were pure gold coins that caused deflationary bankruptcies.",
+                "Peasants refused to buy any confiscated noble or church farmland.",
+                "Britain adopted assignats as its main currency inside the Bank of England.",
+                "Overprinting assignats to fund wars triggered severe urban inflation."
+              ],
+              "key": "D",
+              "rationale": "Although initial land sales retired debt and bound land-buying peasants to the Revolution, printing billions of unbacked assignats during coalition wars ruined purchasing power and enraged Parisian sans-culottes.",
+              "distractorNotes": {
+                "A": "Assignats were paper currency notes whose value collapsed rapidly due to wartime overissue, causing severe inflation rather than deflation.",
+                "B": "Wealthy bourgeois and better-off peasants eagerly bought nationalized church lands, giving them a lasting stake in the Revolution.",
+                "C": "Britain maintained Bank of England sterling notes backed by public credit and trade rather than adopting French revolutionary paper."
+              },
+              "topics": [
+                "EH.5.GLOBAL_MARKETS_SEVEN_YEARS",
+                "EH.5.FRENCH_REVOLUTION_PHASES"
+              ],
+              "stimulusId": "eh-peb-s9"
+            },
+            {
+              "id": "eh-peb-mc28",
+              "prompt": "What happened when First Consul Napoleon Bonaparte ignored Toussaint Louverture's warning and sent a French expedition to Saint-Domingue in 1802?",
+              "choices": [
+                "Louverture voluntarily surrendered colonial independence in exchange for a dukedom.",
+                "Yellow fever and Haitian resistance secured independent Haiti in 1804.",
+                "Napoleon re-enslaved Saint-Domingue and expanded his Caribbean empire.",
+                "Great Britain funded Napoleon's army to restore French plantation slavery."
+              ],
+              "key": "B",
+              "rationale": "Although French troops captured Louverture through treachery, Jean-Jacques Dessalines's forces and yellow fever decimated General Leclerc's army—leading to Haitian independence in 1804 and pushing Napoleon to sell Louisiana to the United States.",
+              "distractorNotes": {
+                "A": "Louverture defended emancipation relentlessly and died imprisoned in France's Fort de Joux in 1803.",
+                "C": "France lost tens of thousands of troops and failed completely to restore slavery in Haiti, abandoning its North American imperial dream.",
+                "D": "Once war resumed in 1803, the British Royal Navy blockaded French reinforcements in the Caribbean, aiding Haitian victory."
+              },
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES",
+                "EH.5.NAPOLEON_EMPIRE_REFORMS"
+              ],
+              "stimulusId": "eh-peb-s10"
+            },
+            {
+              "id": "eh-peb-mc29",
+              "prompt": "Why was Saint-Domingue so extraordinarily valuable to France's pre-1789 Atlantic mercantilist economy before the revolution?",
+              "choices": [
+                "It held vast silver reserves larger than Spanish Peru and Mexico combined.",
+                "It was the sole European port trading porcelain directly with Japan.",
+                "Its enslaved plantations supplied roughly half of Europe's sugar and coffee.",
+                "Its dense Alpine coal mines supplied France's early steam railways."
+              ],
+              "key": "C",
+              "rationale": "Known as the 'Pearl of the Antilles,' Saint-Domingue generated immense mercantile profits for French Atlantic ports like Nantes and Bordeaux through brutal plantation slavery producing sugar, coffee, and indigo.",
+              "distractorNotes": {
+                "A": "Spain—not France—controlled the great silver mines of Potosi (Peru/Bolivia) and Zacatecas (Mexico).",
+                "B": "Only the Dutch East India Company held limited trading privileges at Nagasaki, Japan.",
+                "D": "Saint-Domingue is a tropical Caribbean island (modern Haiti) with plantation agriculture, not coal mines."
+              },
+              "topics": [
+                "EH.5.GLOBAL_MARKETS_SEVEN_YEARS"
+              ],
+              "stimulusId": "eh-peb-s10"
+            },
+            {
+              "id": "eh-peb-mc30",
+              "prompt": "How did Napoleon's broader military and political career from 1799 to 1815 reshape the conservative powers that finally defeated him at Waterloo?",
+              "choices": [
+                "Conservative powers forged the Concert of Europe to guard borders and stability.",
+                "Austria, Prussia, and Russia adopted democratic republics after 1815.",
+                "European monarchs disbanded standing armies in favor of open free trade.",
+                "France ceded Paris to British military administration during the 1800s."
+              ],
+              "key": "A",
+              "rationale": "Exhausted by twenty-three years of ideological mass warfare, Britain, Austria, Prussia, Russia, and restored Bourbon France created the Concert of Europe's congress diplomacy—preventing another general European war for nearly a century.",
+              "distractorNotes": {
+                "B": "The victors of 1815 reaffirmed conservative monarchical legitimacy rather than establishing democratic republics.",
+                "C": "Major powers kept standing armies ready precisely to suppress liberal or nationalist revolts under the Troppau Protocol.",
+                "D": "Allied occupation of France ended by 1818 once indemnities were paid, restoring France to Great Power diplomacy."
+              },
+              "topics": [
+                "EH.5.NAPOLEON_EMPIRE_REFORMS",
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM"
+              ],
+              "stimulusId": "eh-peb-s10"
+            },
+            {
+              "id": "eh-peb-mc31",
+              "prompt": "Which defining paradox of early nineteenth-century Manchester is Alexis de Tocqueville highlighting in his 1835 diary?",
+              "choices": [
+                "Astonishing industrial productivity coexisted alongside brutal urban squalor.",
+                "Parliament had banned private textile factories in Lancashire before 1835.",
+                "Manchester remained a quiet agricultural village untouched by factory smoke.",
+                "Industrialization had already wiped out urban poverty across Northern England."
+              ],
+              "key": "A",
+              "rationale": "Tocqueville marveled at Manchester's world-spanning cotton exports and commercial wealth while recoiling at its smoke-choked slums, polluted rivers, and exhausted factory proletariat.",
+              "distractorNotes": {
+                "B": "Private cotton spinning and power-loom factories operated vigorously throughout Lancashire under minimal early regulation.",
+                "C": "Manchester was the iconic 'shock city' of the First Industrial Revolution, expanding explosively from a market town into a crowded mill metropolis.",
+                "D": "Tocqueville explicitly contrasted Manchester's booming output with polluted rivers, squalid working-class quarters, and severe physical degradation among laborers."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-peb-s11"
+            },
+            {
+              "id": "eh-peb-mc32",
+              "prompt": "How did the rapid rise of cities like Manchester reshape Europe's traditional class hierarchy during the first half of the nineteenth century?",
+              "choices": [
+                "Medieval craft guilds gained total control over steam-powered cotton mills.",
+                "Industrial bourgeoisie and wage proletariat eclipsed older feudal estates.",
+                "Class wealth gaps vanished once mechanized cotton factories opened.",
+                "Hereditary serfdom expanded rapidly inside northern English factory towns."
+              ],
+              "key": "B",
+              "rationale": "Industrialization elevated self-made factory owners, bankers, and professionals (the industrial bourgeoisie) while creating a vast propertyless urban working class (proletariat) dependent purely on cash wages.",
+              "distractorNotes": {
+                "A": "Mechanized factory production shattered traditional artisanal guild apprenticeships and price controls.",
+                "C": "Early industrialization widened visible living-standard gaps sharply between suburban mill owners and crowded tenement workers.",
+                "D": "British industrial labor consisted of legally free wage workers, not legally bound feudal serfs."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "stimulusId": "eh-peb-s11"
+            },
+            {
+              "id": "eh-peb-mc33",
+              "prompt": "How did skilled British handloom weavers and Luddites initially react to the spread of mechanized power looms during the 1810s?",
+              "choices": [
+                "They enthusiastically sold their cottages to become corporate mill investors.",
+                "Some organized raids smashing mechanized looms threatening artisan work.",
+                "They petitioned Parliament to abolish minimum wages and factory statutes.",
+                "They emigrated en masse to Habsburg Vienna to join imperial armies."
+              ],
+              "key": "B",
+              "rationale": "Facing plunging piece-rates and loss of craft independence as steam looms replaced skilled weavers, Luddite protesters destroyed mechanized frames until the British government deployed troops and enacted capital penalties.",
+              "distractorNotes": {
+                "A": "Handloom weavers lacked capital to invest in factories and suffered catastrophic income decline between 1810 and 1840.",
+                "C": "Artisans actually appealed to older customary protections and wage regulations rather than calling for pure laissez-faire.",
+                "D": "Displaced British workers generally entered factory towns or emigrated to North America and Australia, not Habsburg armies."
+              },
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES",
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-peb-s11"
+            },
+            {
+              "id": "eh-peb-mc34",
+              "prompt": "Why did German economist Friedrich List argue in 1841 that classical British free trade suited Britain yet threatened continental states?",
+              "choices": [
+                "Britain lacked any steam engines or merchant ships in the early 1840s.",
+                "German factories already outproduced British textiles by ten to one in 1841.",
+                "Mature British factories could undersell young continental textile mills.",
+                "List opposed railways and wanted Germany to remain an agrarian society."
+              ],
+              "key": "C",
+              "rationale": "As the 'workshop of the world,' Britain benefited from free trade, whereas List reasoned that late-industrializing nations needed protective 'infant-industry' tariffs and an internal free-trade customs union to catch up.",
+              "distractorNotes": {
+                "A": "Britain dominated global steam shipping and mechanized textiles throughout the early-to-mid nineteenth century.",
+                "B": "In 1841 Britain vastly outproduced every German state in mechanized textiles, iron, and steam power.",
+                "D": "List was one of Europe's most passionate advocates of a unified German railway network and rapid industrialization."
+              },
+              "topics": [
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "eh-peb-s12"
+            },
+            {
+              "id": "eh-peb-mc35",
+              "prompt": "What major political consequence did Prussia's 1834 Zollverein customs union—which deliberately excluded Habsburg Austria—produce by the 1860s?",
+              "choices": [
+                "It unified Austria and Prussia into one democratic constitutional empire in 1835.",
+                "It forced German states to adopt the French franc as their legal currency.",
+                "It restored hundreds of medieval river tolls between German duchies.",
+                "It tied German states' economic interests to Prussia rather than Austria."
+              ],
+              "key": "D",
+              "rationale": "By eliminating internal customs barriers across most non-Austrian German states, the Zollverein fostered an integrated Prussian-led market and rail network that laid economic groundwork for Bismarck's Kleindeutsch unification.",
+              "distractorNotes": {
+                "A": "Austria stayed outside the Zollverein, deepening economic rivalry between Vienna and Berlin until the 1866 war.",
+                "B": "Zollverein states harmonized German thaler/gulden trade rules under Prussian leadership rather than adopting the French franc.",
+                "C": "The Zollverein abolished internal tariff barriers among member German states rather than restoring medieval tolls."
+              },
+              "topics": [
+                "EH.6.FIRST_SECOND_INDUSTRIALIZATION",
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-peb-s12"
+            },
+            {
+              "id": "eh-peb-mc36",
+              "prompt": "What triggered the sudden collapse of the liberal Frankfurt Parliament's effort to unify Germany constitutionally in 1849?",
+              "choices": [
+                "Frankfurt deputies unanimously voted to restore Napoleon's Confederation.",
+                "British armies invaded Frankfurt to block German free-trade railways.",
+                "Austria and Prussia agreed harmoniously to form a radical socialist republic.",
+                "Prussia's king scorned an elected 'crown from the gutter.'"
+              ],
+              "key": "D",
+              "rationale": "Lacking its own army and split over whether to include multi-ethnic Austria, the Frankfurt Parliament offered a constitutional imperial crown to Prussia's king, who scorned popular sovereignty and dispersed the assembly.",
+              "distractorNotes": {
+                "A": "German liberal nationalists sought an independent unified Germany free of French imperial control.",
+                "B": "Britain took no military action against the Frankfurt Parliament; conservative Prussian and Austrian armies ended the 1848–1849 revolutions.",
+                "C": "Both Vienna and Berlin rejected radical republicanism and revived the conservative German Confederation in 1850."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-peb-s12"
+            },
+            {
+              "id": "eh-peb-mc37",
+              "prompt": "How did middle-class European liberals of 1815–1848 generally view political suffrage and economic policy?",
+              "choices": [
+                "They defended absolute divine-right monarchy and strict guild monopolies.",
+                "They sought to abolish private contracts and restore medieval serfdom.",
+                "They favored written constitutions, property-limited voting, and free markets.",
+                "They demanded universal adult suffrage and state ownership of factories."
+              ],
+              "key": "C",
+              "rationale": "Early nineteenth-century bourgeois liberals sought constitutional limits on kings, civil liberties, laissez-faire commerce, and property qualifications for voting—fearing both aristocratic privilege above and radical propertyless mobs below.",
+              "distractorNotes": {
+                "A": "Divine-right monarchy and guild hierarchies were defended by conservatives, not liberals.",
+                "B": "Liberals prized secure private property and legal free labor above all else.",
+                "D": "Universal suffrage and state-owned workshops were championed by radical democrats and socialists, alarming moderate liberals."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-peb-s12"
+            },
+            {
+              "id": "eh-peb-mc38",
+              "prompt": "Why did Russia's 1861 emancipation of the serfs fail to end rural poverty and revolutionary discontent over the next four decades?",
+              "choices": [
+                "Tsar Alexander II granted former serfs noble estates free of charge.",
+                "Former serfs elected a socialist majority to a Russian parliament in 1862.",
+                "Redemption debts and mir rules kept freed peasants impoverished.",
+                "Industrial factories absorbed 90% of Russia's peasant population by 1870."
+              ],
+              "key": "C",
+              "rationale": "Landlords retained the best soil while freed peasants received undersized plots burdened with 49-year state redemption payments managed by collective village mirs—fueling recurring agrarian hunger and unrest toward 1905.",
+              "distractorNotes": {
+                "A": "Landlords were compensated by the state while peasants had to reimburse the treasury over nearly half a century.",
+                "B": "Tsar Alexander II kept autocratic rule intact (creating only local zemstvo councils); Russia had no national Duma until 1906.",
+                "D": "Russia remained over 80% rural well into the early twentieth century."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-peb-s13"
+            },
+            {
+              "id": "eh-peb-mc39",
+              "prompt": "How did the 1867 Ausgleich creating the Dual Monarchy of Austria-Hungary ultimately heighten nationalist tensions inside the empire?",
+              "choices": [
+                "It granted equal sovereign parliaments to Slavic ethnic groups across Austria.",
+                "Hungarian parity intensified anger among excluded Slavic groups like Czechs.",
+                "It merged Austria-Hungary peacefully into Bismarck's German Empire in 1868.",
+                "It dissolved the Habsburg army and ended Austrian involvement in the Balkans."
+              ],
+              "key": "B",
+              "rationale": "While appeasing Hungarian elites with co-equal status and their own parliament in Budapest, Hungary pursued aggressive Magyarization against Romanians, Slovaks, and Croats, leaving Czechs and South Slavs deeply alienated.",
+              "distractorNotes": {
+                "A": "Czech demands for a 'Triple Monarchy' were rejected, and Slavic peoples remained politically subordinate to Germans and Hungarians.",
+                "C": "Bismarck explicitly excluded Austria from Germany after the 1866 Austro-Prussian War.",
+                "D": "Blocked in Germany and Italy, Austria-Hungary pivoted its expansion eastward into the Balkans (annexing Bosnia in 1908)."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-peb-s13"
+            },
+            {
+              "id": "eh-peb-mc40",
+              "prompt": "What happened to Tsar Alexander II in 1881 despite his emancipation decree, zemstvo local assemblies, and judicial reforms?",
+              "choices": [
+                "He voluntarily stepped down to become president of a Russian democratic republic.",
+                "Populist assassins killed him, sparking Alexander III's reaction.",
+                "He joined the German Reichstag as an honorary conservative chancellor.",
+                "He peacefully dissolved the Russian Empire into independent Baltic republics."
+              ],
+              "key": "B",
+              "rationale": "Members of the radical People's Will (Narodnaya Volya) assassinated Alexander II in St. Petersburg; his son Alexander III imposed intense Russification, censorship, secret police, and anti-Jewish pogroms.",
+              "distractorNotes": {
+                "A": "Romanov tsars fiercely defended autocracy until the February 1917 Revolution toppled Nicholas II.",
+                "C": "Russia remained an independent rival empire, later forging the 1894 Franco-Russian Alliance against Germany.",
+                "D": "Alexander III aggressively enforced 'Autocracy, Orthodoxy, and Nationality,' suppressing Baltic, Polish, and Ukrainian nationalism."
+              },
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE",
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-peb-s13"
+            },
+            {
+              "id": "eh-peb-mc41",
+              "prompt": "How did Sigmund Freud's psychoanalytic theory challenge a foundational premise inherited from the eighteenth-century Enlightenment?",
+              "choices": [
+                "It argued that physicians could cure mental anguish through liturgical prayer.",
+                "It insisted that Newtonian gravity directly determines human dream symbols.",
+                "It proved that humans routinely make rational economic calculations.",
+                "Unconscious drives and repressed instincts often override rational control."
+              ],
+              "key": "D",
+              "rationale": "Whereas Enlightenment philosophes trusted clear human reason to perfect society, Freud depicted the ego struggling precariously between primal drives (id) and internalized moral guilt (superego).",
+              "distractorNotes": {
+                "A": "Freud developed secular talk therapy and clinical psychoanalysis rather than religious faith healing.",
+                "B": "Freud interpreted dreams through repressed psychological memories and desires, not physical gravitational laws.",
+                "C": "Freud explicitly questioned the assumption that conscious rationality dominates everyday human conduct."
+              },
+              "topics": [
+                "EH.7.DARWIN_MODERNISM_SCIENCE"
+              ],
+              "stimulusId": "eh-peb-s14"
+            },
+            {
+              "id": "eh-peb-mc42",
+              "prompt": "Why did discoveries by Marie Curie, Max Planck, and Albert Einstein unsettle late nineteenth-century 'positivist' confidence?",
+              "choices": [
+                "They proved that laboratory physics could not generate industrial electricity.",
+                "They validated medieval alchemy by turning ordinary lead into royal gold.",
+                "Subatomic radioactivity and relativity overturned fixed, absolute classical laws.",
+                "They forced European factories to abandon steelmaking and return to wood."
+              ],
+              "key": "C",
+              "rationale": "Showing that atoms spontaneously decayed into energy (E = mc^2), that energy moved in discrete quanta, and that time/space depended on the observer shattered Victorian certainty in a simple billiard-ball universe.",
+              "distractorNotes": {
+                "A": "Electrical power grids, radio waves, and X-rays actually expanded rapidly alongside modern physics.",
+                "B": "Radioactive transmutation was a rigorous physical discovery governed by nuclear decay, not medieval alchemical gold-making.",
+                "D": "Second Industrial Revolution heavy metallurgy, chemicals, and electrical manufacturing continued booming."
+              },
+              "topics": [
+                "EH.7.DARWIN_MODERNISM_SCIENCE"
+              ],
+              "stimulusId": "eh-peb-s14"
+            },
+            {
+              "id": "eh-peb-mc43",
+              "prompt": "How did late nineteenth-century European contacts with African and Asian arts—enabled by global imperialism—influence modernist visual artists like Picasso and Gauguin?",
+              "choices": [
+                "European painters dismissed non-European visual motifs as unworthy of study.",
+                "Colonial officials banned Japanese woodblock prints from Parisian galleries.",
+                "Non-Western masks and Japanese prints inspired bold geometric abstraction.",
+                "Modernists abandoned vivid color to imitate classical marble statues."
+              ],
+              "key": "C",
+              "rationale": "Exhibited in Parisian colonial expositions and ethnographic museums, Japanese ukiyo-e woodblocks (Japonisme) influenced Impressionists and Van Gogh, while West African masks inspired Picasso's Cubist breakthrough (Les Demoiselles d'Avignon).",
+              "distractorNotes": {
+                "A": "Avant-garde European artists actively drew inspiration from Japanese prints, Tahitian color, and West African sculpture.",
+                "B": "Japanese prints circulated widely in Paris during the late nineteenth century, influencing Monet, Degas, and Toulouse-Lautrec.",
+                "D": "Fauvists and Post-Impressionists liberated vivid non-naturalistic color rather than copying colorless classical statues."
+              },
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES",
+                "EH.7.DARWIN_MODERNISM_SCIENCE"
+              ],
+              "stimulusId": "eh-peb-s14"
+            },
+            {
+              "id": "eh-peb-mc44",
+              "prompt": "Why did French Premier Georges Clemenceau clash fiercely with Woodrow Wilson's Fourteen Points during the 1919 Paris Peace Conference?",
+              "choices": [
+                "Clemenceau urged forgiving German war damages to revive the Kaiser's army.",
+                "Clemenceau refused to join the League of Nations unless Germany led it.",
+                "Clemenceau offered to transfer Alsace-Lorraine back to Weimar Germany.",
+                "Clemenceau demanded concrete French security buffers and German reparations."
+              ],
+              "key": "D",
+              "rationale": "Having suffered two German invasions within fifty years (1870 and 1914) and horrific devastation across northern France, Clemenceau prioritized permanently weakening Germany over Wilson's idealistic 'peace without victory.'",
+              "distractorNotes": {
+                "A": "Clemenceau sought heavy reparations and permanent disarmament of Germany to protect French survival.",
+                "B": "France joined the League of Nations immediately while initially insisting Germany remain excluded.",
+                "C": "Recovering Alsace-Lorraine—lost in 1871—was France's non-negotiable primary war aim achieved in 1919."
+              },
+              "topics": [
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION"
+              ],
+              "stimulusId": "eh-peb-s15"
+            },
+            {
+              "id": "eh-peb-mc45",
+              "prompt": "How did the mixed ethnic borders created across Central and Eastern Europe in 1919 later weaken interwar European peace?",
+              "choices": [
+                "The Soviet Union returned western borderlands peacefully to Poland in 1939.",
+                "Hitler exploited ethnic German minorities in Czechoslovakia and Poland.",
+                "Central European ethnic minorities won smooth independence without border disputes.",
+                "New successor states quickly merged into a stable Danubian federation."
+              ],
+              "key": "B",
+              "rationale": "Because ethnic groups were interwoven across the former Habsburg and German empires, three million Sudeten Germans in Czechoslovakia and Germans in the Polish Corridor became pretexts for Nazi irredentism in 1938–1939.",
+              "distractorNotes": {
+                "A": "In September 1939 the USSR invaded eastern Poland under the secret protocol of the Molotov-Ribbentrop Pact.",
+                "C": "Roughly 30 million people lived as ethnic minorities inside post-1919 successor states.",
+                "D": "Interwar successor states such as Poland, Hungary, and Czechoslovakia remained divided by fierce border and tariff disputes."
+              },
+              "topics": [
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION",
+                "EH.8.INTERWAR_DEPRESSION_TOTALITARIANISM"
+              ],
+              "stimulusId": "eh-peb-s15"
+            },
+            {
+              "id": "eh-peb-mc46",
+              "prompt": "How did the Paris Peace Conference apply Wilson's principle of 'national self-determination' to former Ottoman Middle Eastern territories and German African colonies?",
+              "choices": [
+                "Britain and France administered them as League of Nations mandates.",
+                "German and Ottoman colonies were transferred to Bolshevik Soviet rule.",
+                "Britain and France granted swift independence across Syria, Iraq, and Africa.",
+                "The United States annexed Palestine, Syria, and Tanganyika directly in 1919."
+              ],
+              "key": "A",
+              "rationale": "Applying self-determination selectively to Europe while preserving imperial interests abroad, Britain (Palestine, Iraq, Tanganyika) and France (Syria, Lebanon, Cameroon) ruled former Axis/Ottoman lands as 'mandates'—inflaming anti-colonial nationalism.",
+              "distractorNotes": {
+                "B": "Bolshevik Russia was excluded from the Paris Peace Conference and received no League mandates.",
+                "C": "Arab, Indian, and African nationalists who invoked Wilson's Fourteen Points were bitterly disappointed by the mandate system.",
+                "D": "The U.S. Senate rejected both the Treaty of Versailles and overseas League mandates."
+              },
+              "topics": [
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION"
+              ],
+              "stimulusId": "eh-peb-s15"
+            },
+            {
+              "id": "eh-peb-mc47",
+              "prompt": "Why do historians widely view the Spanish Civil War (1936–1939) as a decisive prelude to World War II?",
+              "choices": [
+                "Stalin and Hitler fought side by side to defend the Spanish Popular Front.",
+                "Britain and France launched a joint invasion of Berlin in 1937 to save Madrid.",
+                "Axis regimes tested modern air warfare while Western democracies stood aside.",
+                "League of Nations peacekeepers promptly disarmed Franco's forces in 1936."
+              ],
+              "key": "C",
+              "rationale": "Axis intervention let the Luftwaffe test dive-bombing and civilian terror at Guernica while Franco-British 'non-intervention'—fearing wider war and domestic polarization—convinced Hitler and Mussolini that democracies would not fight.",
+              "distractorNotes": {
+                "A": "In Spain, Stalin backed the left-wing Republic while Hitler and Mussolini armed right-wing Nationalist General Franco—putting them on opposite sides.",
+                "B": "Britain and France imposed a non-intervention arms embargo that starved the Spanish Republic while Germany and Italy ignored it.",
+                "D": "The League of Nations failed completely to halt foreign arms flows or Axis bombing during the war."
+              },
+              "topics": [
+                "EH.8.WORLD_WAR_II_HOLOCAUST",
+                "EH.8.INTERWAR_DEPRESSION_TOTALITARIANISM"
+              ],
+              "stimulusId": "eh-peb-s16"
+            },
+            {
+              "id": "eh-peb-mc48",
+              "prompt": "Which key ideological distinction separated General Francisco Franco's regime in Spain from Hitler's Nazi totalitarianism during World War II?",
+              "choices": [
+                "Franco restored multi-party democratic elections in Spain during 1940.",
+                "Franco suppressed the Spanish Catholic Church and seized private estates.",
+                "Franco invaded the Soviet Union with five million troops in 1941.",
+                "Franco stayed neutral in WWII under Catholic military rule."
+              ],
+              "key": "D",
+              "rationale": "While brutally authoritarian and backed by fascists, Franco kept exhausted Spain formally non-belligerent during WWII and built a conservative military-Catholic dictatorship that survived into 1975.",
+              "distractorNotes": {
+                "A": "Spain did not transition back to multi-party democracy until after Franco's death in 1975.",
+                "B": "Franco closely aligned his regime with traditional Catholic hierarchy and landed elites rather than attacking the Church.",
+                "C": "Franco met Hitler at Hendaye (1940) and refused to enter WWII directly (sending only a small volunteer Blue Division to the Eastern Front)."
+              },
+              "topics": [
+                "EH.8.WORLD_WAR_II_HOLOCAUST"
+              ],
+              "stimulusId": "eh-peb-s16"
+            },
+            {
+              "id": "eh-peb-mc49",
+              "prompt": "Which Allied military operation in June 1944 finally opened the major Western Front in France that Stalin had urgently demanded since 1941?",
+              "choices": [
+                "The Battle of the Marne halting the German Schlieffen Plan in 1914",
+                "Operation Barbarossa—the Axis surprise invasion across the Soviet border",
+                "The Berlin Airlift supplying Western occupation sectors by cargo plane",
+                "Operation Overlord—the Allied amphibious D-Day landings in Normandy"
+              ],
+              "key": "D",
+              "rationale": "American, British, Canadian, and Free French troops landed in Normandy on June 6, 1944, liberating Paris in August and squeezing Nazi Germany between advancing Western Allies and the Soviet Red Army.",
+              "distractorNotes": {
+                "A": "The Battle of the Marne occurred thirty years earlier during World War I (September 1914).",
+                "B": "Operation Barbarossa was Nazi Germany's June 1941 invasion of the Soviet Union, not an Allied landing in France.",
+                "C": "The Berlin Airlift took place after World War II during the 1948–1949 Cold War crisis."
+              },
+              "topics": [
+                "EH.8.WORLD_WAR_II_HOLOCAUST",
+                "EH.8.POSTWAR_DISPLACEMENT_RECKONING"
+              ],
+              "stimulusId": "eh-peb-s16"
+            },
+            {
+              "id": "eh-peb-mc50",
+              "prompt": "What fundamental paradox of Nikita Khrushchev's 1956 de-Stalinization campaign is revealed in the summary?",
+              "choices": [
+                "It expanded Gulag prison camps and reinstated mass show-trial executions.",
+                "It dismantled the Soviet Communist Party and legalized capitalist stock markets.",
+                "It condemned Stalin's terror yet preserved single-party rule and bloc control.",
+                "It allowed Hungary and Poland to join NATO peacefully in November 1956."
+              ],
+              "key": "C",
+              "rationale": "Khrushchev sought to revitalize Soviet socialism by ending arbitrary mass terror and boosting consumer housing, yet he refused to surrender Communist Party monopoly or allow Eastern satellites to exit Moscow's orbit.",
+              "distractorNotes": {
+                "A": "Khrushchev freed hundreds of thousands of Gulag prisoners and stopped Stalin-scale purges of rival party officials.",
+                "B": "Soviet single-party rule and central economic planning remained firmly in place until Mikhail Gorbachev's late 1980s reforms.",
+                "D": "Soviet armored divisions violently crushed the Hungarian Revolution in November 1956 specifically when Hungary tried to leave the Warsaw Pact."
+              },
+              "topics": [
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT",
+                "EH.9.COLD_WAR_BLOCS_DECOLONIZATION"
+              ],
+              "stimulusId": "eh-peb-s17"
+            },
+            {
+              "id": "eh-peb-mc51",
+              "prompt": "Which 1961 crisis under Khrushchev physically cemented Europe's Cold War division for the next twenty-eight years?",
+              "choices": [
+                "Signing the Treaty of Maastricht unifying German monetary policy",
+                "Constructing the Berlin Wall to halt skilled East Germans fleeing west",
+                "Admitting the Soviet Union into the European Economic Community",
+                "Withdrawing Soviet military divisions from East Germany and Poland"
+              ],
+              "key": "B",
+              "rationale": "Because roughly three million—disproportionately young and skilled—East Germans had escaped through open West Berlin since 1949, East German leader Walter Ulbricht and Khrushchev erected the Berlin Wall in August 1961.",
+              "distractorNotes": {
+                "A": "The Maastricht Treaty was signed in 1992 after the Cold War ended and Germany had already reunified.",
+                "C": "The USSR opposed the EEC as a capitalist Cold War bloc and maintained its separate COMECON trading system.",
+                "D": "Soviet forces remained stationed in East Germany until the 1990s following the fall of communism."
+              },
+              "topics": [
+                "EH.9.COLD_WAR_BLOCS_DECOLONIZATION"
+              ],
+              "stimulusId": "eh-peb-s17"
+            },
+            {
+              "id": "eh-peb-mc52",
+              "prompt": "Why did conservative Communist Party hardliners oust Nikita Khrushchev from power in 1964 and install Leonid Brezhnev?",
+              "choices": [
+                "They blamed his Cuban retreat, farm errors, and thaw unrest.",
+                "Free Soviet voters elected Brezhnev in a multi-party national referendum.",
+                "Khrushchev had refused to build nuclear missiles or compete in space.",
+                "Khrushchev tried to restore Tsar Nicholas II's descendants to Moscow."
+              ],
+              "key": "A",
+              "rationale": "Humiliation in the 1962 Cuban Missile Crisis, disappointing Virgin Lands agricultural harvests, and party bureaucrats' resentment of constant shake-ups led the Politburo to replace Khrushchev with conservative stability under Brezhnev.",
+              "distractorNotes": {
+                "B": "Soviet leadership transitions occurred inside closed Communist Party Politburo/Central Committee votes, not multi-party elections.",
+                "C": "Under Khrushchev the USSR launched Sputnik (1957), Yuri Gagarin (1961), and expanded its nuclear arsenal aggressively.",
+                "D": "Khrushchev remained a committed Marxist-Leninist who never considered restoring the tsarist monarchy."
+              },
+              "topics": [
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT",
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989"
+              ],
+              "stimulusId": "eh-peb-s17"
+            },
+            {
+              "id": "eh-peb-mc53",
+              "prompt": "Based on the membership chart, what historical development explains the single largest jump in European Union membership—from 15 states in 1995 to 25 in 2004?",
+              "choices": [
+                "Simultaneous accession of Turkey, Ukraine, and western Balkan republics",
+                "Merger of European Free Trade Association members Norway and Switzerland",
+                "Accession of eight former communist Central and Eastern European states plus Cyprus and Malta",
+                "Admission of former Soviet Central Asian republics alongside Belarus and Moldova"
+              ],
+              "key": "C",
+              "rationale": "Following the 1989–1991 collapse of communism, Poland, Hungary, Czechia, Slovakia, Slovenia (formerly non-aligned Yugoslavia), Estonia, Latvia, and Lithuania—alongside Cyprus and Malta—met democratic and market criteria to join the EU in 2004, followed by Romania and Bulgaria in 2007.",
+              "distractorNotes": {
+                "A": "Turkey opened accession talks in 2005 without joining, while Ukraine and most western Balkan republics remained outside the EU in 2004.",
+                "B": "Norway and Switzerland stayed outside the European Union in the European Free Trade Association, though Iceland and Norway joined the EEA.",
+                "D": "EU enlargement in 2004 brought in eight Central and Eastern European states plus Cyprus and Malta rather than Belarus, Moldova, or Central Asia."
+              },
+              "topics": [
+                "EH.9.EUROPEAN_INTEGRATION_MIGRATION"
+              ],
+              "stimulusId": "eh-peb-s18"
+            },
+            {
+              "id": "eh-peb-mc54",
+              "prompt": "Why did the United Kingdom—absent from the original 6 founders in 1951/1957—not enter the European Economic Community until 1973?",
+              "choices": [
+                "British factories were devastated by domestic civil war during the 1960s.",
+                "The Treaty of Rome explicitly barred island nations from ever applying.",
+                "Britain was a Warsaw Pact ally of the Soviet Union throughout the 1950s.",
+                "Commonwealth ties early, then French President de Gaulle's vetoes"
+              ],
+              "key": "D",
+              "rationale": "Initially preferring Commonwealth trade and its 'special relationship' with Washington, Britain later sought EEC membership as continental growth surged—only to face vetoes from Charles de Gaulle in 1963 and 1967 until after de Gaulle's resignation.",
+              "distractorNotes": {
+                "A": "Britain experienced peaceful democratic governance throughout the 1960s while seeking stronger continental export markets.",
+                "B": "Ireland and the United Kingdom both entered in 1973 once political objections in Paris lifted.",
+                "C": "Britain was a founding cornerstone of NATO and the Western alliance against the Soviet Warsaw Pact."
+              },
+              "topics": [
+                "EH.9.EUROPEAN_INTEGRATION_MIGRATION"
+              ],
+              "stimulusId": "eh-peb-s18"
+            },
+            {
+              "id": "eh-peb-mc55",
+              "prompt": "Which major 2016–2020 event marked the first reversal of the steady membership expansion trend plotted from 1951 to 2007?",
+              "choices": [
+                "Italy and Spain exiting the EU to restore fascist corporatist empires",
+                "The United Kingdom's Brexit referendum and formal exit from the EU",
+                "Poland and Hungary voting to rejoin a revived Soviet Warsaw Pact",
+                "France and West Germany dissolving the Single Market over coal tariffs"
+              ],
+              "key": "B",
+              "rationale": "Narrowly voting 52% to 48% in June 2016 over concerns about border migration, EU regulatory authority, and national sovereignty, the United Kingdom formally withdrew from the European Union in January 2020.",
+              "distractorNotes": {
+                "A": "Italy and Spain remained democratic EU and Eurozone member states throughout the twenty-first century.",
+                "C": "Poland and Hungary remained firmly inside both NATO and the European Union despite policy tensions with Brussels.",
+                "D": "France and Germany remained the core political and economic anchors of the European Union and Eurozone."
+              },
+              "topics": [
+                "EH.9.EUROPEAN_INTEGRATION_MIGRATION",
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989"
+              ],
+              "stimulusId": "eh-peb-s18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer all 3 required Short-Answer Questions (parts a, b, and c for each) in 40 minutes (~13 minutes each). Write complete, historically specific sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-peb-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.5.FRENCH_REVOLUTION_PHASES",
+                "EH.5.NAPOLEON_EMPIRE_REFORMS",
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "prompt": "Question 1 (Required SAQ — Secondary Source Interpretation). Using the summary of Alexis de Tocqueville (1856) and the excerpt from Historian B and your knowledge of seventeenth- through early nineteenth-century French history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major difference between Tocqueville's and Historian B's interpretations of the French Revolution.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Tocqueville emphasizes long-term institutional continuity—arguing the Revolution and Napoleon merely completed administrative centralization already built by Richelieu and Louis XIV—whereas Historian B emphasizes profound ideological rupture in legal equality, popular sovereignty, and political citizenship."
+                    }
+                  ],
+                  "answer": "Tocqueville argues that the French Revolution represented structural continuity in state centralization from Bourbon intendants to Napoleonic prefects, whereas Historian B contends that abolishing hereditary estates and establishing popular sovereignty and civic equality marked an irreversible ideological rupture.",
+                  "steps": [
+                    "Summarize Tocqueville's continuity argument (centralized administrative state from Richelieu/Louis XIV to Napoleon).",
+                    "Contrast it directly with Historian B's rupture argument (civic equality, abolition of estates, national sovereignty)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE specific piece of historical evidence from 1789 to 1815 that supports Tocqueville's interpretation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains concrete evidence of centralized administrative control—such as Napoleon's appointment of salaried departmental prefects reporting directly to Paris (mirroring Bourbon intendants), Napoleon's secret police under Fouche and press censorship, the centralized Bank of France and lycee school system, OR the Committee of Public Safety's centralized wartime bureaucracy."
+                    }
+                  ],
+                  "answer": "Napoleon's creation of centrally appointed prefects governing France's departments directly under Paris—paired with state-supervised lycee secondary schools and press censorship—supports Tocqueville by showing how post-revolutionary France actually tightened administrative centralization beyond what Louis XIV had achieved.",
+                  "steps": [
+                    "Name a specific centralizing institution from 1789–1815 (Napoleonic prefects, lycees, censorship, or Committee of Public Safety).",
+                    "Link it directly to Tocqueville's thesis of administrative continuity with Bourbon absolutism."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE specific piece of historical evidence from 1789 to 1848 that supports Historian B's interpretation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains concrete evidence of enduring ideological/legal rupture—such as the permanent abolition of feudal dues and noble tax exemptions (Night of August 4, 1789), the Declaration of the Rights of Man's civic equality, the Napoleonic Civil Code spreading legal equality of male citizens across Western/Central Europe, OR restored Louis XVIII having to accept the constitutional Charter of 1814 rather than pure absolutism."
+                    }
+                  ],
+                  "answer": "Even when the Bourbon monarchy was restored in 1814–1815, King Louis XVIII could not revive Old Regime absolutism or noble feudal dues and had to govern under the Constitutional Charter of 1814 guaranteeing civil equality and a legislature—proving Historian B's claim that 1789 permanently transformed political legitimacy.",
+                  "steps": [
+                    "Cite a concrete legal or ideological change that survived beyond 1789 (abolition of feudal dues, Charter of 1814, Civil Code equality, or spread of nationalism).",
+                    "Explain how it confirms a lasting rupture in European political culture.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-peb-s19"
+            },
+            {
+              "id": "eh-peb-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.2.PROTESTANT_REFORMATIONS",
+                "EH.2.FAMILY_GENDER_POPULAR_CULTURE"
+              ],
+              "prompt": "Question 2 (Required SAQ — Primary Source Text). Using the paired 1525 summaries of the Twelve Articles of the Swabian Peasants and Martin Luther's reply, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain how the Swabian peasants used Protestant religious ideas to justify their social and economic grievances in March 1525.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that peasants invoked Martin Luther's doctrine of scripture alone (sola scriptura) and Christian spiritual equality—claiming that because Christ redeemed all believers equally, hereditary serfdom had no scriptural basis and local congregations should elect pastors preaching pure Gospel."
+                    }
+                  ],
+                  "answer": "Drawing directly on Luther's principle of scriptural authority and the priesthood of all believers, the Swabian peasants argued that because Christ redeemed all Christians equally, hereditary serfdom violated Scripture and local communities should freely elect pastors who preached the Gospel.",
+                  "steps": [
+                    "Connect the peasants' claim to sola scriptura / spiritual equality.",
+                    "Cite their specific demand (abolition of serfdom or local election of pastors)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE theological or political reason why Martin Luther reacted with extreme hostility to the peasants' uprising in May 1525.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Luther distinguished spiritual inner freedom of the soul strictly from earthly social hierarchy (his 'Two Kingdoms' doctrine), believing secular princes were ordained by God to keep civil order—AND politically, Luther relied on territorial princes like Elector Frederick of Saxony to protect the Reformation from Emperor Charles V."
+                    }
+                  ],
+                  "answer": "Theologically, Luther insisted Christian freedom belonged strictly to the inner soul rather than earthly social rebellion ('Two Kingdoms'); politically, he depended on German territorial princes like Frederick the Wise to shield Lutheranism from Emperor Charles V and feared peasant anarchy would destroy the Reformation.",
+                  "steps": [
+                    "Identify either Luther's theological distinction (spiritual liberty vs. civic obedience) or his political dependence on German princes.",
+                    "Connect that motive directly to his call for princes to crush the revolt."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE long-term consequence of the suppression of the German Peasants' War (1525) for Protestantism in Germany.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that after tens of thousands of peasants were slaughtered by princely armies, mainstream Lutheranism became firmly tied to territorial state churches supervised by princes ('magisterial Reformation'), accelerating the political alignment that culminated in the 1555 Peace of Augsburg (cuius regio, eius religio), while disillusioned commoners either returned to Catholicism or turned to radical Anabaptist sects."
+                    }
+                  ],
+                  "answer": "With princely armies crushing the revolt and killing roughly 75,000–100,000 peasants, Lutheranism cemented its alliance with territorial German rulers—establishing prince-controlled state churches codified in the 1555 Peace of Augsburg while driving some radical reformers into persecuted Anabaptist movements.",
+                  "steps": [
+                    "Identify the enduring institutional outcome (prince-led state Lutheranism / Peace of Augsburg OR rise of persecuted radical Anabaptists).",
+                    "Link it causally to the 1525 defeat of the peasants.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-peb-s20"
+            },
+            {
+              "id": "eh-peb-fr3",
+              "type": "SAQ",
+              "topics": [
+                "EH.8.INTERWAR_DEPRESSION_TOTALITARIANISM",
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION"
+              ],
+              "prompt": "Question 3 (Required SAQ — Non-Text Visual Source). Using the line graph showing Weimar German Reichstag election vote shares (1924–November 1932) and your knowledge of interwar European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major electoral shift shown in the graph between May 1928 and July 1932, citing exact vote shares for at least two political blocs.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies the dramatic collapse of moderate democratic support alongside explosive extremist gains—citing exact percentages such as the Nazi Party (NSDAP) soaring from 2.6% (May 1928) to 18.3% (Sep 1930) and 37.3% (Jul 1932), while the Weimar Democratic Coalition fell from 46.8% to 35.1% and the Communist Party (KPD) climbed from 10.6% to 14.3% (16.9% by Nov 1932)."
+                    }
+                  ],
+                  "answer": "Between May 1928 and July 1932, moderate Weimar support eroded sharply from 46.8% to 35.1% while extremist parties surged—most dramatically the Nazi Party leaping from a fringe 2.6% in 1928 to 18.3% in 1930 and 37.3% in July 1932, alongside the Communist Party rising from 10.6% to 14.3% (and 16.9% by November 1932).",
+                  "steps": [
+                    "Describe the simultaneous shrinkage of pro-republic parties and surge of Nazis/Communists.",
+                    "Cite exact percentages across 1928–1932 from at least two curves."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE economic or political factor that explains why Nazi support remained below 3% in May 1928 yet exploded after 1929.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that during 1924–1928 U.S. Dawes Plan loans, Stresemann's currency stabilization, and the Locarno spirit brought temporary prosperity (leaving extremists marginal), whereas the 1929 Wall Street Crash recalled U.S. loans, pushed German unemployment above 6 million (~30%), paralyzed parliamentary coalitions, and drove desperate middle-class and unemployed voters to Hitler."
+                    }
+                  ],
+                  "answer": "In 1928, U.S. Dawes Plan credits and Gustav Stresemann's stabilization had produced temporary Weimar prosperity, keeping the Nazis at 2.6%; once the 1929 Great Depression withdrew American loans and drove German unemployment past six million, parliamentary deadlock under Chancellor Bruning's austerity pushed panicked middle-class and rural voters into Hitler's camp.",
+                  "steps": [
+                    "Contrast 1924–1928 Dawes stabilization with the 1929 Great Depression collapse.",
+                    "Connect mass unemployment and austerity deadlock directly to the Nazi surge."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the election data in November 1932 (when Nazi support dipped to 33.1%)—combined with actions by conservative elites—explain Adolf Hitler's appointment as Chancellor in January 1933.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that even though the Nazis never won an outright parliamentary majority in free elections (and actually dropped from 37.3% to 33.1% in Nov 1932), anti-republican conservatives like Franz von Papen and President Paul von Hindenburg—fearing the rising KPD (16.9%) and believing they could control Hitler in a conservative cabinet—appointed Hitler Chancellor in January 1933, enabling the Reichstag Fire Decree and Enabling Act."
+                    }
+                  ],
+                  "answer": "Although the Nazis never won an outright majority and actually slipped from 37.3% to 33.1% in November 1932, conservative elites like Franz von Papen and President Hindenburg—alarmed by Communist gains (16.9%) and confident they could tame Hitler inside a conservative cabinet—appointed him Chancellor in January 1933, after which he used the Reichstag Fire and Enabling Act to dismantle democracy.",
+                  "steps": [
+                    "Point out that Nazis never won 50%+ and even declined in Nov 1932.",
+                    "Explain the decisive role of conservative elite miscalculation (Hindenburg/Papen) plus anti-Communist fear in handing Hitler the chancellorship.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-peb-s21"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Document-Based & Long Essay",
+          "minutes": 100,
+          "calculator": "none",
+          "directions": "Complete Question 4 (Document-Based Question, suggested 60 minutes including a 15-minute reading period) and Question 5 (broad mandatory Long Essay Question, suggested 40 minutes) in 100 minutes total. No calculator is permitted. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "eh-peb-fr4",
+              "type": "DBQ",
+              "topics": [
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES",
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM",
+                "EH.7.MASS_POLITICS_WELFARE_STATE"
+              ],
+              "prompt": "Question 4 (Required DBQ — suggested time: 60 minutes, including a 15-minute reading period). Carefully read Documents 1 through 7 in the DBQ Document Packet above, including the British sectoral employment chart in Document 7.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which the Industrial Revolution transformed social hierarchies and debates over state intervention in Western Europe between 1815 and 1890.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible claim evaluating the extent of social-hierarchy and state-intervention transformation across 1815–1890 with a clear line of reasoning (for example, arguing that mechanization fundamentally replaced agrarian orders with polarized industrial classes and shifted Western European governance decisively from laissez-faire orthodoxy toward targeted labor regulation and conservative/liberal welfare intervention, despite enduring bourgeois devotion to self-help)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates 1815–1890 Western European industrialization within broader antecedents—such as Britain's eighteenth-century Agricultural Revolution, enclosure, steam engines, coal access, the end of Napoleonic warfare in 1815, and classical laissez-faire ideas articulated by Adam Smith."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Document Description >=3 Docs (1 pt): Accurately describes the relevant content of at least three documents from Documents 1–7 regarding industrial class structure or competing attitudes toward state intervention."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Document Argument Support >=4 Docs (1 pt): Uses the content of at least four documents (ideally six or all seven) accurately as active evidence proving the essay's claims—integrating Doc 7's structural labor shift with Docs 1 & 5 (laissez-faire/self-help), Docs 2, 3 & 4 (proletarian hardship & socialist/humanitarian critiques), and Doc 6 (state social insurance)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Integrates at least one specific piece of historical evidence outside the packet—such as the British Factory Act of 1833, Mines Act of 1842, Ten Hours Act of 1847, 1834 Poor Law workhouses, Karl Marx's 1848 Communist Manifesto, Paris's 1848 June Days, Edwin Chadwick's sanitation reforms, or trade-union legalization."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — HIPP Sourcing >=2 Docs (1 pt): Explains clearly how Historical situation, Intended audience, Purpose, or Point of view (HIPP) shapes at least two documents—such as Ure writing in 1835 as a manufacturing champion resisting the 1833 Factory Act (Doc 1); Betty Harris giving sworn eyewitness testimony to Parliamentary sub-commissioners investigating underground mine labor, whose published report galvanized middle-class reform outrage and the Mines Act of 1842 (Doc 3); Engels's unique POV as a factory owner's son viewing Manchester's hidden segregation (Doc 4); or Bismarck speaking to the German Reichstag in May 1884 during Anti-Socialist Law renewal debates to win working-class voters away from the growing Marxist SPD (Doc 6)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Demonstrates sustained historical complexity—tracing chronological change across 1815–1890 (from early dogmatic laissez-faire in Docs 1 & 5 to conservative state welfare in Doc 6), comparing differing national responses (Britain's piecemeal factory statutes vs. France's socialist workshop debates vs. Germany's top-down social insurance), OR effectively using all seven documents while sourcing at least four."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Between 1815 and 1890, Western European industrialization fundamentally reorganized social hierarchies around an urbanized wage proletariat and commercial bourgeoisie, progressively shattering early laissez-faire consensus and forcing governments—whether through humanitarian factory laws in Britain or preemptive social insurance in Imperial Germany—to accept active state intervention, even as middle-class advocates of individualism resisted excessive public welfare.\n\nContextualization Anchor: Following the end of the Napoleonic Wars in 1815, Britain's steam-driven textile and iron breakthroughs spread onto continental Europe alongside railways and investment banks, while Adam Smith's laissez-faire doctrines initially convinced most propertied statesmen that markets should regulate wages and hours without government interference.\n\nModel Body Paragraph Architecture:\n1. Structural Reorganization of Work and Class Polarization (Docs 3, 4, 7 + Outside Evidence): Anchor the social transformation quantitatively with Document 7: between 1801 and 1881, Britain's agricultural labor share plunged from 36% to 13% while manufacturing/mining climbed from 30% to 45% and services rose to 42%. Show what this shift meant in lived hierarchy using Friedrich Engels (Doc 4)—who exposed Manchester's physical class segregation separating airy suburban villas from hidden working-class alleys [HIPP Doc 4: Engels's unusual POV as the son of a wealthy German textile manufacturer managing a family mill in Manchester gave him intimate insider visibility into capitalist profits alongside proletarian squalor]. Pair Engels with Betty Harris's harrowing 1842 coal-pit testimony (Doc 3) demonstrating how unregulated industrial labor subjected working-class women and children to extreme physical degradation [HIPP Doc 3: Giving sworn testimony to Parliamentary sub-commissioners investigating underground mine labor, Harris's vivid eyewitness account—published alongside illustrations in the 1842 Royal Commission report—shocked Victorian middle-class audiences and catalyzed passage of the Mines Act of 1842 as outside evidence].\n2. Enduring Bourgeois Defense of Laissez-Faire and Individual Self-Help (Docs 1, 5): Qualify the pace of intervention by demonstrating how powerfully industrialists and Victorian middle-class ideology defended unregulated capitalism. Andrew Ure (Doc 1) defended steam machinery in 1835 as relieving physical strain and warned that factory-hour statutes would drive capital abroad [HIPP Doc 1: Written shortly after Britain's 1833 Factory Act introduced government mill inspectors, Ure's treatise targeted parliamentarians and employers to stop further regulatory bills]. Two decades later, Samuel Smiles (Doc 5) articulated Victorian bourgeois morality in Self-Help (1859), insisting that external state relief 'enfeebles' moral character—reflecting the same anti-dependency logic behind Britain's harsh 1834 Poor Law Amendment Act (outside evidence).\n3. Ideological Challenges and the Pivot Toward Active State Intervention (Docs 2, 6 + Outside Evidence): Trace how rising worker consciousness and revolutionary fears forced European states to intervene far more aggressively by the 1880s. In 1839 France, Louis Blanc (Doc 2) condemned unregulated competition as ruinous for propertyless workers and demanded state-financed cooperative social workshops—a vision briefly tested in France's 1848 Revolution before conservative suppression during the June Days (outside evidence). By May 1884, even staunchly conservative German Chancellor Otto von Bismarck (Doc 6) embraced comprehensive state accident, sickness, and old-age insurance—not out of Marxist sympathy, but as pragmatic statecraft [HIPP Doc 6: Addressing the German Reichstag during debates over renewing the Anti-Socialist Law after repression alone failed to halt the SPD's electoral climb, Bismarck explicitly framed mandatory welfare as an anti-revolutionary firewall to win worker loyalty to the Kaiser's Empire]. Together, these documents reveal both an irreversible class transformation and a decisive nineteenth-century turn toward the modern regulatory and welfare state.",
+                  "steps": [
+                    "Verify Thesis: Does your thesis address BOTH social hierarchies AND debates over state intervention across 1815–1890?",
+                    "Verify Document Evidence: Did you describe >=3 docs and argue with >=4 (ideally 6–7) docs, integrating Doc 7's exact 1801–1881 sectoral percentages?",
+                    "Verify HIPP & Outside Evidence: Did you connect HIPP sourcing for >=2 docs (e.g., Ure 1835, Harris 1842, Engels 1845, Bismarck 1884) AND add concrete outside facts (Mines Act 1842, Factory Act 1833, Poor Law 1834, June Days 1848, Communist Manifesto)?",
+                    "Self-scoring notice: Award 0 or 1 point independently on each of the 7 rubric criteria (Thesis/Claim, Contextualization, Document Description >=3 docs, Document Argument Support >=4 docs, Evidence Beyond Documents, HIPP Sourcing >=2 docs, Complexity; 7 raw points maximum). Liminal DBQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-peb-s22"
+            },
+            {
+              "id": "eh-peb-fr5",
+              "type": "LEQ",
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS",
+                "EH.2.PROTESTANT_REFORMATIONS",
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM",
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "prompt": "Question 5 (Required Broad LEQ — suggested time: 40 minutes). Under the May 2027 format, respond directly to this single broad-scope essay prompt spanning multiple European periods and regions.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which changes in religious, scientific, and philosophical thought challenged traditional political and ecclesiastical authority in Europe between 1450 and 1815.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a historically defensible claim evaluating how deeply religious, scientific, and philosophical shifts challenged church and crown authority between 1450 and 1815, establishing a clear line of reasoning (for example, arguing that humanist philology, Protestant schism, empirical science, and Enlightenment natural-rights theory progressively dismantled universal papal authority and divine-right legitimacy, yet monarchs repeatedly co-opted these very movements to strengthen secular state power until 1789)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Establishes relevant broader historical context—such as late medieval Catholic Church spiritual/territorial unity, scholastic reliance on Aristotle, feudal political decentralization, and the invention of Gutenberg's movable-type printing press (c. 1450) enabling rapid continent-wide dissemination of ideas."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specific Historical Evidence — Identification (1 pt): Identifies multiple concrete intellectual figures, texts, and events across 1450–1815 (such as Pico della Mirandola's 1486 Oration, Machiavelli's 1513 The Prince, Erasmus's 1516 Greek New Testament, the 1517 printed edition of Lorenzo Valla's philological critique, Martin Luther's Ninety-Five Theses, John Calvin, Council of Trent, Copernicus, Galileo's 1633 trial, Newton, John Locke's Two Treatises, Montesquieu, Voltaire, Rousseau's Social Contract, Frederick II, or the 1789 Declaration of the Rights of Man)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Argumentative Support (1 pt): Connects specific evidence across multiple periods directly to evaluating the extent and limits of challenges to church and state authority."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Historical Reasoning Process (1 pt): Deploys clear Causation or Continuity and Change Over Time (CCOT) structure tracing escalating intellectual challenges from religious reform (1517) through scientific empiricism (1600s) to secular political revolution (1789)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates complex historical understanding—such as showing how states frequently HARNESSED intellectual shifts rather than merely being weakened by them (German princes using Lutheranism and Henry VIII using supremacy to seize church wealth; Louis XIV and Frederick II patronizing scientific academies and enlightened absolutism) OR contrasting Catholic/conservative counter-reactions (Council of Trent, Roman Inquisition, Edmund Burke, 1815 Congress of Vienna)."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Between 1450 and 1815, Renaissance philology, the Protestant Reformation, the Scientific Revolution, and Enlightenment political philosophy shattered universal papal supremacy and ultimately delegitimized divine-right monarchy in Western Europe—yet for more than two centuries centralizing monarchs proved remarkably adept at co-opting religious reform and rational science to strengthen secular royal power until popular sovereignty erupted in 1789.\n\nContextualization: In 1450, the Roman Catholic Church exercised near-universal spiritual authority across Western and Central Europe alongside university scholasticism grounded in Aristotle, while Gutenberg's movable-type printing press soon created an unprecedented infrastructure capable of spreading subversive scholarship across borders.\n\nModel Body Paragraph Architecture:\n1. Humanism and the Reformation Shatter Ecclesiastical Unity—Yet Empower Secular Princes (1450–1648): Show how post-1450 humanist scholarship (Pico della Mirandola's 1486 celebration of human free will, Machiavelli's 1513 secular statecraft, Erasmus's 1516 critical Greek New Testament, and the 1517 printed circulation of Lorenzo Valla's philological exposure of the Donation of Constantine) paved the way for Martin Luther's 1517 sola scriptura and sola fide challenges, permanently breaking Roman Catholic unity across northern Europe. Yet emphasize the crucial paradox for political authority: rather than weakening states, Lutheranism and Anglicanism (Henry VIII's 1534 Act of Supremacy, the 1555 Peace of Augsburg, and the 1648 Peace of Westphalia) vastly expanded secular rulers' control over territorial churches and confiscated monastic wealth—while the Catholic Counter-Reformation (Council of Trent, Jesuits, Index of Prohibited Books) preserved strong papal and dynastic authority in Spain, Italy, and Austria.\n2. Scientific Empiricism Overturns Scholastic Dogma and Shifts Epistemic Authority (1543–1687): Trace how Copernicus's heliocentrism, Galileo's telescopic observations (despite his 1633 Roman Inquisition trial), Baconian induction, and Newton's Principia (1687) dethroned ancient Aristotelianism and church monopoly over natural truth. Again note state adaptation: monarchs chartered the Royal Society of London (1660) and French Academy of Sciences (1666) to harness empirical math and astronomy for navigation, artillery, and prestige.\n3. Enlightenment Natural Rights Confront Divine-Right Sovereignty Directly (1689–1815): Show how eighteenth-century thinkers turned scientific natural law directly against arbitrary political and religious rule. John Locke's Two Treatises (1689) underpinned England's Bill of Rights; Voltaire campaigned against clerical intolerance; Montesquieu demanded separated powers; and Rousseau's Social Contract (1762) placed sovereignty in the citizen nation. Although 'enlightened absolutists' like Frederick II and Catherine the Great borrowed reform rhetoric while preserving autocracy, Enlightenment rights language finally exploded into systemic revolution in 1789—abolishing French feudal estates, subordinating the Catholic Church (1790), and spreading secular civil law under Napoleon even despite the conservative Congress of Vienna backlash in 1815.",
+                  "steps": [
+                    "Verify Chronological Reach: Did you connect developments across multiple sub-periods between 1450 and 1815 (Reformation, Scientific Revolution, and Enlightenment/1789)?",
+                    "Verify Dual Targets: Did you evaluate challenges to BOTH ecclesiastical (church) AND political (state/royal) authority?",
+                    "Verify Complexity: Did you analyze how states sometimes co-opted Reformation/science/Enlightenment to GROW stronger, or how Counter-Reformation/conservative reactions pushed back?",
+                    "Self-scoring notice: Award 0 or 1 point independently on each of the 6 rubric criteria (Thesis/Claim, Contextualization, Specific Historical Evidence, Argumentative Support, Historical Reasoning Process, Complexity; 6 raw points maximum). Liminal LEQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

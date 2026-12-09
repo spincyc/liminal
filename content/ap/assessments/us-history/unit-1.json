@@ -1,0 +1,529 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Period 1: 1491–1607",
+  "author": "ush-units-author",
+  "directions": "This Unit 1 practice test covers Period 1: 1491–1607 with 15 stimulus-based multiple-choice questions (19 minutes) and 2 Short-Answer Questions (26 minutes; 45 minutes total). No calculator is permitted. Record raw points by section only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-u1-f1",
+      "alt": "Four-region comparison diagram of North American Indigenous adaptations around 1491: Pacific Northwest temperate coast with salmon, whales, and permanent plank-house towns; Northeast and Woodlands forests with maize, beans, and squash farming in longhouse village confederacies; American Southwest arid plateaus with irrigated maize and adobe pueblos; Great Plains and Basin grasslands with bison hunting, wild plants, and mobile camps or river villages.",
+      "caption": "Regional Indigenous environmental adaptations across North America prior to European contact (c. 1491)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-u1-s1",
+      "title": "Regional Indigenous Societies in North America (c. 1491)",
+      "text": "Examine the four-region summary diagram comparing pre-contact Indigenous foodways, climates, and settlement structures across North America.",
+      "figureIds": [
+        "ush-u1-f1"
+      ]
+    },
+    {
+      "id": "ush-u1-s2",
+      "title": "Primary Source: Christopher Columbus, Letter to Luis de Santángel (1493)",
+      "text": "Context: Writing to King Ferdinand and Queen Isabella's royal treasurer after his first Caribbean voyage, Christopher Columbus summarizes the islands and peoples he encountered.\n\n\"In that island [Hispaniola] there are many spices and great mines of gold and of other metals. The people of this island... have neither iron, nor steel, nor arms, nor are they fitted for them... They are so guileless and so generous with all they possess, that no one would believe it who has not seen it... And since they show such good will, I gave them a thousand pretty things of good value that I had brought, in order that they might conceive affection for us and, more than that, might become Christians and be inclined to the love and service of Your Highnesses.\""
+    },
+    {
+      "id": "ush-u1-s3",
+      "title": "Adapted Public-Domain Excerpt: Bartolomé de las Casas, A Short Account of the Destruction of the Indies (1552)",
+      "text": "Context: A Dominican friar and former Spanish colonist, Bartolomé de las Casas addressed Prince Philip of Spain to condemn the treatment of Indigenous peoples under the encomienda system.\n\n\"The reason why the Christians have killed and destroyed such an infinite number of souls is that they have been moved by their wish for gold and their desire to enrich themselves in a very short time... They divided the Indians among themselves, assigning them in encomienda to men who treated them worse than beasts of burden, forcing them to labor in the gold mines and fields until whole provinces lay depopulated and ruined.\""
+    },
+    {
+      "id": "ush-u1-s4",
+      "title": "Data Summary: Major Transatlantic Biological and Material Transfers (1492–1607)",
+      "text": "Historical synthesis table summarizing key biological, agricultural, and mineral flows during the first century of the Columbian Exchange.\n\n| Direction | Key Crops & Plants | Livestock & Fauna | Pathogens / Minerals |\n| --- | --- | --- | --- |\n| Americas to Afro-Eurasia | Maize, potatoes, cassava, tomatoes, tobacco, cacao | Turkeys | American silver (Potosí, Zacatecas) fueling European inflation |\n| Afro-Eurasia to Americas | Wheat, sugar cane, coffee, rice, citrus | Horses, cattle, pigs, sheep | Smallpox, measles, influenza causing severe Indigenous population collapse |"
+    },
+    {
+      "id": "ush-u1-s5",
+      "title": "Liminal Practice Secondary Source: Spanish Colonial Society and Early Atlantic Labor",
+      "text": "Note: Original Liminal practice secondary summary synthesizing historical scholarship on sixteenth-century Spanish America.\n\n\"Rather than replicating homogeneous European villages, sixteenth-century Spanish America evolved into a multiethnic imperial hierarchy organized around extractive labor and colonial administration. Because Crown policies restricted migration by Spanish women early on, unions among Spaniards, Indigenous peoples, and enslaved Africans produced a stratified sistema de castas that ranked legal privileges by ancestry. As epidemic disease devastated Indigenous populations across the Caribbean and central Mexico, imperial planters and Crown contractors expanded the transatlantic transport of enslaved Africans to sustain sugar estates and silver-mining regions.\""
+    },
+    {
+      "id": "ush-u1-s6",
+      "title": "Liminal Practice Secondary Sources: Interpreting Motives for Sixteenth-Century Expansion",
+      "text": "Note: Original Liminal practice secondary excerpts illustrating contrasting historiographical emphases.\n\nInterpretation A: \"Above every other consideration, Spain's rapid expansion across the Americas flowed from maritime commercial ambition. The Ottoman capture of Constantinople and Italian monopolies over Asian spice routes drove Iberian monarchs to finance oceanic voyages, while discoveries of silver at Potosí and Zacatecas transformed European banking and global trade.\"\n\nInterpretation B: \"Reducing Spanish colonization to bullion overlooks the religious and dynastic worldview forged during the Reconquista. Having completed the conquest of Granada in 1492, Castilian rulers treated overseas empire as a militant Catholic crusade to convert souls, check Protestant rivals, and transplant royal legal authority across new realms.\""
+    },
+    {
+      "id": "ush-u1-s7",
+      "title": "Primary Source: The Requerimiento (Spanish Crown Legal Proclamation, 1513)",
+      "text": "Context: Drafted by Spanish jurists in 1513, this proclamation was ordered to be read aloud in Spanish to Indigenous communities prior to military subjugation.\n\n\"Wherefore, as best we can, we ask and require you that you consider what we have said to you... and that you acknowledge the Church as the Ruler and Superior of the whole world, and the high priest called Pope, and in his name the King and Queen as superiors and lords and kings of these islands and this Tierra Firme... But if you do not do this... with the help of God we shall powerfully enter into your country, and shall make war against you in all ways and manners that we can, and shall subject you to the yoke and obedience of the Church and of their Highnesses.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 19,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-u1-mc01",
+              "stimulusId": "ush-u1-s1",
+              "topics": [
+                "USH.1.NATIVE_SOCIETIES_DIVERSITY"
+              ],
+              "prompt": "Which generalization is best supported by the four-region pre-contact diagram?",
+              "choices": [
+                "Pre-contact North American nations formed one continental confederacy of pueblos.",
+                "Western pre-contact societies relied on nomadic bison hunting over farming.",
+                "Indigenous societies adapted their foodways and settlements to local environments.",
+                "Permanent towns developed only where maize agriculture yielded large grain surpluses."
+              ],
+              "key": "C",
+              "rationale": "Comparing coastal plank-house towns, arid irrigated pueblos, forested longhouse villages, and grassland bison camps demonstrates close adaptation to local environments.",
+              "distractorNotes": {
+                "A": "Settlement and political organization varied dramatically across ecological zones rather than forming one unified state.",
+                "B": "The Southwest panel explicitly documents permanent adobe pueblos built around irrigated maize farming.",
+                "D": "Pacific Northwest communities maintained permanent plank-house towns using rich marine salmon and whale resources."
+              }
+            },
+            {
+              "id": "ush-u1-mc02",
+              "stimulusId": "ush-u1-s1",
+              "topics": [
+                "USH.1.NATIVE_SOCIETIES_DIVERSITY"
+              ],
+              "prompt": "How did the spread of maize cultivation from Mesoamerica most directly affect Indigenous societies in the American Southwest and Northeast Woodlands?",
+              "choices": [
+                "It led Pacific Northwest nations to leave salmon fisheries for desert irrigation.",
+                "It sustained denser populations, settled farming villages, and economic specialization.",
+                "It curtailed long-distance regional trade by making villages self-sufficient in metals.",
+                "It ended seasonal bison hunting and gathering across the northern Great Plains."
+              ],
+              "key": "B",
+              "rationale": "Reliable maize yields—paired with beans and squash in the Woodlands and irrigation in the Southwest—enabled denser sedentary settlements and complex social structures.",
+              "distractorNotes": {
+                "A": "Pacific Northwest societies continued relying primarily on abundant marine and riverine resources rather than desert maize.",
+                "C": "Agricultural surpluses expanded specialized craftwork and regional exchange networks rather than ending trade.",
+                "D": "Semi-arid Plains societies continued emphasizing mobile bison hunting alongside scattered river-valley cultivation."
+              }
+            },
+            {
+              "id": "ush-u1-mc03",
+              "stimulusId": "ush-u1-s1",
+              "topics": [
+                "USH.1.NATIVE_SOCIETIES_DIVERSITY",
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Which post-1492 introduction most dramatically transformed the Great Plains adaptation shown in the bottom-right panel of the diagram?",
+              "choices": [
+                "Caribbean sugar-refining plantations built along the Missouri River",
+                "British joint-stock tobacco planters claiming northern prairie lands",
+                "Dutch wind-powered sawmills erected along northern prairie streams",
+                "The northward spread of Spanish horses across interior grassland networks"
+              ],
+              "key": "D",
+              "rationale": "Horses introduced by Spanish colonizers radiated northward through Indigenous trade networks, revolutionizing mounted bison hunting and mobility across the Plains.",
+              "distractorNotes": {
+                "A": "Sugar cane required tropical and subtropical climates and never took root on the northern Great Plains.",
+                "B": "English tobacco cultivation developed along the Chesapeake tidewater in the seventeenth century, not on the Great Plains.",
+                "C": "Dutch colonial settlement was concentrated in the Hudson Valley rather than transforming Great Plains subsistence."
+              }
+            },
+            {
+              "id": "ush-u1-mc04",
+              "stimulusId": "ush-u1-s2",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Which combination of European motives for Atlantic exploration is most evident in Columbus's 1493 letter?",
+              "choices": [
+                "Forming equal Caribbean alliances to expel Portuguese fleets from Brazil",
+                "Escaping Catholic rule by founding autonomous Protestant refuges overseas",
+                "Extracting mineral wealth, winning converts, and serving royal power",
+                "Building egalitarian assemblies modeled on New England town covenants"
+              ],
+              "key": "C",
+              "rationale": "Columbus explicitly links gold mines, Catholic conversion, and 'love and service of Your Highnesses'—classic hallmarks of early Spanish imperial motives.",
+              "distractorNotes": {
+                "A": "Columbus emphasized the Taínos' lack of iron weapons and portrayed them as easily subordinated subjects rather than equal military allies.",
+                "B": "Columbus sailed for Spain's Catholic monarchs and explicitly sought to convert Indigenous peoples to Catholicism.",
+                "D": "Town covenants emerged over a century later in English Puritan colonies, not in royal Spanish Caribbean expeditions."
+              }
+            },
+            {
+              "id": "ush-u1-mc05",
+              "stimulusId": "ush-u1-s2",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "How does Columbus's intended audience most clearly shape the tone and claims of the 1493 letter?",
+              "choices": [
+                "He emphasizes abundant gold and compliant hosts to secure royal patronage for voyages.",
+                "He downplays mineral wealth so Castilian merchants focus on Mediterranean wool exports.",
+                "He exaggerates Indigenous iron arms to warn Ferdinand and Isabella against more voyages.",
+                "He writes privately to papal critics arguing Caribbean conquest violates charity."
+              ],
+              "key": "A",
+              "rationale": "Addressing the crown's financial minister motivated Columbus to advertise lucrative spices, gold, and compliant converts to justify backing for a second expedition.",
+              "distractorNotes": {
+                "B": "Columbus highlights 'great mines of gold' specifically to excite royal investors rather than deter Spanish commerce.",
+                "C": "Columbus emphasizes that the people 'have neither iron, nor steel, nor arms' to make conquest appear inexpensive.",
+                "D": "The letter addressed Spain's royal treasurer to celebrate expansion, unlike later missionary critiques by Las Casas."
+              }
+            },
+            {
+              "id": "ush-u1-mc06",
+              "stimulusId": "ush-u1-s2",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Which technological and economic development immediately preceded and enabled voyages like Columbus's 1492 expedition?",
+              "choices": [
+                "British Navigation Acts opening Caribbean ports to wide multinational competition",
+                "Caravels, astrolabes, and royal or joint-stock financing for oceanic voyages",
+                "The fall of European feudal monarchies after democratic revolutions in Spain",
+                "Steam-powered riverboats and Bessemer steel hulls from Atlantic shipyards"
+              ],
+              "key": "B",
+              "rationale": "Maritime innovations (lateen sails, caravels, compasses, astrolabes) paired with centralized Iberian crown patronage made open-ocean Atlantic crossings viable.",
+              "distractorNotes": {
+                "A": "English Navigation Acts date to the mid-seventeenth century and restricted colonial trade rather than enabling 1492 voyages.",
+                "C": "Centralized consolidating monarchies like Castile and Aragon—not republican revolutions—financed early oceanic exploration.",
+                "D": "Steam propulsion and Bessemer steel were nineteenth-century industrial technologies, three centuries after Columbus."
+              }
+            },
+            {
+              "id": "ush-u1-mc07",
+              "stimulusId": "ush-u1-s3",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "What specific Spanish colonial institution is Bartolomé de las Casas condemning in the 1552 excerpt?",
+              "choices": [
+                "The English headright system awarding fifty acres per indentured migrant",
+                "The French coureurs de bois licensing system for Great Lakes beaver pelts",
+                "The Dutch patroonship network granting Hudson estates to European tenants",
+                "The Spanish Crown grant giving colonists claims to Indigenous tribute and forced labor"
+              ],
+              "key": "D",
+              "rationale": "Under the encomienda system, the Spanish Crown granted colonists authority to extract labor and tribute from designated Indigenous communities in exchange for nominal protection and Christian instruction.",
+              "distractorNotes": {
+                "A": "The headright system was an English Virginia land-grant policy introduced in 1618, not a Spanish institution.",
+                "B": "French fur trading relied on Indigenous trading partners rather than forced mine labor under encomienda.",
+                "C": "Dutch patroonships emerged in seventeenth-century New Netherland rather than sixteenth-century Spanish America."
+              }
+            },
+            {
+              "id": "ush-u1-mc08",
+              "stimulusId": "ush-u1-s3",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "During the 1550–1551 Valladolid Debate, how did Spanish jurist Juan Ginés de Sepúlveda counter arguments like those advanced by Las Casas?",
+              "choices": [
+                "He contended that Indigenous nations held sovereign standing equal to European realms.",
+                "He argued Indigenous peoples were natural subordinates requiring Spanish governance.",
+                "He urged Spain to abandon American territories and focus its maritime trade on Asia.",
+                "He pressed the Crown to replace Catholic missions with secular fur-trading forts."
+              ],
+              "key": "B",
+              "rationale": "Drawing on Aristotle's concept of 'natural slavery,' Sepúlveda portrayed Indigenous peoples as uncivilized to justify war and coerced labor, opposing Las Casas's defense of their humanity.",
+              "distractorNotes": {
+                "A": "Full human equality and voluntary conversion were positions championed by Las Casas, not Sepúlveda.",
+                "C": "Sepúlveda vigorously defended Spanish imperial conquest and domination rather than advocating withdrawal.",
+                "D": "Sepúlveda defended militant Spanish Catholic dominion and forced tutelage over Indigenous societies."
+              }
+            },
+            {
+              "id": "ush-u1-mc09",
+              "stimulusId": "ush-u1-s3",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "What significant unintended consequence followed Spanish Crown reforms (such as the New Laws of 1542) and severe Indigenous demographic decline?",
+              "choices": [
+                "Spanish colonists abandoned plantations and shifted toward small family wheat farms.",
+                "Spain surrendered Mexico and Peru to England under the Treaty of Tordesillas.",
+                "Encomenderos voluntarily returned silver mines to surviving Indigenous leaders.",
+                "Colonial planters expanded Atlantic imports of enslaved Africans to sustain output."
+              ],
+              "key": "D",
+              "rationale": "As epidemic mortality shrank Indigenous labor pools and Las Casas's advocacy spurred partial limits on Indian enslavement, Spanish colonies increasingly imported enslaved Africans via the asiento system.",
+              "distractorNotes": {
+                "A": "Caribbean and mainland colonial elites sustained cash-crop estates and mines by turning to enslaved African labor.",
+                "B": "The 1494 Treaty of Tordesillas divided overseas claims between Spain and Portugal and never ceded Mexico or Peru to England.",
+                "C": "Colonial elites resisted Crown limits fiercely and transitioned toward repartimiento and chattel slavery instead."
+              }
+            },
+            {
+              "id": "ush-u1-mc10",
+              "stimulusId": "ush-u1-s4",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "How did the Afro-Eurasian transfer of calorie-dense American crops listed in the table most directly affect Europe and Africa between 1500 and 1700?",
+              "choices": [
+                "It triggered European famine by displacing wheat and barley across major regions.",
+                "It expanded caloric food supplies and drove sustained population growth.",
+                "It slowed Atlantic migration as European urban wages fell below subsistence.",
+                "It caused widespread European epidemic mortality like smallpox in Mexico."
+              ],
+              "key": "B",
+              "rationale": "High-yield crops such as potatoes in Europe and maize and cassava in Africa expanded caloric availability, fueling long-term population growth across Afro-Eurasia.",
+              "distractorNotes": {
+                "A": "Potatoes, maize, and cassava complemented existing staples and thrived in poorer soils, raising total caloric output.",
+                "C": "Population growth and commercial expansion accelerated—rather than halted—European overseas settlement and trade.",
+                "D": "Old World pathogens devastated the Americas, whereas New World crops generally strengthened Afro-Eurasian nutrition."
+              }
+            },
+            {
+              "id": "ush-u1-mc11",
+              "stimulusId": "ush-u1-s4",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Which long-term economic shift in Western Europe was accelerated by American silver inflows noted in the table?",
+              "choices": [
+                "Gradual decline of feudalism and rapid growth of commercial merchant capitalism",
+                "Collapse of Atlantic banking houses and return to medieval barter economies",
+                "Early industrial mechanization of Spanish textile mills surpassing British output",
+                "Voluntary repeal of mercantilist tariffs by Spain, France, and England by 1600"
+              ],
+              "key": "A",
+              "rationale": "Massive silver remittances from Potosí and Zacatecas swelled money supplies, raised prices, weakened fixed feudal rents, and strengthened commercial merchant classes and joint-stock finance.",
+              "distractorNotes": {
+                "B": "Bullion inflows expanded credit networks, commercial banks, and joint-stock investment rather than reviving barter.",
+                "C": "Influxes of silver inflated prices in Spain and funded royal wars rather than sparking an early Spanish Industrial Revolution.",
+                "D": "Competition for American bullion intensified mercantilist rivalry among European empires rather than creating free trade."
+              }
+            },
+            {
+              "id": "ush-u1-mc12",
+              "stimulusId": "ush-u1-s4",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH",
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "Why did Old World pathogens listed in the table cause catastrophic mortality in the Americas while Indigenous peoples had few comparable epidemics to transmit to Europe?",
+              "choices": [
+                "European crews had already developed modern vaccines for smallpox and measles by 1492.",
+                "Indigenous healers rejected herbal remedies and refused to isolate sick villagers.",
+                "American societies lacked dense herd livestock and prior exposure to crowd diseases.",
+                "Spanish explorers avoided dense coastal cities and entered sparse arctic zones."
+              ],
+              "key": "C",
+              "rationale": "Millennia of geographic isolation and the scarcity of domesticated herd animals meant Indigenous populations lacked acquired immunity to crowd diseases like smallpox and measles.",
+              "distractorNotes": {
+                "A": "Smallpox vaccination was not developed until Edward Jenner's work in 1796, three centuries after contact.",
+                "B": "Indigenous communities possessed extensive botanical knowledge; mortality resulted from immunological naivete to novel viruses.",
+                "D": "Dense Mesoamerican and Andean urban centers suffered devastating initial waves precisely because of high population density."
+              }
+            },
+            {
+              "id": "ush-u1-mc13",
+              "stimulusId": "ush-u1-s5",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "According to the practice secondary summary, how did Spanish colonial demographics shape social hierarchy in sixteenth-century New Spain?",
+              "choices": [
+                "Family migration quotas kept Spanish, Indigenous, and African groups separate.",
+                "Enslaved Africans formed a clear majority across New Mexico pueblos by 1580.",
+                "The Crown ended legal ranks among peninsulares, criollos, and mestizos in 1550.",
+                "Limited early migration by Spanish women fostered a stratified mixed-ancestry order."
+              ],
+              "key": "D",
+              "rationale": "Male-skewed Spanish migration led to frequent intermarriage and unions with Indigenous and African people, prompting colonial elites to codify ancestry-based ranks in the sistema de castas.",
+              "distractorNotes": {
+                "A": "Unlike later Puritan New England family migration, early Spanish male-dominated colonization produced widespread intermixture.",
+                "B": "African slavery concentrated heavily in Caribbean sugar islands and coastal mines rather than arid Pueblo towns.",
+                "C": "The sistema de castas formally ranked legal status, officeholding, and tribute obligations by ancestry."
+              }
+            },
+            {
+              "id": "ush-u1-mc14",
+              "stimulusId": "ush-u1-s5",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "Which example best illustrates Indigenous and African cultural persistence or adaptation despite European domination during Period 1?",
+              "choices": [
+                "Blending Catholic saints with Indigenous or West African spiritual traditions",
+                "Immediate adoption of English parliamentary common law inside Spanish viceroyalties",
+                "Voluntary replacement of Indigenous languages with Latin across the Andes by 1540",
+                "Establishing a broad abolitionist republic in Hispaniola under the Spanish Crown"
+              ],
+              "key": "A",
+              "rationale": "Religious syncretism—such as merging Indigenous devotion with figures like Our Lady of Guadalupe or sustaining African communal music and maroon resistance—preserved distinct cultural identities.",
+              "distractorNotes": {
+                "B": "Spanish colonies operated under royal viceroys and Roman-derived civil codes, not English parliamentary law.",
+                "C": "Quechua, Nahuatl, and dozens of Indigenous languages endured widely alongside Spanish and Christian missionary work.",
+                "D": "Spain preserved enslaved labor on Hispaniola; Haitian independence did not occur until 1804."
+              }
+            },
+            {
+              "id": "ush-u1-mc15",
+              "stimulusId": "ush-u1-s5",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH",
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS"
+              ],
+              "prompt": "How did early Spanish colonization in the 1500s differ most markedly from initial English exploration attempts such as Roanoke (1585–1587)?",
+              "choices": [
+                "England relied on Catholic missionaries to convert southwestern pueblos before 1600.",
+                "England conquered central Mexico and Peru before Spain built a Caribbean fortress.",
+                "Spain built vast territorial viceroyalties, while England lacked permanent footholds.",
+                "Spain rejected Crown oversight, leaving settlements to autonomous Puritan congregations."
+              ],
+              "key": "C",
+              "rationale": "By 1607 Spain governed sprawling viceroyalties across Mexico, Peru, Florida, and New Mexico, whereas England's sixteenth-century Roanoke ventures failed to survive.",
+              "distractorNotes": {
+                "A": "Protestant England did not establish Catholic missions in the Southwest; Spain founded New Mexico missions.",
+                "B": "Spain conquered the Aztec and Inca empires in the 1520s–1530s, decades before England founded Jamestown in 1607.",
+                "D": "Spanish colonization was tightly overseen by the Crown and Council of the Indies, whereas Puritan migration was English."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely by labeled parts (a), (b), and (c). Suggested pace: 13 minutes per SAQ. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-u1-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-u1-s6",
+              "topics": [
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Use the two Liminal practice secondary interpretations of sixteenth-century Spanish expansion to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe one major difference between Interpretation A and Interpretation B regarding the primary driver of Spanish overseas expansion.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Interpretation A emphasizes economic/commercial motives (Asian spice trade barriers, silver bullion, global finance), whereas Interpretation B emphasizes religious and dynastic motives (Reconquista heritage, Catholic conversion, checking Protestant rivals)."
+                    }
+                  ],
+                  "answer": "Interpretation A argues that Spanish colonization was driven primarily by maritime commerce, spice-trade competition, and American silver wealth, whereas Interpretation B contends that religious crusade traditions from the Reconquista and Catholic imperial rivalry were the central motivating forces.",
+                  "steps": [
+                    "State the core claim of Interpretation A (commercial/bullion motives).",
+                    "Contrast it directly with Interpretation B (Catholic Reconquista/dynastic motives)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how one specific historical development from 1491 to 1607 not explicitly mentioned in the excerpts could be used to support Interpretation A.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately explains a concrete 1491–1607 commercial/economic development supporting Interpretation A—such as the encomienda labor system extracting Caribbean gold, Spanish mercantilist treasure fleets, joint-stock/merchant investment in maritime trade, or the Portuguese/Spanish Treaty of Tordesillas securing lucrative trade lanes."
+                    }
+                  ],
+                  "answer": "Spain's rapid establishment of the encomienda system in Hispaniola and New Spain supports Interpretation A because colonists immediately subordinated Indigenous populations to extract gold and agricultural commodities for profit and royal tax revenue.",
+                  "steps": [
+                    "Select a concrete economic/extractive fact from 1491–1607 not named in the excerpt.",
+                    "Connect it directly to commercial profit or imperial wealth extraction."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how one specific historical development from 1491 to 1607 not explicitly mentioned in the excerpts could be used to support Interpretation B.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately explains a concrete 1491–1607 religious/missionary or dynastic development supporting Interpretation B—such as the Spanish mission network (e.g., Franciscan missions in Florida or New Mexico), Papal bulls (Inter Caetera, 1493) authorizing evangelization, or the Valladolid Debate over Christian obligations toward Indigenous peoples."
+                    }
+                  ],
+                  "answer": "Pope Alexander VI's 1493 papal bull Inter Caetera and the subsequent establishment of Franciscan missions across Florida and New Mexico support Interpretation B by showing that Spain anchored its imperial legal claims directly in papal mandates to spread Catholicism.",
+                  "steps": [
+                    "Select a concrete religious or dynastic development from 1491–1607 not named in the excerpt.",
+                    "Link it directly to Catholic evangelization or imperial rivalry.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-u1-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-u1-s7",
+              "topics": [
+                "USH.1.LABOR_CASTE_CULTURAL_ENCOUNTERS",
+                "USH.1.COLUMBIAN_EXCHANGE_SPANISH"
+              ],
+              "prompt": "Use the 1513 excerpt from The Requerimiento to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe the historical situation in which Spanish jurists produced The Requerimiento in 1513.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately situates 1513 during Spain's early military conquest of the Caribbean and Tierra Firme (mainland Americas), when theologians and Crown jurists faced moral and legal debates over whether seizing Indigenous lands and waging war violated Christian just-war principles."
+                    }
+                  ],
+                  "answer": "In 1513, as Spanish conquistadors expanded from the Caribbean onto the American mainland, clerics questioned the legality of seizing Indigenous territory; Crown jurists drafted the Requerimiento to construct a formal legal pretext claiming that Indigenous refusal to submit justified conquest.",
+                  "steps": [
+                    "Anchor the document to early sixteenth-century Spanish mainland expansion.",
+                    "Explain why the Crown wanted legal/religious justification for warfare."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain one reason why Indigenous leaders and communities resisted Spanish assertions of authority like those expressed in the excerpt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a specific reason for Indigenous resistance—such as defending political sovereignty and ancestral lands, opposing coerced encomienda/mining labor, preserving traditional spiritual beliefs against forced conversion, or resisting destructive livestock/tribute demands."
+                    }
+                  ],
+                  "answer": "Indigenous communities resisted Spanish rule to defend their political autonomy, ancestral lands, and religious traditions—and because Spanish domination imposed lethal tribute quotas, forced mine labor, and violent disruption of established social structures.",
+                  "steps": [
+                    "Identify a concrete motive for resistance (sovereignty, coerced labor, cultural/religious survival).",
+                    "Connect it explicitly to the submission demanded by the Requerimiento."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain one way Spanish colonizers and Indigenous peoples interacted beyond armed warfare between 1492 and 1607.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a specific non-military interaction—such as strategic military alliances (e.g., Tlaxcalans allying with Cortés against the Aztecs), intermarriage creating mestizo communities, trade in metal tools/horses/foodstuffs, or religious syncretism blending Catholic and Indigenous practices."
+                    }
+                  ],
+                  "answer": "Beyond open warfare, Spanish newcomers and Indigenous groups forged diplomatic alliances—such as Tlaxcalan warriors joining Hernán Cortés against their Aztec rivals—and exchanged goods, crops, and languages while intermarriage produced growing mestizo populations.",
+                  "steps": [
+                    "Name a concrete non-warfare interaction (alliance, trade, intermarriage, or syncretism).",
+                    "Give a specific historical example from 1492–1607.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

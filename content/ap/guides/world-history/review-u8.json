@@ -1,0 +1,221 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u8",
+  "kind": "unit-review",
+  "unitId": "u8",
+  "title": "Unit 8 review: Cold War and Decolonization (c. 1900–Present)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 8: U.S.–Soviet bipolar rivalry, containment, NATO/Warsaw Pact, nuclear crises and proxy wars, Non-Aligned Movement, Maoist China, negotiated vs. armed decolonization, partitions, and the 1989–1991 end of the Cold War.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 8 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u8-c1",
+          "see": "what-to-know",
+          "prompt": "Pair the matching U.S.-bloc and Soviet-bloc institutions created between 1947 and 1955 for economic aid, military defense, and geopolitical intervention.",
+          "hint": "Think Marshall Plan vs. Comecon, NATO vs. Warsaw Pact, Truman vs. Brezhnev Doctrines.",
+          "answer": "Economic blocs: U.S. Marshall Plan (1948) versus Soviet Comecon; military alliances: NATO (1949) versus Warsaw Pact (1955); intervention doctrines: Truman Doctrine (containment, 1947) versus Brezhnev Doctrine (1968 Eastern European enforcement).",
+          "steps": [
+            "Keep U.S. and Soviet Cold War pillars symmetrically paired."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u8-c2",
+          "see": "what-to-know",
+          "prompt": "Explain the goal of the 1955 Bandung Conference and Non-Aligned Movement, naming three prominent participating states.",
+          "hint": "Think refusing military alliance subordination under India, Egypt, Indonesia, Ghana, or Yugoslavia.",
+          "answer": "Led by figures such as Jawaharlal Nehru (India), Gamal Abdel Nasser (Egypt), Sukarno (Indonesia), and Kwame Nkrumah (Ghana), Bandung and the Non-Aligned Movement condemned colonialism and sought independent development outside both U.S. and Soviet military blocs.",
+          "steps": [
+            "Identify both anti-colonial solidarity and strategic refusal to join NATO or Warsaw Pact."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u8-c3",
+          "see": "what-to-know",
+          "prompt": "Distinguish Mao Zedong's Great Leap Forward (1958–1962) from the Cultural Revolution (1966–1976) in terms of goals and consequences.",
+          "hint": "Compare giant communes/backyard steel famine against youth Red Guards purging ideological 'revisionists'.",
+          "answer": "The Great Leap Forward sought rapid industrial-agricultural leaps via huge people's communes and backyard steel furnaces, causing catastrophic famine; the Cultural Revolution mobilized youth Red Guards to purge perceived bureaucratic 'capitalist roaders' and attack traditional culture, closing schools and paralyzing governance for a decade.",
+          "steps": [
+            "Keep the economic-famine campaign (1958) distinct from the political-ideological purge (1966)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u8-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain how Mikhail Gorbachev's perestroika and glasnost reforms combined with military overextension to end the Cold War between 1985 and 1991.",
+          "hint": "Pair economic restructuring + political openness with Afghan War costs, 1989 Eastern Europe, and Baltic secession.",
+          "answer": "Facing economic stagnation, nuclear arms costs, and defeat in Afghanistan, Gorbachev launched perestroika (limited market restructuring) and glasnost (lifting censorship). Openness exposed deep nationalist grievances, and Gorbachev's refusal to send tanks into Eastern Europe in 1989 brought down the Berlin Wall and led to the USSR's 1991 dissolution.",
+          "steps": [
+            "Trace structural strain -> reforms -> 1989 Eastern European freedom -> 1991 Soviet breakup."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 8 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u8-c5",
+          "see": "worked-examples",
+          "prompt": "Contrast two NEGOTIATED decolonization transitions (e.g., India, Ghana) with two ARMED decolonization wars (e.g., Algeria, Vietnam, Angola), explaining what accounts for the difference.",
+          "hint": "Examine European settler populations and Cold War strategic stakes.",
+          "answer": "Where European settler minorities were tiny and Britain faced postwar fiscal strain (India 1947, Ghana 1957), mass nationalist parties negotiated transfers of power; where large settler communities resisted majority rule (over a million French colons in Algeria, Kenya's white highlands) or Cold War containment intervened (Vietnam) or Lisbon dictatorship refused retreat (Angola), liberation required bloody guerrilla warfare.",
+          "steps": [
+            "Name exact colonies on both sides and identify settler presence / Cold War strategy as key variables."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u8-c6",
+          "see": "traps-and-models",
+          "prompt": "Compare the causes and human consequences of the 1947 Partition of British India and the 1947–1948 Partition of Mandate Palestine.",
+          "hint": "Think competing religious/ethnic nationalisms, rapid British exit, mass refugees, and lasting territorial conflict.",
+          "answer": "In both British territories, competing nationalisms—Hindu-majority INC vs. Muslim League in India; Zionist vs. Palestinian Arab movements in Palestine—collided during rapid postwar British withdrawal, creating contested partitions that displaced millions of refugees and sparked recurring regional wars (Kashmir; Arab–Israeli conflicts).",
+          "steps": [
+            "Highlight parallel mechanisms: colonial withdrawal + competing nationalisms -> mass displacement + enduring disputes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Cold War proxy arenas and global decolonization (1945–1991)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Key Cold War flashpoints and post-colonial transformations.",
+          "head": [
+            "Case / Event",
+            "Era",
+            "Local stakes",
+            "Global Cold War / Post-colonial significance"
+          ],
+          "rows": [
+            [
+              "India & Pakistan",
+              "1947",
+              "Independence & communal partition",
+              "Negotiated British exit; >10M refugees; Kashmir rivalry"
+            ],
+            [
+              "Korean War",
+              "1950–1953",
+              "Reunifying divided peninsula",
+              "First hot UN/U.S. vs. China/Soviet proxy war; 38th parallel endures"
+            ],
+            [
+              "Vietnam War",
+              "1946–1975",
+              "Anti-French & national reunification under Ho Chi Minh",
+              "Anti-colonialism turned into massive U.S. domino-theory war"
+            ],
+            [
+              "Suez Crisis",
+              "1956",
+              "Nasser nationalizes Suez Canal",
+              "U.S. & USSR halt UK/France invasion; Pan-Arab symbol"
+            ],
+            [
+              "Cuban Missile Crisis",
+              "1962",
+              "Soviet nuclear missiles in Castro's Cuba",
+              "Peak nuclear brinkmanship; leads to hotline & test-ban treaty"
+            ],
+            [
+              "Algerian War",
+              "1954–1962",
+              "FLN uprising against French settler colony",
+              "Brutal armed decolonization; topples France's Fourth Republic"
+            ],
+            [
+              "Iranian Revolution",
+              "1979",
+              "Ayatollah Khomeini topples U.S.-backed Shah",
+              "Theocratic Islamic Republic rejecting both U.S. & USSR"
+            ],
+            [
+              "South Africa",
+              "1948–1994",
+              "ANC & Nelson Mandela vs. racial apartheid",
+              "Domestic protests + global sanctions win 1994 multiracial democracy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 8 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Treating newly independent Asian and African nations as passive puppets of Washington or Moscow.",
+          "fix": "Leaders like Nehru, Nasser, Sukarno, Nkrumah, and Ho Chi Minh actively leveraged superpower competition, founded the Non-Aligned Movement, and pursued indigenous nationalist agendas."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming all post-1945 communist states remained united in one monolithic bloc.",
+          "fix": "Tito's Yugoslavia broke with Stalin in 1948, and the fierce Sino-Soviet Split of the 1960s divided Mao's China from Moscow—leading to U.S.–China diplomatic opening under Nixon and Mao in 1972."
+        },
+        {
+          "type": "model",
+          "prompt": "Model complexity sentence distinguishing 1989 in Eastern Europe versus China:",
+          "text": "Whereas Mikhail Gorbachev's refusal to enforce the Brezhnev Doctrine allowed peaceful 1989 revolutions to dismantle communist single-party rule across Eastern Europe, China's Deng Xiaoping coupled rapid market liberalization with military suppression of political dissent at Tiananmen Square."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 8 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain how post-colonial migration between 1945 and 1980 maintained cultural and economic ties between former empires and newly independent states.",
+          "answer": "Postwar labor shortages prompted Britain, France, and the Netherlands to welcome hundreds of thousands of South Asian, Caribbean, Algerian, and Indonesian migrants into former imperial metropoles, where diasporic communities filled essential jobs, remitted earnings home, and transformed European urban culture while sustaining shared linguistic and educational networks.",
+          "steps": [
+            "Link postwar metropolitan labor demand to specific ex-colonial migration corridors.",
+            "Note enduring linguistic, remittance, and multicultural ties."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 8 course plan",
+              "ref": "unit:u8"
+            },
+            {
+              "label": "Take Unit 8 test",
+              "ref": "test:unit-8"
+            },
+            {
+              "label": "Continue to Unit 9 review",
+              "ref": "guide:review-u9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "fr-no-stimulus",
+  "kind": "fr-set",
+  "title": "Free-response workshop: No-Stimulus Free Response (Q1)",
+  "author": "hg-author",
+  "directions": "This workshop contains 3 original seven-point No-Stimulus free-response questions (FRNS, 25 minutes each = 75 minutes total, 21 raw points). No calculator is permitted. Focus on exact AP® task verbs (Define, Identify, Describe, Explain, Compare) and multi-scale geographic precision. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 75,
+          "calculator": "none",
+          "directions": "Answer all three free-response questions in 75 minutes (suggested pace: 25 minutes per question). Each question has seven subparts (a–g) worth 1 raw point each (21 raw points total). No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-fr-no-stimulus-fr1",
+              "type": "FRNS",
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION",
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES",
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION"
+              ],
+              "prompt": "Rapid rural-to-urban migration has transformed the spatial distribution of population across countries in Stages 2 and 3 of the Demographic Transition Model.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify TWO economic push factors that encourage rural households in Stage 2 or Stage 3 countries to leave agricultural villages.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two valid rural economic push factors—e.g., farm mechanization reducing manual farm jobs, land fragmentation/small plot sizes, low crop prices/debt, or lack of non-farm employment and schools/clinics."
+                    }
+                  ],
+                  "answer": "Two rural economic push factors are (1) agricultural mechanization and agribusiness consolidation reducing demand for manual farmhands, and (2) small fragmented family plots generating insufficient cash income to support growing households.",
+                  "steps": [
+                    "Name two distinct economic push factors operating in rural agricultural areas."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify TWO pull factors that attract those migrants toward major metropolitan areas.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies two valid urban pull factors—e.g., higher-paying manufacturing/construction/service jobs, better secondary/university education and hospitals, established kin/chain-migration networks, or access to reliable electricity and transit."
+                    }
+                  ],
+                  "answer": "Two metropolitan pull factors are (1) higher-wage jobs in urban factories, construction, and formal/informal services, and (2) greater access to hospitals, secondary schools, universities, and kin support networks.",
+                  "steps": [
+                    "Name two concrete economic or social urban pull factors."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how Ravenstein's patterns of migration predict the typical AGE profile and TRAVEL pattern of rural-to-urban migrants.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Ravenstein observed migrants skew heavily toward young working-age adults (often seeking economic opportunity) and tend to move relatively short distances or progress in steps (step migration) from village to market town to larger metropolis."
+                    }
+                  ],
+                  "answer": "Under Ravenstein's patterns, migrants are predominantly young working-age adults responding to urban job opportunities, and most relocate shorter distances first—often moving via step migration from a rural village to a nearby regional town before eventually reaching a primate megacity.",
+                  "steps": [
+                    "Age profile = young working-age adults.",
+                    "Spatial travel pattern = short distances / step migration up the urban hierarchy."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain ONE way rapid rural-to-urban migration accelerates fertility decline (Stage 2 to Stage 3 transition) inside the country.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that in cities children shift from unpaid agricultural labor assets into high-cost dependents (requiring urban housing, childcare, and schooling), while urban women gain greater access to education, formal jobs, and contraception—lowering TFR."
+                    }
+                  ],
+                  "answer": "In rural villages children contribute unpaid farm labor, whereas in dense cities housing, food, and schooling make large families expensive; simultaneously, urban women have wider access to secondary education, formal employment, and family-planning clinics, accelerating TFR decline.",
+                  "steps": [
+                    "Contrast rural farm child labor with urban child-rearing costs and female education/contraception access."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe ONE housing or infrastructure challenge created at the metropolitan scale when urban immigration outpaces municipal budgets.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete challenge such as rapid expansion of peripheral informal squatter settlements lacking piped water, sewers, paved roads, and legal tenure, or severe commuter traffic congestion and air/water pollution."
+                    }
+                  ],
+                  "answer": "When migrant arrivals exceed formal housing construction and municipal tax revenues, low-income newcomers build informal squatter settlements on peripheral hillsides or floodplains lacking piped drinking water, sanitary sewers, paved streets, and legal property titles.",
+                  "steps": [
+                    "Link rapid inflow vs. budget lag to informal settlements, utility shortages, or severe congestion."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Describe ONE demographic or economic consequence experienced in the SENDING rural villages after sustained youth out-migration.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes either a negative effect (aging rural population / rising dependency ratio / farm labor shortages / closing rural schools and shops) OR a positive effect (cash remittances sent back by urban workers financing home repairs, schooling, or farm inputs)."
+                    }
+                  ],
+                  "answer": "Sending rural villages lose young working-age adults, leaving behind an aging population with a higher dependency ratio and declining local school enrollment—though cash remittances sent home by urban migrant relatives often help sustain remaining family households.",
+                  "steps": [
+                    "State a clear sending-village demographic/economic effect (aging/labor shortage or remittance inflows)."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE urban sustainability strategy municipal governments use to integrate rapidly growing peripheral neighborhoods more equitably.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete strategy such as on-site slum upgrading (extending piped water, sewage, electricity, and land titles in place), investing in affordable Bus Rapid Transit (BRT) corridors connecting outer neighborhoods to job centers, or inclusionary mixed-income housing."
+                    }
+                  ],
+                  "answer": "Municipalities can invest in dedicated Bus Rapid Transit (BRT) lanes linking peripheral neighborhoods directly to downtown jobs while carrying out in-situ upgrading—extending piped water, drainage, street lighting, and legal land titles to existing homes without displacing residents.",
+                  "steps": [
+                    "Name a concrete inclusive upgrading or transit policy.",
+                    "Explain how it improves living standards sustainably."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-fr-no-stimulus-fr2",
+              "type": "FRNS",
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY",
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS",
+                "HG.4.DEVOLUTION_CENTRIPETAL_CENTRIFUGAL",
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ],
+              "prompt": "Across the world, international borders rarely align perfectly with ethnic, linguistic, or religious homelands, generating both internal governance challenges and cross-border geopolitical tensions.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Distinguish clearly between a nation-state and a multinational state.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately distinguishes a nation-state (a sovereign state whose borders closely enclose one dominant, culturally homogeneous nation, e.g., Japan or Iceland) from a multinational state (a single sovereign state encompassing two or more distinct national communities, e.g., Canada, Belgium, Spain, or Nigeria)."
+                    }
+                  ],
+                  "answer": "A nation-state is a sovereign political territory whose boundaries align closely with a single culturally homogeneous nation (such as Japan or Iceland). A multinational state unites two or more distinct cultural or ethnic nations within one sovereign border (such as Canada, Spain, or Belgium).",
+                  "steps": [
+                    "Define nation-state (one nation ≈ one state).",
+                    "Define multinational state (multiple nations inside one state)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Define the term superimposed boundary and explain ONE historical reason superimposed boundaries are widespread across Africa and Southwest Asia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines a superimposed boundary (imposed by an outside conquering/colonial power over existing cultural landscapes without regard to local groups) AND cites European colonial partitioning (e.g., Berlin Conference in Africa or post-WWI Sykes-Picot mandates in Southwest Asia)."
+                    }
+                  ],
+                  "answer": "A superimposed boundary is a political border imposed by an external power over an inhabited landscape with little regard for preexisting ethnic or cultural divisions. European empires drew numerous superimposed lines across Africa (following the 1884–85 Berlin Conference) and Southwest Asia (post-WWI mandates) to divide resources and colonial spheres.",
+                  "steps": [
+                    "Define superimposed boundary.",
+                    "Connect to European colonial partitioning in Africa or Southwest Asia."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain TWO political or cultural challenges that a superimposed boundary can create for a newly independent state.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two concrete challenges—e.g., (1) splitting a cohesive ethnic nation across two states (creating stateless/multistate nations and irredentist border conflict); (2) forcing historically rival ethnic/religious groups into one state (fueling civil conflict or centrifugal instability); or (3) severing traditional pastoral migration or trade corridors."
+                    }
+                  ],
+                  "answer": "First, slicing an existing ethnic homeland across two countries creates stateless or multistate nations that may fuel cross-border irredentism or separatism. Second, enclosing historically distinct or competing ethnic and religious communities inside one arbitrary border intensifies internal centrifugal rivalry over state power and resources.",
+                  "steps": [
+                    "Challenge 1: Split ethnic nations / irredentism.",
+                    "Challenge 2: Forced grouping of rival nations / internal centrifugal tension."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Define the term centripetal force and give ONE specific cultural or infrastructural example that promotes national unity in a diverse state.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines centripetal force (a force that unifies people and strengthens cohesion/stability inside a state) AND provides a concrete example (equitable national transit networks, inclusive bilingual education, shared civic constitution/symbols, fair economic growth, or federal power sharing)."
+                    }
+                  ],
+                  "answer": "A centripetal force binds citizens together and strengthens political cohesion within a state. Examples include nationwide equitable rail and broadband networks linking all provinces, inclusive multilingual civic institutions, or a shared constitution guaranteeing equal regional rights.",
+                  "steps": [
+                    "Define centripetal force.",
+                    "Provide one concrete cultural, institutional, or infrastructural example."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain how adopting a federal constitutional system helps a large multinational state manage ethnic or linguistic diversity more peacefully than a rigid unitary system.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that federalism divides constitutional sovereignty between central and regional governments, enabling concentrated minority nations to control regional schools, statutory heritage languages, policing, and local budgets—reducing alienation and separatist pressure."
+                    }
+                  ],
+                  "answer": "Federalism constitutionally grants subnational states or provinces authority over regional schools, heritage languages, courts, and local taxes, enabling geographically clustered ethnic or linguistic minorities to exercise meaningful self-rule without breaking away from the national state.",
+                  "steps": [
+                    "Connect constitutional power sharing to local cultural/linguistic autonomy and reduced centrifugal pressure."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Define the term balkanization and explain ONE geopolitical consequence when balkanization occurs across a shatterbelt region.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines balkanization (fragmentation of a larger state or region into smaller, often rival sovereign states along ethnic/political lines) AND explains a consequence (e.g., armed border conflicts/ethnic cleansing, refugee crises, disrupted regional transport/trade networks, or heightened external superpower intervention)."
+                    }
+                  ],
+                  "answer": "Balkanization is the breakup of a larger multinational state into smaller, frequently competing independent countries. In a shatterbelt region, balkanization often triggers disputed ethnic enclaves, armed border conflicts, large refugee outflows, disrupted regional supply chains, and competing external superpower involvement.",
+                  "steps": [
+                    "Define balkanization.",
+                    "Connect to border conflict, refugee displacement, or disrupted infrastructure."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE way membership in a supranational organization can act as a stabilizing force for smaller newly independent states after regional fragmentation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that joining a supranational bloc (e.g., EU, NATO, ASEAN) reconnects small fragmented economies to a tariff-free continental market, supplies development funds for cross-border infrastructure, sets minority-rights standards, or provides collective security deterrence."
+                    }
+                  ],
+                  "answer": "Joining a supranational bloc such as the European Union or NATO reconnects small independent states to a tariff-free regional market, channels structural funds into cross-border highways and energy grids, enforces minority-rights benchmarks, and deters external aggression through collective defense.",
+                  "steps": [
+                    "Identify a specific economic, rights-based, or security benefit of supranational integration for small states."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-fr-no-stimulus-fr3",
+              "type": "FRNS",
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH",
+                "HG.5.WOMEN_IN_AGRICULTURE",
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII",
+                "HG.7.SUSTAINABLE_DEVELOPMENT_ECOTOURISM"
+              ],
+              "prompt": "Economic development in lower-income countries depends heavily on transforming agricultural productivity, expanding equitable access to education and credit, and balancing growth with ecological stewardship.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain ONE way the First (Neolithic) Agricultural Revolution transformed human population density and settlement patterns compared with earlier hunting-and-gathering societies.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that domesticating plants and animals produced reliable storable food surpluses on fixed land, allowing nomadic bands to form permanent sedentary villages, raising carrying capacity and population density, and enabling occupational specialization."
+                    }
+                  ],
+                  "answer": "Plant and animal domestication generated reliable, storable food surpluses on fixed plots, transitioning mobile hunter-gatherers into permanent sedentary villages, dramatically increasing local population density, and freeing workers for specialized crafts, trade, and governance.",
+                  "steps": [
+                    "Connect domestication -> storable food surplus -> permanent settlements and higher population density."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compare the primary geographic region impacted and core technological driver of the Second Agricultural Revolution with those of the Green (Third) Agricultural Revolution.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately compares Second Revolution (18th–19th c. Britain/Western Europe & North America; mechanization like seed drills/plows, enclosure, four-course crop rotation) with Green Revolution (1950s–1970s developing Asia & Latin America; high-yielding semi-dwarf hybrid seeds, synthetic fertilizers, pesticides, tube-well irrigation)."
+                    }
+                  ],
+                  "answer": "The Second Agricultural Revolution centered in eighteenth- and nineteenth-century Britain, Western Europe, and North America through farm enclosure, four-course crop rotation, and iron/steam mechanization. The mid-twentieth-century Green Revolution targeted developing countries in Asia and Latin America through scientifically bred high-yielding dwarf grain hybrids paired with synthetic agrochemicals and irrigation.",
+                  "steps": [
+                    "Second Revolution = Europe/N. America + mechanization/rotation.",
+                    "Green Revolution = developing Asia/Latin America + hybrid HYV seeds/synthetic inputs."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain TWO reasons Sub-Saharan Africa benefited less than South Asia or Mexico from the initial twentieth-century Green Revolution.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two valid structural/ecological barriers: (1) Green Revolution hybrids targeted irrigated wheat, rice, and maize rather than traditional African dryland staples (sorghum, millet, yams, cassava); (2) limited rural irrigation infrastructure, roads, and fertilizer distribution networks; (3) variable rain-fed soils/climate; or (4) scarce smallholder credit and high input costs."
+                    }
+                  ],
+                  "answer": "First, early Green Revolution plant breeding focused on irrigated wheat and rice rather than Africa's diverse rain-fed staple crops such as millet, sorghum, cassava, and yams. Second, limited rural irrigation networks, high fertilizer transport costs, and scarce smallholder credit restricted farmers' ability to afford the full chemical-and-water package.",
+                  "steps": [
+                    "Reason 1: Crop mismatch (wheat/rice vs. African dryland staples).",
+                    "Reason 2: Infrastructure, irrigation, and smallholder credit barriers."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Define the Gender Inequality Index (GII) and identify TWO specific indicators used to compute it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines GII (a UN composite index from 0 to 1 measuring gender-based disadvantage, where lower values signify greater equality) AND identifies two valid indicators: maternal mortality ratio, adolescent birth rate, female share of parliamentary seats, female secondary schooling attainment, or female labor-force participation rate."
+                    }
+                  ],
+                  "answer": "The Gender Inequality Index (GII) is a UN composite metric (0.00 = full equality to 1.00 = maximum inequality) quantifying losses in human development from gender disparities. Two indicators used to calculate it are the maternal mortality ratio and the percentage of national parliamentary seats held by women (others include adolescent birth rate, secondary schooling, and labor-force participation).",
+                  "steps": [
+                    "Define GII and its 0–1 scale.",
+                    "Name any two standard UN GII indicators."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain how expanding women's legal land tenure and access to microlending can simultaneously improve BOTH agricultural productivity and a country's GII score.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that legal title and microloans let women invest in improved seeds, drip irrigation, and storage (raising farm yields), while independent earnings increase women's formal economic participation, family bargaining power, girls' schooling, and healthcare access (lowering GII)."
+                    }
+                  ],
+                  "answer": "Formal land titles and microloans give women farmers capital to purchase improved seeds, drip irrigation, and storage—closing farm yield gaps. Rising female-controlled income boosts women's formal labor participation and household decision-making power, directing more resources to maternal healthcare and girls' secondary schooling and directly lowering GII.",
+                  "steps": [
+                    "Link land title/microlending -> higher farm yields.",
+                    "Link independent income/empowerment -> improved GII components."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE difference between how Gross Domestic Product (GDP) per capita and the Human Development Index (HDI) evaluate a country's development progress.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that GDP per capita captures only average economic market output produced inside borders, whereas HDI integrates standard of living (GNI per capita PPP) with two non-monetary social indicators—life expectancy at birth and years of schooling—capturing broader human well-being."
+                    }
+                  ],
+                  "answer": "GDP per capita measures strictly average monetary market output per resident within national borders, whereas HDI combines purchasing-power income (GNI per capita PPP) with life expectancy at birth and educational attainment (mean and expected years of schooling), revealing whether economic wealth actually improves health and literacy.",
+                  "steps": [
+                    "Contrast narrow monetary GDP per capita with three-pillar composite HDI (income + health + education)."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE way sustainable community-based ecotourism aligns with the UN Sustainable Development Goals (SDGs) better than conventional mass coastal resort tourism.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that community-based ecotourism caps visitor footprint to protect threatened habitats (SDGs 14/15), retains wages and ownership locally rather than leaking profits to foreign chains (SDGs 1/8), and finances local conservation and cultural preservation."
+                    }
+                  ],
+                  "answer": "Unlike foreign-owned mega-resorts that clear coastal mangroves and leak profits overseas, community-based ecotourism limits visitor impact to protect biodiversity (SDG 15), retains guide and lodge earnings inside host villages to reduce poverty (SDGs 1 and 8), and gives residents a direct stake in environmental conservation.",
+                  "steps": [
+                    "Contrast low-impact local revenue retention and habitat financing against conventional resort leakage/damage."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

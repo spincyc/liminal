@@ -1,0 +1,437 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: all five units at exam pace",
+  "author": "cybersecurity-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all five units of AP® Cybersecurity at exam pace: 27 minutes, no calculator permitted. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "cyb-mixed-1-s1",
+      "title": "Branch Segmentation ACL",
+      "text": "Evaluated top-down on first match:\n```text\nRule  Action  Proto  Source          Destination     Dst Port\n1     ALLOW   TCP    10.50.1.0/24    10.50.9.10/32   443\n2     DENY    TCP    10.50.2.0/24    10.50.9.0/24    ANY\n3     ALLOW   TCP    10.50.2.15/32   10.50.9.10/32   443\n4     DENY    ANY    ANY             ANY             ANY\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer all 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-mixed-1-mc01",
+              "prompt": "A design studio keeps public portfolio images on an unencrypted web server but requires signed cryptographic checksums before publishing software downloads. Which CIA property do the checksums directly protect?",
+              "choices": [
+                "Availability during traffic surges.",
+                "Integrity of published downloads.",
+                "Confidentiality of public portfolio photos.",
+                "Physical access control over office workstations."
+              ],
+              "key": "B",
+              "rationale": "Signed checksums let users detect unauthorized file tampering before executing downloaded software.",
+              "distractorNotes": {
+                "A": "Cryptographic checksums verify file tampering rather than scaling web capacity or resisting traffic surges.",
+                "C": "The portfolio images are intentionally public and unencrypted, so signed download hashes do not provide secrecy.",
+                "D": "Verifying download digests is a software integrity control rather than a physical barrier on office desks."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc02",
+              "prompt": "An asset worth $40,000 has a Single Loss Expectancy of $40,000 and an Annualized Rate of Occurrence of 0.5 events per year. What is the Annualized Loss Expectancy?",
+              "choices": [
+                "$20,000",
+                "$40,000",
+                "$60,000",
+                "$80,000"
+              ],
+              "key": "A",
+              "rationale": "Multiplying SLE ($40,000) by ARO (0.5) gives an expected yearly loss of $20,000.",
+              "distractorNotes": {
+                "B": "$40,000 is the full single-event SLE assuming an annual occurrence rate of 1.0 instead of 0.5.",
+                "C": "$60,000 adds half of the SLE rather than multiplying $40,000 by the 0.5 occurrence rate.",
+                "D": "$80,000 results from dividing $40,000 by 0.5 instead of multiplying SLE by ARO."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc03",
+              "prompt": "A scammer sends a personalized email referencing a finance director's recent conference speech and attaches an invoice requiring immediate login on a spoofed site. Which social engineering tactic is shown?",
+              "choices": [
+                "Hardware keylogger installation at a desk.",
+                "Dumpster diving for paper invoices.",
+                "Spear phishing tailored to a specific target.",
+                "Open wireless hotspot evil-twin impersonation."
+              ],
+              "key": "C",
+              "rationale": "Spear phishing uses researched personal context to make deceptive credential-harvesting lures more convincing.",
+              "distractorNotes": {
+                "A": "Installing a hardware keylogger requires physical access to the desk rather than sending a tailored phishing email.",
+                "B": "Dumpster diving recovers discarded physical paper documents rather than luring a target to a spoofed login page.",
+                "D": "An evil-twin hotspot impersonates a wireless access point locally rather than sending targeted email invoices."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc04",
+              "prompt": "Why do access-control audits flag accounts belonging to employees who left the company six months ago?",
+              "choices": [
+                "Departed staff profiles disable perimeter firewall logging.",
+                "Inactive logins consume high CPU cycles.",
+                "Old accounts block new users from receiving MFA tokens.",
+                "Stale credentials create unmonitored entry points."
+              ],
+              "key": "D",
+              "rationale": "Timely deprovisioning removes orphaned accounts that attackers or former insiders could exploit unnoticed.",
+              "distractorNotes": {
+                "A": "Inactive directory accounts do not disable perimeter firewall logging; the danger is unauthorized remote reuse.",
+                "B": "Dormant user entries in an identity directory sit idle and consume negligible CPU cycles.",
+                "C": "Stale employee accounts do not prevent identity providers from issuing MFA tokens to newly hired staff."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS",
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc05",
+              "prompt": "Which physical barrier best prevents an unauthorized vehicle from ramming through a ground-floor data center lobby wall?",
+              "choices": [
+                "Reinforced perimeter bollards.",
+                "Indoor motion-activated hallway lights.",
+                "Plastic adhesive tamper-evident rack stickers.",
+                "Overhead lobby closed-circuit surveillance cameras."
+              ],
+              "key": "A",
+              "rationale": "Reinforced bollards physically absorb vehicle impact at the outer perimeter before a structure is breached.",
+              "distractorNotes": {
+                "B": "Motion-activated hallway lights deter trespassers indoors but cannot physically stop a vehicle hitting an exterior wall.",
+                "C": "Tamper-evident rack stickers detect cabinet opening after the fact rather than stopping exterior vehicle impacts.",
+                "D": "Overhead CCTV records events for investigation without providing physical structural resistance against vehicles."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc06",
+              "prompt": "Why should server-room HVAC intake and humidity sensors alert facilities staff when relative humidity drops far below normal range?",
+              "choices": [
+                "Dry air immediately rusts steel server cabinets.",
+                "Very dry air raises electrostatic discharge risk.",
+                "Low humidity turns off battery UPS alarms.",
+                "Dry corridors disable optical badge readers."
+              ],
+              "key": "B",
+              "rationale": "Excessively low humidity allows static buildup that can damage sensitive circuit boards during maintenance.",
+              "distractorNotes": {
+                "A": "Corrosion and rust occur under excessive moisture and condensation, not excessively dry server-room air.",
+                "C": "Low relative humidity raises static-discharge risk on electronics rather than turning off UPS alarm circuits.",
+                "D": "Optical and proximity badge readers operate normally in dry air; static buildup around server internals is the hazard."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc07",
+              "prompt": "Before donating surplus laptops that previously held student health records, which sanitization step ensures magnetic hard drives cannot be read by recovery utilities?",
+              "choices": [
+                "Changing the local Windows login password before shipping.",
+                "Removing desktop shortcuts and clearing browser history.",
+                "Cryptographic erase, purge, or physical shredding.",
+                "Disabling Wi-Fi adapters in the operating system settings."
+              ],
+              "key": "C",
+              "rationale": "Simple deletion leaves underlying blocks recoverable; purging or destroying storage prevents residual data recovery.",
+              "distractorNotes": {
+                "A": "Changing the local OS login password does nothing to erase underlying hard-drive blocks readable from another host.",
+                "B": "Removing shortcuts and browser history leaves sensitive health files and unallocated disk sectors intact for recovery.",
+                "D": "Disabling Wi-Fi stops wireless networking but leaves every stored record on the magnetic hard drive completely readable."
+              },
+              "topics": [
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc08",
+              "prompt": "How many usable host IPv4 addresses are available inside a `/29` dedicated firewall-to-router transit subnet?",
+              "choices": [
+                "6",
+                "8",
+                "14",
+                "30"
+              ],
+              "key": "A",
+              "rationale": "A /29 subnet leaves 3 host bits (8 total addresses); subtracting network and broadcast yields 6 usable hosts.",
+              "distractorNotes": {
+                "B": "8 is the total address count of a /29 subnet (2^3) before subtracting the network and broadcast addresses.",
+                "C": "14 usable hosts belongs to a /28 subnet (2^4 − 2), which has 4 host bits instead of 3.",
+                "D": "30 usable hosts belongs to a /27 subnet (2^5 − 2), which has 5 host bits instead of 3."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc09",
+              "prompt": "Using the Branch Segmentation ACL, how does the firewall handle a TCP packet from `10.50.2.15` to `10.50.9.10` on destination port 443?",
+              "choices": [
+                "Denied by Rule 4 at the bottom of the ACL.",
+                "Allowed by Rule 3 for port 443.",
+                "Allowed by Rule 1 across branch hosts.",
+                "Denied by Rule 2, which shadows Rule 3."
+              ],
+              "key": "D",
+              "rationale": "Rule 2 blocks the entire `10.50.2.0/24` range before Rule 3 is checked, shadowing the host-specific allow rule.",
+              "distractorNotes": {
+                "A": "Evaluation halts as soon as Rule 2 matches source 10.50.2.0/24, so the packet never reaches Rule 4.",
+                "B": "Rule 3 is never evaluated because broader Rule 2 above it already matched and dropped traffic from 10.50.2.15.",
+                "C": "Rule 1 matches only source subnet 10.50.1.0/24, so a packet originating from 10.50.2.15 cannot match Rule 1."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-mixed-1-s1"
+            },
+            {
+              "id": "cyb-mixed-1-mc10",
+              "prompt": "Why is hiding a wireless network's SSID broadcast an unreliable substitute for strong WPA3 encryption?",
+              "choices": [
+                "Client probe frames still reveal the SSID in plaintext.",
+                "Hidden SSIDs prevent WPA3 from negotiating session keys.",
+                "Routers disable firewall logging whenever SSIDs are hidden.",
+                "Browsers refuse to load HTTPS sites over hidden SSIDs."
+              ],
+              "key": "A",
+              "rationale": "Wireless management frames expose hidden network names passively, so obscurity offers no real access control.",
+              "distractorNotes": {
+                "B": "WPA3 negotiates keys normally regardless of SSID visibility; the flaw is that hiding the name gives no secrecy.",
+                "C": "Suppressing SSID broadcasts affects wireless beacon frames only and does not turn off firewall logging.",
+                "D": "Browsers establish HTTPS connections over TCP/TLS independently of whether a Wi-Fi access point broadcasts its SSID."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc11",
+              "prompt": "An administrator notices a surge of half-open TCP connections exhausting web-server session tables while legitimate users time out. Which attack is most likely underway?",
+              "choices": [
+                "Local ARP table poisoning.",
+                "TCP SYN flood denial of service.",
+                "Stored cross-site script injection.",
+                "Offline brute-force hash cracking."
+              ],
+              "key": "B",
+              "rationale": "Flooding SYN requests without completing handshakes ties up server connection queues and degrades availability.",
+              "distractorNotes": {
+                "A": "ARP poisoning redirects Layer 2 LAN traffic to an attacker's MAC rather than filling TCP half-open session queues.",
+                "C": "Stored XSS executes malicious scripts inside victims' browsers rather than exhausting server TCP handshake tables.",
+                "D": "Offline hash cracking runs on an attacker's hardware against stolen digests without flooding a live web server."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc12",
+              "prompt": "During an HTTPS session setup, what happens if the server's leaf certificate is signed by an unknown self-signed issuer absent from the browser's trust store?",
+              "choices": [
+                "DNSSEC automatically signs the leaf certificate on the fly.",
+                "The browser silently switches the connection to plain Telnet.",
+                "The browser blocks or warns about an untrusted certificate chain.",
+                "The server deletes its private key and reboots immediately."
+              ],
+              "key": "C",
+              "rationale": "PKI relies on chaining signatures back to a trusted Root CA; an unrecognized issuer breaks automatic trust validation.",
+              "distractorNotes": {
+                "A": "DNSSEC signs DNS resource records and never issues or signs server TLS leaf certificates during HTTPS setup.",
+                "B": "Browsers do not downgrade HTTPS failures to cleartext Telnet; they display a certificate-trust warning or block access.",
+                "D": "An untrusted certificate causes the client browser to reject the handshake rather than forcing a server reboot."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc13",
+              "prompt": "Which numeric `chmod` octal mode corresponds to symbolic permissions `-rwxr-xr--`?",
+              "choices": [
+                "644",
+                "750",
+                "754",
+                "755"
+              ],
+              "key": "C",
+              "rationale": "Owner `rwx` (7), group `r-x` (5), and others `r--` (4) map directly to octal mode 754.",
+              "distractorNotes": {
+                "A": "644 translates to -rw-r--r--, which omits the execute bits present for owner (rwx) and group (r-x).",
+                "B": "750 translates to -rwxr-x---, which denies read access to others even though the final triplet is r--.",
+                "D": "755 translates to -rwxr-xr-x, which adds an execute bit for others that is not present in -rwxr-xr--."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc14",
+              "prompt": "Why should automated vulnerability scanners run on a recurring schedule rather than only once when a server is first built?",
+              "choices": [
+                "One-time scans disable host-based firewalls automatically.",
+                "Scanners permanently patch kernel bugs after a single run.",
+                "Recurring scans eliminate the need for off-site backups.",
+                "New software flaws and configuration drift appear continuously."
+              ],
+              "key": "D",
+              "rationale": "Newly disclosed flaws and operational configuration changes introduce fresh exposures over time, requiring continuous assessment.",
+              "distractorNotes": {
+                "A": "Vulnerability scanners inspect exposed ports and patch levels passively without turning off host firewalls.",
+                "B": "Scanners detect and report weaknesses rather than automatically patching kernel vulnerabilities permanently.",
+                "C": "Identifying flaws lowers breach likelihood but never replaces off-site backups for disaster or ransomware recovery."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc15",
+              "prompt": "A user downloads a free desktop clock utility that secretly opens an unauthorized background remote-control channel without spreading to other hosts on its own. Which malware type is this?",
+              "choices": [
+                "Remote-access Trojan.",
+                "Self-propagating worm.",
+                "Physical hardware tap.",
+                "Reflected web script."
+              ],
+              "key": "A",
+              "rationale": "Disguising a covert remote backdoor inside a seemingly benign program defines a remote-access Trojan.",
+              "distractorNotes": {
+                "B": "A worm spreads autonomously across network hosts without needing deception inside a downloaded utility.",
+                "C": "A physical hardware tap intercepts signals directly on a cable rather than running as disguised desktop software.",
+                "D": "A reflected web script executes inside a browser via a crafted URL rather than installing a persistent desktop utility."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc16",
+              "prompt": "When investigating a suspected compromised laptop, why do responders avoid running untrusted commands off the suspect disk before capturing volatile memory?",
+              "choices": [
+                "Suspect disks automatically encrypt themselves on any read.",
+                "Live commands alter memory and may run tampered tools.",
+                "Capturing memory repairs corrupted user documents instantly.",
+                "Running local commands deletes remote centralized syslog servers."
+              ],
+              "key": "B",
+              "rationale": "Preserving volatile memory first avoids altering transient state or trusting potentially trojanized binaries on the host.",
+              "distractorNotes": {
+                "A": "Standard disks do not automatically self-encrypt when read; the forensic hazard is contaminating RAM and trusting local tools.",
+                "C": "Capturing volatile memory preserves evidence passively and cannot decrypt or repair already corrupted documents.",
+                "D": "Running commands on an endpoint alters local volatile state rather than erasing logs already stored on a remote syslog host."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc17",
+              "prompt": "Eight autonomous regional switches need pairwise symmetric tunnels (one unique secret key per pair). How many unique symmetric keys must be distributed?",
+              "choices": [
+                "8",
+                "16",
+                "28",
+                "56"
+              ],
+              "key": "C",
+              "rationale": "Pairwise symmetric keys follow n(n-1)/2 = 8*7/2 = 28 unique keys.",
+              "distractorNotes": {
+                "A": "8 assigns only one key per switch rather than one distinct shared key for every unique switch pair.",
+                "B": "16 equals 2n, which is the asymmetric key count for 8 switches rather than the pairwise symmetric total.",
+                "D": "56 equals n(n − 1) = 8 × 7, double-counting each bidirectional pair by forgetting to divide by 2."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc18",
+              "prompt": "Why does adding a unique per-user cryptographic salt prevent attackers from checking a stolen hash table against a single precomputed rainbow table?",
+              "choices": [
+                "Unique salts encrypt HTTP traffic between browsers and databases.",
+                "Salting converts one-way hashes into reversible AES ciphertexts.",
+                "Salts shorten password digests to four hexadecimal digits.",
+                "Unique salts change digests, defeating precomputed tables."
+              ],
+              "key": "D",
+              "rationale": "Random per-user salts make precomputed lookup tables ineffective because identical passwords yield different hashes.",
+              "distractorNotes": {
+                "A": "Password salts harden stored credential digests at rest and do not encrypt HTTP network traffic in transit.",
+                "B": "Salting does not make cryptographic hashes reversible; salted hashes remain strictly one-way functions.",
+                "C": "Salts change the hash input while keeping the algorithm's full fixed digest length rather than truncating it."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc19",
+              "prompt": "Which coding defense eliminates SQL injection even when an application accepts arbitrary punctuation in user search queries?",
+              "choices": [
+                "Client-side HTML form length limits.",
+                "Parameterized prepared statements.",
+                "Hiding the database table names in comments.",
+                "Compressing HTTP query strings before transmission."
+              ],
+              "key": "B",
+              "rationale": "Prepared statements bind untrusted values strictly as data parameters, preventing injection into query syntax.",
+              "distractorNotes": {
+                "A": "Attackers easily bypass browser HTML length attributes by sending raw HTTP requests directly to the server.",
+                "C": "Hiding table names relies on obscurity and fails when injected SQL queries read database system catalogs.",
+                "D": "Compressing HTTP payloads shrinks wire size without preventing decompressed input from altering SQL syntax."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES",
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-mixed-1-mc20",
+              "prompt": "A startup discovers its public cloud object bucket containing customer scans has `Allow *` read permissions. Under the cloud shared responsibility model, who is responsible for fixing this exposure?",
+              "choices": [
+                "The end users' local wireless router vendors.",
+                "The cloud provider's physical rack technicians.",
+                "The public DNS root zone operators.",
+                "The customer configuring bucket IAM policies."
+              ],
+              "key": "D",
+              "rationale": "Data access policies and bucket ACLs remain the cloud customer's responsibility across IaaS, PaaS, and storage services.",
+              "distractorNotes": {
+                "A": "End users' home router vendors have no visibility into or control over a company's cloud storage permissions.",
+                "B": "Cloud rack technicians maintain physical infrastructure and do not author customer bucket IAM policies.",
+                "C": "Public DNS root operators manage top-level name resolution and never control cloud object-storage ACLs."
+              },
+              "topics": [
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

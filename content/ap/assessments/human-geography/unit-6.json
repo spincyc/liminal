@@ -1,0 +1,532 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "unit-6",
+  "kind": "unit-test",
+  "unitId": "u6",
+  "title": "Unit 6 test: Cities and Urban Land-Use Patterns and Processes",
+  "author": "hg-author",
+  "directions": "This Unit 6 practice test contains 15 five-choice multiple-choice questions (20 minutes) and 1 seven-point One-Stimulus free-response question (25 minutes), totaling 45 minutes. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-u6-f1",
+      "alt": "Line graph of urban bid-rent curves showing Land Rent in dollars per square foot (0 to 120) against Distance from CBD in kilometers (0 to 20). Solid Commercial line drops steeply from (0, 110) through (4, 50) to (7.3, 0). Dashed Industrial line falls from (0, 70) through (4, 50) and (10, 20) to (14, 0). Dotted Residential line falls gently from (0, 40) through (10, 20) to (20, 0).",
+      "caption": "Urban bid-rent gradient comparing commercial, industrial, and residential sectors."
+    },
+    {
+      "id": "hg-u6-f2",
+      "alt": "Grouped vertical bar chart comparing the top five metropolitan city populations in millions for Country X and Country Y. Country X bars read: Rank 1 8.4, Rank 2 4.2, Rank 3 2.8, Rank 4 2.1, Rank 5 1.7. Country Y bars read: Rank 1 9.6, Rank 2 2.4, Rank 3 1.5, Rank 4 1.1, Rank 5 0.9.",
+      "caption": "Stimulus: Population sizes of the five largest cities in Country X and Country Y (millions)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-u6-s1",
+      "title": "Urban Bid-Rent Gradient by Land-Use Sector",
+      "text": "The graph below models maximum willingness to pay for urban land ($ per square foot) as distance from the Central Business District (CBD) increases.",
+      "figureIds": [
+        "hg-u6-f1"
+      ]
+    },
+    {
+      "id": "hg-u6-s2",
+      "title": "Urban Rank-Size Profiles of Country X and Country Y",
+      "text": "The grouped bar chart below displays the metropolitan populations (in millions) of the five largest cities in Country X and Country Y.",
+      "figureIds": [
+        "hg-u6-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-u6-mc01",
+              "prompt": "Which functional attribute distinguishes a global (world) city such as London, New York, or Tokyo from other large metropolitan areas worldwide?",
+              "choices": [
+                "An exclusive focus on mining and subsistence farming within city limits.",
+                "A requirement to exceed thirty million residents to join banking networks.",
+                "Command over global finance, corporate headquarters, legal firms, and media.",
+                "A total absence of commercial airports or fiber-optic links abroad.",
+                "Strict zoning bans barring multinational firms from downtown offices."
+              ],
+              "key": "C",
+              "rationale": "World (global) cities serve as command-and-control nodes of the global economy, hosting multinational headquarters, stock exchanges, global law/accounting firms, and cultural influence regardless of whether they are the largest cities by raw headcount.",
+              "distractorNotes": {
+                "A": "Global cities are dominated by high-order quaternary and quinary producer services, not primary extraction.",
+                "B": "Many global cities (e.g., Zurich, Singapore, London, Frankfurt) have well under 30 million residents.",
+                "D": "Global cities act as hyper-connected nodes linked via major international hubs and financial cables.",
+                "E": "Global cities cluster multinational corporate headquarters and advanced business services in prime districts."
+              },
+              "topics": [
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES"
+              ]
+            },
+            {
+              "id": "hg-u6-mc02",
+              "prompt": "A metropolitan area exceeding 10 million inhabitants—often growing rapidly across the Global South through rural-to-urban migration and high natural increase—is classified by urban geographers as a:",
+              "choices": [
+                "Megacity, whereas a metropolitan area exceeding 20 million is a metacity.",
+                "Boomburb, defined as a historic inner-city neighborhood losing manufacturing factories.",
+                "Edge city, defined strictly as an isolated rural village lacking expressway connectivity.",
+                "Exurb, defined as a compact pedestrian medieval core encircled by stone ramparts.",
+                "Primate hamlet, defined as any capital city smaller than its country's second-largest town."
+              ],
+              "key": "A",
+              "rationale": "Standard urban geography thresholds define a megacity as a metropolitan area with over 10 million residents and a metacity as one exceeding 20 million residents.",
+              "distractorNotes": {
+                "B": "A boomburb is a fast-growing suburban city of 100,000+ residents, not a 10-million-plus metropolitan giant.",
+                "C": "Edge cities are suburban office and retail nodes along outer beltways, not rural villages or 10M+ metros.",
+                "D": "Exurbs are low-density commuter residential areas beyond the outer suburbs.",
+                "E": "Primate cities are vastly larger than the second city, not smaller, and the threshold for megacity is 10 million."
+              },
+              "topics": [
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES"
+              ]
+            },
+            {
+              "id": "hg-u6-mc03",
+              "prompt": "Along a suburban beltway intersection 20 kilometers outside an older downtown, developers construct glass corporate office parks, regional shopping malls, hotels, and entertainment complexes that together hold more jobs than local bedrooms. What urban form has emerged?",
+              "choices": [
+                "A zone in transition of old rail yards and aging inner tenements.",
+                "A colonial periferico ring of self-built squatter homes without power.",
+                "An urban brownfield left vacant by deindustrialization and pollution.",
+                "A greenbelt corridor barring commercial offices or highway building.",
+                "An edge city serving as a decentralized suburban employment and retail node."
+              ],
+              "key": "E",
+              "rationale": "Edge cities (a hallmark of the Galactic/Peripheral City model) cluster major office space, retail, and jobs around suburban highway interchanges, rivaling the traditional downtown CBD.",
+              "distractorNotes": {
+                "A": "Zones in transition sit immediately beside the historic inner CBD, not at an outer suburban freeway junction.",
+                "B": "Perifericos are low-income informal rings in the Griffin-Ford Latin American model, not corporate beltway hubs.",
+                "C": "Edge cities represent booming new suburban commercial growth rather than abandoned industrial brownfields.",
+                "D": "Greenbelts restrict urban sprawl with open parkland, the opposite of a freeway-oriented office complex."
+              },
+              "topics": [
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES",
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ]
+            },
+            {
+              "id": "hg-u6-mc04",
+              "prompt": "If a country's urban hierarchy strictly follows the Rank-Size Rule and its largest city has a population of 6,000,000, what is the expected population of its fourth-largest city?",
+              "choices": [
+                "1,000,000",
+                "1,500,000",
+                "2,000,000",
+                "3,000,000",
+                "4,500,000"
+              ],
+              "key": "B",
+              "rationale": "Under the Rank-Size Rule, P_n = P_1 / n. For n = 4, P_4 = 6,000,000 / 4 = 1,500,000.",
+              "distractorNotes": {
+                "A": "Divides 6,000,000 by 6 (Rank 6) instead of dividing by 4 (Rank 4).",
+                "C": "Divides 6,000,000 by 3 (Rank 3 population) instead of Rank 4.",
+                "D": "Divides 6,000,000 by 2, yielding the expected population of the second-largest city.",
+                "E": "Subtracts 1/4 of 6,000,000 instead of taking 1/4 of 6,000,000."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ]
+            },
+            {
+              "id": "hg-u6-mc05",
+              "prompt": "In Walter Christaller's Central Place Theory, why are specialized pediatric heart-surgery centers located only in major regional metropolises whereas corner grocery stores appear in nearly every small town?",
+              "choices": [
+                "Corner grocery stores have a larger service range than regional specialty hospitals.",
+                "Small towns possess a higher demographic threshold than metropolitan centers of two million people.",
+                "Central Place Theory assumes specialty clinics require zero consumers to stay financially viable.",
+                "Heart surgery needs a much higher population threshold and draws over a wider range.",
+                "Grocery shoppers prefer traveling sixty kilometers weekly rather than visiting neighborhood stores."
+              ],
+              "key": "D",
+              "rationale": "High-order services (specialized surgery, opera, luxury dealers) need large customer populations (high threshold) and consumers travel farther for them (wide range), so they locate only in top-tier central places.",
+              "distractorNotes": {
+                "A": "Daily convenience goods have a short range because shoppers refuse to travel far for routine milk or bread.",
+                "B": "Threshold is the minimum supporting customer base; metropolises hold far larger thresholds than small towns.",
+                "C": "High-order specialized services require very large minimum customer populations (high threshold) to operate.",
+                "E": "Low-order convenience goods are purchased frequently with minimal travel distance (short range)."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ]
+            },
+            {
+              "id": "hg-u6-mc06",
+              "prompt": "According to the Gravity Model of spatial interaction, I = (P_1 × P_2) / d², how does expected interaction between two cities of fixed populations change if a new tunnel cuts the travel distance between them in half (from 200 km to 100 km)?",
+              "choices": [
+                "Interaction drops to one-fourth its prior level",
+                "Interaction drops to one-half its prior level",
+                "Interaction remains unchanged because populations stayed fixed",
+                "Interaction doubles to 2 times its prior level",
+                "Interaction quadruples to 4 times its prior level"
+              ],
+              "key": "E",
+              "rationale": "Because distance is squared in the denominator (d²), cutting d in half multiplies I by 1 / (1/2)² = 4 times.",
+              "distractorNotes": {
+                "A": "Inverts the relationship: halving distance raises interaction sharply rather than reducing it by four.",
+                "B": "Shorter distance reduces spatial friction and increases—never decreases—interaction.",
+                "C": "Distance squared sits in the denominator of the Gravity Model, so halving distance alters interaction dramatically.",
+                "D": "Forgets to square distance in the denominator: (1 / (0.5)²) = 1 / 0.25 = 4, not 2."
+              },
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE"
+              ]
+            },
+            {
+              "id": "hg-u6-mc07",
+              "prompt": "Refer to the urban bid-rent graph above. Between 4 km and 10 km from the CBD, which land-use sector bids the highest rent per square foot and therefore dominates that urban ring?",
+              "choices": [
+                "Commercial land use, maintaining the highest bid all the way out to 14 kilometers.",
+                "Industrial land use, bidding above both commercial and residential users across 4–10 km.",
+                "Residential land use, outbidding commercial and industrial sectors beginning at 2 kilometers.",
+                "Agricultural ranching, paying over $60 per square foot between 4 and 10 kilometers.",
+                "Commercial and residential equally, intersecting continuously across the entire 4–10 km band."
+              ],
+              "key": "B",
+              "rationale": "From 0 to 4 km Commercial bids highest; from 4 to 10 km Industrial sits strictly on top (e.g., at 6 km: Industrial = $40 vs Residential = $28 and Commercial = $20); beyond 10 km Residential dominates.",
+              "distractorNotes": {
+                "A": "Commercial rent drops steeply below industrial rent past 4 km and hits zero near 7.3 km.",
+                "C": "Residential bids stay lowest inside 10 km and only dominate outward from 10 km to 20 km.",
+                "D": "Ranching is not plotted here and generates far lower rent per square foot than urban uses.",
+                "E": "Commercial intersects Industrial at (4, 50), and Industrial intersects Residential at (10, 20)."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ],
+              "stimulusId": "hg-u6-s1"
+            },
+            {
+              "id": "hg-u6-mc08",
+              "prompt": "How does Homer Hoyt's Sector Model modify Ernest Burgess's Concentric Zone Model of North American urban structure?",
+              "choices": [
+                "It replaces the Central Business District entirely with rural farmsteads.",
+                "It places high-income homes strictly inside noisy downtown factory zones.",
+                "It arranges residential income classes and factories in wedges along transport corridors.",
+                "It claims cities form pure circular rings unaffected by rails or hills.",
+                "It depicts three separate CBDs inherited from colonial African planning."
+              ],
+              "key": "C",
+              "rationale": "Hoyt observed that once a land use (such as factories along a rail line or elite mansions along a scenic avenue) anchors a wedge, it tends to expand outward in a sector rather than a symmetric ring.",
+              "distractorNotes": {
+                "A": "Hoyt's model retains a central CBD at the hub of radiating rail, river, and boulevard sectors.",
+                "B": "Hoyt noted that elite housing extends outward along scenic corridors away from industrial wedges.",
+                "D": "Circular rings unaffected by transport corridors characterize Burgess's idealized model, not Hoyt's.",
+                "E": "Three separate CBDs define the De Blij Sub-Saharan African city model rather than Hoyt's Sector Model."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ]
+            },
+            {
+              "id": "hg-u6-mc09",
+              "prompt": "In the Griffin-Ford model of Latin American city structure, where do wealthy elite neighborhoods typically cluster compared with the historic North American Burgess model?",
+              "choices": [
+                "Along an upscale commercial spine linking the central plaza to a suburban mall.",
+                "Solely inside outer squatter zones lacking paved roads or water.",
+                "Evenly distributed across outer agricultural rings fifty kilometers beyond city boundaries.",
+                "Clustered inside heavy port factories downwind of municipal dumps.",
+                "Inside three separate colonial, traditional, and periodic market central business districts."
+              ],
+              "key": "A",
+              "rationale": "Unlike Burgess's North American pattern where wealth increases outward in every direction, the Griffin-Ford model anchors elite residences near the historic plaza and along a tree-lined commercial spine leading to an upscale mall.",
+              "distractorNotes": {
+                "B": "Peripheral squatter rings (perifericos) house lower-income rural-to-urban migrants, not elites.",
+                "C": "In the Latin American model, elite residential status decreases sharply outward except along the central spine.",
+                "D": "Elite neighborhoods separate from disamenity zones and heavy industry along the manicured commercial spine.",
+                "E": "Three separate CBDs describe the Sub-Saharan African model rather than the Griffin-Ford Latin American model."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ]
+            },
+            {
+              "id": "hg-u6-mc10",
+              "prompt": "During the mid-twentieth century in the United States, federal mortgage agencies drew red lines on city maps designating predominantly African American and immigrant neighborhoods as 'hazardous' for home loans. What long-term spatial legacy did redlining leave?",
+              "choices": [
+                "Homeownership parity and equal park funding across every tract.",
+                "Rapid construction of affordable mixed-income transit apartments inside wealthy single-family suburbs.",
+                "Complete elimination of suburban freeway construction across North American metropolitan areas.",
+                "Entrenched racial segregation, depressed equity, and lasting wealth gaps.",
+                "Denser tree canopy and cooler summers in formerly redlined areas."
+              ],
+              "key": "D",
+              "rationale": "Redlining systematically denied federally backed mortgages and private investment to minority neighborhoods, cementing spatial segregation, disinvestment, and persistent gaps in home equity and environmental quality.",
+              "distractorNotes": {
+                "A": "Denying insured mortgages systematically blocked wealth accumulation and diverted public/private capital away.",
+                "B": "Redlining and exclusionary zoning reinforced suburban racial homogeneity rather than building mixed-income transit housing.",
+                "C": "Postwar federal highway programs frequently cut straight through formerly redlined inner-city neighborhoods.",
+                "E": "Empirical urban geography studies show formerly redlined districts have less tree canopy and hotter urban heat islands."
+              },
+              "topics": [
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION"
+              ]
+            },
+            {
+              "id": "hg-u6-mc11",
+              "prompt": "Why do sprawling informal squatter settlements (such as favelas, barrios, or bustees) expand rapidly on the urban periphery or steep hillsides of megacities in developing countries?",
+              "choices": [
+                "Municipal planners subsidize luxury gated estates on steep flood-prone slopes for new migrants.",
+                "Zero population growth in rural areas leaves inner-city apartments permanently uninhabited.",
+                "Strict single-family suburban zoning guarantees every rural migrant free municipal sewer hookups.",
+                "Global treaties require developing cities to prohibit multi-story residential buildings downtown.",
+                "Rapid rural migration outpaces formal housing, pushing newcomers to marginal land."
+              ],
+              "key": "E",
+              "rationale": "When rural-to-urban migration and natural growth vastly exceed formal housing construction, low-income households build informal dwellings on unoccupied peripheral, hillside, or floodplain land.",
+              "distractorNotes": {
+                "A": "Informal settlements arise because migrants lack access to formal affordable housing, not from luxury subsidies.",
+                "B": "High rural migration and urban natural increase strain housing supply across developing megacities.",
+                "C": "Squatter settlements typically lack formal land tenure, piped water, paved streets, and municipal sanitation.",
+                "D": "Squatter expansion reflects housing affordability gaps and rapid urbanization, not international building bans."
+              },
+              "topics": [
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION",
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES"
+              ]
+            },
+            {
+              "id": "hg-u6-mc12",
+              "prompt": "When affluent professionals and real-estate developers renovate aging inner-city rowhouses and open upscale cafes in a historically working-class neighborhood, what paired socioeconomic effects define gentrification?",
+              "choices": [
+                "Falling municipal property values alongside rapid demolition of downtown rail transit hubs.",
+                "Higher tax revenue and renovated homes alongside displacement of legacy renters.",
+                "Lower rents letting legacy tenants purchase single-family estates.",
+                "Complete conversion of central business districts into extensive rural grain farming plots.",
+                "Abandonment of inner-city schools after mass white flight outward."
+              ],
+              "key": "B",
+              "rationale": "Gentrification revitalizes disinvested urban housing stock and expands the local tax base, yet sharp rent and property-tax hikes frequently displace lower-income longtime residents and small businesses.",
+              "distractorNotes": {
+                "A": "Gentrification pushes land values and property taxes sharply upward, frequently around rail transit stations.",
+                "C": "Rising rents and tax assessments price out lower-income renters and fixed-income legacy homeowners.",
+                "D": "Gentrification intensifies upscale residential and retail investment inside urban neighborhoods.",
+                "E": "Gentrification represents capital and affluent residents flowing back INTO older central neighborhoods."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ]
+            },
+            {
+              "id": "hg-u6-mc13",
+              "prompt": "Which urban design package best exemplifies New Urbanism and smart-growth planning?",
+              "choices": [
+                "Walkable mixed-use neighborhoods, infill development near light rail, and urban growth boundaries.",
+                "Cul-de-sac single-family subdivisions separated by wide six-lane highways from distant strip malls.",
+                "Strict single-use zoning banning corner shops or apartments anywhere near residential streets.",
+                "Clearing regional greenbelts and wetlands to build vast free commuter parking lots downtown.",
+                "Relocating all public schools and hospitals forty kilometers outside metropolitan transit lines."
+              ],
+              "key": "A",
+              "rationale": "New Urbanism and smart growth curb sprawl through mixed-use zoning, pedestrian-scale streetscapes, transit-oriented infill density, and protected peripheral greenbelts or growth boundaries.",
+              "distractorNotes": {
+                "B": "Auto-dependent, single-use low-density subdivisions represent conventional urban sprawl, not New Urbanism.",
+                "C": "New Urbanism deliberately integrates residential, retail, and civic uses within short walking distances.",
+                "D": "Smart growth preserves greenbelts and favors transit/infill over auto-centric parking sprawl.",
+                "E": "Smart growth concentrates civic amenities along accessible multi-modal transit corridors."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ]
+            },
+            {
+              "id": "hg-u6-mc14",
+              "prompt": "Why do densely paved central metropolitan districts routinely record nighttime air temperatures several degrees Celsius warmer than surrounding rural farmlands—the urban heat island effect?",
+              "choices": [
+                "Dense tree canopies and irrigated urban wetlands trap geothermal volcanic heat underground.",
+                "High-altitude suburban mountains pull cold polar winds strictly into central downtown avenues.",
+                "Dark pavement and waste heat trap warmth while scarce vegetation limits cooling.",
+                "Rural croplands reflect less sunlight than black asphalt parking lots and tarred flat roofs.",
+                "Municipal green roofs and permeable street trees emit large volumes of industrial exhaust heat."
+              ],
+              "key": "C",
+              "rationale": "Low-albedo concrete and asphalt absorb solar heat all day and release it slowly at night, compounded by vehicle/HVAC waste heat and reduced evaporative cooling from scarce urban vegetation.",
+              "distractorNotes": {
+                "A": "Trees and wetlands cool cities via shade and evapotranspiration; lacking them worsens heat islands.",
+                "B": "Urban heat islands make central cores warmer, not colder, due to surface materials and waste energy.",
+                "D": "Dark asphalt and roofs have low albedo, absorbing far more solar radiation than vegetated rural fields.",
+                "E": "Green roofs and urban tree canopies are leading mitigation strategies that reduce urban heat islands."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ]
+            },
+            {
+              "id": "hg-u6-mc15",
+              "prompt": "How does exclusionary single-family zoning (requiring large minimum lot sizes and prohibiting duplexes or apartments) shape metropolitan housing markets?",
+              "choices": [
+                "It raises density near rail stops to ensure cheap starter studios.",
+                "It eliminates racial and income disparities by mandating mixed-income public apartments on every block.",
+                "It lowers suburban home prices sharply by allowing unlimited high-rise towers in quiet neighborhoods.",
+                "It restricts multi-family supply, lifting home prices and reinforcing segregation.",
+                "It requires suburban drivers to trade cars for municipal streetcars."
+              ],
+              "key": "D",
+              "rationale": "Exclusionary zoning prohibits multi-family housing and sets large lot minimums, curbing supply, inflating home prices, and sorting lower-income households out of well-funded suburban districts.",
+              "distractorNotes": {
+                "A": "Exclusionary large-lot zoning blocks apartments and duplexes, reducing rather than increasing housing density.",
+                "B": "Inclusionary zoning mandates affordable units; exclusionary zoning keeps lower-income households out.",
+                "C": "Restricting building types shrinks supply and keeps suburban home prices elevated.",
+                "E": "Large-lot single-family subdivisions increase automobile dependence rather than supporting streetcar transit."
+              },
+              "topics": [
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all seven parts (a–g) of the free-response question clearly using exact AP® Human Geography terminology and scale-of-analysis precision. Total: 7 raw points.",
+          "items": [
+            {
+              "id": "hg-u6-fr1",
+              "type": "FR1S",
+              "topics": [
+                "HG.6.CHRISTALLER_RANK_SIZE_PRIMATE",
+                "HG.6.URBANIZATION_MEGACITIES_METACITIES",
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION"
+              ],
+              "prompt": "Refer to the grouped bar chart showing the populations of the five largest cities in Country X and Country Y above.",
+              "stimulusId": "hg-u6-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify which country follows the Rank-Size Rule and which country exhibits a Primate City distribution, citing numerical evidence from the chart for each.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Country X as Rank-Size (8.4M, 4.2M = 8.4/2, 2.8M = 8.4/3, 2.1M = 8.4/4, 1.7M ≈ 8.4/5) AND Country Y as Primate City (Rank 1 at 9.6M is 4 times Rank 2 at 2.4M, far exceeding the >2× primate threshold)."
+                    }
+                  ],
+                  "answer": "Country X follows the Rank-Size Rule: its 2nd, 3rd, 4th, and 5th cities (4.2M, 2.8M, 2.1M, and 1.7M) closely equal P_1/n of its largest city (8.4M). Country Y exhibits a Primate City distribution: its largest city (9.6M) is exactly 4 times larger than its second-largest city (2.4M), far exceeding the more-than-twice-as-large primate threshold.",
+                  "steps": [
+                    "Check Country X: 8.4/2 = 4.2, 8.4/3 = 2.8, 8.4/4 = 2.1, 8.4/5 = 1.68 ≈ 1.7.",
+                    "Check Country Y: 9.6 / 2.4 = 4.0 (> 2× second-largest city)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE historical or political factor that commonly produces a Primate City pattern like Country Y's.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid factor such as colonial administration concentrating railways, ports, and export bureaucracies in one coastal capital, or a strongly centralized unitary government funneling national ministries, universities, and investment into the capital."
+                    }
+                  ],
+                  "answer": "A colonial history or highly centralized unitary government often funnels national highways, rail lines, export ports, universities, and government ministries into a single capital city, creating cumulative economic attraction that dwarfs secondary regional towns.",
+                  "steps": [
+                    "Identify colonial port/rail centralization or strong unitary-state capital focus.",
+                    "Explain how concentrating institutions and transport draws disproportionate population and capital."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe ONE economic advantage that a primate city like Country Y's Rank 1 metropolis (9.6 million) can provide to the national economy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes agglomeration economies: concentrating specialized talent, international airports, universities, corporate headquarters, and financial institutions reduces transaction costs and boosts global competitiveness and innovation."
+                    }
+                  ],
+                  "answer": "Concentrating skilled labor, research universities, corporate headquarters, and international port or airport hubs in one primate city generates powerful agglomeration economies, lowering business transaction costs and helping the country attract foreign direct investment.",
+                  "steps": [
+                    "Link urban concentration to agglomeration economies, specialized services, or global connectivity."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain TWO distinct urban or regional challenges created by Country Y's extreme primate city dominance.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two concrete challenges—e.g., (1) severe congestion, housing shortages, informal settlements, air/water pollution inside the primate city, AND (2) regional uneven development/brain drain starving smaller provincial cities (Ranks 2–5) of infrastructure, healthcare, and skilled jobs."
+                    }
+                  ],
+                  "answer": "First, at the local metropolitan scale, extreme concentration strains roads, transit, water systems, and affordable housing, fueling severe traffic congestion, pollution, and peripheral squatter settlements. Second, at the national scale, diverting investment and skilled graduates to one city deepens core–periphery inequality and leaves secondary cities (2.4M down to 0.9M) underfunded.",
+                  "steps": [
+                    "Challenge 1 (local): congestion, pollution, or housing/infrastructure overload in the 9.6M city.",
+                    "Challenge 2 (national): uneven regional development and talent drain from secondary provinces."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain ONE advantage Country X's balanced Rank-Size urban hierarchy offers consumers and businesses at the national scale.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that multiple strong mid-tier regional cities (4.2M, 2.8M, 2.1M) distribute higher-order hospitals, universities, jobs, and retail services broadly across regions, reducing consumer travel distance and preventing extreme spatial inequality."
+                    }
+                  ],
+                  "answer": "Country X's balanced hierarchy of large regional centers (4.2M, 2.8M, 2.1M) distributes hospitals, universities, specialized services, and corporate jobs across multiple regions, cutting travel distances for consumers and reducing over-dependence on a single metropolitan hub.",
+                  "steps": [
+                    "Cite Country X's strong Rank 2–4 cities.",
+                    "Connect distributed central places to broader regional access and balanced development."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Using Walter Christaller's concepts of threshold and range, explain why specialized luxury goods or research hospitals are found in Country Y's Rank 1 city (9.6M) but rarely in its Rank 5 city (0.9M) or surrounding rural towns.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly applies threshold (minimum population needed to sustain a high-order service) and range (maximum distance customers will travel for specialized goods) to explain clustering in the 9.6M hub."
+                    }
+                  ],
+                  "answer": "High-order services such as research hospitals or specialized luxury dealers require a very large minimum customer base (high threshold) to stay profitable, and patients or buyers are willing to travel long distances (wide range) for rare, high-value services—anchoring them in the 9.6M metropolis rather than smaller towns.",
+                  "steps": [
+                    "Define/apply threshold = minimum supporting market population.",
+                    "Define/apply range = maximum travel distance consumers accept."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Describe ONE national planning policy Country Y could enact to decentralize urban growth away from its 9.6 million primate city toward secondary cities.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete decentralization policy such as building a forward capital, investing in high-speed rail/highways and universities in Rank 2–5 cities, or offering targeted tax incentives/special economic zones in secondary regions."
+                    }
+                  ],
+                  "answer": "Country Y could invest in high-speed rail corridors, public universities, and targeted industrial tax incentives in its Rank 2 and Rank 3 cities—or relocate select government ministries to an interior forward capital—to attract employers and migrants away from the overcrowded primate city.",
+                  "steps": [
+                    "Propose a specific regional decentralization investment or forward-capital policy.",
+                    "State how it redirects jobs and population toward secondary cities."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

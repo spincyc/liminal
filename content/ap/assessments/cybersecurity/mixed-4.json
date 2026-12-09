@@ -1,0 +1,440 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: cumulative pre-exam synthesis",
+  "author": "cybersecurity-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all five units of AP® Cybersecurity at exam pace: 27 minutes, no calculator permitted. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "cyb-mixed-4-s1",
+      "title": "DMZ-to-Internal Boundary ACL",
+      "text": "Evaluated top-down on first match:\n```text\nRule  Action  Proto  Source          Destination      Dst Port\n1     ALLOW   TCP    ANY             192.0.2.30/32    443\n2     ALLOW   TCP    10.80.10.0/24   10.80.20.12/32   5432\n3     DENY    ANY    ANY             ANY              ANY\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer all 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-mixed-4-mc01",
+              "prompt": "Why does defense in depth combine preventive, detective, and corrective controls across physical, network, host, and application layers?",
+              "choices": [
+                "Layered controls contain failures and aid rapid recovery.",
+                "Extra layers replace log review.",
+                "Preventive controls alone guarantee zero software bugs ever occur.",
+                "Corrective controls replace authentication on internal databases."
+              ],
+              "key": "A",
+              "rationale": "Assuming any single safeguard can fail, layering prevention, detection, and recovery preserves overall resilience.",
+              "distractorNotes": {
+                "B": "Defense in depth depends on continuous detective log monitoring rather than replacing log review.",
+                "C": "Preventive controls lower breach probability but can never guarantee zero software defects or zero-day bugs.",
+                "D": "Corrective controls restore systems after incidents and never replace authenticating users on internal databases."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc02",
+              "prompt": "A disgruntled former contractor whose VPN account was never disabled logs in after hours and deletes shipping schedules. Which two root causes combined to enable this breach?",
+              "choices": [
+                "Hardware thermal failure and missing clean-agent gas.",
+                "Insider threat and failed offboarding deprovisioning.",
+                "Expired TLS leaf certificate and weak DNS caching.",
+                "Unencoded web comments and missing SameSite cookies."
+              ],
+              "key": "B",
+              "rationale": "Failing to revoke credentials promptly after contract termination leaves an active entry path for insider misuse.",
+              "distractorNotes": {
+                "A": "Thermal failures and fire suppression relate to physical facility availability rather than a former contractor's VPN login.",
+                "C": "Expired TLS certificates and DNS caching are network transport issues unrelated to unrevoked contractor credentials.",
+                "D": "Unencoded web comments (XSS) and SameSite cookies (CSRF) are web flaws rather than stale VPN offboarding."
+              },
+              "topics": [
+                "CYB.1.THREAT_ACTORS_SURFACES",
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc03",
+              "prompt": "An attacker compromises a legitimate vendor's email account and sends realistic payment-change instructions inside an existing invoice thread. Why is this Business Email Compromise (BEC) harder to spot?",
+              "choices": [
+                "It disables telephone systems so staff cannot call vendors.",
+                "It always carries macro files.",
+                "It arrives from a real domain inside an active thread.",
+                "It bypasses full-disk encryption on accounting laptops."
+              ],
+              "key": "C",
+              "rationale": "Abusing a real vendor account defeats basic sender-domain checks, making out-of-band phone verification essential.",
+              "distractorNotes": {
+                "A": "Compromising a vendor's email mailbox does not disable the victim's phone system; out-of-band callbacks still catch it.",
+                "B": "BEC payment-change scams often consist purely of plain text with no malicious macro attachments to trigger scanners.",
+                "D": "Email spoofing or account compromise manipulates human payment approvals rather than bypassing laptop disk encryption."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc04",
+              "prompt": "What is the primary purpose of a written Incident Response Plan adopted by leadership before a breach happens?",
+              "choices": [
+                "Allowing individual staff to negotiate with attackers independently.",
+                "Guaranteeing zero phishing emails.",
+                "Replacing technical endpoint monitoring tools with paper memos.",
+                "Defining roles, escalations, and containment in advance."
+              ],
+              "key": "D",
+              "rationale": "Predefined roles and procedures cut decision delay and errors during high-pressure security incidents.",
+              "distractorNotes": {
+                "A": "Incident plans centralize executive and legal escalation so individual employees never negotiate with attackers alone.",
+                "B": "A written response plan speeds coordinated containment after detection rather than stopping all phishing emails beforehand.",
+                "C": "Response plans guide teams on acting upon endpoint and SIEM alerts rather than replacing monitoring tools."
+              },
+              "topics": [
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc05",
+              "prompt": "Why do secure data centers restrict loading-dock access and require incoming hardware deliveries to be inspected in a separate staging room?",
+              "choices": [
+                "To keep unvetted couriers and gear off production floors.",
+                "To stop trucks blocking Wi-Fi.",
+                "To avoid recording hardware serial numbers in asset inventories.",
+                "To reduce UPS battery capacity needed for server cabinets."
+              ],
+              "key": "A",
+              "rationale": "Separating delivery staging from production racks enforces perimeter control and verifies hardware integrity before deployment.",
+              "distractorNotes": {
+                "B": "Loading-dock isolation controls physical access and hardware vetting rather than preventing wireless signal blocking.",
+                "C": "Staging inspection is where new hardware serial numbers are verified and entered into asset inventories, not skipped.",
+                "D": "Inspecting deliveries in a staging room protects perimeter security and has no effect on rack UPS capacity."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS",
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc06",
+              "prompt": "Which fire-safety practice ensures a server room protects both personnel and equipment during an electrical rack fire?",
+              "choices": [
+                "Keeping power live with water.",
+                "Power cutoff paired with clean-agent gas and exit alarms.",
+                "Locking emergency exit doors fail-secure during suppression discharge.",
+                "Disabling smoke detectors to avoid false alerts during maintenance."
+              ],
+              "key": "B",
+              "rationale": "Coordinating electrical shutdown, clean-agent discharge, and life-safety alarms protects occupants without water-destroying hardware.",
+              "distractorNotes": {
+                "A": "Spraying conductive water onto live energized server racks risks electrocution and destroys electrical hardware.",
+                "C": "Locking emergency exits fail-secure during gas discharge traps personnel inside and violates life-safety codes.",
+                "D": "Disabling smoke detectors blinds early fire warning and delays both occupant evacuation and fire suppression."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc07",
+              "prompt": "A facility security monitor correlates a physical door-forced alert at 03:15 UTC with an immediate switch port-up event on an unused conference-room wall jack. What threat is most likely?",
+              "choices": [
+                "Scheduled automated HVAC compressor restart.",
+                "Routine cloud software update on the conference display.",
+                "Unauthorized physical entry and rogue device plug-in.",
+                "Normal daytime visitor badge sign-in at reception."
+              ],
+              "key": "C",
+              "rationale": "Correlating physical intrusion alarms with unexpected Ethernet link activation signals potential physical network tapping.",
+              "distractorNotes": {
+                "A": "An HVAC compressor restart would not simultaneously force a locked door open and plug a cable into an unused wall jack.",
+                "B": "A cloud software update on an already connected display would not coincide with an unbadged forced-door event at 03:15 UTC.",
+                "D": "A daytime reception sign-in contradicts both the 03:15 UTC off-hours timestamp and the forced-door physical alarm."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc08",
+              "prompt": "Using the DMZ-to-Internal Boundary ACL, what happens if compromised DMZ host `192.0.2.30` attempts a direct TCP connection to internal database `10.80.20.12` on port 5432?",
+              "choices": [
+                "Permitted automatically because both hosts use TCP.",
+                "Allowed by Rule 2 because destination port 5432 matches.",
+                "Allowed by Rule 1 because `192.0.2.30` appears in Rule 1.",
+                "Denied by Rule 3 since `192.0.2.30` is unmatched."
+              ],
+              "key": "D",
+              "rationale": "Neither Rule 1 nor Rule 2 matches source `192.0.2.30` to destination `10.80.20.12:5432`, so Rule 3 blocks the lateral attempt.",
+              "distractorNotes": {
+                "A": "Default-deny ACLs block unmatched traffic even when both endpoints speak TCP; protocol match alone is never enough.",
+                "B": "Rule 2 requires source subnet 10.80.10.0/24, so traffic from DMZ host 192.0.2.30 does not match Rule 2.",
+                "C": "Rule 1 allows traffic destined TO 192.0.2.30 on port 443, not outbound traffic FROM 192.0.2.30 to port 5432."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-mixed-4-s1"
+            },
+            {
+              "id": "cyb-mixed-4-mc09",
+              "prompt": "How many usable host IPv4 addresses are available in a `/25` internal branch subnet?",
+              "choices": [
+                "62",
+                "126",
+                "128",
+                "254"
+              ],
+              "key": "B",
+              "rationale": "A /25 prefix provides 7 host bits (128 addresses); subtracting network and broadcast leaves 126 usable addresses.",
+              "distractorNotes": {
+                "A": "62 usable hosts belongs to a /26 subnet (2^6 − 2), which is half the address space of a /25 subnet.",
+                "C": "128 is the total IP address count of a /25 block (2^7) before subtracting the network and broadcast addresses.",
+                "D": "254 usable hosts belongs to a /24 subnet (2^8 − 2), which has 8 host bits instead of 7."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc10",
+              "prompt": "Why do organizations prefer mutual TLS (mTLS) or VPN certificates over static IP allow-lists alone for securing sensitive service-to-service traffic?",
+              "choices": [
+                "Certificates authenticate both peers and encrypt links.",
+                "IP allow-lists cannot filter traffic on TCP port 443.",
+                "Mutual TLS disables certificate expiration checks permanently.",
+                "Certificates eliminate the need for network segmentation entirely."
+              ],
+              "key": "A",
+              "rationale": "mTLS cryptographically verifies both client and server identities while protecting confidentiality and integrity in transit.",
+              "distractorNotes": {
+                "B": "IP allow-lists can easily filter TCP port 443 traffic; their weakness is relying solely on spoofable or changing network addresses.",
+                "C": "Mutual TLS relies on strict certificate validity and expiration checks rather than disabling expiration verification.",
+                "D": "Service-to-service mTLS complements VLAN and firewall segmentation under zero trust rather than replacing it."
+              },
+              "topics": [
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT",
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc11",
+              "prompt": "A network sensor logs hundreds of failed login attempts spread across 200 distinct usernames using the same single common password within two minutes. What attack pattern is occurring?",
+              "choices": [
+                "Volumetric ICMP flood saturating WAN bandwidth.",
+                "Password spraying to evade per-account lockouts.",
+                "ARP cache poisoning between core switches.",
+                "DNS zone transfer between secondary resolvers."
+              ],
+              "key": "B",
+              "rationale": "Testing one common password across many accounts avoids triggering per-user brute-force lockout thresholds.",
+              "distractorNotes": {
+                "A": "Volumetric ICMP floods saturate link bandwidth with echo traffic rather than testing one password across 200 usernames.",
+                "C": "ARP cache poisoning forges local Layer 2 address mappings rather than submitting application-layer login attempts.",
+                "D": "DNS zone transfers replicate domain records between resolvers rather than failing authentication across 200 user accounts."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION",
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc12",
+              "prompt": "How does deploying rate-limiting and a Web Application Firewall (WAF) in front of public login APIs complement network-layer DDoS defenses?",
+              "choices": [
+                "It replaces parameterized SQL queries inside application source code.",
+                "It physically locks server cabinet doors during traffic surges.",
+                "It inspects HTTP requests to throttle abuse and filter inputs.",
+                "It converts asymmetric RSA certificates into symmetric passwords."
+              ],
+              "key": "C",
+              "rationale": "Layer-7 rate-limiting and WAF rules filter application-level abuse that passes basic Layer-3/4 port checks.",
+              "distractorNotes": {
+                "A": "A WAF adds a compensating edge layer and never replaces writing parameterized SQL queries in application code.",
+                "B": "WAFs and API rate-limiters operate on Layer 7 HTTP traffic rather than controlling physical server cabinet locks.",
+                "D": "WAF rules inspect HTTP headers and request rates rather than converting asymmetric RSA keys into symmetric passwords."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc13",
+              "prompt": "Which numeric `chmod` octal mode restricts a sensitive administrative script so only the owner can read, write, and execute it (`-rwx------`)?",
+              "choices": [
+                "700",
+                "750",
+                "755",
+                "777"
+              ],
+              "key": "A",
+              "rationale": "Owner `rwx` (7) with zero permissions for group and others (`00`) gives octal 700.",
+              "distractorNotes": {
+                "B": "750 (-rwxr-x---) grants group read and execute permissions rather than restricting access strictly to the owner.",
+                "C": "755 (-rwxr-xr-x) grants read and execute permissions to both group members and all other local users.",
+                "D": "777 (-rwxrwxrwx) grants full read, write, and execute permissions to every local user, enabling script tampering."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc14",
+              "prompt": "Why does disabling unused local ports (such as SMB file sharing) on roaming sales laptops reduce exposure when connecting to external networks?",
+              "choices": [
+                "Closing SMB removes the need for screen lock passcodes.",
+                "Closing SMB disables browser TLS certificate validation.",
+                "Disabling local ports increases laptop battery runtime by half.",
+                "Fewer listening services shrink remotely reachable host flaws."
+              ],
+              "key": "D",
+              "rationale": "Stopping unneeded network-listening daemons directly reduces remote exploitation paths on untrusted networks.",
+              "distractorNotes": {
+                "A": "Stopping SMB closes a network attack surface while screen lock passcodes remain essential for physical theft defense.",
+                "B": "Disabling local file-sharing ports has no effect on how web browsers validate remote TLS certificates.",
+                "C": "Stopping an idle SMB daemon saves minimal power and is done to shrink remote exposure, not to double battery life."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc15",
+              "prompt": "Why do security teams run suspicious email attachments inside an isolated sandbox VM rather than opening them on a corporate workstation?",
+              "choices": [
+                "Sandboxing tests behavior without risking live hosts.",
+                "Sandboxes expose attacker names.",
+                "Virtual machines never require host operating-system updates.",
+                "Sandboxing replaces email authentication and user training."
+              ],
+              "key": "A",
+              "rationale": "Detonating unknown files inside an isolated, disposable environment exposes malicious behavior safely.",
+              "distractorNotes": {
+                "B": "Sandbox detonation reveals malware actions and network indicators rather than exposing the human attacker's real identity.",
+                "C": "Sandbox virtual machines and their hypervisors still require regular patching to prevent VM-escape exploits.",
+                "D": "Sandboxing complements technical mail authentication and user awareness rather than replacing either safeguard."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc16",
+              "prompt": "During incident containment of a compromised user account, why must responders revoke active refresh tokens and sessions in addition to resetting the password?",
+              "choices": [
+                "Active tokens prevent firewalls from logging outbound traffic.",
+                "Password resets delete user files.",
+                "Active session tokens can outlive a password reset.",
+                "Revoking tokens eliminates the need to investigate initial entry."
+              ],
+              "key": "C",
+              "rationale": "Stolen session cookies or OAuth refresh tokens often remain valid until explicitly invalidated server-side.",
+              "distractorNotes": {
+                "A": "Active OAuth or session tokens do not interfere with perimeter firewall logging; the risk is persistent attacker access.",
+                "B": "Resetting a user's login password changes authentication credentials only and does not delete stored user files.",
+                "D": "Revoking sessions contains active access but responders must still investigate initial entry to eradicate root causes."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc17",
+              "prompt": "A network of 20 independent partners must communicate securely. How many total pairwise symmetric keys (`n(n-1)/2`) would purely symmetric keying require?",
+              "choices": [
+                "20",
+                "40",
+                "100",
+                "190"
+              ],
+              "key": "D",
+              "rationale": "With n = 20, pairwise symmetric keying requires 20*19/2 = 190 distinct shared keys.",
+              "distractorNotes": {
+                "A": "20 supplies only one key per partner rather than a distinct shared secret for every communicating pair.",
+                "B": "40 equals 2n, which is the linear key total for asymmetric public/private pairs rather than pairwise symmetric keys.",
+                "C": "100 underestimates the pairwise formula; n(n − 1)/2 for n = 20 equals 20 × 19 / 2 = 190."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc18",
+              "prompt": "How many total keys (public plus private) would those same 20 partners require using asymmetric public-key cryptography?",
+              "choices": [
+                "20",
+                "40",
+                "190",
+                "200"
+              ],
+              "key": "B",
+              "rationale": "Each partner holds one key pair, requiring 2 * 20 = 40 keys total.",
+              "distractorNotes": {
+                "A": "20 counts only one key per partner instead of both a public key and a private key for each of the 20 partners.",
+                "C": "190 is the quadratic pairwise symmetric key count n(n − 1)/2 rather than the linear asymmetric count 2n.",
+                "D": "200 miscalculates 2n; each of the 20 partners needs one key pair, totaling 2 × 20 = 40 keys."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc19",
+              "prompt": "Why does integrating security checks (threat modeling, peer review, SAST, and dependency scans) early in the SDLC reduce cost compared with fixing flaws after production release?",
+              "choices": [
+                "Early code review removes the need for TLS certificates.",
+                "Early tests replace log review.",
+                "Threat modeling automatically encrypts cloud storage buckets.",
+                "Early fixes avoid costly rewrites and live breaches."
+              ],
+              "key": "D",
+              "rationale": "Catching design and implementation defects before deployment avoids costly rework and live exposure.",
+              "distractorNotes": {
+                "A": "Secure coding reduces application flaws while valid TLS certificates remain mandatory to encrypt live traffic.",
+                "B": "Pre-release SDLC checks complement runtime log monitoring and never replace detective visibility in production.",
+                "C": "Threat modeling identifies architectural risks during design rather than automatically configuring cloud bucket encryption."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-mixed-4-mc20",
+              "prompt": "A regional school district stores student grades in an encrypted cloud database and maintains offline immutable snapshots tested quarterly. Which two CIA triad properties does this pairing jointly protect?",
+              "choices": [
+                "Anonymous browsing and packet routing.",
+                "Physical entry and cooling resilience.",
+                "Confidentiality and availability.",
+                "Hardware inventory and badge auditing."
+              ],
+              "key": "C",
+              "rationale": "Encryption at rest protects confidentiality while tested immutable backups guarantee availability during loss or ransomware.",
+              "distractorNotes": {
+                "A": "Database encryption and immutable snapshots protect stored grade confidentiality and recovery, not anonymous browsing.",
+                "B": "Logical encryption and off-site backups do not replace physical doorway access controls or server-room HVAC.",
+                "D": "Hardware asset inventories and physical badge audits govern facilities rather than cloud database encryption and backups."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS",
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

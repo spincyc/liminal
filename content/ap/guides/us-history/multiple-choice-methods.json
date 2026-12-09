@@ -1,0 +1,116 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Stimulus-based multiple-choice methods for AP® U.S. History",
+  "author": "ush-strategy-author",
+  "summary": "How to decode primary sources, historiographical excerpts, tables, and visual charts at one minute per question using attribution-first reading, chronological elimination, and distractor pattern recognition.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "stimulus-routine",
+      "title": "The 3-step stimulus decoding routine",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Every Section I item on AP® U.S. History belongs to a stimulus set of 2 to 4 questions anchored to a primary source, secondary interpretation, data table, or chart. Rarely can you answer solely by quoting a phrase from the excerpt—the stimulus unlocks a specific time period, debate, or trend that you connect to historical knowledge."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the attribution line first (author, document title, year, region). Instantly tag the period (Periods 1–9) and major conflict before reading the first line of the excerpt.",
+            "Identify the central claim or quantitative trend in one mental sentence (for example: 'Calhoun 1837 defending slavery as a positive good against Northern petitions' or 'Southern/Eastern European immigration plunging after 1924').",
+            "Read the question stem carefully for the exact historical skill asked—cause, effect, comparison, continuity, change, or perspective—then eliminate anachronistic and inverted choices before confirming your match."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Chronological anchoring eliminates half of distractors fast",
+          "text": "Most APUSH multiple-choice distractors are historically true statements placed in the wrong era, region, or causal direction. Knowing the nine period boundary dates lets you cross out anachronisms in seconds.",
+          "conditions": [
+            "Ask immediately: Did this named law, court ruling, or movement happen BEFORE, DURING, or AFTER the stimulus year?",
+            "Watch stems asking for an 'immediate effect' versus a 'long-term continuity' or 'earlier precedent'—chronological direction flips which era is valid."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-patterns",
+      "title": "Four recurring distractor patterns and visual stimuli",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Common APUSH multiple-choice distractor designs and how to spot them.",
+          "head": [
+            "Distractor type",
+            "What it looks like",
+            "Fast diagnostic check"
+          ],
+          "rows": [
+            [
+              "Anachronism (wrong era)",
+              "Cites the 14th Amendment in an 1819 case or Social Security in 1920",
+              "Check date against the nine period anchors"
+            ],
+            [
+              "Reversed causation",
+              "Claims high tariffs caused New England mills to close or VRA cut Black voting",
+              "Verify cause-to-effect arrow against the stimulus trend"
+            ],
+            [
+              "Regional misattribution",
+              "Assigns rice plantations to New England or Pueblo adobe towns to the Woodlands",
+              "Match crop/labor/settlement to the exact geographic region"
+            ],
+            [
+              "True fact, wrong question",
+              "States an accurate fact from the right period that does not answer the stem",
+              "Re-read the verb: cause, consequence, purpose, or limitation?"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Picking an option simply because it repeats a vocabulary word from the primary-source passage.",
+          "fix": "Distractors often echo surface words from the excerpt while twisting the author's meaning. Confirm whether the choice matches the speaker's actual historical purpose and audience."
+        },
+        {
+          "type": "example",
+          "prompt": "A chart shows average U.S. tariff rates dropping from 62% in 1830 to 26% in 1850, rising back to 49% in 1890, dipping to 27% in 1915, and jumping to 53% in 1932. Which two historical turning points explain the 1915 dip and 1932 spike?",
+          "answer": "The 1915 dip reflects Woodrow Wilson's 1913 Underwood Tariff (enabled by the new Sixteenth Amendment income tax), whereas the 1932 spike reflects the 1930 Smoot-Hawley Tariff enacted during the onset of the Great Depression.",
+          "steps": [
+            "Read the exact x-axis years (1915 and 1932) and direction of each move (sharp drop, then sharp rise).",
+            "Anchor 1913–1915 to Progressive fiscal reform (16th Amendment + Underwood Tariff).",
+            "Anchor 1930–1932 to Depression protectionism (Smoot-Hawley Tariff)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice Mixed set 1 (20 MC, 20 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practice Mixed set 2 (20 MC, 20 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

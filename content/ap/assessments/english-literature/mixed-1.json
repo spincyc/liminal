@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Short Fiction & Poetry",
+  "author": "elit-mixed-author",
+  "directions": "This timed mixed multiple-choice set contains 18 questions across one short-fiction excerpt and one lyric poem (20 minutes total, spanning Units 1, 2, 4, 5, 7, and 8). No calculator is allowed. Score raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elit-mixed-1-s1",
+      "title": "Passage 1: James Joyce, 'The Sisters' from Dubliners (1914)",
+      "text": "Context: In this opening excerpt from 'The Sisters,' a young Dublin boy reflects on the failing health of an elderly priest, Father Flynn, and overhears his elders talking at supper.\n\nThere was no hope for him this time: it was the third stroke. Night after night I had passed the house (it was vacation time) and studied the lighted square of window: and night after night I had found it lighted in the same way, faintly and evenly. If he was dead, I thought, I would see the reflection of candles on the darkened blind for I knew that two candles must be set at the head of a corpse. He had often said to me: \"I am not long for this world,\" and I had thought his words idle. Now I knew they were true. Every night as I gazed up at the window I said softly to myself the word paralysis. It had always sounded strangely in my ears, like the word gnomon in the Euclid and the word simony in the Catechism. But now it sounded to me like the name of some maleficent and sinful being. It filled me with fear, and yet I longed to be nearer to it and to look upon its deadly work.\n\nOld Cotter was sitting at the fire, smoking, when I came downstairs to supper. While my aunt was ladling out my stirabout he said, as if returning to some former remark of his:\n\n\"No, I wouldn't say he was exactly . . . but there was something queer . . . there was something uncanny about him. I'll tell you my opinion. . . .\"\n\nHe began to puff at his pipe, no doubt arranging his opinion in his mind. Tiresome old fool! When we knew him first he used to be rather interesting, talking of faints and worms; but I soon grew tired of him and his endless stories about the distillery.\n\n\"I have my own theory about it,\" he said. \"I think it was one of those . . . peculiar cases. . . . But it's hard to say. . . .\"\n\nHe began to puff again at his pipe without giving us his theory. My uncle saw me staring and said to me:\n\n\"Well, so your old friend is gone, you'll be sorry to hear.\"\n\n\"Who?\" said I.\n\n\"Father Flynn.\""
+    },
+    {
+      "id": "elit-mixed-1-s2",
+      "title": "Poem 1: Paul Laurence Dunbar, 'We Wear the Mask' (1896)",
+      "text": "Context: Read the following lyric poem carefully before answering the questions.\n\n[1] We wear the mask that grins and lies,\nIt hides our cheeks and shades our eyes,—\nThis debt we pay to human guile;\nWith torn and bleeding hearts we smile,\n[5] And mouth with myriad subtleties.\n\nWhy should the world be over-wise,\nIn counting all our tears and sighs?\nNay, let them only see us, while\nWe wear the mask.\n\n[10] We smile, but, O great Christ, our cries\nTo thee from tortured souls arise.\nWe sing, but oh the clay is vile\nBeneath our feet, and long the mile;\nBut let the world dream otherwise,\n[15] We wear the mask!"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Read each literary selection carefully and choose the best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elit-mixed-1-mc01",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.1.SETTING_ATMOSPHERE"
+              ],
+              "prompt": "In the opening paragraph of Passage 1, the narrator's nightly habit of studying 'the lighted square of window' looking for 'the reflection of candles on the darkened blind' establishes an atmosphere of",
+              "choices": [
+                "quiet morbidity tinged with ritual vigil",
+                "cheerful neighborhood anticipation before a holiday",
+                "frantic panic as mourners crowd the dark street",
+                "amused detachment from old Dublin customs"
+              ],
+              "key": "A",
+              "rationale": "Watching night after night for two corpse candles behind a faint, evenly lit window builds hushed, watchful dread centered on impending death.",
+              "distractorNotes": {
+                "B": "Although it is 'vacation time,' the boy is keeping vigil over a dying priest after his third stroke.",
+                "C": "The scene is solitary and eerily still ('faintly and evenly'), with no frantic crowd present.",
+                "D": "The boy takes the candle custom gravely and feels genuine fear mixed with fascination."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc02",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.1.CHARACTER_PERSPECTIVE"
+              ],
+              "prompt": "When the narrator links the word 'paralysis' with 'gnomon in the Euclid' and 'simony in the Catechism,' his associations reveal that he is",
+              "choices": [
+                "an older scholar preparing formal sermons on church finance",
+                "a precocious child drawn to strange words he only half grasps",
+                "a careless student who refuses to read geometry or religious texts",
+                "a fearful boy convinced Old Cotter invented Latin medical terms"
+              ],
+              "key": "B",
+              "rationale": "Grouping medical paralysis with geometric incompleteness ('gnomon') and spiritual corruption ('simony') shows an observant, bookish boy haunted by adult words whose eerie sound outstrips his full comprehension.",
+              "distractorNotes": {
+                "A": "He is a young boy home on school vacation eating stirabout ladled by his aunt.",
+                "C": "Recalling specific terms from both Euclid and the Catechism proves he studies them attentively.",
+                "D": "He already associated these words on his own before coming downstairs to supper with Old Cotter."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc03",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.7.EPIPHANY_CHANGE_AMBIGUITY"
+              ],
+              "prompt": "The narrator's final sentence in paragraph one—'It filled me with fear, and yet I longed to be nearer to it and to look upon its deadly work'—highlights",
+              "choices": [
+                "uncomplicated grief over losing his neighborhood playmate",
+                "stubborn refusal to believe that Father Flynn has suffered a stroke",
+                "ambivalent fascination pulling him toward what also terrifies him",
+                "sudden anger at his aunt for forbidding him to visit the sickroom"
+              ],
+              "key": "C",
+              "rationale": "Pairing 'filled me with fear' directly with 'and yet I longed to be nearer' captures a distinctly ambiguous psychological pull toward forbidden mystery and decay.",
+              "distractorNotes": {
+                "A": "Father Flynn is an elderly priest, not a playmate, and the boy feels uncanny dread rather than simple grief.",
+                "B": "He explicitly affirms 'Now I knew they were true' regarding the priest's impending death.",
+                "D": "His aunt says nothing about forbidding visits in this excerpt."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc04",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.4.PROTAGONIST_FOIL_CONTRASTS"
+              ],
+              "prompt": "How does Old Cotter's speech—broken repeatedly by ellipses ('something queer . . . something uncanny . . . peculiar cases . . .')—contrast with the narrator's silent reaction ('Tiresome old fool!')?",
+              "choices": [
+                "Old Cotter speaks with crisp scientific precision while the boy talks recklessly.",
+                "Both characters share warm nostalgia for Old Cotter's distillery stories.",
+                "Old Cotter comforts the boy gently while the uncle mocks Father Flynn.",
+                "Old Cotter's pompous hinting collides with the boy's impatient inward scorn."
+              ],
+              "key": "D",
+              "rationale": "Old Cotter pauses repeatedly to puff his pipe and tease an unspoken 'theory,' while the boy—keeping silent at table—privately dismisses him as a 'Tiresome old fool.'",
+              "distractorNotes": {
+                "A": "Old Cotter trails off vaguely without ever stating his theory, and the boy speaks only one word ('Who?').",
+                "B": "The boy explicitly admits he 'soon grew tired of him and his endless stories about the distillery.'",
+                "C": "Old Cotter calls the priest 'uncanny' and 'peculiar' rather than offering gentle comfort."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc05",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.1.NARRATOR_POINT_OF_VIEW"
+              ],
+              "prompt": "Why does the first-person boy narrator answer his uncle's announcement ('your old friend is gone') with the single abrupt question 'Who?' despite already suspecting Father Flynn's death?",
+              "choices": [
+                "He hides his private feelings behind cautious evasion before adults.",
+                "He genuinely forgot Father Flynn's name after coming downstairs for supper.",
+                "He hopes his uncle is referring to Old Cotter leaving the fireside early.",
+                "He wants to provoke a loud quarrel between his uncle and his aunt."
+              ],
+              "key": "A",
+              "rationale": "Knowing Old Cotter is hinting about Father Flynn—and resenting the intrusive scrutiny—the boy feigns ignorance ('Who?') to mask his intense private attachment from adult judgment.",
+              "distractorNotes": {
+                "B": "He spent every night gazing up at Father Flynn's window awaiting his death.",
+                "C": "Old Cotter is still sitting right beside the fire smoking his pipe.",
+                "D": "The boy sits quietly staring and avoids open confrontation with the elders."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc06",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.7.SYMBOLIC_SETTINGS_OBJECTS"
+              ],
+              "prompt": "Within paragraph one, turning 'paralysis' into 'the name of some maleficent and sinful being' functions symbolically to suggest that",
+              "choices": [
+                "medical textbooks in Ireland blamed every physical illness on witchcraft",
+                "spiritual stagnation hangs like a dark presence over the story",
+                "Father Flynn personally confessed serious crimes to the young narrator",
+                "the boy plans to become a parish priest once his vacation ends"
+              ],
+              "key": "B",
+              "rationale": "Personifying 'paralysis' as a 'maleficent and sinful being' right beside 'simony' extends physical stroke into an emblem of spiritual and civic entrapment haunting the boy's Dublin.",
+              "distractorNotes": {
+                "A": "The personification belongs to the child's haunted imagination, not official Irish medical texts.",
+                "C": "Nothing in the excerpt indicates Father Flynn confessed crimes to the boy.",
+                "D": "The boy feels dread and uneasy fascination rather than announcing a desire to enter the priesthood."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc07",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.4.NARRATIVE_DISTANCE_RELIABILITY"
+              ],
+              "prompt": "What subtle narrative gap exists between the narrator's outward silence at supper and his internal monologue?",
+              "choices": [
+                "He politely agrees aloud with Old Cotter's theory while secretly praising the distillery.",
+                "He cries openly at the table while claiming internally to feel zero attachment.",
+                "He projects quiet obedience while nursing sharp, wary resentment toward his elders.",
+                "He boasts loudly about studying Euclid while privately hating schoolbooks."
+              ],
+              "key": "C",
+              "rationale": "Outwardly he eats stirabout and stares wordlessly; inwardly he brands Old Cotter a 'Tiresome old fool!'—revealing a guarded child navigating an oppressive adult circle.",
+              "distractorNotes": {
+                "A": "He never agrees aloud with Old Cotter and says he grew tired of distillery tales.",
+                "B": "He neither cries openly nor denies attachment; he stares silently and feigns 'Who?'",
+                "D": "He never mentions Euclid aloud at supper."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc08",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.7.PACING_FORESHADOWING_IRONY"
+              ],
+              "prompt": "How does Joyce's pacing across the dialogue between Old Cotter and the uncle build narrative tension?",
+              "choices": [
+                "Rapid shouts reveal every secret of Father Flynn's past within two lines.",
+                "Long descriptive flashbacks interrupt supper to explain Old Cotter's childhood.",
+                "Playful jokes ease the room's tension until everyone laughs together.",
+                "Broken hints and pauses stall the fact of death until the final word."
+              ],
+              "key": "D",
+              "rationale": "Delaying Father Flynn's name through unfinished ellipses and slow pipe puffs stretches suspense across the supper scene, making the stark two-word close ('Father Flynn.') land heavily.",
+              "distractorNotes": {
+                "A": "Old Cotter withholds his theory completely, leaving his hints unresolved.",
+                "B": "The boy's brief memory of distillery tales occupies a single sentence, not long childhood flashbacks.",
+                "C": "The table atmosphere stays heavy, awkward, and guarded rather than jovial."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc09",
+              "stimulusId": "elit-mixed-1-s1",
+              "topics": [
+                "ELIT.4.SETTING_VALUES_TENSION"
+              ],
+              "prompt": "Contrasting the boy's solitary night vigils outside the window against the stifling fireside supper with Old Cotter highlights a tension between",
+              "choices": [
+                "private mystery and cautious, gossipy domestic conformity",
+                "rural Irish poverty and wealthy London boarding-school privilege",
+                "loyal religious obedience and open public protest in Dublin streets",
+                "scientific medicine and carefree summer vacation adventures"
+              ],
+              "key": "A",
+              "rationale": "Outside, death feels strange, solemn, and haunted; indoors, Old Cotter reduces the priest's life to oblique, self-important parlor gossip over stirabout and pipe smoke.",
+              "distractorNotes": {
+                "B": "The entire excerpt takes place in one Dublin neighborhood, never contrasting London wealth.",
+                "C": "No public protest occurs; the boy resists adult gossip solely inside his own silent thoughts.",
+                "D": "Neither scientific medicine nor lighthearted vacation adventures animate the boy's vigils."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc10",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION"
+              ],
+              "prompt": "In Poem 1, using the collective first-person pronoun 'We' throughout every stanza establishes a speaker who",
+              "choices": [
+                "confesses an isolated personal mistake hidden from close family members",
+                "speaks for a community enduring concealed collective pain",
+                "addresses actors backstage preparing comedy costumes before a play",
+                "urges readers to abandon every polite social custom immediately"
+              ],
+              "key": "B",
+              "rationale": "'We wear', 'our cheeks', 'our cries', 'Beneath our feet' fuse individual anguish into communal solidarity shared by an oppressed group hiding sorrow from a hostile world.",
+              "distractorNotes": {
+                "A": "The plural voice explicitly frames masking as a shared communal survival strategy, not an isolated error.",
+                "C": "Torn, bleeding hearts and tortured souls crying to Christ mark real suffering, not lighthearted theater.",
+                "D": "Line 8 ('Nay, let them only see us, while / We wear the mask') insists on keeping the protective disguise intact."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc11",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.5.EXTENDED_METAPHOR_CONCEIT"
+              ],
+              "prompt": "In lines 1–5 of Poem 1, the extended metaphor of the mask—which 'grins and lies', 'hides our cheeks', and acts as 'This debt we pay to human guile'—implies that outward cheerfulness is",
+              "choices": [
+                "an effortless natural habit enjoyed equally by every social class",
+                "a temporary disguise worn purely for playful holiday celebrations",
+                "an exhausting survival tribute paid to a deceptive society",
+                "a foolish mistake that prevents the community from singing together"
+              ],
+              "key": "C",
+              "rationale": "Calling the grinning mask a 'debt we pay to human guile' worn over 'torn and bleeding hearts' frames emotional concealment as coerced tribute rather than willing joy.",
+              "distractorNotes": {
+                "A": "Wearing a smile over bleeding hearts demands agonizing strain, not effortless ease.",
+                "B": "Lines 10–13 expose 'tortured souls' and 'vile' clay beneath a long mile, ruling out holiday fun.",
+                "D": "Line 12 states explicitly that 'We sing' despite the painful ground beneath them."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc12",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY"
+              ],
+              "prompt": "What sharp verbal and situational irony governs lines 6–9 ('Why should the world be over-wise, / In counting all our tears and sighs? / Nay, let them only see us, while / We wear the mask.')?",
+              "choices": [
+                "The speaker genuinely fears the outside world would grieve too deeply if it knew.",
+                "The speaker praises 'the world' for rewarding vulnerable honesty with compassion.",
+                "The speaker admits the community feels no real sorrow beneath its outward smile.",
+                "The speaker scorns the world's shallow gaze by withholding genuine grief from it."
+              ],
+              "key": "D",
+              "rationale": "Calling outsiders 'over-wise' drips with bitter sarcasm: because a callous world would merely inspect or exploit their vulnerability ('counting all our tears'), the mask becomes fierce protective pride.",
+              "distractorNotes": {
+                "A": "Nothing suggests the outside world feels tender sympathy; stanza 3 lets 'the world dream otherwise.'",
+                "B": "'Human guile' and letting them 'dream otherwise' indict societal indifference rather than praising compassion.",
+                "C": "'Tears and sighs' and 'tortured souls' verify intense real sorrow hidden intentionally behind the smile."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc13",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "How does stanza 3 ('We smile, but, O great Christ, our cries / To thee from tortured souls arise') shift the poem's dramatic direction?",
+              "choices": [
+                "It turns from addressing the indifferent world to crying upward in prayer.",
+                "It abandons the mask metaphor completely to describe a peaceful rural road.",
+                "It concedes that smiling eventually heals 'torn and bleeding hearts.'",
+                "It shifts from first-person plural to an objective third-person report."
+              ],
+              "key": "A",
+              "rationale": "Breaking open with an urgent apostrophe ('O great Christ'), stanza 3 exposes the sacred anguish audible only to God while 'the world' continues dreaming comfortably below.",
+              "distractorNotes": {
+                "B": "The poem returns forcefully to the refrain 'We wear the mask!' in its closing line, and the road is 'vile' clay and 'long.'",
+                "C": "Contrasting 'We smile, but... cries / From tortured souls' proves smiling hides pain rather than curing it.",
+                "D": "Stanza 3 maintains 'We smile', 'our cries', 'We sing', and 'We wear' throughout."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc14",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.5.CLOSED_OPEN_FORMS"
+              ],
+              "prompt": "How does Dunbar's use of the rondeau-inspired form—tight iambic tetrameter built around two dominant rhymes and the shortened refrain 'We wear the mask'—reinforce the poem's meaning?",
+              "choices": [
+                "Loose, sprawling free verse mirrors total release from social restraint.",
+                "Polished, tightly rhymed elegance mirrors the controlled public facade.",
+                "Unpredictable stanza shifts imitate joyful laughter breaking through grief.",
+                "Changing rhymes in every couplet reflect rapid progress along the road."
+              ],
+              "key": "B",
+              "rationale": "Confining cries from 'tortured souls' inside a brisk, musical, tightly rhymed French verse form enacts the very containment the mask performs—hiding raw anguish behind rhythmic poise.",
+              "distractorNotes": {
+                "A": "The poem uses disciplined iambic tetrameter and an overarching AABBA / AABC / AABBAC rhyme pattern, not free verse.",
+                "C": "The refrain returns grimly with a period in line 9 and an exclamation in line 15, underscoring trapped endurance rather than joy.",
+                "D": "The entire poem locks relentlessly onto the '-ies / -ile' rhyme sounds rather than shifting rhymes freely."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc15",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In lines 12–13 ('We sing, but oh the clay is vile / Beneath our feet, and long the mile'), the sensory image of 'vile' clay and a 'long' mile emphasizes",
+              "choices": [
+                "the speakers' eagerness to race quickly toward a nearby coastal harbor",
+                "the pleasant softness of summer dirt roads after gentle morning rain",
+                "the harsh, exhausting daily reality concealed beneath outward song",
+                "the speakers' regret for choosing an unfamiliar shortcut home"
+              ],
+              "key": "C",
+              "rationale": "Setting melodious song ('We sing') directly against 'vile' clay underfoot and an endless mile makes the discrepancy between graceful performance and brutal lived hardship tangible.",
+              "distractorNotes": {
+                "A": "No coastal harbor or race appears; the 'long' mile stresses weary, grinding endurance.",
+                "B": "Calling the clay 'vile' conveys hostility, degradation, and slogging hardship rather than pleasant softness.",
+                "D": "The image symbolizes involuntary historical oppression rather than a mistaken travel shortcut."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc16",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.5.SOUND_RHYTHM_SYNTAX"
+              ],
+              "prompt": "What is the effect of repeating the 'We [verb], but...' syntactic pattern in lines 10 and 12 ('We smile, but, O great Christ...' / 'We sing, but oh the clay is vile')?",
+              "choices": [
+                "It signals growing hesitation over whether the mask still fits properly.",
+                "It shows that smiling and singing easily outweigh every earthly burden.",
+                "It creates a soothing lullaby reassuring outsiders that peace has arrived.",
+                "It sharpens the split between outward display and hidden pain."
+              ],
+              "key": "D",
+              "rationale": "Each sharp turn on 'but' cleaves the line in two—surface composure on the left, raw torment on the right—syntactically enacting double consciousness and concealed suffering.",
+              "distractorNotes": {
+                "A": "The final exclamation ('We wear the mask!') confirms resolute continuation rather than hesitation.",
+                "B": "Both lines weight the clause after 'but' more heavily, proving pain outweighs surface cheer.",
+                "C": "The stark lament ('tortured souls', 'vile') indicts outsiders' illusion rather than lulling them peacefully."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc17",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "Changing the punctuation of the refrain from a period in line 9 ('We wear the mask.') to an exclamation point in line 15 ('We wear the mask!') shifts the closing tone toward",
+              "choices": [
+                "defiant, anguished insistence confronting the world's willful blindness",
+                "lighthearted amusement celebrating how easily outsiders were tricked",
+                "quiet relief that the community can finally lay its burden aside",
+                "confused uncertainty about why anyone would hide tears from strangers"
+              ],
+              "key": "A",
+              "rationale": "Following 'let the world dream otherwise,' the sudden exclamation point hardens quiet resignation into fierce, bitter defiance—asserting dignity even inside forced concealment.",
+              "distractorNotes": {
+                "B": "Lines 10–13 expose 'tortured souls' and 'vile' clay, ruling out lighthearted amusement.",
+                "C": "The closing line insists they still wear the mask while the world dreams on, offering no release.",
+                "D": "The speaker articulates the bitter necessity of concealment with total clarity throughout."
+              }
+            },
+            {
+              "id": "elit-mixed-1-mc18",
+              "stimulusId": "elit-mixed-1-s2",
+              "topics": [
+                "ELIT.2.POETIC_STRUCTURE_CONTRASTS"
+              ],
+              "prompt": "In line 14 ('But let the world dream otherwise'), the word 'dream' carries sharp critical force because it implies that onlookers",
+              "choices": [
+                "hope optimistically to abolish social injustice in the near future",
+                "cling comfortably to a self-serving fantasy ignoring real suffering",
+                "sleep peacefully at night only after hearing the speakers' joyful songs",
+                "imagine vivid poetic metaphors describing the speakers' difficult road"
+              ],
+              "key": "B",
+              "rationale": "Equating society's belief in the smiling facade to 'dreaming' exposes willful delusion—outsiders prefer a soothing illusion over confronting the 'torn and bleeding hearts' right before them.",
+              "distractorNotes": {
+                "A": "'Dream otherwise' means believing the lie of the grinning mask rather than striving for justice.",
+                "C": "'Dream' functions metaphorically as oblivious complacency, not literal nighttime sleep.",
+                "D": "Outsiders never notice the 'vile' clay or 'long' mile; they see only the mask."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

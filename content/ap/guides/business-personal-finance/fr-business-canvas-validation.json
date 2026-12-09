@@ -1,0 +1,157 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "fr-business-canvas-validation",
+  "kind": "fr-archetype",
+  "title": "Business Canvas Validation (BCV) workshop guide",
+  "author": "bpf-author",
+  "summary": "How to evaluate, stress-test, and revise a 9-block Business Model Canvas under May 2027 timing (10 Liminal points, 25 minutes), with a visual anatomy map, model responses, common traps, a worked example, and self-checks.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "bpf-fr-business-canvas-validation-g1",
+      "alt": "Nine-block Business Model Canvas validation map showing Left Side operational feasibility blocks (Key Partners, Key Activities, Key Resources, Cost Structure) and Right Side customer desirability blocks (Customer Relationships, Channels, Customer Segments, Revenue Streams) linked across the center by Value Propositions.",
+      "caption": "Business Model Canvas validation map: check coherence between operational feasibility (left) and customer revenue (right)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "What Business Canvas Validation asks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Notice: Liminal's sample Business Canvas briefs and Business Canvas Validation practice prompts are for independent exam preparation only and do not replace a student's own course-completed Business Canvas Project or satisfy official AP Course Audit requirements. On exam day, Business Canvas Validation (BCV) tests whether you can treat a venture's one-page Business Canvas as an interconnected financial and operational system rather than nine isolated bullet boxes."
+        },
+        {
+          "type": "figure",
+          "id": "bpf-fr-business-canvas-validation-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Typical 4-part Business Canvas Validation rubric breakdown (10 Liminal raw points, ~25 minutes).",
+          "head": [
+            "Part focus",
+            "Typical points",
+            "What earns full credit"
+          ],
+          "rows": [
+            [
+              "Part (a): Coherence & capacity alignment",
+              "2 pts",
+              "Spot exact clash between Value Propositions / Revenue targets and Key Resources / Key Activities using exhibit numbers"
+            ],
+            [
+              "Part (b): Unit economics & stress test",
+              "3 pts",
+              "Compute unit CM, break-even volume, baseline target profit, and downside/seasonal loss with explicit setups"
+            ],
+            [
+              "Part (c): Operational, partner, or retention risk",
+              "3 pts",
+              "Identify 2 distinct non-obvious risks (e.g., single partner, permitting, AR timing, seasonality) linked to feasibility"
+            ],
+            [
+              "Part (d): Coordinated Canvas revisions",
+              "2 pts",
+              "Propose 2 concrete fixes naming exact Canvas blocks updated and stating financial or operational impact"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Model wording and common BCV traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Proposing a coordinated Canvas revision to solve a peak-hour capacity crunch.",
+          "text": "Revision (Revenue Streams & Customer Relationships): Replace flat $9/hour pricing with $11/hour peak pricing (10 a.m.–2 p.m.) and $6.50/hour off-peak pricing so price-sensitive students shift study sessions into empty early-morning and evening slots. This resolves the 160-hour midday pod shortage without buying extra pods while raising average contribution margin per peak pod-hour."
+        },
+        {
+          "type": "trap",
+          "text": "Proposing a revision without naming which Business Canvas blocks change or ignoring its cost side.",
+          "fix": "Always open each revision with the exact blocks updated—for example, '(Key Partners & Cost Structure)'—and note both the revenue/capacity benefit and any added variable or fixed expense."
+        },
+        {
+          "type": "trap",
+          "text": "Treating projected target revenue as guaranteed without checking whether Key Resources (vans, staff hours, pods) can physically deliver that volume.",
+          "fix": "Multiply resource limits first (e.g., 1 tech × 6 jobs/day × 22 days = 132 jobs/month) and compare directly against the Revenue Streams volume target."
+        }
+      ]
+    },
+    {
+      "id": "worked-model",
+      "title": "Worked BCV mini-example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A sample Business Canvas for an after-school Coding Club lists Fixed Costs $4,400/month (room lease, 2 mentors), Variable Cost $5/student/month (cloud workspace), and Membership Price $25/student/month targeting 300 members. However, the leased room holds at most 120 students per week across scheduled evening sessions. (a) Compute break-even members and projected monthly profit at 300 members. (b) Identify the Canvas conflict and propose one concrete block-named revision.",
+          "answer": "(a) CM = $25 − $5 = $20/member; Break-even = $4,400 / $20 = 220 members/month; Target profit at 300 members = (300 × $20) − $4,400 = $1,600/month. (b) Conflict: Key Resources (120-student/week room capacity) cannot even reach the 220-member break-even mark, let alone 300 members. Revision (Channels & Key Activities): Add Saturday morning/afternoon cohorts plus a live virtual cohort using existing mentors so weekly student capacity expands above 300 without leasing a second storefront.",
+          "steps": [
+            "Compute unit CM = $25 − $5 = $20 → BEQ = $4,400 / $20 = 220 members.",
+            "Compute profit at 300 members: (300 × $20) − $4,400 = $1,600/month.",
+            "Compare 120-student room cap against 220 BEQ → impossible as designed without expanding delivery hours/channels."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "bpf-fr-business-canvas-validation-c1",
+          "prompt": "A food-truck Business Canvas promises '5-minute hot gourmet tacos at downtown lunch rush,' yet lists only 1 cook and a slow-braising grill that outputs 12 orders every 10 minutes while targeting 120 orders per 60-minute lunch rush. Which two Canvas blocks conflict, and what is the exact hourly capacity gap?",
+          "hint": "Convert 12 orders per 10 minutes into orders per 60-minute hour and compare with 120.",
+          "answer": "Value Propositions / Revenue Streams (120 orders/hour with 5-minute service) conflict with Key Resources / Key Activities (1 cook and slow grill producing only 12 × 6 = 72 orders/hour)—a 48-order/hour deficit that creates long lines and breaks the 5-minute promise.",
+          "steps": [
+            "Hourly grill capacity = (12 orders / 10 min) × 60 min = 72 orders/hour.",
+            "Shortfall = 120 target − 72 capacity = 48 orders/hour."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-fr-business-canvas-validation-c2",
+          "prompt": "A B2B meal-delivery Canvas relies on one sole organic chicken farm for 100% of its protein supply. Name the Canvas block creating this exposure and propose one concrete revision naming two Canvas blocks.",
+          "hint": "Identify the partner concentration block and pair a second vendor with menu/contract protection.",
+          "answer": "Key Partners creates single-supplier concentration risk. Revision (Key Partners & Cost Structure / Value Propositions): Qualify a second regional poultry supplier on a split 75/25 order schedule and add a seasonal plant-protein entrée option so a single farm outage never halts deliveries.",
+          "steps": [
+            "Pinpoint Key Partners as the concentration point.",
+            "Pair backup vendor contracting with menu flexibility to keep operations running."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-fr-business-canvas-validation-c3",
+          "prompt": "True or false: Completing Liminal's three BCV workshop prompts satisfies the AP® Business with Personal Finance Business Canvas Project requirement for an AP course.",
+          "hint": "Review the Business Canvas Project notice in Section 1.",
+          "answer": "False. Liminal's sample Business Canvas briefs and BCV prompts are standalone practice only and do not replace completing your own original Business Canvas Project in a course or satisfy official AP Course Audit requirements.",
+          "steps": [
+            "Liminal materials build analytical validation skills for exam day; students in an AP course complete their own original project."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Business Canvas Validation (BCV) practice set",
+              "ref": "test:fr-business-canvas-validation"
+            },
+            {
+              "label": "Business Canvas Validation answer key",
+              "ref": "key:fr-business-canvas-validation"
+            },
+            {
+              "label": "Free-response writing rules",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

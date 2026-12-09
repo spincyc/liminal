@@ -1,0 +1,519 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-8",
+  "kind": "unit-test",
+  "unitId": "u8",
+  "title": "Unit 8 test: Cold War and Decolonization (c. 1900–Present)",
+  "author": "wh-unit-author",
+  "directions": "Unit 8 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u8-f1",
+      "alt": "Bar chart of new sovereign member states admitted to the United Nations by period (excluding 51 founding members in 1945): 1946–1954 = 9 states, 1955–1959 = 22 states, 1960–1969 = 44 states, 1970–1979 = 26 states, and 1980–1989 = 7 states.",
+      "caption": "New sovereign member states admitted to the United Nations by period, 1946–1989."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u8-s1",
+      "title": "Liminal Illustrative Historical Document Summary: Final Communique of the Asian-African Conference at Bandung, Indonesia (April 1955)",
+      "text": "Note: Original Liminal historical summary of the 1955 Bandung Conference principles.\n\n\"Delegates from twenty-nine newly independent and anti-colonial Asian and African nations—including leaders of India, Indonesia, Egypt, Ghana, and China—met at Bandung to condemn colonialism in all its forms, affirm racial equality and sovereign non-interference, promote Afro-Asian economic cooperation, and refuse to serve as subordinate military pawns inside either the United States or Soviet alliance blocs.\""
+    },
+    {
+      "id": "wh-u8-s2",
+      "title": "New Member States Admitted to the United Nations by Period (1946–1989)",
+      "text": "Study the bar chart tracking the number of newly admitted sovereign UN member states across five periods from 1946 through 1989 (excluding the 51 original 1945 founding members).",
+      "figureIds": [
+        "wh-u8-f1"
+      ]
+    },
+    {
+      "id": "wh-u8-s3",
+      "title": "Liminal Illustrative Historical Document Summary: Land Reform and Mass Mobilization in Maoist China (1950–1968)",
+      "text": "Note: Original Liminal historical summary of early People's Republic of China state campaigns.\n\n\"Following the 1949 Chinese Communist victory, the new government redistributed landlords' estates to millions of poor peasants, promoted legal marriage equality, and pursued rapid heavy industrialization. By 1958, Mao Zedong launched the Great Leap Forward to merge farms into giant people's communes and surpass Western steel output—triggering severe famine—before unleashing youth Red Guards during the 1966 Cultural Revolution to purge perceived bureaucratic 'capitalist roaders.'\""
+    },
+    {
+      "id": "wh-u8-s4",
+      "title": "Liminal Illustrative Historical Document Summary: Partition of British India and Post-Colonial Challenges (1947)",
+      "text": "Note: Original Liminal historical summary of South Asian decolonization.\n\n\"After decades of mass nonviolent campaigns led by Mohandas Gandhi and the Indian National Congress alongside Muhammad Ali Jinnah's Muslim League demand for a separate Muslim-majority homeland, Britain withdrew rapidly in August 1947. Hastily drawn partition lines split Punjab and Bengal into independent India and Pakistan, triggering mass migrations of over ten million refugees, severe communal violence, and enduring conflict over Kashmir.\""
+    },
+    {
+      "id": "wh-u8-s5",
+      "title": "Liminal Illustrative Historical Document Summary: Mikhail Gorbachev's Perestroika and Glasnost Reforms (1985–1991)",
+      "text": "Note: Original Liminal historical summary of late-Soviet reform policies.\n\n\"Confronting chronic consumer shortages, costly war in Afghanistan, and stagnant industrial productivity, Soviet leader Mikhail Gorbachev introduced perestroika (economic restructuring allowing limited private enterprise) and glasnost (political openness relaxing censorship). Refusing to send Soviet tanks to crush Eastern European protests in 1989, Gorbachev inadvertently accelerated the fall of the Berlin Wall and the formal dissolution of the USSR in December 1991.\""
+    },
+    {
+      "id": "wh-u8-s6",
+      "title": "Liminal Practice Secondary Source: Negotiated vs. Armed Decolonization After 1945",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Post-1945 decolonization unfolded along sharply different tracks depending on metropolitan economics, Cold War strategy, and the presence of European settler minorities. In colonies with small European settler populations like India and Ghana, mass nationalist parties ultimately negotiated transfers of power; where large settler communities or strategic Cold War stakes entrenched colonial resolve—as in French Algeria, Vietnam, Kenya, and Portuguese Angola—independence came only through protracted armed liberation wars.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u8-mc01",
+              "prompt": "What major Cold War diplomatic coalition grew directly out of the 1955 Bandung Conference summarized in the passage?",
+              "choices": [
+                "The Non-Aligned Movement led by India, Egypt, and Indonesia",
+                "The Axis Tripartite Pact linking Germany, Italy, and Japan",
+                "The North Atlantic Treaty Organization (NATO) defending Western Europe",
+                "The Warsaw Pact uniting Soviet-aligned Eastern European armies"
+              ],
+              "key": "A",
+              "rationale": "Building on the 1955 Bandung principles, leaders such as Jawaharlal Nehru, Gamal Abdel Nasser, Sukarno, and Kwame Nkrumah launched the Non-Aligned Movement (1961) to protect newly independent nations' autonomy from U.S. and Soviet blocs.",
+              "distractorNotes": {
+                "B": "The Axis Pact was the World War II military coalition defeated ten years before Bandung.",
+                "C": "NATO (1949) was the U.S.-led Western military bloc that Bandung non-aligned states sought to avoid joining.",
+                "D": "The Warsaw Pact (1955) was the Soviet military counter-alliance to NATO, not an Afro-Asian non-aligned group."
+              },
+              "topics": [
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES",
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s1"
+            },
+            {
+              "id": "wh-u8-mc02",
+              "prompt": "How did Cold War superpower rivalry commonly draw newly independent nations in Asia, Africa, and Latin America into violent proxy conflicts despite Non-Aligned ideals?",
+              "choices": [
+                "Both superpowers dismantled their nuclear arsenals following the 1955 summit",
+                "Washington and Moscow funded rival local factions in Korea, Vietnam, and Angola",
+                "The United States and USSR fought direct ground tank battles across Kansas and Siberia",
+                "Newly independent states were legally barred from purchasing foreign weapons"
+              ],
+              "key": "B",
+              "rationale": "To avoid direct nuclear war with each other, the United States and Soviet Union backed opposing regimes and insurgent movements in regional proxy wars such as Korea, Vietnam, Afghanistan, Angola, and Nicaragua.",
+              "distractorNotes": {
+                "A": "The U.S.–Soviet nuclear arms race escalated steeply throughout the 1950s and 1960s, reaching the 1962 Cuban Missile Crisis.",
+                "C": "Mutually Assured Destruction deterred direct superpower war, shifting military confrontation into regional proxy wars.",
+                "D": "Both superpowers poured arms, advisors, and aid into competing ideological allies across the Global South."
+              },
+              "topics": [
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES"
+              ],
+              "stimulusId": "wh-u8-s1"
+            },
+            {
+              "id": "wh-u8-mc03",
+              "prompt": "How did Egyptian President Gamal Abdel Nasser exemplify the post-colonial nationalist strategy voiced at Bandung during the 1956 Suez Crisis?",
+              "choices": [
+                "By dissolving Egypt's military to join the British Commonwealth in 1956",
+                "By shutting the Suez Canal to block international Indian Ocean shipping",
+                "By nationalizing the Suez Canal while navigating superpower pressure",
+                "By inviting British and French officials to run Cairo's customs houses"
+              ],
+              "key": "C",
+              "rationale": "When Nasser nationalized the Suez Canal in 1956, Britain, France, and Israel invaded—only to retreat under joint U.S. and Soviet diplomatic pressure, making Nasser a global symbol of post-colonial defiance.",
+              "distractorNotes": {
+                "A": "Nasser modernized Egypt's military and became a leading champion of Arab nationalism and non-alignment.",
+                "B": "Nasser nationalized canal revenues to fund Egypt's Aswan High Dam while keeping international shipping moving afterward.",
+                "D": "Nasser seized the British- and French-owned Suez Canal Company precisely to end lingering colonial economic control."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES",
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES"
+              ],
+              "stimulusId": "wh-u8-s1"
+            },
+            {
+              "id": "wh-u8-mc04",
+              "prompt": "Based on the UN admission chart, which decade saw the single largest wave of newly independent states enter the United Nations?",
+              "choices": [
+                "1955–1959 (22 new member states), surpassing every later decade",
+                "1960–1969 (44 states), led by African decolonization",
+                "1946–1954 (9 new member states), driven by European feudal collapse",
+                "1980–1989 (7 new member states), driven by early South Asian partition"
+              ],
+              "key": "B",
+              "rationale": "Seventeen African colonies gained independence in 1960 alone ('the Year of Africa'), propelling 1960–1969 to 44 new UN member states—twice the 1955–1959 total.",
+              "distractorNotes": {
+                "A": "The 1960–1969 wave (44 states) was exactly double the 1955–1959 count (22 states).",
+                "C": "Only 9 new states entered during 1946–1954, far below the 1960s surge.",
+                "D": "South Asian partition occurred in 1947, while 1980–1989 had the smallest admission count shown (7)."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s2"
+            },
+            {
+              "id": "wh-u8-mc05",
+              "prompt": "How did this rapid influx of Asian, African, and Caribbean nations transform politics inside the United Nations General Assembly after 1960?",
+              "choices": [
+                "Post-colonial states formed a majority passing anti-colonial and anti-apartheid resolutions",
+                "Newly independent states abolished the five permanent seats on the UN Security Council",
+                "Western European colonial powers expanded their voting majority in the General Assembly",
+                "The United Nations dissolved its peacekeeping and human-rights agencies in 1965"
+              ],
+              "key": "A",
+              "rationale": "With one vote per nation in the General Assembly, newly independent Afro-Asian nations formed a commanding majority pressing for rapid decolonization (UNGA Res. 1514), fairer trade terms, and sanctions against South African apartheid.",
+              "distractorNotes": {
+                "B": "The U.S., USSR, Britain, France, and China retained permanent Security Council veto power throughout the Cold War.",
+                "C": "Decolonization shifted the General Assembly numerical majority decisively toward the Global South.",
+                "D": "The UN expanded peacekeeping, refugee relief, and anti-colonial advocacy (such as Resolution 1514 in 1960)."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s2"
+            },
+            {
+              "id": "wh-u8-mc06",
+              "prompt": "Which European colonial power held onto major African colonies (Angola and Mozambique) into the 1970–1979 bar shown in the chart before revolution at home ended its empire?",
+              "choices": [
+                "Spain",
+                "Austria-Hungary",
+                "Germany",
+                "Portugal"
+              ],
+              "key": "D",
+              "rationale": "Authoritarian Portugal fought protracted colonial wars in Angola, Mozambique, and Guinea-Bissau until the 1974 Carnation Revolution in Lisbon toppled the dictatorship and brought independence in 1975.",
+              "distractorNotes": {
+                "A": "Spain had lost its vast mainland American empire in the 1820s and held only small African enclaves by 1970.",
+                "B": "Austria-Hungary possessed no African colonies and dissolved completely in 1918.",
+                "C": "Germany lost all its African colonies at the end of World War I in 1919."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s2"
+            },
+            {
+              "id": "wh-u8-mc07",
+              "prompt": "Why did Mao Zedong's Great Leap Forward (1958–1962) result in one of the deadliest famines in modern world history?",
+              "choices": [
+                "Direct invasion by Indian armies burned harvests across northern China",
+                "Private American corporations purchased and exported all Chinese wheat crops in 1959",
+                "Diverting farmers to backyard steel and false grain quotas disrupted food harvests",
+                "China dismantled rural communes to restore free-market family farming"
+              ],
+              "key": "C",
+              "rationale": "Pulling millions of peasants off fields to run inefficient backyard steel furnaces, abolishing private plots, and requisitioning grain based on inflated local production reports created catastrophic famine.",
+              "distractorNotes": {
+                "A": "The 1962 Sino-Indian border clash occurred along remote Himalayan ridges and did not cause the 1959–1961 nationwide famine.",
+                "B": "The United States maintained a strict trade embargo on Communist China throughout the 1950s.",
+                "D": "The disaster resulted from forced rapid collectivization into huge communes; family contracting began only under Deng Xiaoping after 1978."
+              },
+              "topics": [
+                "WH.8.COMMUNISM_CHINA_LAND_REFORM"
+              ],
+              "stimulusId": "wh-u8-s3"
+            },
+            {
+              "id": "wh-u8-mc08",
+              "prompt": "How did the Chinese Communist Party's path to power in 1949 differ from Vladimir Lenin's 1917 Bolshevik Revolution in Russia?",
+              "choices": [
+                "Mao rejected land redistribution and protected large aristocratic landlords",
+                "Mao mobilized rural peasant armies and land reform rather than urban workers",
+                "Lenin built his primary 1917 coalition among Siberian nomadic herders",
+                "Chinese Communists secured national power through parliamentary elections"
+              ],
+              "key": "B",
+              "rationale": "Adapting Marxism to China's overwhelmingly agrarian society, Mao Zedong organized rural peasant armies and land reform rather than relying primarily on an urban industrial proletariat.",
+              "distractorNotes": {
+                "A": "Chinese Communist land reform explicitly confiscated landlord estates to win mass peasant loyalty.",
+                "C": "The Bolsheviks seized power first in industrial urban hubs like Petrograd and Moscow.",
+                "D": "The CCP won power through decades of guerrilla warfare, the Long March, war against Japan, and civil war."
+              },
+              "topics": [
+                "WH.8.COMMUNISM_CHINA_LAND_REFORM"
+              ],
+              "stimulusId": "wh-u8-s3"
+            },
+            {
+              "id": "wh-u8-mc09",
+              "prompt": "Beyond China, how did post-1945 land-reform and state-directed economic programs operate in other newly independent or revolutionary states such as Vietnam, Iran, or India?",
+              "choices": [
+                "States redistributed elite estates or used Five-Year Plans to expand rural productivity",
+                "Newly independent Asian governments outlawed domestic farming to import all grain",
+                "Post-colonial governments returned plantations to former European colonial governors",
+                "Non-Western states adopted unregulated laissez-faire capitalism after 1950"
+              ],
+              "key": "A",
+              "rationale": "Across ideological lines—from Communist land reform in Vietnam and China to India's mixed-economy Five-Year Plans and Iran's White Revolution—states intervened heavily in land tenure and development.",
+              "distractorNotes": {
+                "B": "Securing domestic food self-sufficiency and breaking colonial landlord hierarchies were top priorities across Asia.",
+                "C": "Nationalist governments sought to end foreign control of land and strategic industries.",
+                "D": "Many post-colonial leaders—including Nehru in India, Nasser in Egypt, and the Shah's White Revolution in Iran—used state planning and land reform."
+              },
+              "topics": [
+                "WH.8.COMMUNISM_CHINA_LAND_REFORM",
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s3"
+            },
+            {
+              "id": "wh-u8-mc10",
+              "prompt": "What primary political disagreement made the 1947 partition of British India into two separate states difficult to avoid despite Mohandas Gandhi's opposition?",
+              "choices": [
+                "Indian and Pakistani leaders agreed on open frontier crossings with little refugee flight",
+                "The Indian National Congress demanded remaining a British colony until 1990",
+                "Soviet troops occupied Punjab and forced religious division across South Asia",
+                "The Muslim League feared political marginalization inside a Hindu-majority unitary India"
+              ],
+              "key": "D",
+              "rationale": "Muhammad Ali Jinnah and the All-India Muslim League insisted Muslims needed a sovereign homeland (Pakistan) rather than risk permanent minority status inside a centralized Hindu-majority Indian parliament.",
+              "distractorNotes": {
+                "A": "Sudden boundary demarcation sparked panic, ethnic cleansing, and over ten million displaced refugees.",
+                "B": "The Indian National Congress led the Quit India campaign demanding immediate complete independence.",
+                "C": "Britain hastily implemented the Radcliffe partition line as it withdrew; Soviet forces were not in India."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s4"
+            },
+            {
+              "id": "wh-u8-mc11",
+              "prompt": "Which other post-World War II territory experienced a contested partition in 1947–1948 that similarly triggered mass refugee displacement and enduring regional wars?",
+              "choices": [
+                "The unification of West and East Germany in 1990",
+                "The peaceful confederation of Canada in 1867",
+                "British Mandate Palestine (Israel's creation)",
+                "The Meiji annexation of Hokkaido in 1869"
+              ],
+              "key": "C",
+              "rationale": "Like British India, Britain's withdrawal from Mandate Palestine amid competing Zionist and Palestinian Arab nationalisms—followed by the 1947 UN Partition Plan and 1948 war—produced massive refugee displacement and lasting conflict.",
+              "distractorNotes": {
+                "A": "German reunification peacefully merged two Cold War states rather than partitioning a colony.",
+                "B": "Canadian confederation occurred eighty years earlier as a self-governing British settler dominion.",
+                "D": "Meiji expansion occurred in the nineteenth century, not during post-1945 decolonization."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s4"
+            },
+            {
+              "id": "wh-u8-mc12",
+              "prompt": "How did large post-colonial migration flows from former colonies—such as South Asians to Britain, Algerians to France, and Filipinos to the United States—reshape former imperial metropoles after 1945?",
+              "choices": [
+                "Ex-colonial migrants assimilated rapidly without keeping homeland faiths or cuisines",
+                "Migrants filled postwar labor shortages and formed multicultural urban enclaves",
+                "Former colonies cut off educational and commercial links with Europe after independence",
+                "Former imperial capitals closed their borders to residents from ex-colonies after 1945"
+              ],
+              "key": "B",
+              "rationale": "Post-1945 economic reconstruction drew large streams of South Asian, Caribbean, and North African migrants to Britain and France, maintaining enduring cultural and economic links with former imperial centers.",
+              "distractorNotes": {
+                "A": "Diaspora communities maintained mosques, temples, languages, and culinary traditions while participating in European and American civic life.",
+                "C": "Linguistic, educational, trade, and migration ties persisted strongly between metropoles and former colonies.",
+                "D": "Postwar labor shortages prompted Britain, France, and the Netherlands to recruit hundreds of thousands of workers from former colonies."
+              },
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES"
+              ],
+              "stimulusId": "wh-u8-s4"
+            },
+            {
+              "id": "wh-u8-mc13",
+              "prompt": "How did Mikhail Gorbachev's policy of glasnost (political openness) unintentionally hasten the collapse of the Soviet Union?",
+              "choices": [
+                "Relaxed censorship let nationalist movements and critics expose state failures openly",
+                "Glasnost transformed the Soviet Union into the world's largest capitalist consumer exporter",
+                "Glasnost outlawed all newspapers across Moscow and reimposed Stalinist gulags",
+                "Glasnost led the USSR to conquer Western Europe militarily in 1989"
+              ],
+              "key": "A",
+              "rationale": "Once glasnost lifted decades of censorship, suppressed ethnic nationalisms in the Baltic states, Ukraine, and the Caucasus—alongside public anger over economic stagnation and Chernobyl—mobilized openly against Communist Party rule.",
+              "distractorNotes": {
+                "B": "Economic restructuring faltered amidst supply bottlenecks and shortages rather than producing instant consumer abundance.",
+                "C": "Glasnost did the exact opposite—lifting censorship and allowing public debate over Soviet history and abuses.",
+                "D": "Gorbachev signed arms-reduction treaties with the U.S. and withdrew Soviet forces from Afghanistan and Eastern Europe."
+              },
+              "topics": [
+                "WH.8.GLOBAL_RESISTANCE_END_COLD_WAR"
+              ],
+              "stimulusId": "wh-u8-s5"
+            },
+            {
+              "id": "wh-u8-mc14",
+              "prompt": "Which grassroots labor and democratic movement in Poland during the 1980s helped spearhead the peaceful dismantling of Communist rule across Eastern Europe?",
+              "choices": [
+                "The Red Guards mobilized during the Cultural Revolution",
+                "The Shining Path guerrilla insurgency in highland Peru",
+                "The Indian National Congress led by Jawaharlal Nehru",
+                "Poland's Solidarity union led by Lech Walesa"
+              ],
+              "key": "D",
+              "rationale": "Beginning in Gdansk shipyards in 1980, Poland's independent Solidarity union survived martial law, negotiated semi-free elections in June 1989, and triggered a domino wave of peaceful revolutions across Eastern Europe.",
+              "distractorNotes": {
+                "A": "Red Guards were Maoist youth units active in China during the late 1960s, not Poland.",
+                "B": "Shining Path was a Maoist guerrilla movement operating in late-twentieth-century Peru.",
+                "C": "The Indian National Congress led South Asian independence from Britain decades earlier."
+              },
+              "topics": [
+                "WH.8.GLOBAL_RESISTANCE_END_COLD_WAR"
+              ],
+              "stimulusId": "wh-u8-s5"
+            },
+            {
+              "id": "wh-u8-mc15",
+              "prompt": "Beyond Eastern Europe, which major twentieth-century nonviolent mass movement successfully challenged institutionalized racial minority rule in South Africa, culminating in Nelson Mandela's 1994 election?",
+              "choices": [
+                "The Boxer Uprising against European treaty ports",
+                "The Meiji Restoration ending samurai feudalism",
+                "South Africa's Anti-Apartheid Movement and ANC",
+                "The Taiping Rebellion against Manchu rule in southern China"
+              ],
+              "key": "C",
+              "rationale": "Combining internal mass protests, strikes, international economic divestment, and ANC leadership under Nelson Mandela, the Anti-Apartheid Movement ended white-minority apartheid and brought multiracial democratic elections in 1994.",
+              "distractorNotes": {
+                "A": "The Boxer Uprising took place in China in 1899–1901.",
+                "B": "The Meiji Restoration transformed Japan in 1868.",
+                "D": "The Taiping Rebellion occurred in mid-nineteenth-century China, unrelated to South African apartheid."
+              },
+              "topics": [
+                "WH.8.GLOBAL_RESISTANCE_END_COLD_WAR"
+              ],
+              "stimulusId": "wh-u8-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u8-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above comparing negotiated and armed decolonization (1945–1975) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.8.DECOLONIZATION_NEW_STATES",
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain ONE specific example of NEGOTIATED decolonization in Asia OR Africa between 1945 and 1965.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete negotiated independence case accurately (e.g., India's 1947 independence led by the Indian National Congress/Gandhi/Nehru; Ghana's 1957 independence from Britain under Kwame Nkrumah's Convention People's Party; or French West Africa's peaceful transitions in 1960)."
+                    }
+                  ],
+                  "answer": "In British West Africa's Gold Coast (Ghana), Kwame Nkrumah organized mass strikes, boycotts, and electoral victories through the Convention People's Party, pressuring an economically strained Britain to negotiate peaceful independence in 1957.",
+                  "steps": [
+                    "Name a concrete negotiated independence state, its leader or party, and how pressure yielded a negotiated transfer."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE specific example of ARMED decolonization in Asia OR Africa between 1945 and 1975 and state WHY it became violent.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete armed liberation struggle and its structural cause (e.g., Algerian War [1954–1962] against France because over one million French colons/settlers opposed withdrawal; Vietnam's Viet Minh war against France [Dien Bien Phu, 1954] and later the U.S. due to Cold War containment; Kenya's Mau Mau uprising over settler highlands; or Angola/Mozambique against authoritarian Portugal)."
+                    }
+                  ],
+                  "answer": "In French Algeria (1954–1962), the National Liberation Front (FLN) waged a brutal guerrilla war because France viewed Algeria as an integral province home to over a million European settlers who fiercely resisted majority Arab-Berber independence.",
+                  "steps": [
+                    "Name the colony, the liberation movement, and the concrete settler or Cold War reason peace failed."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE enduring political OR economic challenge faced by newly independent states in Asia or Africa after winning formal sovereignty.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete post-colonial challenge (e.g., ethnic or religious divisions along arbitrary colonial borders leading to civil wars like Nigeria/Biafra or Congo; partition conflicts like India–Pakistan over Kashmir; commodity export dependency and foreign debt; or military coups undermining fragile parliaments)."
+                    }
+                  ],
+                  "answer": "Many newly independent African states inherited arbitrary colonial boundaries that divided ethnic nations while grouping rival communities inside export-dependent economies, contributing to severe post-independence civil conflicts such as the Biafran War in Nigeria and Congo crisis.",
+                  "steps": [
+                    "Connect a specific colonial legacy (borders, single-crop export structure, or partition) to a concrete post-colonial outcome.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u8-s6"
+            },
+            {
+              "id": "wh-u8-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) analyzing the global Cold War from 1945 to 1991. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.8.COLD_WAR_SUPERPOWERS_PROXIES",
+                "WH.8.GLOBAL_RESISTANCE_END_COLD_WAR"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE institutional alliance OR economic program used by EITHER the United States OR the Soviet Union to solidify its Cold War sphere of influence between 1945 and 1955.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete early Cold War institution accurately (e.g., U.S. Marshall Plan rebuilding Western Europe, Truman Doctrine aid, NATO [1949]; OR Soviet Comecon, Warsaw Pact [1955], or Eastern European satellite regimes)."
+                    }
+                  ],
+                  "answer": "The United States launched the Marshall Plan (1948), channeling over $12 billion in economic reconstruction aid to Western Europe to revitalize capitalist industry and undercut domestic communist parties.",
+                  "steps": [
+                    "Name one exact 1945–1955 alliance or economic program and state its Cold War purpose."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way a specific Cold War proxy war (such as Korea, Vietnam, Angola, or Afghanistan) affected the local society where it was fought.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete local impact (e.g., Korean War leaving the peninsula permanently divided at the 38th parallel with millions of casualties; Vietnam War causing massive civilian loss, Agent Orange ecological damage, and eventual communist reunification; or Soviet-Afghan War devastating Afghan infrastructure and strengthening mujahideen factions)."
+                    }
+                  ],
+                  "answer": "The Vietnam War (1955–1975) devastated Vietnamese agriculture and forests through heavy U.S. bombing and chemical defoliants like Agent Orange, killing millions of civilians and soldiers before culminating in communist reunification under Hanoi.",
+                  "steps": [
+                    "Name one proxy war and describe its concrete human, political, or environmental impact on the host nation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE major factor that caused the end of the Cold War and collapse of the Soviet Union between 1985 and 1991.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete cause of 1989–1991 collapse (e.g., structural stagnation of the Soviet command economy; unsustainable military spending and the costly Afghan War; Gorbachev's perestroika/glasnost exposing dissent; refusal to enforce the Brezhnev Doctrine in 1989 Eastern Europe; or nationalist independence drives in Baltic/Soviet republics)."
+                    }
+                  ],
+                  "answer": "Unsustainable military spending during the nuclear arms race and the costly war in Afghanistan crippled the stagnant Soviet command economy, prompting Gorbachev's perestroika and glasnost reforms that unleashed Eastern European and Baltic nationalist movements culminating in the USSR's 1991 dissolution.",
+                  "steps": [
+                    "Link economic/military strain and Gorbachev's political reforms directly to the 1989–1991 collapse.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "historical-thinking-and-rubrics",
+  "kind": "strategy",
+  "title": "Historical thinking skills, chronological anchors, and May 2027 rubrics",
+  "author": "ush-strategy-author",
+  "summary": "Master reference for AP® U.S. History reasoning processes (Comparison, Causation, Continuity and Change Over Time), the nine period anchor dates, and side-by-side atomic scoring criteria for SAQ (3 pts), DBQ (7 pts), and LEQ (6 pts).",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "ush-historical-thinking-and-rubrics-g1",
+      "alt": "Three-column diagram of AP U.S. History historical reasoning processes: Comparison (pair two eras, regions, or groups directly and explain why they converged or diverged); Causation (separate short-term triggers from deep roots, rank primary vs secondary causes, and trace unintended effects); CCOT Continuity and Change (anchor baseline before turning point, name what transformed and persisted, and weigh extent of change).",
+      "caption": "The three core historical reasoning processes tested across every section of AP® U.S. History."
+    }
+  ],
+  "sections": [
+    {
+      "id": "reasoning-processes",
+      "title": "The three historical reasoning processes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Memorizing dates without analytical structure produces descriptive summaries that stall at 2 or 3 points on essays. Every APUSH prompt asks you to deploy one of three core reasoning processes: Comparison, Causation, or Continuity and Change Over Time (CCOT)."
+        },
+        {
+          "type": "figure",
+          "id": "ush-historical-thinking-and-rubrics-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Nine period chronological anchor dates and watershed turning points.",
+          "head": [
+            "Period",
+            "Dates",
+            "Opening & Closing Turning Points",
+            "Core Thematic Arc"
+          ],
+          "rows": [
+            [
+              "Period 1",
+              "1491–1607",
+              "Pre-contact Indigenous diversity -> Jamestown founded",
+              "Columbian Exchange, Spanish empire, coerced labor & castas"
+            ],
+            [
+              "Period 2",
+              "1607–1754",
+              "Jamestown -> Start of Seven Years' War",
+              "Regional colonies, mercantilism, chattel slavery, Great Awakening"
+            ],
+            [
+              "Period 3",
+              "1754–1800",
+              "Seven Years' War -> Election of 1800",
+              "Imperial crisis, Revolution, Constitution, First Party System"
+            ],
+            [
+              "Period 4",
+              "1800–1848",
+              "Jefferson's election -> Seneca Falls & Guadalupe Hidalgo",
+              "Market Revolution, Jacksonian democracy, reform, King Cotton"
+            ],
+            [
+              "Period 5",
+              "1844–1877",
+              "Polk's election -> Compromise of 1877",
+              "Manifest Destiny, sectional breakdown, Civil War, Reconstruction"
+            ],
+            [
+              "Period 6",
+              "1865–1898",
+              "Civil War end -> Spanish-American War",
+              "Transcontinental West, industrial trusts, New Immigration, Populism"
+            ],
+            [
+              "Period 7",
+              "1890–1945",
+              "Wounded Knee/frontier close -> WWII end",
+              "Empire, Progressivism, WWI, 1920s, Depression/New Deal, WWII"
+            ],
+            [
+              "Period 8",
+              "1945–1980",
+              "WWII end -> Reagan elected",
+              "Cold War containment, suburbs, Civil Rights, Great Society, stagflation"
+            ],
+            [
+              "Period 9",
+              "1980–Present",
+              "Reagan conservatism -> 21st century",
+              "Supply-side politics, Cold War end, 9/11, globalization & digital shift"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubric-comparison",
+      "title": "Side-by-side SAQ, DBQ, and LEQ rubric breakdown",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Atomic 1-point rubric criteria used across all Liminal U.S. History practice assessments.",
+          "head": [
+            "Rubric Row",
+            "SAQ (3 pts)",
+            "DBQ (7 pts)",
+            "LEQ (6 pts)"
+          ],
+          "rows": [
+            [
+              "Thesis / Claim",
+              "No formal thesis; direct answers per part (a)/(b)/(c)",
+              "1 pt: Defensible claim + line of reasoning",
+              "1 pt: Defensible claim + line of reasoning"
+            ],
+            [
+              "Contextualization",
+              "Not scored separately",
+              "1 pt: Broader historical context linked to prompt",
+              "1 pt: Broader historical context linked to prompt"
+            ],
+            [
+              "Core Evidence",
+              "1 pt each for Parts (a), (b), and (c) with concrete historical explanation",
+              "2 pts: Describe 3+ docs (1) + argue with 4+ docs (1) + 1 pt Outside Evidence",
+              "2 pts: Specific named evidence (1) + argue with evidence (1)"
+            ],
+            [
+              "Sourcing / Reasoning",
+              "Embedded inside each part's task verb",
+              "1 pt: Explain HIPP relevance for at least 2 documents",
+              "1 pt: Frame argument via Comparison, Causation, or CCOT"
+            ],
+            [
+              "Complexity",
+              "Not scored separately",
+              "1 pt: Nuanced corroboration, qualification, or 7 docs / 4 HIPP effectively",
+              "1 pt: Nuanced qualification, multi-causality, or cross-period synthesis"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "trap",
+          "text": "Chasing the 1-point Complexity row before securing the far more predictable Thesis, Context, Evidence, and HIPP rows.",
+          "fix": "Lock down the first 5–6 points cleanly first. Complexity emerges naturally when you add a concise qualification paragraph ('Although federal statutes ended de jure segregation, FHA redlining preserved de facto divides...') or corroborate contrasting documents directly."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 review (1491–1607)",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 5 review (1844–1877)",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 7 review (1890–1945)",
+              "ref": "guide:review-u7"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

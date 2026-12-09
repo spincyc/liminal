@@ -1,0 +1,1834 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A",
+  "author": "psy-exam-a-author",
+  "directions": "Full-length practice examination modeled on the May 2027 redesigned AP® Psychology format: Section I has 75 four-choice multiple-choice questions (90 minutes) spanning Units 1–5 (15 per unit), and Section II has 2 free-response questions in 70 minutes (1 Article Analysis Question [AAQ, 7 points, ~25 min] and 1 Evidence-Based Question [EBQ, 7 points, ~45 min]). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "psy-pe-f1",
+      "alt": "Lateral schematic of the left cerebral hemisphere showing anterior front on the left and posterior rear on the right, labeling the Frontal Lobe, Parietal Lobe, Occipital Lobe, Temporal Lobe, Cerebellum, and Brainstem. Four circular markers appear on the cortex: Site W in the lower rear frontal lobe, Site X on the strip just in front of the central sulcus, Site Y in the upper rear temporal lobe, and Site Z at the far rear occipital pole.",
+      "caption": "Left lateral schematic of cerebral lobes and four labeled cortical sites (W, X, Y, Z).",
+      "notToScale": true
+    },
+    {
+      "id": "psy-pe-f2",
+      "alt": "Normal bell-curve distribution for a standardized intelligence test with Mean = 100 and SD = 15, showing vertical dashed lines and tick marks at 55 (−3 SD), 70 (−2 SD), 85 (−1 SD), 100 (Mean), 115 (+1 SD), 130 (+2 SD), and 145 (+3 SD). Shaded intervals show 34.1% each side of the mean (approximately 68% within ±1 SD), 13.6% between ±1 and ±2 SD (approximately 95% within 70 to 130), and 2.1% between ±2 and ±3 SD.",
+      "caption": "Standardized normal curve (Mean = 100, SD = 15) with empirical percentage intervals."
+    },
+    {
+      "id": "psy-pe-f3",
+      "alt": "Line graph of retention percent recalled (0 to 100%) across Days 0 to 28 since initial learning. Dashed Single Study Session Only drops sharply from 100% on Day 0 to 52% on Day 1, 32% on Day 4, and levels off at 18% on Day 28. Solid Spaced Retrieval spikes back near 95% after reviews on Days 1, 4, and 12 and stays high at 79% on Day 28.",
+      "caption": "Retention over 28 days comparing a single study session against spaced retrieval reviews."
+    },
+    {
+      "id": "psy-pe-f4",
+      "alt": "Two side-by-side correlation scatterplots. Study X plots Passive Scroll (0 to 6 hr/day) against Well-Being (2 to 10) with 11 points sloping sharply downward and labeled r = −0.80. Study Y plots Shoe Size (6 to 12 US) against Quiz Score (60 to 100%) with 11 scattered points showing no trend and labeled r = +0.02.",
+      "caption": "Comparison of two observational correlation scatterplots (Study X and Study Y)."
+    },
+    {
+      "id": "psy-pe-f5",
+      "alt": "Bar chart of simulated incongruent Stroop reaction time in milliseconds (mean plus or minus 1 SD, lower indicates faster performance): Quiet Reading 748 plus or minus 42 ms, 10-Min Stretching 726 plus or minus 45 ms, and 20-Min Brisk Walk 662 plus or minus 38 ms.",
+      "caption": "Simulated lab experiment: mean incongruent Stroop reaction time (±1 SD) following three acute activities."
+    },
+    {
+      "id": "psy-pe-f6",
+      "alt": "Bar chart of simulated adolescent emotion regulation scores (0 to 50 scale, mean plus or minus 1 SD) by weekday sleep duration: under 6 hours 27 plus or minus 5, 6 to 7 hours 34 plus or minus 4, and 8 to 9 hours 42 plus or minus 4.",
+      "caption": "Simulated multi-source evidence: adolescent daytime emotion regulation scores (±1 SD) by weekday sleep duration."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-pe-s1",
+      "title": "Left Cerebral Hemisphere Anatomical Schematic",
+      "text": "The diagram depicts a left lateral view of the human brain with major lobes, subcortical rear structures, and four cortical reference markers (Sites W, X, Y, and Z).",
+      "figureIds": [
+        "psy-pe-f1"
+      ]
+    },
+    {
+      "id": "psy-pe-s2",
+      "title": "Standardized Normal Distribution of Intelligence Scores",
+      "text": "A widely used adult intelligence battery is standardized to follow a normal distribution with a population mean of 100 and a standard deviation of 15.",
+      "figureIds": [
+        "psy-pe-f2"
+      ]
+    },
+    {
+      "id": "psy-pe-s3",
+      "title": "Long-Term Memory Retention Curves",
+      "text": "Cognitive psychologists tracked learners' free recall of 50 foreign-language vocabulary pairs across 28 days under two schedules: a single initial study session versus brief spaced retrieval quizzes on Days 1, 4, and 12.",
+      "figureIds": [
+        "psy-pe-f3"
+      ]
+    },
+    {
+      "id": "psy-pe-s4",
+      "title": "Observational Correlation Comparisons",
+      "text": "Behavioral science students collected paired quantitative data in two separate cross-sectional surveys: Study X examined daily passive social-media scrolling and self-rated well-being; Study Y examined shoe size and quiz percentage.",
+      "figureIds": [
+        "psy-pe-f4"
+      ]
+    },
+    {
+      "id": "psy-pe-s5",
+      "title": "Simulated Study Summary: Acute Brisk Walking and Executive Inhibition on the Stroop Task",
+      "text": "Note: This is an original simulated peer-reviewed study summary created for practice.\n\nBackground: Health and cognitive psychologists tested whether a single 20-minute bout of moderate aerobic walking temporarily improves executive attentional control compared with light stretching or quiet reading.\n\nParticipants and Sampling: Seventy-five physically healthy college students (ages 18–23, recruited through campus athletic center flyers in exchange for a $15 bookstore voucher) participated after signing written informed consent forms reviewed by the campus Institutional Review Board (IRB). Students taking stimulant medications or reporting color-vision deficiencies were screened out beforehand.\n\nProcedure and Measures: Using stratified random assignment by biological sex, 25 participants entered each of three 20-minute conditions: (1) Quiet Reading (reading neutral geography magazines while seated), (2) 10-Min Stretching plus 10 minutes seated rest, or (3) 20-Min Brisk Walk on an indoor treadmill held at 65% of estimated maximum heart rate. Five minutes after finishing their assigned activity, all participants completed a 60-trial computerized Stroop color-word task in which color names appeared in mismatched ink colors (for example, the word 'BLUE' printed in red ink). Executive attentional inhibition was operationally defined as mean reaction time in milliseconds on correctly answered incongruent Stroop trials (lower milliseconds indicate faster inhibition of automatic word reading). Research assistants administering the computer task did not know which activity condition each participant had completed. Every volunteer received a written debriefing explaining the study hypotheses.\n\nResults: Mean incongruent Stroop reaction times were 748 ms (SD = 42) after Quiet Reading, 726 ms (SD = 45) after 10-Min Stretching, and 662 ms (SD = 38) after the 20-Min Brisk Walk. The 20-Min Brisk Walk group responded significantly faster than both Quiet Reading (p = 0.001) and 10-Min Stretching (p = 0.004), whereas 10-Min Stretching and Quiet Reading did not differ significantly (p = 0.19). Accuracy remained above 94% in all three groups. The authors concluded that brief aerobic exercise boosts immediate executive control.",
+      "figureIds": [
+        "psy-pe-f5"
+      ]
+    },
+    {
+      "id": "psy-pe-s6",
+      "title": "Simulated Research Packet: Adolescent Sleep Timing, Circadian Phase, and Emotional Functioning",
+      "text": "Note: The three summaries below are original simulated research summaries created for practice.\n\nSource 1 (Multi-High-School Natural Experiment): Educational psychologists tracked 420 tenth-grade students across two matched suburban high schools over one academic year. School A kept its 7:25 AM opening bell, while School B shifted its opening bell 50 minutes later to 8:15 AM. Actigraphy wrist sensors verified that students at School B gained an average of 41 extra minutes of weekday sleep (rising from 6.6 hours to 7.3 hours), while School A students showed no change. On a validated 0–50 daytime Emotion Regulation Inventory, students sleeping 8–9 hours averaged 42 (SD = 4), those sleeping 6–7 hours averaged 34 (SD = 4), and those sleeping under 6 hours averaged 27 (SD = 5), p < 0.001. Tardiness and first-period absences dropped 24% at School B.\n\nSource 2 (Adolescent Circadian Neurobiology Lab Study): Sleep neuroscientists measured evening salivary melatonin onset (dim-light melatonin onset, DLMO) in 48 adolescents (ages 15–17) and 48 middle-aged adults (ages 38–45) kept under controlled dim light. On average, adolescents began secreting melatonin at 10:45 PM—nearly 95 minutes later than adults (9:10 PM, p < 0.001). Furthermore, fMRI scans taken after a single night of 5-hour restricted sleep showed 48% stronger amygdala reactivity to negative emotional faces and weaker functional connectivity with the medial prefrontal cortex compared with an 8.5-hour rested night.\n\nSource 3 (Evening Digital Media and Sleep-Hygiene Survey): Researchers surveyed 310 high-school juniors about bedroom habits and sleep quality. Even at schools with later 8:30 AM start times, students who kept active smartphones within reach of their beds after 11:00 PM averaged 1.1 fewer hours of sleep per night than peers who charged phones outside the bedroom (r = −0.54 between late-night notification checks and next-day focus, p < 0.001), indicating that later bells alone did not guarantee adequate sleep without supportive evening routines.",
+      "figureIds": [
+        "psy-pe-f6"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 90,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 75 multiple-choice questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-pe-mc01",
+              "prompt": "A stroke damages Site X located just anterior to the central sulcus in the left cerebral hemisphere. Which specific functional deficit is the patient most likely to experience?",
+              "choices": [
+                "Loss of primary visual acuity across both peripheral visual fields",
+                "Weakness controlling voluntary movement on the right side of the body",
+                "Failure to regulate involuntary heartbeat and basic respiratory rhythm",
+                "Complete inability to recognize spoken nouns or understand conversation"
+              ],
+              "key": "B",
+              "rationale": "Site X lies on the precentral gyrus (primary motor cortex) of the left frontal lobe, which controls contralateral voluntary movement on the right side of the body.",
+              "distractorNotes": {
+                "A": "Primary visual processing occurs at the rear of the occipital lobe (Site Z), not anterior to the central sulcus.",
+                "C": "Vital autonomic functions like breathing and heart rate are regulated by the medulla inside the brainstem.",
+                "D": "Impaired language comprehension stems from damage to left posterior temporal regions (Site Y), not the motor strip."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ],
+              "stimulusId": "psy-pe-s1"
+            },
+            {
+              "id": "psy-pe-mc02",
+              "prompt": "Following a head injury centered on Site Y in the posterior left temporal lobe, a patient speaks fluently in full sentences with normal rhythm, yet her sentences contain invented words and she cannot follow simple verbal directions. Which area was injured?",
+              "choices": [
+                "Wernicke's area",
+                "Broca's area",
+                "Occipital visual cortex",
+                "Primary somatosensory strip"
+              ],
+              "key": "A",
+              "rationale": "Site Y corresponds to Wernicke's area in the left superior posterior temporal lobe, which governs language comprehension and meaningful lexical selection.",
+              "distractorNotes": {
+                "B": "Broca's area lies in the lower left frontal lobe (Site W) and produces halting, telegraphic speech rather than fluent jargon.",
+                "C": "The visual cortex sits at the posterior occipital pole (Site Z) and handles sight rather than spoken language comprehension.",
+                "D": "The somatosensory strip runs just behind the central sulcus in the parietal lobe and processes body touch rather than word meaning."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ],
+              "stimulusId": "psy-pe-s1"
+            },
+            {
+              "id": "psy-pe-mc03",
+              "prompt": "A blindfolded gymnast maintains precise balance on a narrow beam and smoothly adjusts foot placement without conscious deliberation. Which labeled structure at the lower rear of the diagram primarily coordinates this timing and posture?",
+              "choices": [
+                "Cerebellum",
+                "Occipital lobe",
+                "Temporal lobe",
+                "Frontal lobe"
+              ],
+              "key": "A",
+              "rationale": "The cerebellum coordinates smooth, rapid motor timing, posture, equilibrium, and implicit procedural motor learning.",
+              "distractorNotes": {
+                "B": "The occipital lobe processes visual signals, which are unavailable while the gymnast is blindfolded.",
+                "C": "The temporal lobe processes audition, spoken language, and object memory rather than smooth postural calibration.",
+                "D": "The frontal lobe plans deliberate goals and executive decisions rather than fine automatic balance coordination."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ],
+              "stimulusId": "psy-pe-s1"
+            },
+            {
+              "id": "psy-pe-mc04",
+              "prompt": "At a crowded holiday reception filled with overlapping chatter, Maya focuses smoothly on her friend's voice until she instantly turns her head upon hearing someone across the room mention her own name. Which phenomenon does this illustrate?",
+              "choices": [
+                "Perceptual set rigidity",
+                "Change blindness",
+                "Sensory adaptation",
+                "Cocktail party effect"
+              ],
+              "key": "D",
+              "rationale": "The cocktail party effect demonstrates selective auditory attention paired with automatic pre-attentive monitoring for highly meaningful stimuli like one's own name.",
+              "distractorNotes": {
+                "A": "Perceptual set biases ambiguous interpretation through expectation rather than explaining involuntary orientation to one's name.",
+                "B": "Change blindness refers to failing to spot visual alterations across scenes rather than detecting personally salient speech.",
+                "C": "Sensory adaptation reduces responsiveness to unchanging background stimuli rather than capturing attention with one's own name."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc05",
+              "prompt": "When a developmental psychologist hides a ringing toy under a blanket, a 5-month-old loses interest immediately as if the toy ceased to exist, whereas an 11-month-old lifts the blanket to grab it. What milestone has the 11-month-old attained?",
+              "choices": [
+                "Abstract hypothetical deduction",
+                "Conservation of continuous mass",
+                "Object permanence",
+                "Postconventional moral reasoning"
+              ],
+              "key": "C",
+              "rationale": "Object permanence—the understanding that objects continue to exist even when hidden from view—typically emerges around 8 months during Piaget's sensorimotor stage.",
+              "distractorNotes": {
+                "A": "Hypothetical-deductive reasoning emerges much later during Piaget's formal operational stage in adolescence.",
+                "B": "Conservation develops during the concrete operational stage (~ages 7–11), well after infancy.",
+                "D": "Kohlberg's postconventional morality concerns universal ethical principles in adolescence or adulthood."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-pe-mc06",
+              "prompt": "Participants paid $1 to tell the next volunteer that an intensely boring peg-turning task was 'really enjoyable' later rated the task far more positively than participants paid $20 to say the exact same thing. Which theory explains why the $1 group shifted their genuine attitude?",
+              "choices": [
+                "Schachter-Singer two-factor emotion theory",
+                "Social facilitation theory",
+                "Operant positive reinforcement theory",
+                "Cognitive dissonance theory"
+              ],
+              "key": "D",
+              "rationale": "With insufficient external justification ($1), lying created uncomfortable cognitive dissonance that participants resolved by convincing themselves the task truly was enjoyable.",
+              "distractorNotes": {
+                "A": "Two-factor theory models labeling physiological arousal rather than resolving inconsistency between paid behavior and private attitudes.",
+                "B": "Social facilitation deals with audience arousal boosting well-learned tasks rather than insufficient justification for counterattitudinal speech.",
+                "C": "Pure reinforcement would predict higher ratings from the $20 group receiving the larger cash reward—the exact opposite of Festinger and Carlsmith's finding."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc07",
+              "prompt": "When notified of an unexpected rent increase, Andre evaluates whether the rent hike threatens his budget (determining it does) and then assesses whether he has enough savings or roommate options to handle it. According to Richard Lazarus, what are these two cognitive steps called?",
+              "choices": [
+                "Diathesis activation followed by comorbidity",
+                "Primary appraisal followed by secondary appraisal",
+                "Emotion-focused avoidance followed by repression",
+                "Alarm mobilization followed by physiological exhaustion"
+              ],
+              "key": "B",
+              "rationale": "Lazarus's cognitive appraisal model distinguishes primary appraisal (judging whether an event is a threat, harm, or challenge) from secondary appraisal (evaluating one's resources to cope).",
+              "distractorNotes": {
+                "A": "Diathesis and comorbidity belong to clinical disorder etiology rather than transactional stress appraisal.",
+                "C": "Avoidance and repression are coping or defense responses occurring after threat evaluation, not the two appraisal stages.",
+                "D": "Alarm and exhaustion are bodily stages in Hans Selye's GAS model rather than Lazarus's cognitive evaluation steps."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ]
+            },
+            {
+              "id": "psy-pe-mc08",
+              "prompt": "Adoption studies find that adopted children's scores on an extraversion inventory correlate much more strongly with their biological parents' scores (r = +0.44) than with their adoptive parents' scores (r = +0.07). What conclusion does this evidence support?",
+              "choices": [
+                "Extraversion is determined strictly by random prenatal chance alone",
+                "Genetic inheritance explains substantial variance in extraversion",
+                "Adoptive parenting styles have no effect on children's manners or values",
+                "Shared home environments override inherited personality dispositions"
+              ],
+              "key": "B",
+              "rationale": "Greater resemblance to biological relatives raised apart than to adoptive relatives sharing the home highlights genetic influences on personality traits.",
+              "distractorNotes": {
+                "A": "A +0.44 correlation with biological parents who did not raise the child points specifically to shared genetic inheritance.",
+                "C": "Low correlation on one temperament trait does not imply parents have zero influence on attitudes, habits, or social values.",
+                "D": "If shared home environment dominated, children would resemble their adoptive parents far more closely than biological parents."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc09",
+              "prompt": "A hiring manager meets a quiet, bookish applicant wearing round spectacles and immediately guesses the applicant is a university librarian rather than a retail sales clerk—ignoring that retail clerks outnumber librarians by more than 20 to 1. Which cognitive shortcut caused this base-rate error?",
+              "choices": [
+                "Representativeness heuristic",
+                "Availability heuristic",
+                "Hindsight bias",
+                "Sunk-cost fallacy"
+              ],
+              "key": "A",
+              "rationale": "The representativeness heuristic judges likelihood by how closely an individual matches a mental prototype while neglecting statistical base rates.",
+              "distractorNotes": {
+                "B": "Availability relies on ease of recalling vivid instances rather than matching a person's traits against an occupational stereotype.",
+                "C": "Hindsight bias occurs after an outcome is known ('I knew it all along'), not during an initial probability estimate.",
+                "D": "The sunk-cost fallacy persists in a losing venture because of prior unrecoverable investments."
+              },
+              "topics": [
+                "PSY.2.PROBLEM_SOLVING_BIASES"
+              ]
+            },
+            {
+              "id": "psy-pe-mc10",
+              "prompt": "In Harry Harlow's classic rhesus monkey attachment research, infant monkeys raised with both a bare wire surrogate holding a milk bottle and a soft cloth surrogate with no milk spent nearly all their time clinging to the cloth surrogate—especially when frightened. What principle did this establish?",
+              "choices": [
+                "Classical conditioning to milk bottles fully explains caregiver bonding",
+                "Contact comfort outweighs simple feeding in forming infant attachment",
+                "Authoritative verbal rules create attachment in nonhuman primates",
+                "Imprinting occurs strictly within the first ten minutes of primate birth"
+              ],
+              "key": "B",
+              "rationale": "Harlow demonstrated that secure bodily warmth and soothing touch (contact comfort) is a primary foundation of mammalian attachment rather than nourishment alone.",
+              "distractorNotes": {
+                "A": "Harlow specifically refuted drive-reduction feeding theories by showing infants preferred soft warmth even without food.",
+                "C": "Infant monkeys relied on tactile warmth and security rather than verbal parenting rules.",
+                "D": "Rigid critical-period imprinting characterizes precocial birds like ducklings rather than primate attachment."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-pe-mc11",
+              "prompt": "In Solomon Asch's line-length conformity paradigm, participants often gave an obviously incorrect answer when seated with five unanimous confederates, yet error rates plunged dramatically whenever even ONE confederate agreed with the participant's true perception. What principle does this reveal?",
+              "choices": [
+                "Breaking group unanimity sharply reduces normative social pressure",
+                "Participants suffered optical illusions caused by dim testing rooms",
+                "Larger groups beyond three people never increase conformity at all",
+                "Participants conformed solely because they trusted confederates' math degrees"
+              ],
+              "key": "A",
+              "rationale": "Unanimity drives normative social influence; having even a single dissenting ally shatters consensus and makes resisting group pressure far easier.",
+              "distractorNotes": {
+                "B": "Control participants judging lines alone were virtually 100% accurate, proving visual perception was clear.",
+                "C": "Conformity climbs rapidly up to 3–4 unanimous confederates before plateauing.",
+                "D": "The visual task was unambiguous, so conformity stemmed largely from normative pressure to avoid standing out alone."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-pe-mc12",
+              "prompt": "Six months after winning a large lottery prize, a winner reports nearly the same day-to-day happiness level she felt before winning, because her expectations rose to match her new lifestyle. Which phenomenon explains this return toward baseline well-being?",
+              "choices": [
+                "Hedonic adaptation (adaptation-level phenomenon)",
+                "Post-traumatic resilience rebound",
+                "Broaden-and-build upward spiral",
+                "Explanatory pessimism bias"
+              ],
+              "key": "A",
+              "rationale": "Hedonic adaptation (the adaptation-level phenomenon) describes how people quickly adjust to positive or negative life changes, resetting their neutral reference point back toward baseline happiness.",
+              "distractorNotes": {
+                "B": "Post-traumatic growth follows severe adversity rather than returning to baseline after sudden wealth.",
+                "C": "Fredrickson's broaden-and-build theory explains how positive emotions expand attention and build lasting personal resources.",
+                "D": "Pessimistic explanatory style attributes setbacks to internal, stable, global causes rather than explaining baseline return after good fortune."
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc13",
+              "prompt": "Using the normal distribution graph (mean = 100, SD = 15), approximately what percentage of test-takers score between 100 and 130?",
+              "choices": [
+                "13.6%",
+                "15.9%",
+                "34.1%",
+                "47.7%"
+              ],
+              "key": "D",
+              "rationale": "Adding the two shaded regions above the mean (100–115 = 34.1% and 115–130 = 13.6%) yields 34.1% + 13.6% = 47.7%.",
+              "distractorNotes": {
+                "A": "Covers only the single upper band between 115 and 130, omitting the 34.1% between 100 and 115.",
+                "B": "Covers the upper tail above 115 (+1 SD) rather than the central-to-upper interval from 100 to 130.",
+                "C": "Covers only the single interval from 100 to 115 (+1 SD) and omits the 13.6% band between 115 and 130."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ],
+              "stimulusId": "psy-pe-s2"
+            },
+            {
+              "id": "psy-pe-mc14",
+              "prompt": "A student obtains an intelligence score of 130 on the standardized scale shown in the graph. What is this student's z-score, and roughly what percentage of the standardization sample scored higher than 130?",
+              "choices": [
+                "z = +2.0; approximately 13.6%",
+                "z = +3.0; approximately 0.1%",
+                "z = +2.0; approximately 2.3%",
+                "z = +1.0; approximately 15.9%"
+              ],
+              "key": "C",
+              "rationale": "z = (130 − 100) / 15 = +2.0. Because roughly 95.4% falls within ±2 SD (70–130), half of the remaining 4.6%—about 2.3%—falls above 130.",
+              "distractorNotes": {
+                "A": "13.6% lies between 115 and 130; only the small upper tail above +2 SD (~2.3%) exceeds 130.",
+                "B": "Corresponds to a score of 145 (+3 SD) rather than 130 (+2 SD).",
+                "D": "Corresponds to a score of 115 (+1 SD) rather than 130 (+2 SD above the mean of 100)."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ],
+              "stimulusId": "psy-pe-s2"
+            },
+            {
+              "id": "psy-pe-mc15",
+              "prompt": "Why do test publishers periodically re-norm standardized intelligence tests on fresh representative cohorts every decade to keep the population average anchored at 100?",
+              "choices": [
+                "To adjust for the Flynn effect of gradually rising raw performance across generations",
+                "Because the normal bell curve becomes skewed whenever sample sizes exceed 1,000",
+                "Because individual test-takers lose 15 points of crystallized intelligence every year",
+                "To reduce test-retest reliability so scores vary unpredictably across sessions"
+              ],
+              "key": "A",
+              "rationale": "The Flynn effect documents steady decade-by-decade increases in average raw IQ performance worldwide, requiring periodic re-standardization to keep the mean centered at 100.",
+              "distractorNotes": {
+                "B": "Large representative samples make normal approximations more stable rather than skewing the distribution.",
+                "C": "Crystallized intelligence remains stable or increases through adulthood; re-norming tracks generational cohort shifts.",
+                "D": "Test publishers strive to preserve high reliability rather than introduce random variability."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ],
+              "stimulusId": "psy-pe-s2"
+            },
+            {
+              "id": "psy-pe-mc16",
+              "prompt": "After finishing a stressful public speech, a presenter takes slow deep breaths; his heart rate slows, his palms dry, and normal stomach digestion resumes. Which division of the peripheral nervous system orchestrates this recovery?",
+              "choices": [
+                "Parasympathetic nervous system",
+                "Sympathetic nervous system",
+                "Somatic voluntary motor division",
+                "Hypothalamic-pituitary stress cascade"
+              ],
+              "key": "A",
+              "rationale": "The parasympathetic division conserves and restores bodily energy after stress, decelerating heart rate and reactivating digestive activity.",
+              "distractorNotes": {
+                "B": "The sympathetic division drives emergency arousal (faster heart rate, inhibited digestion) rather than restful recovery.",
+                "C": "The somatic division controls skeletal muscles rather than involuntary cardiac deceleration and digestive restoration.",
+                "D": "The HPA stress axis prolongs cortisol release under threat rather than inducing rest-and-digest recovery."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc17",
+              "prompt": "Around 4 to 6 months of age, infants spontaneously produce repetitive consonant-vowel syllables like 'ba-ba' and 'da-da' across every spoken language—even including sounds absent from their parents' native tongue. What stage of language development is this?",
+              "choices": [
+                "One-word holophrastic stage",
+                "Two-word telegraphic stage",
+                "Babbling stage",
+                "Overregularization grammar stage"
+              ],
+              "key": "C",
+              "rationale": "During the babbling stage (beginning around 4 months), infants experiment with a universal repertoire of phonemes before narrowing toward their household language around 10 months.",
+              "distractorNotes": {
+                "A": "Meaningful single words typically emerge around 12 months rather than 4–6 months.",
+                "B": "Telegraphic two-word combinations (such as 'more milk') begin near 18–24 months.",
+                "D": "Overregularization of past-tense or plural morphemes appears in early preschool years (~ages 2.5–4)."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc18",
+              "prompt": "Members of an undergraduate robotics club view their own teammates as richly diverse individuals with distinct talents, yet casually assume all members of the rival debate club 'think and act exactly alike.' Which intergroup cognitive bias does this illustrate?",
+              "choices": [
+                "Mere exposure effect",
+                "Social trap dilemma",
+                "Out-group homogeneity bias",
+                "Altruistic empathy gap"
+              ],
+              "key": "C",
+              "rationale": "Out-group homogeneity bias is the tendency to perceive members of an out-group as far more uniform and interchangeable than members of one's own in-group.",
+              "distractorNotes": {
+                "A": "Mere exposure increases liking for familiar stimuli over repeated contact rather than homogenizing an out-group.",
+                "B": "A social trap arises when self-interested short-term choices harm everyone long term, not when stereotyping rival group variety.",
+                "D": "Empathy gaps deal with misjudging emotional states rather than perceiving out-group members as interchangeable."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-pe-mc19",
+              "prompt": "In David Rosenhan's classic 1973 hospital observation study, mentally healthy pseudopatients who briefly reported hearing a single hollow voice ('thud') were admitted with schizophrenia diagnoses and subsequently had ordinary note-taking recorded in charts as 'writing behavior' symptoms. What major risk of diagnostic labeling did this illustrate?",
+              "choices": [
+                "Standardized DSM criteria guarantee 100% inter-rater reliability in every clinic",
+                "Confidentiality laws forbid clinicians from keeping written treatment notes",
+                "Psychological disorders have zero biological or neurological correlates",
+                "Diagnostic labels can create confirmatory bias that distorts interpretation of normal actions"
+              ],
+              "key": "D",
+              "rationale": "Once a severe diagnostic label was applied, staff schemas interpreted completely normal behaviors through confirmation bias as further proof of pathology.",
+              "distractorNotes": {
+                "A": "Rosenhan's findings actually prompted reforms to make diagnostic criteria more explicit and reliable in later DSM editions.",
+                "B": "Clinicians keep confidential clinical records routinely; the issue was misinterpreting ordinary behaviors through a diagnostic label.",
+                "C": "Rosenhan's study critiqued institutional diagnostic bias and labeling, not the existence of neurobiological factors in true disorders."
+              },
+              "topics": [
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc20",
+              "prompt": "A novel prescription medication fits cleanly into postsynaptic acetylcholine receptors and blocks naturally released acetylcholine from binding, temporarily relaxing muscles during surgery. How is this medication classified?",
+              "choices": [
+                "Serotonin reuptake inhibitor",
+                "GABA depolarizing enhancer",
+                "Acetylcholine antagonist",
+                "Acetylcholine agonist"
+              ],
+              "key": "C",
+              "rationale": "An antagonist binds to a neurotransmitter's receptor site without activating it, preventing the natural neurotransmitter from producing its normal postsynaptic response.",
+              "distractorNotes": {
+                "A": "Reuptake inhibitors prolong synaptic neurotransmitter presence rather than blocking acetylcholine receptors at neuromuscular junctions.",
+                "B": "GABA is the brain's main inhibitory messenger and hyperpolarizes neurons rather than depolarizing muscle junctions.",
+                "D": "An agonist mimics or enhances a neurotransmitter's postsynaptic effect rather than blocking receptor binding."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc21",
+              "prompt": "When asked to remember the 12-letter string 'FBICIAUSANAS,' participants recall far more letters when they mentally group it into 'FBI – CIA – USA – NAS.' Which working-memory strategy expands effective short-term span here?",
+              "choices": [
+                "Acoustic rote repetition alone",
+                "Retrograde memory consolidation",
+                "Chunking into meaningful units",
+                "Automatic implicit priming"
+              ],
+              "key": "C",
+              "rationale": "Chunking organizes individual bits of information into familiar, meaningful clusters, allowing limited working memory capacity to hold far more raw items.",
+              "distractorNotes": {
+                "A": "Repeating twelve disconnected letters aloud exceeds typical short-term span (~7 ± 2) unless grouped meaningfully.",
+                "B": "Retrograde refers to amnesia for past events before trauma rather than grouping items in working memory.",
+                "D": "Implicit priming operates unconsciously rather than intentionally bundling strings into familiar acronyms."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE"
+              ]
+            },
+            {
+              "id": "psy-pe-mc22",
+              "prompt": "Whenever a teenager puts on noise-canceling headphones on a crowded commuter bus, the irritating roar of the engine vanishes immediately, and he puts on the headphones on every subsequent commute. Which operant contingency strengthened his headphone habit?",
+              "choices": [
+                "Classical extinction",
+                "Negative reinforcement",
+                "Positive punishment",
+                "Negative punishment"
+              ],
+              "key": "B",
+              "rationale": "Removing an unpleasant stimulus (engine roar) immediately after a behavior increases the future frequency of that behavior—the exact definition of negative reinforcement.",
+              "distractorNotes": {
+                "A": "Extinction weakens an involuntary conditioned response by presenting the CS without the UCS.",
+                "C": "Positive punishment adds an aversive stimulus to weaken a behavior, whereas wearing headphones increased.",
+                "D": "Negative punishment takes away a desirable item to decrease a behavior, whereas removing loud noise increased headphone use."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc23",
+              "prompt": "In Carl Rogers's humanistic theory of personality, what three therapeutic conditions foster psychological growth and congruence between a person's real self and ideal self?",
+              "choices": [
+                "Token economies, aversive pairing, and ratio schedules",
+                "Factor analysis, twin concordance, and lexical trait ratings",
+                "Genuineness, acceptance (unconditional positive regard), and empathy",
+                "Free association, dream interpretation, and unconscious transference"
+              ],
+              "key": "C",
+              "rationale": "Rogers proposed that a growth-promoting climate requires genuineness (openness), unconditional positive regard (nonjudgmental acceptance), and accurate empathic listening.",
+              "distractorNotes": {
+                "A": "These are operant and classical behavioral techniques rather than humanistic growth conditions.",
+                "B": "These research methods belong to biological and trait approaches (such as Big Five factor analysis).",
+                "D": "These three methods belong to Sigmund Freud's psychoanalytic perspective rather than Rogers's person-centered humanism."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc24",
+              "prompt": "Three months after surviving a severe highway pileup, a driver suffers intrusive nightmares of screeching brakes, avoids driving near highways, feels chronically on edge, and startles violently at sudden horn honks. Which disorder matches these four symptom clusters?",
+              "choices": [
+                "Persistent depressive disorder",
+                "Post-traumatic stress disorder (PTSD)",
+                "Obsessive-compulsive disorder",
+                "Somatic symptom disorder"
+              ],
+              "key": "B",
+              "rationale": "PTSD involves four hallmark clusters lasting more than one month after trauma: intrusive re-experiencing, avoidance of trauma reminders, negative mood/cognition shifts, and hyperarousal.",
+              "distractorNotes": {
+                "A": "Persistent depressive disorder involves chronic low mood for at least two years without trauma re-experiencing or startle hyperarousal.",
+                "C": "OCD centers on intrusive obsessions paired with neutralizing compulsions rather than trauma-linked flashbacks and hypervigilance.",
+                "D": "Somatic symptom disorder centers on distressing physical complaints and excessive health worry rather than trauma intrusions."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-pe-mc25",
+              "prompt": "According to the forgetting-curve graph, by how many percentage points does retention at Day 28 under spaced retrieval exceed retention after a single study session?",
+              "choices": [
+                "18 percentage points",
+                "48 percentage points",
+                "52 percentage points",
+                "61 percentage points"
+              ],
+              "key": "D",
+              "rationale": "At Day 28, spaced retrieval retains 79% compared with 18% for a single session, an advantage of 79 − 18 = 61 percentage points.",
+              "distractorNotes": {
+                "A": "Reports only the Day 28 single-session retention value without comparing it to spaced retrieval.",
+                "B": "Measures the Day 1 initial drop after a single session (100 − 52) rather than the Day 28 group difference.",
+                "C": "Reports the Day 1 single-session retention level rather than the Day 28 gap between curves."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ],
+              "stimulusId": "psy-pe-s3"
+            },
+            {
+              "id": "psy-pe-mc26",
+              "prompt": "Looking closely at the Single Study Session Only curve, during which time interval is the rate of forgetting steepest?",
+              "choices": [
+                "Between Day 21 and Day 28 at the end of the four-week period",
+                "Between Day 14 and Day 21 after the memory has stabilized",
+                "Equally fast at a constant straight-line rate across all 28 days",
+                "Between Day 0 and Day 1 immediately after initial learning"
+              ],
+              "key": "D",
+              "rationale": "Ebbinghaus's forgetting curve demonstrates rapid initial forgetting (100% down to 52% within the first 24 hours), followed by a slow, shallow asymptote.",
+              "distractorNotes": {
+                "A": "Retention falls by just 1 percentage point (19% to 18%) during the final week.",
+                "B": "Retention drops by only 2 percentage points (21% to 19%) between Day 14 and Day 21.",
+                "C": "The forgetting curve is sharply nonlinear—dropping 48 points on Day 1 and leveling off afterward."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ],
+              "stimulusId": "psy-pe-s3"
+            },
+            {
+              "id": "psy-pe-mc27",
+              "prompt": "Which memory principle explains why the spaced-retrieval curve rises sharply back above 90% on Days 1, 4, and 12 and decays much more slowly after each review?",
+              "choices": [
+                "Iconic sensory persistence locks visual textbook pages in place for four weeks",
+                "Distributed practice and retrieval-induced consolidation strengthen long-term traces",
+                "Maintenance rehearsal alone guarantees permanent storage after a single cramming night",
+                "Proactive interference increases retention by blending old and new test items"
+              ],
+              "key": "B",
+              "rationale": "Each effortful spaced retrieval strengthens synaptic consolidation and creates varied contextual cues, flattening the subsequent forgetting slope (spacing + testing effects).",
+              "distractorNotes": {
+                "A": "Iconic sensory memory lasts less than half a second and cannot support multi-week retention.",
+                "C": "The single-session curve drops to 18% by Day 28, refuting the claim that massed maintenance rehearsal yields durable memory.",
+                "D": "Proactive interference disrupts recall of new material rather than strengthening retrieval over time."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE"
+              ],
+              "stimulusId": "psy-pe-s3"
+            },
+            {
+              "id": "psy-pe-mc28",
+              "prompt": "A commuter stares intently at a bright green exit sign for 45 seconds and then looks at a blank white wall, immediately perceiving a faint red rectangular afterimage. Which theory of color vision directly explains this phenomenon?",
+              "choices": [
+                "Place theory of pitch",
+                "Young-Helmholtz trichromatic theory",
+                "Gate-control pain theory",
+                "Opponent-process theory"
+              ],
+              "key": "D",
+              "rationale": "Opponent-process theory states that retinal ganglion and thalamic neurons code color in opposing pairs (red–green, blue–yellow, black–white); fatiguing green triggers a rebound red afterimage.",
+              "distractorNotes": {
+                "A": "Place theory describes how high-frequency sound waves vibrate specific locations along the cochlear basilar membrane.",
+                "B": "Trichromatic theory explains color mixing via three cone types (red, green, blue) but does not by itself explain rebound complementary afterimages.",
+                "C": "Gate-control theory models spinal modulation of pain signals rather than chromatic visual afterimages."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc29",
+              "prompt": "Four hours after eating a new spicy mango salsa, a diner develops severe viral stomach flu and vomits. Months later, the diner feels nauseated merely smelling mango salsa—yet feels zero nausea toward the restaurant's bright neon sign or loud music heard at the same meal. Which concept explains why illness linked selectively to taste?",
+              "choices": [
+                "Instantaneous insight problem solving",
+                "Continuous ratio operant punishment",
+                "Biological preparedness in conditioned taste aversion",
+                "Vicarious social modeling"
+              ],
+              "key": "C",
+              "rationale": "Garcia and Koelling demonstrated biological preparedness: organisms are evolutionarily predisposed to associate internal nausea with taste or smell cues even after long delays, rather than audiovisual cues.",
+              "distractorNotes": {
+                "A": "Insight is sudden conscious realization of a cognitive puzzle solution rather than visceral nausea to a flavor.",
+                "B": "Taste aversion forms involuntarily in a single trial across hours of delay, violating standard immediate operant contingency rules.",
+                "D": "The diner experienced direct gastrointestinal illness rather than observing another person get sick."
+              },
+              "topics": [
+                "PSY.3.OBSERVATIONAL_COGNITIVE_LEARNING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc30",
+              "prompt": "According to the Schachter-Singer two-factor theory of emotion, what two ingredients must combine before a person consciously experiences a specific emotion such as fear or excitement?",
+              "choices": [
+                "An automatic facial expression followed strictly by parasympathetic slowing",
+                "Simultaneous independent cortical emotion and bodily response without appraisal",
+                "Unconscious childhood conflict paired with an approach-avoidance dilemma",
+                "General physiological arousal plus a cognitive label drawn from the situation"
+              ],
+              "key": "D",
+              "rationale": "Schachter-Singer proposed that physiological arousal is largely similar across intense emotions; conscious emotional experience requires cognitively labeling that arousal using environmental cues.",
+              "distractorNotes": {
+                "A": "The facial-feedback hypothesis links muscle posture to feeling, and parasympathetic slowing calms rather than differentiates arousal.",
+                "B": "Simultaneous independent emotion and physiological arousal is the Cannon-Bard theory, not Schachter-Singer.",
+                "C": "Psychodynamic conflict and motivational approach-avoidance models do not define the two-factor theory of emotion."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ]
+            },
+            {
+              "id": "psy-pe-mc31",
+              "prompt": "In a psychotherapy outcome pilot, six clients with depression record post-treatment symptom ratings of 10, 14, 16, 18, 22, and 28. What is the median rating of this group?",
+              "choices": [
+                "16",
+                "17",
+                "18",
+                "19"
+              ],
+              "key": "B",
+              "rationale": "For six ordered ratings (10, 14, 16, 18, 22, 28), the median is the mean of the 3rd and 4th values: (16 + 18) / 2 = 17.",
+              "distractorNotes": {
+                "A": "Selects only the third ordered value instead of averaging the two middle values (16 and 18) of an even-numbered sample.",
+                "C": "Computes the arithmetic mean (108 / 6 = 18) rather than the median of the six ordered ratings.",
+                "D": "Computes the midpoint of the extremes (10 + 28)/2 rather than the median of the two center observations."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT"
+              ]
+            },
+            {
+              "id": "psy-pe-mc32",
+              "prompt": "From an evolutionary psychology perspective, why do infants across diverse human cultures quickly develop wariness of steep drop-offs and venomous snakes while showing little innate fear of electrical outlets?",
+              "choices": [
+                "Electrical outlets emit ultrasonic waves that calm the infant amygdala",
+                "Infants cannot visually resolve wall outlets until middle childhood",
+                "Ancestral survival pressures favored rapid learning of ancient physical hazards",
+                "Modern infants inherit explicit cultural memories of recent household accidents"
+              ],
+              "key": "C",
+              "rationale": "Evolutionary psychology argues that natural selection favored behavioral predispositions that solved recurring ancestral survival threats like heights and venomous animals.",
+              "distractorNotes": {
+                "A": "Electrical outlets are simply evolutionarily novel; humans lack evolved innate fear templates for modern inventions.",
+                "B": "Infants can easily see and reach for wall outlets, which is precisely why parents install safety covers.",
+                "D": "Learned cultural memories from one generation are not biologically inherited in DNA across generations."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc33",
+              "prompt": "When viewing an array of alternating columns of circles and squares spaced closely within columns but widely across rows, viewers effortlessly perceive vertical columns rather than horizontal rows. Which Gestalt organizing principles govern this perception?",
+              "choices": [
+                "Figure-ground reversal and convergence",
+                "Closure and interposition",
+                "Relative size and texture gradient",
+                "Proximity and similarity"
+              ],
+              "key": "D",
+              "rationale": "Gestalt principles of proximity (elements close together group together) and similarity (like shapes group together) organize the array into vertical columns.",
+              "distractorNotes": {
+                "A": "Convergence is a binocular depth cue, and no reversible figure-ground illusion is described.",
+                "B": "Closure fills incomplete contours, and interposition judges depth by overlapping objects—neither explains column grouping here.",
+                "C": "Relative size and texture gradient are monocular distance cues rather than 2D grouping rules."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc34",
+              "prompt": "In the false-belief task, a 3-year-old watches Sally place a marble in a basket and leave the room; Anne then moves the marble to a box. When asked where Sally will look upon returning, the 3-year-old points to the box, whereas a 5-year-old points to the basket. What cognitive capacity has the 5-year-old developed?",
+              "choices": [
+                "Sensorimotor assimilation",
+                "Habituation preference",
+                "Theory of mind",
+                "Egocentric animism"
+              ],
+              "key": "C",
+              "rationale": "Theory of mind is the understanding that other people hold mental states, knowledge, and beliefs different from one's own—including mistaken beliefs.",
+              "distractorNotes": {
+                "A": "Passing false-belief tasks reflects mental perspective-taking in early childhood, not infant sensory reflexes.",
+                "B": "Habituation is decreased visual attention to repeated stimuli in infancy rather than inferring another person's false belief.",
+                "D": "Egocentrism causes the 3-year-old to assume Sally knows what the child knows; overcoming it shows theory of mind."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-pe-mc35",
+              "prompt": "A charity fundraiser first asks a homeowner to donate $500; when the homeowner refuses, the fundraiser immediately asks for a modest $15 donation, which the homeowner agrees to give. Which compliance tactic succeeded?",
+              "choices": [
+                "Lowball commitment tactic",
+                "Informational conformity",
+                "Foot-in-the-door technique",
+                "Door-in-the-face technique"
+              ],
+              "key": "D",
+              "rationale": "The door-in-the-face technique opens with an extreme request expected to be rejected, then retreats to a smaller target request, leveraging the reciprocity norm of mutual concession.",
+              "distractorNotes": {
+                "A": "Lowballing secures agreement to an attractive deal before revealing hidden extra costs afterward.",
+                "B": "Informational conformity copies others' behavior in ambiguous situations to figure out what is factually right.",
+                "C": "Foot-in-the-door starts with a small request first and then escalates to a much larger request."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc36",
+              "prompt": "Facing a looming calculus exam she feels unprepared for, Tessa creates a daily problem schedule and visits her instructor's office hours, whereas her classmate listens to calming music and chats with friends to steady his nerves before studying. How do their coping strategies differ?",
+              "choices": [
+                "Both students display learned helplessness avoiding personal responsibility",
+                "Tessa displays Type A hostility; her classmate displays dissociative amnesia",
+                "Tessa uses problem-focused coping; her classmate uses emotion-focused coping",
+                "Tessa uses emotion-focused coping; her classmate uses problem-focused coping"
+              ],
+              "key": "C",
+              "rationale": "Problem-focused coping targets the root stressor directly (making a schedule, seeking tutoring), whereas emotion-focused coping aims to reduce distress when regulating emotional reactions.",
+              "distractorNotes": {
+                "A": "Both students actively manage the stressor constructively rather than giving up passively.",
+                "B": "Structured planning is healthy problem-focused coping, and listening to music is normal emotion regulation.",
+                "D": "Reverses the two coping styles: directly addressing the study deficit is problem-focused, while regulating distress is emotion-focused."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ]
+            },
+            {
+              "id": "psy-pe-mc37",
+              "prompt": "Which endocrine structure is known as the 'master gland' because it secretes tropic hormones regulated by the hypothalamus to control the thyroid, adrenal cortex, and gonads?",
+              "choices": [
+                "Thalamus",
+                "Pancreas",
+                "Pituitary gland",
+                "Pineal gland"
+              ],
+              "key": "C",
+              "rationale": "Controlled by the hypothalamus, the pituitary gland releases growth hormone and tropic hormones that regulate multiple peripheral endocrine glands.",
+              "distractorNotes": {
+                "A": "The thalamus is a brain sensory relay station, not an endocrine gland secreting tropic hormones.",
+                "B": "The pancreas regulates blood glucose via insulin and glucagon rather than orchestrating other endocrine organs.",
+                "D": "The pineal gland secretes melatonin for circadian sleep rhythms rather than directing other endocrine glands."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc38",
+              "prompt": "A nutrition blogger convinced that skipping breakfast ruins focus searches online exclusively for testimonials praising hearty breakfasts and dismisses randomized clinical trials finding no cognitive deficit. Which bias is evident?",
+              "choices": [
+                "Confirmation bias",
+                "Divergent creativity",
+                "Functional fixedness",
+                "Algorithmic reasoning"
+              ],
+              "key": "A",
+              "rationale": "Confirmation bias is the tendency to search for, interpret, and remember information in ways that confirm preexisting hypotheses while ignoring disconfirming evidence.",
+              "distractorNotes": {
+                "B": "Divergent thinking explores multiple novel perspectives rather than filtering evidence to protect one preexisting belief.",
+                "C": "Functional fixedness limits using physical objects in unconventional ways rather than selectively gathering supportive articles.",
+                "D": "An algorithm applies a step-by-step formal rule guaranteed to yield a valid result without cherry-picking."
+              },
+              "topics": [
+                "PSY.2.PROBLEM_SOLVING_BIASES"
+              ]
+            },
+            {
+              "id": "psy-pe-mc39",
+              "prompt": "According to Erik Erikson's psychosocial stages, a 78-year-old retired teacher who reflects on her career and family with deep peace and acceptance rather than bitterness has successfully navigated which life-stage crisis?",
+              "choices": [
+                "Generativity versus stagnation",
+                "Integrity versus despair",
+                "Intimacy versus isolation",
+                "Industry versus inferiority"
+              ],
+              "key": "B",
+              "rationale": "Erikson's eighth stage (late adulthood) centers on Integrity vs. Despair—evaluating one's life as meaningful and coherent rather than filled with regret.",
+              "distractorNotes": {
+                "A": "Generativity versus stagnation is the middle-adulthood challenge of contributing to future generations.",
+                "C": "Intimacy versus isolation occurs primarily in young adulthood when building close romantic and social commitments.",
+                "D": "Industry versus inferiority occurs during elementary school years as children master academic and practical skills."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-pe-mc40",
+              "prompt": "During a rope-pulling tug-of-war experiment, blindfolded volunteers who believe five teammates are pulling behind them exert 18% less individual force than when they believe they are pulling alone. What group phenomenon is occurring?",
+              "choices": [
+                "Social loafing",
+                "Obedience to authority",
+                "Social facilitation",
+                "Groupthink"
+              ],
+              "key": "A",
+              "rationale": "Social loafing is the tendency for individuals to exert less effort when pooling work toward a collective goal where personal contributions cannot be evaluated separately.",
+              "distractorNotes": {
+                "B": "No authority commanded volunteers to pull more weakly; effort declined because individual contributions were unidentifiable.",
+                "C": "Social facilitation enhances individual output when one's solo performance is visible and evaluated, rather than reducing pooled effort.",
+                "D": "Groupthink involves flawed consensus decision-making rather than reduced physical effort on collective tasks."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-pe-mc41",
+              "prompt": "According to Barbara Fredrickson's broaden-and-build theory, how do everyday positive emotions like curiosity, joy, and gratitude benefit psychological resilience over time?",
+              "choices": [
+                "They narrow visual attention sharply to trigger instant fight-or-flight survival",
+                "They widen momentary thought-action awareness and help build durable social and coping resources",
+                "They eliminate all painful grief and prevent people from recognizing real hazards",
+                "They permanently raise resting heart rate above 110 beats per minute"
+              ],
+              "key": "B",
+              "rationale": "Fredrickson's broaden-and-build theory proposes that positive emotions broaden momentary cognitive flexibility and exploration, accumulating lasting intellectual, physical, and social resources.",
+              "distractorNotes": {
+                "A": "Narrowing attention toward threat is the function of acute negative emotions like fear, not positive emotions.",
+                "C": "Positive emotions broaden flexibility and build social support without erasing realistic caution or normal grief.",
+                "D": "Positive emotions typically aid cardiovascular recovery after stress rather than sustaining tachycardia."
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc42",
+              "prompt": "Comparing Study X (r = −0.80) and Study Y (r = +0.02) in the two scatterplots, which statement accurately evaluates the predictive strength of the two relationships?",
+              "choices": [
+                "Study X proves that passive social-media scrolling directly causes low emotional well-being",
+                "Study Y shows a stronger linear association because its correlation coefficient is positive",
+                "Study X shows a strong inverse linear association, whereas Study Y shows essentially no linear association",
+                "Both scatterplots represent weak correlations because neither equals exactly +1.00"
+              ],
+              "key": "C",
+              "rationale": "Strength is judged by |r|: |−0.80| indicates a strong negative linear relationship (higher passive scrolling aligns with lower well-being), while +0.02 reflects virtually no linear relationship.",
+              "distractorNotes": {
+                "A": "Even a strong observational correlation of r = −0.80 cannot establish causation without experimental manipulation and random assignment.",
+                "B": "Correlation strength depends on absolute distance from zero (|−0.80| = 0.80), not whether the sign is positive or negative.",
+                "D": "A correlation of −0.80 is considered strong in behavioral research, whereas +0.02 is virtually zero."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ],
+              "stimulusId": "psy-pe-s4"
+            },
+            {
+              "id": "psy-pe-mc43",
+              "prompt": "In Study X, why can researchers NOT conclude solely from the scatterplot (r = −0.80) that cutting passive scrolling will raise well-being?",
+              "choices": [
+                "Pearson r requires all x-values to exceed 100 before causal inferences become permissible",
+                "A negative correlation coefficient means the two variables are completely unrelated to each other",
+                "Reverse directionality or unmeasured third variables such as loneliness could explain the negative correlation",
+                "Scatterplots can only be constructed after participants complete double-blind medication trials"
+              ],
+              "key": "C",
+              "rationale": "Observational correlations leave directionality ambiguous (low well-being might drive passive scrolling) and cannot rule out third variables (such as social isolation or chronic stress).",
+              "distractorNotes": {
+                "A": "The numeric scale of x-values has nothing to do with causal validity; random assignment and IV manipulation establish causation.",
+                "B": "A negative correlation indicates a strong systematic inverse pattern, not absence of association.",
+                "D": "Scatterplots simply display paired quantitative measurements from observational or experimental datasets."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ],
+              "stimulusId": "psy-pe-s4"
+            },
+            {
+              "id": "psy-pe-mc44",
+              "prompt": "Suppose a student interprets Study X's strong correlation by blaming unhappy classmates for 'being lazy phone addicts' while attributing her own heavy evening scrolling to 'needing a break after a brutal workload.' Which cognitive bias is she illustrating?",
+              "choices": [
+                "Just-world attribution",
+                "Actor-observer bias",
+                "Peripheral persuasion",
+                "Spotlight effect"
+              ],
+              "key": "B",
+              "rationale": "Actor-observer bias explains other people's actions via internal personality flaws while attributing one's own identical actions to external situational pressures.",
+              "distractorNotes": {
+                "A": "The just-world bias assumes misfortune is deserved moral punishment rather than contrasting dispositional judgments of others with situational excuses for oneself.",
+                "C": "Peripheral persuasion relies on superficial cues like attractiveness during attitude change rather than causal attribution.",
+                "D": "The spotlight effect overestimates how closely strangers notice one's appearance or minor social blunders."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ],
+              "stimulusId": "psy-pe-s4"
+            },
+            {
+              "id": "psy-pe-mc45",
+              "prompt": "In multiple sclerosis, the immune system progressively strips away the fatty myelin sheath surrounding central nervous system axons. What is the direct functional consequence for axonal signaling?",
+              "choices": [
+                "Action potentials slow sharply or fail to propagate reliably along axons",
+                "Neurons fire continuously at higher peak voltages up to +90 mV",
+                "Action potentials jump rapidly from one dendrite directly to neighboring glial cells",
+                "Synaptic vesicles release double the usual amount of dopamine per spike"
+              ],
+              "key": "A",
+              "rationale": "Myelin insulates axons and enables rapid saltatory conduction between Nodes of Ranvier; demyelination slows or blocks neural signal transmission.",
+              "distractorNotes": {
+                "B": "Loss of insulation leaks ionic current and impairs propagation rather than boosting action-potential amplitude.",
+                "C": "Saltatory conduction depends on intact myelin and Nodes of Ranvier; losing myelin impairs jumping rather than accelerating it.",
+                "D": "Demyelination disrupts electrical conduction speed along axons rather than doubling presynaptic dopamine output."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc46",
+              "prompt": "A patient with bilateral hippocampal damage cannot remember meeting his new physical therapist ten minutes earlier, yet over five days he steadily improves his speed tracing a star viewed only in a mirror. Which pair of memory systems is dissociated in this patient?",
+              "choices": [
+                "Impaired implicit procedural memory with intact explicit episodic memory",
+                "Impaired explicit episodic memory with intact implicit procedural memory",
+                "Impaired semantic vocabulary with intact flashbulb autobiographical recall",
+                "Impaired sensory iconic memory with intact prospective planning"
+              ],
+              "key": "B",
+              "rationale": "The hippocampus is essential for consolidating new explicit (episodic/semantic) memories, whereas implicit procedural motor skills depend on the cerebellum and basal ganglia.",
+              "distractorNotes": {
+                "A": "Reverses the clinical pattern: he learns the mirror-tracing motor skill normally while failing to form conscious episode memories.",
+                "C": "Hippocampal damage disrupts forming new explicit autobiographical memories while sparing long-established vocabulary.",
+                "D": "Iconic memory lasts milliseconds and is unaffected by hippocampal lesions; prospective remembering of appointments is severely impaired."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE",
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc47",
+              "prompt": "In English, changing the initial speech sound /b/ in 'bat' to /p/ produces 'pat,' changing the word's meaning entirely. What linguistic unit are /b/ and /p/?",
+              "choices": [
+                "Morphemes",
+                "Syntactic clauses",
+                "Semantic prototypes",
+                "Phonemes"
+              ],
+              "key": "D",
+              "rationale": "Phonemes are the smallest distinctive sound units in a spoken language that distinguish one word from another.",
+              "distractorNotes": {
+                "A": "Morphemes are the smallest units carrying meaning (like 'un-' or 'bat'), whereas individual sounds /b/ and /p/ carry no meaning alone.",
+                "B": "Syntax governs word order and grammatical sentence structure rather than single consonant sounds.",
+                "C": "Semantics deals with word and sentence meaning rather than minimal contrastive speech sounds."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc48",
+              "prompt": "A clinical team studying major depression examines (1) serotonergic receptor genes, (2) rumination and catastrophic self-talk, and (3) chronic neighborhood poverty and social isolation. Which overarching clinical framework integrates all three domains?",
+              "choices": [
+                "Humanistic phenomenology alone",
+                "Biopsychosocial perspective",
+                "Radical behaviorist stimulus model",
+                "Pure medical-reductionist model"
+              ],
+              "key": "B",
+              "rationale": "The biopsychosocial approach analyzes psychological health and disorder as an interaction of biological, psychological, and sociocultural influences.",
+              "distractorNotes": {
+                "A": "Pure humanistic models emphasize subjective self-concept without incorporating molecular genetics or neural receptors.",
+                "C": "Radical behaviorism focuses solely on observable reinforcement contingencies rather than genetics and internal rumination.",
+                "D": "A strictly biomedical view isolates biological pathology while neglecting cognitive patterns and socioeconomic context."
+              },
+              "topics": [
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc49",
+              "prompt": "According to the gate-control theory of pain, why does rubbing a bumped shin firmly often reduce the sharp aching sensation?",
+              "choices": [
+                "Large-fiber touch signals activate spinal inhibitory mechanisms that dampen small-fiber pain signals",
+                "Friction blocks retinal cones from registering visual cues of bodily injury",
+                "Touch signals travel via the bloodstream to neutralize cortisol inside the thalamus",
+                "Rubbing skin completely destroys nociceptor endings in the injured tissue"
+              ],
+              "key": "A",
+              "rationale": "Activation of large, fast-conducting myelinated touch fibers stimulates spinal interneurons that partially close the 'gate' to slower small-fiber pain signals ascending to the brain.",
+              "distractorNotes": {
+                "B": "Gate-control modulation occurs between spinal tactile and pain pathways rather than through retinal cones.",
+                "C": "Mechanoreceptor touch travels rapidly along myelinated neural fibers, not via endocrine circulation.",
+                "D": "Gentle friction does not destroy pain receptors; it modulates transmission in the dorsal spinal cord."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc50",
+              "prompt": "Even though a friend walking away down a hallway casts a progressively smaller image onto an observer's retina, the observer continues to perceive the friend as being the same normal adult height. Which perceptual process preserves this stable judgment?",
+              "choices": [
+                "Retinal accommodation",
+                "Stroboscopic motion",
+                "Size constancy",
+                "Brightness contrast"
+              ],
+              "key": "C",
+              "rationale": "Size constancy integrates perceived distance with retinal image size so familiar objects maintain stable perceived dimensions as they move closer or farther away.",
+              "distractorNotes": {
+                "A": "Lens accommodation adjusts optical focus rather than compensating cognitively for changing viewing distance.",
+                "B": "Stroboscopic motion creates apparent movement from rapid sequential still frames, unrelated to perceived height stability.",
+                "D": "Brightness constancy stabilizes lightness under changing illumination rather than apparent physical height."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc51",
+              "prompt": "After a child is painfully stung by a yellow jacket wasp, she cries anxiously not only when seeing wasps but also when seeing harmless honeybees and striped hoverflies. Which classical conditioning process does her reaction to hoverflies illustrate?",
+              "choices": [
+                "Higher-order shaping",
+                "Stimulus discrimination",
+                "Spontaneous extinction",
+                "Stimulus generalization"
+              ],
+              "key": "D",
+              "rationale": "Stimulus generalization occurs when stimuli similar to the conditioned stimulus (striped bees and hoverflies) automatically evoke the conditioned fear response.",
+              "distractorNotes": {
+                "A": "Shaping reinforces successive operant approximations rather than spreading an involuntary fear reflex to similar insects.",
+                "B": "Discrimination occurs when an organism responds exclusively to the original CS and ignores similar non-threatening stimuli.",
+                "C": "Extinction weakens a fear response through repeated safe exposure rather than extending fear to new striped insects."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc52",
+              "prompt": "Wearing identical dark masks inside an anonymous crowd at a late-night sports riot, usually law-abiding spectators smash storefront windows they would never damage alone. Which psychological state lowered their normal personal restraint?",
+              "choices": [
+                "Cognitive dissonance",
+                "Reciprocal altruism",
+                "Self-serving bias",
+                "Deindividuation"
+              ],
+              "key": "D",
+              "rationale": "Deindividuation occurs when high physiological arousal and anonymity inside a crowd weaken self-awareness and personal moral restraint.",
+              "distractorNotes": {
+                "A": "Cognitive dissonance motivates aligning attitudes with actions rather than triggering impulsive anonymous crowd behavior.",
+                "B": "Reciprocal altruism describes mutual prosocial helping rather than destructive crowd contagion.",
+                "C": "Self-serving bias takes credit for personal successes while blaming failures on external luck."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-pe-mc53",
+              "prompt": "Neuroimaging studies of chronic schizophrenia frequently document enlarged fluid-filled cerebral ventricles and heightened dopamine receptor activity in subcortical pathways. Which neurobiological hypothesis links excess dopamine signaling to positive symptoms like hallucinations?",
+              "choices": [
+                "Dopamine hypothesis of schizophrenia",
+                "Acetylcholine depletion hypothesis",
+                "Cortisol-melatonin circadian hypothesis",
+                "Gate-control spinal inhibition hypothesis"
+              ],
+              "key": "A",
+              "rationale": "The dopamine hypothesis observes that overactive subcortical dopamine transmission correlates with positive symptoms (hallucinations, delusions), and dopamine-blocking antipsychotics often alleviate them.",
+              "distractorNotes": {
+                "B": "Acetylcholine neuron loss is strongly linked to memory decline in Alzheimer's disease rather than positive psychotic symptoms.",
+                "C": "Melatonin governs sleep-wake cycles rather than dopaminergic signaling underlying hallucinations and delusions.",
+                "D": "Gate-control theory explains spinal modulation of physical pain rather than psychotic neurochemistry."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA",
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc54",
+              "prompt": "A population geneticist computes heritability (h^2) for vocabulary mastery in two school districts: District A gives every child identical high-quality libraries and tutors, whereas District B has extreme disparities in school funding. In which district will h^2 for vocabulary be higher, and why?",
+              "choices": [
+                "District B, because larger resource gaps shrink environmental variance to zero",
+                "District B, because unequal schools increase the biological mutation rate in children",
+                "Both districts must yield identical h^2 because heritability is a fixed biological constant",
+                "District A, because uniform environments leave genetic differences as a larger share of remaining variance"
+              ],
+              "key": "D",
+              "rationale": "Heritability is the ratio of genetic variance to total phenotypic variance; when environments are equalized (District A), environmental variance shrinks, raising the genetic proportion.",
+              "distractorNotes": {
+                "A": "Wider resource gaps expand environmental variance rather than shrinking it.",
+                "B": "Environmental inequality increases environmental variance, which mathematically lowers the proportional share attributable to genes.",
+                "C": "Heritability depends directly on environmental uniformity in the sampled population and shifts when environments change."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc55",
+              "prompt": "After solving four algebra puzzles in a row by factoring a quadratic expression, a student wastes five minutes trying to factor a fifth puzzle that can be solved in one step by dividing both sides by 3. What cognitive habit slowed her down?",
+              "choices": [
+                "Tip-of-the-tongue blocking",
+                "Mental set",
+                "Gambler's fallacy",
+                "Framing bias"
+              ],
+              "key": "B",
+              "rationale": "A mental set is a predisposition to approach a new problem using a strategy that worked repeatedly on earlier problems, even when a simpler solution exists.",
+              "distractorNotes": {
+                "A": "Tip-of-the-tongue involves temporary lexical retrieval failure rather than rigidly repeating a previously successful strategy.",
+                "C": "The gambler's fallacy misjudges independent random events like coin flips rather than overapplying a familiar math procedure.",
+                "D": "Framing bias alters risk choices depending on gain-versus-loss wording rather than repeating a practiced problem tactic."
+              },
+              "topics": [
+                "PSY.2.PROBLEM_SOLVING_BIASES"
+              ]
+            },
+            {
+              "id": "psy-pe-mc56",
+              "prompt": "In an animal-learning lab, six rats previously allowed unrewarded maze exploration complete the maze on the first rewarded trial in 14, 16, 18, 22, 24, and 26 seconds. What is the range of completion times for this group?",
+              "choices": [
+                "6 seconds",
+                "12 seconds",
+                "14 seconds",
+                "20 seconds"
+              ],
+              "key": "B",
+              "rationale": "The range equals the maximum value minus the minimum value: 26 − 14 = 12 seconds.",
+              "distractorNotes": {
+                "A": "Counts the sample size (n = 6 rats) rather than subtracting the shortest time from the longest time.",
+                "C": "Reports only the minimum completion time without subtracting it from the maximum of 26 seconds.",
+                "D": "Computes both the mean and the median of the six times rather than the range (max − min)."
+              },
+              "topics": [
+                "PSY.3.OBSERVATIONAL_COGNITIVE_LEARNING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc57",
+              "prompt": "After hearing about an apartment fire that displaced a low-income family, a passerby mutters, 'They must have been careless with space heaters—bad things rarely happen to responsible people.' Which social-cognitive bias does this remark reflect?",
+              "choices": [
+                "Just-world phenomenon",
+                "Social exchange calculation",
+                "Informational influence",
+                "Self-fulfilling prophecy"
+              ],
+              "key": "A",
+              "rationale": "The just-world phenomenon is the belief that the world is fundamentally fair so people get what they deserve, often leading observers to blame victims of misfortune.",
+              "distractorNotes": {
+                "B": "Social exchange theory weighs personal costs and benefits of helping rather than blaming victims to preserve perceived fairness.",
+                "C": "Informational influence adopts others' judgments when factual reality is unclear.",
+                "D": "A self-fulfilling prophecy occurs when an expectation subtly elicits confirming behavior from the target."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-pe-mc58",
+              "prompt": "Which biomedical medication is a first-line mood stabilizer prescribed to prevent extreme manic and depressive swings in Bipolar I disorder?",
+              "choices": [
+                "Lithium",
+                "Stimulant amphetamines",
+                "Benzodiazepine sedatives alone",
+                "Acetylcholinesterase blockers"
+              ],
+              "key": "A",
+              "rationale": "Lithium salts have long served as an effective mood stabilizer moderating neural excitability to reduce both manic episodes and relapse risk in Bipolar I disorder.",
+              "distractorNotes": {
+                "B": "Stimulants are prescribed for ADHD and can dangerously trigger or worsen manic episodes in bipolar patients.",
+                "C": "Benzodiazepines provide short-term acute anxiety relief via GABA enhancement and do not stabilize long-term bipolar cycles.",
+                "D": "Cholinesterase inhibitors slow cognitive decline in Alzheimer's dementia rather than stabilizing bipolar mood."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT"
+              ]
+            },
+            {
+              "id": "psy-pe-mc59",
+              "prompt": "A sensory receptor in a musician's fingertip detects a vibrating guitar string and sends an electrical signal toward the spinal cord and brain. What class of neuron carries this incoming signal?",
+              "choices": [
+                "Spinal association interneuron",
+                "Schwann myelinating glial cell",
+                "Efferent motor neuron",
+                "Afferent sensory neuron"
+              ],
+              "key": "D",
+              "rationale": "Afferent (sensory) neurons carry information inward from peripheral sensory receptors to the central nervous system.",
+              "distractorNotes": {
+                "A": "Interneurons lie completely inside the brain and spinal cord rather than running from peripheral skin receptors.",
+                "B": "Glial cells insulate and support axons without directly conducting incoming sensory action potentials.",
+                "C": "Efferent neurons carry outgoing commands from the central nervous system to muscles and glands, not incoming sensory data."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc60",
+              "prompt": "Scuba divers who learn a list of 40 words underwater recall significantly more words when tested underwater than when tested on dry land, whereas divers who study on dry land recall more on dry land. Which memory principle explains this finding?",
+              "choices": [
+                "Context-dependent memory via encoding specificity",
+                "Infantile amnesia erasing early word lists",
+                "Retroactive interference from swimming strokes",
+                "Mood-congruent distortion during emotional trauma"
+              ],
+              "key": "A",
+              "rationale": "Under the encoding specificity principle, matching external environmental cues at retrieval to those present during encoding boosts recall (context-dependent memory).",
+              "distractorNotes": {
+                "B": "Infantile amnesia describes adults' inability to recall memories from before roughly age three.",
+                "C": "Both groups swim and dive; recall rises specifically when test environment matches study environment.",
+                "D": "The shift involves physical surroundings (underwater vs. land) rather than emotional mood congruence."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc61",
+              "prompt": "A researcher studies risk-taking in 16-year-olds versus 26-year-olds and notes that adolescents often act impulsively when excited around peers despite recognizing risks during calm solo interviews. Which neurodevelopmental asymmetry helps explain this pattern?",
+              "choices": [
+                "Complete loss of myelination across motor axons during puberty",
+                "Overdevelopment of the brainstem suppressing peer emotion",
+                "Early maturation of limbic reward circuits ahead of prefrontal executive control",
+                "Delayed maturation of occipital visual cortex until age 25"
+              ],
+              "key": "C",
+              "rationale": "During adolescence, subcortical limbic reward regions mature rapidly while the prefrontal cortex (impulse control and long-term planning) continues maturing into the mid-twenties.",
+              "distractorNotes": {
+                "A": "Adolescence brings increased myelination and synaptic pruning, not motor demyelination.",
+                "B": "Peer-driven impulsivity reflects heightened limbic socioemotional sensitivity paired with still-maturing prefrontal inhibition.",
+                "D": "Primary sensory areas including the occipital visual cortex mature very early in childhood."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT",
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc62",
+              "prompt": "A high-school student who feels neutral about a new jazz song on first listen begins genuinely enjoying it after hearing it played softly in the cafeteria fifteen times over three weeks. Which principle of attraction and liking explains this shift?",
+              "choices": [
+                "Matching hypothesis",
+                "Mere exposure effect",
+                "Door-in-the-face concession",
+                "Companionate habituation"
+              ],
+              "key": "B",
+              "rationale": "Zajonc's mere exposure effect shows that repeated neutral exposure to a novel stimulus reliably increases familiarity and liking.",
+              "distractorNotes": {
+                "A": "The matching hypothesis concerns romantic partners pairing with people of similar perceived social desirability.",
+                "C": "Door-in-the-face shifts compliance via retreating from a large demand, not passive repeated familiarity.",
+                "D": "Habituation lowers sensory responsiveness over repetition rather than increasing affective preference."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-pe-mc63",
+              "prompt": "Longitudinal health psychology studies consistently find that which specific component of the traditional 'Type A' personality profile most strongly relates to elevated risk of coronary heart disease?",
+              "choices": [
+                "Preference for structured morning exercise routines",
+                "Chronic anger, cynicism, and hostility",
+                "Enthusiastic enjoyment of busy creative hobbies",
+                "High conscientiousness and punctuality"
+              ],
+              "key": "B",
+              "rationale": "Research isolating Type A subcomponents reveals that toxic hostility and frequent anger—triggering repeated sympathetic blood-pressure surges and inflammation—drive coronary risk.",
+              "distractorNotes": {
+                "A": "Regular aerobic exercise lowers cardiovascular risk rather than increasing it.",
+                "C": "Positive engagement and ambition without chronic hostility do not carry the same cardiovascular danger.",
+                "D": "Conscientiousness is actually protective and associated with healthier behaviors and longer lifespan."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ]
+            },
+            {
+              "id": "psy-pe-mc64",
+              "prompt": "Which neurotransmitter is primarily responsible for rapid inhibitory postsynaptic signaling in the central nervous system, helping dampen excessive neural firing and reduce seizure risk?",
+              "choices": [
+                "Substance P",
+                "Norepinephrine",
+                "GABA (gamma-aminobutyric acid)",
+                "Glutamate"
+              ],
+              "key": "C",
+              "rationale": "GABA is the central nervous system's primary inhibitory neurotransmitter; binding GABA receptors typically admits negative chloride ions, hyperpolarizing the neuron.",
+              "distractorNotes": {
+                "A": "Substance P transmits pain signals along spinal sensory pathways rather than serving as the main inhibitory messenger.",
+                "B": "Norepinephrine promotes alertness and sympathetic arousal rather than broad central synaptic inhibition.",
+                "D": "Glutamate is the primary excitatory neurotransmitter in the brain; excessive glutamate increases rather than dampens firing."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc65",
+              "prompt": "Using Urie Bronfenbrenner's ecological systems theory, a parent's sudden change to mandatory night-shift hours at a factory indirectly reduces evening homework help for a 9-year-old child who never visits the factory. Which ecological system does the parent's workplace represent for the child?",
+              "choices": [
+                "Microsystem",
+                "Chronosystem",
+                "Macrosystem",
+                "Exosystem"
+              ],
+              "key": "D",
+              "rationale": "The exosystem consists of external environments (such as a parent's workplace or local school board) that affect the child indirectly even though the child does not directly participate in them.",
+              "distractorNotes": {
+                "A": "The microsystem contains immediate settings the child directly participates in, such as home, classroom, or peer group.",
+                "B": "The chronosystem captures historical time and major life transitions across years rather than an external social setting.",
+                "C": "The macrosystem comprises overarching cultural values, laws, and economic ideologies rather than a specific workplace schedule."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-pe-mc66",
+              "prompt": "A student who secretly feels envious of a classmate's art scholarship insists publicly that 'anyone who cares about art scholarships is shallow' and claims she actually dislikes painting altogether. Which Freudian defense mechanism describes convincing oneself of a socially acceptable excuse to hide uncomfortable motives?",
+              "choices": [
+                "Rationalization",
+                "Regression",
+                "Sublimation",
+                "Displacement"
+              ],
+              "key": "A",
+              "rationale": "Rationalization constructs logical-sounding, self-justifying explanations to disguise real, ego-threatening motives or disappointments.",
+              "distractorNotes": {
+                "B": "Regression retreats to an earlier infantile developmental behavior (like thumb-sucking or tantrums) under stress.",
+                "C": "Sublimation channels unacceptable impulses into constructive, socially admired creative or athletic pursuits.",
+                "D": "Displacement redirects anger or impulses away from a threatening target onto a safer substitute target."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc67",
+              "prompt": "After failing an audition, Maya tells herself, 'I didn't practice the fast arpeggios enough this week—I can fix that before next month's tryout.' How does Martin Seligman's explanatory-style framework classify Maya's attribution?",
+              "choices": [
+                "External fatalistic resignation",
+                "Optimistic (specific, temporary, and controllable)",
+                "Manic grandiose denial",
+                "Pessimistic (internal, stable, and global)"
+              ],
+              "key": "B",
+              "rationale": "Viewing setbacks as temporary, specific to one task, and changeable through effort reflects an optimistic explanatory style linked to resilience and lower depression risk.",
+              "distractorNotes": {
+                "A": "Maya identifies a concrete controllable action (practicing arpeggios) rather than blaming fate or giving up.",
+                "C": "Acknowledging insufficient practice and planning focused work is realistic optimism, not clinical grandiosity.",
+                "D": "A pessimistic explanatory style would blame a permanent across-the-board flaw like 'I have zero musical talent and never will.'"
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc68",
+              "prompt": "Damage to the cochlea's delicate hair cells caused by years of unprotected exposure to loud concert speakers produces which type of hearing loss, and which device can bypass damaged hair cells to stimulate the auditory nerve directly?",
+              "choices": [
+                "Conduction hearing loss; external ear-canal tube",
+                "Conduction hearing loss; olfactory bulb stimulator",
+                "Sensorineural hearing loss; middle-ear stapes brace",
+                "Sensorineural hearing loss; cochlear implant"
+              ],
+              "key": "D",
+              "rationale": "Destroying cochlear hair cells causes sensorineural hearing loss; a cochlear implant converts sound into electrical pulses delivered directly to auditory nerve fibers.",
+              "distractorNotes": {
+                "A": "Conduction deafness involves mechanical eardrum or ossicle damage rather than inner-ear hair cell destruction.",
+                "B": "Hair cell loss is sensorineural, and the olfactory bulb processes smell rather than hearing.",
+                "C": "Amplifying or bracing middle-ear bones cannot restore transduction once inner-ear hair cells are destroyed."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc69",
+              "prompt": "A bilingual preschooler smoothly switches between Spanish syntax ('la casa blanca') and English syntax ('the white house') depending on which grandparent she is speaking with. Which component of language governs putting adjectives after versus before nouns?",
+              "choices": [
+                "Syntax",
+                "Phonology",
+                "Babbling",
+                "Aphasia"
+              ],
+              "key": "A",
+              "rationale": "Syntax consists of the grammatical rules that specify how words are ordered and combined into well-formed phrases and sentences.",
+              "distractorNotes": {
+                "B": "Phonology governs speech sound patterns and pronunciation rather than grammatical word order.",
+                "C": "Babbling is prelinguistic infant vocal play before structured multi-word grammar develops.",
+                "D": "Aphasia is a neurological impairment of language production or comprehension, not grammatical ordering."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-pe-mc70",
+              "prompt": "Which personality assessment approach uses empirical factor analysis of hundreds of self-report items to place individuals along five broad continuous dimensions (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism)?",
+              "choices": [
+                "Trait theory (Five-Factor Model)",
+                "Radical behavioral contingency analysis",
+                "Humanistic Q-sort self-actualization",
+                "Projective psychodynamic testing"
+              ],
+              "key": "A",
+              "rationale": "The Big Five (OCEAN) trait model uses factor analysis to organize stable behavioral tendencies along five cross-culturally replicated dimensions.",
+              "distractorNotes": {
+                "B": "Radical behaviorism focuses strictly on observable stimulus-response histories rather than enduring internal traits.",
+                "C": "Humanistic approaches emphasize subjective holistic self-concept rather than five standardized statistical dimensions.",
+                "D": "Projective tests (like Rorschach inkblots) interpret open-ended stories rather than factor-analyzed self-report continua."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc71",
+              "prompt": "Why does the DSM-5-TR specify minimum symptom durations (such as at least two weeks for major depressive episodes or at least six months for generalized anxiety disorder) alongside distress and functional impairment criteria?",
+              "choices": [
+                "To prove that psychological disorders stem strictly from childhood conditioning",
+                "To ensure every person experiencing normal grief receives immediate antipsychotic medication",
+                "To distinguish enduring clinical disorders from brief, normal human reactions to stress",
+                "To prevent clinicians from treating clients who have more than one condition"
+              ],
+              "key": "C",
+              "rationale": "Requiring persistence over defined durations plus distress or impairment separates diagnosable clinical disorders from normal, transient emotional ups and downs.",
+              "distractorNotes": {
+                "A": "DSM-5-TR criteria are descriptive diagnostic standards rather than causal claims favoring one single theory.",
+                "B": "Duration and impairment thresholds help prevent over-pathologizing normal short-term grief or stress.",
+                "D": "Clinicians routinely diagnose and treat comorbid conditions whenever criteria for each are met."
+              },
+              "topics": [
+                "PSY.5.DIAGNOSIS_PSYCHOLOGICAL_DISORDERS"
+              ]
+            },
+            {
+              "id": "psy-pe-mc72",
+              "prompt": "A dog trainer teaches a puppy to turn off a light switch by first rewarding the puppy for walking near the wall, then only for lifting a paw toward the switch, and finally only for pressing the toggle down. What operant technique is the trainer applying?",
+              "choices": [
+                "Shaping through successive approximations",
+                "Observational modeling",
+                "Classical counterconditioning",
+                "Fixed-interval scalloping"
+              ],
+              "key": "A",
+              "rationale": "Shaping systematically reinforces closer and closer approximations toward a target operant behavior that rarely occurs spontaneously.",
+              "distractorNotes": {
+                "B": "Modeling teaches through watching another organism perform the complete behavior rather than gradual step-by-step reinforcement.",
+                "C": "Counterconditioning pairs an already-feared cue with a pleasant stimulus rather than building a complex new motor sequence.",
+                "D": "Fixed-interval reinforcement rewards responses after fixed clock intervals rather than progressively stricter motor criteria."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc73",
+              "prompt": "A college student avoids giving classroom presentations, eating in the dining hall, or asking questions in seminars because she fears others will judge her harshly and humiliate her, leading her to drop two required courses. Which anxiety disorder is most clearly illustrated?",
+              "choices": [
+                "Bipolar II hypomania",
+                "Dissociative identity disorder",
+                "Social anxiety disorder",
+                "Agoraphobia"
+              ],
+              "key": "C",
+              "rationale": "Social anxiety disorder is characterized by intense, persistent fear and avoidance of social or performance situations due to fear of negative evaluation and embarrassment.",
+              "distractorNotes": {
+                "A": "Hypomania involves elevated energy and reduced sleep need rather than avoidance driven by fear of embarrassment.",
+                "B": "Dissociative identity disorder involves two or more distinct identity states with memory gaps, unrelated to fear of social evaluation.",
+                "D": "Agoraphobia centers on fear of spaces where escape or help might be hard to obtain during panic-like symptoms, not specifically social scrutiny."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-pe-mc74",
+              "prompt": "While trying to reach a banana hanging out of reach, a chimpanzee stops pacing abruptly, stacks two wooden crates directly beneath the banana, and climbs up smoothly on the first try without gradual trial-and-error reinforcement. Which form of cognitive learning did Wolfgang Köhler identify here?",
+              "choices": [
+                "Learned helplessness",
+                "Insight learning",
+                "Instinctive drift",
+                "Classical acquisition"
+              ],
+              "key": "B",
+              "rationale": "Insight learning involves a sudden mental restructuring of problem elements that reveals an immediate solution without incremental trial-and-error shaping.",
+              "distractorNotes": {
+                "A": "Learned helplessness is giving up passively after inescapable failure rather than discovering a sudden creative solution.",
+                "C": "Instinctive drift occurs when trained animals revert to innate species-typical habits that interfere with operant rewards.",
+                "D": "Classical acquisition pairs involuntary reflexes with neutral signals over repeated trials."
+              },
+              "topics": [
+                "PSY.3.OBSERVATIONAL_COGNITIVE_LEARNING"
+              ]
+            },
+            {
+              "id": "psy-pe-mc75",
+              "prompt": "What major conclusion have large meta-analyses of hundreds of randomized psychotherapy outcome studies consistently supported?",
+              "choices": [
+                "Untreated patients recover faster than clients receiving structured psychotherapy",
+                "All therapeutic approaches produce identical outcomes regardless of specific disorder",
+                "Psychotherapy works strictly through spontaneous remission and adds no benefit over placebo",
+                "Evidence-based psychotherapies substantially outperform no-treatment controls, with CBT showing especially strong results for anxiety and OCD"
+              ],
+              "key": "D",
+              "rationale": "Meta-analyses confirm that psychotherapy is clearly effective overall compared with no treatment, and specific evidence-based modalities (like exposure and CBT) excel for particular conditions.",
+              "distractorNotes": {
+                "A": "Meta-analyses consistently show treated clients improve significantly faster and more completely than untreated waitlist controls.",
+                "B": "While common factors like therapeutic alliance matter broadly, targeted methods like exposure/CBT excel for phobias and OCD.",
+                "C": "Controlled trials demonstrate reliable gains for structured therapy beyond spontaneous remission and placebo attention alone."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 70,
+          "calculator": "none",
+          "directions": "Answer Question 1 (AAQ, 7 points, suggested 25 minutes) and Question 2 (EBQ, 7 points, suggested 45 minutes) clearly in complete sentences. Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "psy-pe-fr1",
+              "type": "AAQ",
+              "stimulusId": "psy-pe-s5",
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS",
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ],
+              "prompt": "Refer to the simulated study summary and bar chart on acute brisk walking and Stroop reaction time to answer parts (a)–(g).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the research method used in this study and explain why keeping the computer task administrators unaware of group assignment strengthened internal validity.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a randomized laboratory experiment AND explains that blind task administrators prevent experimenter bias (such as subtle encouragement or differential instructions) from confounding Stroop reaction times."
+                    }
+                  ],
+                  "answer": "This is a randomized laboratory experiment. Keeping the Stroop task administrators unaware of each participant's activity condition (single-blind assessment) reduced experimenter bias so subtle cues or expectations could not skew reaction times.",
+                  "steps": [
+                    "Identify experiment + explain how blind administrators prevent experimenter bias."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "State the operational definition of executive attentional inhibition used by the researchers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that executive attentional inhibition was operationally defined as mean reaction time in milliseconds on correctly answered incongruent trials of a 60-trial computerized Stroop color-word task (with lower milliseconds indicating faster inhibition)."
+                    }
+                  ],
+                  "answer": "Executive attentional inhibition was operationally defined as the participant's mean reaction time (in milliseconds) on correctly answered incongruent trials of a 60-trial computerized Stroop color-word task.",
+                  "steps": [
+                    "Quote the exact measurable score and units from Procedure and Measures."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Quantify the difference in mean Stroop reaction time between the 20-Min Brisk Walk group and Quiet Reading group (in milliseconds and approximate percent faster) and interpret p = 0.001.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates 748 − 662 = 86 ms faster (an 11.5% reduction in latency) AND explains that p = 0.001 (< 0.05) indicates the difference is statistically significant and unlikely due to random chance."
+                    }
+                  ],
+                  "answer": "The 20-Min Brisk Walk group averaged 662 ms compared with 748 ms for Quiet Reading—86 ms faster, or an 11.5% reduction in reaction time. Because p = 0.001 is far below 0.05, this speed advantage is statistically significant rather than random variation.",
+                  "steps": [
+                    "Compute 748 − 662 = 86 ms (86/748 = 11.5%) and interpret p = 0.001 < 0.05."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify one APA ethical guideline upheld in this study and cite the specific procedure showing compliance.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately names one ethical safeguard explicitly described (informed consent, IRB review, protection from harm via screening/moderate intensity, or debriefing) and cites the matching procedural step."
+                    }
+                  ],
+                  "answer": "The researchers upheld debriefing by providing every volunteer with a written explanation of the study hypotheses afterward (they also obtained IRB review and written informed consent beforehand).",
+                  "steps": [
+                    "Match an APA guideline directly to a concrete step in the summary."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain why the sample limits generalizability to older adults or sedentary clinical populations.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that recruiting 75 physically healthy 18–23-year-old volunteers from a campus athletic center creates a self-selected convenience sample of young, active college students whose cardiovascular and cognitive responses may differ from older or sedentary adults."
+                    }
+                  ],
+                  "answer": "Participants were a convenience sample of 75 healthy 18–23-year-old students recruited at a campus athletic center; because they are young, active, and self-selected, their acute exercise responses may not generalize to older adults or sedentary populations.",
+                  "steps": [
+                    "Cite recruitment site (athletic center), age range (18–23), and convenience sampling."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain whether the results support the hypothesis that light stretching improves executive control compared with quiet reading.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the data do NOT support a reliable advantage for 10-Min Stretching (726 ms) over Quiet Reading (748 ms) because p = 0.19 exceeds 0.05, meaning the 22 ms gap is statistically nonsignificant and plausibly due to chance."
+                    }
+                  ],
+                  "answer": "The data do not support a benefit for 10-Min Stretching over Quiet Reading: although stretching averaged 22 ms faster (726 ms vs. 748 ms), p = 0.19 exceeds 0.05, so the difference is not statistically significant.",
+                  "steps": [
+                    "Cite means (726 vs. 748 ms) and nonsignificant p = 0.19 > 0.05."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Apply one psychological concept from Unit 1 or Unit 2 (such as automatic processing, selective attention, prefrontal executive control, or optimal arousal) to explain why incongruent Stroop trials are challenging and how moderate exercise could aid performance.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately applies automatic vs. effortful/selective attention (Stroop interference from automatic reading competing with ink-color naming) OR optimal arousal/prefrontal executive activation to explain the mechanism."
+                    }
+                  ],
+                  "answer": "On incongruent Stroop trials, automatic top-down reading of the printed color word interferes with controlled selective attention needed to name the ink color. A 20-minute brisk walk elevates physiological arousal into an optimal moderate zone (Yerkes-Dodson) and boosts cerebral blood flow to prefrontal executive networks, helping participants inhibit the automatic reading response faster.",
+                  "steps": [
+                    "Connect automatic reading interference + optimal moderate arousal / prefrontal inhibition."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "psy-pe-fr2",
+              "type": "EBQ",
+              "stimulusId": "psy-pe-s6",
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION",
+                "PSY.5.STRESS_COPING_HEALTH"
+              ],
+              "prompt": "Using the three simulated research summaries provided, respond to the following question: Should secondary schools shift morning start times later—and is delaying school start times sufficient on its own—to support adolescent emotional regulation and daytime functioning?",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Propose a specific, defensible claim responding to both halves of the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a clear, defensible claim stating that secondary schools should shift start times later to align with adolescent circadian biology, while noting that later start times alone are not fully sufficient without healthy evening media/sleep-hygiene routines."
+                    }
+                  ],
+                  "answer": "Secondary schools should shift morning start times later to match adolescents' delayed biological sleep phase and strengthen daytime emotional regulation, but later bells alone are insufficient unless paired with healthy evening digital-device routines.",
+                  "steps": [
+                    "Address both whether to delay bells AND whether delaying bells alone is sufficient."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim using specific evidence from ONE of the provided sources, explain how that evidence supports your claim, and apply a psychological concept from the course to explain the underlying biological or behavioral mechanism.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific quantitative or neurobiological evidence from one named source (e.g., Source 1: shifting bells from 7:25 to 8:15 AM added 41 min weekday sleep, cut tardiness/absences 24%, and 8–9 hr sleepers scored 42 vs. 27 for <6 hr sleepers on emotion regulation, p < 0.001; OR Source 2: teen melatonin onset at 10:45 PM vs. 9:10 PM adults, and 5-hr sleep boosted amygdala reactivity 48% with weaker medial PFC connectivity)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how the cited evidence supports the claim regarding later school start times and adolescent emotional functioning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately applies a distinct psychological concept (e.g., circadian rhythm phase delay via SCN/pineal melatonin secretion, prefrontal-amygdala top-down emotion regulation, or REM/NREM sleep architecture) to explain why the finding occurs."
+                    }
+                  ],
+                  "answer": "Source 2 provides biological support for later school start times: adolescents began releasing melatonin at 10:45 PM—95 minutes later than adults (9:10 PM, p < 0.001)—and after a single 5-hour sleep night, fMRI revealed 48% greater amygdala reactivity to negative emotional faces alongside weakened medial prefrontal cortex connectivity. This shows early school bells force teens awake during their biological night, impairing emotional control. Psychologically, adolescent circadian phase delay (regulated by the suprachiasmatic nucleus and pineal melatonin signaling) shifts natural sleep onset later, and chronic sleep debt weakens top-down prefrontal cortex inhibition of the limbic amygdala, heightening emotional volatility.",
+                  "steps": [
+                    "Cite exact timing and fMRI figures from Source 2 (or actigraphy/score figures from Source 1).",
+                    "Link the biological evidence directly to the school start-time claim.",
+                    "Explain the mechanism via circadian rhythm / SCN-melatonin and prefrontal-amygdala connectivity."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Support or qualify your claim using specific evidence from a SECOND distinct provided source, explain how that evidence extends or qualifies your claim, and apply a SECOND distinct psychological concept.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites accurate, specific evidence from a second distinct source (e.g., Source 3: even with 8:30 AM start times, teens keeping phones by beds after 11 PM slept 1.1 fewer hours and notification checks correlated r = −0.54 with next-day focus; OR Source 1's natural-experiment comparison of School B vs. School A)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly how this second source qualifies or completes the claim (showing that later start times must be paired with sleep-hygiene boundaries, OR showing real-world classroom gains alongside lab neurobiology)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately applies a SECOND distinct psychological concept not credited in part (b) (e.g., variable-ratio operant reinforcement of phone notifications, biopsychosocial interaction of environment and biology, selective attention disruption, or stress/coping resilience)."
+                    }
+                  ],
+                  "answer": "Source 3 qualifies the claim by showing why later start times alone are not enough: even at schools opening at 8:30 AM, juniors who kept active smartphones within reach after 11:00 PM averaged 1.1 fewer hours of sleep per night, and late-night notification checks correlated negatively with next-day focus (r = −0.54, p < 0.001). Thus environmental habits can erase the sleep gain of a later bell. Psychologically, unpredictable late-night text and social-media alerts operate on a powerful variable-ratio operant reinforcement schedule that keeps adolescents checking screens late into the night—demonstrating a biopsychosocial interaction in which both biological circadian timing and behavioral environment shape sleep health.",
+                  "steps": [
+                    "Cite exact figures from Source 3 (1.1 fewer hours, r = −0.54).",
+                    "Connect directly to the qualification half of the claim.",
+                    "Apply a distinct psychological concept such as variable-ratio reinforcement or the biopsychosocial model."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

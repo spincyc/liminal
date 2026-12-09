@@ -1,0 +1,151 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "fr-evidence-based",
+  "kind": "fr-archetype",
+  "title": "Evidence-Based Question (EBQ) workshop guide",
+  "author": "psy-fr-author",
+  "summary": "How to read three research summaries rapidly, formulate a defensible psychological claim, integrate concrete quantitative findings from at least two distinct sources, and connect each source to a distinct course psychological concept within 45 minutes.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "psy-fr-evidence-based-g1",
+      "alt": "Bar chart of model 3-source EBQ stress reduction summary showing percent drop in perceived stress from baseline: Source 1 Aerobic 34%, Source 2 Reappraisal 38%, Source 3 Combined 54%, and Control Group 12%.",
+      "caption": "Model EBQ synthesis chart: percent drop in perceived stress across three simulated research sources."
+    }
+  ],
+  "sections": [
+    {
+      "id": "structure",
+      "title": "The 7-point EBQ blueprint and 45-minute clock",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the May 2027 AP® Psychology Exam (checked 2026-12-09), Question 2 of Section II is the Evidence-Based Question (EBQ, suggested 45 minutes, no calculator). You receive three original summarized peer-reviewed-style research studies on a shared psychological question and construct a structured, evidence-grounded argument."
+        },
+        {
+          "type": "text",
+          "text": "Article Analysis (AAQ) and Evidence-Based Question (EBQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Seven atomic rubric rows practiced across Liminal EBQ items.",
+          "head": [
+            "Part",
+            "Points",
+            "Atomic rubric checklist"
+          ],
+          "rows": [
+            [
+              "(a) Defensible claim",
+              "1 pt",
+              "1 pt: Propose a clear, arguable psychological claim directly answering the prompt (nuanced claims addressing conditions or limits are strongly encouraged)."
+            ],
+            [
+              "(b) Source 1 support + Concept 1",
+              "3 pts",
+              "1 pt: Cite accurate, specific evidence from one named source. 1 pt: Explain explicitly how that evidence supports your claim. 1 pt: Apply a distinct course psychological concept/theory explaining the mechanism."
+            ],
+            [
+              "(c) Source 2 support + Concept 2",
+              "3 pts",
+              "1 pt: Cite accurate, specific evidence from a SECOND distinct named source. 1 pt: Explain how that evidence supports or qualifies your claim. 1 pt: Apply a SECOND distinct psychological concept/theory not credited in part (b)."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–10: Read all three sources actively, jotting 1 line in the margin per source: [Design + Key numbers + Course concept it reminds me of].",
+            "Minutes 10–14: Write a sharp 1–2 sentence claim in part (a) that synthesizes at least two sources (including any qualification from a third source if relevant).",
+            "Minutes 14–28: Write part (b) with explicit source citation, quantitative data, claim link, and psychological concept #1.",
+            "Minutes 28–42: Write part (c) with a DIFFERENT source, concrete data, claim link/qualification, and psychological concept #2.",
+            "Minutes 42–45: Audit your draft against the 7 rows—verify you named two distinct sources and two distinct psychological theories."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Worked EBQ synthesis model and common traps",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-fr-evidence-based-g1"
+        },
+        {
+          "type": "example",
+          "prompt": "Using the model stress-reduction chart above (Source 1: 6-week aerobic jogging reduced stress 34% vs. 12% control; Source 2: cognitive reappraisal workshops reduced stress 38%; Source 3: combining jogging + reappraisal reduced stress 54%, p < 0.001), outline a full-credit 7-point EBQ structure.",
+          "answer": "Part (a) Claim: Combining physical aerobic exercise with cognitive reappraisal yields substantially larger stress reduction than either standalone strategy or no intervention. Part (b) Source 1 + Concept 1: Cite Source 1's 34% stress drop vs. 12% control (22 percentage points greater) and apply sympathetic/parasympathetic regulation or endorphin release dampening chronic HPA-axis cortisol reactivity. Part (c) Source 3 + Concept 2: Cite Source 3's 54% drop for combined training (exceeding 34% jogging alone and 38% reappraisal alone) and apply Lazarus's cognitive appraisal model (primary/secondary reappraisal transforming threats into manageable challenges alongside physiological coping).",
+          "steps": [
+            "Confirm part (a) makes a clear claim grounded in the multi-source pattern.",
+            "Confirm part (b) and part (c) use TWO different sources and TWO different psychological mechanisms."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Referring vaguely to 'the studies' without naming which specific source produced which finding.",
+          "fix": "Always tag evidence explicitly ('In Source 1...', 'In Source 3...') and quote exact percentages, means, correlations, or p-values."
+        },
+        {
+          "type": "trap",
+          "text": "Reusing the exact same psychological concept (for example, 'positive reinforcement') in both part (b) and part (c).",
+          "fix": "Pick two clearly distinct psychological mechanisms from the course—for instance, pairing a biological or cognitive concept in part (b) with a social, developmental, or learning concept in part (c)."
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Quick EBQ self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "psy-fr-evidence-based-c1",
+          "see": "structure",
+          "prompt": "Why would the response 'I agree that sleep helps teenagers do better in school' fail to earn full credit for an EBQ claim and reasoning?",
+          "hint": "Compare a broad truism against a specific, defensible psychological claim linked to evidence.",
+          "answer": "A bare restatement lacks specificity and nuance. A strong claim specifies the psychological mechanism or boundary shown by the packet—for instance, stating that delaying morning bells improves adolescent emotional regulation by aligning with circadian rhythms, yet remains incomplete without evening screen boundaries.",
+          "steps": [
+            "Turn a vague restatement into a specific, arguable claim responsive to all parts of the prompt."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-fr-evidence-based-c2",
+          "see": "models-and-traps",
+          "prompt": "Suppose Source 1 is a randomized lab trial (n = 80) showing a meditation video reduces test anxiety, while Source 2 is a survey (n = 300) finding meditation works mainly for students who practice at least three times per week. How can using Source 2 strengthen your EBQ beyond simply repeating Source 1?",
+          "hint": "Think about qualifying your claim with boundary conditions or dosage.",
+          "answer": "Source 1 establishes causal efficacy in a controlled setting, while Source 2 qualifies the claim by defining the practical dosage threshold (≥3 sessions/week) needed for real-world maintenance—connecting naturally to habit consolidation or spaced practice.",
+          "steps": [
+            "Use the second source to extend or qualify the first source rather than merely duplicating it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Start the timed EBQ workshop set (3 EBQs, 135 min)",
+              "ref": "test:fr-evidence-based"
+            },
+            {
+              "label": "Article Analysis Question (AAQ) workshop guide",
+              "ref": "guide:fr-article-analysis"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

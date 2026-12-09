@@ -1,0 +1,129 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "fr-long-essay",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Long Essay Questions (LEQ)",
+  "author": "eh-fr-author",
+  "directions": "Single-type broad LEQ workshop reflecting the May 2027 single-prompt format (no multi-prompt choice): 2 broad multi-period European History essay prompts paced at 40 minutes each (80 minutes total). No calculator is permitted. Score each essay independently across the six atomic 1-point rubric criteria. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Long Essay Questions",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Complete both broad-scope Long Essay Questions (40 minutes per essay). Allocate 5–7 minutes to outline your thesis, contextualization, reasoning structure (CCOT, Causation, or Comparison), and multi-period specific evidence before drafting.",
+          "items": [
+            {
+              "id": "eh-fr-long-essay-fr1",
+              "type": "LEQ",
+              "topics": [
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY",
+                "EH.4.DEMOGRAPHICS_AGRICULTURAL_SHIFT",
+                "EH.6.CLASS_URBAN_FAMILY_CHANGES"
+              ],
+              "prompt": "Question 1 (Broad LEQ — suggested time: 40 minutes). Respond directly to this broad multi-period European History essay prompt without external documents.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which economic transformations reshaped social classes, gender roles, and urban life in Europe between 1500 and 1914.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a defensible claim evaluating the extent to which early modern commercial and modern industrial transformations altered European social classes, gender expectations, and cities across 1500–1914, with a clear line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Establishes relevant broader context—such as late medieval feudal manorialism, three-field open subsistence villages, urban craft guilds, and early overseas oceanic voyages expanding European commerce after 1492."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specific Historical Evidence — Identification (1 pt): Identifies multiple concrete economic and social examples across 1500–1914 (such as the Price Revolution, English enclosure, VOC/Bank of Amsterdam, cottage industry, First/Second Industrial Revolutions, Manchester urbanization, Factory/Mines Acts, bourgeois 'separate spheres,' Edwin Chadwick's sewers, Haussmann's Paris, or trade unions)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Argumentative Support (1 pt): Connects concrete evidence explicitly to proving how economic changes restructured classes, gender, and urban spaces—and where traditional hierarchies endured."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Historical Reasoning Process (1 pt): Organizes the essay coherently around Continuity and Change Over Time (CCOT) or Causation linking early modern commercial capitalism (1500–1780) to industrial mechanization (1780–1914)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates sustained nuance—contrasting sharply divergent class/gender effects (bourgeois women entering 'separate spheres' domesticity while working-class women still worked in mills/domestic service) AND regional divergence (urbanized Western Europe vs. agrarian serf-based/post-emancipation Eastern Europe)."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Between 1500 and 1914, Europe's successive shifts from agrarian commercial capitalism to coal-and-steel industrialization profoundly replaced hereditary estate hierarchies and rural village economies with polarized urban classes (bourgeoisie and proletariat) and modern sanitized cities—yet patriarchal gender subordination persisted in new domestic forms while Eastern Europe remained overwhelmingly rural and agrarian.\n\nContextualization: Around 1500, over 80% of Europeans lived in subsistence rural villages bound by manorial dues or guild customs; Iberian Atlantic voyages, American silver, and population recovery soon initiated the Commercial Revolution shifting economic primacy toward Atlantic Europe.\n\nModel Body Paragraph Architecture:\n1. Commercial Revolution & Proto-Industrialization Reshape Rural and Merchant Ranks (1500–1780): Trace how the sixteenth-century Price Revolution eroded fixed-rent nobles while enriching Atlantic merchants in Antwerp, Amsterdam (VOC, Bank of Amsterdam), and London. In rural England and the Low Countries, Agricultural Revolution enclosures and four-course rotation boosted food supply while displacing subsistence cottagers into the 'putting-out' cottage textile industry—loosening urban craft guilds while still keeping family labor centered inside the rural home.\n2. Industrial Mechanization Creates Urban Class Polarization and Modern City Infrastructure (1780–1914): Show how Britain's First Industrial Revolution (cotton mills, steam, railways) and continental Europe's Second Industrial Revolution (Ruhr steel, chemicals, electricity) concentrated millions into booming cities like Manchester, Berlin, and Paris. Mechanized factories separated workplace from home, forging a dominant industrial bourgeoisie and a propertyless wage proletariat. Early tenement filth and cholera outbreaks triggered major urban engineering breakthroughs—Edwin Chadwick's British Public Health Acts, John Snow's cholera mapping, Baron Haussmann's Parisian boulevards and sewers, and commercial leisure (department stores, commuter trams, parks).\n3. Nuanced Continuities in Gender Hierarchy and East-West Regional Inequality (Complexity): Qualify the scale of transformation across gender and geography. Industrial legislation (1833 Factory Act, 1842 Mines Act) and rising male wages entrenched Victorian 'separate spheres' ideology confining middle-class women to homemaking, whereas poor working-class women still labored in sweatshops, laundries, and domestic service for far lower pay—spurring nineteenth-century feminism (Mill, Pankhurst). Geographically, while England exceeded 60% urbanization by 1890, Tsarist Russia abolished serfdom only in 1861 and remained roughly 90% rural through the 1890s, proving industrial social modernity advanced unevenly across Europe.",
+                  "steps": [
+                    "Check Multi-Period Reach: Did you connect early modern commercial shifts (1500–1780) to nineteenth-century industrialization (1780–1914)?",
+                    "Check All Three Dimensions: Did your evidence explicitly address social classes, gender roles, AND urban life?",
+                    "Check Complexity: Did you contrast bourgeois vs. working-class women's realities OR Western industrial urbanization vs. Eastern agrarian persistence?",
+                    "Self-scoring notice: Award 0 or 1 point independently on each of the 6 rubric criteria (Thesis/Claim, Contextualization, Specific Historical Evidence, Argumentative Support, Historical Reasoning Process, Complexity; 6 raw points maximum). Liminal LEQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eh-fr-long-essay-fr2",
+              "type": "LEQ",
+              "topics": [
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM",
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK",
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION",
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989"
+              ],
+              "prompt": "Question 2 (Broad LEQ — suggested time: 40 minutes). Respond directly to this broad multi-period European History essay prompt without external documents.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which nationalism functioned as a destabilizing rather than stabilizing force in European politics and diplomacy between 1815 and 1995.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Presents a defensible claim evaluating when and how nationalism destabilized European politics and diplomacy versus when it consolidated states or fostered democratic liberation between 1815 and 1995, with a clear line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Establishes relevant broader context—such as Napoleon's conquests inadvertently sparking anti-French cultural nationalism in Spain and Germany (Fichte), and the 1815 Congress of Vienna deliberately suppressing nationalist borders to restore multi-ethnic conservative dynasties and the Concert of Europe."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specific Historical Evidence — Identification (1 pt): Identifies multiple specific examples spanning 1815–1995 (such as 1830 Belgian/Polish revolts, 1848 Habsburg ethnic clashes, Cavour/Bismarck Realpolitik unification, 1867 Ausgleich, Balkan Crises & Sarajevo 1914, Versailles minority tensions, Nazi Lebensraum/Holocaust, post-1945 ECSC/EU supranationalism, 1989 Solidarity/German reunification, or 1990s Yugoslav/Bosnian wars)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Argumentative Support (1 pt): Connects concrete examples from multiple eras explicitly to weighing nationalism's destabilizing versus unifying/stabilizing effects."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Historical Reasoning Process (1 pt): Deploys clear analytical reasoning (CCOT or Comparison across periods/regions) distinguishing unifying state-building nationalism from imperial-dissolving and radical exclusionary ultranationalism."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Complexity (1 pt): Demonstrates nuanced complexity—contrasting how nationalism could simultaneously STABILIZE homogeneous nation-states (post-1871 Germany, peaceful 1989 Poland/reunified Germany anchored in the EU) while SHATTERING multi-ethnic empires and federations (Austria-Hungary 1918, Ottoman Balkans, USSR 1991, Yugoslavia 1991–1995)."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Between 1815 and 1995, nationalism operated predominantly as a profoundly destabilizing force in European politics and diplomacy—repeatedly fracturing multi-ethnic empires, triggering two catastrophic world wars via exclusionary ultranationalism, and erupting into ethnic cleansing in 1990s Yugoslavia—even though conservative statesmen and postwar democrats occasionally harnessed nationalism to consolidate cohesive states or liberate Eastern Europe peacefully in 1989.\n\nContextualization: After Napoleon's armies spread revolutionary sovereignty and awakened German and Spanish national identity, Klemens von Metternich and the 1815 Congress of Vienna restored dynastic legitimacy specifically to hold nationalism in check and preserve Europe's multi-ethnic empires.\n\nModel Body Paragraph Architecture:\n1. Destabilizing Multi-Ethnic Empires and Shattering the Concert of Europe (1815–1914): Show how nationalism undermined Vienna's equilibrium—first in 1830 (Belgian secession) and 1848 (Hungarian, Czech, and Italian revolts clashing inside Habsburg lands). Although Bismarck and Cavour pragmatically harnessed Realpolitik nationalism to forge unified Germany (1871) and Italy (1861–1870)—providing domestic cohesion and mass loyalty—their triumph permanently disrupted Europe's balance of power (annexing Alsace-Lorraine). Simultaneously, Slavic nationalism in the Balkans ('powder keg') tore apart Ottoman rule and directly destabilized Dual Monarchy Austria-Hungary, culminating in the June 1914 Sarajevo assassination that ignited World War I.\n2. Catastrophic Peak — Exclusionary Interwar Ultranationalism and World War II (1919–1945): Demonstrate nationalism's most destructive phase. Because 1919 Versailles self-determination left tens of millions of ethnic minorities stranded inside Central European successor states, fascist dictators—above all Adolf Hitler's biological racial nationalism—exploited Sudeten German and Polish Corridor grievances to unleash World War II and the industrialized genocide of the Holocaust, convincing postwar Western European statesmen (Schuman, Monnet, Adenauer) to pool sovereignty inside the ECSC/EEC/EU specifically to contain nationalist rivalry.\n3. Dual Legacy at the End of the Cold War — Democratic Liberation vs. Ethnic Catastrophe (1980–1995, Complexity): Show nationalism's striking double edge at the close of the twentieth century. In Poland (Solidarity), the Baltic republics, Czechoslovakia's Velvet Revolution, and 1990 German reunification, civic nationalism peacefully toppled Soviet domination and anchored newly liberated democracies inside the stabilizing supranational EU and NATO. Yet in multi-ethnic Yugoslavia, populist leaders like Slobodan Milosevic weaponized ethnic nationalism into brutal civil war and the 1995 Srebrenica genocide—proving that across nearly two centuries, nationalism remained Europe's sharpest double-edged sword.",
+                  "steps": [
+                    "Check Full Timeline: Did you address nineteenth-century (1815–1914), World War era (1914–1945), AND Cold War/post-1989 (1945–1995) developments?",
+                    "Check Nuanced Evaluation: Did you weigh BOTH destabilizing impacts (Habsburg/Balkan collapse, Nazi ultranationalism, Yugoslavia) AND stabilizing/liberating roles (unified nation-states, 1989 peaceful liberation, EU containment)?",
+                    "Check Evidence Precision: Did you anchor every claim with specific treaties, leaders, dates, and regions rather than broad generalizations?",
+                    "Self-scoring notice: Award 0 or 1 point independently on each of the 6 rubric criteria (Thesis/Claim, Contextualization, Specific Historical Evidence, Argumentative Support, Historical Reasoning Process, Complexity; 6 raw points maximum). Liminal LEQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

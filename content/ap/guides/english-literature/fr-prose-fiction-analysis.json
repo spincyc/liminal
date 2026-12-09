@@ -1,0 +1,120 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "fr-prose-fiction-analysis",
+  "kind": "fr-archetype",
+  "title": "Free-response workshop: Prose Fiction Analysis Essay (Q2)",
+  "author": "elit-fr-author",
+  "summary": "How to write cohesive 40-minute Prose Fiction Analysis essays: diagnosing narrative perspective and focalization, analyzing character dynamics and setting tension, embedding concise quotations inside sustained commentary, and meeting the 6-point rubric.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elit-fr-prose-fiction-analysis-g1",
+      "alt": "Narrative perspective and focalization spectrum for Q2 Prose Fiction Analysis moving from Closer and Subjective on the left to More Distant and Broad on the right across three boxes: First-Person ('I') with immediate bias and self-image gaps, Third-Person Limited with free indirect discourse blending narrator poise and character anxiety, and Third-Person Omniscient contrasting private motives with public appearances.",
+      "caption": "Diagnose narrative perspective and distance first on Q2 to unlock irony, focalization, and character tension."
+    }
+  ],
+  "sections": [
+    {
+      "id": "prose-method",
+      "title": "What Q2 asks and how to annotate prose in 8 minutes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 2 presents an excerpt of roughly 450–750 words from a short story, novel, or play and asks how the author uses literary elements and techniques to portray a complex character, relationship, or experience. Because prose looks deceptively easy to understand literally, the biggest danger on Q2 is drifting into plot recap."
+        },
+        {
+          "type": "figure",
+          "id": "elit-fr-prose-fiction-analysis-g1"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–2 (Read Context & Perspective): Read the italic/introductory context carefully, then diagnose who narrates—first-person, third-person limited (watch for free indirect discourse), or intrusive omniscient—and how much ironic distance separates narrator from character.",
+            "Minutes 2–5 (Track Shifts & Contrasts): Mark where dialogue, physical setting, or internal reflection pivots. Note foils (characters whose poise, values, or bluntness expose the protagonist).",
+            "Minutes 5–8 (Select Short Anchors & Draft Thesis): Circle 6–10 crisp words, images, or gestures across the beginning, middle, and ending, and write a thesis capturing the character's complexity (often two competing impulses).",
+            "Minutes 8–38 (Draft by Narrative Beats): Organize 2–3 body paragraphs around sequential shifts in the excerpt, weaving short phrases directly into commentary on psychology and craft."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The Q2 Complexity Rule: look for contradictions inside a character",
+          "text": "Almost every AP® Q2 prompt asks about a 'complex' relationship, character, or reaction. Complexity rarely means 'good then bad'; it usually means two forces pulling simultaneously—pride warring with affection, eagerness colliding with dread, outward compliance masking inward rebellion.",
+          "conditions": [
+            "Analyze physical setting as psychological mirror or social constraint—not mere background scenery.",
+            "Treat silence, hesitation, dashes, and unspoken thoughts as purposeful narrative choices."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prose-models-and-traps",
+      "title": "Model prose analysis, common traps, and self-check",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Embedding micro-quotations inside active analytical commentary (Row B 3–4 level).",
+          "text": "Weak: 'The narrator says John is practical in the extreme and laughs at her. This shows John doesn't understand her.' Stronger: 'By noting flatly that \"John laughs at me, of course, but one expects that in marriage,\" the narrator exposes—with quiet dramatic irony—how completely Victorian marital convention normalizes condescending dismissal as affectionate routine.'"
+        },
+        {
+          "type": "trap",
+          "text": "Spending an entire paragraph retelling what happened in dialogue without analyzing subtext, power dynamics, or narrative framing.",
+          "fix": "Never write 'Then she says... and then he replies...' Instead, ask what remains UNSAID in the exchange, who controls the conversation's pace, and how narrative tags expose hidden tension."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming a first-person narrator is automatically truthful and objective.",
+          "fix": "Test every first-person narrator for defensive phrasing, self-justifying excuses, or moments where reported actions contradict self-praise."
+        },
+        {
+          "type": "example",
+          "prompt": "Worked miniature Q2 analysis: Consider a scene where a cautious young clerk dusts a yellowing photograph of an unnamed family acquaintance every week while wondering whether leaving home is 'wise.' How do you turn that single detail into a Row B 4-level analytical sequence?",
+          "answer": "Claim -> Embedded Evidence -> Craft-to-Meaning Commentary linking domestic routine directly to psychological paralysis.",
+          "steps": [
+            "Claim: Domestic objects in the parlor embody how inherited routine binds the character far more tightly than genuine joy.",
+            "Embedded Evidence: Weekly dusting of a 'yellowing photograph' belonging to a priest whose name she 'had never found out' pairs dutiful care with hollow anonymity.",
+            "Commentary: Preserving a nameless relic out of pure habit illustrates why her interior question ('Was that wise?') tilts toward stasis—familiarity feels safe precisely because it demands no new risk, even when its living meaning has long since faded."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+        },
+        {
+          "type": "check",
+          "id": "elit-fr-prose-fiction-analysis-c1",
+          "prompt": "In an excerpt where a proud gentleman proposes marriage while dwelling loudly on the woman's 'family inferiority,' why is analyzing the third-person narrator's aside—'he had no doubt of a favourable answer'—crucial for moving a Q2 essay from 2/4 to 4/4 in Row B?",
+          "hint": "Think about what that narrative detail reveals about BOTH characters' perspectives and why her anger intensifies.",
+          "answer": "Unpacking the narrator's revelation of his complacent certainty exposes the dramatic collision between his aristocratic entitlement and her fierce moral autonomy—explaining WHY her initial sympathy for his coming pain flips instantaneously into sharp anger.",
+          "steps": [
+            "Connect narrative perspective directly to character psychology rather than treating it as neutral background fact.",
+            "Trace cause-and-effect emotional shifts across the scene to sustain a clear line of reasoning."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Q2 Prose Fiction workshop set",
+              "ref": "test:fr-prose-fiction-analysis"
+            },
+            {
+              "label": "Unit 1 review: Short Fiction I",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 4 review: Short Fiction II",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 7 review: Short Fiction III",
+              "ref": "guide:review-u7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

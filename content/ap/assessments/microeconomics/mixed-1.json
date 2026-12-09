@@ -1,0 +1,490 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: core graphs, controls, and market power",
+  "author": "mic-prep-author",
+  "directions": "This original Liminal mixed set interleaves 20 five-choice (A–E) questions across all six units of the Course for AP® Microeconomics at exam pace: 23 minutes, with a four-function calculator allowed and no formula sheet. Record raw points out of 20; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "mic-mixed-1-f1",
+      "alt": "Feed corn market graph with Quantity from 0 to 85 bushels and Price from $0 to $26. Demand runs from (0, 24) through (30, 18) and (50, 14). Supply runs from (0, 4) through (30, 10), (50, 14), and (70, 18). A dashed horizontal price floor sits at $18 with the triangle between Q = 30 and Q = 50 shaded and labeled DWL.",
+      "caption": "Feed corn market with an $18 price floor"
+    },
+    {
+      "id": "mic-mixed-1-f2",
+      "alt": "Natural monopoly graph for Metro District Heating with Connections from 0 to 80 thousand and Price/Cost from $0 to $84. Demand runs from (0, 80) through (32, 48), (48, 32), and (64, 16). Dashed MR runs from (0, 80) to (40, 0). Horizontal MC sits at $16. Declining ATC passes through (32, 40), (48, 32), and (64, 28).",
+      "caption": "Natural monopoly: Metro District Heating"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 23,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 20 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-mixed-1-mc01",
+              "prompt": "Kora needs 3 labor hours per electric bike and 6 hours per scooter, whereas Tala needs 4 hours per electric bike and 4 hours per scooter. Which specialization matches comparative advantage?",
+              "choices": [
+                "Neither gains from trade because each holds an absolute advantage in one good.",
+                "Tala produces both because its input ratio is equal across the two goods.",
+                "Kora produces both because it takes fewer hours for electric bikes.",
+                "Kora specializes in electric bikes, and Tala specializes in scooters.",
+                "Tala specializes in electric bikes, and Kora specializes in scooters."
+              ],
+              "key": "D",
+              "rationale": "In an input table, Kora's opportunity cost of 1 bike is 3/6 = 0.5 scooters (vs. Tala's 1 scooter), so Kora specializes in bikes and Tala specializes in scooters.",
+              "distractorNotes": {
+                "A": "When each country has an absolute advantage in a different good, each also holds comparative advantage in that good.",
+                "B": "Equal input times in Tala mean an opportunity cost of 1, which is higher than Kora's 0.5 cost for bikes.",
+                "C": "Tala uses fewer hours for scooters (4 < 6) and holds comparative advantage in scooters (1 bike vs. Kora's 2 bikes).",
+                "E": "Kora gives up only 3/6 = 0.5 scooters per bike vs. Tala's 4/4 = 1 scooter, so Kora holds comparative advantage in bikes."
+              },
+              "topics": [
+                "MIC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc02",
+              "prompt": "Refer to the feed corn market graph with a binding $18 price floor. What are the resulting unsold surplus and deadweight loss?",
+              "choices": [
+                "A surplus of 40 bushels and a deadweight loss of $40",
+                "A surplus of 20 bushels and a deadweight loss of $80",
+                "A surplus of 40 bushels and a deadweight loss of $80",
+                "A surplus of 40 bushels and a deadweight loss of $160",
+                "A shortage of 40 bushels and a deadweight loss of $80"
+              ],
+              "key": "C",
+              "rationale": "At $18, Q_d = 30 and Q_s = 70, leaving a 40-bushel surplus. Supply height at Q = 30 is $10, so DWL = 0.5 × ($18 − $10) × (50 − 30) = $80.",
+              "distractorNotes": {
+                "A": "Using ($18 − $14) instead of the full vertical gap ($18 − $10) at Q = 30 counts only half of DWL.",
+                "B": "At $18, Q_s = 70 and Q_d = 30, so the surplus is 70 − 30 = 40 bushels, not 20.",
+                "D": "Multiplying ($18 − $10) × (50 − 30) = $160 omits the 1/2 factor in the triangle area formula.",
+                "E": "A price floor above equilibrium ($18 > $14) creates excess supply (a surplus), not a shortage."
+              },
+              "topics": [
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL"
+              ],
+              "figureIds": [
+                "mic-mixed-1-f1"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc03",
+              "prompt": "At a competitive textile plant producing 400 yards per day, price is $15, MC is $15 (rising), ATC is $19, and AVC is $12. What is the plant's optimal short-run action?",
+              "choices": [
+                "Shut down immediately because P ($15) lies below ATC ($19), causing an economic loss.",
+                "Raise its selling price from $15 to $19 to break even immediately.",
+                "Expand output past 400 yards until average total cost drops down to $15.",
+                "Cut output to 200 yards so average fixed cost drops below $3 per yard.",
+                "Keep producing 400 yards; the $1,600 loss beats shutting down ($2,800 FC)."
+              ],
+              "key": "E",
+              "rationale": "Here P = MC ($15) at 400 yards, and P ($15) > AVC ($12). Operating loss is ($19 − $15) × 400 = $1,600, strictly less than shutting down and paying FC = ($19 − $12) × 400 = $2,800.",
+              "distractorNotes": {
+                "A": "Because P ($15) exceeds AVC ($12), operating contributes $1,200 toward fixed costs and loses $1,600 instead of $2,800.",
+                "B": "A competitive price taker loses all sales if it attempts to charge above the $15 market price.",
+                "C": "Because MC is rising above $15 past 400 yards, every additional yard loses money (MC > P).",
+                "D": "Cutting output increases average fixed cost (FC/Q rises as Q falls) and sacrifices profitable contribution margin."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc04",
+              "prompt": "Refer to the Metro District Heating natural monopoly graph. What are the regulated price and quantity under fair-return regulation versus socially optimal regulation?",
+              "choices": [
+                "Fair-return: P = $32, Q = 48; socially optimal: P = $16, Q = 64.",
+                "Fair-return: P = $28, Q = 64; socially optimal: P = $16, Q = 64.",
+                "Fair-return: P = $48, Q = 32; socially optimal: P = $32, Q = 48.",
+                "Fair-return: P = $40, Q = 32; socially optimal: P = $16, Q = 48.",
+                "Fair-return: P = $16, Q = 64; socially optimal: P = $32, Q = 48."
+              ],
+              "key": "A",
+              "rationale": "Fair-return (zero economic profit) regulation sets P = ATC at (48, $32); socially optimal (allocatively efficient) regulation sets P = MC at (64, $16).",
+              "distractorNotes": {
+                "B": "At Q = 64, demand sits at $16, not $28; $28 is ATC(64), showing the $12/unit loss under socially optimal pricing.",
+                "C": "P = $48, Q = 32 is the unregulated monopoly equilibrium (MR = MC), not fair-return regulation.",
+                "D": "At Q = 32, ATC is $40 while demand is $48; fair-return intersects D = ATC at (48, $32).",
+                "E": "This swaps the two regimes: fair-return sets P = ATC ($32, Q = 48), while socially optimal sets P = MC ($16, Q = 64)."
+              },
+              "topics": [
+                "MIC.4.NATURAL_MONOPOLY_REGULATION"
+              ],
+              "figureIds": [
+                "mic-mixed-1-f2"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc05",
+              "prompt": "A bakery hires pastry chefs in a competitive labor market at $20/hr and leases mixers at $40/hr. Currently MP_L = 10 cakes/hr and MP_K = 28 cakes/hr. How should the bakery adjust inputs to produce the same output at lower cost?",
+              "choices": [
+                "Keep the current mix because both inputs yield positive marginal products.",
+                "Double both chefs and mixers so that MP_L rises to match MP_K.",
+                "Hire more pastry chefs and rent fewer mixers because chefs cost half as much per hour.",
+                "Cut both chefs and mixers proportionally until MP_L equals $20.",
+                "Rent more mixers and hire fewer pastry chefs because MP_K/P_K (0.7) > MP_L/P_L (0.5)."
+              ],
+              "key": "E",
+              "rationale": "MP_L/P_L = 10/$20 = 0.5 cakes/$ whereas MP_K/P_K = 28/$40 = 0.7 cakes/$. Shifting spending from chefs to mixers lowers cost until diminishing returns equate MP/P.",
+              "distractorNotes": {
+                "A": "When MP_K/P_K ≠ MP_L/P_L, the firm can lower total cost for the same output by shifting spending toward the higher-ratio input.",
+                "B": "Doubling both inputs raises total output rather than minimizing cost for a fixed target output.",
+                "C": "Least-cost hiring depends on marginal product per dollar (MP/P), not raw input price.",
+                "D": "Least-cost minimization equates MP_L/P_L to MP_K/P_K, not MP_L to the dollar wage."
+              },
+              "topics": [
+                "MIC.5.LEAST_COST_INPUT_COMBINATION"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc06",
+              "prompt": "Which good is BOTH rivalrous in consumption and non-excludable, making it vulnerable to the tragedy of the commons?",
+              "choices": [
+                "A pair of waterproof hiking boots sold at an outdoor-gear store",
+                "Unregulated groundwater in a shared underground desert aquifer",
+                "A national tornado-warning radio broadcast transmitted across public airwaves",
+                "A subscription streaming channel encrypted behind a monthly household paywall",
+                "A tolled express highway lane during off-peak midnight hours with zero traffic"
+              ],
+              "key": "B",
+              "rationale": "Water pumped from an open shared aquifer leaves less water for neighboring wells (rivalrous), and without strict pumping permits no landowner can easily be excluded (non-excludable)—defining a common resource.",
+              "distractorNotes": {
+                "A": "Retail boots are both rivalrous and excludable, defining a standard private good.",
+                "C": "Emergency radio broadcasts are non-rivalrous and non-excludable, defining a pure public good.",
+                "D": "Encrypted streaming is excludable and non-rivalrous, defining a club good.",
+                "E": "An uncongested toll lane is excludable and non-rivalrous, making it a club good."
+              },
+              "topics": [
+                "MIC.6.PUBLIC_COMMON_CLUB_GOODS"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc07",
+              "prompt": "A state replaces a flat 6% general sales tax on groceries with a graduated income tax whose rates rise from 2% on low incomes to 9% on high incomes. How does this reform affect after-tax income inequality?",
+              "choices": [
+                "It causes the Lorenz curve to rise above the 45-degree line of perfect equality.",
+                "It leaves the Lorenz curve unchanged because total state revenue stays constant.",
+                "It shifts the Lorenz curve inward toward equality and lowers the Gini coefficient.",
+                "It lowers the Gini coefficient to a negative number below zero.",
+                "It shifts the Lorenz curve outward away from equality and raises the Gini coefficient."
+              ],
+              "key": "C",
+              "rationale": "Grocery sales taxes are regressive (taking a larger percentage from poorer households), while graduated income taxes are progressive. Swapping regressive for progressive taxation moves the Lorenz curve closer to the equality line and decreases the Gini coefficient.",
+              "distractorNotes": {
+                "A": "Because households are ordered from poorest to richest, a Lorenz curve can never lie above the 45-degree equality line.",
+                "B": "Revenue-neutral shifts from regressive to progressive taxes alter after-tax shares across quintiles.",
+                "D": "Gini coefficients range strictly between 0 (perfect equality) and 1 (complete inequality) and are never negative.",
+                "E": "Replacing a regressive grocery sales tax with a progressive income tax reduces inequality rather than widening it."
+              },
+              "topics": [
+                "MIC.6.INCOME_INEQUALITY_LORENZ_GINI"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc08",
+              "prompt": "A shopper buys apples and granola bars with a fixed budget such that MU_apples/P_apples = 12 utils/$ and MU_granola/P_granola = 7 utils/$. To maximize total utility, what should the shopper do?",
+              "choices": [
+                "Keep the bundle unchanged because both goods yield positive utility per dollar.",
+                "Spend the entire budget exclusively on granola bars so diminishing utility disappears.",
+                "Buy more apples and fewer granola bars until MU/P equalizes across both goods.",
+                "Buy more of both goods simultaneously until both ratios fall to zero.",
+                "Buy fewer apples and more granola bars until MU_apples rises above 12 utils/$."
+              ],
+              "key": "C",
+              "rationale": "Because each dollar spent on apples yields 12 utils versus 7 utils on granola bars, shifting spending toward apples raises total utility by 5 utils per reallocated dollar until diminishing marginal utility equates MU/P.",
+              "distractorNotes": {
+                "A": "Positive MU/P is not enough; maximizing utility requires equal MU/P on the last dollar spent on each good.",
+                "B": "Shifting entirely into the lower-MU/$ good drastically lowers total utility.",
+                "D": "Because the shopper's budget is already exhausted, buying more of both goods is infeasible.",
+                "E": "Reallocating spending away from the higher-MU/$ good lowers total utility instead of increasing it."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc09",
+              "prompt": "When the price of trail-running shoes increases by 12%, quantity demanded of cushioned running socks falls by 6% at unchanged sock prices. What is the cross-price elasticity of demand, and how are the goods related?",
+              "choices": [
+                "+2.00; trail-running shoes and cushioned socks are substitutes.",
+                "−2.00; trail-running shoes and cushioned socks are complements.",
+                "−0.50; trail-running shoes and cushioned socks are complements.",
+                "+0.50; trail-running shoes and cushioned socks are substitutes.",
+                "−0.50; cushioned running socks are an inferior good."
+              ],
+              "key": "C",
+              "rationale": "XED = %ΔQ_socks / %ΔP_shoes = −6% / +12% = −0.50. Because XED < 0, the two goods are complements.",
+              "distractorNotes": {
+                "A": "This both drops the minus sign and inverts the numerator and denominator.",
+                "B": "Dividing 12% by −6% inverts the cross-price elasticity formula (%ΔQ_socks / %ΔP_shoes).",
+                "D": "Quantity demanded moved downward (−6%) when shoe prices rose (+12%), producing a negative sign.",
+                "E": "Cross-price elasticity tests substitutes vs. complements across two goods, not income effects."
+              },
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc10",
+              "prompt": "Which statement accurately distinguishes accounting profit from economic profit?",
+              "choices": [
+                "Zero economic profit implies that accounting profit must also equal exactly zero.",
+                "Economic profit always exceeds accounting profit whenever an owner invests personal savings.",
+                "Accounting profit subtracts implicit costs from revenue, whereas economic profit subtracts explicit costs only.",
+                "Economic profit deducts explicit and implicit costs; accounting profit deducts explicit costs only.",
+                "Accounting profit includes sunk fixed costs while economic profit excludes all explicit rent."
+              ],
+              "key": "D",
+              "rationale": "Accounting profit = TR − explicit costs, whereas economic profit = TR − (explicit costs + implicit costs) = accounting profit − implicit costs.",
+              "distractorNotes": {
+                "A": "Zero economic profit means accounting profit is positive and exactly equals the owner's implicit opportunity costs.",
+                "B": "Because implicit costs are positive, economic profit is strictly LESS than accounting profit.",
+                "C": "This reverses the two definitions: accounting profit counts explicit outlays only, while economic profit deducts both explicit and implicit costs.",
+                "E": "Both profit measures subtract explicit operating expenses from total revenue; they differ by implicit opportunity costs."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc11",
+              "prompt": "In a competitive market with upward-sloping supply and downward-sloping demand, suppose an unexpected breakthrough in greenhouse automation halves tomato production costs. How do equilibrium price, quantity, and consumer surplus change?",
+              "choices": [
+                "Equilibrium price falls, equilibrium quantity stays unchanged, and consumer surplus stays unchanged.",
+                "Equilibrium price rises, equilibrium quantity rises, and consumer surplus increases.",
+                "Equilibrium price falls, equilibrium quantity rises, and consumer surplus decreases.",
+                "Equilibrium price rises, equilibrium quantity falls, and consumer surplus decreases.",
+                "Equilibrium price falls, equilibrium quantity rises, and consumer surplus increases."
+              ],
+              "key": "E",
+              "rationale": "Halving production costs shifts market supply rightward along stationary demand, reducing P*, increasing Q*, and expanding the consumer surplus area above P* under D.",
+              "distractorNotes": {
+                "A": "Along downward-sloping demand, lower price increases equilibrium quantity and expands consumer surplus.",
+                "B": "A rightward supply shift lowers equilibrium price rather than raising it.",
+                "C": "Lower prices and higher quantity along a fixed demand curve strictly EXPAND the consumer surplus triangle.",
+                "D": "Lower production costs shift supply rightward rather than leftward."
+              },
+              "topics": [
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS",
+                "MIC.2.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc12",
+              "prompt": "In the short run, a coffee roastery's total cost rises from $420 at 20 bags to $465 at 25 bags. What is the approximate marginal cost per bag over this 5-bag range?",
+              "choices": [
+                "$9.00",
+                "$18.60",
+                "$21.00",
+                "$22.50",
+                "$45.00"
+              ],
+              "key": "A",
+              "rationale": "Marginal cost equals ΔTC / ΔQ = ($465 − $420) / (25 − 20) = $45 / 5 = $9.00 per bag.",
+              "distractorNotes": {
+                "B": "Dividing $465 by 25 computes average total cost at 25 bags rather than marginal cost (ΔTC / ΔQ).",
+                "C": "Dividing $420 by 20 computes average total cost at 20 bags rather than marginal cost.",
+                "D": "Dividing $45 by 2 instead of ΔQ = 5 bags overstates per-bag marginal cost.",
+                "E": "Forty-five dollars is the total cost change across all 5 extra bags before dividing by ΔQ = 5."
+              },
+              "topics": [
+                "MIC.3.SHORT_RUN_COST_CURVES"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc13",
+              "prompt": "Suppose a perfectly competitive, constant-cost florist market is in long-run equilibrium when a permanent tariff raises imported ribbon costs (a variable input for every florist). After full long-run adjustment, how do the equilibrium price and number of florists change?",
+              "choices": [
+                "Equilibrium price falls below its original level because exit reduces total industry demand.",
+                "Equilibrium price rises to the new higher minimum ATC, and the number of florists decreases.",
+                "Equilibrium price rises, and new florists enter because higher market prices promise extra profit.",
+                "Equilibrium price returns to its original level, and the number of florists increases.",
+                "Equilibrium price stays unchanged while surviving florists absorb permanent economic losses."
+              ],
+              "key": "B",
+              "rationale": "Higher ribbon costs shift every firm's MC and ATC upward, creating short-run losses. Firms exit until market supply shifts left enough for price to reach the new higher minimum ATC, leaving fewer firms and zero economic profit.",
+              "distractorNotes": {
+                "A": "Firm exit shifts market supply leftward, raising price rather than lowering it.",
+                "C": "The higher price merely covers the new higher minimum ATC ($0 profit), attracting zero net entry.",
+                "D": "Higher variable input costs permanently shift every firm's MC and ATC upward, raising the long-run minimum ATC price.",
+                "E": "Firms exit in the long run until market supply falls enough to restore price to the new higher minimum ATC."
+              },
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc14",
+              "prompt": "Why does a firm experience falling LRATC (economies of scale) at small plant outputs and rising LRATC (diseconomies of scale) at extremely large plant outputs?",
+              "choices": [
+                "Marginal revenue exceeds price at small scale and falls below average cost at large scale.",
+                "Specialization lowers unit cost initially; bureaucracy raises unit cost at giant scale.",
+                "Workers work slower in small shops and refuse overtime pay once plants grow large.",
+                "Average fixed cost rises steadily whenever a firm builds a second factory in the long run.",
+                "Fixed rent spreads out at small scale, while diminishing marginal returns set in at giant scale."
+              ],
+              "key": "B",
+              "rationale": "In the long run all inputs vary: economies of scale stem from specialization and high-capacity equipment, whereas diseconomies of scale stem from communication bottlenecks and bureaucratic overhead.",
+              "distractorNotes": {
+                "A": "LRATC is determined purely by production technology and input costs, independent of marginal revenue.",
+                "C": "Economies and diseconomies of scale reflect structural specialization versus organizational coordination costs.",
+                "D": "There are no fixed costs in the long run because every input is variable.",
+                "E": "Fixed rent spreading and diminishing marginal returns are strictly SHORT-RUN phenomena; LRATC varies ALL inputs."
+              },
+              "topics": [
+                "MIC.3.LONG_RUN_ECONOMIES_OF_SCALE"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc15",
+              "prompt": "On the Metro District Heating natural monopoly graph, if regulators enforce socially optimal pricing (P = MC = $16, Q = 64 thousand), what minimum lump-sum subsidy (in thousands of dollars) keeps the utility breaking even?",
+              "choices": [
+                "$256 thousand",
+                "$384 thousand",
+                "$512 thousand",
+                "$768 thousand",
+                "$1,024 thousand"
+              ],
+              "key": "D",
+              "rationale": "At Q = 64 thousand, P = MC = $16 while ATC = $28, producing a loss of ($28 − $16) × 64 = $768 thousand that must be covered by a $768 thousand lump-sum subsidy.",
+              "distractorNotes": {
+                "A": "Two hundred fifty-six thousand is unregulated monopoly profit at Q = 32, not the loss at Q = 64.",
+                "B": "Using half of the $12 unit loss ($6 × 64) understates the total $768 thousand deficit.",
+                "C": "Computing ($24 − $16) × 64 misreads ATC(64) as $24 instead of $28.",
+                "E": "One thousand twenty-four thousand is total revenue at Q = 64 ($16 × 64), not the economic loss."
+              },
+              "topics": [
+                "MIC.4.NATURAL_MONOPOLY_REGULATION"
+              ],
+              "figureIds": [
+                "mic-mixed-1-f2"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc16",
+              "prompt": "Alpha and Beta are duopolists choosing simultaneously between Discount and Hold. Profits in millions (Alpha, Beta) are: (Discount, Discount) = ($15M, $15M); (Discount, Hold) = ($35M, $10M); (Hold, Discount) = ($10M, $35M); (Hold, Hold) = ($28M, $28M). Which statement is true?",
+              "choices": [
+                "Discount dominates for both, trapping them at ($15M, $15M) below (Hold, Hold).",
+                "Both have a dominant strategy to Hold because $28M exceeds $15M for each firm.",
+                "There are two pure-strategy Nash equilibria: (Discount, Discount) and (Hold, Hold).",
+                "Neither firm has a dominant strategy, and the Nash equilibrium is (Discount, Hold).",
+                "Alpha has a dominant strategy to Discount, while Beta has no dominant strategy."
+              ],
+              "key": "A",
+              "rationale": "For both Alpha and Beta, Discount strictly beats Hold against Hold ($35M > $28M) and against Discount ($15M > $10M). Thus (Discount, Discount) at ($15M, $15M) is the unique prisoner's-dilemma Nash equilibrium.",
+              "distractorNotes": {
+                "B": "Against Hold, Discount pays $35M > $28M; against Discount, Discount pays $15M > $10M—so Discount strictly dominates Hold.",
+                "C": "At (Hold, Hold) either firm gains $7M by defecting to Discount, so (Hold, Hold) is not a Nash equilibrium.",
+                "D": "At (Discount, Hold) Beta gains $5M ($15M vs. $10M) by switching to Discount.",
+                "E": "The payoff matrix is completely symmetric, so Discount is dominant for Beta too."
+              },
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc17",
+              "prompt": "Compared with a perfectly competitive industry that has identical demand and constant MC, what does an unregulated single-price monopoly do?",
+              "choices": [
+                "Eliminates all consumer surplus while expanding total social surplus above competition.",
+                "Produces more output, charges a lower price, and achieves productive efficiency.",
+                "Produces the exact same output at a higher price, creating zero deadweight loss.",
+                "Produces less output, charges a higher price, reduces consumer surplus, and creates deadweight loss.",
+                "Produces less output, charges a price equal to marginal cost, and earns zero economic profit."
+              ],
+              "key": "D",
+              "rationale": "Setting MR = MC < P restricts output below the competitive P = MC quantity, raises price, shrinks consumer surplus, and creates a deadweight-loss triangle.",
+              "distractorNotes": {
+                "A": "Only perfect price discrimination eliminates all CS and DWL; single-price monopoly leaves some CS and lowers total surplus.",
+                "B": "Restricting output to MR = MC cuts quantity below P = MC, raising price above MC and creating DWL.",
+                "C": "Higher price along downward-sloping demand always lowers quantity demanded, creating deadweight loss.",
+                "E": "A single-price monopolist charges P > MC and earns positive economic profit when P > ATC."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc18",
+              "prompt": "In a perfectly competitive labor market, a firm's MRP_L for its 6th worker is $190 per day, its MRP_L for its 7th worker is $160 per day, and the market wage is $175 per day. How many workers should the firm hire?",
+              "choices": [
+                "6 workers",
+                "7 workers",
+                "8 workers",
+                "9 workers",
+                "10 workers"
+              ],
+              "key": "A",
+              "rationale": "Hire every worker whose MRP ≥ MRC ($175). Worker 6 adds $190 ≥ $175 (+$15 profit), whereas worker 7 adds $160 < $175 (−$15 profit), so 6 workers maximizes profit.",
+              "distractorNotes": {
+                "B": "The 7th worker adds $160 in revenue while costing $175, cutting daily profit by $15.",
+                "C": "With diminishing returns, the 8th worker adds even less than $160 while still costing $175.",
+                "D": "Hiring 9 workers moves even farther into negative marginal profit territory (MRP < $175).",
+                "E": "Every hire past the 6th worker subtracts from total daily profit because MRP falls below $175."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc19",
+              "prompt": "Why can a carefully chosen minimum wage increase employment in a monopsony labor market even though a binding minimum wage reduces employment in a competitive labor market?",
+              "choices": [
+                "Monopsonies always pay wages strictly above marginal revenue product before regulation.",
+                "A minimum wage reduces total hourly wage bills below the unregulated monopsony wage bill.",
+                "A minimum wage forces the monopsony's labor supply curve to become vertical.",
+                "A minimum wage shifts the monopsony's MRP_L curve rightward by boosting worker productivity.",
+                "It flattens MRC at W_min, lowering MRC below the unregulated monopsony's MRC."
+              ],
+              "key": "E",
+              "rationale": "For a monopsony, a minimum wage W_min ∈ (W_m, W_c] removes the need to raise wages on earlier workers when hiring up to S_L(W_min), flattening MRC at W_min < MRC_unregulated and expanding employment.",
+              "distractorNotes": {
+                "A": "Unregulated monopsonies pay wages strictly BELOW marginal revenue product (W_m < MRP_L).",
+                "B": "Raising both wages and employment increases the total wage bill while expanding employment toward L_c.",
+                "C": "Market labor supply stays upward-sloping; the wage floor simply flattens the effective supply/MRC segment up to Q_s(W_min).",
+                "D": "Minimum wages alter the firm's marginal resource cost (MRC) curve rather than directly shifting MRP_L."
+              },
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ]
+            },
+            {
+              "id": "mic-mixed-1-mc20",
+              "prompt": "When a small open economy removes an existing import tariff on footwear (where world price lies below autarky price), what happens to domestic price, domestic production, and total domestic economic surplus?",
+              "choices": [
+                "Domestic price and domestic production remain unchanged because tariffs only affect foreign sellers.",
+                "Domestic price falls, domestic production falls, imports rise, and total domestic surplus rises.",
+                "Domestic price falls, domestic production rises, imports fall, and total domestic surplus rises.",
+                "Domestic price falls, domestic production falls, and total domestic surplus falls because tariff revenue ends.",
+                "Domestic price rises, domestic production rises, imports fall, and total domestic surplus falls."
+              ],
+              "key": "B",
+              "rationale": "Repealing a tariff lowers domestic price back to P_w: domestic production shrinks, domestic consumption and imports expand, and eliminating both DWL triangles raises total domestic surplus.",
+              "distractorNotes": {
+                "A": "Removing an import tariff immediately lowers domestic price to P_w, expanding consumption and cutting higher-cost domestic output.",
+                "C": "Lower domestic prices reduce domestic quantity supplied along upward-sloping domestic supply and increase imports.",
+                "D": "Consumer surplus gains exceed the combined loss of domestic producer surplus and tariff revenue, eliminating DWL and raising total surplus.",
+                "E": "Removing a tariff lowers the domestic price down to P_w rather than raising it."
+              },
+              "topics": [
+                "MIC.2.INTERNATIONAL_TRADE_TARIFFS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

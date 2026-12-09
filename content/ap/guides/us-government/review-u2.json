@@ -1,0 +1,212 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Interactions Among Branches of Government",
+  "author": "usgov-review-author",
+  "summary": "Retrieval-first review of AP® U.S. Government Unit 2 (the largest exam unit, 25–36%): House vs. Senate rules and representation models, formal and informal presidential powers (Federalist No. 70), judicial review and precedent (Federalist No. 78, Marbury v. Madison), bureaucratic rulemaking and iron triangles, and federal budgets.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "usgov-review-u2-g1",
+      "alt": "Triangular diagram of the Iron Triangle policy subsystem connecting Congressional Committees (Appropriations and Oversight), Bureaucratic Agencies (Rulemaking and Enforcement), and Interest Groups (Lobbyists and PACs) via reciprocal arrows: Committees supply funding/statutory authority to Agencies and favorable laws/access to Interest Groups; Agencies supply policy expertise to Committees and favorable rules to Interest Groups; Interest Groups supply campaign support to Committees and lobbying/technical data to Agencies.",
+      "caption": "The iron triangle policy subsystem linking committees, agencies, and interest groups."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 2 carries the largest multiple-choice weight on the exam (25–36%). Test your cold recall on Congress, the presidency, federal courts, and the bureaucracy before reviewing the tables below."
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Compare the House of Representatives and U.S. Senate across four institutional differences: member count & term length, exclusive constitutional powers, debate-control mechanisms, and constituency size.",
+          "hint": "Recall 435 vs. 100, origination/impeachment vs. confirmation/treaties, Rules Committee vs. filibuster/cloture.",
+          "answer": "House: 435 members, 2-year terms, smaller single-member districts, initiates revenue bills and votes to impeach, uses House Rules Committee to cap floor debate/amendments. Senate: 100 members, 6-year staggered statewide terms, confirms judges/cabinet/ambassadors, ratifies treaties (2/3), conducts impeachment trials (2/3 to convict), and allows unlimited debate/filibusters requiring 60 cloture votes (except reconciliation).",
+          "steps": [
+            "Keep House-only powers (revenue origination, impeachment indictment, Rules Committee, discharge petition) separate from Senate-only powers (confirmations, treaty ratification, impeachment trial, filibuster/holds)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish formal (constitutional) presidential powers from informal presidential powers, giving two accurate examples of each and linking them to Hamilton's argument in Federalist No. 70.",
+          "hint": "Separate Article II text (veto, commander in chief, treaties, pardons) from modern tools (executive orders, executive agreements, bully pulpit).",
+          "answer": "Formal powers (Article II): veto/pocket veto, Commander in Chief, nominating federal judges/cabinet, negotiating treaties (with 2/3 Senate), pardons, State of the Union. Informal powers: executive orders, executive agreements (bypassing 2/3 Senate vote), signing statements, executive privilege, and the bully pulpit ('going public'). Both reflect Hamilton's Federalist No. 70 call for unity and energy in a single executive with clear accountability.",
+          "steps": [
+            "Formal = explicitly named in Article II; Informal = developed through practice/implied executive power.",
+            "Remember informal tools like executive orders and executive agreements can be reversed by future presidents or checked by courts/Congress."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u2-c3",
+          "see": "traps-and-models",
+          "prompt": "Connect Federalist No. 78 and Marbury v. Madison (1803) to explain judicial review, and list three constitutional checks Congress or the president can apply against the federal judiciary.",
+          "hint": "Recall 'least dangerous branch', lifetime tenure, and how Article V, appointments, and court structure check judges.",
+          "answer": "Federalist No. 78 argued that life-tenured judges ('during good behavior') form the 'least dangerous' branch (neither sword nor purse) tasked with guarding the Constitution against invalid statutes. Marbury v. Madison (1803) established judicial review by striking down Section 13 of the Judiciary Act of 1789. Checks on courts: (1) presidential nomination and Senate confirmation of future judges, (2) Article V constitutional amendments overriding judicial rulings, (3) congressional control over lower court creation, budgets, and appellate jurisdiction (plus impeachment for high crimes).",
+          "steps": [
+            "Link Federalist No. 78 directly to Marbury v. Madison (1803).",
+            "Remember Congress CANNOT cut sitting judges' salaries (Article III protection)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u2-c4",
+          "see": "what-to-know",
+          "prompt": "Explain why Congress delegates discretionary rulemaking authority to bureaucratic agencies, contrast iron triangles with issue networks, and name two oversight tools Congress uses to restrain agencies.",
+          "hint": "Think technical expertise, three-corner stability vs. fluid coalitions, and hearings/appropriations.",
+          "answer": "Congress delegates discretionary rulemaking because lawmakers lack specialized technical time and expertise to write detailed scientific or financial rules into every statute. An iron triangle is a closed, mutually reinforcing alliance of a congressional committee, an agency, and an interest group, whereas an issue network is a broad, fluid coalition of activists, academics, journalists, lawmakers, and agency staff. Congress checks agencies via oversight hearings, power of the purse (cutting appropriations or attaching riders), statutory rewrites, and Senate confirmation of agency heads.",
+          "steps": [
+            "Link agency discretion to specialized rulemaking and quasi-judicial enforcement.",
+            "Pair Congressional oversight hearings + appropriations control as key checks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 2 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "usgov-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "Distinguish mandatory federal spending from discretionary federal spending, and explain why growth in mandatory spending and net interest makes balancing the federal budget politically difficult.",
+          "hint": "Compare permanent entitlement formulas (Social Security, Medicare) with annual appropriations bills.",
+          "answer": "Mandatory spending is required by permanent statutory formulas for eligible citizens (such as Social Security and Medicare) without annual renewal; discretionary spending (defense, education, infrastructure, regulatory agencies) must be renewed annually through congressional appropriations bills. Because mandatory entitlements plus net interest now consume roughly three-quarters of federal outlays—and seniors vote at very high rates—cutting deficits without altering popular entitlements or raising taxes is mathematically and politically daunting.",
+          "steps": [
+            "Mandatory = permanent law formulas; Discretionary = annual appropriations.",
+            "Connect entitlement size + high senior turnout to fiscal gridlock."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "Contrast the trustee, delegate, and politico models of congressional voting behavior, and explain why House members lean toward the delegate role more frequently than U.S. Senators.",
+          "hint": "Think two-year election cycles and smaller homogeneous districts.",
+          "answer": "A delegate mirrors district constituents' stated wishes directly; a trustee exercises independent personal judgment on public welfare; a politico blends both depending on issue visibility. House members lean toward delegate voting more often because they face reelection every two years in smaller, more ideologically homogeneous districts.",
+          "steps": [
+            "Define all three models concisely.",
+            "Tie House delegate leanings to 2-year terms and smaller districts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Institutional comparison and policy subsystems",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Essential House versus Senate institutional differences.",
+          "head": [
+            "Feature",
+            "House of Representatives",
+            "U.S. Senate"
+          ],
+          "rows": [
+            [
+              "Size & Term",
+              "435 members; 2-year terms",
+              "100 members; 6-year staggered terms (1/3 up every 2 yrs)"
+            ],
+            [
+              "Exclusive powers",
+              "Originate revenue bills; vote to impeach; break Electoral College ties",
+              "Confirm judges & cabinet; ratify treaties (2/3); try impeachments (2/3)"
+            ],
+            [
+              "Debate control",
+              "House Rules Committee sets strict time & amendment rules",
+              "Unlimited debate; holds & filibusters require 60 votes for cloture (except budget reconciliation)"
+            ],
+            [
+              "Committee escape",
+              "Discharge petition (218 signatures)",
+              "Rider amendments on unrelated bills or unanimous-consent negotiations"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "usgov-review-u2-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 2 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming a Senate filibuster requires a two-thirds vote (67) or applies to federal judicial nominations.",
+          "fix": "Invoking cloture on ordinary legislation takes 60 votes (three-fifths), NOT 67; and modern Senate rules require only a simple majority (51) for executive and judicial nominations as well as budget reconciliation bills. Two-thirds (67) is for veto overrides, treaty ratification, and impeachment conviction."
+        },
+        {
+          "type": "trap",
+          "text": "Treating the president's cabinet secretaries and independent regulatory commissioners identically regarding presidential removal.",
+          "fix": "Cabinet secretaries serve at the president's pleasure and can be dismissed freely, whereas commissioners of independent regulatory agencies (like the FTC or Federal Reserve) hold staggered fixed terms and statutory protection against at-will partisan removal."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence explaining bureaucratic oversight cleanly:",
+          "text": "Even though Congress delegates discretionary rulemaking to the EPA under the Clean Air Act, committees check agency overreach by holding oversight hearings, cutting enforcement appropriations, or amending the statute to narrow agency authority."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 2 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A Senate majority passes a major tax-and-spending package by a 51–49 vote during unified government without reaching 60 votes. Explain the specific Senate procedure that permitted this outcome.",
+          "answer": "The Senate used budget reconciliation under the Congressional Budget Act of 1974, which restricts floor debate and prevents filibusters on bills strictly tied to federal revenue, spending, and debt levels, permitting simple-majority passage (51 votes, or 50 plus the Vice President's tie-breaker).",
+          "steps": [
+            "Identify budget reconciliation.",
+            "Explain why it bypasses the 60-vote cloture hurdle on fiscal-only bills."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Concept Application workshop",
+              "ref": "test:fr-concept-application"
+            },
+            {
+              "label": "Mixed set 2 (20 MC)",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "fr-short-answer",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Short-Answer Questions (SAQ)",
+  "author": "ush-fr-author",
+  "directions": "This single-type workshop mirrors the May 2027 Section II Part A mandatory 3-SAQ sequence (secondary source, primary source, and non-text visual source) at 13 minutes per prompt (39 minutes total, 9 raw points). Label parts (a), (b), and (c) clearly using specific historical nouns and causal explanations. No calculator is permitted. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-fr-short-answer-f1",
+      "alt": "Grouped bar chart of U.S. population by Census region in 1950 versus 1990 in millions: Northeast 39.5M to 50.8M; Midwest 44.5M to 59.7M; South 47.2M to 85.4M; West 20.2M to 52.8M.",
+      "caption": "U.S. population growth across four Census regions, 1950 vs. 1990 (U.S. Census Bureau)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-fr-short-answer-s1",
+      "title": "Liminal Practice Secondary Sources: Interpreting the Origins of the Cold War (1945–1950)",
+      "text": "Note: Original Liminal practice secondary excerpts illustrating contrasting historiographical perspectives.\n\nInterpretation A: \"The Cold War erupted primarily from Soviet ideological expansionism and Joseph Stalin's refusal to honor wartime pledges of free elections across Eastern Europe. Faced with Communist takeovers in Poland and Czechoslovakia and pressure on Greece and Berlin, United States leaders reluctantly forged containment, the Marshall Plan, and NATO as necessary defenses of European democracy.\"\n\nInterpretation B: \"American policymakers bore substantial responsibility for deepening postwar rivalry through 'atomic diplomacy' and pursuit of open global capitalist markets. Abruptly halting Lend-Lease aid to a war-devastated Soviet Union while maintaining an American nuclear monopoly convinced Moscow that Western reconstruction plans aimed to encircle and weaken Soviet security.\""
+    },
+    {
+      "id": "ush-fr-short-answer-s2",
+      "title": "Primary Source: Jane Addams, Twenty Years at Hull-House (1910)",
+      "text": "Context: Reflecting on founding Chicago's Hull House settlement in 1889 inside a densely populated immigrant factory ward, reformer Jane Addams described how living alongside neighbors changed middle-class reform.\n\n\"From the first it seemed understood that we were ready to perform the humblest neighborhood services... We were asked to wash the new-born babies, and to prepare the dead for burial, to nurse the sick, and to 'mind the children.'... Yet we quickly learned that individual kindness alone could not overcome filthy alleys, sweatshop hours, and child labor; genuine civic reform required investigating factory conditions and persuading city and state lawmakers to enact protective statutes.\""
+    },
+    {
+      "id": "ush-fr-short-answer-s3",
+      "title": "U.S. Population by Census Region (1950 vs. 1990)",
+      "text": "Examine the grouped bar chart showing U.S. Census decennial population totals across the Northeast, Midwest, South, and West in 1950 and 1990.",
+      "figureIds": [
+        "ush-fr-short-answer-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 39,
+          "calculator": "none",
+          "directions": "Complete all three Short-Answer Questions (Question 1: Secondary Source; Question 2: Primary Source; Question 3: Non-Text Visual Source) in 39 minutes total (13 minutes each). Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-fr-short-answer-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-fr-short-answer-s1",
+              "topics": [
+                "USH.8.COLD_WAR_CONTAINMENT_KOREA_VIETNAM"
+              ],
+              "prompt": "Question 1 (SAQ — Secondary Source). Use the two Liminal practice secondary interpretations of Cold War origins (1945–1950) to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe one major difference between Interpretation A and Interpretation B regarding responsibility for the onset of the Cold War.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Interpretation A places primary responsibility on Soviet expansionism and broken Eastern European election promises (portraying U.S. containment as defensive), whereas Interpretation B argues U.S. atomic leverage and open-market economic pressure provoked legitimate Soviet security fears."
+                    }
+                  ],
+                  "answer": "Interpretation A attributes the Cold War primarily to Soviet expansionism in Eastern Europe and portrays U.S. containment as a reluctant defense of democracy, whereas Interpretation B contends that U.S. nuclear leverage and capitalist market goals actively provoked Soviet insecurity.",
+                  "steps": [
+                    "State Interpretation A's orthodox focus on Soviet expansion.",
+                    "Contrast with Interpretation B's revisionist focus on U.S. nuclear/economic leverage."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how ONE specific historical event from 1945 to 1950 not explicitly mentioned in Interpretation A supports Interpretation A.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately explains a concrete 1945–1950 event not named in Interpretation A—such as the 1948–1949 Berlin Blockade cutting off land access to West Berlin, Stalin's disregard for Yalta Conference declarations, the 1949 Soviet atomic bomb test, or North Korea's Soviet-backed June 1950 invasion of South Korea."
+                    }
+                  ],
+                  "answer": "The 1948–1949 Berlin Blockade—in which Stalin severed all rail and road supply lines to West Berlin in an effort to force Western allies out—supports Interpretation A by illustrating direct Soviet coercion that prompted the Berlin Airlift and NATO.",
+                  "steps": [
+                    "Choose a concrete 1945–1950 event not named in Interpretation A.",
+                    "Explain how it demonstrates Soviet aggression or defensive U.S. response."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain how ONE specific historical event or policy from 1945 to 1950 not explicitly mentioned in Interpretation B supports Interpretation B.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately explains a concrete 1945–1950 event not named in Interpretation B—such as President Truman's disclosure of the atomic bomb at the July 1945 Potsdam Conference, rejection of Soviet wartime reconstruction loans while funding West Germany's currency reform, or NSC-68 (1950) tripling U.S. military outlays to secure global spheres."
+                    }
+                  ],
+                  "answer": "Truman's refusal of a major postwar reconstruction loan to the Soviet Union—paired with U.S.-led currency reform rebuilding industrial West Germany—supports Interpretation B by showing how American economic power heightened Moscow's fear of a revived, hostile Western bloc.",
+                  "steps": [
+                    "Choose a concrete 1945–1950 event not named in Interpretation B.",
+                    "Explain how it heightened Soviet suspicion of U.S. economic or atomic leverage.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-fr-short-answer-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-fr-short-answer-s2",
+              "topics": [
+                "USH.6.IMMIGRATION_URBANIZATION",
+                "USH.7.IMPERIALISM_PROGRESSIVISM"
+              ],
+              "prompt": "Question 2 (SAQ — Primary Source). Use the 1910 excerpt from Jane Addams's Twenty Years at Hull-House to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly explain how the approach to urban poverty Jane Addams describes in the excerpt differed from late-nineteenth-century Social Darwinism.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that whereas Social Darwinists (like William Graham Sumner) blamed poverty on individual weakness and opposed public interference, Addams and settlement workers lived inside immigrant neighborhoods, traced squalor to structural factory/housing conditions, and pushed municipal and state protective legislation."
+                    }
+                  ],
+                  "answer": "Unlike Social Darwinists who treated urban poverty as natural survival of the fittest and opposed government intervention, Addams traced slum hardship to structural sweatshop and sanitation failures and advocated active municipal and state labor regulations.",
+                  "steps": [
+                    "State Social Darwinism's laissez-faire view of poverty.",
+                    "Contrast directly with Addams's structural diagnosis and legislative advocacy."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly describe ONE specific Progressive-era law or municipal reform enacted between 1890 and 1920 that reflected the goals Addams outlines.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately names and describes a concrete 1890–1920 protective law—such as Illinois's 1893 Factory and Workshop Inspection Act (helped by Florence Kelley at Hull House limiting child labor and women's hours), New York's Tenement House Act (1901), state workers' compensation laws, Muller v. Oregon (1908) upholding women's maximum hours, or the 1916 Keating-Owen Child Labor Act."
+                    }
+                  ],
+                  "answer": "Investigations led by Hull House resident Florence Kelley helped persuade Illinois lawmakers to enact the 1893 Factory and Workshop Inspection Act, which restricted child labor under age fourteen, limited sweatshop hours for women, and created state factory inspectors.",
+                  "steps": [
+                    "Name a concrete 1890–1920 protective labor or housing statute.",
+                    "Connect it directly to investigating urban conditions."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain ONE way settlement houses like Hull House expanded public civic roles for educated American women between 1889 and 1920.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that settlement houses created new career and civic leadership paths outside traditional domestic spheres—training women in social work, urban epidemiology, municipal reform, labor advocacy, and public administration (e.g., Julia Lathrop heading the federal Children's Bureau or Frances Perkins's career trajectory)—bolstering arguments for women's suffrage."
+                    }
+                  ],
+                  "answer": "Settlement houses offered college-educated women an independent public arena to pioneer professional social work, municipal sanitation oversight, and legislative lobbying—launching leaders such as Julia Lathrop (first head of the U.S. Children's Bureau) and reinforcing calls for women's suffrage.",
+                  "steps": [
+                    "Explain how settlement work bridged domestic morality into public policy careers.",
+                    "Cite a concrete field or leader.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-fr-short-answer-fr3",
+              "type": "SAQ",
+              "stimulusId": "ush-fr-short-answer-s3",
+              "topics": [
+                "USH.8.POSTWAR_PROSPERITY_SUBURBS",
+                "USH.9.GLOBALIZATION_DEMOGRAPHICS_TECH"
+              ],
+              "prompt": "Question 3 (SAQ — Visual Data Source). Use the grouped bar chart of U.S. Population by Census Region (1950 vs. 1990) to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe the primary regional demographic shift between 1950 and 1990 shown on the chart, citing exact figures.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that population growth shifted heavily toward the Sun Belt South and West: the South surged by 38.2 million (from 47.2M to 85.4M) and the West more than doubled by 32.6 million (from 20.2M to 52.8M), outpacing far slower growth in the Northeast (+11.3M, 39.5M to 50.8M) and Midwest (+15.2M, 44.5M to 59.7M)."
+                    }
+                  ],
+                  "answer": "Between 1950 and 1990, American population growth tilted sharply toward the South and West: the South jumped from 47.2 million to 85.4 million (+38.2M) and the West more than doubled from 20.2 million to 52.8 million (+32.6M), while the Northeast (39.5M to 50.8M) and Midwest (44.5M to 59.7M) grew far more modestly.",
+                  "steps": [
+                    "Identify the Sun Belt (South & West) surge versus slower Rust Belt (Northeast & Midwest) growth.",
+                    "Cite exact 1950 and 1990 numbers from the chart."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain ONE economic OR technological factor that drove rapid migration into the South and West between 1950 and 1990.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete factor—such as widespread commercial and residential air conditioning making humid Southern and arid desert climates comfortable year-round, Cold War federal defense/aerospace/military-base spending (California, Texas, Florida), lower business taxes and right-to-work non-union factories relocating south, Interstate Highways, or post-1965 immigration from Latin America and Asia settling heavily in California, Texas, and Florida."
+                    }
+                  ],
+                  "answer": "Massive Cold War aerospace and military contracting across California, Texas, and Florida—combined with affordable air conditioning and lower-tax, right-to-work industrial relocation away from unionized northern factories—drew millions of workers and retirees into the Sun Belt.",
+                  "steps": [
+                    "Name a concrete economic, federal, or technological driver (air conditioning, Cold War defense hubs, right-to-work plants, or immigration).",
+                    "Connect it directly to South/West growth."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain ONE major political consequence of the regional shift shown in the chart between 1964 and 1992.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains reapportionment shifting U.S. House seats and Electoral College votes steadily out of the industrial Northeast/Midwest into the South and West, boosting conservative Sun Belt suburban voters and strengthening the modern Republican coalition (supporting presidential victories by Nixon, Reagan, and George H. W. Bush)."
+                    }
+                  ],
+                  "answer": "Decennial reapportionment shifted dozens of U.S. House seats and Electoral College votes from the industrial Northeast and Midwest toward the South and West, amplifying suburban Sun Belt conservatism and helping anchor Republican presidential majorities from Richard Nixon through Ronald Reagan and George H. W. Bush.",
+                  "steps": [
+                    "Link population growth directly to congressional reapportionment / Electoral College clout.",
+                    "Connect Sun Belt suburbs to the rise of the modern conservative coalition.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

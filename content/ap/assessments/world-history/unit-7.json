@@ -1,0 +1,520 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-7",
+  "kind": "unit-test",
+  "unitId": "u7",
+  "title": "Unit 7 test: Global Conflict (c. 1900–Present)",
+  "author": "wh-unit-author",
+  "directions": "Unit 7 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u7-f1",
+      "alt": "Grouped bar chart of World War I mobilized personnel and military deaths in millions for Russia (12.0 mobilized / 1.8 deaths), Germany (11.0 / 2.0), British Empire including colonial troops (8.9 / 0.9), France and colonies (8.4 / 1.4), and Ottoman Empire (2.9 / 0.8).",
+      "caption": "World War I total mobilized personnel and military deaths among major belligerents (1914–1918)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u7-s1",
+      "title": "Public-Domain Excerpt: Covenant of the League of Nations, Article 22 (Treaty of Versailles, June 1919)",
+      "text": "Context: Following the defeat of the German and Ottoman Empires in World War I, the Paris Peace Conference established the League of Nations Mandate System.\n\n\"To those colonies and territories which as a consequence of the late war have ceased to be under the sovereignty of the States which formerly governed them and which are inhabited by peoples not yet able to stand by themselves under the strenuous conditions of the modern world, there should be applied the principle that the well-being and development of such peoples form a sacred trust of civilisation... The tutelage of such peoples should be entrusted to advanced nations who by reason of their resources, their experience or their geographical position can best undertake this responsibility.\""
+    },
+    {
+      "id": "wh-u7-s2",
+      "title": "World War I Mobilized Personnel & Military Deaths (1914–1918)",
+      "text": "Study the grouped bar chart showing total mobilized personnel and military fatalities across five major World War I belligerents (including colonial troops within the British and French totals).",
+      "figureIds": [
+        "wh-u7-f1"
+      ]
+    },
+    {
+      "id": "wh-u7-s3",
+      "title": "Public-Domain Excerpt: Sun Yat-sen on the Three Principles of the People (Early 1920s Summary)",
+      "text": "Context: Following the 1911 Xinhai Revolution that ended over two thousand years of imperial dynastic rule in China, nationalist leader Sun Yat-sen articulated goals to rebuild Chinese sovereignty.\n\n\"China must awaken through Nationalism to unite its peoples free from foreign spheres of influence, through Democracy so citizens hold constitutional authority rather than warlords, and through People's Livelihood to modernize industry and redistribute agrarian burdens equitably.\""
+    },
+    {
+      "id": "wh-u7-s4",
+      "title": "Liminal Illustrative Historical Document Summary: Economic Responses to the Great Depression (1929–1939)",
+      "text": "Note: Original Liminal historical summary for exam practice.\n\n\"After the October 1929 stock-market crash cascaded into global deflation, falling commodity prices devastated agricultural exporters across Latin America, Africa, and Southeast Asia while industrial unemployment soared across Europe and North America. Democracies enacted interventionist public-works programs such as Franklin Roosevelt's New Deal, the Soviet Union pursued state-directed Five-Year Plans largely insulated from world trade, and fascist regimes in Italy and Germany mobilized corporatist rearmament.\""
+    },
+    {
+      "id": "wh-u7-s5",
+      "title": "Public-Domain Excerpt: United Nations Convention on the Prevention and Punishment of the Crime of Genocide (December 1948)",
+      "text": "Context: Adopted unanimously by the UN General Assembly three years after World War II and the Holocaust, this treaty codified genocide in international law.\n\n\"Article II: In the present Convention, genocide means any of the following acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such: (a) Killing members of the group; (b) Causing serious bodily or mental harm to members of the group; (c) Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part.\""
+    },
+    {
+      "id": "wh-u7-s6",
+      "title": "Liminal Practice Secondary Source: Total War and Civilian Mobilization in the World Wars",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Both World War I and World War II blurred traditional lines between battlefield soldiers and civilian home fronts. Industrial states rationed food and fuel, directed factories toward munitions, mobilized millions of women into war work, deployed propaganda to sustain morale, and—especially during World War II—subjected entire urban centers to aerial firebombing and atomic destruction.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u7-mc01",
+              "prompt": "How did the League of Nations Mandate System in Article 22 frustrate anti-colonial expectations across the Middle East, Africa, and Asia after 1919?",
+              "choices": [
+                "It returned all former German African colonies back to Berlin within five years",
+                "It handed direct administrative governance of Egypt and India to the Soviet Union",
+                "It granted immediate sovereign independence to Syria, Iraq, and Palestine in 1919",
+                "It extended British and French rule instead of granting independence"
+              ],
+              "key": "D",
+              "rationale": "Despite Woodrow Wilson's rhetoric of national self-determination, Article 22 labeled Arab, African, and Pacific peoples 'not yet able to stand by themselves,' effectively transferring former Ottoman and German territories into British, French, and Japanese mandates.",
+              "distractorNotes": {
+                "A": "Germany lost all overseas colonies permanently under the Treaty of Versailles.",
+                "B": "Britain retained control over India and strategic dominance in Egypt after World War I.",
+                "C": "Britain and France divided former Ottoman Arab lands into Class A mandates under European control."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-u7-s1"
+            },
+            {
+              "id": "wh-u7-mc02",
+              "prompt": "Which four major multi-ethnic land empires collapsed as direct political casualties of World War I and revolutionary upheavals between 1917 and 1923?",
+              "choices": [
+                "Ottoman, Austro-Hungarian, Russian, and German Empires",
+                "The Qing, Spanish, Portuguese, and Dutch Empires",
+                "The British, French, Japanese, and United States Empires",
+                "The Mughal, Safavid, Song, and Inca Empires"
+              ],
+              "key": "A",
+              "rationale": "Total-war exhaustion, military defeat, and internal revolution dissolved the Russian (1917), German (1918), Austro-Hungarian (1918), and Ottoman (1922–1923) dynastic empires.",
+              "distractorNotes": {
+                "B": "Spain's mainland American empire ended in the 1820s, while Portugal and the Netherlands remained neutral or retained colonies after 1918.",
+                "C": "Britain, France, Japan, and the United States emerged on the victorious Allied side and expanded or preserved territories in 1919.",
+                "D": "All four of those empires had fallen centuries before the outbreak of World War I."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-u7-s1"
+            },
+            {
+              "id": "wh-u7-mc03",
+              "prompt": "What nationalist protest erupted in China on May 4, 1919, in direct anger at the Paris Peace Conference's treatment of former German concessions?",
+              "choices": [
+                "The Boxer Uprising attacking British railroads around Shanghai",
+                "The May Fourth Movement over Shandong's transfer to Japan",
+                "The Long March led by Mao Zedong across western China",
+                "The Meiji Restoration overthrowing shogunal rule in Kyoto"
+              ],
+              "key": "B",
+              "rationale": "When Versailles delegates transferred Germany's Shandong concession to Japan despite China's Allied war laborers, Beijing students launched the May Fourth Movement, energizing both Chinese nationalism and Marxism.",
+              "distractorNotes": {
+                "A": "The Boxer Uprising took place in 1899–1901 during the late Qing Dynasty, well before World War I.",
+                "C": "The Long March occurred in 1934–1935 during the Chinese Civil War against Chiang Kai-shek's Nationalists.",
+                "D": "The Meiji Restoration occurred in Japan in 1868, fifty-one years before the 1919 peace talks."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI",
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-u7-s1"
+            },
+            {
+              "id": "wh-u7-mc04",
+              "prompt": "Based on the World War I chart, what major contrast appears between Russia's and the Ottoman Empire's casualty burden relative to their mobilized armies?",
+              "choices": [
+                "The Ottoman Empire lost a higher share of its mobilized troops than Russia",
+                "The British Empire suffered more military fatalities than Germany and France combined",
+                "France declined to mobilize colonial troops from its African or Asian territories",
+                "Russia mobilized fewer total soldiers than the Ottoman Empire throughout the war"
+              ],
+              "key": "A",
+              "rationale": "Ottoman military deaths (0.8M of 2.9M mobilized, ~27.6%) represented a dramatically larger proportion of its mobilized force than Russia's (1.8M of 12.0M, 15.0%), contributing to severe wartime collapse.",
+              "distractorNotes": {
+                "B": "British Empire fatalities (0.9M) were far lower than German (2.0M) and French (1.4M) totals.",
+                "C": "The chart explicitly notes that French and British mobilization totals included colonial forces.",
+                "D": "Russia mobilized 12.0 million personnel—more than four times the Ottoman Empire's 2.9 million."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-u7-s2"
+            },
+            {
+              "id": "wh-u7-mc05",
+              "prompt": "How did the recruitment of millions of Indian, African, Australian, and Canadian troops shown in the British and French totals reshape post-1918 colonial politics?",
+              "choices": [
+                "Colonial forces were prohibited from serving outside their own home villages",
+                "Colonial soldiers petitioned London and Paris to suspend local parliaments",
+                "Britain dissolved its overseas colonial empire in 1919 to reward veterans",
+                "Returning colonial veterans strengthened demands for political rights and self-rule"
+              ],
+              "key": "D",
+              "rationale": "Having fought and bled alongside metropolitan troops in Europe and the Middle East, Indian, African, and Arab veterans returned expecting constitutional self-government, accelerating interwar anti-colonial nationalism.",
+              "distractorNotes": {
+                "A": "Over a million Indian soldiers and hundreds of thousands of Senegalese, Algerian, and Dominion troops fought in Europe, Africa, and Mesopotamia.",
+                "B": "Wartime sacrifice heightened expectations for autonomy and exposed imperial hypocrisy when promises stalled.",
+                "C": "Britain actually expanded its Middle Eastern mandates in 1919 while delaying Indian independence until 1947."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-u7-s2"
+            },
+            {
+              "id": "wh-u7-mc06",
+              "prompt": "Which military technologies accounted most directly for the staggering death tolls shown across the Western and Eastern Fronts in the chart?",
+              "choices": [
+                "Nuclear missiles, stealth jet bombers, and intercontinental rockets",
+                "Wooden muzzle-loading muskets carried by traditional open cavalry lines",
+                "Machine guns, barbed wire, poison gas, and heavy trench artillery",
+                "Trireme galley rams and bronze catapults along Mediterranean harbors"
+              ],
+              "key": "C",
+              "rationale": "Industrial-scale artillery barrages, machine guns, trenches, and chemical weapons produced unprecedented attrition across European battlefields.",
+              "distractorNotes": {
+                "A": "Nuclear weapons and jet aircraft did not emerge until the final stage of World War II and the Cold War.",
+                "B": "Industrialized rapid-fire artillery and belt-fed machine guns rendered nineteenth-century cavalry charges suicidal.",
+                "D": "World War I was fought with industrialized steel weapons, submarines (U-boats), tanks, and aircraft."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-u7-s2"
+            },
+            {
+              "id": "wh-u7-mc07",
+              "prompt": "Which domestic crisis most directly undermined the early Chinese Republic's ability to fulfill Sun Yat-sen's Three Principles during the 1910s and 1920s?",
+              "choices": [
+                "Rapid termination of foreign economic concessions across China by 1912",
+                "Regional warlord fragmentation and civil war with Communists",
+                "A nationwide decision to restore the Qing emperor with absolute Manchu banners",
+                "Peaceful annexation of Beijing by the newly formed Turkish Republic"
+              ],
+              "key": "B",
+              "rationale": "Following the 1911 revolution and Yuan Shikai's death, China splintered among competing regional warlords while the Nationalist Party (Guomindang) and the Chinese Communist Party entered prolonged struggle.",
+              "distractorNotes": {
+                "A": "Foreign powers retained treaty-port privileges and extraterritoriality for decades after 1911.",
+                "C": "After brief failed restoration attempts, imperial dynastic rule never returned to China.",
+                "D": "Mustafa Kemal Ataturk built a secular republic inside Anatolia, never intervening in China."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-u7-s3"
+            },
+            {
+              "id": "wh-u7-mc08",
+              "prompt": "Which early twentieth-century revolution in Latin America similarly overthrew an entrenched oligarchic dictator to demand land reform, labor protections, and national control over natural resources?",
+              "choices": [
+                "The Mexican Revolution (1910–1920) culminating in the 1917 Constitution",
+                "The Bolshevik seizure of Petrograd led by Vladimir Lenin",
+                "The Haitian Revolution led by Toussaint Louverture against French planters",
+                "The Glorious Revolution replacing James II with William and Mary"
+              ],
+              "key": "A",
+              "rationale": "Beginning against Porfirio Diaz's export oligarchy in 1910, the Mexican Revolution produced the progressive 1917 Constitution promising agrarian land redistribution, labor rights, secular schooling, and subsoil nationalization.",
+              "distractorNotes": {
+                "B": "The Bolshevik Revolution took place in Russia (1917), not Latin America.",
+                "C": "The Haitian Revolution occurred between 1791 and 1804, over a century before 1910.",
+                "D": "The Glorious Revolution occurred in England in 1688, unrelated to twentieth-century Latin America."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "stimulusId": "wh-u7-s3"
+            },
+            {
+              "id": "wh-u7-mc09",
+              "prompt": "How did Mustafa Kemal Ataturk's transformation of the Republic of Turkey after 1923 parallel Sun Yat-sen's vision for China?",
+              "choices": [
+                "Both restored Islamic caliphates governing multinational land empires",
+                "Both adopted laissez-faire colonial rule directly beneath British viceroys",
+                "Both banned women from voting or attending secular public universities",
+                "Both built secular nation-states replacing fallen multi-ethnic dynasties"
+              ],
+              "key": "D",
+              "rationale": "Both leaders worked to forge cohesive, sovereign, modernizing nation-states out of the wreckage of collapsed imperial dynasties (Ottoman and Qing) while throwing off foreign legal capitulations.",
+              "distractorNotes": {
+                "A": "Ataturk abolished the Ottoman Sultanate and Caliphate in 1922–1924 to establish a secular Turkish republic.",
+                "B": "Both Ataturk and Sun Yat-sen fiercely rejected foreign capitulations and semi-colonial subordination.",
+                "C": "Ataturk explicitly expanded women's civil equality, secular schooling, and suffrage in Turkey."
+              },
+              "topics": [
+                "WH.7.SHIFTING_POWER_WWI",
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-u7-s3"
+            },
+            {
+              "id": "wh-u7-mc10",
+              "prompt": "Why did Joseph Stalin's Soviet Union experience rapid heavy-industrial growth during the 1930s even as capitalist economies plunged into the Great Depression?",
+              "choices": [
+                "Soviet collective farms produced record harvests without human cost or famine",
+                "Western democracies voluntarily transferred their steel mills to Siberia in 1931",
+                "State-run Five-Year Plans isolated Soviet industry from global market crashes",
+                "Stalin dismantled central planning in favor of unregulated Wall Street bank loans"
+              ],
+              "key": "C",
+              "rationale": "Because the USSR traded minimally with global capitalist markets and mobilized labor and resources via coercive Five-Year Plans, heavy steel and machinery output rose sharply—at immense human cost in collectivization and purges.",
+              "distractorNotes": {
+                "A": "Forced agricultural collectivization devastated rural Ukraine and Kazakhstan, causing catastrophic famine (Holodomor).",
+                "B": "Soviet industrialization relied on domestic grain extraction, forced gulag labor, and state allocation rather than Western transfers.",
+                "D": "Stalin eliminated Lenin's NEP private trade and imposed rigid central command Five-Year Plans."
+              },
+              "topics": [
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-u7-s4"
+            },
+            {
+              "id": "wh-u7-mc11",
+              "prompt": "How did fascist regimes in Italy under Benito Mussolini and Germany under Adolf Hitler differ fundamentally from Soviet Marxism-Leninism during the 1930s?",
+              "choices": [
+                "Soviet communism preserved private capitalist corporations and banned state Five-Year Plans",
+                "Fascism exalted extreme racial nationalism and kept private firms under state direction",
+                "Fascist regimes promoted multi-party parliamentary democracy and free labor unions",
+                "Fascist leaders sought international class solidarity uniting workers across borders"
+              ],
+              "key": "B",
+              "rationale": "While both fascist and Stalinist states built totalitarian police dictatorships, fascism mobilized ultranationalism (and Nazi racial ideology) while retaining private corporate ownership aligned with state war goals, whereas Stalinism nationalized property in the name of international communism.",
+              "distractorNotes": {
+                "A": "Stalin abolished private industrial ownership completely under state-directed Five-Year Plans.",
+                "C": "Fascists crushed opposing parties, banned independent labor unions, and imposed one-party dictatorships.",
+                "D": "Fascism fiercely attacked Marxist internationalism, elevating militaristic national or racial hierarchy instead."
+              },
+              "topics": [
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-u7-s4"
+            },
+            {
+              "id": "wh-u7-mc12",
+              "prompt": "How did the Great Depression directly accelerate military aggression in East Asia and Europe during the 1930s?",
+              "choices": [
+                "Economic collapse empowered ultranationalist regimes seeking autarkic resource empires",
+                "Economic downturn persuaded Japan, Germany, and Italy to disarm their militaries",
+                "League of Nations sanctions rapidly stopped Japanese conquest of Manchuria in 1931",
+                "Britain and France occupied Berlin in 1933 to block early Nazi rearmament"
+              ],
+              "key": "A",
+              "rationale": "Global tariff walls and collapsing export earnings bolstered Japanese militarists seizing Manchuria for raw materials and German and Italian fascists promising recovery through conquest and Lebensraum.",
+              "distractorNotes": {
+                "B": "Collapse of world trade fueled aggressive expansionism in Manchuria (1931), Ethiopia (1935), and Central Europe.",
+                "C": "The League condemned Japan's invasion without enforcement, prompting Japan to walk out in 1933.",
+                "D": "Western democracies pursued appeasement—culminating in the 1938 Munich Agreement—until Germany invaded Poland in 1939."
+              },
+              "topics": [
+                "WH.7.WORLD_WAR_II_TOTAL_WAR",
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "stimulusId": "wh-u7-s4"
+            },
+            {
+              "id": "wh-u7-mc13",
+              "prompt": "Which World War II atrocity most directly prompted the United Nations to draft and adopt the 1948 Genocide Convention?",
+              "choices": [
+                "The Khmer Rouge killing fields in Cambodia under Pol Pot",
+                "The Spanish Reconquista expulsions in the late fifteenth century",
+                "The 1994 Rwandan Genocide committed against the Tutsi minority",
+                "The Nazi Holocaust murdering six million European Jews and others"
+              ],
+              "key": "D",
+              "rationale": "The systematic Nazi extermination of six million European Jews—alongside Roma, disabled people, Soviet POWs, and political dissidents—led jurist Raphael Lemkin and the UN to codify genocide in international law in 1948.",
+              "distractorNotes": {
+                "A": "Pol Pot's regime committed mass atrocities in Cambodia between 1975 and 1979, decades after 1948.",
+                "B": "The 1948 UN treaty responded specifically to twentieth-century state-sponsored industrialized mass murder, above all the Holocaust.",
+                "C": "The Rwandan Genocide occurred in 1994—forty-six years after the 1948 Convention—showing enforcement failures later."
+              },
+              "topics": [
+                "WH.7.MASS_ATROCITIES_GENOCIDE",
+                "WH.7.WORLD_WAR_II_TOTAL_WAR"
+              ],
+              "stimulusId": "wh-u7-s5"
+            },
+            {
+              "id": "wh-u7-mc14",
+              "prompt": "Which World War I-era state atrocity targeted a Christian minority population inside the collapsing Ottoman Empire through forced deportations and mass killings in 1915–1917?",
+              "choices": [
+                "The Bosnian ethnic cleansing at Srebrenica",
+                "The Ukrainian Holodomor",
+                "The Armenian Genocide",
+                "The Nanjing Massacre"
+              ],
+              "key": "C",
+              "rationale": "Accusing Armenians of disloyalty along the Russian front during World War I, the Ottoman Young Turk regime ordered mass deportations into the Syrian desert and systematic killings that took over one million Armenian lives.",
+              "distractorNotes": {
+                "A": "Srebrenica occurred in 1995 during the post-Cold War breakup of Yugoslavia.",
+                "B": "The Holodomor was the Soviet man-made famine in Ukraine during forced collectivization in 1932–1933.",
+                "D": "The Nanjing Massacre was committed by Imperial Japanese troops against Chinese civilians and POWs in December 1937."
+              },
+              "topics": [
+                "WH.7.MASS_ATROCITIES_GENOCIDE"
+              ],
+              "stimulusId": "wh-u7-s5"
+            },
+            {
+              "id": "wh-u7-mc15",
+              "prompt": "Which decisive combination of factors ultimately produced Allied victory over the Axis powers across Europe and the Pacific by 1945?",
+              "choices": [
+                "Immediate German surrender after the 1938 Munich Conference",
+                "Massive Allied industrial capacity, Soviet manpower, and new war technologies",
+                "Japanese withdrawal from China in 1941 to join the British Commonwealth",
+                "Refusal by all Allied governments to mobilize civilian economies or women workers"
+              ],
+              "key": "B",
+              "rationale": "Overwhelming United States industrial output, immense Soviet military mobilization on the Eastern Front, Allied codebreaking/radar, island-hopping, and atomic weapons forced Axis unconditional surrender in 1945.",
+              "distractorNotes": {
+                "A": "Germany expanded rapidly across Europe until decisive turning points at Stalingrad, El Alamein, Midway, and Normandy.",
+                "C": "Japan attacked Pearl Harbor and Southeast Asia in December 1941 and fought until atomic bombings and Soviet entry in August 1945.",
+                "D": "Allied victory relied heavily on total-war civilian factories, lend-lease logistics, radar, codebreaking, and women's wartime labor."
+              },
+              "topics": [
+                "WH.7.WORLD_WAR_II_TOTAL_WAR"
+              ],
+              "stimulusId": "wh-u7-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u7-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on total war and civilian mobilization (1914–1945) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.7.WORLD_WAR_II_TOTAL_WAR",
+                "WH.7.SHIFTING_POWER_WWI"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE specific method governments used on the home front to mobilize economies or public opinion during World War I OR World War II.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete total-war home-front measure (e.g., food/fuel rationing boards, converting civilian auto/consumer factories to tanks and aircraft, wartime propaganda posters/radio broadcasts, war bonds, or recruiting women into munitions factories and auxiliary corps)."
+                    }
+                  ],
+                  "answer": "During World War II, governments like Britain and the United States converted private factories to produce military aircraft and munitions, enforced consumer food and gasoline rationing, and recruited millions of women into industrial manufacturing.",
+                  "steps": [
+                    "Name a concrete home-front policy (rationing, industrial conversion, propaganda, or female labor mobilization)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way military technology changed the impact of war on civilian populations between World War I (1914–1918) and World War II (1939–1945).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how long-range heavy bombers, firebombing (Dresden, Tokyo, London Blitz), V-rockets, and nuclear weapons (Hiroshima and Nagasaki) dramatically expanded direct mass civilian casualties far behind traditional front lines in World War II compared with largely trench-bound World War I."
+                    }
+                  ],
+                  "answer": "Whereas World War I casualties were concentrated primarily among soldiers along entrenched fronts, World War II deployed long-range heavy bombers, incendiary firebombing (London, Dresden, Tokyo), and atomic bombs on Hiroshima and Nagasaki, making civilian cities direct targets of mass destruction.",
+                  "steps": [
+                    "Contrast WWI front-line combat against WWII strategic aerial bombardment and atomic weapons targeting civilians."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE geopolitical shift in global power that resulted directly from World War II by 1945.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete global power shift (e.g., exhaustion of Western European colonial powers like Britain and France accelerating Asian/African decolonization; emergence of the United States and Soviet Union as rival nuclear superpowers launching the Cold War; or creation of the United Nations replacing the League of Nations)."
+                    }
+                  ],
+                  "answer": "World War II left traditional European colonial empires like Britain and France financially and militarily exhausted, elevating the United States and the Soviet Union as rival global superpowers while accelerating independence movements across Asia and Africa.",
+                  "steps": [
+                    "Identify the decline of European empires and/or the rise of U.S.–Soviet bipolar superpower rivalry.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u7-s6"
+            },
+            {
+              "id": "wh-u7-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) analyzing authoritarian ideologies and twentieth-century mass atrocities. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.7.MASS_ATROCITIES_GENOCIDE",
+                "WH.7.INTERWAR_DEPRESSION_AUTHORITARIANISM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain ONE historical condition that enabled fascist or authoritarian regimes to gain power in Europe OR East Asia during the 1920s and 1930s.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete interwar driver (e.g., Weimar economic hyperinflation, Great Depression unemployment, resentment of Treaty of Versailles reparations/war guilt, fear of Bolshevik communism, or Japanese militarist expansionism following trade collapse)."
+                    }
+                  ],
+                  "answer": "In Germany, bitterness over the punitive Treaty of Versailles combined with devastating Great Depression unemployment and fear of communism enabled Adolf Hitler's Nazi Party to win mass electoral backing and dismantle Weimar democracy.",
+                  "steps": [
+                    "Link specific economic or diplomatic interwar grievances causally to the rise of a named authoritarian regime."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify ONE twentieth-century mass atrocity or genocide OUTSIDE the Holocaust (such as the Armenian Genocide, Ukrainian Holodomor, Cambodian Genocide, or Rwandan Genocide) and explain ONE specific cause behind it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names a specific non-Holocaust atrocity accurately and states its concrete ideological/political cause (e.g., Ottoman wartime ethno-nationalist scapegoating of Armenians in 1915; Stalin's forced grain requisitioning and crushing of Ukrainian peasant resistance in 1932–1933; Khmer Rouge radical agrarian Maoism eliminating urban 'enemies' in 1975–1979; or post-colonial Hutu extremist radio incitement against Tutsis in Rwanda in 1994)."
+                    }
+                  ],
+                  "answer": "In the 1932–1933 Ukrainian Holodomor, Joseph Stalin's regime imposed punitive grain quotas and sealed village borders during forced agricultural collectivization both to fund Soviet industrialization and to crush Ukrainian peasant and nationalist resistance.",
+                  "steps": [
+                    "Name the specific atrocity, period, and state ideology or crisis driving it."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE similarity between the methods used by states committing mass atrocities in two different twentieth-century cases.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid cross-case similarity (e.g., state propaganda dehumanizing targeted ethnic or class groups as internal traitors/enemies; centralized bureaucratic/military coordination of roundups, camps, or forced marches; or exploiting wartime emergencies to silence dissent)."
+                    }
+                  ],
+                  "answer": "In both the Nazi Holocaust and the 1994 Rwandan Genocide, state-backed propaganda deliberately dehumanized targeted minorities—Jews in Nazi media and Tutsis on extremist Rwandan radio—as existential internal threats to mobilize ordinary soldiers and citizens into organized mass killing.",
+                  "steps": [
+                    "Name two concrete twentieth-century atrocities and explain a shared state mechanism (propaganda, dehumanization, bureaucratic/military execution).",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

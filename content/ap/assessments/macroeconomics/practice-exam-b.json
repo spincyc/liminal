@@ -1,0 +1,1657 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "practice-exam-b",
+  "kind": "practice-exam",
+  "title": "Practice exam B",
+  "author": "mac-author",
+  "directions": "This original Liminal full-length practice examination (Form B) provides a completely separate set of questions matching the May 2027 AP® Macroeconomics Exam structure: Section I has 60 five-choice (A–E) multiple-choice questions in 70 minutes, and Section II has 3 free-response questions (1 Long and 2 Short) in 60 minutes (including a 10-minute reading period). Only a four-function calculator is permitted; no formula sheet is supplied. Raw points are reported for practice diagnosis only and do not convert to an AP® score.",
+  "figures": [
+    {
+      "id": "mac-peb-f1",
+      "alt": "Straight-line production possibilities curve for Delmar with Microchips (thousands) on horizontal axis (0–100) and Fiber Cables (thousands) on vertical axis (0–100). The linear PPC runs from point A at (0, 40) through point B at (40, 20) to point C at (80, 0)."
+    },
+    {
+      "id": "mac-peb-f2",
+      "alt": "Bar chart of Eloria Consumer Price Index with y-axis ticks from 0 to 160 in steps of 40. Bars show Year 1 = 100, Year 2 = 110, Year 3 = 121, and Year 4 = 121."
+    },
+    {
+      "id": "mac-peb-f3",
+      "alt": "Loanable funds graph for Faloria with Real Interest Rate on vertical axis and Quantity of Loanable Funds on horizontal axis. Upward supply shifts leftward from S_{LF1} to dashed S_{LF2} along downward D_{LF1}, raising real interest rate from r_1 to r_2 and reducing quantity from Q_1 to Q_2."
+    },
+    {
+      "id": "mac-peb-f4",
+      "alt": "Foreign exchange market for Mexican pesos with USD/Peso on vertical axis and Quantity of Pesos on horizontal axis. Demand shifts leftward from D_1 to dashed D_2 along upward S_1, lowering equilibrium exchange rate from e_1 to e_2 and quantity from Q_1 to Q_2."
+    },
+    {
+      "id": "mac-peb-f5",
+      "alt": "Completed side-by-side graphs. Left panel: AD-AS graph initially in a recessionary gap (Y_1 < Y_f) with AD_1 shifting rightward to dashed AD_2, raising output from Y_1 to Y_2 and price level from PL_1 to PL_2. Right panel: Loanable funds market with D_{LF1} shifting rightward to dashed D_{LF2}, raising real interest rate from r_1 to r_2 and quantity from Q_1 to Q_2."
+    },
+    {
+      "id": "mac-peb-f6",
+      "alt": "Completed foreign exchange market for Haldoran marks with USD/Mark on vertical axis and Quantity of Marks on horizontal axis. Demand shifts rightward from D_1 to dashed D_2 along upward S_1, raising equilibrium exchange rate from e_1 to e_2 and quantity from Q_1 to Q_2."
+    },
+    {
+      "id": "mac-peb-f7",
+      "alt": "Completed side-by-side graphs. Left panel: AD-AS graph initially at long-run equilibrium E_1 (Y_f, PL_1) with SRAS_1 shifting leftward to dashed SRAS_2 to reach E_2 (Y_2 < Y_f, PL_2 > PL_1). Right panel: Phillips curve with vertical LRPC at u_n and initial point A (u_n, π_1) on SRPC_1, shifting upward and right to dashed SRPC_2 with point B at higher unemployment u_2 and higher inflation π_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 70,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–E) for each of the 60 questions. There is no guessing penalty. Only a four-function calculator is permitted.",
+          "items": [
+            {
+              "id": "mac-peb-mc01",
+              "prompt": "Refer to Delmar's straight-line production possibilities curve above. What is Delmar's opportunity cost of producing 1 thousand additional microchips?",
+              "choices": [
+                "0.25 thousand fiber cables",
+                "0.5 thousand fiber cables",
+                "1.0 thousand fiber cables",
+                "2.0 thousand fiber cables",
+                "4.0 thousand fiber cables"
+              ],
+              "key": "B",
+              "rationale": "Because the PPC is linear from (0, 40) to (80, 0), opportunity cost is constant: giving up 40 thousand fiber cables yields 80 thousand microchips, so 1 thousand microchips costs 40 / 80 = 0.5 thousand fiber cables.",
+              "distractorNotes": {
+                "A": "Halves the true slope of the frontier (40 / 80 = 0.5) by misreading the vertical intercept as 20.",
+                "C": "Assumes a 1-to-1 trade-off instead of dividing the 40-thousand cable intercept by 80 thousand microchips.",
+                "D": "Inverts the slope: 80 / 40 = 2.0 is the opportunity cost of 1 thousand fiber cables (in microchips).",
+                "E": "Divides the horizontal intercept by 20 rather than taking rise over run along the PPC."
+              },
+              "topics": [
+                "MAC.1.PPC_PRODUCTION_FRONTIERS"
+              ],
+              "figureIds": [
+                "mac-peb-f1"
+              ]
+            },
+            {
+              "id": "mac-peb-mc02",
+              "prompt": "If an economy's nominal GDP is $960 billion and its GDP deflator is 120, what is its real GDP in base-year dollars?",
+              "choices": [
+                "$720 billion",
+                "$768 billion",
+                "$800 billion",
+                "$840 billion",
+                "$1,152 billion"
+              ],
+              "key": "C",
+              "rationale": "Real GDP = (Nominal GDP / GDP Deflator) × 100 = ($960 billion / 120) × 100 = $800 billion.",
+              "distractorNotes": {
+                "A": "Subtracts 25% of nominal GDP instead of dividing $960 billion by 1.20.",
+                "B": "Multiplies $960 billion by 0.80 instead of dividing by the price index ratio 1.20.",
+                "D": "Subtracts 120 directly from 960 ($960B − $120B) rather than deflating by the ratio 120/100.",
+                "E": "Multiplies nominal GDP by 1.20 instead of dividing by 1.20."
+              },
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-peb-mc03",
+              "prompt": "Which development shifts an economy's aggregate demand (AD) curve to the LEFT?",
+              "choices": [
+                "A sharp decline in the domestic price level during a recessionary slump",
+                "A surge in foreign incomes that raises exports of domestic manufactured goods",
+                "A nationwide decrease in business electricity tariffs that lowers firm expenses",
+                "A central-bank reduction in interest on reserve balances (IORB) to ease credit",
+                "A drop in consumer optimism that lowers household retail spending"
+              ],
+              "key": "E",
+              "rationale": "Lower consumer optimism reduces autonomous household consumption (C) at every price level, shifting AD to the left.",
+              "distractorNotes": {
+                "A": "A lower price level causes a downward movement along a fixed AD curve, not a leftward shift of AD.",
+                "B": "Stronger foreign demand boosts net exports (NX), shifting aggregate demand rightward.",
+                "C": "Lower business energy costs shift short-run aggregate supply (SRAS) rightward rather than shifting AD.",
+                "D": "Lowering IORB reduces borrowing rates and stimulates investment, shifting AD rightward."
+              },
+              "topics": [
+                "MAC.3.AGGREGATE_DEMAND"
+              ]
+            },
+            {
+              "id": "mac-peb-mc04",
+              "prompt": "When a saver deposits $500 of earnings into a bank account to preserve purchasing power for a vacation next year, which function of money is most clearly demonstrated?",
+              "choices": [
+                "Unit of account used to compare prices on retail menus",
+                "Store of value",
+                "Required reserve mandate enforced by central-bank regulators",
+                "Medium of exchange completing an immediate barterless purchase",
+                "Commodity standard fixing currency value directly to silver bars"
+              ],
+              "key": "B",
+              "rationale": "Money acts as a store of value when individuals hold it to transfer purchasing power from the present into the future.",
+              "distractorNotes": {
+                "A": "Unit of account refers to quoting prices in a common monetary standard rather than saving purchasing power over time.",
+                "C": "Reserve requirements govern bank balance sheets rather than describing the three economic functions of money.",
+                "D": "Medium of exchange occurs when money is actually spent on goods, not while wealth is stored for future spending.",
+                "E": "Modern fiat money serves as a store of value without any gold or silver commodity backing."
+              },
+              "topics": [
+                "MAC.4.MONEY_FUNCTIONS_MEASURES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc05",
+              "prompt": "Suppose parliament raises personal income taxes to shrink a budget deficit at the exact same time the central bank lowers IORB to stimulate borrowing. What are the unambiguous and ambiguous short-run effects?",
+              "choices": [
+                "Real GDP definitely increases, while the net effect on interest rates is indeterminate.",
+                "Both interest rates and real GDP definitely increase across all sectors.",
+                "Both interest rates and real GDP definitely decrease regardless of policy size.",
+                "Interest rates definitely decrease, while the net effect on real GDP is indeterminate.",
+                "Interest rates definitely increase, while real GDP stays fixed at potential output."
+              ],
+              "key": "D",
+              "rationale": "Contractionary fiscal policy lowers deficit borrowing (interest rates ↓, AD left) and expansionary monetary policy lowers policy rates (interest rates ↓, AD right). Thus interest rates definitely fall, while the net shift of AD and real GDP is indeterminate.",
+              "distractorNotes": {
+                "A": "Contractionary fiscal policy and expansionary monetary policy pull AD in opposite directions, whereas both push interest rates downward.",
+                "B": "Smaller deficits and looser monetary policy both lower interest rates rather than pushing them higher.",
+                "C": "While interest rates definitely fall, real GDP rises if monetary easing outweighs the fiscal tax hike.",
+                "E": "Both lower government borrowing and lower IORB reduce interest rates rather than increasing them."
+              },
+              "topics": [
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc06",
+              "prompt": "When an American software engineer buys a ticket and flies on a German airline from Boston to Berlin, how is that airfare purchase recorded in the U.S. Balance of Payments?",
+              "choices": [
+                "Omitted from the Balance of Payments because air travel involves no physical cargo",
+                "As a credit (inflow) in the U.S. Current Account under service exports",
+                "As a debit (outflow) in the U.S. Capital and Financial Account under foreign assets",
+                "As a credit (inflow) in the U.S. Capital and Financial Account offsetting German tourism",
+                "As a debit (outflow) in the U.S. Current Account under service imports"
+              ],
+              "key": "E",
+              "rationale": "Paying a foreign airline for air travel is an import of international services, recorded as a debit (−) in the U.S. Current Account.",
+              "distractorNotes": {
+                "A": "International trade in services (travel, shipping, consulting, airfare) is explicitly counted in the Current Account.",
+                "B": "An American paying a foreign carrier sends payments abroad (an import debit), not an export credit.",
+                "C": "Purchasing international transportation services belongs in the Current Account, not the Capital and Financial Account.",
+                "D": "Airline tickets represent trade in services (Current Account), and paying a German firm is an outflow."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc07",
+              "prompt": "Which statement explains why a society cannot attain a point located strictly outside its current production possibilities curve without trade?",
+              "choices": [
+                "Competitive firms intentionally leave factories idle to keep product prices high.",
+                "Households always save too little income to purchase goods produced along the curve.",
+                "Opportunity costs become negative whenever output rises near full employment.",
+                "Total land, labor, capital, and technology are finite at any given time.",
+                "Price ceilings prevent markets from allocating existing labor across competing goods."
+              ],
+              "key": "D",
+              "rationale": "The PPC boundary reflects the maximum output achievable from the economy's limited resources and current technology; points outside require economic growth or specialization with trade.",
+              "distractorNotes": {
+                "A": "Idle factories place an economy INSIDE the PPC, whereas points outside are barred by finite resources and technology.",
+                "B": "Insufficient demand places actual output inside the frontier; exterior points exceed physical productive capacity.",
+                "C": "Opportunity costs remain positive along the frontier; exterior points are unattainable due to scarcity.",
+                "E": "Price controls cause inefficiency inside the PPC rather than creating the physical outer boundary itself."
+              },
+              "topics": [
+                "MAC.1.SCARCITY_OPPORTUNITY_COST",
+                "MAC.1.PPC_PRODUCTION_FRONTIERS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc08",
+              "prompt": "Refer to Eloria's Consumer Price Index bar chart above. What was Eloria's annual CPI inflation rate from Year 2 to Year 3?",
+              "choices": [
+                "0.0%",
+                "9.1%",
+                "10.0%",
+                "11.0%",
+                "21.0%"
+              ],
+              "key": "C",
+              "rationale": "CPI rose from 110 in Year 2 to 121 in Year 3: inflation = ((121 − 110) / 110) × 100 = (11 / 110) × 100 = 10.0%.",
+              "distractorNotes": {
+                "A": "Reports the Year 3 to Year 4 inflation rate (121 to 121) rather than Year 2 to Year 3.",
+                "B": "Divides the 11-point CPI gain by Year 3's CPI (121) instead of Year 2's CPI (110).",
+                "D": "Subtracts index levels directly (121 − 110 = 11) without dividing by Year 2's CPI of 110.",
+                "E": "Computes cumulative inflation from Year 1 to Year 3 rather than annual inflation from Year 2 to Year 3."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES"
+              ],
+              "figureIds": [
+                "mac-peb-f2"
+              ]
+            },
+            {
+              "id": "mac-peb-mc09",
+              "prompt": "Why does the short-run aggregate supply (SRAS) curve shift leftward when workers successfully negotiate a 12% across-the-board increase in nominal wages without any matching gain in labor productivity?",
+              "choices": [
+                "Higher nominal wages immediately lower household consumption spending across all retail sectors.",
+                "Higher nominal wages reduce the economy's physical stock of factories and machinery immediately.",
+                "Higher nominal wages make imported raw materials cheaper for domestic factories to purchase.",
+                "Higher nominal wages move the economy downward along an unchanged SRAS curve automatically.",
+                "Higher nominal wages raise per-unit production costs, reducing profitable output at every price level."
+              ],
+              "key": "E",
+              "rationale": "When nominal wages rise faster than productivity, unit labor costs climb for firms across the economy, shifting SRAS to the left.",
+              "distractorNotes": {
+                "A": "Higher wages raise labor income rather than cutting consumption; the SRAS leftward shift reflects higher firm production costs.",
+                "B": "Wage contracts change nominal production costs (shifting SRAS) without destroying physical capital (LRAS).",
+                "C": "Higher domestic wages raise rather than lower firm costs, shifting SRAS left.",
+                "D": "A change in nominal input prices shifts the entire SRAS curve rather than causing movement along it."
+              },
+              "topics": [
+                "MAC.3.SRAS_LRAS_CURVES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc10",
+              "prompt": "In an economy with a working-age civilian population of 100 million, 74 million people are employed and 6 million are actively looking for jobs without work. What is the unemployment rate?",
+              "choices": [
+                "6.0%",
+                "7.5%",
+                "8.1%",
+                "20.0%",
+                "26.0%"
+              ],
+              "key": "B",
+              "rationale": "Labor force = 74M + 6M = 80M. Unemployment rate = (6M / 80M) × 100 = 7.5%.",
+              "distractorNotes": {
+                "A": "Divides unemployed workers (6M) by total working-age population (100M) instead of by the labor force (80M).",
+                "C": "Divides unemployed workers by employed workers (6 / 74) instead of by total labor force (6 / 80).",
+                "D": "Divides people outside the labor force (20M) by working-age population rather than computing U / LF.",
+                "E": "Treats all 26 million adults without jobs (including retirees and students) as unemployed."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL"
+              ]
+            },
+            {
+              "id": "mac-peb-mc11",
+              "prompt": "An investor buys a $1,000 government bond paying a fixed $50 annual coupon. One year later, prevailing interest rates on new similar bonds drop from 5% to 3%. What happens to the resale price of the existing $1,000 bond?",
+              "choices": [
+                "Its resale price falls below $1,000 because all bond prices move in lockstep with yields.",
+                "Its resale price rises above $1,000 because its $50 coupon beats newly issued 3% bonds.",
+                "Its resale price stays locked at $1,000 because government securities never trade above par.",
+                "Its annual coupon drops automatically to $30 so the bond keeps selling at exactly $1,000.",
+                "Its resale price drops to $600 because investors prefer holding zero-interest checking accounts."
+              ],
+              "key": "B",
+              "rationale": "Existing bond prices and market interest rates move inversely. When new bonds pay only $30 per $1,000 (3%), investors bid up the price of an existing bond paying $50 above $1,000.",
+              "distractorNotes": {
+                "A": "Existing bond prices move inversely with market interest rates; falling rates make older high-coupon bonds MORE valuable.",
+                "C": "Secondary-market Treasury bonds routinely trade above face value (at a premium) when market interest rates drop below their coupon.",
+                "D": "Fixed-rate coupon payments remain $50 until maturity; the resale price adjusts upward instead.",
+                "E": "Lower market yields make a fixed $50 coupon stream substantially more attractive, pushing price UP."
+              },
+              "topics": [
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc12",
+              "prompt": "Which statement correctly links an AD-AS diagram to a Phillips curve diagram when aggregate demand shifts leftward during a financial crisis?",
+              "choices": [
+                "Real GDP and PL fall on AD-AS, corresponding to a rightward shift of the entire SRPC.",
+                "Real GDP falls and PL rises on AD-AS, corresponding to a movement up and left along SRPC.",
+                "Real GDP and PL fall on AD-AS, corresponding to a movement down and right along a fixed SRPC.",
+                "Real GDP and PL fall on AD-AS, corresponding to a rightward shift of vertical LRPC.",
+                "Real GDP stays fixed while PL drops, corresponding to a downward shift of both SRPC and LRPC."
+              ],
+              "key": "C",
+              "rationale": "A leftward shift of AD reduces the price level (lower inflation) and reduces real GDP (higher unemployment), which appears as a movement downward and rightward along a stationary SRPC.",
+              "distractorNotes": {
+                "A": "Demand shocks cause movements ALONG SRPC; shifts of SRPC come from SRAS shocks or changes in expected inflation.",
+                "B": "A leftward AD shift lowers both PL (inflation) and real GDP (raising unemployment), moving down-right along SRPC.",
+                "D": "A demand-driven recession creates cyclical unemployment along SRPC rather than shifting the natural rate (LRPC).",
+                "E": "Along upward-sloping SRAS, lower AD reduces both PL and real GDP in the short run."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mac-peb-mc13",
+              "prompt": "Suppose an economy with MPC = 0.75 and a constant price level simultaneously raises government spending by $15 billion and raises lump-sum personal taxes by $15 billion. What is the maximum net change in real GDP?",
+              "choices": [
+                "+$15 billion",
+                "+$30 billion",
+                "+$45 billion",
+                "+$60 billion",
+                "+$105 billion"
+              ],
+              "key": "A",
+              "rationale": "Spending multiplier = 1 / 0.25 = 4 → ΔG adds +$60B. Tax multiplier = −0.75 / 0.25 = −3 → ΔT subtracts −$45B. Net ΔY = +$60B − $45B = +$15 billion.",
+              "distractorNotes": {
+                "B": "Doubles the balanced-budget injection instead of applying the balanced-budget multiplier of 1.",
+                "C": "Uses the tax multiplier magnitude (3 × $15B) with a positive sign while ignoring the net cancellation.",
+                "D": "Applies the spending multiplier (4 × $15B) while omitting the −$45B contraction from higher taxes.",
+                "E": "Adds the absolute magnitudes of both multipliers (60 + 45) instead of netting their opposite signs."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc14",
+              "prompt": "In an economy operating under an AMPLE-RESERVES monetary system, how does the central bank implement expansionary monetary policy to combat a recessionary gap?",
+              "choices": [
+                "Conduct a small open-market purchase of bonds while holding IORB unchanged.",
+                "Raise interest on reserve balances (IORB) while selling Treasury bills to banks.",
+                "Raise the discount rate sharply to discourage commercial banks from borrowing overnight.",
+                "Lower interest on reserve balances (IORB) and lower the discount rate.",
+                "Double the legally required reserve ratio so commercial banks hold extra vault cash."
+              ],
+              "key": "D",
+              "rationale": "With ample reserves, the central bank lowers its administered rates — specifically cutting IORB (the floor) and the discount rate (the ceiling) — to shift reserve demand downward and reduce the equilibrium policy rate.",
+              "distractorNotes": {
+                "A": "Because reserve supply already sits on the flat IORB floor, modest open-market purchases leave the policy rate unchanged.",
+                "B": "Raising IORB increases the policy rate and tightens credit, worsening rather than closing a recessionary gap.",
+                "C": "Raising the discount rate is a contractionary signal that lifts the upper ceiling rather than lowering the policy rate.",
+                "E": "Raising reserve requirements is contractionary and is not the primary ample-reserves policy lever."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc15",
+              "prompt": "If a country's floating currency appreciates significantly against its trading partners' currencies, what is the direct impact on its domestic exporters and domestic consumers buying imports?",
+              "choices": [
+                "Exporters enjoy booming foreign sales as goods become cheaper abroad, while imports grow costlier.",
+                "Both domestic exporters and domestic importers enjoy lower foreign-currency costs simultaneously.",
+                "Exporters face weaker foreign sales as goods cost more abroad, while domestic buyers pay less for imports.",
+                "Neither export volumes nor import volumes change unless tariffs are legislated simultaneously.",
+                "Domestic buyers pay far more for foreign vacations while exporters double foreign market share."
+              ],
+              "key": "C",
+              "rationale": "When a domestic currency appreciates, foreign buyers need more of their own currency to purchase domestic exports (X ↓), while domestic residents need less domestic currency to buy foreign goods (M ↑).",
+              "distractorNotes": {
+                "A": "Describes currency depreciation rather than appreciation; a stronger currency makes exports pricier in foreign money.",
+                "B": "Currency appreciation helps domestic importers (cheaper imports) while hurting domestic exporters (costlier exports abroad).",
+                "D": "Exchange-rate appreciation alters relative international prices directly, lowering exports and raising imports.",
+                "E": "A stronger currency makes foreign travel cheaper for domestic residents and reduces export price competitiveness."
+              },
+              "topics": [
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS",
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc16",
+              "prompt": "Two countries, Kora and Luma, produce textiles and solar inverters. In one week, Kora produces up to 50 bolts of textiles or 25 inverters; Luma produces up to 60 bolts of textiles or 15 inverters. Which statement is true?",
+              "choices": [
+                "Luma has comparative advantage in textiles; Kora has comparative advantage in inverters.",
+                "Kora has both absolute and comparative advantage in textiles as well as solar inverters.",
+                "Luma has comparative advantage in inverters because it can produce 60 bolts of textiles.",
+                "Kora has comparative advantage in textiles because its opportunity cost is 0.5 inverter per bolt.",
+                "Neither country gains from trade because each has an absolute advantage in a different good."
+              ],
+              "key": "A",
+              "rationale": "OC(1 inverter): Kora = 50/25 = 2 textiles; Luma = 60/15 = 4 textiles → Kora has comparative advantage in inverters. OC(1 textile): Luma = 15/60 = 0.25 inverter < Kora's 0.5 → Luma has comparative advantage in textiles.",
+              "distractorNotes": {
+                "B": "Luma produces more textiles (60 > 50, absolute advantage in textiles) and has a lower opportunity cost in textiles (0.25 vs. 0.5 inverter).",
+                "C": "Luma's opportunity cost of 1 inverter is 60/15 = 4 textiles, higher than Kora's 50/25 = 2 textiles.",
+                "D": "Kora's 0.5 inverter per textile exceeds Luma's 15/60 = 0.25 inverter per textile, so Luma holds comparative advantage in textiles.",
+                "E": "Having different absolute advantages guarantees differing opportunity costs and strong mutual gains from trade."
+              },
+              "topics": [
+                "MAC.1.COMPARATIVE_ADVANTAGE_TRADE"
+              ]
+            },
+            {
+              "id": "mac-peb-mc17",
+              "prompt": "In an economy with MPC = 0.50 and a constant price level, the government cuts lump-sum personal income taxes by $40 billion. What is the maximum resulting increase in real GDP?",
+              "choices": [
+                "$20 billion",
+                "$40 billion",
+                "$60 billion",
+                "$80 billion",
+                "$120 billion"
+              ],
+              "key": "B",
+              "rationale": "With MPC = 0.50 and MPS = 0.50, the tax multiplier is −MPC / MPS = −0.50 / 0.50 = −1. Thus a $40B tax cut (ΔT = −$40B) raises real GDP by (−1)(−$40B) = +$40 billion.",
+              "distractorNotes": {
+                "A": "Computes only first-round induced consumption (0.50 × $40B) without summing subsequent multiplier rounds.",
+                "C": "Applies a tax multiplier magnitude of 1.5 (for MPC = 0.60) instead of 1.0 (for MPC = 0.50).",
+                "D": "Applies the government spending multiplier (1 / 0.50 = 2) instead of the tax multiplier (−0.50 / 0.50 = −1).",
+                "E": "Applies a tax multiplier magnitude of 3 (correct for MPC = 0.75) rather than 1."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc18",
+              "prompt": "Which activity increases a nation's household well-being yet is NOT counted inside Gross Domestic Product?",
+              "choices": [
+                "A homeowner hiring a licensed remodeling contractor to install kitchen cabinets",
+                "A restaurant chain purchasing commercial dishwashers built in a domestic plant",
+                "A family buying fresh produce at a local grocery store for weekend meals",
+                "A public school district paying annual salaries to newly hired science teachers",
+                "A retired carpenter spending weekends renovating his own kitchen without pay"
+              ],
+              "key": "E",
+              "rationale": "GDP records market transactions for newly produced goods and services; unpaid do-it-yourself home production is excluded even though it generates real value for the household.",
+              "distractorNotes": {
+                "A": "Paid market construction services provided by a licensed contractor ARE included in current GDP.",
+                "B": "Newly manufactured commercial equipment counts under business investment (I) in GDP.",
+                "C": "Retail household food purchases count under personal consumption expenditure (C).",
+                "D": "Government outlays for public employee salaries enter GDP directly under G."
+              },
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL",
+                "MAC.2.CIRCULAR_FLOW_GDP"
+              ]
+            },
+            {
+              "id": "mac-peb-mc19",
+              "prompt": "Which policy action would directly reduce the crowding-out effect associated with a large fiscal stimulus bill during a near-full-employment economy?",
+              "choices": [
+                "A central-bank increase in IORB to reinforce upward movement in real interest rates",
+                "An accommodative central-bank cut in policy interest rates that expands credit availability",
+                "Doubling the size of deficit-financed federal outlays without raising any tax revenue",
+                "Eliminating tax incentives for household retirement accounts so private saving falls",
+                "Restricting foreign savers from buying domestic bonds so capital inflows stop"
+              ],
+              "key": "B",
+              "rationale": "Accommodative monetary policy lowers interest rates (offsetting upward rate pressure from Treasury borrowing), reducing the crowding out of private investment — though at the risk of greater inflation.",
+              "distractorNotes": {
+                "A": "Tightening monetary policy pushes interest rates even higher, intensifying rather than reducing crowding out.",
+                "C": "Larger deficits require more Treasury borrowing, increasing crowding out of private investment.",
+                "D": "Lower private saving shifts loanable funds supply left, pushing real interest rates higher and worsening crowding out.",
+                "E": "Blocking foreign capital inflows reduces the supply of loanable funds and raises domestic real interest rates further."
+              },
+              "topics": [
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS",
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT"
+              ]
+            },
+            {
+              "id": "mac-peb-mc20",
+              "prompt": "In an economy operating in an inflationary gap (Y_1 > Y_f), how does the exchange-rate effect contribute to the downward slope of aggregate demand when the domestic price level rises?",
+              "choices": [
+                "Higher domestic prices encourage foreign tourists to visit more often, increasing net exports.",
+                "Higher domestic prices reduce money demand so domestic interest rates fall and boost exports.",
+                "Higher domestic prices force trading partners to cut tariffs automatically on domestic goods.",
+                "Higher domestic prices increase household real cash wealth, expanding domestic consumption.",
+                "Higher domestic prices make exports costlier abroad and imports cheaper, reducing net exports."
+              ],
+              "key": "E",
+              "rationale": "When the domestic price level increases relative to foreign prices, domestic exports become less competitive and foreign imports appear relatively cheaper, lowering net exports (NX) and quantity of real GDP demanded.",
+              "distractorNotes": {
+                "A": "Higher domestic prices discourage foreign tourism and exports while inducing domestic residents to buy cheaper foreign imports.",
+                "B": "Higher domestic prices RAISE money demand and domestic interest rates, appreciating the currency and reducing net exports.",
+                "C": "Domestic price increases weaken export competitiveness via relative prices and interest rates rather than altering foreign tariffs.",
+                "D": "Higher domestic prices REDUCE the real purchasing power of nominal cash balances (real-wealth effect)."
+              },
+              "topics": [
+                "MAC.3.AGGREGATE_DEMAND"
+              ]
+            },
+            {
+              "id": "mac-peb-mc21",
+              "prompt": "Suppose a central bank operates in a LIMITED-RESERVES regime and wants to close a recessionary gap. Which open-market operation should it choose, and what happens to bank reserves and nominal interest rates?",
+              "choices": [
+                "Buy government bonds; bank reserves increase and nominal interest rates decrease.",
+                "Sell government bonds; bank reserves increase and nominal interest rates decrease.",
+                "Buy government bonds; bank reserves decrease and nominal interest rates increase.",
+                "Sell government bonds; bank reserves decrease and nominal interest rates decrease.",
+                "Buy government bonds; bank reserves stay unchanged while bond prices fall sharply."
+              ],
+              "key": "A",
+              "rationale": "Under limited reserves, an open-market purchase injects reserves into commercial banks, shifting MS rightward and lowering the equilibrium nominal interest rate to stimulate investment and AD.",
+              "distractorNotes": {
+                "B": "Selling bonds pulls reserves OUT of commercial banks (reserves ↓, MS left, nominal interest rates ↑).",
+                "C": "Buying bonds pays banks with newly created reserves (reserves ↑, MS right, nominal interest rates ↓).",
+                "D": "Draining bank reserves contracts the money supply and pushes nominal interest rates UP, not down.",
+                "E": "Buying bonds bids bond prices UP, injects new bank reserves, and lowers nominal yields."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc22",
+              "prompt": "A credit union issued a one-year car loan at an 8.2% nominal interest rate expecting 3.0% inflation. Actual inflation over the year turned out to be 4.7%. What was the credit union's REALIZED real interest rate on the loan?",
+              "choices": [
+                "3.5%",
+                "5.2%",
+                "6.5%",
+                "11.2%",
+                "12.9%"
+              ],
+              "key": "A",
+              "rationale": "Realized real interest rate = nominal interest rate − actual inflation = 8.2% − 4.7% = 3.5% (1.7 percentage points below the 5.2% expected real return).",
+              "distractorNotes": {
+                "B": "Computes the expected real interest rate (8.2% − 3.0%) instead of the realized real rate using actual 4.7% inflation.",
+                "C": "Subtracts the 1.7% inflation surprise from 8.2% instead of subtracting total actual inflation (4.7%).",
+                "D": "Adds expected inflation to the nominal interest rate (8.2% + 3.0%) instead of subtracting actual inflation.",
+                "E": "Adds actual inflation to the nominal interest rate (8.2% + 4.7%) instead of subtracting actual inflation."
+              },
+              "topics": [
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc23",
+              "prompt": "Suppose an economy operates in long-run equilibrium when labor productivity jumps permanently due to widespread deployment of high-efficiency industrial sensors. How does this affect vertical LRAS and the PPC?",
+              "choices": [
+                "Only AD shifts rightward while vertical LRAS and the PPC remain stationary.",
+                "Vertical LRAS shifts leftward while the economy slides inside its existing PPC.",
+                "Vertical LRAS shifts rightward and the PPC shifts outward.",
+                "SRAS shifts leftward temporarily while LRAS remains permanently unchanged.",
+                "The PPC pivots inward along the capital axis while vertical LRAS turns horizontal."
+              ],
+              "key": "C",
+              "rationale": "Higher economy-wide labor productivity expands potential real output at full employment, represented by a rightward shift of vertical LRAS and an outward shift of the PPC.",
+              "distractorNotes": {
+                "A": "Permanent productivity improvements raise potential real output, shifting LRAS right and PPC outward.",
+                "B": "Higher output per worker expands productive capacity rather than shrinking it.",
+                "D": "Higher productivity lowers unit production costs, shifting BOTH SRAS and LRAS rightward.",
+                "E": "LRAS stays vertical at a higher full-employment real GDP, and the PPC expands outward."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            },
+            {
+              "id": "mac-peb-mc24",
+              "prompt": "Why does the GDP deflator often diverge from the Consumer Price Index (CPI) when the global price of imported smartphones rises sharply?",
+              "choices": [
+                "Smartphones are classified as business capital machinery and counted only inside the GDP deflator.",
+                "The GDP deflator uses a permanently fixed 1982 basket whereas the CPI updates quantities daily.",
+                "The CPI excludes all imported goods while the GDP deflator includes imports and excludes exports.",
+                "Imported smartphones enter the CPI consumer basket but are excluded from domestic GDP.",
+                "Both indices always record the exact same percentage jump whenever any retail price changes."
+              ],
+              "key": "D",
+              "rationale": "CPI measures prices of consumer goods bought by domestic households (including imports), whereas the GDP deflator measures prices of all final goods produced domestically (excluding imports).",
+              "distractorNotes": {
+                "A": "Household purchases of smartphones are consumer goods inside CPI, whereas imported goods are excluded from domestic GDP.",
+                "B": "Reverses the two indices: CPI prices a fixed basket of consumer goods while the GDP deflator reflects current production quantities.",
+                "C": "CPI includes imported consumer goods; the GDP deflator covers domestically produced final goods (including exports, excluding imports).",
+                "E": "Because their baskets differ (imports vs. domestic capital/government output), CPI and GDP deflator routinely diverge."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES",
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL"
+              ]
+            },
+            {
+              "id": "mac-peb-mc25",
+              "prompt": "Summit Bank holds $400,000 in demand deposits and $60,000 in total reserves when the required reserve ratio is 10%. What is the maximum new loan Summit Bank ITSELF can immediately issue without borrowing additional reserves?",
+              "choices": [
+                "$20,000",
+                "$40,000",
+                "$60,000",
+                "$200,000",
+                "$360,000"
+              ],
+              "key": "A",
+              "rationale": "Required reserves = 0.10 × $400,000 = $40,000. Excess reserves = $60,000 − $40,000 = $20,000, which is the maximum amount a single bank can lend out immediately.",
+              "distractorNotes": {
+                "B": "Reports Summit Bank's required reserves (10% × $400,000), which must be retained rather than lent out.",
+                "C": "Treats all total reserves as lendable without holding the mandatory $40,000 required reserves.",
+                "D": "Calculates the entire banking system's multiplied loan capacity ($20,000 × 10) instead of Summit Bank's own single-bank loan limit.",
+                "E": "Subtracts required reserves from total deposits, ignoring loans and securities already on Summit Bank's balance sheet."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-peb-mc26",
+              "prompt": "An economy currently sits in long-run equilibrium when a sharp decline in domestic business expectations cuts private investment spending. Assuming no policy response, trace BOTH the short-run and long-run effects on real GDP and the price level.",
+              "choices": [
+                "In the short run real GDP falls and PL rises; in the long run AD shifts back right to restore PL_1.",
+                "In the short run both real GDP and PL fall; in the long run SRAS shifts right, restoring Y_f at an even lower PL.",
+                "In the short run both real GDP and PL fall; in the long run LRAS shifts left to meet the lower AD.",
+                "In the short run real GDP stays at Y_f while PL falls; in the long run PL returns to its starting level.",
+                "In the short run both real GDP and PL rise; in the long run SRAS shifts left to restore Y_f."
+              ],
+              "key": "B",
+              "rationale": "Lower investment shifts AD left, reducing both real GDP and PL in the short run (recessionary gap). Over the long run, high unemployment pushes nominal wages down, shifting SRAS right until real GDP returns to Y_f at an even lower price level.",
+              "distractorNotes": {
+                "A": "Lower investment shifts AD left (lowering BOTH Y and PL), and self-adjustment occurs via rightward SRAS shift.",
+                "C": "Cyclical shortfalls in investment leave potential capacity Y_f intact; falling nominal wages shift SRAS right.",
+                "D": "Because SRAS slopes upward in the short run, leftward AD lowers real GDP below Y_f before wages adjust.",
+                "E": "Pessimistic business expectations decrease investment and shift AD leftward rather than rightward."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc27",
+              "prompt": "According to the quantity theory of money with constant velocity, if real GDP is fixed at full employment in the long run, what happens when the central bank permanently doubles the money supply?",
+              "choices": [
+                "Real GDP doubles permanently while the aggregate price level remains fixed at its starting level.",
+                "The aggregate price level and nominal GDP both double, while real GDP stays unchanged.",
+                "Velocity of money falls permanently by half, leaving both nominal GDP and the price level unchanged.",
+                "Both real GDP and the aggregate price level rise by 50%, splitting the money increase evenly.",
+                "The price level falls by half as households spend excess currency rapidly across product markets."
+              ],
+              "key": "B",
+              "rationale": "From M × V = P × Y, holding V and full-employment Y constant means doubling M doubles P × Y (nominal GDP) and doubles the price level P, leaving real GDP unchanged (money neutrality).",
+              "distractorNotes": {
+                "A": "Under long-run money neutrality, real GDP stays pinned at Y_f while prices absorb money-supply growth.",
+                "C": "With constant velocity (V fixed), doubling M doubles M × V = nominal GDP and doubles P.",
+                "D": "In the long run at full employment, 100% of excess money growth goes into the price level, not real GDP.",
+                "E": "Higher money supply chasing unchanged real output drives prices UP proportionally, not down."
+              },
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION"
+              ]
+            },
+            {
+              "id": "mac-peb-mc28",
+              "prompt": "Refer to Faloria's loanable funds graph above, showing S_{LF1} shifting leftward to S_{LF2}. Which event could explain this shift?",
+              "choices": [
+                "Falorian households raise their personal saving rate in preparation for retirement.",
+                "Faloria's government moves from a budget deficit into a large budget surplus.",
+                "Faloria's central bank lowers IORB to cut short-term policy rates during a recession.",
+                "Falorian firms anticipate higher profits from new automated factory investments.",
+                "Foreign investors pull capital out of Faloria's bonds, raising net capital outflows."
+              ],
+              "key": "E",
+              "rationale": "Net capital outflows drain foreign savings from the domestic credit pool, shifting the supply of loanable funds leftward from S_{LF1} to S_{LF2}, raising r from r_1 to r_2 and shrinking Q from Q_1 to Q_2.",
+              "distractorNotes": {
+                "A": "Higher household saving increases the supply of loanable funds (S_{LF} shifts right, not left).",
+                "B": "A budget surplus increases public saving, shifting S_{LF} rightward and lowering real interest rates.",
+                "C": "Monetary easing lowers short-run nominal rates rather than shifting loanable funds supply leftward.",
+                "D": "Stronger business investment expectations shift demand for loanable funds (D_{LF}) rightward rather than S_{LF} leftward."
+              },
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ],
+              "figureIds": [
+                "mac-peb-f3"
+              ]
+            },
+            {
+              "id": "mac-peb-mc29",
+              "prompt": "In the market for residential solar roof installations, a city introduces a $3,000 subsidy paid directly to solar installation firms for every roof installed. How does this subsidy change market equilibrium?",
+              "choices": [
+                "Demand shifts right, raising both equilibrium price and equilibrium quantity of installations.",
+                "Supply shifts left, raising equilibrium price and decreasing equilibrium quantity of installations.",
+                "Supply shifts right, lowering equilibrium price paid by buyers and increasing equilibrium quantity.",
+                "Quantity supplied rises along a fixed supply curve while equilibrium price stays fixed.",
+                "Neither curve shifts because government subsidies affect only aggregate fiscal deficits."
+              ],
+              "key": "C",
+              "rationale": "A per-unit producer subsidy lowers firms' net cost of supplying each installation, shifting supply rightward, which lowers market price and increases equilibrium quantity.",
+              "distractorNotes": {
+                "A": "A per-unit subsidy paid to producers lowers marginal production costs and shifts SUPPLY right, not demand.",
+                "B": "Subsidies reduce firms' net cost per installation, expanding supply rightward rather than contracting it.",
+                "D": "A producer subsidy changes cost at every price, shifting the entire supply curve rightward.",
+                "E": "Per-unit producer subsidies directly shift supply in the targeted product market."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mac-peb-mc30",
+              "prompt": "In the circular-flow model, why does the expenditure approach to GDP equal the income approach (ignoring statistical discrepancies)?",
+              "choices": [
+                "Government agencies adjust tax collections daily so total taxes match business investment.",
+                "Households are required to spend 100% of earned income immediately without saving anything.",
+                "Intermediate inputs are counted on both sides of the ledger to keep both totals identical.",
+                "Every dollar spent on final goods becomes wages, rent, interest, or profit for resource owners.",
+                "Exports are always legally balanced against imports every calendar quarter."
+              ],
+              "key": "D",
+              "rationale": "In every final market transaction, the buyer's expenditure equals the seller's revenue, which distributes completely to factor owners as wages, rent, interest, and profit.",
+              "distractorNotes": {
+                "A": "The GDP identity holds by double-entry accounting across buyers and sellers, not because governments balance taxes with investment.",
+                "B": "Households save part of income, which channels through financial markets into investment (I), preserving total expenditure = total income.",
+                "C": "Intermediate inputs are excluded from final expenditure GDP to prevent double counting.",
+                "E": "Countries routinely run trade deficits or surpluses; net exports (X − M) account for foreign spending on domestic output."
+              },
+              "topics": [
+                "MAC.2.CIRCULAR_FLOW_GDP"
+              ]
+            },
+            {
+              "id": "mac-peb-mc31",
+              "prompt": "What distinguishes discretionary fiscal policy from automatic fiscal stabilizers?",
+              "choices": [
+                "Discretionary policy needs new legislation, whereas automatic stabilizers trigger automatically.",
+                "Discretionary policy is conducted by the central bank, whereas automatic stabilizers are run by commercial banks.",
+                "Discretionary policy works only during recessions, whereas automatic stabilizers work only during booms.",
+                "Discretionary policy shifts vertical LRAS directly, whereas automatic stabilizers shift only SRAS.",
+                "Automatic stabilizers always eliminate 100% of any recessionary output gap within one month."
+              ],
+              "key": "A",
+              "rationale": "Discretionary fiscal policy demands deliberate legislative votes to alter tax laws or spending bills (incurring policy lags), whereas automatic stabilizers (progressive taxes, unemployment benefits) respond instantaneously to income and employment changes.",
+              "distractorNotes": {
+                "B": "Both discretionary fiscal policy and automatic stabilizers are fiscal (tax/spending) mechanisms, not central-bank monetary policy.",
+                "C": "Both can operate during recessions and inflationary booms — expanding demand in downturns and cooling demand in booms.",
+                "D": "Both primarily stabilize short-run aggregate demand (AD) across business-cycle fluctuations.",
+                "E": "Automatic stabilizers cushion downturns partially; they soften swings without instantly eliminating deep gaps."
+              },
+              "topics": [
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc32",
+              "prompt": "Under a limited-reserves banking system with a 25% required reserve ratio, zero excess reserves, and no cash holdings by the public, the central bank sells $300 million of government securities directly to commercial banks. What is the maximum resulting change in the money supply?",
+              "choices": [
+                "−$1,200 million",
+                "−$900 million",
+                "−$300 million",
+                "−$75 million",
+                "+$1,200 million"
+              ],
+              "key": "A",
+              "rationale": "Selling $300M in bonds to banks drains $300M in bank reserves. With money multiplier 1 / 0.25 = 4, the maximum contraction in the money supply is −$300M × 4 = −$1,200 million.",
+              "distractorNotes": {
+                "B": "Applies a multiplier of 3 instead of 1 / 0.25 = 4 (mistakenly subtracting the initial $300M sale).",
+                "C": "Counts only the initial reserve drain without multiplying through the banking system.",
+                "D": "Multiplies $300M by the reserve ratio (0.25) instead of dividing by 0.25.",
+                "E": "Uses the correct multiplier magnitude (4 × $300M) with the wrong sign; an open-market sale contracts the money supply."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-peb-mc33",
+              "prompt": "On a Phillips curve graph, which event causes an UPWARD AND RIGHTWARD shift of the short-run Phillips curve (SRPC)?",
+              "choices": [
+                "An increase in federal infrastructure spending that shifts AD rightward",
+                "A central-bank hike in IORB that slows consumption and shifts AD leftward",
+                "A surge in global shipping and raw-material costs that shifts SRAS leftward",
+                "A sharp decline in workers' expected inflation from 5% down to 2%",
+                "A major technological advance in power generation that shifts SRAS rightward"
+              ],
+              "key": "C",
+              "rationale": "Negative supply shocks (higher input costs shifting SRAS left) or higher inflation expectations raise inflation at every unemployment rate, shifting SRPC upward and rightward.",
+              "distractorNotes": {
+                "A": "A rightward AD shift moves the economy up and left ALONG a fixed SRPC rather than shifting SRPC.",
+                "B": "A leftward AD shift moves the economy down and right ALONG a fixed SRPC.",
+                "D": "Lower expected inflation shifts SRPC DOWNWARD and leftward, not upward and rightward.",
+                "E": "Lower energy costs shift SRAS right and shift SRPC downward/leftward."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mac-peb-mc34",
+              "prompt": "Suppose a domestic economy raises tariffs sharply on imported steel and electronics while foreign countries do not retaliate. Holding interest rates fixed, how does this lower import demand affect the foreign exchange market for the domestic currency?",
+              "choices": [
+                "Supply of the domestic currency shifts right, causing the domestic currency to depreciate.",
+                "Supply of the domestic currency shifts left, causing the domestic currency to appreciate.",
+                "Both supply and demand shift right equally, keeping the exchange rate permanently fixed.",
+                "Demand for the domestic currency shifts left, causing the domestic currency to depreciate.",
+                "Foreign exchange markets are unaffected because tariffs alter only domestic sales taxes."
+              ],
+              "key": "B",
+              "rationale": "Tariffs cut domestic purchases of foreign imports, so domestic buyers supply fewer units of domestic currency on FX markets (S shifts left), causing the domestic currency to appreciate.",
+              "distractorNotes": {
+                "A": "Buying fewer imports means domestic residents exchange LESS domestic currency for foreign currency, shifting supply LEFT.",
+                "C": "Lower import volume shifts domestic currency supply left, appreciating the currency (which later dampens exports).",
+                "D": "Tariffs directly reduce domestic demand for imports (reducing supply of domestic currency), rather than cutting foreign demand for exports initially.",
+                "E": "Import barriers reduce demand for foreign currency (supply of domestic currency), appreciating the domestic currency."
+              },
+              "topics": [
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS",
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc35",
+              "prompt": "Suppose households in Economy A have MPC = 0.90 while households in Economy B have MPC = 0.60. If both governments enact an identical $20 billion increase in government purchases (holding prices constant), how do the two multiplier responses compare?",
+              "choices": [
+                "Economy B's spending multiplier is larger because higher saving accelerates consumer spending rounds.",
+                "Both economies gain exactly $20 billion in real GDP because MPC affects only tax cuts.",
+                "Economy A gains $180 billion while Economy B gains $30 billion because government spending uses the tax multiplier.",
+                "Economy A's spending multiplier (10) is four times larger than Economy B's (2.5), generating $200B versus $50B.",
+                "Economy A gains $50 billion while Economy B gains $200 billion because lower MPC magnifies multipliers."
+              ],
+              "key": "D",
+              "rationale": "Economy A: multiplier = 1 / (1 − 0.90) = 10 → $20B × 10 = $200B. Economy B: multiplier = 1 / (1 − 0.60) = 2.5 → $20B × 2.5 = $50B.",
+              "distractorNotes": {
+                "A": "Higher MPS leaks more income out of each spending round, yielding a SMALLER multiplier (2.5 vs. 10).",
+                "B": "MPC governs both the spending multiplier (1/(1 − MPC)) and the tax multiplier (−MPC/(1 − MPC)).",
+                "C": "Direct government purchases use 1 / MPS (10 and 2.5), giving $200B and $50B rather than $180B and $30B.",
+                "E": "Reverses the relationship: a higher MPC (lower MPS) generates a larger spending multiplier."
+              },
+              "topics": [
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc36",
+              "prompt": "In a reserve-market diagram with ample reserves, what establishes the UPPER horizontal boundary (ceiling) of the demand for reserves curve?",
+              "choices": [
+                "The expected annual CPI inflation rate published by the national statistics bureau",
+                "The interest on reserve balances (IORB) paid on overnight central-bank deposits",
+                "The average 30-year fixed residential mortgage rate charged by private credit unions",
+                "The required reserve ratio set as a fraction of commercial checking deposits",
+                "The discount rate charged by the central bank for direct reserve loans to banks"
+              ],
+              "key": "E",
+              "rationale": "No solvent bank will pay more in the interbank market for overnight reserves than the central bank's discount rate, making the discount rate the horizontal ceiling of D_R.",
+              "distractorNotes": {
+                "A": "The upper ceiling on overnight interbank rates is set operationally by the central bank's discount rate.",
+                "B": "IORB establishes the LOWER horizontal floor of the reserve-demand curve, not the upper ceiling.",
+                "C": "Long-term household mortgage rates are market rates outside the overnight interbank reserve market.",
+                "D": "Reserve ratios affect reserve quantities needed in limited reserves, not the overnight interest-rate ceiling."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc37",
+              "prompt": "Why does financing a government budget deficit by borrowing in the loanable funds market often reduce future real GDP per capita compared with a balanced budget?",
+              "choices": [
+                "Crowding out lowers private capital investment today, reducing future capital per worker.",
+                "Treasury bond sales permanently freeze the aggregate price level so firms cannot earn nominal revenue.",
+                "Deficit borrowing lowers real interest rates so sharply that all commercial banks close down.",
+                "Deficit borrowing immediately converts structural unemployment into cyclical unemployment permanently.",
+                "Deficit borrowing shifts vertical LRAS leftward overnight before any funds are actually spent."
+              ],
+              "key": "A",
+              "rationale": "Deficit borrowing pushes up real interest rates, crowding out private business investment in plants and machinery; slower capital accumulation reduces future capital per worker and long-run growth.",
+              "distractorNotes": {
+                "B": "Deficit borrowing impacts growth via higher real interest rates and lower private investment, not by freezing prices.",
+                "C": "Deficit borrowing raises (not lowers) real interest rates in loanable funds.",
+                "D": "Crowding out operates through slower physical capital accumulation and slower LRAS shifts.",
+                "E": "Deficits slow the future rightward growth of LRAS via lower investment rather than destroying existing factories overnight."
+              },
+              "topics": [
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT",
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            },
+            {
+              "id": "mac-peb-mc38",
+              "prompt": "In an economy where the money supply M = $250 billion, velocity V = 6, and the aggregate price level P = 1.5, what is real GDP (Y) according to the quantity equation M × V = P × Y?",
+              "choices": [
+                "250 billion units",
+                "500 billion units",
+                "750 billion units",
+                "1,000 billion units",
+                "1,500 billion units"
+              ],
+              "key": "D",
+              "rationale": "Nominal GDP = M × V = 250 × 6 = $1,500 billion. Therefore real GDP Y = 1,500 / 1.5 = 1,000 billion units.",
+              "distractorNotes": {
+                "A": "Reports the money supply M directly without multiplying by velocity or dividing by the price level.",
+                "B": "Divides nominal GDP ($1,500B) by 3 instead of dividing by the price level P = 1.5.",
+                "C": "Halves nominal GDP ($1,500B / 2) instead of dividing by P = 1.5.",
+                "E": "Calculates nominal GDP (M × V = $1,500B) without dividing by the aggregate price level P = 1.5."
+              },
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION"
+              ]
+            },
+            {
+              "id": "mac-peb-mc39",
+              "prompt": "At full employment, which combination of unemployment categories accurately describes an economy's labor market?",
+              "choices": [
+                "Frictional, structural, and cyclical unemployment all equal zero simultaneously.",
+                "Structural unemployment is zero, while frictional and cyclical unemployment sum to the natural rate.",
+                "Frictional unemployment is zero, while cyclical unemployment equals the natural rate.",
+                "Cyclical unemployment is zero, while frictional and structural unemployment remain positive.",
+                "Actual unemployment exceeds the natural rate because all discouraged workers re-enter jobs."
+              ],
+              "key": "D",
+              "rationale": "Full employment means zero cyclical unemployment, so actual unemployment equals the natural rate (frictional + structural > 0).",
+              "distractorNotes": {
+                "A": "Even at full employment, job transitions (frictional) and skill mismatches (structural) remain positive.",
+                "B": "Cyclical unemployment — not structural unemployment — is zero at full employment.",
+                "C": "The natural rate equals frictional plus structural unemployment, with zero cyclical unemployment.",
+                "E": "At full employment, actual unemployment EQUALS the natural rate of unemployment."
+              },
+              "topics": [
+                "MAC.2.UNEMPLOYMENT_TYPES_NATURAL",
+                "MAC.2.BUSINESS_CYCLES_OUTPUT_GAPS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc40",
+              "prompt": "Which change causes a rightward movement ALONG an unchanged short-run aggregate supply (SRAS) curve rather than a shift of SRAS?",
+              "choices": [
+                "An expansionary fiscal bill that shifts AD rightward and raises the aggregate price level",
+                "A federal cut in per-unit payroll taxes levied on manufacturing employers",
+                "A nationwide drought that drives up agricultural input prices across food industries",
+                "A technological breakthrough in semiconductor fabrication that boosts factory productivity",
+                "A drop in economy-wide nominal wage contracts after a prolonged recession"
+              ],
+              "key": "A",
+              "rationale": "Only a change in the aggregate price level — here caused by an AD shift — moves the economy along a fixed SRAS curve.",
+              "distractorNotes": {
+                "B": "Lower business production taxes reduce per-unit costs and shift the SRAS curve rightward.",
+                "C": "Higher input prices raise unit production costs and shift the SRAS curve leftward.",
+                "D": "Higher productivity shifts both SRAS and LRAS rightward rather than moving along a fixed SRAS curve.",
+                "E": "Lower nominal wages reduce unit production costs at every price level, shifting the entire SRAS curve rightward."
+              },
+              "topics": [
+                "MAC.3.SRAS_LRAS_CURVES",
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc41",
+              "prompt": "Suppose households across an economy adopt digital wallets that make buying goods with zero cash balances much faster and easier, reducing average money balances held at every nominal interest rate. What happens in a limited-reserves money market?",
+              "choices": [
+                "Money demand shifts right, raising the equilibrium nominal interest rate.",
+                "Money demand shifts left, lowering the equilibrium nominal interest rate.",
+                "Money supply shifts left automatically, raising the equilibrium nominal interest rate.",
+                "Money supply shifts right automatically, lowering the equilibrium nominal interest rate.",
+                "Equilibrium nominal interest rates stay fixed while quantity of money falls along MS."
+              ],
+              "key": "B",
+              "rationale": "Payment innovations that let households manage transactions with smaller money balances shift MD leftward against vertical MS, lowering the equilibrium nominal interest rate.",
+              "distractorNotes": {
+                "A": "Cash-saving payment innovations lower the amount of money people need to hold, shifting MD leftward.",
+                "C": "Payment technology alters private money demand (MD), while central-bank policy governs vertical MS.",
+                "D": "Lower cash needs shift MD leftward rather than shifting vertical MS rightward.",
+                "E": "With vertical MS fixed, a leftward MD shift lowers the nominal interest rate while quantity stays fixed at MS."
+              },
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc42",
+              "prompt": "An economy begins at its natural rate of unemployment (5%) with 2% inflation. If the central bank repeatedly expands aggregate demand trying to hold actual unemployment permanently at 3%, what happens in the long run according to the Phillips curve model?",
+              "choices": [
+                "Unemployment stays permanently at 3% while inflation stabilizes forever at a mild 3% rate.",
+                "Actual inflation drops to 0% as soon as workers anticipate central-bank expansion.",
+                "Vertical LRPC shifts leftward permanently from 5% to 3% as workers grow accustomed to booms.",
+                "SRPC shifts downward repeatedly, creating long-run deflation alongside permanent 3% unemployment.",
+                "Expected inflation climbs and SRPC shifts up repeatedly, restoring 5% unemployment with rising inflation."
+              ],
+              "key": "E",
+              "rationale": "Attempting to keep unemployment below NRU forces actual inflation above expected inflation; workers revise expectations upward, shifting SRPC upward repeatedly until unemployment returns to 5% at ever-higher inflation.",
+              "distractorNotes": {
+                "A": "Holding unemployment below NRU causes actual inflation to exceed expectations, continuously pushing expected inflation and SRPC upward.",
+                "B": "Anticipating expansion raises wage and price demands, accelerating rather than eliminating inflation.",
+                "C": "Demand-driven monetary expansion cannot permanently lower structural or frictional unemployment (LRPC stays at 5%).",
+                "D": "Rising expected inflation shifts SRPC UPWARD/rightward (higher inflation), never downward."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mac-peb-mc43",
+              "prompt": "Suppose a country's central bank lowers domestic real interest rates significantly relative to the rest of the world under floating exchange rates. Trace the complete open-economy chain on financial capital flows, the domestic currency, and aggregate demand.",
+              "choices": [
+                "Net capital inflows rise, the domestic currency appreciates, net exports fall, and AD shifts left.",
+                "Net capital outflows rise, the domestic currency appreciates, net exports fall, and AD shifts left.",
+                "Net capital outflows rise, the domestic currency depreciates, net exports increase, and AD shifts right.",
+                "Net capital outflows rise, the domestic currency depreciates, net exports fall, and AD shifts left.",
+                "Capital flows stay unchanged while the domestic currency appreciates immediately."
+              ],
+              "key": "C",
+              "rationale": "Lower domestic real interest rates cause investors to move funds abroad (capital outflows ↑) → domestic currency depreciates → exports become cheaper abroad and imports pricier → NX ↑ → AD shifts right.",
+              "distractorNotes": {
+                "A": "Lower domestic real interest rates push financial capital OUT (not in), depreciating the currency and raising NX.",
+                "B": "Capital outflows increase the supply of domestic currency on FX markets, DEPRECIATING rather than appreciating it.",
+                "D": "A depreciated currency makes domestic exports cheaper and imports costlier, INCREASING net exports and shifting AD right.",
+                "E": "Lower real interest rates drive financial capital toward higher foreign returns, depreciating the domestic currency."
+              },
+              "topics": [
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS",
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc44",
+              "prompt": "A nation begins Year 1 with a national debt of $1,800 billion. Over the next three fiscal years, the government runs a $90 billion deficit in Year 1, a $110 billion deficit in Year 2, and a $40 billion surplus in Year 3. What is the national debt at the end of Year 3?",
+              "choices": [
+                "$1,640 billion",
+                "$1,800 billion",
+                "$1,960 billion",
+                "$2,000 billion",
+                "$2,040 billion"
+              ],
+              "key": "C",
+              "rationale": "Ending national debt = $1,800B + $90B + $110B − $40B = $1,960 billion.",
+              "distractorNotes": {
+                "A": "Subtracts the two deficits and adds the surplus instead of adding deficits and subtracting the surplus.",
+                "B": "Assumes annual budget balances do not change the outstanding stock of national debt.",
+                "D": "Adds both deficits ($90B + $110B) while forgetting to subtract the $40B surplus in Year 3.",
+                "E": "Adds the Year 3 surplus ($40B) onto the debt instead of subtracting it."
+              },
+              "topics": [
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT"
+              ]
+            },
+            {
+              "id": "mac-peb-mc45",
+              "prompt": "Why does a steep upward-sloping SRAS curve reduce the real-GDP impact of an expansionary fiscal spending bill compared with a flat SRAS curve?",
+              "choices": [
+                "Rising price levels along SRAS partially offset the horizontal AD shift by dampening real spending.",
+                "A steep SRAS curve shifts aggregate demand leftward whenever government purchases increase.",
+                "A steep SRAS curve lowers the equilibrium price level, eliminating the incentive for firms to hire.",
+                "A steep SRAS curve guarantees that fiscal policy expands vertical LRAS instead of real GDP.",
+                "A steep SRAS curve automatically cuts the economy's marginal propensity to consume to zero."
+              ],
+              "key": "A",
+              "rationale": "When SRAS slopes steeply upward (near or beyond full employment), a rightward AD shift drives a larger rise in the price level, which triggers wealth, interest-rate, and net-export offsets that dampen the actual gain in real GDP.",
+              "distractorNotes": {
+                "B": "Higher government purchases still shift AD rightward; rising prices simply move the economy up along AD_2.",
+                "C": "An upward-sloping SRAS causes the equilibrium price level to RISE (not fall) when AD shifts right.",
+                "D": "Near capacity, rising AD goes mostly into price inflation along steep SRAS rather than shifting LRAS.",
+                "E": "The steepness of SRAS reflects price sensitivity near capacity, not a sudden collapse of household MPC to zero."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.SRAS_LRAS_CURVES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc46",
+              "prompt": "Why do commercial banks earn a profit by practicing fractional-reserve banking?",
+              "choices": [
+                "Banks hold 100% of deposits as vault cash and charge the central bank a fee for printing bills.",
+                "Banks keep a fraction of deposits as reserves and lend the rest at higher interest rates.",
+                "Banks print legal-tender paper currency directly whenever local borrowers apply for home mortgages.",
+                "Banks convert all customer checking accounts into corporate equity shares on stock exchanges.",
+                "Banks are exempted from repaying demand deposits whenever interest rates increase."
+              ],
+              "key": "B",
+              "rationale": "Because depositors rarely withdraw all funds simultaneously, banks hold only a fraction as reserves and lend excess reserves to borrowers at higher interest rates than they pay depositors.",
+              "distractorNotes": {
+                "A": "Holding 100% reserves prevents banks from making loans; fractional reserves allow lending of excess reserves.",
+                "C": "Only the central bank issues legal-tender paper currency; commercial banks create checkable deposits via loans.",
+                "D": "Commercial banks primarily hold reserves, loans, and government securities rather than putting deposits into equities.",
+                "E": "Demand deposits remain payable on demand; banks manage liquidity via required and excess reserves."
+              },
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER"
+              ]
+            },
+            {
+              "id": "mac-peb-mc47",
+              "prompt": "Refer to the foreign exchange market for Mexican pesos above, showing demand shifting leftward from D_1 to D_2. Which change could have caused this shift, and how did the peso move?",
+              "choices": [
+                "A U.S. recession lowered American imports from Mexico; the peso appreciated against the U.S. dollar.",
+                "American tourists increased winter travel to Mexican beaches; the peso depreciated against the U.S. dollar.",
+                "Mexican real interest rates rose above U.S. real rates; the peso depreciated against the U.S. dollar.",
+                "A U.S. recession lowered American imports from Mexico; the peso depreciated against the U.S. dollar.",
+                "Mexican consumers bought more U.S. laptops; the peso appreciated against the U.S. dollar."
+              ],
+              "key": "D",
+              "rationale": "A U.S. recession reduces American household incomes and U.S. demand for Mexican imports, shifting demand for pesos leftward (D_1 → D_2), which lowers USD/peso from e_1 to e_2 (peso depreciates).",
+              "distractorNotes": {
+                "A": "The exchange rate fell from e_1 to e_2 (fewer dollars per peso), meaning the peso DEPRECIATED.",
+                "B": "More U.S. tourism in Mexico raises demand for pesos (D_1 shifts right), appreciating rather than depreciating the peso.",
+                "C": "Higher Mexican real interest rates attract U.S. capital inflows, shifting D_{peso} rightward and appreciating the peso.",
+                "E": "Higher Mexican imports shift the SUPPLY of pesos rightward (depreciating the peso), rather than shifting demand left."
+              },
+              "topics": [
+                "MAC.6.EXCHANGE_RATE_POLICIES_SHIFTS",
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ],
+              "figureIds": [
+                "mac-peb-f4"
+              ]
+            },
+            {
+              "id": "mac-peb-mc48",
+              "prompt": "During a sharp recessionary trough on a business-cycle diagram, how do actual real GDP, potential real GDP, and cyclical unemployment compare?",
+              "choices": [
+                "Actual real GDP exceeds potential real GDP, and cyclical unemployment is negative.",
+                "Actual real GDP equals potential real GDP, and cyclical unemployment equals the natural rate.",
+                "Potential real GDP drops below zero while frictional unemployment disappears completely.",
+                "Actual real GDP lies below potential real GDP, and cyclical unemployment equals zero.",
+                "Actual real GDP lies below potential real GDP, and cyclical unemployment is positive."
+              ],
+              "key": "E",
+              "rationale": "At a recessionary trough, actual real GDP sits below the full-employment trend line (Y < Y_f) and actual unemployment exceeds the natural rate, making cyclical unemployment strictly positive.",
+              "distractorNotes": {
+                "A": "Output above potential describes a business-cycle peak (inflationary gap), not a recessionary trough.",
+                "B": "At a trough, actual output falls well short of potential trend output and cyclical unemployment is positive.",
+                "C": "Potential GDP remains positive along its upward trend, and frictional unemployment remains positive.",
+                "D": "A recessionary shortfall below potential GDP generates positive cyclical unemployment from insufficient demand."
+              },
+              "topics": [
+                "MAC.2.BUSINESS_CYCLES_OUTPUT_GAPS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc49",
+              "prompt": "Which government action is an example of EXPANSIONARY discretionary fiscal policy?",
+              "choices": [
+                "Lowering the central bank's IORB rate during a national economic slowdown",
+                "Allowing existing progressive tax brackets to collect less tax automatically during a recession",
+                "Passing legislation to cut federal highway construction spending and raise payroll taxes",
+                "Enacting a new law lowering personal income tax rates and funding public transit expansion",
+                "Selling Treasury securities on the open market to drain commercial bank reserves"
+              ],
+              "key": "D",
+              "rationale": "Passing new legislation that cuts personal taxes or increases government spending is expansionary discretionary fiscal policy designed to shift AD rightward.",
+              "distractorNotes": {
+                "A": "Changing IORB is expansionary MONETARY policy executed by the central bank, not fiscal policy.",
+                "B": "Existing progressive brackets responding without new legislation represent an automatic stabilizer, not discretionary policy.",
+                "C": "Cutting government spending and raising taxes constitute CONTRACTIONARY discretionary fiscal policy.",
+                "E": "Open-market bond sales are contractionary monetary policy under limited reserves."
+              },
+              "topics": [
+                "MAC.3.FISCAL_POLICY_AUTOMATIC_STABILIZERS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc50",
+              "prompt": "In a floating exchange-rate economy with zero statistical discrepancy, exports of goods and services equal $280 billion, imports equal $230 billion, net primary investment income is −$10 billion, and net secondary transfers are −$15 billion. What is the Capital and Financial Account (CFA) balance?",
+              "choices": [
+                "−$50 billion",
+                "−$25 billion",
+                "+$25 billion",
+                "+$50 billion",
+                "+$75 billion"
+              ],
+              "key": "B",
+              "rationale": "CA = ($280B − $230B) − $10B − $15B = +$25 billion (surplus). Because CA + CFA = 0, CFA must equal −$25 billion (a net financial capital outflow of $25 billion).",
+              "distractorNotes": {
+                "A": "Negates the merchandise/services trade surplus ($50B) while omitting net income (−$10B) and net transfers (−$15B).",
+                "C": "Reports the Current Account surplus (+$25B) instead of reversing the sign for the Capital and Financial Account.",
+                "D": "Reports the trade balance ($280B − $230B) without incorporating income, transfers, or the CFA sign reversal.",
+                "E": "Adds net income and transfers instead of subtracting them from the $50B trade surplus."
+              },
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc51",
+              "prompt": "Why do economists consider secure property rights and rule of law essential foundations for long-run economic growth?",
+              "choices": [
+                "They eliminate business-cycle recessions permanently by prohibiting firms from laying off workers.",
+                "They allow central banks to peg the nominal interest rate at 0% without triggering price inflation.",
+                "They assure firms and innovators they can keep returns on investments, encouraging capital accumulation and R&D.",
+                "They guarantee balanced government budgets every year by outlawing federal Treasury securities.",
+                "They keep the velocity of money permanently equal to 1.0 across all banking institutions."
+              ],
+              "key": "C",
+              "rationale": "Secure property rights and predictable contract enforcement give households and businesses confidence to save, build factories, and invest in R&D — expanding physical capital, technology, and LRAS over time.",
+              "distractorNotes": {
+                "A": "Market economies with strong property rights still experience business cycles; institutions drive long-run productivity growth.",
+                "B": "Property rights foster real private investment and innovation (LRAS), rather than eliminating inflation from low interest rates.",
+                "D": "Rule of law supports contract enforcement and private capital formation without outlawing government borrowing.",
+                "E": "Institutional quality drives real capital and technological investment rather than fixing money velocity."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            },
+            {
+              "id": "mac-peb-mc52",
+              "prompt": "If an economy's short-run aggregate supply curve shifts rightward due to falling global commodity prices while aggregate demand stays unchanged, what happens to equilibrium real GDP, unemployment, and the price level?",
+              "choices": [
+                "Real GDP increases, unemployment decreases, and the price level decreases.",
+                "Real GDP increases, unemployment decreases, and the price level increases.",
+                "Real GDP decreases, unemployment increases, and the price level decreases.",
+                "Real GDP decreases, unemployment increases, and the price level increases.",
+                "Real GDP stays fixed at Y_f while only the aggregate price level decreases."
+              ],
+              "key": "A",
+              "rationale": "Lower commodity prices cut firm production costs and shift SRAS rightward along downward-sloping AD, raising real GDP (lowering unemployment) while lowering the aggregate price level.",
+              "distractorNotes": {
+                "B": "Higher real GDP alongside a higher price level comes from a rightward AD shift, not a rightward SRAS shift.",
+                "C": "Lower real GDP alongside a lower price level comes from a leftward AD shift, not a rightward SRAS shift.",
+                "D": "Describes stagflation from a leftward SRAS shift, the exact opposite of falling commodity prices.",
+                "E": "Along a downward-sloping AD curve, shifting SRAS right raises equilibrium real GDP in the short run as prices fall."
+              },
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.SRAS_LRAS_CURVES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc53",
+              "prompt": "In the market for loanable funds, suppose the government replaces a tax on interest earned from savings accounts with an expansion of tax-free retirement savings accounts, while keeping the federal budget deficit unchanged. What happens to the real interest rate and equilibrium investment?",
+              "choices": [
+                "Demand for loanable funds shifts right, raising the real interest rate and increasing equilibrium investment.",
+                "Supply of loanable funds shifts right, lowering the real interest rate and increasing equilibrium investment.",
+                "Supply of loanable funds shifts left, raising the real interest rate and decreasing equilibrium investment.",
+                "Demand for loanable funds shifts left, lowering both the real interest rate and equilibrium investment.",
+                "Neither curve shifts because retirement savings accounts do not enter national financial intermediaries."
+              ],
+              "key": "B",
+              "rationale": "Stronger tax incentives to save increase household saving at every real interest rate, shifting S_{LF} rightward, lowering the equilibrium real interest rate r, and expanding equilibrium investment borrowing Q_{LF}.",
+              "distractorNotes": {
+                "A": "Incentives for household saving increase the SUPPLY of loanable funds rather than firms' borrowing demand.",
+                "C": "Tax-free savings incentives encourage households to save MORE at every real rate, shifting S_{LF} rightward.",
+                "D": "Lower real interest rates from higher saving move businesses downward along D_{LF}, INCREASING investment.",
+                "E": "Retirement savings flow through financial markets into bonds and loans, directly expanding loanable funds supply."
+              },
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc54",
+              "prompt": "A winter coat priced at $600 in New York is imported into France when the exchange rate is $1.20 per euro. Ignoring shipping and tariffs, what is the price of the coat in euros?",
+              "choices": [
+                "400 euros",
+                "450 euros",
+                "480 euros",
+                "490 euros",
+                "500 euros"
+              ],
+              "key": "E",
+              "rationale": "At $1.20 per euro, each euro buys $1.20, so a $600 coat costs $600 / ($1.20/euro) = 500 euros.",
+              "distractorNotes": {
+                "A": "Divides $600 by $1.50 per euro instead of dividing by $1.20 per euro.",
+                "B": "Subtracts 25% from $600 rather than dividing accurately by 1.20.",
+                "C": "Multiplies $600 by 0.80 instead of dividing $600 by 1.20 ($600 / 1.20 = 500).",
+                "D": "Applies an approximate arithmetic shortcut instead of exact division 600 / 1.20 = 500."
+              },
+              "topics": [
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc55",
+              "prompt": "When an economy experiences persistent demand-pull inflation above full employment and its central bank commits credibly to a contractionary policy that brings expected inflation down, what happens on the Phillips curve?",
+              "choices": [
+                "SRPC shifts upward immediately, pushing both inflation and unemployment permanently higher.",
+                "Unemployment drops immediately to zero while vertical LRPC shifts leftward to 0%.",
+                "The economy moves upward along SRPC as tighter policy boosts aggregate demand.",
+                "Neither inflation nor unemployment responds because monetary policy cannot affect AD.",
+                "Initially unemployment rises along SRPC, then SRPC shifts downward as lower expected inflation takes hold."
+              ],
+              "key": "E",
+              "rationale": "Contractionary policy first shifts AD left (moving down-right along SRPC with lower inflation and higher unemployment); as lower inflation becomes credible, expected inflation falls and shifts SRPC downward/leftward back to LRPC at lower inflation.",
+              "distractorNotes": {
+                "A": "Credible disinflation lowers expected inflation, shifting SRPC DOWNWARD/leftward rather than upward.",
+                "B": "Tightening AD raises unemployment above NRU initially; it cannot eliminate frictional and structural unemployment.",
+                "C": "Contractionary policy cuts AD (moving DOWN-right along SRPC, lowering inflation and raising unemployment).",
+                "D": "Contractionary monetary policy directly shifts AD leftward, lowering inflation and raising unemployment in the short run."
+              },
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mac-peb-mc56",
+              "prompt": "Which change would cause a movement UPWARD along a fixed market supply curve for lithium-ion batteries?",
+              "choices": [
+                "A surge in electric-vehicle demand that raises the market price of batteries",
+                "A sharp decline in the mining price of raw lithium carbonate",
+                "A new manufacturing tax imposed on every battery pack leaving domestic factories",
+                "An automation breakthrough that doubles battery cell output per factory hour",
+                "Widespread expectations among battery makers that selling prices will double next month"
+              ],
+              "key": "A",
+              "rationale": "Only a change in the good's own market price — here driven by a rightward demand shift from EV makers — produces an upward movement (increase in quantity supplied) along a fixed supply curve.",
+              "distractorNotes": {
+                "B": "Lower raw material costs shift the entire battery supply curve rightward rather than moving along it.",
+                "C": "A per-unit excise tax on producers shifts the entire supply curve leftward.",
+                "D": "Better production technology shifts the supply curve rightward at every price.",
+                "E": "Expected higher future prices induce firms to hold back current inventory, shifting current supply leftward."
+              },
+              "topics": [
+                "MAC.1.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            },
+            {
+              "id": "mac-peb-mc57",
+              "prompt": "Why does the Consumer Price Index suffer from quality-change bias and new-product bias over long time spans?",
+              "choices": [
+                "Fixed baskets replace every existing product weekly, exaggerating deflation whenever tech improves.",
+                "Fixed baskets miss rapid quality improvements and delay adding innovative goods whose prices drop early on.",
+                "Fixed baskets count intermediate factory parts twice whenever manufacturers upgrade equipment.",
+                "Fixed baskets exclude housing and food entirely, focusing solely on luxury electronics.",
+                "Fixed baskets adjust automatically for substitution every month, making CPI understate inflation."
+              ],
+              "key": "B",
+              "rationale": "Because CPI tracks a periodically fixed basket, unmeasured quality upgrades and delayed introduction of new products (whose prices often decline sharply after launch) cause CPI to overstate true cost-of-living inflation.",
+              "distractorNotes": {
+                "A": "CPI baskets update only periodically rather than weekly, causing the index to overstate — not understate — living-cost increases.",
+                "C": "CPI tracks consumer retail goods and services, not intermediate factory inputs.",
+                "D": "Housing and food make up the largest shares of the CPI consumer basket.",
+                "E": "Fixed quantities prevent immediate substitution adjustments, tending to OVERSTATE true cost-of-living increases."
+              },
+              "topics": [
+                "MAC.2.CPI_INFLATION_INDICES"
+              ]
+            },
+            {
+              "id": "mac-peb-mc58",
+              "prompt": "Suppose household autonomous consumption drops by $30 billion while government spending simultaneously rises by $30 billion (with MPC = 0.80 and unchanged taxes). What is the net effect on aggregate demand?",
+              "choices": [
+                "Aggregate demand increases by $30 billion because government spending always outweighs consumption.",
+                "Aggregate demand decreases by $150 billion because consumption falls by more than government spending rises.",
+                "Aggregate demand remains unchanged because the two $30 billion spending shifts cancel out.",
+                "Aggregate demand increases by $150 billion because households save 20% of the consumption drop.",
+                "Short-run aggregate supply shifts right by $30 billion to offset lower household demand."
+              ],
+              "key": "C",
+              "rationale": "Both autonomous consumption (C) and government purchases (G) share the same expenditure multiplier (1 / 0.20 = 5): −$30B × 5 + $30B × 5 = $0 net shift in AD.",
+              "distractorNotes": {
+                "A": "Both autonomous C and G enter AD = C + I + G + NX with the exact same spending multiplier (1 / MPS = 5).",
+                "B": "The $30B drop in autonomous C (−$150B) is matched dollar-for-dollar by the +$30B rise in G (+$150B).",
+                "D": "Autonomous spending changes in C and G share identical multiplier magnitudes (5), so −$150B + $150B = $0.",
+                "E": "Changes in autonomous consumption and government spending shift AD rather than SRAS."
+              },
+              "topics": [
+                "MAC.3.AGGREGATE_DEMAND",
+                "MAC.3.MULTIPLIERS_MPC_MPS"
+              ]
+            },
+            {
+              "id": "mac-peb-mc59",
+              "prompt": "If a nation runs continuous budget deficits during an economic boom near full employment, how do fiscal deficits interact with monetary policy if the central bank is committed to a strict 2% inflation target?",
+              "choices": [
+                "The central bank cuts policy rates to 0% so Treasury interest costs vanish without raising inflation.",
+                "The central bank expands the money supply rapidly, lowering real interest rates and preventing crowding out.",
+                "Fiscal deficits automatically eliminate inflation by soaking up household currency balances.",
+                "The central bank raises policy rates to offset deficits, driving real rates up and crowding out I.",
+                "The central bank raises the natural rate of unemployment directly to cancel the fiscal deficit."
+              ],
+              "key": "D",
+              "rationale": "Expansionary deficits near full employment push AD above Y_f; to defend its 2% inflation target, the central bank raises policy rates, reinforcing upward pressure on real interest rates and private investment crowding out.",
+              "distractorNotes": {
+                "A": "Cutting rates to 0% during a boom adds monetary stimulus onto fiscal deficits, driving inflation far above 2%.",
+                "B": "Rapid money expansion monetizes the deficit and accelerates inflation above the 2% target.",
+                "C": "Deficit spending boosts aggregate demand during a boom, adding upward pressure on inflation.",
+                "E": "Central banks stabilize AD through interest rates rather than altering structural unemployment directly."
+              },
+              "topics": [
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS",
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT"
+              ]
+            },
+            {
+              "id": "mac-peb-mc60",
+              "prompt": "Which combination of factors would MOST reliably accelerate a country's long-run rate of growth in real GDP per capita?",
+              "choices": [
+                "Higher short-run money growth, larger consumer transfer deficits, and stricter import quotas",
+                "Lower household saving rates paired with higher taxes on business machinery and software",
+                "Permanent wage freezes alongside repeated cuts to public university and vocational budgets",
+                "Repeated short-run stimulus checks financed by continuous central-bank bond purchases",
+                "Higher private saving funding physical capital, universal technical education, and open R&D innovation"
+              ],
+              "key": "E",
+              "rationale": "Long-run per-capita growth depends on physical capital accumulation (funded by saving), human capital (education/training), and technological progress (R&D).",
+              "distractorNotes": {
+                "A": "Excess money growth causes inflation, deficits crowd out capital, and import quotas lower efficiency.",
+                "B": "Lower saving and taxes on investment reduce physical capital accumulation, slowing long-run growth.",
+                "C": "Cutting human-capital investment undermines labor productivity growth over decades.",
+                "D": "Monetized demand stimulus fuels long-run inflation rather than expanding productive resources or technology."
+              },
+              "topics": [
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 60,
+          "calculator": "four-function",
+          "directions": "Spend about 10 minutes reading and planning, 25 minutes on Question 1 (Long, 10 points), and 12.5 minutes each on Questions 2 and 3 (Short, 5 points each). Label all graphs completely and show work for every calculation.",
+          "items": [
+            {
+              "id": "mac-peb-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.3.MULTIPLIERS_MPC_MPS",
+                "MAC.5.DEFICITS_DEBT_CROWDING_OUT",
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS"
+              ],
+              "prompt": "The open economy of Haldora (currency: the mark) operates with flexible exchange rates and initially has a balanced government budget. Currently, Haldora's actual real GDP is $680 billion while its full-employment potential real GDP is $800 billion. Assume Haldora's marginal propensity to consume (MPC) is 0.80.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify Haldora's current output gap (including its dollar size), and compute (i) the minimum increase in government spending needed to close the gap and (ii) the minimum lump-sum tax cut needed to close the gap on its own (assuming a constant price level and no crowding out). Show your work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a recessionary gap of $800B − $680B = $120 billion and states spending multiplier = 5 and tax multiplier = −4."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates minimum required increase in government spending = $120B / 5 = $24 billion."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates minimum required lump-sum tax cut = $120B / 4 = $30 billion (ΔT = −$30 billion)."
+                    }
+                  ],
+                  "answer": "Haldora has a $120 billion recessionary gap. With MPC = 0.80 (spending multiplier = 5, tax multiplier = −4): (i) minimum government spending increase = $24 billion; (ii) minimum lump-sum tax cut = $30 billion.",
+                  "steps": [
+                    "Gap = $800B − $680B = $120B recessionary gap.",
+                    "MPS = 0.20 → spending multiplier = 1 / 0.20 = 5; tax multiplier = −0.80 / 0.20 = −4.",
+                    "ΔG = $120B / 5 = +$24 billion; ΔT = $120B / (−4) = −$30 billion."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Assume Haldora's government enacts the government-spending change you calculated in part (a)(i) financed entirely by borrowing (moving the budget out of balance). Draw correctly labeled side-by-side graphs of (i) Haldora's AD-AS model and (ii) Haldora's market for loanable funds showing the effects on real GDP (Y_1 → Y_2), price level (PL_1 → PL_2), and real interest rate (r_1 → r_2).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph initially in a recessionary gap (Y_1 < Y_f) and shifts AD rightward from AD_1 to AD_2, raising real GDP (Y_1 → Y_2) and price level (PL_1 → PL_2)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled loanable funds graph (Real Interest Rate vs. Quantity of Loanable Funds) with initial equilibrium (Q_1, r_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts D_{LF1} rightward to D_{LF2} (or S_{LF} leftward due to lower public saving), raising the equilibrium real interest rate from r_1 to r_2."
+                    }
+                  ],
+                  "answer": "See completed side-by-side graphs (mac-peb-f5): AD_1 shifts rightward to AD_2 raising real GDP and price level, while deficit borrowing shifts D_{LF1} right to D_{LF2} (or S_{LF} left), raising the equilibrium real interest rate from r_1 to r_2.",
+                  "steps": [
+                    "AD-AS: start at Y_1 < Y_f; shift AD_1 → AD_2 → Y rises (Y_1 → Y_2) and PL rises (PL_1 → PL_2).",
+                    "Loanable Funds: deficit borrowing shifts D_{LF1} → D_{LF2} → real interest rate rises (r_1 → r_2)."
+                  ],
+                  "answerFigureIds": [
+                    "mac-peb-f5"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the change in Haldora's real interest rate from part (b) affects Haldora's domestic private business investment and why this prevents the spending bill from closing the entire output gap you identified in part (a).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the higher real interest rate r_2 increases borrowing costs and crowds out private investment (I ↓), partially offsetting the rightward AD shift so real GDP increases by less than $120 billion."
+                    }
+                  ],
+                  "answer": "The higher real interest rate r_2 raises borrowing costs for firms and crowds out private business investment (I ↓), which partially offsets the fiscal stimulus so actual real GDP rises by less than the full $120 billion.",
+                  "steps": [
+                    "r ↑ → private investment I ↓ (crowding out) → net AD shift < $120B."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Now trace the open-economy effect of the change in Haldora's real interest rate r_2 from part (b) (relative to U.S. real rates). Draw a correctly labeled graph of the foreign exchange market for Haldoran marks (with USD per mark on the vertical axis) showing the shift and new equilibrium exchange rate (e_1 → e_2), and explain what happens to Haldora's net exports and Current Account.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled FX graph for Haldoran marks (USD/Mark vs. Quantity of Marks) and shifts demand for marks rightward from D_1 to D_2 (as U.S. investors buy higher-yielding Haldoran bonds)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows the exchange rate rising from e_1 to e_2 and states that the Haldoran mark appreciates."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the appreciated mark makes Haldoran exports costlier to foreign buyers and imports cheaper to Haldorans, reducing Haldora's net exports and moving its Current Account toward deficit."
+                    }
+                  ],
+                  "answer": "See completed FX graph (mac-peb-f6): higher real interest rates in Haldora attract foreign financial capital inflows, shifting demand for marks right from D_1 to D_2 and appreciating the mark (e_1 → e_2). The stronger mark lowers Haldoran exports and increases imports, reducing net exports and moving Haldora's Current Account toward a deficit.",
+                  "steps": [
+                    "Higher Haldoran r → U.S. investors demand marks → D_1 shifts right to D_2 → e_1 rises to e_2 (mark appreciates).",
+                    "Appreciated mark → Haldoran exports ↓, imports ↑ → NX ↓ → Current Account moves toward deficit."
+                  ],
+                  "answerFigureIds": [
+                    "mac-peb-f6"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-peb-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG",
+                "MAC.3.AD_AS_EQUILIBRIUM_SHIFTS",
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ],
+              "prompt": "The economy of Terrania begins in long-run full-employment equilibrium at output Y_f, price level PL_1, natural unemployment rate u_n, and inflation rate π_1. A global supply-chain disruption suddenly doubles the cost of imported industrial semiconductors used across Terrania's factories.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw correctly labeled side-by-side graphs of (i) Terrania's AD-AS model and (ii) Terrania's Phillips curve showing the initial long-run equilibrium (E_1 on AD-AS; point A on Phillips curve) and the immediate short-run effect of the semiconductor cost shock (E_2 on AD-AS; point B on Phillips curve).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws correctly labeled initial AD-AS (E_1 on LRAS at Y_f, PL_1) and initial Phillips curve (point A at intersection of SRPC_1 and vertical LRPC at u_n, π_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts SRAS leftward from SRAS_1 to SRAS_2 on AD-AS, showing lower real GDP (Y_2 < Y_f) and higher price level (PL_2 > PL_1) at E_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts SRPC upward/rightward from SRPC_1 to SRPC_2 on the Phillips curve, placing point B at BOTH higher inflation (π_2 > π_1) AND higher unemployment (u_2 > u_n)."
+                    }
+                  ],
+                  "answer": "See completed side-by-side graphs (mac-peb-f7): higher semiconductor input costs shift SRAS_1 left to SRAS_2 (output falls Y_f → Y_2, price level rises PL_1 → PL_2) and simultaneously shift SRPC_1 upward/rightward to SRPC_2, moving Terrania from point A (u_n, π_1) to point B (u_2 > u_n, π_2 > π_1).",
+                  "steps": [
+                    "Higher input costs → SRAS_1 shifts left to SRAS_2 → E_2 has lower Y_2 and higher PL_2.",
+                    "Leftward SRAS shift translates directly to a rightward/upward shift of SRPC_1 → SRPC_2 → point B has higher unemployment u_2 and higher inflation π_2."
+                  ],
+                  "answerFigureIds": [
+                    "mac-peb-f7"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose Terrania's central bank operates with ample reserves and decides to prioritize lowering unemployment back to u_n by cutting Interest on Reserve Balances (IORB). State the short-run effect of this policy on Terrania's inflation rate and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that Terrania's inflation rate increases even further above π_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that cutting IORB lowers borrowing rates, raising investment and consumption, which shifts AD rightward (moving up-left along SRPC_2) and pushes prices even higher while lowering unemployment."
+                    }
+                  ],
+                  "answer": "Inflation increases even further above π_2. Cutting IORB lowers market borrowing rates, boosting investment and interest-sensitive consumption and shifting AD rightward; moving up and left along SRPC_2 lowers unemployment back toward u_n at the cost of higher inflation.",
+                  "steps": [
+                    "Lower IORB → lower policy/borrowing rates → I ↑, C ↑ → AD shifts right.",
+                    "On Phillips curve: movement up-left along SRPC_2 → unemployment ↓, inflation ↑ above π_2."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-peb-fr3",
+              "type": "SHORT",
+              "topics": [
+                "MAC.2.GDP_LIMITATIONS_REAL_NOMINAL",
+                "MAC.2.CPI_INFLATION_INDICES",
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ],
+              "prompt": "The economy of Velora produces only two final goods: desks and lamps. Production quantities and prices for Year 1 (base year) and Year 2 are shown below:\n\n| Good | Year 1 Quantity | Year 1 Price | Year 2 Quantity | Year 2 Price |\n| --- | --- | --- | --- | --- |\n| Desks | 50 | $20 | 55 | $22 |\n| Lamps | 100 | $10 | 110 | $11 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Velora's nominal GDP in Year 1, nominal GDP in Year 2, and real GDP in Year 2 (using Year 1 as the base year). Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Year 1 nominal GDP = (50 × $20) + (100 × $10) = $2,000 and Year 2 nominal GDP = (55 × $22) + (110 × $11) = $1,210 + $1,210 = $2,420."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Year 2 real GDP at Year 1 prices = (55 × $20) + (110 × $10) = $1,100 + $1,100 = $2,200."
+                    }
+                  ],
+                  "answer": "Year 1 nominal GDP = $2,000; Year 2 nominal GDP = $2,420; Year 2 real GDP = $2,200.",
+                  "steps": [
+                    "Year 1 nominal (and real) GDP = 50($20) + 100($10) = $1,000 + $1,000 = $2,000.",
+                    "Year 2 nominal GDP = 55($22) + 110($11) = $1,210 + $1,210 = $2,420.",
+                    "Year 2 real GDP = 55($20) + 110($10) = $1,100 + $1,100 = $2,200."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate Velora's Year 2 GDP deflator and the percentage inflation rate from Year 1 to Year 2.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Year 2 GDP deflator = ($2,420 / $2,200) × 100 = 110 and states the inflation rate is 10%."
+                    }
+                  ],
+                  "answer": "Year 2 GDP deflator = 110; annual inflation rate = 10%.",
+                  "steps": [
+                    "Deflator = (2,420 / 2,200) × 100 = 110; inflation from base 100 = 10%."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "At the beginning of Year 2, a Veloran bank issued a one-year fixed-rate business loan at an 8% nominal interest rate expecting 3% inflation. Using the actual Year 2 inflation rate from part (b), calculate the realized real interest rate on the loan and state whether the borrower or the lender benefited unexpectedly.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates realized real interest rate = 8% − 10% = −2% (compared with the 5% expected real rate)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the borrower benefited unexpectedly (and the bank/lender was hurt) because actual inflation exceeded expected inflation, allowing repayment in dollars with lower real purchasing power."
+                    }
+                  ],
+                  "answer": "Realized real interest rate = 8% − 10% = −2%. The borrower benefited unexpectedly (and the lender was hurt) because unanticipated inflation reduced the real purchasing power of the fixed nominal loan repayment.",
+                  "steps": [
+                    "Fisher equation: realized r = i − actual π = 8% − 10% = −2% (vs. expected r = 8% − 3% = 5%).",
+                    "Unexpectedly high inflation helps fixed-rate borrowers and hurts fixed-rate lenders."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

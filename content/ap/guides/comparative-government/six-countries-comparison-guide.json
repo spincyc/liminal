@@ -1,0 +1,193 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "six-countries-comparison-guide",
+  "kind": "strategy",
+  "title": "Six core countries master comparison guide",
+  "author": "cgov-strategy-author",
+  "summary": "Complete side-by-side institutional, regime, electoral, civil-society, and political-economy reference covering China, Iran, Mexico, Nigeria, Russia, and the United Kingdom—with quick recall checks to prevent country mix-ups.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "cgov-six-countries-comparison-guide-g1",
+      "alt": "Three-column diagram contrasting institutional power flows in UK Parliamentary Democracy (Electorate to House of Commons to Prime Minister and Cabinet), Iran Theocratic Hybrid (Supreme Leader appointing Guardian Council and Judiciary/IRGC above vetted President and Majles), and China CCP Party-State (CCP General Secretary and Politburo Standing Committee guiding Central Committee and Nomenklatura above State Council and NPC).",
+      "caption": "Three core institutional architectures: UK parliamentary fusion, Iran theocratic hybrid, and China CCP party-state."
+    }
+  ],
+  "sections": [
+    {
+      "id": "architecture-overview",
+      "title": "Regime types, territorial power, and institutional models",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Every unit of AP® Comparative Government and Politics tests how concepts operate inside six core countries: China, Iran, Mexico, Nigeria, Russia, and the United Kingdom. Memorize the foundational clusters first: three democracies (UK, Mexico, Nigeria) versus three authoritarian regimes (China, Iran, Russia); three formally federal states (Mexico, Nigeria, Russia) versus three formally unitary states (UK with devolution, China with fiscal decentralization, Iran centralized)."
+        },
+        {
+          "type": "figure",
+          "id": "cgov-six-countries-comparison-guide-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Master Grid Part 1: Regime classification, legitimacy, territorial structure, and executives.",
+          "head": [
+            "Country",
+            "Regime & legitimacy",
+            "Territorial structure",
+            "Executive & term/removal"
+          ],
+          "rows": [
+            [
+              "United Kingdom",
+              "Consolidated liberal democracy; traditional (monarchy) + rational-legal",
+              "Unitary state with asymmetric devolution (Scotland, Wales, N. Ireland)",
+              "Parliamentary: ceremonial Monarch (Head of State) + PM from Commons (Head of Gov); no term limit; no-confidence or party removal"
+            ],
+            [
+              "Mexico",
+              "Federal democratic republic; rational-legal elections (post-2000 alternation)",
+              "Federal (31 states + CDMX); fiscally centralized",
+              "Presidential: unified President directly elected by national plurality; strict single 6-year term (sexenio); impeachment"
+            ],
+            [
+              "Nigeria",
+              "Federal electoral democracy (Fourth Republic since 1999); rational-legal + federal character",
+              "Federal (36 states + FCT); central oil transfers; northern Sharia pluralism",
+              "Presidential: unified President (4-year, max 2 terms); must win national plurality + ≥25% in ≥24 of 36 states; impeachment"
+            ],
+            [
+              "Russia",
+              "Authoritarian regime (executive-dominant); performance + nationalist + managed ballots",
+              "Asymmetric federalism centralized under Kremlin 'power vertical'",
+              "Semi-presidential: dominant directly elected President (6-year; 2020 reset) + appointed Prime Minister; security elites (siloviki)"
+            ],
+            [
+              "China",
+              "Authoritarian single-party state (CCP); ideology + nationalism + performance legitimacy",
+              "Unitary state (provinces, autonomous regions, SARs); fiscal decentralization + nomenklatura",
+              "Party-state apex: CCP General Secretary / PRC President / CMC Chair (2018 removed 2-term cap) + Politburo Standing Cmte; Premier leads State Council"
+            ],
+            [
+              "Iran",
+              "Authoritarian theocratic republic; Shia velayat-e faqih + vetted republican ballots",
+              "Unitary state (centrally appointed provincial governors)",
+              "Dual executive: unelected life-term Supreme Leader (controls military/IRGC/judiciary/media) above directly elected President (4-year, max 2 consecutive)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutions-economy",
+      "title": "Legislatures, courts, electoral rules, parties, and political economy",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Master Grid Part 2: Legislatures, judiciaries, electoral/party rules, civil society, and economy.",
+          "head": [
+            "Country",
+            "Legislature & judiciary",
+            "Electoral & party system",
+            "Political economy & key cleavages"
+          ],
+          "rows": [
+            [
+              "United Kingdom",
+              "Asymmetric bicameral: 650-seat Commons (dominant) + unelected Lords; independent UK Supreme Court cannot strike down primary Acts of Parliament",
+              "Pure SMD plurality (FPTP); two-party dominance (Labour, Conservative) + regional parties (SNP, Plaid, NI) + Lib Dems; pluralist CBI/TUC",
+              "Mixed post-industrial market + NHS welfare state; post-1979 privatization; 2016 Brexit & regional devolution tensions"
+            ],
+            [
+              "Mexico",
+              "Symmetric bicameral Congress: 500-seat Chamber (300 SMD + 200 PR, gender parity) + 128-seat Senate; SCJN constitutional review & amparo",
+              "Mixed-member + INE; shift from 71-yr PRI corporatism to multiparty PAN/PRI/Morena; rising Morena dominance; pluralist + crime-pressured civil society",
+              "ISI to neoliberal NAFTA/USMCA export manufacturing (maquiladoras) vs. PEMEX/CFE energy nationalism; north-south & indigenous (Chiapas) gap"
+            ],
+            [
+              "Nigeria",
+              "Symmetric bicameral National Assembly: 360-seat House + 109-seat Senate; independent Supreme Court + state Sharia courts in 12 northern states",
+              "SMD plurality + INEC + national party-registration rules; catch-all multiparty (APC, PDP, Labour); active unions (NLC), religious groups, prebendalism",
+              "Classic oil rentier state (NNPC); resource curse, Niger Delta pollution, fuel-subsidy protests, youth bulge (62% <25); north-south ethnic/religious divides"
+            ],
+            [
+              "Russia",
+              "Bicameral Federal Assembly: 450-seat State Duma + delegated Federation Council; subordinate courts ('rule by law')",
+              "Mixed parallel Duma (225 SMD + 225 PR, 5% threshold); dominant United Russia + systemic opposition; 'foreign agent' NGO/media curbs",
+              "1990s shock therapy/oligarchs to 2000s energy state capitalism (Gazprom, Rosneft); oil/gas exposure, sanctions, aging population, North Caucasus"
+            ],
+            [
+              "China",
+              "Unicameral NPC (~3,000, indirect) + year-round Standing Committee; party-guided courts ('rule by law'); PLA answers to CCP CMC",
+              "Single-party CCP monopoly (democratic centralism) + 8 advisory united-front parties; non-partisan local village votes; state corporatism (ACFTU) + Great Firewall",
+              "Post-1978 SEZs, WTO (2001), export-led growth + strategic SOEs; urban-rural hukou gap, aging workforce, smog/green-energy transition, Xinjiang/Tibet/HK"
+            ],
+            [
+              "Iran",
+              "Unicameral 290-seat Majles (5 minority seats); Guardian Council vets candidates & vetoes bills; Expediency Council arbitrates deadlocks; Sharia/Revolutionary courts",
+              "Vetted direct elections (2-round presidential runoff); fluid conservative/principlist & reformist factions; censored media, recurring protest waves",
+              "Oil/gas rentier state + clerical bonyads + IRGC conglomerates; severe sanctions & inflation; Persian vs. Azeri/Kurdish/Arab/Baluch & generational divides"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Confusing Mexico's single-term sexenio with Nigeria's two-term limit, or confusing Russia's mixed Duma (225+225) with Mexico's mixed Chamber (300+200).",
+          "fix": "Anchor the exact numbers as pairs: Mexico = 1 × 6-yr term, 300 SMD + 200 PR; Nigeria = 2 × 4-yr terms, 25% in 24/36 states; Russia = 6-yr (2020 reset), 225 SMD + 225 PR (5% threshold)."
+        }
+      ]
+    },
+    {
+      "id": "cross-country-checks",
+      "title": "Rapid country-sorting recall checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "cgov-six-countries-comparison-guide-c1",
+          "see": "architecture-overview",
+          "prompt": "Sort all six core countries into a 2 × 2 grid of (Democratic vs. Authoritarian) by (Federal vs. Unitary) without peeking at the table.",
+          "hint": "Count three countries in each regime category and three in each territorial category.",
+          "answer": "Democratic Federal: Mexico, Nigeria. Democratic Unitary (devolved): United Kingdom. Authoritarian Federal: Russia. Authoritarian Unitary: China, Iran.",
+          "steps": [
+            "Federal trio = Mexico, Nigeria, Russia; Unitary trio = UK, China, Iran.",
+            "Democratic trio = UK, Mexico, Nigeria; Authoritarian trio = China, Iran, Russia."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-six-countries-comparison-guide-c2",
+          "see": "institutions-economy",
+          "prompt": "Match each distinctive institution to its exact core country and state its primary function in one sentence: (1) Guardian Council, (2) Politburo Standing Committee, (3) House of Lords, (4) Federal Character Principle.",
+          "hint": "Think Iran, China, UK, and Nigeria in order.",
+          "answer": "(1) Iran's Guardian Council vets election candidates and can veto Majles bills for violating Sharia or the Constitution. (2) China's Politburo Standing Committee is the top CCP decision-making body setting national strategy above formal state organs. (3) The UK's House of Lords is an unelected upper parliamentary chamber that debates, amends, and temporarily delays legislation without vetoing money bills. (4) Nigeria's Federal Character Principle requires broad cross-regional representation in federal cabinets, agencies, and military posts.",
+          "steps": [
+            "Link each named body to one exact country and one crisp functional verb."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 retrieval review",
+              "ref": "guide:review-u1"
+            },
+            {
+              "label": "Unit 2 retrieval review",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Comparative Analysis (Q3) workshop",
+              "ref": "test:fr-comparative-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

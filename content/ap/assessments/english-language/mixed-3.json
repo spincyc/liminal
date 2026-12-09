@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "mixed-3",
+  "kind": "mixed-set",
+  "title": "Mixed set 3: Reading and Writing practice",
+  "author": "elang-mixed-author",
+  "directions": "This timed mixed set contains 18 multiple-choice questions spanning all four AP® English Language skill categories (9 Reading questions and 9 Writing questions) in 24 minutes. No calculator is allowed. Record raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elang-mixed-3-s1",
+      "title": "Passage 1: Zitkala-Sa (Gertrude Bonnin), American Indian Stories (1921), 'The Cutting of My Long Hair'",
+      "text": "Context: In this autobiographical narrative originally published in 1900 and collected in 1921, Yankton Dakota writer and activist Zitkala-Sa recalls her first day at a federally modeled Indian boarding school far from her family.\n\nThe first day in the land of apples was a bitter-cold one; for the snow still covered the ground, and the trees were bare. A large bell rang for breakfast, its loud metallic voice crashing through the belfry overhead and into our sensitive ears. The annoying clatter of shoes on bare floors gave us no peace. The constant clash of harsh noises, with an undercurrent of many voices murmuring an unknown tongue, made a bedlam within which I was securely tied. And though my spirit tore itself in struggling for its lost freedom, all was useless.\n\nA paleface woman, with white hair, came up after us. We were placed in a line of girls who were marching into the dining room. These were Indian girls, in stiff shoes and closely clinging dresses. The small girls wore sleeved aprons and shingled hair. As I walked noiselessly in my soft moccasins, I felt like sinking to the floor, for my blanket had been stripped from my shoulders. I looked hard at the Indian girls, who seemed not to care that they were even more immodestly dressed than I, in their tightly fitting clothes. While we marched in, the boys entered at an opposite door. I watched for the three young braves who came in our party. I spied them in the rear ranks, looking as uncomfortable as I felt. A small bell was tapped, and each of the pupils drew a chair from under the table. Supposing this act meant they were to be seated, I pulled out mine and at once slipped into it from one side. But when I turned my head, I saw that I was the only one seated, and all the rest at our table remained standing. Just as I began to rise, looking shyly around to see how chairs were to be used, a second bell was sounded. All were seated at last, and I had to crawl back into my chair again. I heard a man's voice at one end of the hall, and I looked around to see him. But all the others hung their heads over their plates. As I glanced at the long chain of tables, I caught the eyes of a paleface woman upon me. Immediately I dropped my eyes, wondering why I was so keenly watched by the strange woman. The man ceased his mutterings, and then a third bell was tapped. Every one picked up his knife and fork and began eating. I began crying instead, for by this time I was afraid to venture anything more.\n\nBut this eating by formula was not the hardest trial in that first day. Late in the morning, my friend Judéwin gave me a terrible warning. Judéwin knew a few words of English; and she had overheard the paleface woman talk about cutting our long, heavy hair. Our mothers had taught us that only unskilled warriors who were captured had their hair shingled by the enemy. Among our people, short hair was worn by mourners, and shingled hair by cowards!\n\nWe discussed our fate some moments, and when Judéwin said, \"We have to submit, because they are strong,\" I rebelled.\n\n\"No, I will not submit! I will struggle first!\" I answered.\n\nI watched my chance, and when no one noticed, I disappeared. I crept up the stairs as quietly as I could in my squeaking shoes,—my moccasins had been exchanged for shoes. Along the hall I passed, without knowing whither I was going. Turning aside to an open door, I found a large room with three white beds in it. The windows were covered with dark green curtains, which made the room very dim. Thankful that no one was there, I directed my steps toward the corner farthest from the door. On my hands and knees I crawled under the bed, and cuddled myself in the dark corner."
+    },
+    {
+      "id": "elang-mixed-3-s2",
+      "title": "Passage 2: Draft Essay on Digitizing Nineteenth-Century Local Newspapers (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of an essay advocating public grants for digitizing fragile nineteenth-century community newspapers.\n\n[1] Stacked inside humid county courthouse basements and rural historical societies sit thousands of bound volumes of nineteenth-century small-town newspapers, their acidic wood-pulp pages turning brittle at the touch. [2] Unlike big-city dailies preserved on microfilm by major university libraries, local weeklies printed in mining camps, immigrant parishes, and Black Reconstruction towns rarely survived in multiple copies. [3] Once a crumbling bound ledger flakes apart, ordinary local voices—midwives' notices, labor-union letters, crop-price tables, and neighborhood debates—vanish permanently from the historical record. [4] Open-access public digitization grants allow regional archivists to photograph each fragile spread carefully under cool overhead lamps and run optical character recognition so any citizen can search names or dates online. [5] However, scanning equipment alone does not produce reliable searchable text. [6] Smudged nineteenth-century metal type, ornate gothic headlines, and tight multi-column layouts frequently baffle automated software, turning 'harvest' into gibberish unless trained volunteers proofread the raw transcripts line by line. [7] Skeptical county budget directors sometimes question funding archival scans when potholed roads and bridge repairs compete for scarce local revenue. [8] Yet digitizing county archives typically costs a tiny fraction of one highway-paving mile while unlocking primary records used daily by high-school history classrooms, property-title researchers, and rural genealogists. [9] In 1954, an Italian automaker debuted a compact two-door sedan at the Geneva Motor Show. [10] Moreover, collaborative transcription evenings hosted at local libraries invite older residents who recognize historic family surnames and creek names to correct software errors alongside students. [11] Preserving local newspapers online does more than protect yellowing paper; it ensures that a nation's history reflects everyday rural communities rather than surviving exclusively through metropolitan headlines."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Read each passage carefully and select the single best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elang-mixed-3-mc01",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In the opening paragraph of Passage 1, Zitkala-Sa's auditory diction—'loud metallic voice crashing', 'annoying clatter', 'constant clash of harsh noises', and 'bedlam'—primarily conveys",
+              "choices": [
+                "cheerful excitement at discovering the bustling routine of a large boarding academy",
+                "sensory assault and disorientation inside an alien institutional space",
+                "amused detachment toward the clumsy footsteps of newly arrived younger students",
+                "quiet admiration for the punctual efficiency of eastern industrial school bells"
+              ],
+              "key": "B",
+              "rationale": "Stacking jarring metallic and cacophonous sounds culminates in 'a bedlam within which I was securely tied,' plunging readers into the child's suffocating captivity.",
+              "distractorNotes": {
+                "A": "Her spirit 'tore itself in struggling for its lost freedom,' contradicting any sense of excitement.",
+                "C": "The clatter gives her 'no peace' and intensifies dread rather than amused detachment.",
+                "D": "The bells function as instruments of cold regimentation rather than admired efficiency."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc02",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In paragraph 2, why does Zitkala-Sa note that the already-assimilated girls wore 'stiff shoes and closely clinging dresses' and seemed 'even more immodestly dressed than I'?",
+              "choices": [
+                "To invert school norms by showing forced European dress felt shameful to Dakota eyes",
+                "To criticize her own mother for failing to pack tailored wool coats before departure",
+                "To suggest that school administrators lacked adequate cloth to sew warmer winter uniforms",
+                "To praise the other girls for adapting rapidly to fashionable nineteenth-century clothing"
+              ],
+              "key": "A",
+              "rationale": "Judging tight Victorian dresses as 'immodestly dressed' after her own blanket was stripped reverses white reformers' claim of 'civilizing' Indigenous children.",
+              "distractorNotes": {
+                "B": "She cherishes her Dakota blanket and moccasins rather than blaming her mother.",
+                "C": "The discomfort stems from cultural imposition and stripped dignity, not fabric shortages.",
+                "D": "She feels ashamed and uncomfortable watching the stripped attire rather than praising conformity."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc03",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "In paragraph 2, recounting the sequence of three tapped bells during breakfast develops Zitkala-Sa's central critique primarily by",
+              "choices": [
+                "contrasting the quiet discipline of the girls' line with the rowdy behavior of the boys",
+                "explaining the nutritional composition of nineteenth-century boarding-school meals",
+                "demonstrating that the dining-hall matron patiently taught newcomers English etiquette",
+                "showing how unannounced mechanical rituals humiliate a child into bewildered paralysis"
+              ],
+              "key": "D",
+              "rationale": "Walking step-by-step through sitting too early, crawling back into her chair, meeting a cold stare, and bursting into tears dramatizes 'eating by formula' as psychological intimidation.",
+              "distractorNotes": {
+                "B": "No foods or nutritional details are ever mentioned during the breakfast scene.",
+                "C": "Nobody explains the bells; the woman merely stares keenly while the child cries in fear.",
+                "A": "The boys appear equally 'uncomfortable' in the rear ranks, not rowdy."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc04",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "In paragraph 3, why does Zitkala-Sa explicitly explain to readers that among her people 'short hair was worn by mourners, and shingled hair by cowards'?",
+              "choices": [
+                "To help outside readers grasp why cutting her hair felt like cultural desecration",
+                "To offer anthropological background proving hairstyles varied widely across eastern tribes",
+                "To argue that Dakota warriors rarely practiced traditional mourning ceremonies",
+                "To concede that her friend Judéwin misunderstood the matron's English conversation"
+              ],
+              "key": "A",
+              "rationale": "Writing for a predominantly white magazine readership in 1900, Zitkala-Sa supplies vital cultural context so the looming haircut reads as deep spiritual and identity violence, not childish vanity.",
+              "distractorNotes": {
+                "B": "She explains Dakota meaning specifically to clarify her terror, not to survey eastern tribal fashions.",
+                "C": "She states directly that mourners traditionally wore short hair.",
+                "D": "Judéwin translated the warning accurately; the looming haircut was real."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc05",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "How does the abrupt shift to two brief dialogue paragraphs ('We discussed our fate...' and '\"No, I will not submit! I will struggle first!\"') affect the narrative's pacing?",
+              "choices": [
+                "It slows the scene down with leisurely philosophical speculation about institutional law.",
+                "It introduces a calm transition showing the narrator accepting boarding-school authority.",
+                "It signals a humorous misunderstanding between two close schoolroom friends.",
+                "It breaks the oppressive routine sharply, crystallizing defiance against resignation."
+              ],
+              "key": "D",
+              "rationale": "After two dense, claustrophobic paragraphs of passive compliance, the sudden crisp exchange pits Judéwin's fatalism ('We have to submit') starkly against Zitkala-Sa's fierce vow of resistance.",
+              "distractorNotes": {
+                "A": "Two short exclamatory lines accelerate tension rather than slowing into leisurely speculation.",
+                "C": "Both girls are terrified by a genuine threat; nothing in the exchange is humorous.",
+                "B": "The lines explicitly reject acceptance ('No, I will not submit!')."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc06",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "In the final paragraph, Zitkala-Sa inserts the parenthetical detail '—my moccasins had been exchanged for shoes' right as she tries to creep quietly upstairs. What narrative and thematic purpose does this detail serve?",
+              "choices": [
+                "It reveals she had lost her moccasins outdoors in the morning snowstorm.",
+                "It proves she admired the sturdy leather craftsmanship of school footwear.",
+                "It explains why the upstairs bedroom had dark green curtains covering its windows.",
+                "It shows how forced assimilation physically betrays her effort to escape quietly."
+              ],
+              "key": "D",
+              "rationale": "Her soft moccasins once let her walk 'noiselessly' (paragraph 2); now stiff, squeaking institutional shoes announce every furtive step, symbolizing how the school strips away even silent autonomy.",
+              "distractorNotes": {
+                "B": "The squeaking shoes hinder her flight and represent unwanted imposition, not admired craft.",
+                "C": "Her footwear has no causal link to the upstairs room's green curtains.",
+                "A": "Her moccasins were deliberately 'exchanged' by the institution, not misplaced in snow."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc07",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "How does the opening sentence of paragraph 3 ('But this eating by formula was not the hardest trial in that first day') bridge paragraphs 2 and 3?",
+              "choices": [
+                "It retracts her earlier account of the dining hall as minor exaggeration.",
+                "It shifts chronologically ahead by several years to her eventual departure from school.",
+                "It compresses the meal into one stark phrase while escalating toward the haircut.",
+                "It contrasts Judéwin's fluent English vocabulary against the matron's harsh voice."
+              ],
+              "key": "C",
+              "rationale": "Coiling the humiliating three-bell meal into 'eating by formula' and declaring it 'not the hardest trial' builds suspenseful escalation into the assault on her identity.",
+              "distractorNotes": {
+                "A": "Calling it a lesser trial than losing her hair intensifies rather than retracts the dining-hall humiliation.",
+                "B": "Paragraph 3 takes place 'Late in the morning' of that exact same first day.",
+                "D": "Judéwin knew only 'a few words of English,' and the bridge sentence never mentions Judéwin."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc08",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.1.WRITER_CONTEXT_PERSONA"
+              ],
+              "prompt": "Throughout Passage 1, how does the adult narrator's voice interact with her childhood self's experience?",
+              "choices": [
+                "The adult narrator mocks her younger self's confusion with detached comedic irony.",
+                "The adult narrator apologizes to white teachers for her childhood refusal to cooperate.",
+                "The adult narrator avoids describing personal emotions in favor of dry government attendance logs.",
+                "The adult blends vivid childlike terror with pointed framing ('eating by formula')."
+              ],
+              "key": "D",
+              "rationale": "Zitkala-Sa blends visceral sensory vulnerability ('crawled under the bed, and cuddled myself') with sharp adult rhetorical framing ('bedlam', 'eating by formula') to indict assimilation policy.",
+              "distractorNotes": {
+                "A": "Her recounting treats the child's grief with solemn dignity, never mockery.",
+                "C": "The entire passage pulses with intimate sensory fear, tears, and rebellion—never dry logs.",
+                "B": "She portrays her resistance proudly and never apologizes for defying forced hair-cutting."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc09",
+              "stimulusId": "elang-mixed-3-s1",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "In paragraph 1, the opening phrase 'in the land of apples' functions ironically against the rest of the passage because",
+              "choices": [
+                "winter orchards along the northern plains rarely yield fruit during frosty seasons",
+                "the boarding-school kitchen refused to serve fresh fruit to newly enrolled girls",
+                "a rosy phrase promising abundance frames a cold, frightening ordeal",
+                "Zitkala-Sa had originally hoped to study commercial orchard farming in the East"
+              ],
+              "key": "C",
+              "rationale": "The fairy-tale promise that lured children east ('land of apples') clashes bitterly with the 'bitter-cold' snow, metallic bells, and stripped dignity awaiting her.",
+              "distractorNotes": {
+                "A": "The irony is emotional and rhetorical, not merely a literal agricultural observation about winter seasons.",
+                "B": "Dining-hall menu items are never described in the passage.",
+                "D": "Studying orchard farming is never mentioned anywhere in the text."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc10",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.1.STRATEGIC_INTRODUCTIONS"
+              ],
+              "prompt": "In Passage 2, why does the writer contrast 'big-city dailies preserved on microfilm' with 'local weeklies printed in mining camps, immigrant parishes, and Black Reconstruction towns' in sentence [2]?",
+              "choices": [
+                "To prove that nineteenth-century mining camps printed higher-quality paper than urban presses",
+                "To argue that university libraries wasted donor funds microfilming major metropolitan newspapers",
+                "To create exigence by showing which irreplaceable local voices face permanent loss",
+                "To narrow the draft's funding proposal strictly to coastal immigrant parish archives"
+              ],
+              "key": "C",
+              "rationale": "Showing that major urban papers are already safeguarded while fragile grassroots weeklies survived in single copies explains WHY targeted digitization grants matter urgently.",
+              "distractorNotes": {
+                "B": "Sentence [2] treats urban microfilming neutrally as an existing baseline, not wasteful spending.",
+                "A": "Sentence [1] stresses that local papers used brittle acidic wood-pulp paper, not superior stock.",
+                "D": "Immigrant parishes are one of three broad local examples alongside mining camps and Reconstruction towns."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc11",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Which sentence in Passage 2 should be deleted because it introduces irrelevant trivia that breaks the argument?",
+              "choices": [
+                "Sentence [3], because crop-price tables interest economists more than literature readers",
+                "Sentence [9], because a 1954 Italian car has zero link to newspaper archives",
+                "Sentence [6], because describing gothic headlines makes scanning sound too slow",
+                "Sentence [10], because older community volunteers are not formally trained archivists"
+              ],
+              "key": "B",
+              "rationale": "Sentence [9] abruptly drops an automotive show note from 1954 right between county grant benefits ([8]) and library transcription nights ([10]), shattering cohesion.",
+              "distractorNotes": {
+                "A": "Midwives' notices, union letters, and crop tables concretize the 'ordinary local voices' at stake.",
+                "C": "Explaining why OCR software stumbles directly justifies human volunteer proofreading in sentence [10].",
+                "D": "Sentence [10] highlights local surname knowledge as a crucial asset for accurate proofing."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc12",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "In Passage 2, what logical function does the brief sentence [5] ('However, scanning equipment alone does not produce reliable searchable text') perform?",
+              "choices": [
+                "It retracts the draft's claim that overhead camera rigs can photograph fragile spreads safely.",
+                "It pivots smoothly from automated hardware capabilities to the human proofreading obstacle.",
+                "It introduces county budget directors' skepticism over highway maintenance priorities.",
+                "It summarizes why acidic wood-pulp pages deteriorate inside humid courthouse basements."
+              ],
+              "key": "B",
+              "rationale": "Right after sentence [4] explains cool lamps and OCR software, sentence [5] creates a crisp hinge into sentence [6]'s explanation of smudged metal type and volunteer proofing.",
+              "distractorNotes": {
+                "A": "Sentence [5] questions automated text-recognition accuracy, not camera safety.",
+                "C": "County budget directors do not appear until sentence [7].",
+                "D": "Acidic paper decay was addressed in sentence [1], not sentence [5]."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc13",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "How do sentences [7] and [8] strengthen the persuasive force of Passage 2 for fiscally cautious local readers?",
+              "choices": [
+                "By proving that digitized newspapers generate enough online advertising profit to pave county roads",
+                "By accusing county budget directors of caring only about automobiles rather than literacy",
+                "By acknowledging road costs while showing archival grants need a tiny fraction",
+                "By conceding that digitization should wait until every rural bridge repair is permanently finished"
+              ],
+              "key": "C",
+              "rationale": "Placing digitization's modest cost beside 'a tiny fraction of one highway-paving mile' while listing daily civic users (schools, title researchers, genealogists) answers fiscal skepticism constructively.",
+              "distractorNotes": {
+                "A": "Online ad profits are never claimed; the records are 'open-access' public assets.",
+                "B": "The tone treats road and bridge budgets respectfully ('scarce local revenue') rather than attacking directors.",
+                "D": "Waiting indefinitely would let crumbling papers vanish permanently, contradicting sentence [3]."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc14",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "Suppose the writer wants to tighten cohesion by placing sentence [10] ('Moreover, collaborative transcription evenings...') closer to the problem it solves. Where is the strongest alternative slot for sentence [10]?",
+              "choices": [
+                "After sentence [6], pairing volunteer nights directly with the OCR proofing problem",
+                "Before sentence [1], so readers learn about library volunteers before seeing humid courthouse vaults",
+                "Immediately after sentence [3], before optical character recognition software has even been mentioned",
+                "After sentence [11], as a brief postscript summarizing senior-center programming"
+              ],
+              "key": "A",
+              "rationale": "Sentence [6] explains that smudged metal type needs human proofreading; placing sentence [10]'s intergenerational library transcription nights immediately after [6] pairs problem and community solution seamlessly.",
+              "distractorNotes": {
+                "B": "Opening with 'Moreover' and 'software errors' before mentioning digitization leaves readers lost.",
+                "C": "Placing it after [3] refers to 'software errors' before sentence [4] introduces OCR software.",
+                "D": "Tacking it after sentence [11] would weaken the essay's resonant closing synthesis."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc15",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.4.RHETORICAL_PUNCTUATION_MODIFIERS"
+              ],
+              "prompt": "In sentence [3], why does the writer set off 'midwives' notices, labor-union letters, crop-price tables, and neighborhood debates' between paired em-dashes?",
+              "choices": [
+                "To separate an independent explanation from an unrelated fiscal concession",
+                "To correct an incomplete fragment lacking a main verb",
+                "To indicate that those four document genres have little historical research value",
+                "To emphasize concrete human artifacts that define 'ordinary local voices' vividly"
+              ],
+              "key": "D",
+              "rationale": "Spotlighting four evocative grassroots genres inside em-dashes turns the abstract phrase 'ordinary local voices' into tangible community history right before 'vanish permanently.'",
+              "distractorNotes": {
+                "B": "'Once a crumbling bound ledger flakes apart, ordinary local voices vanish permanently' is already a complete sentence.",
+                "C": "The writer lists these four genres specifically to prove their irreplaceable historical value.",
+                "A": "The enclosed series is an appositive list, not an independent clause or concession."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc16",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.4.GRAMMAR_MECHANICS_REVISION"
+              ],
+              "prompt": "Which revision of sentence [1] fixes its inverted wordiness while maintaining vivid imagery and grammatical clarity?",
+              "choices": [
+                "Inside humid courthouse basements and rural historical societies, thousands of bound nineteenth-century local newspapers sit turning brittle on acidic wood-pulp pages.",
+                "Sitting inside humid county basements, acidic wood-pulp pages are stacking thousands of rural historical societies together.",
+                "Thousands of bound nineteenth-century newspapers, because basements are humid and wood-pulp is acidic, turning brittle at the touch.",
+                "County courthouses deliberately store acidic wood-pulp newspapers inside humid basements where they crumble rapidly."
+              ],
+              "key": "A",
+              "rationale": "Placing 'thousands of bound nineteenth-century local newspapers' clearly as the active subject trims excess verbiage while preserving every concrete sensory detail.",
+              "distractorNotes": {
+                "B": "Absurdly makes 'acidic wood-pulp pages' stack historical societies together.",
+                "C": "Creates a sentence fragment lacking a finite main verb.",
+                "D": "Adds an unsupported accusation ('deliberately store') not present in the original."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc17",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "In sentence [11], how does the balanced semicolon structure ('does more than protect yellowing paper; it ensures that a nation's history reflects everyday rural communities...') strengthen the essay's close?",
+              "choices": [
+                "It elevates digitization from simple physical preservation into democratic historical inclusion.",
+                "It concedes that metropolitan headlines always tell more accurate national stories than rural weeklies.",
+                "It shifts attention from online archives back toward printing fresh physical copies on rag paper.",
+                "It ends on a playful pun about aging courthouse basements."
+              ],
+              "key": "A",
+              "rationale": "Pairing 'does more than...' across a semicolon with 'it ensures...' widens the closing stake cleanly from material caretaking to who gets remembered in national history.",
+              "distractorNotes": {
+                "B": "Sentence [11] warns against history surviving 'exclusively through metropolitan headlines,' defending rural inclusion.",
+                "C": "Reprinting physical copies on rag paper is never mentioned.",
+                "D": "The closing register is elevated and civic, with no pun."
+              }
+            },
+            {
+              "id": "elang-mixed-3-mc18",
+              "stimulusId": "elang-mixed-3-s2",
+              "topics": [
+                "ELANG.1.RHETORICAL_REVISIONS"
+              ],
+              "prompt": "If the writer adapts Passage 2 for a newsletter read chiefly by high-school history teachers, which addition would best align the draft with the new audience's priorities?",
+              "choices": [
+                "Detailed engineering diagrams comparing optical scanner lens focal lengths and camera sensors",
+                "A concrete classroom example showing students comparing 1890s local crop-price ads with national textbook accounts",
+                "A state-by-state accounting of asphalt paving contracts awarded over the past three fiscal years",
+                "A humorous rant mocking automated software errors on nineteenth-century circus posters"
+              ],
+              "key": "B",
+              "rationale": "High-school history teachers care directly about classroom inquiry; showing how digitized county weeklies let students test national textbooks against local primary sources speaks straight to their craft.",
+              "distractorNotes": {
+                "A": "Camera sensor optics suit archival technicians, not history teachers designing lessons.",
+                "C": "Asphalt paving contracts distract from the pedagogical value of primary sources.",
+                "D": "A rant mocking circus-poster typos trivializes the serious classroom case."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

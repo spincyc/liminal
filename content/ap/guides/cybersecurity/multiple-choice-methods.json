@@ -1,0 +1,69 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for logs, ACLs, and scenarios",
+  "author": "cybersecurity-author",
+  "summary": "Disciplined triage techniques for AP® Cybersecurity four-option questions: separating preventive, detective, and corrective controls, tracing ordered rules accurately, and avoiding distractor traps.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "triage-workflow",
+      "title": "Three-pass triage for scenario items",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cybersecurity multiple-choice items reward identifying the exact security property (Confidentiality, Integrity, Availability) and control category (Preventive, Detective, Corrective) before comparing choices."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the question stem before parsing a long log or firewall table so you know which packet, timestamp, or file path matters.",
+            "Evaluate ordered tables strictly top-to-bottom on first match, stopping as soon as all fields match.",
+            "Eliminate choices that solve a different layer (for instance, encrypting transit traffic does not fix physical theft of an unlocked cabinet)."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Picking a technically true security practice that does not actually address the specific vulnerability described in the prompt.",
+          "fix": "Verify cause-and-effect: ask whether the chosen control directly blocks, detects, or recovers from the stated threat."
+        },
+        {
+          "type": "trap",
+          "text": "Treating specific deny rules lower in an ACL as overriding an earlier broad allow rule.",
+          "fix": "Under top-down first-match processing, the earliest matching entry always wins; later contradictory rules are shadowed."
+        },
+        {
+          "type": "check",
+          "id": "cyb-multiple-choice-methods-c1",
+          "prompt": "When a scenario asks how to defend against an adversary modifying unencrypted LAN traffic on a local switch, why should you eliminate a choice proposing off-site immutable backups first?",
+          "hint": "Match the control function (preventive transit defense vs. corrective availability recovery) to the stated threat.",
+          "answer": "Off-site immutable backups are a corrective availability control for recovering lost or encrypted stored files after an incident; they do not prevent or detect active tampering with cleartext traffic traversing a local switch. Defending against on-path LAN modification requires preventive network and transport controls such as TLS encryption, Dynamic ARP Inspection, and authenticated switches.",
+          "steps": [
+            "Selecting controls requires aligning both the security layer and CIA property; off-site backups aid availability recovery rather than preventing active local-network interception."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Logs, firewalls, and defense reference",
+              "ref": "guide:logs-firewalls-and-defense-reference"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

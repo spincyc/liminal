@@ -1,0 +1,198 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-concept-application",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Concept Application (Q1)",
+  "author": "usgov-fr-author",
+  "directions": "This single-type workshop contains 3 Concept Application (CA) questions (3 raw points each, 20 minutes per question; 60 minutes total). No calculator is permitted. Anchor every answer directly in the named actors and policy details in the scenario rather than writing generic textbook definitions alone. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer all three Concept Application questions clearly by labeled subpart (a)–(c). Suggested pace: 20 minutes per question. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-fr-concept-application-fr1",
+              "type": "CA",
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES",
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT"
+              ],
+              "prompt": "After severe coastal storms damage bridges and municipal water systems across four Gulf states, Congress passes a $12 billion Disaster Resilience Package. Half of the funding is structured as flexible community-recovery block grants administered by state governors, while the other half consists of categorical flood-mitigation grants administered by the Federal Emergency Management Agency (FEMA) requiring participating municipalities to adopt updated federal building elevation codes. Several coastal mayors welcome the flexible funds but object that small towns lack the engineering staff needed to enforce FEMA's uniform elevation rules.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the difference between the two fiscal federalism grant types Congress included in the Disaster Resilience Package.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately distinguishes block grants (broad, flexible funds letting state governors choose local recovery priorities with fewer federal rules) from categorical grants (narrowly designated funds carrying strict federal conditions—here requiring municipal adoption of FEMA elevation codes)."
+                    }
+                  ],
+                  "answer": "The community-recovery block grants give state governors broad discretion over how to allocate funds across local recovery needs with minimal federal conditions, whereas the FEMA categorical grants restrict spending specifically to flood mitigation and attach mandatory compliance strings requiring cities to adopt updated federal building elevation codes.",
+                  "steps": [
+                    "Contrast block grants (broad discretion) with categorical grants (narrow purpose + federal conditions) using the scenario's exact programs."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how FEMA's elevation-code requirement illustrates cooperative federalism and bureaucratic implementation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that cooperative federalism blends federal money/national standards (Congress and FEMA) with state/local administration (coastal towns enforcing building codes), while FEMA uses delegated bureaucratic authority to set and monitor uniform technical flood standards."
+                    }
+                  ],
+                  "answer": "The elevation-code requirement illustrates cooperative federalism because federal funding and technical standards set by FEMA are intertwined with municipal enforcement of local building permits, relying on FEMA's bureaucratic expertise to translate Congress's broad resilience statute into uniform engineering criteria.",
+                  "steps": [
+                    "Connect shared federal funding/standards + local enforcement to cooperative federalism.",
+                    "Note FEMA's delegated bureaucratic role in writing and enforcing technical criteria."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one way the protesting coastal mayors or their states could respond to the FEMA condition within the federal system.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a realistic constitutional or political response—such as declining the categorical FEMA grant funds to retain local zoning autonomy, lobbying their U.S. Representatives and Senators to shift more money into the block-grant portion or add technical-assistance waivers for small towns, or pooling state engineering resources through the governor's office."
+                    }
+                  ],
+                  "answer": "Coastal towns could decline the conditional FEMA categorical grants to preserve local control over building codes, or lobby their congressional delegation and state governor to amend the statute so small municipalities receive federal technical-assistance funds or waivers while drawing on the flexible state block grants.",
+                  "steps": [
+                    "Name one actionable municipal/state strategy within federalism (opting out of conditional funds, lobbying Congress, or leveraging state block grants)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-fr-concept-application-fr2",
+              "type": "CA",
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ],
+              "prompt": "During a period of divided government, Congress passes a bipartisan semiconductor trade-tariff bill by wide margins (308–120 in the House and 71–28 in the Senate) after months of business and labor lobbying. The president opposes the tariff structure, fearing higher consumer electronics prices, and delivers a prime-time televised address from a domestic manufacturing plant urging citizens to oppose the bill before issuing a formal veto. Congressional leaders immediately schedule floor votes in both chambers to respond to the veto.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the informal presidential communication strategy the president used before issuing the veto.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes the bully pulpit ('going public')—using a prime-time televised address from a symbolic manufacturing backdrop to appeal directly to citizens and build public pressure on members of Congress to sustain the veto."
+                    }
+                  ],
+                  "answer": "The president used the bully pulpit ('going public'), leveraging prime-time television visibility at a manufacturing plant to rally public opinion directly against higher consumer prices and pressure lawmakers not to override the veto.",
+                  "steps": [
+                    "Identify the bully pulpit / going public.",
+                    "Connect it to the televised address aiming to move public and congressional support."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how the constitutional check being scheduled by congressional leaders works and why it is likely to succeed given the initial vote counts in the scenario.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains Congress's Article I veto-override power requiring a two-thirds supermajority vote in BOTH the House and Senate, AND notes that the original margins (308/428 ≈ 72% in the House and 71/99 ≈ 72% in the Senate) both comfortably exceed the two-thirds (66.7%) threshold if coalition members hold firm."
+                    }
+                  ],
+                  "answer": "Congress is invoking its Article I veto-override check, which enacts a bill over a presidential veto if two-thirds of members voting in both the House and Senate vote to override. Because the original passage margins—308–120 (72%) in the House and 71–28 (72%) in the Senate—exceed the two-thirds threshold in both chambers, the override is likely to succeed unless the president's public appeal peels away votes.",
+                  "steps": [
+                    "State the two-thirds bicameral requirement for a veto override.",
+                    "Verify both 308/428 (72%) and 71/99 (72%) surpass two-thirds (66.7%)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why a president may still issue a veto even when congressional override margins look likely to pass.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a strategic political rationale—such as signaling policy principle to party base voters and consumers ahead of upcoming elections, forcing lawmakers onto a visible public roll-call vote, or demonstrating resolve to deter Congress from passing similar bills later in the term."
+                    }
+                  ],
+                  "answer": "A president may still veto the bill to put a clear policy stance on the public record for voters and economic allies, force vulnerable members of Congress to cast a high-profile override vote, and establish credibility for future veto threats during budget negotiations.",
+                  "steps": [
+                    "Link a seemingly doomed veto to electoral position-taking, agenda signaling, or future bargaining leverage."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-fr-concept-application-fr3",
+              "type": "CA",
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS",
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ],
+              "prompt": "In a closely contested U.S. Senate race in a battleground state, a Super PAC aligned with Candidate R spends $9 million airing short, targeted digital video clips across social-media feeds aimed specifically at suburban parents aged 30–49, warning about rising grocery and energy prices. Candidate R's own campaign committee, meanwhile, emphasizes a moderate bipartisan healthcare plan in televised debates and avoids attacking her opponent directly. When journalists question Candidate R about harsh claims in the Super PAC's videos, she responds that federal law forbids her from controlling or coordinating with the outside group.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the campaign communication strategy the Super PAC is using with its $9 million social-media ad buy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes digital microtargeting (narrowcasting), explaining how the Super PAC uses online demographic and geographic data to deliver tailored economic-anxiety messages specifically to suburban parents aged 30–49 rather than broadcasting one generic message statewide."
+                    }
+                  ],
+                  "answer": "The Super PAC is using digital microtargeting, leveraging social-media demographic data to deliver tailored economic-cost video ads specifically to suburban parents aged 30–49 instead of relying solely on broad statewide broadcasts.",
+                  "steps": [
+                    "Identify digital microtargeting and tie it to the specific suburban 30–49 parent audience."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain the legal rule governing Super PACs that Candidate R cites in defending her lack of control over the outside videos.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under Citizens United v. FEC (2010) and Federal Election Commission rules, Super PACs may raise and spend unlimited sums strictly on INDEPENDENT expenditures—meaning they are legally prohibited from coordinating ad content, timing, or strategy directly with Candidate R's campaign committee."
+                    }
+                  ],
+                  "answer": "Under Citizens United v. FEC (2010) and FEC regulations, Super PACs are independent-expenditure-only committees: they may raise and spend unlimited sums only so long as they operate independently and do not coordinate advertising strategy or content directly with Candidate R's campaign.",
+                  "steps": [
+                    "Cite Citizens United / independent-expenditure non-coordination rules."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how this division of roles between a candidate committee and a Super PAC can affect electoral accountability for voters.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that allowing an independent Super PAC to run sharp attack ads while the candidate projects a positive, moderate image lets the candidate benefit from negative attacks without taking direct personal blame, blurring accountability and making it harder for voters to judge who is responsible for campaign claims."
+                    }
+                  ],
+                  "answer": "This division weakens electoral accountability because Candidate R can cultivate a moderate, positive image in debates while still benefiting from $9 million in harsh outside attacks—making it harder for voters to hold the candidate directly responsible for misleading or polarizing campaign messaging.",
+                  "steps": [
+                    "Connect Candidate R's positive debate image vs. Super PAC attack ads directly to diluted voter accountability."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

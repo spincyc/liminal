@@ -1,0 +1,211 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Economic Indicators and the Business Cycle",
+  "author": "mac-author",
+  "summary": "Retrieval-first review of AP® Macroeconomics Unit 2: circular flow and expenditure GDP, excluded transactions and GDP limitations, nominal versus real GDP and the GDP deflator, unemployment metrics and discouraged workers, CPI inflation and unanticipated inflation winners/losers, and business-cycle output gaps.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "mac-review-u2-g1",
+      "alt": "Business-cycle graph with Real GDP on vertical axis and Time on horizontal axis showing an upward dashed full-employment Trend line and a wavy actual GDP curve labeled Peak above trend, Recession sloping downward, Trough below trend, and Expansion sloping upward."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Write every formula and distinction from memory before revealing the solutions. Zero formula sheets are supplied on the AP® Macroeconomics Exam."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "State the expenditure formula for GDP and name FIVE categories of transactions that are excluded from current GDP.",
+          "hint": "Recall C + I + G + (X − M) and think about intermediate inputs, secondhand sales, financial papers, transfers, and nonmarket work.",
+          "answer": "GDP = C + I + G + (X − M). Excluded transactions: (1) intermediate goods, (2) used/secondhand goods, (3) pure financial asset trades (stocks/bonds), (4) government or private transfer payments, and (5) unpaid nonmarket household production and underground/illegal activity.",
+          "steps": [
+            "Include only final goods and services newly produced within domestic borders this year.",
+            "Note: brokerage commissions, new home construction, and newly produced additions to business inventories ARE included."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Write the formulas for Real GDP (from Nominal GDP and the GDP deflator), the GDP Deflator, CPI, and the percentage inflation rate between Year 1 and Year 2.",
+          "hint": "Keep base-year indices equal to 100 and always divide percentage changes by the STARTING year's index.",
+          "answer": "GDP Deflator = (Nominal GDP / Real GDP) × 100; Real GDP = (Nominal GDP / Deflator) × 100; CPI = (Cost of Basket_t / Cost of Basket_base) × 100; Inflation rate = ((Index_2 − Index_1) / Index_1) × 100.",
+          "steps": [
+            "Never subtract index numbers without dividing by Year 1's index (unless Year 1 IS the base year 100)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u2-c3",
+          "see": "what-to-know",
+          "prompt": "Define the labor force, unemployment rate, labor force participation rate, and natural rate of unemployment. Explain how discouraged workers and involuntary part-time workers affect the headline unemployment rate.",
+          "hint": "Check who belongs in E, U, and Not in Labor Force.",
+          "answer": "Labor force LF = Employed (E) + actively searching Unemployed (U). UR = (U / LF) × 100; LFPR = (LF / Working-age pop) × 100; NRU = Frictional + Structural (zero cyclical). Discouraged workers drop out of LF and part-time workers wanting full-time hours count as employed, causing the headline UR to understate labor slack.",
+          "steps": [
+            "Discouraged workers leave both numerator U and denominator LF, lowering reported UR."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u2-c4",
+          "see": "traps-and-models",
+          "prompt": "When actual inflation unexpectedly exceeds expected inflation, identify who is unexpectedly HELPED and who is unexpectedly HURT in fixed-rate loan contracts, and explain why.",
+          "hint": "Use r = i − π: what happens to the real purchasing power of fixed dollar loan repayments?",
+          "answer": "Fixed-rate borrowers are HELPED and fixed-rate lenders are HURT because unexpected inflation lowers the realized real interest rate (r = i − actual π), allowing borrowers to repay fixed nominal balances with dollars of lower purchasing power.",
+          "steps": [
+            "Unexpectedly high π → realized r falls below expected r → purchasing power transfers from fixed-rate lenders to fixed-rate borrowers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 2 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Practice computing indicators cleanly with a four-function calculator."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u2-c5",
+          "see": "what-to-know",
+          "prompt": "An economy records nominal GDP of $1,120 billion and a GDP deflator of 140. Meanwhile, its CPI basket cost $160 in the base year and $200 this year. Calculate (a) real GDP and (b) this year's CPI.",
+          "hint": "Apply Real GDP = (Nominal / Deflator) × 100 and CPI = (Current Basket / Base Basket) × 100.",
+          "answer": "(a) Real GDP = ($1,120B / 140) × 100 = $800 billion. (b) CPI = ($200 / $160) × 100 = 125.",
+          "steps": [
+            "Real GDP = (1,120 / 140) × 100 = 8 × 100 = $800 billion.",
+            "CPI = (200 / 160) × 100 = 1.25 × 100 = 125 (25% cumulative inflation since base year)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "Why does a 20% surge in the price of imported European olive oil raise the U.S. CPI immediately while leaving the U.S. GDP deflator unaffected?",
+          "hint": "Compare the basket of goods covered by CPI versus the GDP deflator.",
+          "answer": "CPI prices a fixed basket of goods bought by domestic consumers — including imported consumer goods like olive oil — whereas the GDP deflator prices only final goods produced domestically, excluding imports.",
+          "steps": [
+            "CPI = fixed consumer basket (includes imports, excludes business capital).",
+            "GDP deflator = current domestic final output (includes capital & exports, excludes imports)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u2-c7",
+          "see": "what-to-know",
+          "prompt": "Classify each worker's unemployment type: (a) a cashier laid off during a nationwide drop in retail spending; (b) a coal miner whose skills no longer match solar-grid technician openings; (c) a recent college graduate actively interviewing for entry-level accounting roles.",
+          "hint": "Match recessionary layoffs, skill mismatch, and normal job search to cyclical, structural, and frictional.",
+          "answer": "(a) Cyclical unemployment; (b) Structural unemployment; (c) Frictional unemployment.",
+          "steps": [
+            "(a) Economy-wide demand slump → cyclical.",
+            "(b) Permanent skill/industry mismatch → structural (part of NRU).",
+            "(c) Normal transition/search between matching jobs → frictional (part of NRU)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "CPI versus GDP Deflator comparison.",
+          "head": [
+            "Feature",
+            "Consumer Price Index (CPI)",
+            "GDP Deflator"
+          ],
+          "rows": [
+            [
+              "Goods covered",
+              "Consumer goods and services bought by households",
+              "All domestically produced final goods (C, I, G, X)"
+            ],
+            [
+              "Imports included?",
+              "Yes (imported consumer items)",
+              "No (domestic production only)"
+            ],
+            [
+              "Basket weights",
+              "Fixed base-year quantities (causes substitution bias)",
+              "Current-year production quantities"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "mac-review-u2-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Connecting business-cycle phases to output gaps and unemployment",
+          "text": "At peaks above trend, actual GDP exceeds potential GDP (inflationary gap, actual UR < NRU). At troughs below trend, actual GDP lies below potential GDP (recessionary gap, actual UR > NRU, positive cyclical unemployment)."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Computing inflation from CPI = 120 to CPI = 132 as '132 − 120 = 12%.'",
+          "fix": "Always divide the index difference by the starting year's CPI: ((132 − 120) / 120) × 100 = 10.0%. Simple subtraction works ONLY when the starting year's index is exactly 100."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why the unemployment rate can rise temporarily when discouraged workers regain confidence during an early economic recovery.",
+          "text": "Discouraged workers are initially excluded from both the unemployed count and the labor force. When they resume actively seeking work, they add the same positive number to both the numerator (unemployed) and denominator (labor force) before getting hired, raising the ratio U / LF temporarily."
+        },
+        {
+          "type": "example",
+          "prompt": "Nominal wages rise 6% in a year when CPI rises from 125 to 135. Find the approximate percentage change in real wages.",
+          "answer": "Real wages fall by approximately 2%.",
+          "steps": [
+            "CPI inflation = ((135 − 125) / 125) × 100 = 8.0%.",
+            "Real wage growth ≈ nominal wage growth − inflation = 6% − 8% = −2%."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Unit 2 test (15 MC + 2 FR)",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Review Unit 2 plan and objectives",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Continue to Unit 3 review",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

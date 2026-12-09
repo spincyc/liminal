@@ -1,0 +1,360 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "fr-business-canvas-validation",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Business Canvas Validation (BCV)",
+  "author": "bpf-author",
+  "directions": "This workshop practises Business Canvas Validation (BCV) free-response questions with 3 original 10-point prompts paced at 25 minutes each (75 minutes total; work one prompt per sitting and score immediately against the rubric). A four-function calculator is permitted. Notice: Liminal's sample Business Canvas briefs and Business Canvas Validation practice prompts are for independent exam preparation only and do not replace a student's own course-completed Business Canvas Project or satisfy official AP Course Audit requirements. Raw points are practice tallies only and do not convert to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-fr-business-canvas-validation-f1",
+      "alt": "Nine-block Business Model Canvas diagram for SnapFix Mobile Phone Repair Van showing Key Partners (OEM parts distributor, office-park managers, local insurers), Key Activities (on-site screen/battery swaps, 15-min dispatch), Key Resources (equipped service van, trained technician, parts inventory), Value Propositions (30-min curbside repair at work, 90-day warranty), Customer Relationships (text ETA updates, corporate perk portal), Channels (Google local search, office-park lobbies, HR emails), Customer Segments (busy office commuters, small-business field crews), Cost Structure ($7,600/mo fixed; $45/repair variable), and Revenue Streams ($125 avg repair targeting 140/mo; $200/mo fleet retainers targeting 8 firms).",
+      "caption": "Sample Business Model Canvas for SnapFix Mobile Phone Repair Van (Question 1)."
+    },
+    {
+      "id": "bpf-fr-business-canvas-validation-f2",
+      "alt": "Nine-block Business Model Canvas diagram for StudyNest Quiet Co-Working Pods showing Key Partners (acoustic pod maker, campus bookstore, high-speed ISP), Key Activities (hourly pod booking, sanitizing & Wi-Fi monitoring), Key Resources (8 soundproof pods, smart-lock app, downtown lease), Value Propositions (private soundproof study/interview pods by the hour, gigabit Wi-Fi), Customer Relationships (self-serve check-in, exam-week bundles), Channels (campus flyers, career-center referrals, Google Maps), Customer Segments (remote job seekers, college students in shared housing), Cost Structure ($6,300/mo fixed; $1.50/booked hr variable), and Revenue Streams ($9/hr booking targeting 1,000 hrs/mo; $120/mo 20-hr student pass targeting 25 passes).",
+      "caption": "Sample Business Model Canvas for StudyNest Quiet Co-Working Pods (Question 2)."
+    },
+    {
+      "id": "bpf-fr-business-canvas-validation-f3",
+      "alt": "Nine-block Business Model Canvas diagram for LocalHarvest Farm-to-Cafeteria Box showing Key Partners (12 county farms, school district nutrition office, refrigerated co-op), Key Activities (weekly pickup, wash/pack & cold delivery), Key Resources (cold-storage hub, 2 refrigerated trucks, food-safety cert.), Value Propositions (harvested-yesterday produce within school budgets, single consolidated invoice), Customer Relationships (seasonal crop alerts, chef tasting visits), Channels (direct district bids, state farm-to-school network), Customer Segments (K-12 public school cafeterias, regional hospital kitchens), Cost Structure ($11,200/mo fixed; $22/box variable), and Revenue Streams ($38/box targeting 900 boxes/mo; $14 pre-cut salad add-on targeting 200/mo).",
+      "caption": "Sample Business Model Canvas for LocalHarvest Farm-to-Cafeteria Box (Question 3)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response — Business Canvas Validation",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "BCV Workshop (Calculator allowed)",
+          "minutes": 75,
+          "calculator": "four-function",
+          "directions": "Answer all parts of each 10-point Business Canvas Validation question (suggested pace: 25 minutes per question). Name specific Canvas blocks explicitly and back every critique and revision with exhibit calculations.",
+          "items": [
+            {
+              "id": "bpf-fr-business-canvas-validation-fr1",
+              "type": "BCV",
+              "prompt": "Notice: Liminal's sample Business Canvas briefs and Business Canvas Validation practice prompts are for independent exam preparation only and do not replace a student's own course-completed Business Canvas Project or satisfy official AP Course Audit requirements.\n\nReview the sample Business Model Canvas for SnapFix Mobile Phone Repair Van alongside the founder's field-validation data:\n\n| Validation Exhibit | Finding |\n| --- | --- |\n| Monthly fixed costs (van lease, insurance, 1 trained technician salary) | $7,600 / month |\n| Repair service unit economics | $125 avg revenue; $45 variable cost (screens, batteries, fuel) |\n| Corporate fleet retainers (negligible incremental variable cost) | $200 / firm / month (target: 8 small firms) |\n| Year 1 steady-state target | 140 repairs/month + 8 fleet retainers |\n| Field pilot timing log | Including driving between suburban office parks, 1 technician completes at most 6 repairs/day across 22 workdays/month (132 repairs/month ceiling) |\n| Supplier risk note | Sole OEM parts distributor warned screen prices may rise by $10/repair next quarter |",
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY",
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Assess the operational coherence between SnapFix's Revenue Streams target (140 repairs/month) and its Key Resources (1 service van, 1 technician) using the pilot timing log.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates the single-technician monthly capacity ceiling = 6 repairs/day × 22 workdays = 132 repairs/month, showing an 8-repair/month shortfall below the 140-repair target."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the root Canvas disconnect: 15-minute on-site dispatch across dispersed suburban office parks burns drive time, plus any technician sick day or van breakdown drops monthly capacity even lower."
+                    }
+                  ],
+                  "answer": "SnapFix's Revenue Streams target (140 repairs/month) exceeds its Key Resources capacity ceiling of 132 repairs/month (6 jobs/day × 22 workdays) by 8 repairs/month. Scattered office-park driving consumes billable technician hours, and operating with a single van and single technician leaves zero buffer for van maintenance, illness, or warranty rework.",
+                  "steps": [
+                    "Compute single-technician ceiling: 6 repairs/day × 22 workdays = 132 repairs/month < 140 target.",
+                    "Connect driving dispersion and single-point-of-failure technician reliance to broken '15-min dispatch' and revenue goals."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate (i) the monthly break-even number of standard repairs alone (ignoring fleet retainers) under baseline costs, (ii) projected monthly profit at the 140-repair + 8-retainer target (assuming capacity existed), and (iii) monthly profit or loss under a downside scenario where parts rise $10/repair (to $55 variable cost) and volume falls to 90 repairs + 4 retainers.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes baseline unit contribution = $125 − $45 = $80/repair and repair-only break-even = $7,600 / $80 = 95 repairs/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes target profit = (140 × $80) + (8 × $200) − $7,600 = $11,200 + $1,600 − $7,600 = $5,200/month (note: at actual 132-job cap, profit is $4,560/month)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes downside result: new CM = $125 − $55 = $70/repair → (90 × $70) + (4 × $200) − $7,600 = $6,300 + $800 − $7,600 = −$500/month loss."
+                    }
+                  ],
+                  "answer": "(i) Baseline break-even is 95 repairs/month ($7,600 / $80). (ii) Target monthly profit (140 repairs + 8 retainers) would be $5,200/month ($4,560/month at the 132-repair ceiling). (iii) Under $55 variable cost, 90 repairs, and 4 retainers, SnapFix incurs a −$500/month operating loss.",
+                  "steps": [
+                    "Baseline CM = $125 − $45 = $80 → BEQ = $7,600 / $80 = 95 repairs.",
+                    "Target profit = (140 × $80) + $1,600 − $7,600 = $5,200/month.",
+                    "Downside CM = $125 − $55 = $70 → (90 × $70) + $800 − $7,600 = $7,100 − $7,600 = −$500/month."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify two distinct non-capacity risks in SnapFix's Canvas (one Key Partner / supply-chain risk and one Value Proposition / warranty cost risk) and explain how each affects financial viability.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies single-source Key Partner exposure: relying on one OEM parts distributor invites $10+ cost hikes (shrinking CM from $80 to $70) or parts stockouts that leave the van idle while $7,600 fixed costs keep running."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the unbudgeted 90-day warranty risk (or customer-acquisition cost omission): free warranty rework consumes both replacement parts and scarce technician hours without generating new revenue, yet Cost Structure lists no warranty reserve."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects both risks clearly to contribution margin erosion or cash-flow vulnerability."
+                    }
+                  ],
+                  "answer": "First, single-sourcing parts from one OEM distributor exposes SnapFix to sudden price hikes ($10/repair already slashes contribution by 12.5%) and stockout delays that stall daily billings while $7,600 in fixed van and salary costs persist. Second, offering a 90-day parts warranty without a Cost Structure reserve means every callback repair drains free parts AND takes away one of only 132 scarce monthly technician slots.",
+                  "steps": [
+                    "Analyze single-vendor parts price/stockout vulnerability in Key Partners & Cost Structure.",
+                    "Analyze unbudgeted warranty rework eating both parts cost and limited technician hours."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend two specific Business Canvas revisions (naming exact Canvas blocks) that eliminate dead drive time and protect unit margins against parts inflation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a route-batching revision naming exact Canvas blocks (e.g., Channels + Key Activities + Key Partners: schedule fixed weekly 'Repair Clinic Days' inside partner office-park lobbies via HR perk portals so the tech handles 8–10 phones at one stop with zero mid-day driving)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a margin/partner revision naming exact Canvas blocks (e.g., Key Partners + Cost Structure: qualify a second vetted parts distributor to keep screen costs competitive; AND Revenue Streams: add $15 screen-protector upsells or tier pricing $135 for flagship OLED models to pass through parts inflation)."
+                    }
+                  ],
+                  "answer": "Revision 1 (Key Activities & Channels): Replace random 15-minute dispatch across suburbs with scheduled 'On-Site Tech Tuesdays/Thursdays' hosted in partner office-park lobbies via HR perk portals, clustering 8–10 repairs per stop and lifting monthly capacity well above 140 jobs without buying a second van. Revision 2 (Key Partners & Revenue Streams): Qualify a second vetted parts distributor to cap component costs and add a $20 high-margin tempered-glass/case add-on plus tiered flagship screen pricing ($139) to protect contribution margins.",
+                  "steps": [
+                    "Shift from dispersed on-demand dispatch to clustered office-park clinic days (Key Activities/Channels).",
+                    "Add a backup parts vendor (Key Partners) and tiered pricing/accessory add-ons (Revenue Streams)."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-fr-business-canvas-validation-f1"
+              ]
+            },
+            {
+              "id": "bpf-fr-business-canvas-validation-fr2",
+              "type": "BCV",
+              "prompt": "Notice: Liminal's sample Business Canvas briefs and Business Canvas Validation practice prompts are for independent exam preparation only and do not replace a student's own course-completed Business Canvas Project or satisfy official AP Course Audit requirements.\n\nReview the sample Business Model Canvas for StudyNest Quiet Co-Working Pods alongside the founders' campus pilot findings:\n\n| Validation Exhibit | Finding |\n| --- | --- |\n| Monthly fixed costs (downtown lease, pod financing, utilities, gigabit Wi-Fi) | $6,300 / month |\n| Hourly walk-in / app booking rate & variable cost (sanitizing, card fees) | $9.00 / hr; $1.50 / booked hr variable |\n| Monthly 20-hour student pass (avg holder actually books 16 hrs/month) | $120 / pass ($24 avg variable cost → $96 contribution/pass) |\n| Academic-year monthly target | 1,000 paid hourly bookings + 25 student passes (= 1,400 total pod-hours/month) |\n| Peak-demand clustering finding | 80% of bookings occur between 10 a.m. and 2 p.m. (4 peak hours/day × 8 pods × 30 days = 960 peak pod-hours/month available) |\n| Summer break forecast | Demand drops to 500 hourly bookings + 10 student passes per month |",
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Diagnose the peak-hour capacity mismatch between StudyNest's academic-year demand target (1,400 total booked hours/month, 80% during peak 10 a.m.–2 p.m.) and its physical Key Resources (8 soundproof pods).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates peak-hour demand = 0.80 × 1,400 = 1,120 pod-hours/month versus maximum peak capacity of 960 pod-hours/month (8 pods × 4 hrs × 30 days), exposing a 160-hour/month peak deficit."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the Canvas consequence: turning away remote job seekers and students during midday interviews breaks the 'on-demand private pod' Value Proposition while leaving pods mostly empty early mornings and evenings."
+                    }
+                  ],
+                  "answer": "At 80% midday clustering, 1,400 monthly booked hours create 1,120 hours of peak 10 a.m.–2 p.m. demand against only 960 peak pod-hours available (a 160-hour monthly deficit). StudyNest will repeatedly show 'sold out' during prime interview hours—frustrating users and losing revenue—while pods sit largely idle before 10 a.m. and after 2 p.m.",
+                  "steps": [
+                    "Compute peak demand = 80% × (1,000 + 25 × 16) = 80% × 1,400 = 1,120 hours/month.",
+                    "Compare against 960 available peak pod-hours → 160-hour midday shortfall."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate (i) the monthly break-even number of $9.00 hourly bookings alone (ignoring student passes), (ii) projected academic-year monthly operating profit at 1,000 hourly bookings + 25 student passes (assuming peak demand is smoothed), and (iii) summer-break monthly operating profit or loss (500 hourly bookings + 10 student passes). Show all work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes hourly contribution = $9.00 − $1.50 = $7.50/hr and hourly-only break-even = $6,300 / $7.50 = 840 booked hours/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes academic-year profit = (1,000 × $7.50) + (25 × $96) − $6,300 = $7,500 + $2,400 − $6,300 = $3,600/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes summer-break result = (500 × $7.50) + (10 × $96) − $6,300 = $3,750 + $960 − $6,300 = −$1,590/month loss."
+                    }
+                  ],
+                  "answer": "(i) Hourly-only break-even is 840 booked hours/month ($6,300 / $7.50). (ii) Academic-year monthly operating profit is $3,600/month. (iii) Summer-break operating result drops to a −$1,590/month loss.",
+                  "steps": [
+                    "Hourly CM = $9.00 − $1.50 = $7.50; Pass CM = $120 − (16 × $1.50) = $96 → Hourly BEQ = $6,300 / $7.50 = 840 hrs.",
+                    "Academic profit = $7,500 + $2,400 − $6,300 = $3,600/month.",
+                    "Summer profit/loss = $3,750 + $960 − $6,300 = −$1,590/month."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Evaluate two additional risks in StudyNest's Business Canvas: (1) self-serve mobile check-in paired with cleaning/sanitizing Key Activities, and (2) single-ISP dependence for the 'reliable gigabit Wi-Fi' Value Proposition.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the unstaffed operations tension: back-to-back self-serve bookings leave messy or unsanitized pods unless scheduled cleaning buffers or part-time attendants are funded in Cost Structure."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the single-ISP continuity flaw: if one ISP goes down during a candidate's remote job interview, StudyNest's core Value Proposition fails immediately, triggering refunds and damaging reviews."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links both flaws to customer retention, reputation, or hidden operating costs."
+                    }
+                  ],
+                  "answer": "First, purely self-serve check-in clashes with a 'sanitized quiet pod' standard: without automated 10-minute turnover buffers or funded attendant rounds, back-to-back users encounter trash and smudge-covered desks, hurting repeat bookings. Second, relying on a single ISP creates a single point of failure: one broadband drop mid-interview ruins StudyNest's core 'reliable gigabit Wi-Fi' promise and drives one-star Google Maps reviews.",
+                  "steps": [
+                    "Spot operational friction between self-serve check-in and cleaning hygiene.",
+                    "Spot single-ISP vulnerability contradicting the gigabit Wi-Fi Value Proposition."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose two targeted Business Canvas revisions (naming exact Canvas blocks) that smooth peak vs. off-peak demand AND reduce summer losses, stating the expected financial or capacity effect of each.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes peak/off-peak pricing revision naming exact Canvas blocks (e.g., Revenue Streams & Customer Relationships: introduce dynamic/time-of-day pricing—$11/hr during peak 10 a.m.–2 p.m. and $6.50/hr off-peak, or off-peak-only student passes—shifting price-sensitive students out of peak interview hours and raising midday contribution per pod-hour)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a summer-segment or failover revision naming exact Canvas blocks (e.g., Customer Segments & Channels: market summer corporate remote-worker day passes, telehealth/podcast booths, and visiting interns through downtown employers/LinkedIn to lift summer utilization above the 840-hr break-even; plus Key Partners/Resources: add a low-cost 5G cellular failover router)."
+                    }
+                  ],
+                  "answer": "Revision 1 (Revenue Streams & Customer Relationships): Introduce peak/off-peak tiered pricing ($11/hr during 10 a.m.–2 p.m., $6.50/hr before 10 a.m. and after 4 p.m.) so budget-minded students shift study hours off-peak while interview clients pay higher peak margins—eliminating the 160-hour midday crunch without buying new pods. Revision 2 (Customer Segments & Channels): Partner with downtown hotels, co-working employers, and podcast creators during June–August to sell summer remote-work and recording-booth passes, offsetting student departure and closing the −$1,590/month summer deficit.",
+                  "steps": [
+                    "Use time-of-day pricing (Revenue Streams) to balance midday capacity and boost margin.",
+                    "Add non-student summer segments (Customer Segments/Channels) to cover fixed $6,300 lease overhead year-round."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-fr-business-canvas-validation-f2"
+              ]
+            },
+            {
+              "id": "bpf-fr-business-canvas-validation-fr3",
+              "type": "BCV",
+              "prompt": "Notice: Liminal's sample Business Canvas briefs and Business Canvas Validation practice prompts are for independent exam preparation only and do not replace a student's own course-completed Business Canvas Project or satisfy official AP Course Audit requirements.\n\nReview the sample Business Model Canvas for LocalHarvest Farm-to-Cafeteria Box alongside the founders' district-procurement and financial validation data:\n\n| Validation Exhibit | Finding |\n| --- | --- |\n| Monthly fixed costs (cold-storage hub, 2 refrigerated trucks, drivers) | $11,200 / month |\n| 40-lb produce crate: price & variable cost | $38 / crate; $22 / crate variable |\n| Pre-cut salad pack add-on: price & variable cost | $14 / pack; $8 / pack variable |\n| School-year monthly target | 900 produce crates + 200 pre-cut salad packs |\n| Working-capital timing discovery | School districts require Net-60 invoice payment terms (60 days after delivery), whereas county farms require cash settlement within 7 days of harvest |\n| Procurement & compliance note | Public school districts require third-party GAP food-safety audits and pause cafeteria produce orders completely during July–August |",
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate (i) the monthly break-even number of 40-lb produce crates alone (ignoring salad packs), and (ii) projected monthly operating profit during the school year at 900 crates plus 200 pre-cut salad packs. Show all work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes crate contribution margin = $38 − $22 = $16/crate and crate-only break-even = $11,200 / $16 = 700 crates/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes school-year monthly profit = (900 × $16) + (200 × $6) − $11,200 = $14,400 + $1,200 − $11,200 = $4,400/month."
+                    }
+                  ],
+                  "answer": "(i) Crate-only break-even is 700 crates/month ($11,200 / $16). (ii) School-year monthly operating profit (900 crates + 200 salad packs) is $4,400/month.",
+                  "steps": [
+                    "Crate CM = $38 − $22 = $16; Salad CM = $14 − $8 = $6 → Crate BEQ = $11,200 / $16 = 700 crates.",
+                    "Monthly profit = (900 × $16) + (200 × $6) − $11,200 = $15,600 − $11,200 = $4,400."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Quantify the working-capital cash crunch exposed by the payment-timing discovery: at full target volume (900 crates + 200 salad packs per month), calculate (i) total accrual Accounts Receivable built up over the first 60 days (2 months) before the school district's first check arrives, and (ii) total cash LocalHarvest must pay out to county farms for produce alone during those 2 months (plus 2 months of fixed overhead).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes monthly revenue = (900 × $38) + (200 × $14) = $34,200 + $2,800 = $37,000/month → 2 months of unpaid Accounts Receivable = $74,000."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes 2 months of cash produce outflows to farms = 2 × [(900 × $22) + (200 × $8)] = 2 × ($19,800 + $1,600) = 2 × $21,400 = $42,800."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Adds 2 months of fixed overhead ($22,400) to show LocalHarvest needs roughly $65,200 in upfront working capital ($42,800 produce + $22,400 fixed) despite being profitable on paper ($4,400/mo NI)."
+                    }
+                  ],
+                  "answer": "Over the first 60 days, LocalHarvest books $74,000 in unpaid Accounts Receivable ($37,000/month × 2) while paying out $42,800 in cash to farms ($21,400/month × 2) plus $22,400 in fixed hub/truck costs—requiring $65,200 of working-capital cash on hand even though the income statement shows $4,400/month profit.",
+                  "steps": [
+                    "Monthly revenue = (900 × $38) + (200 × $14) = $37,000 → 60-day AR = $74,000.",
+                    "Monthly produce cost = (900 × $22) + (200 × $8) = $21,400 → 2-month farm cash outflow = $42,800.",
+                    "Total 2-month operating cash need before first check clears = $42,800 + $22,400 = $65,200."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify two distinct operational or compliance gaps in LocalHarvest's Canvas highlighted by the procurement notes (beyond Net-60 cash timing) and explain their impact on the business model.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the July–August school shutdown exposure: K–12 cafeterias halt orders for 2 months during peak summer harvest while $11,200/month fixed warehouse/truck costs keep draining $22,400."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the GAP food-safety audit / cold-chain compliance barrier: all 12 partner farms and LocalHarvest's packing hub must maintain audited food-safety standards, adding audit fees and qualification delays before public schools can legally award bids."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links both gaps to revenue continuity, qualification feasibility, or Cost Structure."
+                    }
+                  ],
+                  "answer": "First, K–12 school cafeterias stop ordering during July and August—precisely when local farms harvest peak crops—leaving LocalHarvest exposed to $22,400 in uncovered fixed warehouse/truck overhead unless year-round buyers fill the gap. Second, GAP food-safety certification across 12 small county farms is costly and slow; if key farms fail audits, LocalHarvest cannot bid on district contracts or deliver its 'harvested-yesterday' Value Proposition.",
+                  "steps": [
+                    "Flag the 2-month summer school pause clashing with peak farm supply and $11,200/month fixed costs.",
+                    "Flag GAP certification and cold-chain liability across 12 independent farms."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose two coordinated Business Canvas revisions (naming exact Canvas blocks) that resolve BOTH the 60-day working-capital gap and the July–August revenue drop.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a working-capital financing/terms revision naming exact Canvas blocks (e.g., Key Resources & Key Partners: secure a $75,000 revolving working-capital line of credit backed by municipal receivables or negotiate Net-30 terms with the district and Net-21 terms with the farm co-op)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a summer-segment revision naming exact Canvas blocks (e.g., Customer Segments & Channels: expand year-round hospital kitchens, corporate cafeterias, and summer CSA/camp boxes so July–August peak produce generates revenue covering the $11,200/month fixed hub costs)."
+                    }
+                  ],
+                  "answer": "Revision 1 (Key Resources & Key Partners): Establish a $75,000 revolving bank line of credit (backed by creditworthy public-school receivables) and negotiate Net-21 settlement with the county farm co-op to bridge the 60-day AR timing gap safely. Revision 2 (Customer Segments & Revenue Streams): Grow year-round regional hospital kitchens (already noted as a secondary segment) and add July–August summer camp and employer CSA farm boxes so peak summer harvest fully covers the $11,200/month fixed warehouse and truck overhead.",
+                  "steps": [
+                    "Bridge Net-60 AR vs. Net-7 farm pay via a receivables credit line or adjusted terms (Key Resources/Partners).",
+                    "Fill July–August idle capacity using year-round hospital kitchens and summer CSA boxes (Customer Segments/Revenue Streams)."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-fr-business-canvas-validation-f3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

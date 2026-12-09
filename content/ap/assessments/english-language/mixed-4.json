@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Reading and Writing practice",
+  "author": "elang-mixed-author",
+  "directions": "This timed mixed set contains 18 multiple-choice questions spanning all four AP® English Language skill categories (9 Reading questions and 9 Writing questions) in 24 minutes. No calculator is allowed. Record raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elang-mixed-4-s1",
+      "title": "Passage 1: John Muir, The Mountains of California (1894), Chapter X: 'A Wind-Storm in the Forests'",
+      "text": "Context: Naturalist John Muir describes the ecological and sensory force of mountain wind-storms sweeping through California's Sierra Nevada conifer forests.\n\nThe mountain winds, like the dew and rain, sunshine and snow, are measured and bestowed with love on the forests to develop their strength and beauty. However restricted the scope of other forest influences, that of the winds is universal. The snow bends and trims the upper forests every winter, the lightning strikes a single tree here and there, while avalanches mow down thousands at a swoop as a gardener trims out a bed of flowers. But the winds go to every tree, fingering every leaf and branch and furrowed bole; not one is forgotten; the Mountain Pine towering with outstretched arms on the rugged buttresses of the icy peaks, the lowliest and most retiring tenant of the dells; they seek and find them all, caressing them tenderly, bending them in lusty exercise, stimulating their growth, plucking off a leaf or limb as required, or removing an entire tree or grove, now whispering and cooing through the branches like a sleepy child, now roaring like the ocean; the winds blessing the forests, the forests the winds, with ineffable beauty and harmony as the sure result.\n\nAfter one has seen pines six feet in diameter bending like grasses before a mountain gale, and ever and anon some giant falling with a crash that shakes the hills, it seems astonishing that any, save the lowest thickset trees, could ever have found a period sufficiently stormless to establish themselves; or, once established, that they should not, sooner or later, have been blown down. But when the storm is over, and we behold the same forests tranquil again, towering fresh and unscathed in erect majesty, and consider what centuries of storms have fallen upon them since they were first planted,—hail, to break the tender seedlings; lightning, to scorch and shatter; snow, winds, and avalanches, to crush and overwhelm,—while the manifest result of all this wild storm-culture is the glorious perfection we behold; then faith in Nature’s forestry is established, and we cease to deplore the violence of her most destructive gales, or of any other storm-implement whatsoever.\n\nThere is always something deeply exciting, not only in the sounds of winds in the woods, which exert more or less influence over every mind, but in their varied waterlike flow as manifested by the movements of the trees, especially those of the conifers. By no other trees are they rendered so extensively and impressively visible, not even by the lordly tropic palms or tree-ferns responsive to the gentlest breeze. The waving of a forest of the giant Sequoias is indescribably impressive and sublime, but the pines seem to me the best interpreters of winds. They are mighty waving goldenrods, ever in tune, singing and writing wind-music all their long century lives. Little, however, of this noble tree-waving and tree-music will you see or hear in the strictly alpine portion of the forests. The burly Juniper, whose girth sometimes more than equals its height, is about as rigid as the rocks on which it grows. The slender lash-like sprays of the Dwarf Pine stream out in wavering ripples, but the tallest and slenderest are far too unyielding to wave even in the heaviest gales. They only shake in quick, short vibrations. The Hemlock Spruce, however, and the Mountain Pine, and some of the tallest thickets of the Two-leaved species bow in storms with considerable scope and gracefulness. But it is only in the lower and middle zones that the meeting of winds and woods is to be seen in all its grandeur."
+    },
+    {
+      "id": "elang-mixed-4-s2",
+      "title": "Passage 2: Draft Analytical Essay on Regional Culinary Fermentation (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of an analytical essay examining traditional regional fermentation in an era of industrial refrigeration.\n\n[1] Long before electric compressors hummed inside kitchen refrigerators, cooks across every continent preserved perishable harvests by recruiting invisible microbial partners. [2] Lacto-fermented Korean kimchi, West African fermented locust beans, Andean chuño, and Alpine raw-milk cheeses transformed fleeting summer abundance into nutrient-rich winter staples. [3] Industrial cold chains and sterile stainless-steel packaging vastly expanded global food distribution during the twentieth century, reducing seasonal famine and cutting spoilage dramatically. [4] Yet standardizing groceries for maximum shelf stability often meant pasteurizing away the complex living microbial cultures that once lent regional foods both distinctive flavor and gut-supporting diversity. [5] Modern food microbiologists studying traditional clay crocks and wooden cheese vats have discovered intricate ecosystems of lactic-acid bacteria and wild yeasts adapted over centuries to specific local temperatures and minerals. [6] When a small creamery replaces seasoned spruce aging boards with bleached plastic shelves to satisfy uniform factory templates, subtle aromatic complexity disappears almost overnight. [7] Critics occasionally dismiss renewed interest in sourdough starters and stoneware cabbage crocks as nostalgic culinary fashion reserved for affluent urban kitchens. [8] That caricature overlooks how millions of working households worldwide still rely on inexpensive salt-brine fermentation to extend garden produce with zero electricity. [9] In addition, regional agricultural colleges are partnering with home fermenters to document endangered heirloom starter cultures before rural generational knowledge fades. [10] Because fermentation requires careful hygiene and reliable salt ratios—improperly sealed low-acid jars risk bacterial spoilage—clear public extension guides remain essential alongside cultural revival. [11] Preserving living culinary traditions ultimately reminds modern eaters that food safety need not mean ecological sterility: flavor, nutrition, and stewardship often thrive in partnership with the microbial world."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Read each passage carefully and select the single best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elang-mixed-4-mc01",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In the opening sentence of Passage 1, Muir's assertion that mountain winds are 'measured and bestowed with love on the forests to develop their strength and beauty' immediately signals a perspective that views storms as",
+              "choices": [
+                "nurturing, purposeful forces essential to forest vitality rather than mere destruction",
+                "chaotic disasters foresters must block with walls",
+                "unpredictable coastal weather anomalies rarely reaching California's high mountain peaks",
+                "economic nuisances that lower commercial lumber harvests across western logging districts"
+              ],
+              "key": "A",
+              "rationale": "Framing fierce gales as 'bestowed with love' to cultivate 'strength and beauty' overturns conventional fear of storms right from the first sentence.",
+              "distractorNotes": {
+                "B": "Muir celebrates rather than fears mountain storms and proposes no windbreaks.",
+                "C": "He stresses that wind's influence across the forests is 'universal,' not anomalous.",
+                "D": "Commercial lumber harvests are never mentioned anywhere in the excerpt."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc02",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "In paragraph 1, why does Muir contrast winter snow, lightning, and avalanches with the mountain winds?",
+              "choices": [
+                "To prove that avalanches cause less structural damage to seedlings than gentle spring breezes",
+                "To organize a chronological weather calendar spanning January through December",
+                "To argue inductively that high-altitude snowpacks prevent lightning from striking pine trunks",
+                "To emphasize wind's universal reach across every single tree compared with localized forces"
+              ],
+              "key": "D",
+              "rationale": "Showing that snow hits upper slopes, lightning strikes isolated trunks, and avalanches clear patches sharpens the contrast: 'But the winds go to every tree... not one is forgotten.'",
+              "distractorNotes": {
+                "A": "Muir notes avalanches 'mow down thousands at a swoop,' far more violent than spring breezes.",
+                "C": "No causal claim linking snowpacks to preventing lightning appears in paragraph 1.",
+                "B": "The paragraph classifies natural agents by geographic reach, not calendar sequence."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc03",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "Near the end of paragraph 1, Muir describes winds 'now whispering and cooing through the branches like a sleepy child, now roaring like the ocean.' This paired simile primarily highlights",
+              "choices": [
+                "an ironic jab at travelers who exaggerate the volume of mountain gusts",
+                "Muir's nostalgic longing to return to crowded Atlantic seaport cities",
+                "the startling dynamic range of wind from tender intimacy to sublime power",
+                "a scientific measurement comparing woodland acoustics against tidal waves"
+              ],
+              "key": "C",
+              "rationale": "Juxtaposing a 'sleepy child' beside 'the ocean' within balanced 'now... now...' clauses captures both wind's gentle caress and its awe-inspiring force.",
+              "distractorNotes": {
+                "B": "Muir expresses rapture in the Sierra woods, not longing for coastal cities.",
+                "A": "His tone is earnest and ecstatic, not ironic toward travelers.",
+                "D": "The pairing is poetic imagery rather than a quantitative acoustic comparison."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc04",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "In paragraph 2, Muir begins by noting that after watching 'pines six feet in diameter bending like grasses... and some giant falling with a crash,' it 'seems astonishing' that tall forests survive at all. What rhetorical purpose does this opening serve?",
+              "choices": [
+                "It voices a skeptic's natural alarm so the post-storm calm persuades more deeply.",
+                "It admits paragraph 1 ignored real storm destruction.",
+                "It urges readers to avoid camping beneath tall pines during California's dry summer months.",
+                "It proves that thickset alpine shrubs outlive mature Sierra conifers by several centuries."
+              ],
+              "key": "A",
+              "rationale": "Acknowledging the visceral shock of falling six-foot giants validates skeptical readers' instincts before pivoting ('But when the storm is over...') to establish 'faith in Nature's forestry.'",
+              "distractorNotes": {
+                "B": "Muir already noted in paragraph 1 that winds remove 'an entire tree or grove'; paragraph 2 deepens rather than retracts that vision.",
+                "C": "Camping safety advice never appears in Passage 1.",
+                "D": "Lifespan comparisons between shrubs and conifers are never made."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc05",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "By coining the phrase 'wild storm-culture' and invoking 'faith in Nature's forestry' in paragraph 2, Muir reframes destructive gales through diction associated with",
+              "choices": [
+                "reckless military sieges laying waste to defenseless mountain valleys",
+                "arbitrary geological accidents devoid of ecological order",
+                "mechanical industrial sawmills processing uniform wooden planks",
+                "intentional cultivation and stewardship perfecting the woodland"
+              ],
+              "key": "D",
+              "rationale": "Words like 'culture' (cultivation), 'forestry,' and 'faith' recast violent gales as skilled husbandry that prunes and strengthens the woodland into 'glorious perfection.'",
+              "distractorNotes": {
+                "A": "Although he cites fierce forces (hail, lightning, avalanches), the reframing terms 'culture' and 'forestry' reject mere devastation.",
+                "C": "Sawmills and lumber processing never appear in the passage.",
+                "B": "Muir insists storms yield 'glorious perfection' and harmony, rejecting arbitrary chaos."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc06",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "In paragraph 3, calling pines 'mighty waving goldenrods, ever in tune, singing and writing wind-music all their long century lives' merges botanical and musical imagery primarily to",
+              "choices": [
+                "suggest that Sierra conifers bloom with bright yellow wildflowers during autumn storms",
+                "portray towering pines as supple instruments translating wind into visible art",
+                "argue Sequoias sound louder than alpine pines",
+                "show that rigid Juniper trunks vibrate more musically than slender lower-zone conifers"
+              ],
+              "key": "B",
+              "rationale": "Comparing massive pines to swaying goldenrods and century-long musicians makes invisible air currents feel vividly choreographed, flexible, and lyrical.",
+              "distractorNotes": {
+                "A": "'Goldenrods' is a metaphor for supple swaying grace, not literal yellow blossoms on pines.",
+                "C": "Muir explicitly names pines—not Sequoias—as 'the best interpreters of winds.'",
+                "D": "Muir notes the burly Juniper is 'rigid as the rocks' and yields little waving or tree-music."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc07",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "How does the second half of paragraph 3 ('Little, however, of this noble tree-waving... But it is only in the lower and middle zones...') refine Muir's claim about forest wind-music?",
+              "choices": [
+                "It contradicts paragraph 1 by claiming alpine winds never reach the highest rocky peaks.",
+                "It qualifies his claim by contrasting rigid summit trees with supple lower zones.",
+                "It shifts attention away from California's Sierra Nevada toward tropical palm islands.",
+                "It concludes that Hemlock Spruce and Mountain Pine cannot survive heavy winter gales."
+              ],
+              "key": "B",
+              "rationale": "Contrastive transitions ('Little, however...', 'But it is only...') add observational precision—showing readers exactly which elevation zones display sweeping grace versus stiff vibration.",
+              "distractorNotes": {
+                "A": "Summit peaks experience 'the heaviest gales'; it is the rigid trees that resist sweeping motion.",
+                "C": "Tropic palms appear briefly in one comparison earlier in paragraph 3 before returning strictly to Sierra species.",
+                "D": "Muir states both Hemlock Spruce and Mountain Pine 'bow in storms with considerable scope and gracefulness.'"
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc08",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "Which statement best describes Muir's primary purpose in Passage 1?",
+              "choices": [
+                "To reframe mountain storms from dreaded ruin into harmonious ecological artistry",
+                "To teach amateur hikers practical shelter-building skills during sudden Sierra blizzards",
+                "To lobby state lawmakers to outlaw logging of tropical palms and coastal redwoods",
+                "To catalogue exact botanical soil acidity ranges required by alpine Juniper roots"
+              ],
+              "key": "A",
+              "rationale": "Across all three paragraphs, Muir moves readers from fearing 'destructive gales' to beholding storms with reverence as vital, musical forest cultivation.",
+              "distractorNotes": {
+                "B": "No hiking survival or shelter instructions appear in the excerpt.",
+                "C": "No logging legislation or coastal redwoods are discussed here.",
+                "D": "Soil acidity measurements never appear in the passage."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc09",
+              "stimulusId": "elang-mixed-4-s1",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "In paragraph 1, Muir closes with the chiasmus-like echo 'the winds blessing the forests, the forests the winds, with ineffable beauty and harmony as the sure result.' This syntactic mirroring reinforces his view that",
+              "choices": [
+                "woodlands suffer passively whenever mountain storms sweep down from snowy peaks",
+                "alpine trees grow taller only after storms strip away every lower branch",
+                "winds and forests share a mutual, reciprocal exchange rather than violence",
+                "human foresters must imitate mountain windstorms by clearing old groves mechanically"
+              ],
+              "key": "C",
+              "rationale": "Reversing subject and object ('winds blessing forests, forests [blessing] winds') embodies reciprocity right inside the sentence's grammar.",
+              "distractorNotes": {
+                "A": "Giving 'the forests' reciprocal agency directly rejects viewing them as passive victims.",
+                "B": "The closing clause celebrates mutual harmony rather than making a literal height-growth rule.",
+                "D": "Human mechanical clearing is never advocated anywhere in the passage."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc10",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Why does the writer list 'Lacto-fermented Korean kimchi, West African fermented locust beans, Andean chuño, and Alpine raw-milk cheeses' in sentence [2] of Passage 2?",
+              "choices": [
+                "To prove fermentation started solely in mountains",
+                "To critique European food regulations restricting imported fermented condiments",
+                "To argue that raw-milk cheeses preserve nutrients more effectively than vegetable brines",
+                "To ground sentence [1]'s global claim in diverse culinary examples across four continents"
+              ],
+              "key": "D",
+              "rationale": "Naming four distinct regional staples across Asia, Africa, South America, and Europe immediately substantiates 'across every continent' with concrete cultural breadth.",
+              "distractorNotes": {
+                "A": "West African locust beans and Korean kimchi come from diverse lowlands and coastal regions, not solely mountains.",
+                "C": "The four items are presented as equal regional exemplars, not ranked by nutrition.",
+                "B": "European import regulations are never mentioned in the draft."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc11",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "How do sentences [3] and [4] work together to establish a nuanced stance on industrial refrigeration and packaging?",
+              "choices": [
+                "They recommend dismantling stainless-steel food packaging plants across North America immediately.",
+                "They argue that electric cold chains caused twentieth-century global food shortages to worsen sharply.",
+                "They credit cold chains for curbing famine before exposing pasteurization's lost diversity.",
+                "They claim that industrial refrigeration eliminated traditional fermented dishes from Asia and Africa completely."
+              ],
+              "key": "C",
+              "rationale": "Crediting cold chains fairly for curbing famine and spoilage ([3]) before pivoting via 'Yet' ([4]) establishes a credible, balanced critique rather than romantic anti-modernism.",
+              "distractorNotes": {
+                "B": "Sentence [3] explicitly states cold chains reduced seasonal famine and spoilage dramatically.",
+                "A": "Dismantling modern food plants is never advocated anywhere in the draft.",
+                "D": "Sentence [8] explicitly affirms millions of households worldwide still practice fermentation daily."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc12",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "What role does sentence [6] ('When a small creamery replaces seasoned spruce aging boards with bleached plastic shelves...') serve right after sentence [5]?",
+              "choices": [
+                "It contradicts sentence [5] by proving wild yeasts survive equally well on bleached plastic.",
+                "It supplies a concrete cause-and-effect illustration of losing local microbial ecosystems.",
+                "It introduces a fiscal audit calculating the retail price of imported spruce lumber.",
+                "It shifts the draft's focus toward industrial forestry and timber conservation."
+              ],
+              "key": "B",
+              "rationale": "Sentence [5] describes microbial ecosystems inhabiting wood vats and crocks; sentence [6] dramatizes what happens practically when sterile plastic displaces seasoned spruce.",
+              "distractorNotes": {
+                "A": "Sentence [6] confirms the loss ('subtle aromatic complexity disappears almost overnight') rather than contradicting [5].",
+                "C": "No lumber prices or fiscal audits appear in sentence [6].",
+                "D": "Spruce boards serve as a concrete microbial habitat example, not a timber-conservation tangent."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc13",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In sentences [7] and [8], how does the writer dismantle critics who dismiss fermentation as 'nostalgic culinary fashion reserved for affluent urban kitchens'?",
+              "choices": [
+                "By noting that urban gourmet restaurants generate substantial local sales-tax revenue",
+                "By calling it a 'caricature' and citing working households relying on salt brining",
+                "By conceding that traditional salt-brining costs too much for families outside major cities",
+                "By arguing sourdough tastes better than factory bread"
+              ],
+              "key": "B",
+              "rationale": "Reframing critics' class stereotype as a 'caricature' and grounding fermentation in everyday global working-class resilience directly undermines the 'affluent fashion' dismissal.",
+              "distractorNotes": {
+                "A": "Restaurant tax revenue is never mentioned in the draft.",
+                "C": "Sentence [8] calls salt-brine fermentation 'inexpensive' and electricity-free, the exact opposite.",
+                "D": "Personal taste comparisons with commercial sliced bread are not the rebuttal offered."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc14",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.4.RHETORICAL_PUNCTUATION_MODIFIERS"
+              ],
+              "prompt": "In sentence [10], what purpose do the paired em-dashes around 'improperly sealed low-acid jars risk bacterial spoilage' serve?",
+              "choices": [
+                "They separate a joke from a bibliography.",
+                "They repair a comma splice linking two contrasting claims about salt prices.",
+                "They spotlight a concrete safety risk justifying public extension guides.",
+                "They signal that food-safety risks are negligible enough to omit in the final revision."
+              ],
+              "key": "C",
+              "rationale": "Spotlighting the concrete bacterial hazard inside em-dashes shows responsible scientific candor and makes the call for public extension guides immediately compelling.",
+              "distractorNotes": {
+                "A": "Nothing in sentence [10] is humorous or bibliographic.",
+                "B": "No comma splice or salt-pricing contrast appears in sentence [10].",
+                "D": "Em-dashes highlight the safety warning rather than minimizing it."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc15",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "The writer wants to insert the following sentence into Passage 2: 'Far from representing a luxury hobby, these household techniques protect rural nutrition whenever power grids falter or harvest gluts overwhelm local markets.' Where does it fit most cohesively?",
+              "choices": [
+                "Before sentence [1], to open the essay with modern power-grid engineering failures",
+                "After sentence [8], reinforcing the rebuttal to the 'affluent fashion' caricature",
+                "Immediately after sentence [3], to show how stainless-steel packaging protects rural markets",
+                "After sentence [11], to introduce a new policy argument about electrical utility rates"
+              ],
+              "key": "B",
+              "rationale": "'Far from representing a luxury hobby, these household techniques' echoes sentence [7]'s 'affluent urban' critique and sentence [8]'s working-household brining seamlessly.",
+              "distractorNotes": {
+                "A": "'These household techniques' has no antecedent before sentence [1].",
+                "C": "Sentence [3] discusses industrial cold chains, not household brining techniques.",
+                "D": "Appending it after sentence [11] undercuts the closing epigram and breaks its link to sentence [8]."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc16",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.4.GRAMMAR_MECHANICS_REVISION"
+              ],
+              "prompt": "Suppose the writer wants to revise sentence [9] for tighter active phrasing without changing its meaning. Which edit works best?",
+              "choices": [
+                "Regional agricultural colleges also partner with home fermenters to archive endangered heirloom starters before generational knowledge disappears.",
+                "Also, in addition to partnering, endangered heirloom starters are archived by home fermenters before colleges lose rural knowledge.",
+                "Regional colleges, partnering with home fermenters, endangered heirloom starters are being archived before rural knowledge fades away.",
+                "Agricultural colleges now mandate that rural cooks surrender heirloom starters to university cold-storage vaults."
+              ],
+              "key": "A",
+              "rationale": "Replacing 'In addition... are partnering with... to document' with 'also partner... to archive' tightens verb force while preserving every stakeholder and nuance.",
+              "distractorNotes": {
+                "B": "Stacks redundant transitions ('Also, in addition') and reverses who holds the rural knowledge.",
+                "C": "Introduces a dangling modifier and broken syntax ('Regional colleges... starters are being archived').",
+                "D": "Distorts voluntary partnership into a coercive mandate ('surrender')."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc17",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "Why is sentence [11] an effective concluding sentence for Passage 2?",
+              "choices": [
+                "It synthesizes safety, flavor, and microbial ecology into a memorable reframing without merely recapping earlier examples.",
+                "It lists kimchi, chuño, and spruce cheese boards one final time so readers recall all regional foods.",
+                "It introduces an unrelated debate over taxing ultraprocessed restaurant meals.",
+                "It abandons the caution in sentence [10] by claiming fermentation carries no hygiene requirements."
+              ],
+              "key": "A",
+              "rationale": "Contrasting genuine 'food safety' against 'ecological sterility' via a clean colon aphorism unifies the whole essay's tension between modern safety and living culinary diversity.",
+              "distractorNotes": {
+                "B": "Sentence [11] deliberately avoids repeating the regional food list from sentence [2].",
+                "C": "Restaurant taxes are never introduced anywhere in the draft.",
+                "D": "It explicitly affirms 'food safety' rather than dismissing sentence [10]'s hygiene guidance."
+              }
+            },
+            {
+              "id": "elang-mixed-4-mc18",
+              "stimulusId": "elang-mixed-4-s2",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In sentence [1], calling bacteria and wild yeasts 'invisible microbial partners' rather than 'microscopic spoilage agents' immediately establishes a tone that frames microbes as",
+              "choices": [
+                "industrial hazards that modern pasteurization must eradicate completely",
+                "scientific curiosities studied strictly inside university biology labs",
+                "unpredictable contaminants tolerated only before stainless steel existed",
+                "collaborative allies essential to human culinary craft and preservation"
+              ],
+              "key": "D",
+              "rationale": "Choosing 'recruiting... partners' casts microorganisms as skilled collaborators rather than germs to be feared—priming the reader for sentence [11]'s final call for partnership.",
+              "distractorNotes": {
+                "A": "'Partners' directly opposes framing microbes as hazards to eradicate.",
+                "C": "Sentence [5] and [11] treat microbial ecosystems as enduring assets, not outdated compromises.",
+                "B": "Sentence [1] situates microbes inside everyday home kitchens across continents, not solely labs."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

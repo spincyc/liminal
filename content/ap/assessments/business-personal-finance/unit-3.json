@@ -1,0 +1,500 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Personal Saving & Borrowing and Business Finance & Accounting",
+  "author": "bpf-author",
+  "directions": "This Unit 3 practice test has two sections: Section I contains 15 four-choice multiple-choice questions (25 minutes), and Section II contains 1 Business and Personal Finance Case Analysis free-response question worth 8 raw points (25 minutes; 50 minutes total). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted on both sections. No external formula sheet is provided. Show all financial formulas and intermediate steps clearly on free-response parts. Results are raw points for practice only and are not converted to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-u3-f1",
+      "alt": "Dual-curve savings growth graph of a $5,000 deposit at 6% annual rate over 0 to 20 years, with Account Balance from $0 to $18k on the vertical axis. The solid annual compounding curve rises steeply through $9.0k at Year 10 to $16,036 at Year 20, while the dashed simple interest line rises linearly through $8.0k at Year 10 to $11,000 at Year 20.",
+      "caption": "Twenty-year balance growth of $5,000 at 6% annual compound versus simple interest."
+    },
+    {
+      "id": "bpf-u3-f2",
+      "alt": "Bar chart comparing total interest paid on an $18,000 auto loan at 6% APR with vertical axis from $0 to $3,500: the 36-month term bar ($547.59/month) reaches $1,713, and the 60-month term bar ($347.99/month) reaches $2,879.",
+      "caption": "Total interest paid on an $18,000 auto loan at 6% APR across two loan terms."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-u3-s1",
+      "title": "Savings Compounding Comparison ($5,000 Deposit at 6%)",
+      "text": "Devon deposits $5,000 into a long-term savings goal earning 6% per year. The graph compares annual compounding against simple interest over 20 years.",
+      "figureIds": [
+        "bpf-u3-f1"
+      ]
+    },
+    {
+      "id": "bpf-u3-s2",
+      "title": "Auto Loan Repayment & Household Debt Profile",
+      "text": "Priya earns $4,500 per month in gross income and plans to finance an $18,000 reliable commuter car at 6.0% APR. Her existing recurring monthly debt obligations are a $252 student loan payment and a $120 minimum credit card payment. The chart compares total interest paid under 36-month versus 60-month loan terms.",
+      "figureIds": [
+        "bpf-u3-f2"
+      ]
+    },
+    {
+      "id": "bpf-u3-s3",
+      "title": "Maplewood Bakery — Annual Income Statement & Year-End Balance Sheet",
+      "text": "Review Maplewood Bakery's summary financial statements for the fiscal year just ended:\n\n| Income Statement Line | Amount ($) | Balance Sheet Line | Amount ($) |\n| --- | --- | --- | --- |\n| Total Revenue | $400,000 | Cash | $28,000 |\n| Cost of Goods Sold (COGS) | $220,000 | Accounts Receivable | $42,000 |\n| Operating Expenses (incl. $18,000 depreciation) | $116,000 | Inventory | $30,000 |\n| Interest Expense | $14,000 | Bakery Equipment (net) | $180,000 |\n| Income Tax Expense | $10,000 | Accounts Payable | $35,000 |\n| | | Short-Term Bank Note | $15,000 |\n| | | Long-Term Equipment Loan | $110,000 |"
+    },
+    {
+      "id": "bpf-u3-s4",
+      "title": "Maplewood Bakery — Working Capital & Capital Expansion Proposal",
+      "text": "During the year, Maplewood Bakery's Accounts Receivable grew by $24,000 (as wholesale cafe accounts took 45 days to pay), Inventory grew by $10,000, and Accounts Payable rose by $6,000. Management is now weighing a $100,000 expansion funded either via a new 8% bank term loan or by selling 25% common equity to a local angel investor."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Select the best answer (A–D) for each question. Only a four-function calculator is permitted (scientific and graphing calculators are not allowed).",
+          "items": [
+            {
+              "id": "bpf-u3-mc01",
+              "prompt": "Based on the $5,000 savings growth chart at 6% annual interest, approximately how much MORE total interest does annual compounding earn than simple interest after 20 years?",
+              "choices": [
+                "$5,036",
+                "$6,000",
+                "$11,036",
+                "$16,036"
+              ],
+              "key": "A",
+              "rationale": "After 20 years, annual compounding reaches $5,000(1.06)^20 ≈ $16,036 while simple interest reaches $5,000(1 + 0.06 × 20) = $11,000. The compounding advantage is $16,036 − $11,000 = $5,036.",
+              "distractorNotes": {
+                "B": "Reports the total simple interest earned over 20 years ($11,000 − $5,000) rather than the extra compounding advantage.",
+                "C": "Reports total compound interest earned ($16,036 − $5,000) without subtracting the $6,000 earned under simple interest.",
+                "D": "States the entire ending compound balance instead of the difference between compound and simple endings."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-u3-s1"
+            },
+            {
+              "id": "bpf-u3-mc02",
+              "prompt": "If Devon places his $5,000 into a high-yield savings account advertising a 6.00% APR compounded monthly instead of annually, what is the account's Annual Percentage Yield (APY), rounded to two decimal places? (Reference factors: (1.015)^4 ≈ 1.06136; (1.005)^12 ≈ 1.06168; (1.06)^2 ≈ 1.12360.)",
+              "choices": [
+                "6.17%",
+                "6.24%",
+                "6.50%",
+                "7.20%"
+              ],
+              "key": "A",
+              "rationale": "With monthly compounding, APY = (1 + 0.06/12)^12 − 1 = (1.005)^12 − 1 ≈ 0.061678, or 6.17%.",
+              "distractorNotes": {
+                "B": "Overstates monthly compounding by applying a rough linear markup instead of computing (1 + 0.06/12)^12 − 1.",
+                "C": "Adds the 0.50% monthly periodic rate directly onto 6.00% instead of compounding (1.005)^12 − 1.",
+                "D": "Multiplies 6.00% by 1.2 instead of compounding 0.50% across 12 monthly periods."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING",
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-u3-s1"
+            },
+            {
+              "id": "bpf-u3-mc03",
+              "prompt": "Why does the vertical gap between the compound-interest curve and the simple-interest line widen noticeably faster between Year 10 and Year 20 than between Year 0 and Year 10?",
+              "choices": [
+                "Compound accounts skip income taxation during the second decade whereas simple interest accounts double tax withholding",
+                "Banks automatically increase the stated annual interest rate above 6% after a deposit remains open for ten years",
+                "Simple interest stops paying any return after Year 10 while compound accounts continue adding fixed dollar sums",
+                "Compound interest earns 6% on both original principal and accumulated prior interest, creating exponential growth"
+              ],
+              "key": "D",
+              "rationale": "Simple interest adds a constant $300/year (6% of $5,000), whereas compound interest applies 6% to an ever-larger balance that includes previously earned interest.",
+              "distractorNotes": {
+                "A": "The graph compares pre-tax mathematical interest formulas, not differing tax treatments between decades.",
+                "B": "The stated annual rate remains fixed at 6% throughout all 20 years; the larger base drives faster dollar growth.",
+                "C": "Simple interest continues adding $300 every year through Year 20, whereas compound interest adds increasing dollar amounts."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-u3-s1"
+            },
+            {
+              "id": "bpf-u3-mc04",
+              "prompt": "According to the auto-loan interest bar chart, how much extra total interest does Priya pay if she chooses the 60-month term instead of the 36-month term?",
+              "choices": [
+                "$199.60",
+                "$1,166",
+                "$1,713",
+                "$2,879"
+              ],
+              "key": "B",
+              "rationale": "Total interest is $2,879 over 60 months versus $1,713 over 36 months, so stretching the term costs $2,879 − $1,713 = $1,166 in additional interest.",
+              "distractorNotes": {
+                "A": "Represents the monthly payment difference ($547.59 − $347.99), not the total interest difference over the loan life.",
+                "C": "States the total interest paid on the 36-month loan rather than the extra interest added by extending to 60 months.",
+                "D": "States the entire 60-month interest total without subtracting the $1,713 interest incurred under the 36-month term."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-u3-s2"
+            },
+            {
+              "id": "bpf-u3-mc05",
+              "prompt": "If Priya selects the 60-month auto loan ($348/month rounded) alongside her $252 student loan and $120 credit card minimum payments, what is her monthly debt-to-income (DTI) ratio based on her $4,500 gross monthly income?",
+              "choices": [
+                "7.7%",
+                "13.3%",
+                "16.0%",
+                "20.4%"
+              ],
+              "key": "C",
+              "rationale": "Total monthly debt obligations = $348 + $252 + $120 = $720. Dividing by gross monthly income ($4,500) yields DTI = $720 / $4,500 = 0.16, or 16.0%.",
+              "distractorNotes": {
+                "A": "Includes only the $348 auto payment ($348 / $4,500) and omits her student loan and credit card minimum payments.",
+                "B": "Includes the auto and student loans ($600 / $4,500) while omitting the $120 recurring credit card minimum payment.",
+                "D": "Uses the higher 36-month auto payment ($548 + $252 + $120 = $920 / $4,500) instead of the 60-month payment."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT",
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-u3-s2"
+            },
+            {
+              "id": "bpf-u3-mc06",
+              "prompt": "Which personal-credit action will most directly improve Priya's FICO credit score before she applies for the auto loan?",
+              "choices": [
+                "Submitting six separate auto-loan applications spread across six consecutive months to compare rates",
+                "Closing her oldest no-fee credit card immediately to shorten her active credit history length",
+                "Paying bills on time and keeping card balances under 10% of credit limits",
+                "Carrying a small unpaid balance past the due date so lenders observe recurring monthly interest charges"
+              ],
+              "key": "C",
+              "rationale": "Payment history (35%) and credit utilization (30%) are the two heaviest credit-score drivers; paying on time and reducing card utilization directly boosts creditworthiness.",
+              "distractorNotes": {
+                "A": "Multiple hard credit inquiries spread across months lower a score, whereas rate-shopping inquiries within a short window bundle together.",
+                "B": "Closing an oldest card shrinks available credit (raising utilization) and eventually lowers average account age.",
+                "D": "Carrying a balance and paying interest does not help a credit score; paying the statement balance in full builds spotless payment history."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-u3-s2"
+            },
+            {
+              "id": "bpf-u3-mc07",
+              "prompt": "During Month 1 of Priya's $18,000 auto loan at 6.0% APR under the 60-month term ($347.99 payment), how much of her first monthly payment goes toward interest versus principal reduction?",
+              "choices": [
+                "$257.99 to interest and $90.00 to principal",
+                "$47.99 to interest and $300.00 to principal",
+                "$108.00 to interest and $239.99 to principal",
+                "$90.00 to interest and $257.99 to principal"
+              ],
+              "key": "D",
+              "rationale": "Monthly interest rate = 6.0% / 12 = 0.5%. Month 1 interest = $18,000 × 0.005 = $90.00. The remainder of the $347.99 payment ($257.99) reduces principal.",
+              "distractorNotes": {
+                "A": "Reverses the interest and principal portions; monthly interest at 0.5% on $18,000 is $90.00, leaving $257.99 for principal.",
+                "B": "Assumes principal is paid in flat $300 chunks ($18,000 / 60), ignoring standard amortization where interest is 0.5% of balance.",
+                "C": "Applies a 0.6% monthly rate instead of 6.0% / 12 = 0.5% per month to the $18,000 initial balance."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-u3-s2"
+            },
+            {
+              "id": "bpf-u3-mc08",
+              "prompt": "From Maplewood Bakery's income statement, what are the bakery's Gross Profit Margin and Net Profit Margin?",
+              "choices": [
+                "55.0% gross profit margin and 16.0% net profit margin",
+                "45.0% gross profit margin and 10.0% net profit margin",
+                "45.0% gross profit margin and 16.0% net profit margin",
+                "81.8% gross profit margin and 22.2% net profit margin"
+              ],
+              "key": "B",
+              "rationale": "Gross Profit = $400,000 − $220,000 = $180,000 → Gross Margin = $180,000 / $400,000 = 45.0%. Net Income = $180,000 − $116,000 − $14,000 − $10,000 = $40,000 → Net Margin = $40,000 / $400,000 = 10.0%.",
+              "distractorNotes": {
+                "A": "Uses COGS/Revenue (55%) as gross margin and Operating Income/Revenue (16%) before interest and taxes as net margin.",
+                "C": "Computes gross margin correctly but stops at operating profit ($64,000) without deducting interest ($14,000) and taxes ($10,000).",
+                "D": "Divides gross profit by COGS ($180k / $220k) and net income by gross profit ($40k / $180k) instead of dividing both by revenue."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-u3-s3"
+            },
+            {
+              "id": "bpf-u3-mc09",
+              "prompt": "Using the fundamental accounting identity (Assets = Liabilities + Owner's Equity) and Maplewood Bakery's year-end balance sheet, what is Total Owner's Equity?",
+              "choices": [
+                "$120,000",
+                "$160,000",
+                "$230,000",
+                "$280,000"
+              ],
+              "key": "A",
+              "rationale": "Total Assets = $28k + $42k + $30k + $180k = $280,000. Total Liabilities = $35k + $15k + $110k = $160,000. Owner's Equity = $280,000 − $160,000 = $120,000.",
+              "distractorNotes": {
+                "B": "Reports Total Liabilities ($35,000 + $15,000 + $110,000) rather than subtracting liabilities from Total Assets.",
+                "C": "Subtracts only Current Liabilities ($50,000) from Total Assets ($280,000) and ignores the $110,000 long-term loan.",
+                "D": "Reports Total Assets without subtracting Maplewood Bakery's $160,000 in current and long-term liabilities."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-u3-s3"
+            },
+            {
+              "id": "bpf-u3-mc10",
+              "prompt": "What are Maplewood Bakery's Current Ratio and Net Working Capital at year-end?",
+              "choices": [
+                "Current ratio of 2.86 and working capital of $65,000",
+                "Current ratio of 1.75 and working capital of $120,000",
+                "Current ratio of 2.00 and working capital of $50,000",
+                "Current ratio of 1.40 and working capital of $20,000"
+              ],
+              "key": "C",
+              "rationale": "Current Assets = Cash ($28k) + AR ($42k) + Inventory ($30k) = $100,000. Current Liabilities = AP ($35k) + Short-Term Note ($15k) = $50,000. Current Ratio = $100k / $50k = 2.00; Working Capital = $100k − $50k = $50,000.",
+              "distractorNotes": {
+                "A": "Excludes the $15,000 short-term bank note from Current Liabilities, understating short-term obligations.",
+                "B": "Divides Total Assets by Total Liabilities ($280k / $160k = 1.75) instead of Current Assets by Current Liabilities.",
+                "D": "Omits $30,000 in inventory from Current Assets (computing the quick ratio instead of the current ratio)."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-u3-s3"
+            },
+            {
+              "id": "bpf-u3-mc11",
+              "prompt": "What is Maplewood Bakery's Debt-to-Equity ratio, and what is its Return on Equity (ROE)?",
+              "choices": [
+                "Debt-to-Equity of 0.57 and ROE of 25.0%",
+                "Debt-to-Equity of 0.92 and ROE of 33.3%",
+                "Debt-to-Equity of 1.33 and ROE of 14.3%",
+                "Debt-to-Equity of 1.33 and ROE of 33.3%"
+              ],
+              "key": "D",
+              "rationale": "Debt-to-Equity = Total Liabilities / Owner's Equity = $160,000 / $120,000 = 1.33. ROE = Net Income / Owner's Equity = $40,000 / $120,000 = 33.3%.",
+              "distractorNotes": {
+                "A": "Divides Total Liabilities by Total Assets (57%) and Net Income by Total Liabilities (25%) instead of Owner's Equity.",
+                "B": "Includes only long-term debt ($110k / $120k) in total liabilities rather than all liabilities ($160k / $120k).",
+                "C": "Computes Return on Assets ($40,000 / $280,000 = 14.3%) rather than Return on Equity ($40,000 / $120,000)."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-u3-s3"
+            },
+            {
+              "id": "bpf-u3-mc12",
+              "prompt": "Under accrual accounting, Maplewood Bakery delivered $12,000 of pastries to a corporate catering client on December 28 and received payment on January 14. How is that transaction recorded on December 31?",
+              "choices": [
+                "Recognized as $12,000 revenue on this year's income statement and $12,000 Accounts Receivable on the balance sheet",
+                "Deferred entirely until January because accrual accounting never records revenue prior to bank cash deposit",
+                "Recorded immediately as $12,000 in Cash and $12,000 in Deferred Revenue liability on December 31",
+                "Recorded solely as a $12,000 increase in Inventory until the corporate client clears the January invoice"
+              ],
+              "key": "A",
+              "rationale": "Accrual accounting recognizes revenue when goods are delivered (December 28), creating an Accounts Receivable asset until cash settles in January.",
+              "distractorNotes": {
+                "B": "Waiting for cash collection describes cash-basis accounting; accrual accounting recognizes revenue when earned upon delivery.",
+                "C": "No cash was collected by December 31, and deferred revenue applies only when cash arrives before goods are delivered.",
+                "D": "Once delivered, the pastries leave Inventory into COGS and become earned revenue backed by Accounts Receivable."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-u3-s3"
+            },
+            {
+              "id": "bpf-u3-mc13",
+              "prompt": "Starting from Maplewood Bakery's $40,000 Net Income and adding back $18,000 of non-cash depreciation, what was Maplewood Bakery's Operating Cash Flow after accounting for the year's working-capital changes (AR +$24,000, Inventory +$10,000, AP +$6,000)?",
+              "choices": [
+                "$12,000",
+                "$30,000",
+                "$58,000",
+                "$86,000"
+              ],
+              "key": "B",
+              "rationale": "Operating Cash Flow = Net Income ($40k) + Depreciation ($18k) − ΔAR ($24k) − ΔInventory ($10k) + ΔAP ($6k) = $30,000.",
+              "distractorNotes": {
+                "A": "Forgets to add back the $18,000 non-cash depreciation expense when reconciling Net Income to Operating Cash Flow.",
+                "C": "Adds depreciation ($40k + $18k) but ignores the $28,000 net cash tied up by rising receivables and inventory.",
+                "D": "Adds increases in AR and Inventory instead of subtracting them; growing current assets consume cash."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-u3-s4"
+            },
+            {
+              "id": "bpf-u3-mc14",
+              "prompt": "Why was Maplewood Bakery's Operating Cash Flow ($30,000) lower than its Net Income ($40,000) despite adding back $18,000 in non-cash depreciation?",
+              "choices": [
+                "Accounts Payable rose by $6,000, which immediately forced Maplewood to pay suppliers $6,000 ahead of schedule",
+                "Rising Accounts Receivable and Inventory absorbed $34,000 in cash",
+                "Depreciation is a cash outflow deducted twice on the cash-flow statement whenever ovens age",
+                "Net income excludes bakery payroll and utility costs until those expenses appear on the balance sheet"
+              ],
+              "key": "B",
+              "rationale": "Profitable ventures still suffer cash squeezes when customers take 45 days to pay (raising AR) and stock builds up faster than supplier credit expands.",
+              "distractorNotes": {
+                "A": "Rising Accounts Payable conserves cash because the bakery delayed cash outflows to its suppliers.",
+                "C": "Depreciation is a non-cash expense that is added back to Net Income rather than deducted again.",
+                "D": "Accrual Net Income already deducts operating payroll and utility expenses incurred during the fiscal year."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-u3-s4"
+            },
+            {
+              "id": "bpf-u3-mc15",
+              "prompt": "When comparing the $100,000 8% bank term loan against selling 25% equity to an angel investor, which trade-off accurately distinguishes the two capital sources?",
+              "choices": [
+                "Equity financing always costs less over ten years for fast-growing firms because angel investors never share future profits",
+                "The loan eliminates financial solvency risk completely, while equity requires fixed monthly dividend checks even during losses",
+                "Debt keeps full ownership with fixed repayments; equity avoids fixed payments",
+                "The bank loan immediately increases Owner's Equity on the balance sheet while reducing the Debt-to-Equity ratio below 1.0"
+              ],
+              "key": "C",
+              "rationale": "Debt preserves founder ownership and yields tax-deductible interest at the cost of fixed repayment risk; equity dilutes ownership permanently in exchange for flexible cash obligations.",
+              "distractorNotes": {
+                "A": "Selling 25% of a fast-growing business can become far costlier than an 8% loan because equity holders claim 25% of all future earnings.",
+                "B": "Debt increases solvency risk via required payments, whereas common equity carries no legally mandatory monthly cash payouts.",
+                "D": "Borrowing $100,000 raises Liabilities and Cash equally, leaving Owner's Equity unchanged and raising Debt-to-Equity."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-u3-s4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Case Analysis (Calculator allowed)",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Answer all parts of the Case Analysis question clearly, showing every formula setup and justifying recommendations with exhibit ratios.",
+          "items": [
+            {
+              "id": "bpf-u3-fr1",
+              "type": "CASE",
+              "prompt": "Maya runs RidgeLine Outdoor Rentals (an LLC) while also managing her personal finances. She wants to finish building a 6-month personal emergency fund before taking on expansion financing for RidgeLine.\n\n| Maya's Personal Budget Snapshot | Amount | RidgeLine Year-End Financial Summary | Amount |\n| --- | --- | --- | --- |\n| Monthly essential living expenses | $2,600 | Annual Revenue | $250,000 |\n| Current high-yield emergency savings | $9,100 | Cost of Goods Sold (COGS) | $150,000 |\n| Monthly transfer into emergency fund | $650 | Operating Expenses | $65,000 |\n| | | Interest Expense | $5,000 |\n| | | Income Tax Expense | $6,000 |\n| | | Current Assets / Current Liabilities | $60,000 / $48,000 |\n| | | Total Assets / Total Liabilities | $200,000 / $120,000 |",
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Maya's 6-month personal emergency-fund target, her remaining dollar shortfall, and how many months it will take to close that gap at $650/month (ignoring interest earned during those months).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates 6-month target = 6 × $2,600 = $15,600 and remaining shortfall = $15,600 − $9,100 = $6,500."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates time to reach target = $6,500 / $650 = 10 months."
+                    }
+                  ],
+                  "answer": "Maya's 6-month emergency fund target is $15,600, leaving a $6,500 shortfall that takes 10 months to fill at $650/month.",
+                  "steps": [
+                    "Target emergency fund = 6 × $2,600 = $15,600.",
+                    "Shortfall = $15,600 − $9,100 = $6,500.",
+                    "Months required = $6,500 / $650 = 10 months."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Compute RidgeLine's (i) Net Income, (ii) Net Profit Margin, and (iii) Total Owner's Equity. Show all work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Net Income = $250,000 − $150,000 − $65,000 − $5,000 − $6,000 = $24,000 and Net Profit Margin = $24,000 / $250,000 = 9.6%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Owner's Equity = Total Assets − Total Liabilities = $200,000 − $120,000 = $80,000."
+                    }
+                  ],
+                  "answer": "RidgeLine's Net Income is $24,000, Net Profit Margin is 9.6%, and Total Owner's Equity is $80,000.",
+                  "steps": [
+                    "Gross Profit = $250,000 − $150,000 = $100,000.",
+                    "Net Income = $100,000 − $65,000 − $5,000 − $6,000 = $24,000; Net Profit Margin = $24,000 / $250,000 = 9.6%.",
+                    "Owner's Equity = $200,000 − $120,000 = $80,000."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate RidgeLine's (i) Current Ratio, (ii) Debt-to-Equity Ratio, and (iii) Return on Equity (ROE), and state what the Current Ratio indicates about RidgeLine's short-term liquidity.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Current Ratio = $60,000 / $48,000 = 1.25, Debt-to-Equity = $120,000 / $80,000 = 1.50, and ROE = $24,000 / $80,000 = 30.0%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Interprets the 1.25 Current Ratio accurately: current assets exceed current liabilities by $12,000 (able to meet immediate bills, though a modest liquidity cushion below a 1.5–2.0 comfort buffer for a seasonal rental business)."
+                    }
+                  ],
+                  "answer": "Current Ratio = 1.25; Debt-to-Equity = 1.50; ROE = 30.0%. A Current Ratio of 1.25 shows RidgeLine can cover its $48,000 in short-term obligations with $12,000 of working capital to spare, though the cushion is thin if rental demand dips seasonally.",
+                  "steps": [
+                    "Current Ratio = $60,000 / $48,000 = 1.25 (Working Capital = $12,000).",
+                    "Debt-to-Equity = $120,000 / $80,000 = 1.50.",
+                    "ROE = $24,000 / $80,000 = 30.0%."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "RidgeLine needs $50,000 for new mountain bikes and kayaks. A bank offers a $50,000 loan at 8% annual interest ($4,000 Year 1 interest), while a local partner offers $50,000 cash for a 25% ownership stake. Recommend one financing option using RidgeLine's current leverage (Debt-to-Equity) and liquidity cushion.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Makes a clear recommendation (either equity or debt) backed by quantitative impact on leverage or earnings—for example, noting debt would push Total Liabilities to $170,000 and Debt-to-Equity to 2.125 while straining the thin 1.25 current ratio, OR noting equity gives away 25% of a high-ROE (30%) business forever."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Weighs the opposite option's core trade-off accurately (equity dilutes ownership and shares upside; debt preserves 100% ownership and tax-deductible interest but adds fixed repayment risk during slow seasons)."
+                    }
+                  ],
+                  "answer": "Accepting the $50,000 equity partner is the safer recommendation right now (though debt is also defensible if cash flows are highly stable). Taking another $50,000 loan raises Total Liabilities from $120,000 to $170,000, pushing Debt-to-Equity from 1.50 to 2.125 and adding mandatory principal and $4,000 annual interest onto a modest 1.25 current ratio. Equity strengthens the balance sheet (lowering Debt-to-Equity to $120k / $130k = 0.92) and avoids fixed debt service in off-peak months, though Maya accepts permanently sharing 25% of RidgeLine's strong 30% ROE profits.",
+                  "steps": [
+                    "Check post-loan leverage: Liabilities $170,000 / Equity $80,000 = 2.125 D/E plus $4,000/yr interest and principal repayments.",
+                    "Check post-equity leverage: Liabilities $120,000 / Equity $130,000 = 0.92 D/E with zero required monthly payouts, trading away 25% ownership."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

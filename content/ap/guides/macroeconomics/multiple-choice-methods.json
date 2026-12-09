@@ -1,0 +1,114 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Solving five-choice macroeconomics multiple-choice questions",
+  "author": "mac-author",
+  "summary": "How to navigate five-option (A–E) AP® Macroeconomics questions accurately at 70 seconds per question: thumbnail scratch-paper graphs, two-dimension elimination matrices, ample-vs-limited reserve flags, and avoiding classic nominal/real and multiplier traps.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "graph-first",
+      "title": "Draw a five-second thumbnail graph before reading choices A–E",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Macroeconomics multiple-choice distractors are built systematically from predictable chain-reversal mistakes (shifting demand instead of supply, appreciating instead of depreciating, moving along instead of shifting). Reading all five options before locking in your own direction invites second-guessing. Instead, sketch a miniature two-line graph in the margin first."
+        },
+        {
+          "type": "rule",
+          "title": "The two-column elimination split for dual-outcome questions",
+          "text": "Many five-choice macro questions ask for two outcomes at once (for example, 'What happens to real interest rates and net exports?'). Solve the easier variable FIRST to eliminate 2–3 choices immediately, then solve the second variable to pick cleanly among the survivors.",
+          "conditions": [
+            "Always check whether a question asks for the SHORT-RUN or LONG-RUN outcome before sketching.",
+            "Always verify whether the central bank operates with AMPLE RESERVES (administered IORB/discount rate) or LIMITED RESERVES (open-market operations/reserve ratio)."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "High-frequency AP® Macroeconomics five-choice traps and quick checks.",
+          "head": [
+            "Stem cue",
+            "Classic distractor trap",
+            "Fast verification check"
+          ],
+          "rows": [
+            [
+              "Household deposits cash into checking",
+              "Multiplying the whole deposit by 1/rr to get ΔM1",
+              "Initial cash was already in M1! Subtract required reserves first: max ΔM1 = excess reserves × (1/rr)."
+            ],
+            [
+              "Central bank buys bonds from a bank",
+              "Subtracting required reserves from the bond purchase",
+              "No deposit liability rose yet! 100% of the bond purchase becomes excess reserves: max ΔM1 = purchase × (1/rr)."
+            ],
+            [
+              "Ample reserves + small OMO",
+              "Claiming a small bond sale raises the policy rate",
+              "Supply sits on the flat IORB floor; only raising/lowering IORB & discount rate moves the policy rate."
+            ],
+            [
+              "Tax cut vs. spending increase",
+              "Using 1/(1 − MPC) for a lump-sum tax cut",
+              "Tax multiplier is −MPC/(1 − MPC), always 1 smaller in magnitude than the spending multiplier."
+            ],
+            [
+              "Input vs. output comparative advantage",
+              "Dividing the wrong way in an hours-per-unit table",
+              "Output table: OC(X) = Other / X. Input table (hours): OC(X) = X / Other."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-checks",
+      "title": "Self-checks on rapid five-choice diagnosis",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "mac-multiple-choice-methods-c1",
+          "prompt": "A question asks: 'In an economy with ample reserves, what happens to the policy rate and aggregate demand if the central bank conducts a small open-market sale of bonds while keeping IORB and the discount rate unchanged?' State your prediction before looking at choices, and name the exact trap designed to catch hasty readers.",
+          "hint": "Picture where vertical reserve supply intersects the demand for reserves curve under ample reserves.",
+          "answer": "Both the policy rate and aggregate demand remain UNCHANGED. The trap is applying limited-reserves intuition (bond sale → MS left → i ↑ → AD left) to an ample-reserves economy operating on the horizontal IORB floor.",
+          "steps": [
+            "Flag the regime keyword: 'ample reserves.'",
+            "On the reserve-market floor, a small leftward shift of S_R stays on the flat IORB line, leaving the policy rate fixed at IORB.",
+            "With the policy rate unchanged, borrowing rates and AD stay unchanged."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-multiple-choice-methods-c2",
+          "prompt": "Suppose a question presents a two-country table listing 'Labor hours needed to produce 1 ton of steel or 1 ton of rice.' How do you prevent inverting the opportunity-cost fraction under time pressure?",
+          "hint": "Ask: 'If I spend H_steel hours making 1 ton of steel, how many tons of rice could those exact same H_steel hours have produced?'",
+          "answer": "Use the input rule IOU ('Input: Other Under'): OC(1 steel) = Hours_steel / Hours_rice. For example, if steel takes 8 hours and rice takes 4 hours, those 8 hours could have produced 8 / 4 = 2 tons of rice.",
+          "steps": [
+            "Check table units first: units per day = OUTPUT table (Other Over); hours per unit = INPUT table (Other Under).",
+            "Verify with plain logic: a good taking twice as many hours costs 2 units of the faster good."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice 20 interleaved MC items in Mixed set 1 (23 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practice banking and reserve-market MC in Mixed set 2 (23 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Core graphs and formulas reference guide",
+              "ref": "guide:key-graphs-and-formulas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

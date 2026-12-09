@@ -1,0 +1,153 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "cybersecurity-author",
+  "summary": "Structure, timing, unit weights, and practical pacing checkpoints for the inaugural May 2027 AP® Cybersecurity Exam, including when pacing tactics fail.",
+  "minutes": 15,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "May 2027 exam structure",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The inaugural May 2027 AP® Cybersecurity Exam lasts 2 hours 10 minutes (130 minutes) across two sections delivered digitally in College Board's Bluebook application. No calculator or external reference sheet is supplied; all logs, ACLs, permission tables, and policies appear inside question stimuli."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Cybersecurity Exam structure. Source: College Board's AP® Cybersecurity exam pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Exam share"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "60 four-option (A–D)",
+              "80",
+              "None",
+              "70%"
+            ],
+            [
+              "Section II: Device Security Analysis",
+              "1 multi-source FR",
+              "50",
+              "None",
+              "30%"
+            ],
+            [
+              "Total exam",
+              "60 MC + 1 FR",
+              "130",
+              "None",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Five-unit multiple-choice weighting. Source: College Board's AP® Cybersecurity course overview page, checked 2026-12-09.",
+          "head": [
+            "Unit",
+            "Focus",
+            "MC weight",
+            "Liminal 60-MC count"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Introduction to Security",
+              "15–20%",
+              "10"
+            ],
+            [
+              "Unit 2",
+              "Securing Spaces",
+              "10–15%",
+              "8"
+            ],
+            [
+              "Unit 3",
+              "Securing Networks",
+              "20–30%",
+              "15"
+            ],
+            [
+              "Unit 4",
+              "Securing Devices",
+              "20–25%",
+              "14"
+            ],
+            [
+              "Unit 5",
+              "Securing Applications and Data",
+              "20–25%",
+              "13"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Practice tallies report raw points only",
+          "text": "Liminal scores Section I out of 60 raw points and Section II out of 12 practice points for self-diagnosis. Raw points are never converted into scaled AP® exam scores."
+        },
+        {
+          "type": "check",
+          "id": "cyb-exam-format-c1",
+          "prompt": "Verify each May 2027 format fact: (a) total exam duration, (b) calculator policy, and (c) which two units carry the heaviest multiple-choice weights.",
+          "hint": "Check both tables above for timing, policy, and percentage bands.",
+          "answer": "(a) Total exam duration is 2 hours 10 minutes (130 minutes): 80 minutes for Section I (60 multiple-choice questions, 70% weight) and 50 minutes for Section II (1 Device Security Analysis free-response question, 30% weight). (b) No calculator is allowed on either section, and no separate reference sheet is provided. (c) Unit 3 (Securing Networks, 20–30%) carries the heaviest multiple-choice weight, followed by Units 4 (Securing Devices, 20–25%) and 5 (Securing Applications and Data, 20–25%), which tie for the next-heaviest band.",
+          "steps": [
+            "Understanding section weights (70% MC, 30% DSA) and unit proportions focuses study time on high-weight network, device, and application security skills without relying on prohibited aids."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and failure modes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I averages 80 seconds per question across 60 items. Aim to pass Question 20 by minute 26, Question 40 by minute 52, and leave 6–8 minutes at the end for flagged multi-artifact items. On Section II (50 minutes), spend roughly 10 minutes mapping the packet, 32 minutes drafting evidence-backed parts, and 8 minutes verifying policy citations."
+        },
+        {
+          "type": "trap",
+          "text": "Spending four minutes rereading one dense ACL or log stimulus during Pass 1 while leaving easy conceptual items unanswered.",
+          "fix": "Flag slow trace items, record an initial best answer, and return during the final sweep so every question receives an answer."
+        },
+        {
+          "type": "list",
+          "items": [
+            "When fixed per-question timing fails: stimulus sets require upfront reading time, so judge pace across 15–20 question blocks rather than individual items.",
+            "Final week: prioritize light cold retrieval over full timed exams during the last four days."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Multiple-choice methods",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response writing guide",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

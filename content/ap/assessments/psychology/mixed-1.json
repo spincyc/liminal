@@ -1,0 +1,448 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Research, Neural Systems, Cognition, and Health",
+  "author": "psy-mixed-author",
+  "directions": "Timed cumulative practice set: 20 four-choice multiple-choice questions spanning all five AP® Psychology units (4 per unit) in 24 minutes (1.2 minutes per item, matching May 2027 Section I pace). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "psy-mixed-1-f1",
+      "alt": "Bar histogram of visual reaction times for n = 70 participants across bin midpoints 280 to 560 ms with counts: 280 ms (10), 320 ms (24), 360 ms (12), 400 ms (6), 440 ms (5), 480 ms (5), 520 ms (4), and 560 ms (4), showing a clear positive right skew with Mode = 320 ms, Median = 360 ms, and Mean = 373.1 ms.",
+      "caption": "Positively skewed distribution of visual reaction times (n = 70)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-mixed-1-s1",
+      "title": "Visual Reaction-Time Distribution Study",
+      "text": "Cognitive researchers recorded visual detection reaction times (in milliseconds) for 70 adult volunteers pressing a response key whenever a target light flashed. Grouped midpoint summary statistics appear above the histogram.",
+      "figureIds": [
+        "psy-mixed-1-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 interleaved questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-mixed-1-mc01",
+              "prompt": "In the positively skewed reaction-time histogram (n = 70), how many participants recorded a bin midpoint of 480 ms or slower?",
+              "choices": [
+                "5 participants",
+                "8 participants",
+                "13 participants",
+                "18 participants"
+              ],
+              "key": "C",
+              "rationale": "Adding frequencies at 480 ms (5), 520 ms (4), and 560 ms (4) yields 5 + 4 + 4 = 13 participants.",
+              "distractorNotes": {
+                "A": "Counts only the single 480 ms bin and omits the 520 ms and 560 ms bins in the upper tail.",
+                "B": "Adds only the 520 ms (4) and 560 ms (4) bins while overlooking the 5 participants in the 480 ms bin.",
+                "D": "Incorrectly includes the 5 participants from the 440 ms bin along with 480–560 ms."
+              },
+              "topics": [
+                "PSY.1.NERVOUS_ENDOCRINE_SYSTEMS"
+              ],
+              "stimulusId": "psy-mixed-1-s1"
+            },
+            {
+              "id": "psy-mixed-1-mc02",
+              "prompt": "Why does the mean reaction time (373.1 ms) lie to the right of the median (360 ms) and the mode (320 ms) in this visual reaction-time distribution?",
+              "choices": [
+                "Extreme slow values in the right tail pull the arithmetic mean upward",
+                "The median is always sensitive to outliers while the mean stays fixed",
+                "The mode must always exceed the arithmetic mean in cognitive timing trials",
+                "A sample size of 70 guarantees a symmetric bell-shaped normal distribution"
+              ],
+              "key": "A",
+              "rationale": "In positively (right-) skewed distributions, a tail of unusually high values inflates the mean while leaving the median and mode closer to the main cluster.",
+              "distractorNotes": {
+                "B": "The reverse is true: the mean is pulled strongly by extreme tail scores, whereas the median resists outliers.",
+                "C": "In a positively skewed distribution, the peak mode lies to the left of both the median and the mean.",
+                "D": "Reaction-time data are naturally bounded below by neural conduction speed and remain positively skewed even in large samples."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ],
+              "stimulusId": "psy-mixed-1-s1"
+            },
+            {
+              "id": "psy-mixed-1-mc03",
+              "prompt": "Which measure of central tendency best represents a 'typical' participant's reaction time in this skewed dataset without being distorted by the slow extreme outliers?",
+              "choices": [
+                "Arithmetic mean (373.1 ms)",
+                "Standard deviation",
+                "Median (360 ms)",
+                "Total range (280 ms)"
+              ],
+              "key": "C",
+              "rationale": "Because the median depends only on the middle rank order, it resists extreme outliers and best summarizes central tendency in skewed distributions.",
+              "distractorNotes": {
+                "A": "The mean is inflated upward by the slow right-hand tail of fatigued or distracted participants.",
+                "B": "Standard deviation quantifies average dispersion around the mean rather than a measure of central location.",
+                "D": "The range measures spread between minimum and maximum rather than central tendency."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ],
+              "stimulusId": "psy-mixed-1-s1"
+            },
+            {
+              "id": "psy-mixed-1-mc04",
+              "prompt": "A neurobiologist contrasts a drug that mimics dopamine directly at postsynaptic receptors with a drug that prevents dopamine from binding postsynaptic receptors. What are these two drug classes?",
+              "choices": [
+                "Antagonist and agonist, respectively",
+                "Myelinator and synaptic pruner",
+                "Afferent blocker and efferent releaser",
+                "Agonist and antagonist, respectively"
+              ],
+              "key": "D",
+              "rationale": "An agonist mimics or facilitates neurotransmitter signaling at receptors, whereas an antagonist occupies receptors without activating them to block natural signaling.",
+              "distractorNotes": {
+                "A": "Reverses the pharmacological definitions: mimicking is agonism and blocking receptor activation is antagonism.",
+                "B": "Myelination and pruning are structural developmental processes rather than receptor-level drug actions.",
+                "C": "Afferent and efferent describe sensory versus motor neural direction rather than receptor binding pharmacology."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc05",
+              "prompt": "When a person stares at a brightly lit theater screen after walking in from pitch darkness, the retina's cone photopigments adjust rapidly while pupils constrict. Which brain structure directly governs involuntary circadian alertness versus light-dark timing?",
+              "choices": [
+                "Cerebellar vermis behind the brainstem",
+                "Somatosensory cortex in the parietal lobe",
+                "Broca's area in the inferior frontal gyrus",
+                "Suprachiasmatic nucleus in the hypothalamus"
+              ],
+              "key": "D",
+              "rationale": "The hypothalamic suprachiasmatic nucleus (SCN) receives retinal light input and regulates pineal melatonin secretion to synchronize the circadian rhythm.",
+              "distractorNotes": {
+                "A": "The cerebellum governs motor balance and timing rather than 24-hour circadian sleep-wake rhythms.",
+                "B": "The somatosensory strip maps bodily touch and temperature rather than circadian light entrainment.",
+                "C": "Broca's area coordinates expressive speech production rather than biological clocks."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc06",
+              "prompt": "A neurology patient who underwent emergency resection of both hippocampi still remembers childhood vacations from 30 years ago clearly, yet cannot remember what she ate for lunch ten minutes earlier. Which condition describes this specific impairment?",
+              "choices": [
+                "Retrograde amnesia",
+                "Anterograde amnesia",
+                "Proactive lexical interference",
+                "Dissociative identity amnesia"
+              ],
+              "key": "B",
+              "rationale": "Bilateral hippocampal destruction prevents consolidating new explicit memories after injury (anterograde amnesia) while sparing older consolidated remote memories.",
+              "distractorNotes": {
+                "A": "Retrograde amnesia erases pre-injury memories while sparing new learning—the exact opposite of her intact childhood recall.",
+                "C": "Interference is mild competition among similar memories rather than complete loss of consolidating new events.",
+                "D": "Dissociative amnesia follows severe psychological trauma without surgical bilateral hippocampal loss."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION",
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc07",
+              "prompt": "On an intelligence test normally distributed with a mean of 100 and standard deviation of 15, approximately what percentage of people score BELOW 70?",
+              "choices": [
+                "2.3%",
+                "15.9%",
+                "34.1%",
+                "47.7%"
+              ],
+              "key": "A",
+              "rationale": "A score of 70 is exactly −2 SD below the mean (100 − 30 = 70). Since ~95.4% falls within ±2 SD, half of the remaining 4.6% (~2.3%) falls below 70.",
+              "distractorNotes": {
+                "B": "Corresponds to the lower tail below −1 SD (score of 85) rather than below −2 SD (score of 70).",
+                "C": "Covers the middle band between 85 and 100 rather than the extreme lower tail below 70.",
+                "D": "Covers the region between 70 and 100 rather than the tail strictly below 70."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc08",
+              "prompt": "A toddler who already knows the word 'dog' for her family's golden retriever visits a farm, points to a small sheep, and excitedly shouts 'Dog!' After her father explains that sheep have wool and say 'baa,' she creates a new separate category for sheep. In Piaget's theory, what two processes occurred in sequence?",
+              "choices": [
+                "Assimilation first, followed by accommodation",
+                "Conservation first, followed by egocentrism",
+                "Scaffolding first, followed by imprinting",
+                "Accommodation first, followed by assimilation"
+              ],
+              "key": "A",
+              "rationale": "Assimilation fits a new experience into an existing schema (calling a sheep 'dog'), while accommodation alters or builds a new schema to match reality.",
+              "distractorNotes": {
+                "B": "Conservation and egocentrism are developmental capacities/limitations rather than schema-updating mechanisms.",
+                "C": "Scaffolding is Vygotskian guided support and imprinting is avian bonding rather than Piaget's schema updates.",
+                "D": "Reverses Piaget's sequence: fitting the unfamiliar sheep into the existing dog schema is assimilation, and revising categories is accommodation."
+              },
+              "topics": [
+                "PSY.3.PHYSICAL_COGNITIVE_DEVELOPMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc09",
+              "prompt": "A restaurant manager checks employee cleanliness randomly between one and five times per week so staff never know which day an inspection will occur. Which partial reinforcement schedule keeps kitchen standards consistently high?",
+              "choices": [
+                "Fixed-ratio schedule",
+                "Continuous reinforcement schedule",
+                "Variable-interval schedule",
+                "Fixed-interval schedule"
+              ],
+              "key": "C",
+              "rationale": "Delivering reinforcement after unpredictable amounts of time have passed defines a variable-interval (VI) schedule, producing steady, consistent behavior.",
+              "distractorNotes": {
+                "A": "Fixed-ratio rewards depend on completing a fixed number of tasks rather than unpredictable elapsed clock intervals.",
+                "B": "Continuous schedules inspect and reward every single dish washed rather than checking at random weekly times.",
+                "D": "Fixed-interval inspections (such as every Friday at noon) invite slack effort early in the week and last-minute scrubbing."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc10",
+              "prompt": "In Bronfenbrenner's ecological systems model, how does the mesosystem differ from the microsystem?",
+              "choices": [
+                "The mesosystem connects two or more of the child's immediate microsystems",
+                "The mesosystem tracks major historical events and personal life transitions across decades",
+                "The mesosystem refers solely to inherited prenatal chromosomes inside the embryo",
+                "The mesosystem represents broad cultural laws and economic ideologies across a whole nation"
+              ],
+              "key": "A",
+              "rationale": "While microsystems are direct settings (home, school, peers), the mesosystem captures the connections among them—such as parent-teacher conferences linking home and school.",
+              "distractorNotes": {
+                "B": "Historical era and life-course timing belong to the chronosystem.",
+                "C": "Ecological systems model nested social environments surrounding the developing person rather than DNA sequences.",
+                "D": "Overarching cultural values and laws define the macrosystem rather than the mesosystem."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc11",
+              "prompt": "Which empirical evidence challenges the claim that humans learn all spoken language strictly through operant reinforcement from caregivers?",
+              "choices": [
+                "Children produce overregularizations like 'runned' that adults never model",
+                "Deaf infants exposed to sign language fail to develop manual babbling milestones",
+                "Adults can never learn a second language's vocabulary after age ten",
+                "Infants stop babbling immediately unless given food rewards after every consonant sound"
+              ],
+              "key": "A",
+              "rationale": "Overregularization errors ('runned', 'mouses') demonstrate rule-governed generative grammar acquisition rather than mere imitation of adult utterances.",
+              "distractorNotes": {
+                "B": "Deaf infants exposed to sign language exhibit manual babbling on the same developmental timetable as hearing infants.",
+                "C": "Adults routinely acquire large second-language vocabularies even though native-like accent acquisition becomes harder after childhood.",
+                "D": "Infants babble spontaneously across cultures even without tangible food rewards."
+              },
+              "topics": [
+                "PSY.3.LANGUAGE_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc12",
+              "prompt": "During a charity auction, a bidder silently doubts whether an antique vase is authentic yet raises her paddle solely because twenty well-dressed art dealers around her are bidding enthusiastically. What drives her bidding?",
+              "choices": [
+                "Deindividuation",
+                "Informational social influence",
+                "Just-world bias",
+                "Social loafing"
+              ],
+              "key": "B",
+              "rationale": "When uncertain about an objective fact (vase authenticity), relying on knowledgeable others as accurate evidence exemplifies informational social influence.",
+              "distractorNotes": {
+                "A": "Deindividuation erodes personal restraint in wild anonymous crowds rather than inferring object authenticity from experts.",
+                "C": "Just-world thinking assumes victims deserve misfortune rather than trusting dealers' appraisal of a vase.",
+                "D": "Social loafing reduces effort in collective pooled labor rather than following presumed experts during uncertainty."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc13",
+              "prompt": "A volunteer who initially feels indifferent toward recycling signs a tiny online petition favoring curbside composting. Two weeks later, when asked to spend Saturday distributing composting bins door to door, she agrees far more readily than neighbors who never signed the petition. Which technique worked?",
+              "choices": [
+                "Group polarization shift",
+                "Door-in-the-face concession",
+                "Fundamental attribution error",
+                "Foot-in-the-door phenomenon"
+              ],
+              "key": "D",
+              "rationale": "Agreeing to a small initial request (signing a petition) shifts self-perception toward being a helpful recycler, raising compliance with a later demanding request (foot-in-the-door).",
+              "distractorNotes": {
+                "A": "Group polarization occurs through like-minded group discussions rather than an individual escalating from a small to large favor.",
+                "B": "Door-in-the-face begins with an extreme request that is turned down before offering a smaller request.",
+                "C": "The fundamental attribution error explains others' actions internally rather than securing sequential compliance."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc14",
+              "prompt": "According to Self-Determination Theory (Deci & Ryan), which three innate psychological needs foster high intrinsic motivation and flourishing?",
+              "choices": [
+                "Alarm, resistance, and exhaustion",
+                "Id pleasure, ego reality, and superego guilt",
+                "Openness, conscientiousness, and agreeableness",
+                "Autonomy, competence, and relatedness"
+              ],
+              "key": "D",
+              "rationale": "Self-Determination Theory holds that intrinsic motivation thrives when environments support autonomy (choice), competence (mastery), and relatedness (meaningful social connection).",
+              "distractorNotes": {
+                "A": "These are the three physiological stages of Hans Selye's General Adaptation Syndrome.",
+                "B": "These three components belong to Freud's psychodynamic structural model of personality.",
+                "C": "These are three of the Big Five personality trait dimensions rather than Self-Determination Theory's motivational needs."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc15",
+              "prompt": "A team member with a strong internal locus of control misses a quarterly sales target. How is she most likely to respond compared with a coworker holding a strong external locus of control?",
+              "choices": [
+                "Conclude that market luck controls everything so extra preparation is pointless",
+                "Experience immediate learned helplessness and stop contacting prospective clients",
+                "Review her pitch strategy and practice client objections to improve next quarter",
+                "Blame horoscope timing and avoid tracking future sales metrics"
+              ],
+              "key": "C",
+              "rationale": "People with an internal locus of control view results as responsive to their own actions and skill, motivating active problem-focused adjustment after setbacks.",
+              "distractorNotes": {
+                "A": "Attributing outcomes entirely to uncontrollable luck characterizes an external locus of control.",
+                "B": "Internal locus of control buffers against learned helplessness by focusing on actionable effort.",
+                "D": "Superstitious fatalism reflects external rather than internal control expectations."
+              },
+              "topics": [
+                "PSY.4.PERSONALITY_THEORIES_TRAITS"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc16",
+              "prompt": "Which difference cleanly distinguishes Major Depressive Disorder from Persistent Depressive Disorder (Dysthymia)?",
+              "choices": [
+                "Persistent Depressive Disorder includes severe manic episodes lasting at least seven days",
+                "Persistent Depressive Disorder is milder but lasts at least two years",
+                "Major Depressive Disorder requires chronic auditory hallucinations and thought broadcasting",
+                "Major Depressive Disorder lasts strictly less than three days without impairing sleep"
+              ],
+              "key": "B",
+              "rationale": "Major Depressive Disorder features acute, severe episodes lasting ≥2 weeks, whereas Persistent Depressive Disorder involves chronic lower-grade depressed mood persisting ≥2 years in adults.",
+              "distractorNotes": {
+                "A": "Full manic episodes define Bipolar I disorder, not Persistent Depressive Disorder.",
+                "C": "Persistent hallucinations and delusions define schizophrenia spectrum disorders rather than unipolar depression.",
+                "D": "Major Depressive Disorder requires at least two full weeks of severe symptoms including sleep, energy, or mood disturbance."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc17",
+              "prompt": "Unlike psychodynamic insight therapies that focus on uncovering past unconscious conflicts, what is the primary focus of Aaron Beck's Cognitive Therapy?",
+              "choices": [
+                "Prescribing antipsychotic dopamine blockers as the sole therapeutic intervention",
+                "Identifying and testing distorted thoughts and present-day schemas",
+                "Using aversive nausea drugs to extinguish unwanted motor habits",
+                "Administering unconditional silence while clients interpret inkblots"
+              ],
+              "key": "B",
+              "rationale": "Cognitive therapy collaborates actively with clients to spot cognitive distortions (such as catastrophizing or all-or-nothing thinking) and test them empirically against reality.",
+              "distractorNotes": {
+                "A": "Cognitive therapy is a structured psychotherapy rather than a pharmacological prescription.",
+                "C": "Aversive pairing is a classical behavioral technique rather than Beck's cognitive restructuring.",
+                "D": "Cognitive therapy is structured, collaborative, and active rather than unstructured inkblot interpretation."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc18",
+              "prompt": "In a health-psychology trial testing a new mindfulness app for blood pressure, researchers randomly assign 100 hypertensive adults to the app or a wait-list control. Which variable is the independent variable and which is the dependent variable?",
+              "choices": [
+                "Blood pressure is the independent variable; random assignment is the dependent variable",
+                "Participant age is the independent variable; mindfulness hours are the confounding variable",
+                "App assignment is the independent variable; blood pressure is the dependent variable",
+                "Waitlist status is the dependent variable; hypertension diagnosis is the independent variable"
+              ],
+              "key": "C",
+              "rationale": "The experimenter actively manipulates group assignment (IV: mindfulness app vs. waitlist) and measures resulting blood pressure (DV).",
+              "distractorNotes": {
+                "A": "Reverses cause and outcome: researchers manipulate app assignment and measure blood pressure as the outcome.",
+                "B": "Age was not manipulated; the manipulated group assignment (app vs. waitlist) is the independent variable.",
+                "D": "All 100 participants started with hypertension; group assignment is the IV and measured blood pressure is the DV."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc19",
+              "prompt": "Which cortical lobe located behind the frontal lobe and above the temporal lobe houses the primary somatosensory cortex, processing touch, pain, temperature, and spatial body position?",
+              "choices": [
+                "Temporal lobe",
+                "Parietal lobe",
+                "Frontal lobe",
+                "Occipital lobe"
+              ],
+              "key": "B",
+              "rationale": "The parietal lobe lies immediately posterior to the central sulcus and houses the primary somatosensory cortex for touch and body awareness.",
+              "distractorNotes": {
+                "A": "The temporal lobe sits along the sides above the ears and processes hearing and spoken language comprehension.",
+                "C": "The frontal lobe controls executive planning and voluntary motor output (motor cortex), lying just in front of the somatosensory strip.",
+                "D": "The occipital lobe sits at the rear of the brain and processes visual information rather than somatic touch."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-mixed-1-mc20",
+              "prompt": "When a witness remembers a red sports car clearly after seeing a blue sedan—simply because an interviewer casually asked, 'How fast was the red car going?'—which cognitive vulnerability occurred?",
+              "choices": [
+                "Proactive semantic priming from childhood car toys",
+                "Retrograde hippocampal consolidation failure",
+                "Iconic persistence extending visual exposure for two weeks",
+                "Post-event misinformation distorting episodic reconstruction"
+              ],
+              "key": "D",
+              "rationale": "Memory is reconstructive: leading post-event wording can overwrite or blend with original details, producing the misinformation effect.",
+              "distractorNotes": {
+                "A": "The false color 'red' was specifically introduced AFTER the event by the leading interview question.",
+                "B": "The witness retained the event memory without neurological trauma; leading language altered the reconstructed detail.",
+                "C": "Iconic memory fades in under half a second and cannot implant false details days later."
+              },
+              "topics": [
+                "PSY.2.RETRIEVAL_FORGETTING_DISTORTION"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

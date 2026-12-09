@@ -1,0 +1,118 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response graphing, labeling, and explanation rules",
+  "author": "mic-guides-author",
+  "summary": "How to earn full raw points on AP® Microeconomics Long (10-point) and Short (5-point) free-response questions: exact axis and curve labels, directional shift arrows, profit/loss/DWL shading conventions, task-verb precision (Identify vs. Calculate vs. Explain), and consistency across linked subparts.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "graphing-conventions",
+      "title": "Non-negotiable graphing and labeling rules",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Free-response microeconomics rubrics award dedicated points for clean, unambiguous diagrams. An unlabeled axis, missing dashed guide line, or misdirected deadweight-loss triangle routinely forfeits points even when you know the economics."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Label EVERY axis specifically: Price ($) and Quantity (Q) for product markets; Wage (W) and Quantity of Labor (L) for factor markets; exact good names on both axes of a PPC.",
+            "Label EVERY curve with its exact symbol: D, S, MC, ATC, AVC, MR, D = MR = AR = P (competitive firm), S_L, MRC, MRP_L, MPB, MSB, MPC, MSC.",
+            "Use dashed lines to project EVERY key equilibrium intersection straight to both axes, and label the exact symbols requested by the prompt (P_1, Q_1, P_m, Q_m, W_m, L_m, Q_s).",
+            "Draw clear directional arrows whenever a curve shifts (S_1 → S_2 or D_1 → D_2) so graders instantly verify the before-and-after sequence.",
+            "Shade profit, loss, tax revenue, and DWL regions cleanly: profit/loss rectangles ALWAYS span from q = 0 to profit-maximizing q* between P and ATC(q*); DWL triangles ALWAYS point like an arrowhead toward the socially efficient quantity Q_s (or Q*)."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The DWL arrowhead rule",
+          "text": "On every tax, tariff, price-control, monopoly, monopsony, and externality graph, the tip of the deadweight-loss triangle MUST touch the socially efficient intersection (Q* or Q_s), while the flat vertical base sits at the actual distorted market quantity (Q_t, Q_m, or L_m).",
+          "conditions": [
+            "Negative externality (Q_m > Q_s): DWL points LEFT toward Q_s, vertical base at Q_m between MSC and MPB.",
+            "Positive externality or monopoly/monopsony (Q_m < Q_s): DWL points RIGHT toward Q_s, vertical base at Q_m."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "task-verbs",
+      "title": "Matching task verbs: Identify, Calculate, Draw, and Explain",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "What each AP® Microeconomics free-response task verb requires",
+          "head": [
+            "Task verb",
+            "What earns credit",
+            "Common point-losing mistake"
+          ],
+          "rows": [
+            [
+              "Identify / State",
+              "Direct concise answer (e.g., 'Increases', 'Q = 30', 'Low Fare').",
+              "Writing a rambling paragraph that contradicts your opening claim."
+            ],
+            [
+              "Calculate / Show your work",
+              "Formula setup + substituted numbers + final value with unit ($ or units).",
+              "Writing only a bare final number when the prompt asks you to show your work."
+            ],
+            [
+              "Draw a correctly labeled graph",
+              "Complete axes, curves, dashed equilibrium coordinates, arrows, and requested shading.",
+              "Forgetting to connect market P* horizontally to firm D = MR on side-by-side diagrams."
+            ],
+            [
+              "Explain / Justify",
+              "Explicit economic mechanism linking cause to effect (e.g., 'because MR > MC' or 'because $38 > $30 and $20 > $12').",
+              "Restating the question ('it decreases because it goes down') without citing the marginal rule or payoff comparison."
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Sample justification: Explain why a competitive firm earning a short-run economic loss at P = $18 should continue operating when AVC = $14 and ATC = $24.",
+          "text": "The firm should continue operating in the short run because market price ($18) exceeds average variable cost ($14). Operating generates revenue that covers all variable costs and contributes $4 per unit toward paying fixed costs, resulting in a smaller short-run loss than shutting down and losing total fixed cost."
+        },
+        {
+          "type": "trap",
+          "text": "Writing 'the firm earns no profit in the long run, so it exits' on a competitive or monopolistically competitive FR.",
+          "fix": "Distinguish economic profit from accounting profit: zero economic profit IS normal profit (TR covers all explicit and implicit costs), so firms stay in the industry and neither enter nor exit."
+        },
+        {
+          "type": "check",
+          "id": "mic-free-response-writing-c1",
+          "prompt": "A student sketches a negative production externality graph with MSC above MPC and shades a triangle whose vertical base sits at Q_s and whose point touches Q_m. Identify the graphing error and explain how to fix it.",
+          "hint": "Recall the DWL arrowhead rule: which quantity holds the triangle's tip, and which holds its vertical base?",
+          "answer": "The triangle is drawn backward. Because overproduction occurs between Q_s and Q_m where MSC > MSB, the vertical base must sit at Q_m (between MSC and MPB) and the tip must point LEFTWARD to the socially optimal intersection at Q_s.",
+          "steps": [
+            "Check vertical gap at Q_s: MSC = MSB there (vertical gap is zero, so Q_s is the triangle's vertex/tip).",
+            "Check vertical gap at Q_m: MSC > MPB by the per-unit external cost (the triangle's vertical base).",
+            "Shade the triangle pointing left toward Q_s."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop: Supply, Demand, Elasticity, and Welfare",
+              "ref": "guide:fr-supply-demand-and-elasticity"
+            },
+            {
+              "label": "Workshop: Cost Curves and Market Structures",
+              "ref": "guide:fr-cost-curves-and-market-structures"
+            },
+            {
+              "label": "Workshop: Factor Markets and Market Failure",
+              "ref": "guide:fr-factor-markets-and-market-failure"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

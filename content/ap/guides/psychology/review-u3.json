@@ -1,0 +1,220 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Development and Learning",
+  "author": "psy-review-author",
+  "summary": "A retrieval-first review of AP® Psychology Unit 3: prenatal and lifespan development, Piaget vs. Vygotsky, Ainsworth attachment and Baumrind parenting, Erikson and Marcia identity, language milestones, classical and operant conditioning, and observational/cognitive learning.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "psy-review-u3-g1",
+      "alt": "2 by 2 Operant Conditioning Contingency Matrix dividing columns into Stimulus Added (+) and Stimulus Removed (−) and rows into Behavior Increases and Behavior Decreases: Positive Reinforcement (Add praise or token), Negative Reinforcement (Remove loud alarm), Positive Punishment (Add extra chore), and Negative Punishment (Remove phone access).",
+      "caption": "Operant conditioning 2 × 2 matrix: sign (+/−) specifies adding or removing; reinforcement vs. punishment specifies behavior direction."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Retrieve all four core developmental and learning distinctions cold before checking the summary matrix and tables."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Name Piaget's four stages of cognitive development in order and identify one hallmark milestone or limitation of each stage.",
+          "hint": "Progress from infant hidden toys through preschool liquid pouring and school-age logic to adolescent abstract reasoning.",
+          "answer": "1) Sensorimotor (0–2): object permanence and stranger anxiety. 2) Preoperational (2–7): symbolic play, egocentrism, centration, lack of conservation, emerging theory of mind. 3) Concrete operational (7–11): conservation, mathematical reversibility, concrete logic. 4) Formal operational (12+): abstract hypothetical-deductive reasoning.",
+          "steps": [
+            "Contrast Piaget's stage discontinuities with Vygotsky's continuous social scaffolding inside the zone of proximal development (ZPD)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Compare Baumrind's four parenting styles (authoritative, authoritarian, permissive, uninvolved) on the two dimensions of warmth/responsiveness and demands/expectations.",
+          "hint": "Picture a 2 × 2 grid of High/Low Warmth × High/Low Demands.",
+          "answer": "Authoritative: high warmth + high clear, reasoned demands. Authoritarian: low warmth + high rigid demands. Permissive: high warmth + low demands/limits. Uninvolved (neglectful): low warmth + low demands.",
+          "steps": [
+            "Authoritative combines warmth WITH structure and open explanation."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "Define UCS, UCR, CS, and CR in classical conditioning, and explain how acquisition, extinction, spontaneous recovery, generalization, and discrimination relate.",
+          "hint": "Separate unlearned biological reflexes (UCS → UCR) from learned paired triggers (CS → CR).",
+          "answer": "UCS naturally triggers the unlearned reflex (UCR). Pairing a neutral cue with the UCS turns it into a CS that elicits the learned CR (acquisition). Presenting CS alone weakens CR (extinction), though a rest break brings temporary rebound (spontaneous recovery). Responding to similar cues is generalization; responding only to the specific CS is discrimination.",
+          "steps": [
+            "Never label a response as a stimulus: UCS and CS are environmental cues; UCR and CR are organism behaviors."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u3-c4",
+          "see": "traps-and-models",
+          "prompt": "Contrast the four partial operant schedules (FR, VR, FI, VI) by response pattern and identify which schedule is most resistant to extinction.",
+          "hint": "Ratio = number of responses; Interval = elapsed time; Fixed = predictable; Variable = unpredictable.",
+          "answer": "FR (fixed-ratio): high rate with brief post-reward pauses (staircase). VR (variable-ratio): highest steady rate with no pauses and strongest extinction resistance (e.g., slot machines). FI (fixed-interval): concave upward scalloping just before fixed deadlines. VI (variable-interval): steady moderate responding (e.g., pop quizzes).",
+          "steps": [
+            "Unpredictable ratios (VR) produce the highest persistence when rewards stop."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 3 problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply developmental methodology and conditioning principles to concrete scenarios."
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "A child gets nauseated after eating spoiled shrimp and later refuses to eat shrimp again—yet remains completely comfortable sitting at the dining table where the meal occurred. Name the learning phenomenon and explain why it demonstrates a biological constraint on conditioning.",
+          "hint": "Recall Garcia and Koelling's classic findings on nausea versus audiovisual cues.",
+          "answer": "Conditioned taste aversion (Garcia effect). It demonstrates biological preparedness: evolution wired mammals to associate internal gastrointestinal illness rapidly—even after one trial and hours of delay—specifically with taste/smell cues rather than visual furniture or sounds.",
+          "steps": [
+            "Name conditioned taste aversion + biological preparedness."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "psy-review-u3-c6",
+          "see": "traps-and-models",
+          "prompt": "Every time a driver fastens her seat belt, the car's shrill warning chime shuts off immediately, and she now buckles up instantly on every trip. Classify this operant contingency and explain why calling it 'positive punishment' would be doubly wrong.",
+          "hint": "Check both whether buckling up increased or decreased AND whether the chime was added or removed.",
+          "answer": "Negative reinforcement. Calling it positive punishment reverses both dimensions: buckling up INCREASED (reinforcement, not punishment) because an unpleasant chime was REMOVED (negative, not positive).",
+          "steps": [
+            "Behavior increases → reinforcement; aversive chime turns off → negative."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Conditioning matrix, lifespan stages, and language",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "psy-review-u3-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Language structure and developmental milestones.",
+          "head": [
+            "Milestone / Unit",
+            "Definition or typical timing",
+            "Key distinction"
+          ],
+          "rows": [
+            [
+              "Phoneme",
+              "Smallest distinctive speech sound (/b/ vs. /p/)",
+              "Carries no meaning alone; infants narrow to native phonemes by ~10–12 months."
+            ],
+            [
+              "Morpheme",
+              "Smallest unit carrying meaning ('un-' + 'play' + '-ed')",
+              "Includes root words AND meaningful prefixes/suffixes."
+            ],
+            [
+              "Syntax & Semantics",
+              "Syntax = word-order grammar rules; Semantics = meaning",
+              "Overregularization ('I goed') proves children extract abstract syntax/morpheme rules."
+            ],
+            [
+              "Babbling → One-word → Telegraphic",
+              "~4 mo babbling → ~12 mo holophrastic → ~18–24 mo two-word",
+              "Telegraphic speech ('Want milk') keeps correct word order while dropping small function words."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Cognitive and observational learning go beyond blind trial-and-error",
+          "text": "Tolman's latent learning (building unrewarded cognitive maps), Köhler's insight learning (sudden mental restructuring), and Bandura's observational learning (vicarious reinforcement/punishment via models) all prove learning involves internal mental representation.",
+          "conditions": [
+            "Cross-sectional designs risk confounding age with generational cohort effects.",
+            "Longitudinal designs avoid cohort confounds but face selective attrition and high time cost."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model AP® Psychology wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Mixing up Classical Conditioning with Operant Conditioning on scenario items.",
+          "fix": "Ask whether the organism is reacting INVOLUNTARILY to an associated signal (salivating, flinching, nausea, fear → Classical) or choosing a VOLUNTARY action shaped by its consequences afterward (buckling up, studying, pressing a lever → Operant)."
+        },
+        {
+          "type": "trap",
+          "text": "Mixing up Marcia's Identity Foreclosure with Identity Moratorium.",
+          "fix": "Foreclosure = commitment WITHOUT exploration (accepting parents' chosen path early). Moratorium = active exploration WITHOUT final commitment yet."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain using Bronfenbrenner's ecological systems theory how a city transit strike affecting a parent's commute influences a child's evening stress.",
+          "text": "The transit network and parent's commute belong to the child's exosystem—an external setting the child does not directly participate in that nonetheless alters parental fatigue and household stress inside the child's immediate microsystem."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A coach wants a shy player to speak up louder during defensive drills. Instead of waiting for a loud shout, the coach praises the player for any whispered call in week 1, for medium-volume calls in week 2, and only for clear loud calls in week 3. Name the technique and the reinforcement contingency.",
+          "answer": "Shaping through successive approximations using positive reinforcement.",
+          "steps": [
+            "Rewarding progressively closer steps toward a rare target behavior = shaping.",
+            "Adding praise to increase vocal callouts = positive reinforcement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Practise Mixed set 2",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Article Analysis Question (AAQ) workshop guide",
+              "ref": "guide:fr-article-analysis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

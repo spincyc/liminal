@@ -1,0 +1,464 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Legislatures, Cleavages, and Political Economy",
+  "author": "cgov-mixed-author",
+  "directions": "This mixed multiple-choice set contains 20 questions spanning all five units and all six core countries in 22 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; practice tallies are not AP® scores.",
+  "figures": [
+    {
+      "id": "cgov-mixed-2-f1",
+      "alt": "Grouped bar chart of a Comparative Practice Legislative Dataset showing share of enacted laws Initiated by Executive (%) versus Passed Without Major Amendment (%) in four core countries: China (NPC) 96% and 92%, Russia (Duma) 84% and 78%, UK (Commons) 88% and 66%, and Mexico (Congress) 58% and 42%.",
+      "caption": "Comparative Practice Legislative Dataset: Executive bill initiation and unamended enactment across four legislatures."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-mixed-2-s1",
+      "title": "Executive Legislative Dominance across Four Core Countries",
+      "text": "Political scientists compare how frequently chief executives initiate enacted statutes—and how often legislatures pass those bills without substantial revision—to gauge real legislative autonomy.",
+      "figureIds": [
+        "cgov-mixed-2-f1"
+      ]
+    },
+    {
+      "id": "cgov-mixed-2-s2",
+      "title": "Scholarly Excerpt: Fuel Subsidies and the Rentier Bargain",
+      "text": "In hydrocarbon-exporting states where public services and broad income taxation remain limited, subsidized gasoline, diesel, and staple foods operate as an informal social contract. Citizens experience cheap energy as their tangible share of national resource wealth. Consequently, when falling oil prices or rising budget deficits compel finance ministries to slash consumer fuel subsidies overnight, household transport and food costs jump abruptly—frequently sparking rapid nationwide protests."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 22,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-mixed-2-mc01",
+              "prompt": "Based on the executive legislative-dominance chart, how many percentage points higher is the share of laws passed without major amendment in China's NPC (92%) than in Mexico's Congress (42%)?",
+              "choices": [
+                "38 percentage points",
+                "50 percentage points",
+                "54 percentage points",
+                "58 percentage points"
+              ],
+              "key": "B",
+              "rationale": "China's unamended passage share is 92% and Mexico's is 42%, giving a gap of 92 − 42 = 50 percentage points.",
+              "distractorNotes": {
+                "A": "Subtracts Mexico's executive-initiation share (58%) from China's initiation share (96%) rather than unamended-passage rates.",
+                "C": "Subtracts Mexico's unamended share (42%) from China's executive-initiation bar (96%) instead of China's 92% bar.",
+                "D": "Reports Mexico's executive-initiation share (58%) directly instead of subtracting Mexico's 42% passage rate from China's 92%."
+              },
+              "topics": [
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "stimulusId": "cgov-mixed-2-s1"
+            },
+            {
+              "id": "cgov-mixed-2-mc02",
+              "prompt": "Why does the democratic United Kingdom show high executive bill initiation (88%) alongside substantial parliamentary amendment (66% passed without major amendment) in the chart?",
+              "choices": [
+                "British MPs cannot amend bills introduced by ministers.",
+                "The UK Prime Minister governs solely by decree whenever the opposition wins seats in the Commons.",
+                "Parliamentary fusion drives bills while committees and Lords amend them.",
+                "Separate presidential elections force the UK Prime Minister to share drafting power with a rival Senate."
+              ],
+              "key": "C",
+              "rationale": "In a parliamentary democracy, the Cabinet commands the majority and initiates most major bills, yet vigorous Commons debate, backbench negotiation, and Lords scrutiny routinely reshape legislation.",
+              "distractorNotes": {
+                "A": "Both Commons committee stages and House of Lords debates regularly amend government legislation.",
+                "B": "Primary UK statutes must pass both parliamentary chambers rather than executive decree.",
+                "D": "The UK is a parliamentary system without a separate presidential election or federal Senate."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI",
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ],
+              "stimulusId": "cgov-mixed-2-s1"
+            },
+            {
+              "id": "cgov-mixed-2-mc03",
+              "prompt": "Which comparative contrast best explains why China (96% / 92%) and Russia (84% / 78%) show far higher unamended executive passage than Mexico (58% / 42%)?",
+              "choices": [
+                "China and Russia hold frequent legislative votes of no confidence that topple cabinets annually.",
+                "Mexico's Constitution forbids the President from ever introducing statutory bills to Congress.",
+                "Party control limits NPC/Duma autonomy; Mexico's Congress bargains openly.",
+                "Mexico lacks an upper house to revise presidential budgets."
+              ],
+              "key": "C",
+              "rationale": "Under authoritarian single-party (China) or dominant-party (Russia) control, legislatures act largely to ratify executive priorities, whereas separation of powers in multiparty Mexico invites active legislative revision.",
+              "distractorNotes": {
+                "A": "Neither China's NPC nor Russia's Duma operates as an independent cabinet-toppling parliament.",
+                "B": "Mexico's President regularly initiates bills (58% in the chart), which Congress actively amends or blocks.",
+                "D": "Mexico has a strong bicameral Congress (Chamber of Deputies and Senate) that negotiates legislation."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM",
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ],
+              "stimulusId": "cgov-mixed-2-s1"
+            },
+            {
+              "id": "cgov-mixed-2-mc04",
+              "prompt": "According to the passage, why do rentier governments often treat consumer energy and food subsidies as politically sensitive 'social contracts'?",
+              "choices": [
+                "Subsidies share tangible oil wealth in place of democratic accountability.",
+                "Subsidies generate huge personal income-tax surpluses.",
+                "International lending agencies strictly require oil states to expand fuel subsidies every year.",
+                "Subsidies eliminate domestic inflation permanently regardless of global oil-price swings."
+              ],
+              "key": "A",
+              "rationale": "In rentier bargains, cheap fuel and basic goods serve as visible material payouts that cushion authoritarian or weak-service governance—making sudden subsidy cuts politically explosive.",
+              "distractorNotes": {
+                "B": "Consumer subsidies are major fiscal expenditures that drain central budgets rather than generating income taxes.",
+                "C": "Lenders such as the IMF typically press governments to cut costly fuel subsidies to curb deficits.",
+                "D": "When oil prices drop, financing subsidies triggers fiscal deficits and currency inflation."
+              },
+              "topics": [
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE",
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY"
+              ],
+              "stimulusId": "cgov-mixed-2-s2"
+            },
+            {
+              "id": "cgov-mixed-2-mc05",
+              "prompt": "Which pair of core countries has repeatedly experienced major street protests following sharp fuel-subsidy reductions as described in the passage?",
+              "choices": [
+                "Iran and Nigeria",
+                "The United Kingdom and China",
+                "The United Kingdom and Russia",
+                "China and Mexico"
+              ],
+              "key": "A",
+              "rationale": "Both Nigeria (e.g., 2012 Occupy Nigeria and 2023–2024 subsidy-removal protests) and Iran (e.g., November 2019 gasoline-price demonstrations) faced major unrest when governments cut fuel subsidies.",
+              "distractorNotes": {
+                "B": "Neither the UK nor China is a hydrocarbon-rentier state built around domestic gasoline-subsidy bargains.",
+                "C": "The UK levies high retail fuel taxes rather than operating rentier fuel-subsidy regimes.",
+                "D": "China is a major net oil importer, whereas Iran and Nigeria are classic oil-rentier subsidy cases."
+              },
+              "topics": [
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ],
+              "stimulusId": "cgov-mixed-2-s2"
+            },
+            {
+              "id": "cgov-mixed-2-mc06",
+              "prompt": "Which methodological pitfall occurs when a researcher concludes that federalism causes high inequality solely by looking at Mexico and Nigeria?",
+              "choices": [
+                "Measurement error from treating Mexico and Nigeria as unitary parliamentary monarchies.",
+                "Ecological fallacy from surveying individual voters inside a single British municipal ward.",
+                "Normative bias from citing verified Gini tables.",
+                "Selection bias from generalizing off two cases while ignoring confounders."
+              ],
+              "key": "D",
+              "rationale": "Selecting only two cases that share an outcome ignores confounders (colonial history, fiscal transfers, informality) and misses unitary states with comparable inequality (such as Iran and China).",
+              "distractorNotes": {
+                "A": "Both Mexico and Nigeria are correctly classified as federal republics; the flaw is causal overgeneralization.",
+                "B": "Drawing broad causal rules from two cherry-picked countries is classic small-n selection bias, not municipal survey error.",
+                "C": "Citing verified Gini statistics is empirical; the flaw is inferring causation from an unrepresentative pair."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc07",
+              "prompt": "How does 'illiberal democracy' differ from a consolidated liberal democracy in comparative political science?",
+              "choices": [
+                "Elections continue while weak courts and curtailed liberties limit checks.",
+                "Illiberal states ban all elections under lifetime military rule.",
+                "Illiberal democracies forbid parliamentary majorities from passing tax legislation without court approval.",
+                "Illiberal democracies guarantee free opposition broadcasting while eliminating private business ownership."
+              ],
+              "key": "A",
+              "rationale": "Illiberal (or flawed/procedural) democracies preserve regular ballots while eroding liberal protections—free press, independent courts, and minority rights—between elections.",
+              "distractorNotes": {
+                "B": "Banning elections entirely describes closed authoritarianism rather than illiberal electoral democracy.",
+                "C": "Unchecked executive or majoritarian power—not excessive judicial vetoes—characterizes illiberal regimes.",
+                "D": "Illiberal systems typically narrow independent media space rather than guaranteeing free opposition broadcasting."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc08",
+              "prompt": "Which factor primarily sustains traditional and institutional legitimacy in the Islamic Republic of Iran alongside revolutionary clerical ideology?",
+              "choices": [
+                "Constitutional federalism granting autonomous tax parliaments to Azeri and Kurdish republics.",
+                "Hereditary Pahlavi royal succession enshrined in the 1979 Constitution.",
+                "Unrestricted multiparty parliamentary sovereignty modeled on Westminster.",
+                "Shia jurisprudence paired with vetted elections and welfare foundations."
+              ],
+              "key": "D",
+              "rationale": "Iran blends clerical-religious legitimacy (velayat-e faqih) with controlled popular participation (President and Majles elections) and revolutionary welfare networks (bonyads).",
+              "distractorNotes": {
+                "A": "Iran operates as a centralized unitary republic with centrally appointed provincial governors.",
+                "B": "The 1979 Islamic Revolution overthrew the hereditary Pahlavi monarchy and created an Islamic republic.",
+                "C": "Unelected clerical bodies (Supreme Leader and Guardian Council) stand above the elected Majles."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc09",
+              "prompt": "Why is the United Kingdom's Civil Service traditionally structured as a permanent, politically neutral bureaucracy?",
+              "choices": [
+                "Career officials deliver continuity and neutral advice across cabinets.",
+                "Every senior civil servant is fired whenever a new PM takes office.",
+                "British civil servants hold voting seats in the House of Commons to draft party manifestos.",
+                "Regional Scottish and Welsh voters elect UK national treasury bureaucrats directly every four years."
+              ],
+              "key": "A",
+              "rationale": "A permanent, merit-recruited neutral civil service allows British cabinets to change rapidly after elections without collapsing state administrative capacity.",
+              "distractorNotes": {
+                "B": "Unlike patronage spoils systems, Britain's permanent civil service remains in office across partisan turnovers.",
+                "C": "Senior civil servants are prohibited from partisan campaigning or sitting as MPs.",
+                "D": "UK civil servants are recruited through merit-based examinations rather than popular ballots."
+              },
+              "topics": [
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc10",
+              "prompt": "In Mexico's presidential system, how does the constitutional separation of powers shape executive-legislative relations during periods of divided government?",
+              "choices": [
+                "Congress ousts the President via simple no-confidence votes.",
+                "The President can unilaterally dissolve the Chamber of Deputies whenever a tax bill stalls.",
+                "The President must bargain with opposition chambers without snap ballots.",
+                "The Supreme Court assumes executive leadership until a single party regains a legislative majority."
+              ],
+              "key": "C",
+              "rationale": "When opposition parties controlled Congress (as occurred between 1997 and 2018), Mexico's fixed-term presidential framework required cross-party legislative bargaining rather than parliamentary dissolution.",
+              "distractorNotes": {
+                "A": "Fixed presidential survival bars parliamentary no-confidence removal.",
+                "B": "Fixed presidential and legislative terms prevent Mexico's President from dissolving Congress.",
+                "D": "The President stays in office throughout the six-year sexenio regardless of midterm congressional shifts."
+              },
+              "topics": [
+                "CGOV.2.PARLIAMENTARY_PRESIDENTIAL_SEMI",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc11",
+              "prompt": "How does political culture influence voter expectations differently in Nigeria compared with the United Kingdom?",
+              "choices": [
+                "Lower trust and patronage expectations coexist with democratic desires.",
+                "Nigerian voters unanimously support military coups over civilian elections in national surveys.",
+                "British voters refuse to participate in political parties due to mandatory state-corporatist laws.",
+                "Neither country exhibits regional identity differences influencing electoral choices."
+              ],
+              "key": "A",
+              "rationale": "Decades of military rule, oil-fueled prebendalism, and uneven services left lower institutional trust in Nigeria than in the consolidated UK, even while citizens strongly favor democratic self-rule.",
+              "distractorNotes": {
+                "B": "Surveys consistently show broad Nigerian public support for democracy paired with frustration over corruption and delivery.",
+                "C": "UK voters participate in pluralist parties and civic associations without corporatist coercion.",
+                "D": "Both countries exhibit pronounced regional voting patterns (e.g., Scotland/England in the UK; north/south in Nigeria)."
+              },
+              "topics": [
+                "CGOV.3.POLITICAL_CULTURE_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc12",
+              "prompt": "What role did the Chinese state's registration and foreign-NGO management laws (enacted in 2016) play in shaping civil society?",
+              "choices": [
+                "Removing all domestic registration rules so independent labor unions could operate freely.",
+                "Granting foreign human-rights NGOs tax-exempt seats inside the National People's Congress.",
+                "Requiring foreign NGOs to partner with police-supervised sponsors sharply curtailed independent advocacy groups.",
+                "Privatizing the All-China Federation of Trade Unions into twenty rival independent unions."
+              ],
+              "key": "C",
+              "rationale": "Shifting overseas NGO oversight to public-security agencies cut external funding and narrowed space for independent legal, labor, and rights advocacy in China.",
+              "distractorNotes": {
+                "A": "Domestic advocacy NGOs and labor organizers faced tightened registration and CCP oversight alongside foreign groups.",
+                "B": "The 2016 Foreign NGO Law placed overseas NGOs under Ministry of Public Security supervision and narrowed advocacy space.",
+                "D": "The ACFTU remained the sole state-chartered national trade-union federation."
+              },
+              "topics": [
+                "CGOV.3.CIVIL_SOCIETY_PARTICIPATION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc13",
+              "prompt": "Which identity cleavage has generated recurring debates over constitutional devolution and Brexit within the United Kingdom?",
+              "choices": [
+                "Conflicts between Spanish-speaking coastal regions and indigenous southern highland states.",
+                "Divergent identities and Brexit votes across England, Scotland, and NI.",
+                "Disputes over northern Sharia court expansion across federal provinces.",
+                "Rivalries between rural hukou migrant workers and coastal Special Economic Zones."
+              ],
+              "key": "B",
+              "rationale": "Because majorities in Scotland (62%) and Northern Ireland (56%) voted Remain in 2016 while England and Wales voted Leave, Brexit intensified territorial debates over Scottish independence and the Irish border.",
+              "distractorNotes": {
+                "A": "That regional-indigenous cleavage describes Mexico, not the United Kingdom.",
+                "C": "Northern Sharia legal pluralism belongs to Nigeria's federation.",
+                "D": "Hukou registration and SEZs define China's domestic cleavage."
+              },
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc14",
+              "prompt": "Why do single-member district plurality systems generally produce fewer parliamentary parties than proportional representation systems (Duverger's Law)?",
+              "choices": [
+                "SMD constitutions legally execute third-party candidates who win under fifteen percent of district votes.",
+                "Winner-take-all rules and strategic voting favor two front-runners.",
+                "PR systems ban regional parties completely so only two national parties appear on ballots.",
+                "SMD systems automatically merge all losing parties into the winning Prime Minister's Cabinet."
+              ],
+              "key": "B",
+              "rationale": "Duverger's mechanical effect underrepresents small dispersed parties, and its psychological effect prompts voters not to 'waste' ballots on likely third-place finishers.",
+              "distractorNotes": {
+                "A": "Duverger's Law operates via electoral incentives (mechanical underrepresentation and strategic voting), not criminal bans.",
+                "C": "PR systems make it easier—not harder—for smaller and regional parties to gain legislative seats.",
+                "D": "Losing parties sit in opposition rather than merging into the cabinet."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc15",
+              "prompt": "How does Mexico's ban on forming parties based exclusively on religion or regional exclusion compare with Nigeria's national party-registration rules?",
+              "choices": [
+                "Both require every political party to win seats in a parliamentary upper house before fielding presidential candidates.",
+                "Both constitutions restrict ballot access strictly to a single state-run Communist Party.",
+                "Both empower unelected religious jurists to disqualify secular candidates before primaries.",
+                "Both use legal party rules to deter sectarian or purely regional fragmentation and encourage broad national parties."
+              ],
+              "key": "D",
+              "rationale": "Both Mexico (strict secularism and national vote thresholds) and Nigeria (Abuja headquarters and offices in two-thirds of states) use electoral law to discourage narrowly sectarian or regionalist parties.",
+              "distractorNotes": {
+                "A": "Neither presidential republic conditions presidential ballot access on prior upper-house seats.",
+                "B": "Both Mexico and Nigeria maintain competitive multiparty electoral systems.",
+                "C": "Clerical vetting defines Iran's Guardian Council; both Mexico and Nigeria have secular electoral institutes (INE and INEC)."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION",
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc16",
+              "prompt": "What political strategy characterizes Iran's competing conservative (principlist) and reformist electoral factions?",
+              "choices": [
+                "Boycotting all domestic Majles seats permanently to campaign solely in European elections.",
+                "Operating permanent grassroots mass parties that nominate candidates for Supreme Leader directly.",
+                "Forming loose pre-election candidate lists within boundaries permitted by the Guardian Council.",
+                "Replacing the Guardian Council by simple Majles majority vote after every four-year election."
+              ],
+              "key": "C",
+              "rationale": "Because clerical vetting and regime constraints inhibit durable party machines, Iranian politicians assemble shifting principlist, moderate, and reformist coalitions around each election cycle.",
+              "distractorNotes": {
+                "A": "Factions regularly debate whether to contest vetted Majles/presidential lists or sit out after heavy disqualifications.",
+                "B": "Iran lacks strong institutionalized mass parties, and voters do not directly nominate or elect the Supreme Leader.",
+                "D": "The Majles cannot abolish or replace the Guardian Council, whose clerical half is named by the Supreme Leader."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc17",
+              "prompt": "How does interest-group activity in Russia under Vladimir Putin contrast with pluralist lobbying in the United Kingdom?",
+              "choices": [
+                "Russian labor unions freely organize nationwide general strikes that frequently topple the presidency.",
+                "Russia channels state-friendly business and civic groups through Kremlin-aligned forums while curbing independent critics.",
+                "The United Kingdom requires every business association to join a Kremlin-style Public Chamber before lobbying.",
+                "Neither Russia nor the United Kingdom allows private corporations to employ policy lobbyists."
+              ],
+              "key": "B",
+              "rationale": "Russia's state-corporatist/co-opted model (including Kremlin-aligned oligarchs, unions, and the Public Chamber) contrasts sharply with autonomous pluralist interest-group competition in the UK.",
+              "distractorNotes": {
+                "A": "Independent strike mobilization is tightly restricted and major unions align largely with state priorities.",
+                "C": "UK business, environmental, and labor groups lobby Parliament and ministers autonomously under pluralism.",
+                "D": "Corporations and peak business associations interact actively with officials in both countries, though under starkly different autonomy rules."
+              },
+              "topics": [
+                "CGOV.4.PLURALISM_CORPORATISM",
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc18",
+              "prompt": "How does China's 'Made in China' industrial-policy push illustrate the evolution of state capitalism?",
+              "choices": [
+                "Transferring regulatory oversight of Chinese tech firms to the European Commission.",
+                "Dismantling all central economic planning to let foreign private hedge funds run Chinese state banks.",
+                "Abandoning global exports completely to revert to pre-1978 rural commune self-sufficiency.",
+                "Directing state subsidies, credit, and research toward advanced sectors like EVs, solar, and semiconductors."
+              ],
+              "key": "D",
+              "rationale": "China combines private entrepreneurial dynamism with targeted state subsidies, preferential credit, and SOE coordination to climb global value chains—sparking tariff disputes abroad.",
+              "distractorNotes": {
+                "A": "Domestic CCP and state regulators oversee Chinese industrial and technology standards.",
+                "B": "Beijing actively uses Five-Year Plans, state development banks, and industrial subsidies to steer strategic sectors.",
+                "C": "China's industrial policy explicitly targets high-value global export leadership in clean energy and advanced tech."
+              },
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc19",
+              "prompt": "Why do climate-transition policies shifting global demand away from fossil fuels create long-term fiscal pressure for Nigeria, Iran, and Russia?",
+              "choices": [
+                "Clean-energy transitions immediately raise domestic agricultural tariffs inside the UK and Mexico.",
+                "Falling long-term oil demand threatens central budgets without diversification.",
+                "Global renewable expansion forces rentier states to abolish their domestic currencies.",
+                "Oil-exporting regimes rely exclusively on solar-panel exports for central tax revenues today."
+              ],
+              "key": "B",
+              "rationale": "Because central revenues and foreign exchange in Nigeria, Iran, and Russia hinge on oil and gas exports, global decarbonization heightens urgency for non-oil economic diversification.",
+              "distractorNotes": {
+                "A": "The chief fiscal threat to hydrocarbon exporters is lower long-run oil/gas export rents.",
+                "C": "Energy transitions pressure export earnings and state revenues rather than abolishing domestic currencies.",
+                "D": "China leads global solar-panel exports, whereas Nigeria, Iran, and Russia remain heavily exposed to hydrocarbon rents."
+              },
+              "topics": [
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY",
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE"
+              ]
+            },
+            {
+              "id": "cgov-mixed-2-mc20",
+              "prompt": "How has out-migration of skilled professionals ('brain drain') affected developing and authoritarian core countries such as Nigeria, Mexico, and Iran?",
+              "choices": [
+                "Out-migration automatically doubles domestic tax revenues collected by local rural municipalities.",
+                "Emigration eliminates all foreign-currency inflows by prohibiting families from sending remittances home.",
+                "Brain drain occurs only in the United Kingdom and never affects developing or sanctioned economies.",
+                "Remittances support household incomes at home while losing doctors and engineers strains domestic state capacity."
+              ],
+              "key": "D",
+              "rationale": "Migration creates a sharp trade-off: migrant remittances bolster household consumption and foreign exchange (notably in Mexico and Nigeria), while losing medical and technical talent weakens domestic services.",
+              "distractorNotes": {
+                "A": "Losing high-earning professionals narrows the skilled domestic workforce and tax base even when remittances aid families.",
+                "B": "Diaspora remittances provide billions of dollars annually to households in Mexico and Nigeria.",
+                "C": "Skilled emigration of doctors, engineers, and tech workers significantly impacts Nigeria, Iran, Russia, and Mexico."
+              },
+              "topics": [
+                "CGOV.5.DEMOGRAPHIC_URBAN_SHIFTS"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

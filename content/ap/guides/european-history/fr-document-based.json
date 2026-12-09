@@ -1,0 +1,112 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "fr-document-based",
+  "kind": "fr-archetype",
+  "title": "Document-Based Question (DBQ): mastering the 7-document packet",
+  "author": "eh-fr-author",
+  "summary": "Step-by-step protocol for the 60-minute, 7-point AP® European History DBQ: executing the 15-minute reading and clustering plan, hitting all seven atomic rubric points, integrating visual documents, and earning HIPP sourcing and complexity cleanly.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "eh-fr-document-based-g1",
+      "alt": "Flowchart titled Seven-Point DBQ Pacing and Atomic Rubric Map (60 Minutes) showing Minutes 1–15 active reading, clustering, HIPP tagging, and thesis locking flowing into two columns detailing all seven 1-point rubric criteria: Thesis, Contextualization, Describe at least 3 docs, Support argument with at least 4 docs, Outside Evidence, HIPP Sourcing on at least 2 docs, and Complexity.",
+      "caption": "60-minute DBQ pacing plan mapped directly to all seven atomic rubric points."
+    }
+  ],
+  "sections": [
+    {
+      "id": "rubric-and-pacing",
+      "title": "The 7-point rubric and 15-minute reading protocol",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The Document-Based Question carries 25% of total exam weight (60 suggested minutes inside Section II Part B's 100-minute block). You receive seven documents—typically five or six written primary sources plus at least one non-text visual map, chart, or illustration—and must construct an original historical argument. Under the current 7-point rubric, describing 3 documents earns 1 point, using 4 documents to support your argument earns a second evidence point, and sourcing (HIPP) 2 documents earns the sourcing point—yet strong writers plan to use 6 or all 7 documents and source 3 or 4 both for safety margin and to qualify for Complexity. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "figure",
+          "id": "eh-fr-document-based-g1"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 1–2: Underline the prompt's exact dates, geographic scope, and evaluative claim ('extent to which X rather than Y...'). Jot 2 immediate contextualization facts and 2 outside-evidence facts from memory before reading Docs 1–7.",
+            "Minutes 3–11: Read Documents 1–7 briskly (~75 seconds each). Next to each doc, write a 5-word claim tag AND one quick HIPP letter (e.g., 'Doc 2 Leopold 1876: civilizing claim; Audience = philanthropists masking Congo greed').",
+            "Minutes 12–14: Group documents into 2 or 3 analytical body-paragraph buckets (by theme or argument—never one paragraph per document!). Check that every bucket has 2–3 docs talking to one another.",
+            "Minute 15: Lock your 'Although X, Y because A and B' thesis and start drafting cleanly for 45 minutes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Document conversation, HIPP models, and common DBQ traps",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Model DBQ synthesis putting a written document, HIPP sourcing, and a quantitative visual chart into direct conversation:",
+          "text": "German colonial advocate Friedrich Fabri argued in 1879 that Germany's expanding factories urgently needed captive colonial markets behind rising European tariff walls (Doc 3). Writing immediately as Bismarck shifted Germany away from free trade toward protective tariffs during the 1870s economic slump, Fabri tailored commercial anxiety to persuade skeptical German industrialists and state officials to back overseas annexations. Yet trade data from c. 1910 expose the sharp limits of such economic promises: Germany sent 79% of its merchandise exports to industrialized Europe and North America and barely 0.5% to its newly acquired African colonies (Doc 7), proving that strategic prestige and nationalist rivalry outweighed aggregate tropical trade gains."
+        },
+        {
+          "type": "trap",
+          "text": "Quoting three-line blocks from Documents 1, 2, 3, and 4 sequentially ('Document 1 says... Document 2 says...').",
+          "fix": "Paraphrase document content concisely in your own analytical sentences, cite '(Doc 3)' at the end, and connect each document explicitly to your paragraph's topic claim."
+        },
+        {
+          "type": "trap",
+          "text": "Treating the non-text visual document (Doc 7 map or chart) as optional decoration.",
+          "fix": "Visual documents are often the single easiest springboard for Complexity because their hard numbers or geographic outcomes corroborate or complicate the rhetoric of written speeches in Docs 1–6."
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Workshop self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-fr-document-based-c1",
+          "see": "rubric-and-pacing",
+          "prompt": "A DBQ writer accurately uses five documents to support a clear thesis, includes strong contextualization, and sources three documents with HIPP—but forgets to include any specific historical evidence from outside the 7-document packet. What is the maximum raw score out of 7 this essay can earn?",
+          "hint": "Recall that each of the seven rubric criteria is scored independently (0 or 1).",
+          "answer": "At most 6 of 7 points (missing the 1-point Evidence Beyond the Documents criterion). Plan at least two concrete outside-evidence facts during your 15-minute reading period and underline them mentally as you draft.",
+          "steps": [
+            "Verify that Evidence Beyond the Documents is a standalone 1-point row.",
+            "Confirm that outside evidence must be distinct from the facts used in Contextualization."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-fr-document-based-c2",
+          "see": "models-and-traps",
+          "prompt": "Document 4 is Pope Pius IX's 1864 Syllabus of Errors condemning secularism, parliamentary liberalism, and modern religious toleration as incompatible with Catholic teaching. Write one concise HIPP sourcing sentence that earns analysis credit.",
+          "hint": "Connect Pius IX's 1864 historical situation (Italian unification seizing most Papal States in 1860–1861) to his uncompromising defensive posture.",
+          "answer": "Issued in 1864 right after Cavour and Italian nationalists stripped the papacy of most of the Papal States—leaving Rome protected only by French troops—Pius IX's defensive historical situation explains why the Syllabus of Errors cast modern liberal nationalism as an existential threat to Church authority (Doc 4).",
+          "steps": [
+            "Identify the specific HIPP element (1864 historical situation / threatened papal temporal sovereignty).",
+            "Explain directly HOW that shapes the document's uncompromising tone and supports your argument."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise DBQ workshop set (2 seven-document DBQs, 120 min)",
+              "ref": "test:fr-document-based"
+            },
+            {
+              "label": "DBQ workshop answer key & rubrics",
+              "ref": "key:fr-document-based"
+            },
+            {
+              "label": "Broad LEQ workshop guide",
+              "ref": "guide:fr-long-essay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

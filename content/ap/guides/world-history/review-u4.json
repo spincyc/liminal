@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Transoceanic Interconnections (c. 1450–1750)",
+  "author": "wh-review-author",
+  "summary": "Retrieval-first review of Unit 4: oceanic ship and navigation tech, Columbian Exchange ecology and demographics, maritime trading-post vs. territorial empires, mercantilism, joint-stock companies, global silver, Atlantic slavery, casta hierarchies, and resistance.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "wh-review-u4-g1",
+      "alt": "Interlocking schematic diagram of Unit 4 maritime mercantilism and coerced labor systems (1450–1750) linking Europe and joint-stock companies (Spain, Portugal, VOC, EIC), West and Central Africa (Asante, Kongo, Dahomey), Americas colonies (sugar, tobacco, silver, chattel slavery, mit'a, encomienda, casta), and Asian markets (Ming/Qing, Mughal) through manufactures, Middle Passage, sugar/silver, and Manila/Cape links.",
+      "caption": "Unit 4 synthesis: maritime mercantilism, coerced labor, and global silver circuits (c. 1450–1750)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four cold recall checks for Unit 4 from memory before reading the comparative review below. Follow the 'see' link on any missed check to target the exact section you need."
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Explain how European maritime exploration combined Afro-Eurasian navigation technologies with new Iberian and Dutch ship designs.",
+          "hint": "Pair compass/astrolabe/lateen sail with caravel, carrack, fluyt, and wind-gyre charts.",
+          "answer": "Europeans fused Chinese compasses, Islamic astrolabes, and Arab lateen sails with ocean-going Portuguese caravels, cargo-efficient Dutch fluyts, and Atlantic wind-gyre mapping (volta do mar) to sail around Africa and across both the Atlantic and Pacific.",
+          "steps": [
+            "Highlight cross-cultural technological borrowing rather than purely European invention."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Trace two opposite demographic effects of the Columbian Exchange across the Western and Eastern Hemispheres between 1492 and 1750.",
+          "hint": "Pair Old World pathogens in the Americas with New World high-calorie crops in Afro-Eurasia.",
+          "answer": "In the Americas, Afro-Eurasian pathogens (smallpox, measles, influenza) decimated 50–90% of immunologically unexposed Indigenous populations; in Afro-Eurasia, calorie-rich American crops (potatoes, maize, cassava, sweet potatoes) diversified diets and sparked rapid population growth.",
+          "steps": [
+            "Contrast Western Hemisphere epidemic collapse directly against Eastern Hemisphere crop-driven growth."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "Compare four distinct coerced labor systems operating across the Americas and Europe/Asia between 1450 and 1750: encomienda, colonial mit'a, indentured servitude, and chattel slavery.",
+          "hint": "Distinguish Indigenous land grants, Andean silver drafts, fixed-term contracts, and hereditary racial property bondage.",
+          "answer": "Spanish encomienda granted settlers Indigenous labor/tribute; Spanish colonial mit'a adapted Inca rotational drafts to mine Potosi silver; European indentured servitude bound migrants for fixed multi-year terms; and transatlantic chattel slavery made enslaved Africans and their descendants lifelong, hereditary, racialized property.",
+          "steps": [
+            "Define who worked, legal duration, and primary economic sector for all four systems."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u4-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain how the Dutch VOC and British EIC differed financially from fifteenth-century Portuguese and Spanish royal expeditions, and how global silver linked Manila to Ming China.",
+          "hint": "Think tradable joint-stock shares versus crown financing, and China's Single Whip silver tax.",
+          "answer": "Joint-stock firms like the VOC and EIC pooled private investor capital through tradable limited-liability shares to finance armed Asian trade without bankrupting crowns; meanwhile, Ming China's Single Whip silver tax pulled Potosi and Mexican silver via Seville and Acapulco–Manila galleons into Asia in exchange for silk and porcelain.",
+          "steps": [
+            "Connect joint-stock financial innovation with Asia's central pull in the global silver circuit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 4 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "wh-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "Identify three distinct regional forms of resistance to maritime imperial domination between 1500 and 1750 across Africa, the Americas, and East Asia.",
+          "hint": "Think Queen Nzinga/Afonso I, Pueblo Revolt/Maroons/Metacom, and Tokugawa seclusion.",
+          "answer": "In Africa, King Afonso I protested Portuguese slaving while Queen Nzinga allied with Dutch rivals to resist Portuguese conquest in Angola; in the Americas, the Pueblo Revolt (1680) expelled Spaniards from New Mexico for twelve years while escaped Africans built Maroon/Palmares communities; and in Asia, Tokugawa Japan expelled Iberian missionaries and restricted Dutch trade to Nagasaki.",
+          "steps": [
+            "Provide named resistance cases across multiple continents rather than depicting colonized peoples as passive."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "wh-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "How did the Spanish colonial casta system and syncretic religions like Vodun and Our Lady of Guadalupe reflect new transoceanic social realities?",
+          "hint": "Think racialized hierarchy alongside cultural blending among European, Indigenous, and African peoples.",
+          "answer": "Because few European women initially migrated to Spanish America, widespread intermixing produced racialized casta rankings (peninsulares, creoles, mestizos, mulattoes, Indigenous, enslaved Africans) alongside creative religious syncretism fusing African spirits or Indigenous Marian imagery with Catholicism.",
+          "steps": [
+            "Link demographic mixing both to rigid colonial stratification and to enduring syncretic culture."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Maritime empires, silver circuits, and Atlantic systems (c. 1450–1750)",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "wh-review-u4-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Comparing European maritime strategies across the Atlantic and Indian Ocean basins.",
+          "head": [
+            "Empire",
+            "Primary theaters",
+            "Organizational model",
+            "Core commodities"
+          ],
+          "rows": [
+            [
+              "Portugal",
+              "Brazil, West/East Africa, Goa, Malacca, Macau",
+              "Crown trading-post forts (cartaz passes) + Brazilian sugar plantations",
+              "Spices, Brazilian sugar, enslaved Africans, Asian silk"
+            ],
+            [
+              "Spain",
+              "New Spain (Mexico), Peru, Philippines (Manila)",
+              "Territorial crown viceroyalties + Manila galleons",
+              "Potosi & Zacatecas silver, sugar, Chinese silk/porcelain"
+            ],
+            [
+              "Dutch Republic",
+              "Batavia (Java), Moluccas, Cape Town, Nagasaki",
+              "Joint-stock VOC monopoly with armed fleets & forts",
+              "Nutmeg, cloves, cinnamon, Asian carrying trade"
+            ],
+            [
+              "Britain & France",
+              "North America, Caribbean sugar islands, Indian coastal posts",
+              "Joint-stock EIC / royal companies + settler & plantation colonies",
+              "Sugar, tobacco, furs, Indian cotton calicoes, enslaved labor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 4 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming European armies conquered mainland China, India, or interior sub-Saharan Africa during Unit 4 (1450–1750).",
+          "fix": "Prior to 1750, European powers conquered vast American interiors (aided by epidemic disease) but remained mostly confined to fortified coastal trading posts in Africa and Asia beside strong Ming/Qing, Mughal, Ottoman, and African states."
+        },
+        {
+          "type": "trap",
+          "text": "Writing that African kingdoms played no political role in Atlantic coastal trade or lacked internal agency.",
+          "fix": "Coastal African states such as Asante, Dahomey, and Kongo actively negotiated, fought, or protested European trade—some exchanging captives for firearms to expand regionally while others like Afonso I and Queen Nzinga resisted Portuguese encroachment."
+        },
+        {
+          "type": "model",
+          "prompt": "Model CCOT sentence on Indian Ocean continuity and change (1450–1750):",
+          "text": "Although armed Portuguese and Dutch trading-post fleets disrupted monsoon shipping with cartaz passes and spice monopolies in the Moluccas, Gujarati, Arab, Omani, and Chinese merchant networks persisted vibrantly across the Indian Ocean throughout 1450–1750."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 4 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain how the transatlantic slave trade altered gender ratios and state competition in West Africa between 1550 and 1750.",
+          "answer": "Because American sugar and tobacco planters disproportionately demanded young male captives, male outflows skewed West African gender ratios toward female majorities—expanding women's agricultural and commercial work and increasing polygyny—while European firearm imports intensified military rivalry among states like Asante and Dahomey.",
+          "steps": [
+            "Explain the demographic gender shift caused by male-biased plantation demand.",
+            "Link gun-for-captive trade to heightened regional political warfare."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Continue to Unit 5 review",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Reading and Writing practice",
+  "author": "elang-mixed-author",
+  "directions": "This timed mixed set contains 18 multiple-choice questions spanning all four AP® English Language skill categories (9 Reading questions and 9 Writing questions) in 24 minutes. No calculator is allowed. Record raw points only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "elang-mixed-2-s1",
+      "title": "Passage 1: Jacob A. Riis, How the Other Half Lives (1890), Introduction",
+      "text": "Context: Writing in 1890 for prosperous middle- and upper-class New Yorkers, Danish-born journalist and photojournalist Jacob A. Riis introduces his investigative study of the city's overcrowded tenements.\n\nIn New York, the youngest of the world's great cities, that time came later than elsewhere, because the crowding had not been so great. There were those who believed that it would never come; but their hopes were vain. Greed and reckless selfishness wrought like results here as in the cities of older lands. \"When the great riot occurred in 1863,\" so reads the testimony of the Secretary of the Prison Association of New York before a legislative committee appointed to investigate causes of the increase of crime in the State twenty-five years ago, \"every hiding-place and nursery of crime discovered itself by immediate and active participation in the operations of the mob. Those very places and domiciles, and all that are like them, are to-day nurseries of crime, and of the vices and disorderly courses which lead to crime. By far the largest part—eighty per cent. at least—of crimes against property and against the person are perpetrated by individuals who have either lost connection with home life, or never had any, or whose homes had ceased to be sufficiently separate, decent, and desirable to afford what are regarded as ordinary wholesome influences of home and family.... The younger criminals seem to come almost exclusively from the worst tenement house districts, that is, when traced back to the very places where they had their homes in the city here.\" Of one thing New York made sure at that early stage of the inquiry: the boundary line of the Other Half lies through the tenements.\n\nIt is ten years and over, now, since that line divided New York's population evenly. To-day three-fourths of its people live in the tenements, and the nineteenth century drift of the population to the cities is sending ever-increasing multitudes to crowd them. The fifteen thousand tenant houses that were the despair of the sanitarian in the past generation have swelled into thirty-seven thousand, and more than twelve hundred thousand persons call them home. The one way out he saw—rapid transit to the suburbs—has brought no relief. We know now that there is no way out; that the \"system\" that was the evil offspring of public neglect and private greed has come to stay, a storm-centre forever of our civilization. Nothing is left but to make the best of a bad bargain.\n\nWhat the tenements are and how they grow to what they are, we shall see hereafter. The story is dark enough, drawn from the plain public records, to send a chill to any heart. If it shall appear that the sufferings and the sins of the \"other half,\" and the evil they breed, are but as a just punishment upon the community that gave it no other choice, it will be because that is the truth. The boundary line lies there because, while the forces for good on one side vastly outweigh the bad—it were not well otherwise—in the tenements all the influences make for evil; because they are the hot-beds of the epidemics that carry death to rich and poor alike; the nurseries of pauperism and crime that fill our jails and police courts; that throw off a scum of forty thousand human wrecks to the island asylums and workhouses year by year; that turned out in the last eight years a round half million beggars to prey upon our charities; that maintain a standing army of ten thousand tramps with all that that implies; because, above all, they touch the family life with deadly moral contagion. This is their worst crime, inseparable from the system. That we have to own it the child of our own wrong does not excuse it, even though it gives it claim upon our utmost patience and tenderest charity."
+    },
+    {
+      "id": "elang-mixed-2-s2",
+      "title": "Passage 2: Draft Science Essay on Deep-Sea Bioluminescence (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of a science-journalism essay exploring deep-sea bioluminescence.\n\n[1] Far below the sunlit surface of the open ocean—where sunlight fades completely past 200 meters—living light becomes the dominant language of survival. [2] Marine biologists estimate that more than three-quarters of deep-water animals produce their own cold chemical glow through bioluminescence. [3] Unlike incandescent bulbs, which waste most electrical energy as heat, bioluminescent reactions oxidize a light-emitting molecule called luciferin with near-total efficiency. [4] Many readers naturally assume glowing in pitch-black water only advertises a meal to passing predators. [5] In reality, deep-sea creatures deploy light across a surprising arsenal of camouflage, deception, and defense. [6] Hatchetfish, for example, align rows of downward-pointing photophores along their bellies to match the faint blue glow filtering from above—a stealth tactic called counterillumination that erases their dark silhouette from predators hunting underneath. [7] Meanwhile, the vampire squid ejects clouds of luminous mucus when startled, leaving attackers snapping at glowing sparks while it slips away into darkness. [8] Some shallow-water coral reefs near Australia attract hundreds of thousands of scuba tourists annually. [9] Studying these precision light-making proteins has also transformed laboratory medicine on land: bioluminescent reporters now allow cancer researchers to track microscopic tumor growth inside living tissue without invasive surgery. [10] Because deep-sea mining proposals threaten unexplored abyssal habitats before scientists have even catalogued their species, protecting ocean darkness preserves both marine ecology and future biomedical breakthroughs. [11] In other words, deep-sea animals make glowing light in many clever ways."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Read each passage carefully and choose the single best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elang-mixed-2-mc01",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "In the first paragraph of Passage 1, why does Riis quote testimony from the Secretary of the Prison Association of New York before a legislative committee?",
+              "choices": [
+                "To demonstrate that older European capitals had eliminated urban tenements permanently",
+                "To argue judges gave light sentences after 1863",
+                "To anchor his moral argument in formal institutional testimony and crime statistics",
+                "To praise state legislators for solving New York's housing overcrowding twenty-five years earlier"
+              ],
+              "key": "C",
+              "rationale": "Citing a formal legislative inquiry and its 'eighty per cent' figure lends documentary weight to Riis's thesis that tenement deprivation—not innate depravity—breeds urban crime.",
+              "distractorNotes": {
+                "B": "Judicial sentencing lengths are never discussed in the excerpt.",
+                "A": "Riis notes that 'Greed and reckless selfishness wrought like results' in older cities too.",
+                "D": "Paragraph 2 proves housing overcrowding grew dramatically worse over the ensuing decades."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc02",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "In paragraph 2, Riis reports that New York's tenements swelled from 'fifteen thousand' to 'thirty-seven thousand' housing 'more than twelve hundred thousand persons' primarily to",
+              "choices": [
+                "celebrate New York's rapid industrial city growth",
+                "prove that rapid transit trains successfully emptied crowded Manhattan wards",
+                "create urgent alarm showing tenements now house three-fourths of the city",
+                "reassure municipal sanitarians that population drift toward cities has finally peaked"
+              ],
+              "key": "C",
+              "rationale": "Contrasting the rapid doubling of tenements and the 'three-fourths' threshold dismantles readers' complacency that urban poverty remains a marginal, contained problem.",
+              "distractorNotes": {
+                "A": "Riis calls the trend an 'evil offspring of public neglect and private greed,' not a cause for celebration.",
+                "B": "He states explicitly that rapid transit to suburbs 'has brought no relief.'",
+                "D": "He stresses that urban drift 'is sending ever-increasing multitudes to crowd them,' not peaking."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc03",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In paragraph 2, Riis describes the tenement system as 'the evil offspring of public neglect and private greed' and 'a storm-centre forever of our civilization.' These metaphors primarily convey",
+              "choices": [
+                "urgent moral indictment paired with warning of enduring volatility",
+                "calm neutrality toward urban real-estate markets",
+                "nostalgic sympathy for landlords coping with rapid urban immigration",
+                "comic exaggeration intended to entertain evening newspaper subscribers"
+              ],
+              "key": "A",
+              "rationale": "'Evil offspring' assigns culpable moral parentage (neglect and greed), while 'storm-centre' warns prosperous readers that tenement instability threatens the entire civic order.",
+              "distractorNotes": {
+                "B": "Charged terms like 'evil offspring' and 'private greed' reject cool neutrality outright.",
+                "C": "Riis condemns rather than sympathizes with negligent private greed.",
+                "D": "His prose throughout is grim and urgent ('send a chill to any heart'), never comic."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc04",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "In paragraph 3, why does Riis emphasize that tenements are 'the hot-beds of the epidemics that carry death to rich and poor alike'?",
+              "choices": [
+                "To link wealthy readers' own physical self-preservation directly to tenement reform",
+                "To prove rural villages suffered higher mortality",
+                "To argue that municipal charities spent excessive funds on island hospitals",
+                "To suggest that infectious outbreaks arose strictly from harbor shipping docks"
+              ],
+              "key": "A",
+              "rationale": "Addressing comfortable upper- and middle-class New Yorkers who might otherwise look away, Riis shows that tenement contagion crosses class boundaries—making reform urgent self-interest as well as charity.",
+              "distractorNotes": {
+                "B": "Rural mortality rates are never compared with Manhattan.",
+                "C": "Riis cites asylum and charity burdens to dramatize the system's cost, not to attack hospitals.",
+                "D": "He traces epidemics directly to crowded tenement housing, not shipping docks."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc05",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "In paragraph 3, Riis builds a long sentence containing stacked parallel clauses ('because they are the hot-beds... that throw off... that turned out... that maintain... because, above all, they touch the family life'). This cumulative syntax serves primarily to",
+              "choices": [
+                "slow the pace so readers verify minor accounts",
+                "demonstrate inductively that charitable donations alone can cure urban poverty",
+                "soften Riis's moral critique by separating civic failure from individual misery",
+                "build a cascade of social harms culminating in ruined family life"
+              ],
+              "key": "D",
+              "rationale": "Piling parallel causal clauses one atop another overwhelms complacency with mounting evidence before landing on the moral climax ('above all, they touch the family life with deadly moral contagion').",
+              "distractorNotes": {
+                "A": "The cascading parallel clauses accelerate rhetorical force rather than slowing for minor auditing.",
+                "C": "The repetition intensifies moral accountability rather than softening it.",
+                "B": "Paragraph 3 presents charity as overwhelmed by half a million beggars rather than as a sufficient cure."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc06",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "In the final sentence of Passage 1 ('That we have to own it the child of our own wrong does not excuse it, even though it gives it claim upon our utmost patience and tenderest charity'), Riis concludes by",
+              "choices": [
+                "absolving the public since landlords acted alone",
+                "holding society collectively culpable while urging patient, humane redress",
+                "recommending that municipal authorities demolish all island asylums and workhouses",
+                "conceding that private greed cannot be corrected through civic intervention"
+              ],
+              "key": "B",
+              "rationale": "Using first-person plural ('our own wrong'), Riis rejects moral detachment—society created the system, cannot excuse its horrors, and therefore owes its victims patient, humane redress.",
+              "distractorNotes": {
+                "A": "'Our own wrong' explicitly implicates the wider civic community, not landlords alone.",
+                "C": "Demolishing asylums is never recommended in the passage.",
+                "D": "Calling on readers' 'utmost patience and tenderest charity' motivates active reform rather than fatalistic surrender."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc07",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "Which progression best describes how Riis develops his argument across the three paragraphs of Passage 1?",
+              "choices": [
+                "From personal childhood anecdotes in Denmark, to architectural blueprints, to a legislative bill",
+                "From historical testimony tying tenements to crime, to rapid growth, to citywide moral toll",
+                "From praising rapid suburban railways, to blaming rural migrants, to defending laissez-faire landlords",
+                "From abstract theological definitions, to humorous courtroom sketches, to an optimistic rent forecast"
+              ],
+              "key": "B",
+              "rationale": "Paragraph 1 anchors the historical crime link via 1863 inquiry testimony; paragraph 2 shows explosive growth to 37,000 tenements; paragraph 3 indicts the epidemic, economic, and moral cost borne by the whole city.",
+              "distractorNotes": {
+                "A": "Neither Danish boyhood memories nor architectural blueprints appear in Passage 1.",
+                "C": "Paragraph 2 declares rapid transit failed to relieve crowding, and Riis indicts private greed rather than celebrating laissez-faire.",
+                "D": "Neither humorous sketches nor falling-rent forecasts appear anywhere in the excerpt."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc08",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.1.WRITER_CONTEXT_PERSONA"
+              ],
+              "prompt": "When Riis inserts the brief parenthetical '—it were not well otherwise—' in paragraph 3 after observing that 'the forces for good on one side vastly outweigh the bad,' he projects a persona that is",
+              "choices": [
+                "reluctant to admit tenements harm family morality",
+                "dismissive of religious and philanthropic readers in wealthier districts",
+                "uncertain whether public records accurately document urban pauperism",
+                "fair enough to affirm civic decency elsewhere before indicting tenements"
+              ],
+              "key": "D",
+              "rationale": "Briefly affirming the general decency of the city outside the tenements avoids alienating his comfortable readership as villains, focusing their outrage sharply on the broken tenement 'system.'",
+              "distractorNotes": {
+                "A": "Riis calls moral damage to family life 'their worst crime,' showing zero reluctance.",
+                "B": "He appeals directly to readers' moral conscience and 'tenderest charity.'",
+                "C": "He relies confidently on 'the plain public records' throughout."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc09",
+              "stimulusId": "elang-mixed-2-s1",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In paragraph 2, why does Riis place quotation marks around the word 'system' in 'the \"system\" that was the evil offspring of public neglect and private greed'?",
+              "choices": [
+                "To quote a technical engineering specification for suburban train tracks",
+                "To introduce a new vocabulary term invented by the Secretary of the Prison Association",
+                "To signal ironic disdain for treating chaotic human misery as an orderly institution",
+                "To indicate that he favors preserving the arrangement permanently without alteration"
+              ],
+              "key": "C",
+              "rationale": "Quoting 'system' exposes the grim irony that an entrenched apparatus of neglect and greed operates so reliably it looks like a deliberate institution.",
+              "distractorNotes": {
+                "A": "'System' refers to the tenement housing order, not railway track specs.",
+                "B": "The Prison Association testimony in paragraph 1 never uses the word 'system.'",
+                "D": "Calling it an 'evil offspring' makes clear he detests rather than favors preserving it."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc10",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "In sentence [3] of Passage 2, why does the writer compare bioluminescent chemical reactions with incandescent light bulbs?",
+              "choices": [
+                "To show that nineteenth-century marine explorers invented incandescent ship lanterns",
+                "To argue companies should sell bacterial home bulbs",
+                "To prove that deep-sea animals generate higher underwater temperatures than electric lamps",
+                "To make cold-light efficiency clear through a familiar household contrast"
+              ],
+              "key": "D",
+              "rationale": "Contrasting heat-wasting incandescent bulbs against near-100%-efficient cold luciferin chemistry translates an unfamiliar biochemical trait into everyday terms immediately.",
+              "distractorNotes": {
+                "B": "Commercial bacterial home bulbs are never proposed in the draft.",
+                "C": "Sentence [3] explicitly notes bioluminescence is a 'cold chemical glow' wasting almost no heat.",
+                "A": "Ship lanterns and nineteenth-century explorers are never mentioned."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc11",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "What rhetorical role do sentences [4] and [5] play in guiding readers through Passage 2?",
+              "choices": [
+                "They concede that most deep-sea fish are completely blind and cannot detect visual signals.",
+                "They summarize biomedical cancer research before explaining how ocean predators hunt.",
+                "They overturn a common assumption so stealth and decoy cases surprise readers.",
+                "They warn scuba tourists against disturbing glowing jellyfish along coastal beaches."
+              ],
+              "key": "C",
+              "rationale": "Anticipating readers' natural guess ('glowing... advertises a meal') and flipping it ('In reality... camouflage, deception, and defense') sets up the counterintuitive hatchetfish and vampire squid cases.",
+              "distractorNotes": {
+                "A": "Both predator vision and counterillumination depend directly on deep-sea eyes detecting light.",
+                "B": "Biomedical cancer tracking does not appear until sentence [9].",
+                "D": "Coastal jellyfish and tourist safety warnings appear nowhere in sentences [4] and [5]."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc12",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Which sentence in Passage 2 should be deleted because it disrupts the essay's focus on deep-sea bioluminescence?",
+              "choices": [
+                "Sentence [2], because three-quarters is an estimate rather than an exact species count",
+                "Sentence [6], because counterillumination involves faint blue light rather than bright flashes",
+                "Sentence [9], because cancer imaging takes place in terrestrial hospitals rather than submarines",
+                "Sentence [8], because coral tourism is unrelated to deep-ocean light ecology"
+              ],
+              "key": "D",
+              "rationale": "Sentence [8] abruptly shifts to shallow Australian scuba tourism right between deep-sea squid defense ([7]) and biomedical applications ([9]), breaking thematic cohesion.",
+              "distractorNotes": {
+                "A": "Quantifying prevalence ('more than three-quarters') establishes why bioluminescence is 'the dominant language.'",
+                "B": "Hatchetfish counterillumination is a prime concrete illustration of stealth bioluminescence.",
+                "C": "Sentence [9] sets up the exact biomedical conservation stake invoked in sentence [10]."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc13",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.4.RHETORICAL_PUNCTUATION_MODIFIERS"
+              ],
+              "prompt": "In sentence [9], what function does the colon after 'transformed laboratory medicine on land' serve?",
+              "choices": [
+                "It separates two contrasting viewpoints over whether deep-sea mining should proceed.",
+                "It introduces the specific biomedical case proving the opening claim.",
+                "It corrects a dangling modifier linking 'researchers' to 'vampire squid.'",
+                "It signals a parenthetical aside unrelated to bioluminescent proteins."
+              ],
+              "key": "B",
+              "rationale": "Following a complete clause asserting medical impact, the colon spotlights the concrete mechanism—non-invasive bioluminescent tumor tracking.",
+              "distractorNotes": {
+                "A": "Deep-sea mining does not appear until sentence [10].",
+                "C": "No dangling modifier exists in sentence [9].",
+                "D": "The clause after the colon is the central example proving the claim, not a minor aside."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc14",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "In sentence [7], the writer opens with 'Meanwhile,' to introduce the vampire squid. Which transition would sharpen the link between sentence [6] (stealth camouflage) and sentence [7] (startling decoy sparks)?",
+              "choices": [
+                "By contrast,",
+                "For instance,",
+                "Consequently,",
+                "Similarly,"
+              ],
+              "key": "A",
+              "rationale": "Hatchetfish hide quietly by matching background skylight ([6]), whereas vampire squid dazzle attackers with sudden glowing bursts ([7])—contrasting passive stealth against active decoy defense.",
+              "distractorNotes": {
+                "C": "Hatchetfish stealth does not cause vampire squid to eject luminous mucus.",
+                "B": "The vampire squid does not illustrate counterillumination; it illustrates a different defensive tactic.",
+                "D": "While both use light defensively, 'By contrast,' highlights the sharp tactical shift from invisible blending to dazzling distraction."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc15",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "Which revision of sentence [1] tightens the opening while preserving its dramatic contrast between ocean darkness and living light?",
+              "choices": [
+                "Below 200 meters, where sunlight vanishes completely, living light becomes the ocean's primary language of survival.",
+                "Sunlight fades completely below 200 meters in the open ocean, and also living light is important for animals surviving down there.",
+                "In the open ocean far below the surface at 200 meters where sunlight disappears, survival has a dominant language which is living light.",
+                "Past 200 meters of ocean depth, darkness eliminates all biological communication among marine organisms."
+              ],
+              "key": "A",
+              "rationale": "This concise revision trims 'Far below the sunlit surface of the open ocean' and keeps the rhythmic suspense leading straight to 'living light becomes the ocean's primary language of survival.'",
+              "distractorNotes": {
+                "B": "Weakens vivid metaphor into flat, wordy coordination ('and also... down there').",
+                "C": "Clutters the sentence with passive padding ('has a dominant language which is').",
+                "D": "Directly contradicts the draft, which argues living light flourishes as communication in ocean darkness."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc16",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "How does sentence [10] connect the essay's earlier scientific explanation to a broader public-policy claim?",
+              "choices": [
+                "By conceding that scientists have already finished cataloguing all abyssal fish species",
+                "By arguing that deep-sea mining profits should finance underwater robotic camera submarines",
+                "By tying marine ecology and medical tools directly to opposing seabed mining",
+                "By shifting the focus strictly to regulating shallow coral-reef tourism operators"
+              ],
+              "key": "C",
+              "rationale": "Sentence [10] synthesizes both halves of the draft—marine survival strategies ([5]–[7]) and medical reporters ([9])—into an urgent conservation case against unstudied abyssal mining.",
+              "distractorNotes": {
+                "B": "Sentence [10] warns against mining threats rather than proposing mining taxes for submarines.",
+                "A": "It states explicitly that mining threatens habitats 'before scientists have even catalogued their species.'",
+                "D": "Coral-reef tourism was the irrelevant sentence [8] that should be cut."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc17",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "Sentence [11] ('In other words, deep-sea animals make glowing light in many clever ways') undercuts the momentum built by sentence [10]. What is the best editorial decision for sentence [11]?",
+              "choices": [
+                "Keep sentence [11] unchanged because restating the topic in simpler words helps readers forget deep-sea mining.",
+                "Move sentence [11] directly before sentence [1] to serve as the essay's thesis statement.",
+                "Replace sentence [11] with a glossary defining incandescent filaments and voltage.",
+                "Delete sentence [11] so the essay closes cleanly on sentence [10]'s widened ecological and biomedical stakes."
+              ],
+              "key": "D",
+              "rationale": "Sentence [10] already delivers a resonant, high-stakes conclusion uniting marine stewardship and human medicine; deleting the redundant, juvenile tag in [11] lets the essay end at peak force.",
+              "distractorNotes": {
+                "A": "Undermining sentence [10]'s policy stake weakens the entire closing arc.",
+                "C": "A technical glossary of incandescent filaments derails the conclusion completely.",
+                "B": "'In other words' cannot open an essay, and its vague wording ('many clever ways') makes a weak thesis."
+              }
+            },
+            {
+              "id": "elang-mixed-2-mc18",
+              "stimulusId": "elang-mixed-2-s2",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In sentence [5], replacing 'a surprising arsenal of camouflage, deception, and defense' with 'a random assortment of neat luminous tricks' would primarily weaken the draft by",
+              "choices": [
+                "making the essay sound overly technical for a general science-journalism readership",
+                "replacing purposeful evolutionary strategy with casual, trivializing diction",
+                "contradicting the hatchetfish example by suggesting deep-sea light is always invisible",
+                "introducing harsh political jargon inappropriate for marine biology writing"
+              ],
+              "key": "B",
+              "rationale": "'Arsenal' conveys evolved tactical precision, whereas 'random assortment of neat... tricks' drops into breezy slang that misrepresents natural selection as accidental novelty.",
+              "distractorNotes": {
+                "A": "'Neat tricks' is far less technical, not overly technical.",
+                "C": "'Luminous tricks' still refers to visible light rather than claiming invisibility.",
+                "D": "Casual phrases like 'neat tricks' are colloquial, not political jargon."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "fr-open-economy-and-long-run",
+  "kind": "fr-archetype",
+  "title": "Open Economy, Phillips Curve, and Long-Run Growth",
+  "author": "mac-author",
+  "summary": "How to earn full points on Units 5 and 6 synthesis free-response questions: connecting domestic real interest rates to FX appreciation/depreciation and Balance of Payments, translating AD-AS shocks onto the Phillips curve, and graphing long-run growth.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "mac-fr-open-economy-and-long-run-g1",
+      "alt": "Side-by-side synthesis templates. Left: Foreign exchange market (Foreign/Home vs. Quantity of Home Currency) showing D_1 shifting right to D_2 and appreciation from e_1 to e_2. Right: Phillips curve with LRPC at u_n, movement from A to B along SRPC_1, and rightward shift to SRPC_2 reaching C on LRPC."
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "Chaining domestic policy into FX markets, Phillips curves, and long-run growth",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "End-of-exam Long and Short FRs frequently combine domestic stabilization policy (Units 3–4) with long-run Phillips curve adjustments (Unit 5) or international FX and Balance of Payments feedback (Unit 6). Precision on axis labels and mirror-direction rules makes these some of the most reliable points on Section II."
+        },
+        {
+          "type": "figure",
+          "id": "mac-fr-open-economy-and-long-run-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Three high-scoring synthesis rules",
+          "text": "(1) On an FX graph, the currency on the horizontal axis ALWAYS sits in the denominator of the vertical price ratio (e.g., USD / Euro on vertical ↔ Quantity of Euros on horizontal). (2) On a Phillips curve, AD shifts move ALONG SRPC, whereas SRAS shocks and expected-inflation revisions SHIFT SRPC in the mirror direction (SRAS left = SRPC right). (3) Under floating exchange rates, CA + CFA = 0 always holds."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how higher U.S. real interest rates affect the U.S. Capital and Financial Account, the exchange value of the U.S. dollar, and the U.S. Current Account.",
+          "text": "Higher U.S. real interest rates make U.S. bonds more attractive to foreign savers, generating net financial capital inflows and moving the U.S. Capital and Financial Account toward surplus. Foreigners demand more U.S. dollars on FX markets to buy U.S. assets, appreciating the dollar; the stronger dollar reduces U.S. exports and raises U.S. imports, lowering net exports and moving the U.S. Current Account toward an offsetting deficit."
+        },
+        {
+          "type": "trap",
+          "text": "Putting the wrong currency in the denominator of the FX vertical axis (e.g., labeling 'Euros / USD' on a graph for 'Quantity of Euros').",
+          "fix": "Say out loud: 'Price of ONE [horizontal currency] in terms of [other currency].' Price of 1 Euro in USD = USD / Euro."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A country's exports are $350B, imports are $390B, net investment income is +$15B, and net transfers are −$5B under floating exchange rates. Find both CA and CFA.",
+          "answer": "CA = −$30 billion (deficit); CFA = +$30 billion (surplus / net capital inflow).",
+          "steps": [
+            "CA = ($350B − $390B) + $15B − $5B = −$40B + $10B = −$30 billion.",
+            "CA + CFA = 0 → CFA = +$30 billion."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-fr-open-economy-and-long-run-c1",
+          "see": "anatomy",
+          "prompt": "Suppose a country's central bank lowers domestic real interest rates well below foreign real interest rates. State the direction of (a) net capital flows, (b) the domestic currency, (c) domestic net exports, and (d) domestic AD.",
+          "hint": "Start with where financial investors seek higher real yields.",
+          "answer": "(a) Net capital outflows increase (CFA moves toward deficit); (b) domestic currency depreciates; (c) domestic exports rise and imports fall, so net exports increase; (d) higher NX shifts domestic AD rightward.",
+          "steps": [
+            "Lower domestic r → capital flows out → currency depreciates → NX ↑ → AD shifts right."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-fr-open-economy-and-long-run-c2",
+          "see": "anatomy",
+          "prompt": "Contrast how a negative supply shock (energy price spike) versus a negative demand shock (fall in business confidence) appears on a Phillips curve diagram.",
+          "hint": "Recall which shock shifts SRPC and which moves along SRPC.",
+          "answer": "A negative supply shock shifts SRAS left and shifts SRPC UPWARD and RIGHTWARD (higher inflation AND higher unemployment). A negative demand shock shifts AD left and moves the economy DOWNWARD and RIGHTWARD ALONG a fixed SRPC (lower inflation and higher unemployment).",
+          "steps": [
+            "Supply shock (SRAS left) → SRPC shifts up/right.",
+            "Demand shock (AD left) → movement down/right along SRPC."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the Open Economy & Long-Run FR set (60 min)",
+              "ref": "test:fr-open-economy-and-long-run"
+            },
+            {
+              "label": "Unit 5 review: Long-Run Consequences",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 6 review: Open Economy",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

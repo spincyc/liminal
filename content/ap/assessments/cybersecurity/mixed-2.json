@@ -1,0 +1,440 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: logs, hardening, and data defenses",
+  "author": "cybersecurity-author",
+  "directions": "This original Liminal mixed set draws 20 multiple-choice questions across all five units of AP® Cybersecurity at exam pace: 27 minutes, no calculator permitted. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "cyb-mixed-2-s1",
+      "title": "Egress DNS & Web Filtering ACL",
+      "text": "Evaluated top-down on first match:\n```text\nRule  Action  Proto  Source          Destination      Dst Port\n1     ALLOW   UDP    10.60.1.0/24    10.60.1.2/32     53\n2     DENY    UDP    ANY             ANY              53\n3     ALLOW   TCP    10.60.1.0/24    ANY              443\n4     DENY    ANY    ANY             ANY              ANY\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer all 20 questions. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-mixed-2-mc01",
+              "prompt": "An engineering firm encrypts prototype files before storing them on a shared drive so unauthorized employees cannot read the contents. Which CIA triad property is directly strengthened?",
+              "choices": [
+                "Physical security of lobby doorways.",
+                "Availability during utility blackouts.",
+                "Confidentiality of stored prototypes.",
+                "Speed of uncompressed file transfers."
+              ],
+              "key": "C",
+              "rationale": "Encryption restricts data readability strictly to keyholders, protecting confidentiality.",
+              "distractorNotes": {
+                "A": "File encryption protects stored data cryptographically and does not fortify physical lobby entryways.",
+                "B": "Encryption prevents unauthorized reading rather than keeping servers powered online during electrical blackouts.",
+                "D": "Encrypting files adds cryptographic overhead for secrecy rather than accelerating raw transfer speeds."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc02",
+              "prompt": "Upgrading a numeric verification code from 6 decimal digits to 8 decimal digits multiplies the total possible codes by what factor?",
+              "choices": [
+                "2",
+                "10",
+                "20",
+                "100"
+              ],
+              "key": "D",
+              "rationale": "Two additional decimal digits multiply combinations by 10^2 = 100.",
+              "distractorNotes": {
+                "A": "Each added decimal digit multiplies the space by 10, so two digits multiply by 10^2 = 100 rather than 2.",
+                "B": "A factor of 10 corresponds to adding only a single decimal digit (from 6 digits to 7 digits), not two digits.",
+                "C": "Two extra base-10 positions expand multiplicatively (10 × 10 = 100), not additively (2 × 10 = 20)."
+              },
+              "topics": [
+                "CYB.1.AUTHENTICATION_ACCESS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc03",
+              "prompt": "Why do organizations run simulated phishing exercises paired with non-punitive coaching and simple one-click reporting buttons?",
+              "choices": [
+                "Training eliminates the need for email authentication filters.",
+                "Simulations replace multi-factor authentication on VPNs.",
+                "Reporting buttons automatically patch web server flaws.",
+                "Trained staff detect and report lures faster."
+              ],
+              "key": "D",
+              "rationale": "Human-layer awareness and frictionless reporting shorten detection times and cut successful credential harvesting.",
+              "distractorNotes": {
+                "A": "Awareness exercises complement technical SPF, DKIM, and DMARC mail filters under defense in depth rather than replacing them.",
+                "B": "User training lowers click rates but never substitutes for MFA protecting VPNs when a credential still leaks.",
+                "C": "Reporting buttons route suspicious emails to security analysts rather than applying patches to web servers."
+              },
+              "topics": [
+                "CYB.1.SOCIAL_ENGINEERING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc04",
+              "prompt": "Which security control exemplifies a detective safeguard rather than a preventive or corrective control?",
+              "choices": [
+                "Auditing centralized login logs for failed bursts.",
+                "Configuring a default-deny perimeter firewall rule.",
+                "Restoring encrypted databases from an immutable backup.",
+                "Installing steel bollards outside a data center lobby."
+              ],
+              "key": "A",
+              "rationale": "Log review identifies suspicious activity after or during occurrence, functioning as a detective control.",
+              "distractorNotes": {
+                "B": "A default-deny firewall blocks unwanted packets before they enter, acting as a preventive control.",
+                "C": "Restoring from an immutable backup recovers operations after damage occurs, acting as a corrective control.",
+                "D": "Steel bollards physically stop vehicle intrusion before impact, functioning as preventive and deterrent controls."
+              },
+              "topics": [
+                "CYB.1.CIA_TRIAD_RISK",
+                "CYB.1.ETHICS_LAWS_GOVERNANCE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc05",
+              "prompt": "A backup closet draws 1,500 W continuously from a UPS battery bank holding 9,000 Wh of usable energy. How many hours can the UPS sustain the load?",
+              "choices": [
+                "3 hours",
+                "4 hours",
+                "6 hours",
+                "9 hours"
+              ],
+              "key": "C",
+              "rationale": "Dividing 9,000 Wh by 1,500 W yields 6 hours of runtime.",
+              "distractorNotes": {
+                "A": "3 hours would correspond to a 3,000 W load or a 4,500 Wh bank; 9,000 Wh divided by 1,500 W is 6 hours.",
+                "B": "Sustaining 1,500 W for 4 hours consumes only 6,000 Wh, leaving 3,000 Wh unused.",
+                "D": "9 hours would require 13,500 Wh of battery capacity to sustain a continuous 1,500 W draw."
+              },
+              "topics": [
+                "CYB.2.ENVIRONMENTAL_RESILIENCE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc06",
+              "prompt": "Why do high-security offices enforce a 'clean desk policy' alongside locked shredding bins for printed customer statements?",
+              "choices": [
+                "It stops remote brute-force SSH login attempts.",
+                "It prevents casual walk-by viewing and dumpster diving.",
+                "It replaces full-disk encryption on field laptops.",
+                "It lowers air-conditioning load in wiring closets."
+              ],
+              "key": "B",
+              "rationale": "Securing paper records and cross-cut shredding closed physical exposure paths for sensitive printed data.",
+              "distractorNotes": {
+                "A": "Clearing desks and shredding paper protects physical documents and cannot block remote network SSH logins.",
+                "C": "Clean-desk policies secure printed records while full-disk encryption remains necessary for digital laptop drives.",
+                "D": "Locked paper shred bins govern document confidentiality and have no effect on wiring-closet cooling loads."
+              },
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS",
+                "CYB.2.ASSET_LIFECYCLE_MEDIA"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc07",
+              "prompt": "A physical access audit notices that a server-room badge reader logs every entry (`IN`), but the exit uses a manual push bar with no badge swipe (`OUT`). What analytical blind spot does this create?",
+              "choices": [
+                "Entry badge scans stop recording employee ID numbers.",
+                "The push bar blocks fire exits.",
+                "Logs cannot confirm exits or who remains inside.",
+                "Cameras automatically pause recording when exits open."
+              ],
+              "key": "C",
+              "rationale": "Without exit logging or turnstile counting, occupancy tracking and after-hours presence checks remain incomplete.",
+              "distractorNotes": {
+                "A": "A manual exit push bar affects exit tracking only and does not stop the entry reader from recording IDs.",
+                "B": "A mechanical push bar ensures safe emergency egress rather than blocking fire exits.",
+                "D": "CCTV cameras record continuously or on motion independently of whether an exit door uses a push bar."
+              },
+              "topics": [
+                "CYB.2.FACILITY_MONITORING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc08",
+              "prompt": "Using the Egress DNS & Web Filtering ACL, what happens when workstation `10.60.1.25` sends a UDP DNS query directly to external resolver `198.51.100.9` on port 53?",
+              "choices": [
+                "Denied only when it falls through to Rule 4.",
+                "Allowed by Rule 1 because the source is `10.60.1.0/24`.",
+                "Allowed by Rule 3 for outbound external lookups.",
+                "Denied by Rule 2, forcing DNS through `10.60.1.2`."
+              ],
+              "key": "D",
+              "rationale": "Rule 1 allows UDP 53 strictly to internal resolver `10.60.1.2`, so external DNS queries match Rule 2 and are blocked.",
+              "distractorNotes": {
+                "A": "Evaluation stops at Rule 2 (DENY UDP ANY ANY 53), so the query is dropped before reaching Rule 4.",
+                "B": "Rule 1 requires destination 10.60.1.2/32 specifically, so packets headed to 198.51.100.9 do not match Rule 1.",
+                "C": "Rule 3 permits TCP port 443 only and does not match UDP port 53 DNS traffic."
+              },
+              "topics": [
+                "CYB.3.FIREWALLS_SEGMENTATION"
+              ],
+              "stimulusId": "cyb-mixed-2-s1"
+            },
+            {
+              "id": "cyb-mixed-2-mc09",
+              "prompt": "Why does forcing all internal hosts to send DNS queries through a monitored internal resolver (as in the Egress DNS & Web Filtering ACL) improve network security?",
+              "choices": [
+                "It centralizes DNS logs and blocks rogue resolvers.",
+                "It removes TLS from web portals.",
+                "It doubles Ethernet switch link speeds across VLANs.",
+                "It prevents physical USB media from mounting on endpoints."
+              ],
+              "key": "A",
+              "rationale": "Restricting egress DNS prevents malware from bypassing local DNS filtering and provides unified query visibility.",
+              "distractorNotes": {
+                "B": "Centralizing internal DNS governs name resolution and never removes the need for HTTPS/TLS encryption on web portals.",
+                "C": "Routing DNS lookups to an internal resolver improves monitoring and filtering rather than doubling switch link speeds.",
+                "D": "Egress DNS policies filter Layer 3/4 network traffic and cannot block physical USB ports on endpoints."
+              },
+              "topics": [
+                "CYB.3.TRAFFIC_LOGS_INTRUSION",
+                "CYB.3.DNS_TLS_ENCRYPTION_TRANSIT"
+              ],
+              "stimulusId": "cyb-mixed-2-s1"
+            },
+            {
+              "id": "cyb-mixed-2-mc10",
+              "prompt": "How many usable host IPv4 addresses are available on a `/30` point-to-point link between two perimeter routers?",
+              "choices": [
+                "2",
+                "4",
+                "6",
+                "14"
+              ],
+              "key": "A",
+              "rationale": "A /30 subnet has 4 total addresses (2^2); removing network and broadcast leaves exactly 2 host addresses.",
+              "distractorNotes": {
+                "B": "4 is the total IP count in a /30 block (2^2) before subtracting the reserved network and broadcast addresses.",
+                "C": "6 usable hosts belongs to a /29 subnet (2^3 − 2), which reserves 3 host bits instead of 2.",
+                "D": "14 usable hosts belongs to a /28 subnet (2^4 − 2), which is four times larger than a /30 link."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ARCHITECTURE_PROTOCOLS"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc11",
+              "prompt": "Which security control best protects corporate laptops connecting over untrusted hotel Wi-Fi against passive eavesdropping on non-HTTPS internal services?",
+              "choices": [
+                "Disabling the laptop's local host firewall.",
+                "Encrypted corporate VPN tunnel with MFA.",
+                "Using static ARP entries on the hotel router.",
+                "Sharing a static WEP key across traveling staff."
+              ],
+              "key": "B",
+              "rationale": "An authenticated VPN wraps all endpoint traffic in an encrypted tunnel across untrusted local access networks.",
+              "distractorNotes": {
+                "A": "Disabling the host firewall strips away local packet filtering and increases exposure on untrusted hotel Wi-Fi.",
+                "C": "Traveling employees do not control hotel routers, and static ARP addresses local Layer 2 spoofing rather than encryption.",
+                "D": "WEP is a broken legacy encryption protocol and sharing one static key across staff violates modern wireless security."
+              },
+              "topics": [
+                "CYB.3.WIRELESS_REMOTE_SECURITY"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc12",
+              "prompt": "Why does deploying DHCP snooping on enterprise access switches mitigate rogue DHCP man-in-the-middle attacks?",
+              "choices": [
+                "It blocks outbound HTTPS connections on TCP port 443.",
+                "It encrypts HTTP forms with AES.",
+                "It allows DHCP offers only on trusted switch ports.",
+                "It forces every workstation to use a static public IP."
+              ],
+              "key": "C",
+              "rationale": "DHCP snooping drops unauthorized DHCP server replies arriving on user ports, preventing attackers from assigning a fake gateway.",
+              "distractorNotes": {
+                "A": "DHCP snooping filters UDP DHCP server messages on switch ports without blocking outbound TCP 443 HTTPS sessions.",
+                "B": "Switch-level DHCP snooping prevents rogue IP/gateway assignments rather than applying AES encryption to web forms.",
+                "D": "DHCP snooping preserves dynamic private IP assignment from legitimate servers instead of mandating static public IPs."
+              },
+              "topics": [
+                "CYB.3.NETWORK_ATTACKS_MITIGATION"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc13",
+              "prompt": "An administrator locks down a private SSH key file with `chmod 400 ~/.ssh/id_ed25519`. Which symbolic permission string matches octal `400`?",
+              "choices": [
+                "`-rwx------`",
+                "`-rw-------`",
+                "`-r--r--r--`",
+                "`-r--------`"
+              ],
+              "key": "D",
+              "rationale": "Octal 4 grants owner read-only (`r--`), and zeros deny all group and other access (`---`).",
+              "distractorNotes": {
+                "A": "-rwx------ maps to octal 700 (4+2+1), granting write and execute rights absent from mode 400.",
+                "B": "-rw------- maps to octal 600 (4+2), granting owner write permission in addition to read.",
+                "C": "-r--r--r-- maps to octal 444, granting read access to group and others instead of denying them (00)."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc14",
+              "prompt": "Why do organizations enforce configuration baselines (such as CIS-style hardening templates) automatically through device management tools?",
+              "choices": [
+                "Automation stops drift and enforces uniform rules.",
+                "Baselines replace user logins.",
+                "Automated tools make unpatched software immune to flaws.",
+                "Templates replace off-site backups for file servers."
+              ],
+              "key": "A",
+              "rationale": "Automated configuration management detects and corrects unauthorized drift consistently across hundreds of endpoints.",
+              "distractorNotes": {
+                "B": "Automated hardening templates govern system settings and never replace authenticating users at login.",
+                "C": "Configuration baselines reduce exposure but do not eliminate the need to patch vulnerable software binaries.",
+                "D": "Endpoint configuration management enforces uniform settings rather than storing recoverable off-site server backups."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc15",
+              "prompt": "An endpoint monitor detects a sudden spike in local file renames appending a random extension across a user's shared folders within seconds. Which malware activity is most strongly indicated?",
+              "choices": [
+                "Routine DNS cache expiration.",
+                "Active ransomware encryption.",
+                "Normal browser cookie cleanup.",
+                "Scheduled hardware clock sync."
+              ],
+              "key": "B",
+              "rationale": "Rapid bulk file modification and renaming across user and shared paths is a primary behavioral indicator of ransomware.",
+              "distractorNotes": {
+                "A": "DNS cache entries expire quietly in memory and never rename files across shared user directories.",
+                "C": "Browser cookie cleanup modifies isolated browser profile stores rather than bulk-renaming shared work documents.",
+                "D": "Clock synchronization updates OS time counters over NTP without renaming user files with random extensions."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc16",
+              "prompt": "Why should smart-building HVAC and badge-camera IoT devices be prevented from initiating outbound connections to corporate finance servers?",
+              "choices": [
+                "Blocking lateral traffic automatically updates camera firmware.",
+                "IoT sensors require gigabit fiber exclusively on finance VLANs.",
+                "Compromised embedded devices cannot pivot laterally to core data.",
+                "Finance servers cannot run operating-system firewalls."
+              ],
+              "key": "C",
+              "rationale": "Unidirectional segmentation stops weaker embedded devices from serving as stepping stones into sensitive internal tiers.",
+              "distractorNotes": {
+                "A": "Blocking lateral traffic contains network reachability and does not automatically download or install camera firmware.",
+                "B": "HVAC sensors and cameras need minimal bandwidth and belong on isolated IoT VLANs, never on finance VLANs.",
+                "D": "Finance servers can run host firewalls, yet network segmentation adds a vital perimeter boundary against IoT pivoting."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc17",
+              "prompt": "Why is AES-256 preferred over an older 56-bit block cipher such as DES for protecting confidential databases at rest?",
+              "choices": [
+                "DES only operates as a one-way cryptographic hash.",
+                "DES cannot encrypt numeric characters inside SQL tables.",
+                "AES-256 requires no key management or access policies.",
+                "A 256-bit key space resists exhaustive brute-force search."
+              ],
+              "key": "D",
+              "rationale": "A 56-bit key space is trivially exhaustible on modern hardware, whereas 256-bit AES makes brute force infeasible.",
+              "distractorNotes": {
+                "A": "DES is a symmetric block encryption cipher, not a one-way cryptographic hashing algorithm.",
+                "B": "DES encrypts arbitrary binary bytes including numeric SQL fields; its fatal flaw is its short 56-bit key length.",
+                "C": "AES-256 still depends on secure key storage, rotation, and access control policies to protect databases."
+              },
+              "topics": [
+                "CYB.5.CRYPTOGRAPHY_HASHING_PKI"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc18",
+              "prompt": "An attacker adds a hidden form on an external site that submits an authenticated password-change request to a vulnerable banking site where the victim is still signed in. Which control best prevents this attack?",
+              "choices": [
+                "Unpredictable anti-CSRF tokens validated server-side.",
+                "Storing passwords in plaintext inside browser local storage.",
+                "Removing TLS certificate checks on banking APIs.",
+                "Compressing HTML templates before sending them to users."
+              ],
+              "key": "A",
+              "rationale": "Server-verified anti-CSRF tokens cannot be guessed by external origins, blocking forged cross-site state changes.",
+              "distractorNotes": {
+                "B": "Storing plaintext passwords in browser storage creates severe theft exposure and offers no CSRF protection.",
+                "C": "Disabling TLS certificate checks opens connections to man-in-the-middle interception rather than stopping CSRF.",
+                "D": "HTML compression reduces transfer bandwidth without verifying whether a state-changing request came from the trusted site."
+              },
+              "topics": [
+                "CYB.5.WEB_INPUT_VULNERABILITIES"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc19",
+              "prompt": "During code review, why is allow-list input validation (accepting only expected formats such as digits `0-9`) generally stronger than block-list filtering?",
+              "choices": [
+                "Allow-lists encrypt user inputs before browsers send them.",
+                "Block-lists miss novel encodings or edge-case syntax bypasses.",
+                "Block-lists prevent databases from using parameterized queries.",
+                "Allow-lists remove the need for authentication on admin pages."
+              ],
+              "key": "B",
+              "rationale": "Defining strictly permitted input shapes prevents unexpected characters and encoding tricks that evade partial block-lists.",
+              "distractorNotes": {
+                "A": "Allow-list validation checks input syntax on the server and does not encrypt data before browsers transmit it.",
+                "C": "Block-lists and parameterized queries are independent mechanisms; allow-lists complement prepared statements cleanly.",
+                "D": "Input validation verifies data format and never replaces authentication or authorization checks on admin pages."
+              },
+              "topics": [
+                "CYB.5.SECURE_CODING_SDLC"
+              ]
+            },
+            {
+              "id": "cyb-mixed-2-mc20",
+              "prompt": "How does an immutable (write-once-read-many) cloud backup vault improve recovery confidence after an account takeover?",
+              "choices": [
+                "Immutable vaults automatically scan source code for web bugs.",
+                "Compromised admin logins cannot erase locked backups.",
+                "Write-once storage doubles daily application write speeds.",
+                "Immutable backups remove the need for data classification."
+              ],
+              "key": "B",
+              "rationale": "Retention locks prevent attackers with stolen administrative credentials from wiping or encrypting recovery snapshots.",
+              "distractorNotes": {
+                "A": "Immutable storage locks backup objects against alteration rather than performing static source-code analysis.",
+                "C": "Retention locks protect backup integrity after writing and do not double live production write throughput.",
+                "D": "Organizations still classify data to decide which records need immutable backup vaults and what retention period applies."
+              },
+              "topics": [
+                "CYB.5.DATA_LIFECYCLE_BACKUPS",
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

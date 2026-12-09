@@ -1,0 +1,169 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Poetry II",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 5: closed vs. open poetic forms, extended metaphors and metaphysical conceits, personification and cultural/mythic allusion, and meter, enjambment, caesura, and syntax. Answer all five checks cold first.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "elit-review-u5-g1",
+      "alt": "Three-column blueprint for Unit 5 Poetic Form comparing Petrarchan Sonnet (8-line octave ABBA ABBA, volta at line 9, 6-line sestet), Shakespearean Sonnet (three quatrains ABAB CDCD EFEF, volta at line 9 or 13, closing couplet GG), and Open Form or Free Verse (structure driven by line breaks, enjambment, anaphora, cadence, and white space).",
+      "caption": "Connect closed-form rules—and deliberate breaks from them—directly to the poem's evolving tension."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold retrieval checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all five checks cold before scrolling to the blueprint and summary below."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u5-c1",
+          "see": "core-concepts",
+          "prompt": "Compare the structural architecture and typical volta placement of a Petrarchan (Italian) sonnet versus a Shakespearean (English) sonnet.",
+          "hint": "Count lines in octave/sestet versus quatrains/couplet, and check where the turn arrives.",
+          "answer": "A Petrarchan sonnet divides into an 8-line octave (typically ABBA ABBA) posing a problem or observation and a 6-line sestet (CDCDCD/CDECDE) pivoting at line 9 (the volta) to answer or reframe it. A Shakespearean sonnet unfolds across three 4-line quatrains (ABAB CDCD EFEF) and a punchy closing couplet (GG), placing its turn at line 9 or dramatically at line 13.",
+          "steps": [
+            "Check rhyme pattern first to diagnose Petrarchan vs. Shakespearean vs. hybrid.",
+            "Inspect lines 8–9 AND lines 12–13 for pivot markers ('Yet', 'But', 'And for all this')."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u5-c2",
+          "see": "core-concepts",
+          "prompt": "What distinguishes an extended metaphor (or metaphysical conceit) from an ordinary one-line metaphor, and how should you analyze one in an essay?",
+          "hint": "Think of John Donne's twin compasses or Emily Dickinson's horse-like railway train.",
+          "answer": "An extended metaphor sustains and develops a single comparison across multiple lines or an entire poem—and a metaphysical conceit yokes two strikingly unlike domains (such as spiritual love and geometric drafting compasses). Analyze how each new facet of the comparison deepens or tests the speaker's claim rather than stating the comparison once.",
+          "steps": [
+            "Trace the conceit step by step: what new detail does stanza 2 or 3 add to the base comparison?",
+            "Explain WHY this surprising vehicle reveals something ordinary romantic clichés could not."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u5-c3",
+          "see": "traps-and-models",
+          "prompt": "Distinguish enjambment, end-stopped lines, and caesura, and give one concrete interpretive effect each syntactic device can produce.",
+          "hint": "Focus on how punctuation controls breath, speed, anticipation, and abrupt halts.",
+          "answer": "Enjambment runs a grammatical clause across a line break without terminal punctuation (creating rushing momentum, suspense, or double meaning at the broken edge). An end-stopped line closes cleanly with punctuation (conveying poise, finality, or containment). A caesura inserts a strong pause inside a line via punctuation (creating sudden shock, hesitation, or stark antithesis).",
+          "steps": [
+            "Read aloud silently in your head to feel where sentences surge forward versus slam into a wall.",
+            "Always tie syntactic speed or pauses to the emotional action happening in that exact line."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u5-c4",
+          "see": "worked-examples",
+          "prompt": "Read this original two-line practice excerpt: 'The iron ferry gnaws the harbor ice, / Patient as Charon counting copper fare.' Name two distinct figurative techniques operating here and explain how they interact.",
+          "hint": "Spot the animal/predatory verb on an inanimate vessel plus the classical underworld reference.",
+          "answer": "Personification/zoomorphism ('gnaws', 'Patient') fuses with classical mythological allusion ('Charon counting copper fare,' ferryman of the dead across the River Styx). Together, they transform an ordinary cold commuter crossing into a grim, relentless passage toward mortality.",
+          "steps": [
+            "Unpack 'gnaws' (relentless scraping persistence) alongside 'Patient' (inevitable calm).",
+            "Unpack 'Charon' (death's toll-collector) to show how allusion elevates routine winter transit into existential weight."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u5-c5",
+          "see": "core-concepts",
+          "prompt": "In an open-form (free-verse) poem lacking fixed rhyme or meter, what four craft choices replace traditional stanzaic form to create structure and emphasis?",
+          "hint": "Think of Langston Hughes's 'The Negro Speaks of Rivers' or Walt Whitman.",
+          "answer": "Open-form poems organize meaning through (1) deliberate line-length variation (long flowing lines vs. spare short lines), (2) anaphora and rhythmic refrains, (3) visual stanza grouping and white space, and (4) internal sound patterns such as alliteration, assonance, and syntactic parallelism.",
+          "steps": [
+            "Never claim an open-form poem 'has no structure'—describe the exact organic pattern governing its pacing.",
+            "Ask why the poet chose a single-line stanza or abruptly shortened a closing line."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 5 rules: Form, conceit, allusion, and sound",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "elit-review-u5-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Form creates expectation; breaking form creates shock",
+          "text": "Closed forms (sonnets, quatrains, heroic couplets) build disciplined rhythmic order that can mirror emotional restraint, intellectual poise, or social confinement. Whenever a poet breaks rhythm with a sharp caesura, extra beat, or irregular rhyme, pay immediate attention—meaning almost always spikes at the fracture.",
+          "conditions": [
+            "Check sound texture honestly: harsh plosives (t, d, k, p, b) and sibilance (s, sh, z) reinforce tension, anger, or hiss; long vowels and liquid consonants (l, m, n, r) slow cadence into elegy or tenderness.",
+            "When unpacking an allusion (biblical, classical, historical), state both its original context and how the poet adapts—or ironically twists—it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 5 traps and model commentary",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing 'The poet uses enjambment to make the poem flow smoothly' or 'The rhyme scheme makes the poem fun to read.'",
+          "fix": "Link syntax and sound directly to content: 'Enjambing \"over the bent / World\" momentarily isolates the adjective \"bent\" at the line edge, weighting the earth's bruised curvature before releasing tension into \"ah! bright wings.\"'"
+        },
+        {
+          "type": "model",
+          "prompt": "Analyzing an extended conceit across multiple stages cleanly.",
+          "text": "Donne refuses to let separation signify fracture: first flattening the lovers' single soul into hammered gold that expands 'to ayery thinnesse' without breaking, he then reimagines two bodies as 'stiffe twin compasses' whose fixed center leans lovingly toward the roaming foot—turning geometry itself into proof of inevitable reunion."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked form-and-sound example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Original practice quatrain: 'We stacked the slate, we stacked the slate, we stacked / The crooked stones until our knuckles bled— / Yet frost crept through the mortar where it cracked / And tumbled down the boundary we had wed.' Analyze how repetition, enjambment, and caesura reinforce meaning.",
+          "answer": "Grinding labor enacted by repetition collides against quiet natural undoing across the line-3 pivot.",
+          "steps": [
+            "Repetition ('We stacked the slate...'): Hammering three identical beats mirrors exhausting, repetitive toil.",
+            "Enjambment ('we stacked / The crooked stones'): Splitting verb from object enacts physical strain lifting heavy stone across the line break.",
+            "Dash & Volta ('bled— / Yet frost crept'): The sharp dash pauses on bodily cost before 'Yet' pivots to winter's effortless dismantling of human boundaries."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Poetry Analysis (Q1) workshop guide",
+              "ref": "guide:fr-poetry-analysis"
+            },
+            {
+              "label": "Unit 8 review: Poetry III",
+              "ref": "guide:review-u8"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

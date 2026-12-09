@@ -1,0 +1,105 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for Comparative Government",
+  "author": "cgov-strategy-author",
+  "summary": "Practical decision routines for the 55-question, 60-minute Section I: auditing country tags, reading quantitative charts without misreading units, dissecting secondary-source passages, and avoiding country-swap distractors.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "three-item-types",
+      "title": "Handling the three Section I item formats",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section I combines three item formats: standalone institutional and conceptual questions, quantitative stimulus sets (charts or tables with 2–3 questions each), and qualitative secondary-source passage sets (2–3 questions each). Because you average roughly 65 seconds per item, your goal is to match each question to the right reading habit immediately."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Quantitative sets: read the title, subtitle, axis labels, units (%, index points, thousands of USD), and legend BEFORE reading the questions. Verify whether the question asks for a raw difference (percentage points), a ratio (times larger), or a percent change.",
+            "Secondary-source passage sets: identify the author's core analytical distinction in one phrase (for example, 'state vs. regime' or 'horizontal vs. vertical accountability'). Answer strictly from the passage's argument before connecting it to one of the six core countries.",
+            "Standalone country/concept items: lock onto the exact country name and institutional level first (unitary vs. federal, parliamentary vs. presidential, SMD vs. mixed-member) before scanning choices."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-patterns",
+      "title": "Recognizing common Comparative Government distractors",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Four recurring distractor patterns and how to eliminate them quickly.",
+          "head": [
+            "Distractor trap",
+            "What it looks like",
+            "Fast elimination check"
+          ],
+          "rows": [
+            [
+              "Country swap",
+              "Assigning a real institution to the wrong core country (e.g., Guardian Council in Nigeria, sexenio in Russia)",
+              "Tag each institution to its exact country (UK, MX, NG, RU, CN, IR) before accepting a choice."
+            ],
+            [
+              "Empirical vs. normative slip",
+              "Choosing a 'should / moral duty' value judgment when asked for an empirical conclusion",
+              "Empirical claims are testable against data; normative claims prescribe what ought to happen."
+            ],
+            [
+              "Formal vs. practical confusion",
+              "Treating Russia's federal constitution or China's NPC as operating like checks in Mexico or the UK",
+              "Ask whether power works that way in practice, not just on constitutional paper."
+            ],
+            [
+              "Unit or denominator swap",
+              "Picking percentage points when asked for percent increase, or using the ending value as the denominator",
+              "Write out (new − old) / old × 100% mentally for percent change versus (A − B) for percentage-point gaps."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Assuming the longest or most detailed choice is automatically correct.",
+          "fix": "Wrong choices often look detailed because they accurately describe a different core country. Verify factual accuracy for the exact country and concept asked—not choice length."
+        },
+        {
+          "type": "rule",
+          "title": "When to skip and return",
+          "text": "If two choices survive after 60 seconds, narrow to your top guess, mark the number in the margin, and move forward. Every question is worth exactly 1 raw point—never sacrifice three quick standalone points to agonize over one dense passage item.",
+          "conditions": [
+            "Never leave a bubble blank—there is no guessing penalty.",
+            "Save 3–4 minutes at the end to recheck flagged arithmetic and 'EXCEPT / NOT' stems."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-links",
+      "title": "Put the method to work",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Mixed set 1 (20 MC, 22 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Mixed set 2 (20 MC, 22 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Six core countries comparison guide",
+              "ref": "guide:six-countries-comparison-guide"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Businesses, Competition, and New Ideas",
+  "author": "bpf-author",
+  "summary": "A retrieval-first review of Unit 1 (20–30% of Section I on the AP® Business with Personal Finance Exam). Work five cold recall checks and three calculation/feasibility problems before studying the rules, traps, model justifications, and worked examples.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these five recall checks from memory on scratch paper before scrolling down. Every missed check points directly to the section below you should study."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c1",
+          "see": "what-to-know",
+          "hint": "Separate the fixed costs paid regardless of volume from the profit left on each individual unit sold.",
+          "prompt": "Write the formulas for (a) Unit Contribution Margin, (b) Break-Even Quantity, and (c) Target-Profit Quantity. Explain what happens to the break-even point if variable cost per unit rises while selling price stays flat.",
+          "answer": "(a) CM = P − VC. (b) BEQ = Fixed Costs / (P − VC). (c) Target-Profit Quantity = (Fixed Costs + Target Operating Profit) / (P − VC). If VC rises while P stays flat, CM shrinks, so break-even quantity shifts higher (rightward).",
+          "steps": [
+            "Each unit sold must first pay its own VC; the leftover (P − VC) pays down Fixed Costs.",
+            "A smaller denominator (P − VC) forces a larger BEQ."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c2",
+          "see": "what-to-know",
+          "hint": "Compare owner liability, federal tax treatment, and equity-raising flexibility across the four major business structures.",
+          "prompt": "Contrast Sole Proprietorship, General Partnership, LLC, and C-Corporation across three criteria: personal liability protection, default federal income taxation, and suitability for issuing preferred shares to institutional venture investors.",
+          "answer": "Sole Proprietorship & General Partnership: unlimited personal liability, pass-through taxation, cannot issue corporate preferred stock. LLC: limited personal liability, pass-through taxation by default, rarely used for institutional VC preferred stock. C-Corporation: limited personal liability, corporate tax plus dividend double taxation, standard structure for issuing preferred equity to VC investors.",
+          "steps": [
+            "Group unlimited-liability forms (sole proprietorship, general partnership) apart from limited-liability shields (LLC, C-Corp).",
+            "Distinguish pass-through default taxation (LLC) from corporate double taxation + preferred-stock capability (C-Corp)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c3",
+          "see": "what-to-know",
+          "hint": "Think about who collected the data and how the three concentric market-sizing layers narrow down.",
+          "prompt": "Distinguish primary from secondary market research, and define TAM, SAM, and SOM in order from broadest to narrowest.",
+          "answer": "Primary research is gathered firsthand by the venture (interviews, surveys, paid MVP pilots); secondary research reuses existing published data (census figures, trade reports). TAM = Total Addressable Market (everyone in the broad category); SAM = Serviceable Available Market (segment reachable by the venture's geography and model); SOM = Serviceable Obtainable Market (realistic near-term captured share).",
+          "steps": [
+            "Firsthand collection = primary; pre-existing reports = secondary.",
+            "Multiply step by step: TAM → SAM filter → SOM capture rate."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c4",
+          "see": "what-to-know",
+          "hint": "Recall the nine blocks grouped into feasibility (left) and customer/revenue desirability (right).",
+          "prompt": "Name all nine blocks of the Business Model Canvas and explain why Value Propositions sits in the center connecting operational blocks to customer blocks.",
+          "answer": "Left (feasibility/cost): Key Partners, Key Activities, Key Resources, Cost Structure. Center: Value Propositions. Right (desirability/revenue): Customer Relationships, Channels, Customer Segments, Revenue Streams. Value Propositions sits at the center because every promised customer benefit must be operationally deliverable by left-side resources/activities AND monetizable through right-side channels/segments.",
+          "steps": [
+            "List the 4 left-side cost/feasibility blocks and 4 right-side revenue/market blocks.",
+            "Connect left-side feasibility directly to right-side customer promises."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c5",
+          "see": "traps",
+          "hint": "Consider why hypothetical survey answers ('I might buy it') differ from binding pre-orders.",
+          "prompt": "Explain why a founder should test a low-cost Minimum Viable Product (MVP) or refundable deposit pilot before signing a multi-year factory lease, even after 80% of surveyed shoppers say they like the product concept.",
+          "answer": "Verbal survey enthusiasm suffers from social-desirability and hypothetical-intention bias—shoppers easily say 'yes' when spending nothing. A paid MVP or deposit pilot tests real willingness to pay and repeat behavior before locking the venture into irreversible fixed monthly lease costs.",
+          "steps": [
+            "Separate stated verbal interest from revealed paid behavior.",
+            "Link premature fixed leases to high break-even failure risk."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problems",
+      "title": "Mixed Unit 1 calculation and feasibility problems",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work these three exam-style problems with a calculator before opening the hidden answers."
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c6",
+          "see": "worked-examples",
+          "hint": "Compute unit contribution margin ($45 − $20) first, then solve both break-even and target profit.",
+          "prompt": "A portable camping stove sells for $45 with $20 variable cost and $9,000 monthly fixed costs. Calculate (a) monthly break-even units and (b) units needed to earn a $3,500 monthly operating profit.",
+          "answer": "(a) 360 stoves/month. (b) 500 stoves/month.",
+          "steps": [
+            "CM = $45 − $20 = $25/stove.",
+            "(a) BEQ = $9,000 / $25 = 360 stoves.",
+            "(b) Target volume = ($9,000 + $3,500) / $25 = $12,500 / $25 = 500 stoves."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c7",
+          "see": "worked-examples",
+          "hint": "Apply the SAM percentage first, then the SOM percentage, then multiply by $60.",
+          "prompt": "A local tutoring app identifies 30,000 high-school students in its county (TAM), estimates 20% take honors math (SAM), and projects capturing 15% of honors math students in Year 1 (SOM) at $60/year. Compute projected Year 1 SOM revenue.",
+          "answer": "$54,000.",
+          "steps": [
+            "SAM = 30,000 × 20% = 6,000 students.",
+            "SOM = 6,000 × 15% = 900 students.",
+            "Year 1 SOM revenue = 900 × $60 = $54,000."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "bpf-review-u1-c8",
+          "see": "model-wording",
+          "hint": "Identify both the liability risk and the tax/investor profile before selecting an entity.",
+          "prompt": "Two physical therapists open a neighborhood sports-recovery clinic with no plans to raise venture capital, but face significant client injury and slip-and-fall liability. Recommend an appropriate legal structure and give two distinct reasons.",
+          "answer": "Recommend a Multi-Member LLC. First, it shields both founders' personal homes and savings from clinic premises or malpractice-related business debts (unlike a general partnership's unlimited joint and several liability). Second, it maintains simple pass-through taxation without C-Corporation double taxation or corporate board overhead.",
+          "steps": [
+            "Reject General Partnership due to unlimited personal liability in a physical-contact clinic.",
+            "Prefer LLC over C-Corp because no institutional VC preferred stock is needed and pass-through tax avoids double taxation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Break-even and cost-structure behavior",
+          "text": "Unit Contribution Margin (P − VC) is the dollar surplus each unit contributes toward Fixed Costs. Raising fixed costs shifts Total Cost up in parallel (raising BEQ); raising variable cost steepens Total Cost (also raising BEQ); raising selling price steepens Total Revenue (lowering BEQ).",
+          "conditions": [
+            "At quantities below BEQ, Total Cost exceeds Total Revenue, creating an operating loss equal to (BEQ − Q) × CM.",
+            "At quantities above BEQ, operating profit equals (Q − BEQ) × CM."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Legal forms, governance, and stakeholder ethics",
+          "text": "Choose a legal structure by balancing personal liability shielding, tax simplicity, ownership continuity, and investor requirements. Maintain separate business bank accounts so courts respect limited-liability boundaries.",
+          "conditions": [
+            "Sole proprietorships and general partnerships carry unlimited personal liability; LLCs and C-Corporations provide limited liability.",
+            "Stakeholder ethics requires transparent safety/quality disclosure and avoiding undisclosed conflicts of interest—protecting long-term brand trust and preventing legal penalties."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Business Canvas coherence and market validation",
+          "text": "A viable Business Canvas aligns customer pain points (Value Propositions, Segments, Channels, Revenue Streams) with feasible delivery capacity (Key Resources, Key Activities, Key Partners, Cost Structure) validated through both secondary sizing (TAM/SAM/SOM) and primary MVP tests.",
+          "conditions": [
+            "Every promised feature in Value Propositions (e.g., 15-minute delivery, zero-plastic liners, 90-day warranties) must be backed by matching resources and budgeted costs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Common Unit 1 traps",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Dividing fixed costs by Selling Price instead of Unit Contribution Margin when calculating break-even units.",
+          "fix": "Always subtract variable cost from price first: BEQ = FC / (P − VC). Only the leftover margin covers fixed costs."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming an LLC automatically avoids paying any income taxes at all.",
+          "fix": "Default LLCs use pass-through taxation: business profits still face federal income tax, reported on the owners' personal returns (avoiding C-Corp double taxation, not taxes altogether)."
+        },
+        {
+          "type": "trap",
+          "text": "Applying the SOM capture percentage directly to TAM while skipping the SAM filter.",
+          "fix": "Multiply sequentially: TAM × SAM% = SAM; SAM × SOM% = SOM."
+        }
+      ]
+    },
+    {
+      "id": "model-wording",
+      "title": "Model justifications",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Justifying LLC over General Partnership and C-Corporation.",
+          "text": "Forming a Multi-Member LLC is best for this two-founder neighborhood service venture. Unlike a General Partnership—which exposes both owners to unlimited joint and several personal liability—an LLC separates personal savings from business lawsuits. Because the founders do not seek venture-capital preferred stock, an LLC also avoids a C-Corporation's double taxation on dividends and formal board governance."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "A thermal lunchbox sells for $36 with $18 variable cost and $10,800 monthly fixed overhead. Calculate monthly break-even units and monthly operating profit at 750 units.",
+          "answer": "Break-even = 600 units/month; operating profit at 750 units = $2,700/month.",
+          "steps": [
+            "Unit CM = $36 − $18 = $18/unit.",
+            "BEQ = $10,800 / $18 = 600 units/month.",
+            "Profit at 750 units = (750 − 600) × $18 = 150 × $18 = $2,700 (check: $27,000 rev − $13,500 VC − $10,800 FC = $2,700)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 1 course plan",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Unit 1 test",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Business Canvas Validation workshop guide",
+              "ref": "guide:fr-business-canvas-validation"
+            },
+            {
+              "label": "Mixed set 1",
+              "ref": "test:mixed-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

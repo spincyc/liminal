@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Period 4: 1800–1848",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 4 (1800–1848): Marshall Court nationalism, Market Revolution canals/mills, Jacksonian democracy and the Second Party System, Second Great Awakening reforms, King Cotton and enslaved resistance, Missouri Compromise, and Indian Removal.",
+  "minutes": 50,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 4 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Name the holding and constitutional impact of three landmark Marshall Court decisions: Marbury v. Madison (1803), McCulloch v. Maryland (1819), and Gibbons v. Ogden (1824).",
+          "hint": "Pair judicial review, implied federal powers/supremacy, and interstate commerce.",
+          "answer": "Marbury v. Madison (1803) established federal judicial review over acts of Congress. McCulloch v. Maryland (1819) upheld Congress's implied power to charter a national bank (Necessary & Proper Clause) and barred state taxes on federal institutions (Supremacy Clause). Gibbons v. Ogden (1824) struck down a state steamboat monopoly, affirming federal supremacy over interstate commerce.",
+          "steps": [
+            "Give the exact doctrine for each case.",
+            "Connect all three to expanding national legal/economic unity."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Trace how the Market Revolution (1815–1848) linked the Northeast, Midwest, and South economically while transforming Northern work and gender norms.",
+          "hint": "Connect Erie Canal, Lowell mills, cotton gin, Irish/German immigrants, and 'separate spheres.'",
+          "answer": "Canals (Erie Canal, 1825), steamboats, railroads, and telegraphs connected Midwestern grain farms to Northeastern manufacturing cities while Southern cotton supplied Lowell textile mills. Paid work shifted from household workshops to clock-driven wage factories (staffed first by farm women, then Irish immigrants), fostering middle-class 'separate spheres' (cult of domesticity) alongside nativist backlash.",
+          "steps": [
+            "Show regional linkage across all three regions.",
+            "Describe factory labor and middle-class gender shifts."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u4-c3",
+          "see": "traps-and-models",
+          "prompt": "Compare the Democratic Party (Andrew Jackson) and the Whig Party (Henry Clay) across three policy disputes of the 1830s–1840s.",
+          "hint": "National Bank (Bank War), federal internal improvements/tariffs (American System), and executive power ('King Andrew').",
+          "answer": "Jacksonian Democrats opposed the Second Bank of the U.S. (Bank War veto, 1832), opposed federal subsidies for local infrastructure (Maysville Road veto), favored lower tariffs and rapid western settlement/Indian Removal, and championed strong executive populism. Whigs backed Henry Clay's American System (national bank, protective tariffs, internal improvements), favored congressional supremacy over 'King Andrew,' and attracted commercial/moral-reform voters.",
+          "steps": [
+            "Contrast views on the Bank and tariffs/infrastructure.",
+            "Contrast views on presidential vs. legislative power."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u4-c4",
+          "see": "what-to-know",
+          "prompt": "Connect the Second Great Awakening to at least three antebellum reform movements, naming one specific leader or document for each.",
+          "hint": "Abolitionism (Garrison/Douglass), women's rights (Stanton/Seneca Falls 1848), temperance, Horace Mann (schools), or Dorothea Dix (asylums).",
+          "answer": "Preaching human free will and moral perfectibility, Second Great Awakening revivals energized immediate abolitionism (William Lloyd Garrison's The Liberator 1831; Frederick Douglass's 1845 Narrative), women's rights (Elizabeth Cady Stanton and the 1848 Seneca Falls Declaration of Sentiments), public education (Horace Mann), mental-asylum reform (Dorothea Dix), and temperance.",
+          "steps": [
+            "Link revivalist moral perfectionism causally to social activism.",
+            "Pair three movements with concrete leaders or texts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 4 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how the 1820 Missouri Compromise and the 1830 Indian Removal Act both stemmed from booming Southern cotton expansion.",
+          "hint": "Connect soil-depleting cotton demand to western slavery disputes and seizing Cherokee/Choctaw/Creek lands.",
+          "answer": "After the cotton gin made short-staple cotton wildly profitable, planters pushed relentlessly west. When Missouri sought slave-state admission, the 1820 Compromise paired Missouri with free Maine and drew the 36°30' boundary. Inside the Southeast, state hunger for fertile cotton soil and Georgia gold drove the 1830 Indian Removal Act and the Cherokee Trail of Tears (1838) despite Worcester v. Georgia (1832).",
+          "steps": [
+            "Tie cotton boom directly to Missouri's 1820 admission fight.",
+            "Tie cotton land demand directly to 1830s southeastern Indian Removal."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "Contrast how Southern planters defended slavery in the 1830s ('positive good') with how enslaved African Americans resisted bondage culturally and physically.",
+          "hint": "Pair Calhoun's paternalism/anti-literacy laws against Nat Turner (1831), Underground Railroad, spirituals, and covert slowdowns.",
+          "answer": "Led by John C. Calhoun, Southern spokesmen abandoned 'necessary evil' apologies to defend slavery as a 'positive good' superior to Northern wage labor and passed anti-literacy codes plus the House Gag Rule. Enslaved people resisted through overt revolts (Nat Turner, 1831), escapes on the Underground Railroad, secret literacy (Douglass), work slowdowns, and resilient kinship networks and spirituals.",
+          "steps": [
+            "Define pro-slavery ideology cleanly.",
+            "Contrast with concrete overt and covert enslaved resistance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 4: 1800–1848)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 4 (1800–1848) economic, political, and social transformations.",
+          "head": [
+            "Turning Point",
+            "Date",
+            "Long-Term Impact"
+          ],
+          "rows": [
+            [
+              "Louisiana Purchase & War of 1812",
+              "1803 / 1812–15",
+              "Doubled U.S. territory; ended Federalist Party; boosted economic nationalism"
+            ],
+            [
+              "Marshall Court & Monroe Doctrine",
+              "1803–1824",
+              "Cemented judicial review, federal commerce power, and hemispheric non-colonization"
+            ],
+            [
+              "Missouri Compromise",
+              "1820",
+              "Paired MO (slave) and ME (free); banned slavery north of 36°30' in Louisiana Purchase"
+            ],
+            [
+              "Erie Canal & Lowell Mills",
+              "1820s–1830s",
+              "Slashed freight costs 90%; linked Midwest grain to NYC; launched industrial wage work"
+            ],
+            [
+              "Jacksonian Democracy, Bank War & Trail of Tears",
+              "1828–1838",
+              "Universal white male suffrage; Second Party System; Nullification; forced Native removal"
+            ],
+            [
+              "The Liberator & Seneca Falls Convention",
+              "1831 / 1848",
+              "Launched immediate abolitionism and organized U.S. women's suffrage/equality movement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 4 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Crediting Andrew Jackson with personally writing laws granting universal white male suffrage.",
+          "fix": "Most states had already lowered or dropped property tests for white men during the 1810s–1820s BEFORE 1828; Jackson was the primary beneficiary and symbol of mass white male democracy, not its sole creator."
+        },
+        {
+          "type": "trap",
+          "text": "Saying President Jackson strictly enforced the Supreme Court's Worcester v. Georgia (1832) decision.",
+          "fix": "Chief Justice Marshall ruled Georgia had no jurisdiction inside Cherokee lands, yet Jackson declined to enforce the ruling against Georgia, paving the way for the forced 1838 Trail of Tears under Martin Van Buren."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 4 causation sentence linking the Market Revolution to political conflict:",
+          "text": "Because the Erie Canal and mechanized textile mills tied the Northeast and Midwest into an integrated free-labor market while the cotton gin bound the Deep South to export slavery, federal tariff bills like the 1828 Tariff of Abominations ignited fierce sectional resistance culminating in South Carolina's Nullification Crisis."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 4 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why white male suffrage expanded dramatically between 1800 and 1840 while voting rights for free African Americans and women narrowed or remained blocked.",
+          "answer": "As western states entered the Union without landed property tests and eastern parties competed for white working-class voters, state conventions dropped wealth qualifications for white men—yet simultaneously anchored citizenship explicitly in white masculinity, restricting free Black voting (e.g., Pennsylvania 1838, New York 1821) and keeping women barred from ballots.",
+          "steps": [
+            "Identify the driver of white male suffrage (western states + party competition).",
+            "Contrast directly with explicit racial and gender exclusions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "SAQ workshop guide",
+              "ref": "guide:fr-short-answer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

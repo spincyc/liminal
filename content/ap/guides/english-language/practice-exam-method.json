@@ -1,0 +1,132 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "practice-exam-method",
+  "kind": "strategy",
+  "title": "How to take, score, and learn from a full practice exam",
+  "author": "elang-strategy-author",
+  "summary": "An action-driven protocol for Practice exams A and B: simulating May 2027 timing without a calculator, marking confidence on Section I, redoing missed multiple-choice items cold before reading rationales, self-scoring essays rigorously, and routing every error cause to a concrete next task.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "taking-exam",
+      "title": "Before and during the sitting",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A practice exam changes your exam-day performance only when you simulate real endurance and convert every mistake into targeted re-practice. Simply checking your raw total and moving on leaves the same habits intact."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Block out 3 hours 15 minutes (60 minutes Section I, brief 10-minute break, 135 minutes Section II) with zero phone interruptions and no outside dictionaries or calculators.",
+            "During Section I, place a small star beside any question where you are choosing between two options or guessing; this separates genuine knowledge gaps from misreads.",
+            "Before opening the answer key, write down your predicted raw multiple-choice total (out of 45) and predicted raw essay points (out of 6 each). Comparing prediction to reality trains accurate self-monitoring.",
+            "Record raw points only by section and by unit (Units 1 through 4). Liminal tallies are practice records, not AP® scores, and never convert to scaled scores."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Redo every missed MC item cold before reading the rationale",
+          "text": "When grading Section I, mark missed question numbers WITHOUT reading the keyed letter or explanation first. Return to the passage with fresh eyes, re-answer each missed item cold, and ONLY then open the rationale and distractor notes.",
+          "conditions": [
+            "If you solve the item accurately on the cold retry, the root cause was pacing, rushing, or a careless stem misread rather than a conceptual gap.",
+            "If you miss it a second time, read every wrong-choice distractor note carefully to see which rhetorical trap fooled you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "error-routing",
+      "title": "Error-cause routing and essay rewrites",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Route every diagnostic weakness from Practice exam A or B to a specific next Liminal task.",
+          "head": [
+            "Observed pattern in your error log",
+            "Likely root cause",
+            "Concrete next action"
+          ],
+          "rows": [
+            [
+              "Missed Unit 1 items on Reading passages",
+              "Overlooked exigence, audience constraints, or ironic persona shifts",
+              "Complete Unit 1 review checks cold, then practice two Reading sets in Mixed sets 1–2"
+            ],
+            [
+              "Missed Writing add/delete or transition items (Units 2–3)",
+              "Judged facts in isolation rather than testing paragraph focus and logical bridge",
+              "Work Unit 2 and Unit 3 reviews, then annotate sentence-to-sentence connectors in Mixed sets 2–3"
+            ],
+            [
+              "Missed diction, tone, or punctuation/syntax items (Unit 4)",
+              "Confused extreme tone distractors or missed modifier/parallelism cues",
+              "Complete Unit 4 review checks and revise one draft paragraph for syntax variety"
+            ],
+            [
+              "Essay stalled at Row A = 0 or Row B ≤ 2",
+              "Summary replaced commentary, thesis sat on the fence, or sources did not converse",
+              "Study the matching FR archetype guide and rewrite TWO body paragraphs of your weakest essay using the 6-point rubric"
+            ],
+            [
+              "Ran out of time on Set 5 MC or Q3 Argument",
+              "Over-invested in early Reading items or spent 25+ minutes reading Q1 sources",
+              "Review clock checkpoints in Exam format and run timed 24-minute Mixed sets plus strict 40-minute single-essay drills"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Giving yourself generous 'benefit of the doubt' points when self-scoring essays ('I basically meant that in paragraph 3').",
+          "fix": "Score only what is explicitly written on the page. Have a classmate, teacher, or second-day read-through audit your thesis and commentary against each 1-point rubric row; remember Liminal rubrics are practice tools, not official College Board readers."
+        },
+        {
+          "type": "check",
+          "id": "elang-practice-exam-method-c1",
+          "prompt": "After Practice exam A, a student scores 34 of 45 on Section I (missing 7 Reading items on archaic 19th-century syntax and 4 Writing items) and self-scores Q1 Synthesis at 5 of 6, Q2 Rhetorical Analysis at 3 of 6 (Row A = 1, Row B = 2, Row C = 0), and Q3 Argument at 4 of 6. Which two tasks should come first next week?",
+          "hint": "Target the two highest-yield gaps shown by the disaggregated numbers rather than redoing strengths.",
+          "answer": "First, work the Rhetorical Analysis workshop guide and rewrite two body paragraphs of Q2 to replace device-listing with audience-effect commentary (raising Row B from 2 toward 3–4). Second, review Units 1 and 4 checks cold and drill historical Reading passages in Mixed sets 1–2 using first-read paragraph-function mapping.",
+          "steps": [
+            "Q1 Synthesis (5 of 6) is already strong; sinking extra hours there yields lower return than fixing Q2 Rhetorical Analysis (3 of 6).",
+            "Seven missed Reading items out of 11 total MC misses pinpoint historical nonfiction comprehension and tonal shifts as the primary Section I priority."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-practice-exam-method-c2",
+          "prompt": "Why does redoing a missed multiple-choice question cold before reading the explanation improve retention more than reading the answer key immediately?",
+          "hint": "Compare passive recognition ('Oh, that makes sense') with active retrieval and trap diagnosis.",
+          "answer": "Reading an explanation immediately creates an illusion of mastery through hindsight; redoing the question cold forces active textual verification and reveals whether the miss came from time pressure or a persistent misreading habit.",
+          "steps": [
+            "Active retrieval strengthens future recognition of the same rhetorical structure on a new passage.",
+            "Checking your cold second answer against the distractor notes isolates the exact reasoning error."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            },
+            {
+              "label": "Practice exam A answer key",
+              "ref": "key:practice-exam"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            },
+            {
+              "label": "Rhetorical choices and the 6-point rubrics",
+              "ref": "guide:rhetorical-choices-and-rubrics"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

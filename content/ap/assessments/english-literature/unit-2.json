@@ -1,0 +1,365 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Poetry I",
+  "author": "elit-units-author",
+  "directions": "This Unit 2 test contains 12 multiple-choice questions across two poems (15 minutes) and 1 Poetry Analysis essay (40 minutes; 55 minutes total). No calculator or reference sheet is allowed. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "stimuli": [
+    {
+      "id": "elit-u2-s1",
+      "title": "Poem 1: John Keats, 'To Autumn' (1820)",
+      "text": "Context: Read the following poem carefully before answering the questions.\n\n[1] Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run;\n[5] To bend with apples the moss'd cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more,\nAnd still more, later flowers for the bees,\n[10] Until they think warm days will never cease,\nFor Summer has o'er-brimm'd their clammy cells.\n\nWho hath not seen thee oft amid thy store?\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\n[15] Thy hair soft-lifted by the winnowing wind;\nOr on a half-reap'd furrow sound asleep,\nDrows'd with the fume of poppies, while thy hook\nSpares the next swath and all its twined flowers:\nAnd sometimes like a gleaner thou dost keep\n[20] Steady thy laden head across a brook;\nOr by a cyder-press, with patient look,\nThou watchest the last oozings hours by hours.\n\nWhere are the songs of Spring? Ay, where are they?\nThink not of them, thou hast thy music too,—\n[25] While barred clouds bloom the soft-dying day,\nAnd touch the stubble-plains with rosy hue;\nThen in a wailful choir the small gnats mourn\nAmong the river sallows, borne aloft\nOr sinking as the light wind lives or dies;\n[30] And full-grown lambs loud bleat from hilly bourn;\nHedge-crickets sing; and now with treble soft\nThe red-breast whistles from a garden-croft;\nAnd gathering swallows twitter in the skies."
+    },
+    {
+      "id": "elit-u2-s2",
+      "title": "Poem 2: Paul Laurence Dunbar, 'Sympathy' (1899)",
+      "text": "Context: Read the following poem carefully before answering the questions.\n\n[1] I know what the caged bird feels, alas!\nWhen the sun is bright on the upland slopes;\nWhen the wind stirs soft through the springing grass,\nAnd the river flows like a stream of glass;\n[5] When the first bird sings and the first bud opes,\nAnd the faint perfume from its chalice steals—\nI know what the caged bird feels!\n\nI know why the caged bird beats his wing\nTill its blood is red on the cruel bars;\n[10] For he must fly back to his perch and cling\nWhen he fain would be on the bough a-swing;\nAnd a pain still throbs in the old, old scars\nAnd they pulse again with a keener sting—\nI know why he beats his wing!\n\n[15] I know why the caged bird sings, ah me,\nWhen his wing is bruised and his bosom sore,—\nWhen he beats his bars and he would be free;\nIt is not a carol of joy or glee,\nBut a prayer that he sends from his heart's deep core,\n[20] But a plea, that upward to Heaven he flings—\nI know why the caged bird sings!"
+    },
+    {
+      "id": "elit-u2-s3",
+      "title": "Poem 3 (Free Response): Robert Frost, 'A Late Walk' (1913)",
+      "text": "Context: Read the following poem carefully before writing your Poetry Analysis essay.\n\n[1] When I go up through the mowing field,\nThe headless aftermath,\nSmooth-laid like thatch with the heavy dew,\nHalf closes the garden path.\n\n[5] And when I come to the garden ground,\nThe whir of sober birds\nUp from the tangle of withered weeds\nIs sadder than any words.\n\nA tree beside the wall stands bare,\n[10] But a leaf that lingered brown,\nDisturbed, I doubt not, by my thought,\nComes softly rattling down.\n\nI end not far from my going forth\nBy picking the faded blue\n[15] Of the last remaining aster flower\nTo carry again to you."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 15,
+          "calculator": "none",
+          "directions": "Read each poem carefully and choose the single best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elit-u2-mc01",
+              "stimulusId": "elit-u2-s1",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION"
+              ],
+              "prompt": "In Poem 1, the speaker's dramatic situation throughout the three stanzas is best described as",
+              "choices": [
+                "lamenting a failed harvest after an unexpected frost destroys local orchards",
+                "directly addressing Autumn as a living presence across harvest and twilight",
+                "arguing with a companion over whether spring or winter inspires better music",
+                "recounting an arduous journey across unfamiliar northern mountain plains"
+              ],
+              "key": "B",
+              "rationale": "Using sustained apostrophe ('Close bosom-friend', 'Who hath not seen thee', 'thou hast thy music too'), the speaker directly addresses Autumn through ripeness, labor, and dusk.",
+              "distractorNotes": {
+                "A": "Far from depicting crop failure, the opening stanza brims with apples, gourds, hazel shells, and overflowing beehives.",
+                "C": "The speaker briefly raises 'Where are the songs of Spring?' rhetorically only to reassure Autumn of its own music.",
+                "D": "The scene remains anchored in quiet English cottages, granaries, stubble-plains, and garden-crofts."
+              }
+            },
+            {
+              "id": "elit-u2-mc02",
+              "stimulusId": "elit-u2-s1",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In the first stanza of Poem 1, verbs such as 'load', 'bend', 'fill', 'swell', and 'plump' work together primarily to convey",
+              "choices": [
+                "violent seasonal storms stripping orchards of their summer foliage",
+                "the speaker's impatient anxiety that winter famine is already overdue",
+                "an abundant, tactile fullness straining toward peak natural ripeness",
+                "mechanical efficiency replacing traditional village agricultural toil"
+              ],
+              "key": "C",
+              "rationale": "Each energetic verb piles physical weight and luscious plenitude onto the landscape until even the bees' cells are 'o'er-brimm'd.'",
+              "distractorNotes": {
+                "A": "The imagery is gentle, mellow, and nurturing ('bless', 'sweet kernel') rather than violently destructive.",
+                "B": "Lines 9–11 emphasize warmth so lingering that the bees imagine warm days will never cease.",
+                "D": "No machinery appears; growth happens through an intimate partnership between Autumn and the sun."
+              }
+            },
+            {
+              "id": "elit-u2-mc03",
+              "stimulusId": "elit-u2-s1",
+              "topics": [
+                "ELIT.2.SIMILE_METAPHOR_FIGURATION"
+              ],
+              "prompt": "In lines 12–22 of Poem 1, the speaker develops a sustained figurative portrait of Autumn chiefly by depicting the season as",
+              "choices": [
+                "a rested, unhurried rural laborer pausing amid harvest tasks",
+                "a conquering monarch demanding tribute from weary tenant farmers",
+                "a restless musician wandering through empty city streets at midnight",
+                "a stern judge punishing fields that failed to blossom during spring"
+              ],
+              "key": "A",
+              "rationale": "Seated carelessly on a granary floor, drowsing on a half-reaped furrow, balancing a gleaner's load, and watching a cider-press patiently, Autumn embodies serene harvest pause.",
+              "distractorNotes": {
+                "B": "Autumn appears relaxed and humble ('sitting careless', 'gleaner'), not imperial or commanding.",
+                "C": "Autumn's music arrives in stanza 3 through rural creatures (gnats, lambs, crickets, swallows), not urban wandering.",
+                "D": "Even the scythe 'Spares the next swath and all its twined flowers,' conveying gentleness rather than punishment."
+              }
+            },
+            {
+              "id": "elit-u2-mc04",
+              "stimulusId": "elit-u2-s1",
+              "topics": [
+                "ELIT.2.POETIC_STRUCTURE_CONTRASTS"
+              ],
+              "prompt": "How does the poem's progression from stanza 1 to stanza 3 organize its sensory details?",
+              "choices": [
+                "It reverses chronological order, opening in deep winter snow and closing in early spring.",
+                "It shifts from harsh urban clatter in the opening lines to silent forest solitude.",
+                "It isolates each stanza on a single color without linking time of day or season.",
+                "It moves from tactile abundance to visual repose and finally to evening sound."
+              ],
+              "key": "D",
+              "rationale": "Stanza 1 emphasizes swelling touch and ripeness, stanza 2 frames visual portraits of midday harvest pause, and stanza 3 fills the 'soft-dying day' with twilight chorus sounds.",
+              "distractorNotes": {
+                "A": "The sequence progresses forward from late-summer fullness to harvest to dusk and migrating swallows.",
+                "B": "The entire poem unfolds in an idyllic rural landscape free of urban clatter.",
+                "C": "Time of day and seasonal progression steadily advance from maturing sun to 'soft-dying day' and gathering swallows."
+              }
+            },
+            {
+              "id": "elit-u2-mc05",
+              "stimulusId": "elit-u2-s1",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In lines 25–29 of Poem 1, pairing 'bloom the soft-dying day' and 'rosy hue' with 'wailful choir' and 'mourn' produces a tone of",
+              "choices": [
+                "bitter outrage over nature's indifference to human grief",
+                "serene acceptance blending sunset beauty with quiet awareness of passing",
+                "playful mockery aimed at sentimental poets who praise spring flowers",
+                "breathless panic as darkness suddenly engulfs the unprotected fields"
+              ],
+              "key": "B",
+              "rationale": "Warm visual beauty ('bloom', 'rosy hue') softens elegiac sound ('wailful', 'mourn'), creating poised, bittersweet composure before winter's approach.",
+              "distractorNotes": {
+                "A": "The speaker consoles Autumn warmly ('Think not of them, thou hast thy music too') rather than expressing outrage.",
+                "C": "Spring is set aside gently without mocking other poets or ridiculing springtime.",
+                "D": "The cadence slows gently ('soft-dying', 'sinking', 'treble soft') with calm poise rather than panic."
+              }
+            },
+            {
+              "id": "elit-u2-mc06",
+              "stimulusId": "elit-u2-s1",
+              "topics": [
+                "ELIT.2.POETIC_STRUCTURE_CONTRASTS"
+              ],
+              "prompt": "Why does the speaker ask 'Where are the songs of Spring? Ay, where are they?' at the start of stanza 3?",
+              "choices": [
+                "To voice a familiar longing for youth so the stanza can defend Autumn's distinct beauty",
+                "To admit that harvested stubble-plains possess no artistic value worth describing",
+                "To rebuke the migrating swallows for abandoning English gardens before winter",
+                "To introduce a comic riddle whose answer appears only in the poem's opening line"
+              ],
+              "key": "A",
+              "rationale": "Raising and immediately soothing the nostalgia for Spring ('Think not of them, thou hast thy music too') pivots the poem into celebrating Autumn's rich evening chorus.",
+              "distractorNotes": {
+                "B": "The very next lines illuminate the stubble-plains with 'rosy hue' and weave a rich choir of autumn sounds.",
+                "C": "The swallows gather naturally in the sky as part of the season's closing music, with no rebuke implied.",
+                "D": "The question is elegiac and rhetorical, not a comic riddle referencing line 1."
+              }
+            },
+            {
+              "id": "elit-u2-mc07",
+              "stimulusId": "elit-u2-s2",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION"
+              ],
+              "prompt": "In Poem 2, repeating 'I know' at the opening and closing of every stanza primarily establishes the speaker's",
+              "choices": [
+                "detached scientific curiosity about how wild songbirds adapt to captivity",
+                "frustrated impatience toward listeners who ignore rural conservation laws",
+                "fond nostalgia for childhood afternoons spent watching birds beside a river",
+                "deeply felt kinship with confinement born from shared lived suffering"
+              ],
+              "key": "D",
+              "rationale": "Paired with lamenting interjections ('alas!', 'ah me'), the emphatic refrain 'I know' insists on intimate, firsthand emotional identification with the trapped bird.",
+              "distractorNotes": {
+                "A": "Grief-laden exclamations and bruised imagery convey passionate empathy, not detached ornithology.",
+                "B": "No legal argument or conservation policy is voiced; the lyric is an interior emotional lament.",
+                "C": "The sunlit slopes and flowing river represent unattainable freedom viewed painfully from inside bars."
+              }
+            },
+            {
+              "id": "elit-u2-mc08",
+              "stimulusId": "elit-u2-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In stanza 1 of Poem 2, the simile 'flows like a stream of glass' and the phrase 'faint perfume from its chalice steals' emphasize",
+              "choices": [
+                "the cruel harshness of wild nature compared with a sheltered domestic cage",
+                "the dangerous fragility of spring blossoms during an unusually dry season",
+                "the radiant, beckoning sensuality of the free world denied to the captive",
+                "the speaker's disillusionment with predictable pastoral poetic clichés"
+              ],
+              "key": "C",
+              "rationale": "Luminous visual, tactile, and olfactory beauty outside the cage intensifies the anguish of being locked away from spring's abundance.",
+              "distractorNotes": {
+                "A": "The cage is marked by 'cruel bars' and blood, whereas the outdoor world is bright, soft, and fragrant.",
+                "B": "'Glass' denotes smooth clarity and brightness here rather than ecological fragility or drought.",
+                "D": "The speaker renders natural vitality sincerely to heighten the contrast with captivity."
+              }
+            },
+            {
+              "id": "elit-u2-mc09",
+              "stimulusId": "elit-u2-s2",
+              "topics": [
+                "ELIT.2.POETIC_STRUCTURE_CONTRASTS"
+              ],
+              "prompt": "How does the structural shift from stanza 1 to stanza 2 sharpen the poem's emotional intensity?",
+              "choices": [
+                "Stanza 1 presents sunlit outdoor freedom; stanza 2 turns to bloodied physical struggle.",
+                "Stanza 1 describes the bird's escape; stanza 2 recounts its willing return to the perch.",
+                "Stanza 1 criticizes careless captors; stanza 2 forgives them for protecting the bird.",
+                "Stanza 1 focuses on winter silence; stanza 2 introduces cheerful springtime melody."
+              ],
+              "key": "A",
+              "rationale": "Juxtaposing gentle spring breeze and blossoms against bruised wings, 'blood... red on the cruel bars,' and throbbing 'old, old scars' makes entrapment visceral.",
+              "distractorNotes": {
+                "B": "The bird never escapes; 'he must fly back to his perch and cling' under compulsion.",
+                "C": "Neither stanza forgives captivity; stanza 2 sharpens the indictment with 'cruel bars' and fresh pain.",
+                "D": "Stanza 1 is already set in bright spring, and stanza 3 explicitly denies that the song is cheerful."
+              }
+            },
+            {
+              "id": "elit-u2-mc10",
+              "stimulusId": "elit-u2-s2",
+              "topics": [
+                "ELIT.2.SIMILE_METAPHOR_FIGURATION"
+              ],
+              "prompt": "In stanza 3 of Poem 2, redefining the caged bird's song as 'a prayer' and 'a plea' rather than 'a carol of joy or glee' functions primarily to",
+              "choices": [
+                "argue that birdsong sounds harsher indoors than across open upland meadows",
+                "suggest the bird has surrendered hope of ever leaving its narrow wooden perch",
+                "praise religious hymns while dismissing secular folk music as superficial",
+                "expose how outsiders misread anguished longing for liberty as contentment"
+              ],
+              "key": "D",
+              "rationale": "Correcting the false assumption of 'joy or glee,' the speaker reframes song itself as urgent spiritual supplication flung upward from a bruised body.",
+              "distractorNotes": {
+                "A": "The distinction is emotional and spiritual, not acoustic volume indoors versus outdoors.",
+                "B": "Flinging a plea 'upward to Heaven' while beating the bars proves enduring yearning rather than surrender.",
+                "C": "The contrast separates genuine suffering from misread happiness, not sacred versus secular genres."
+              }
+            },
+            {
+              "id": "elit-u2-mc11",
+              "stimulusId": "elit-u2-s2",
+              "topics": [
+                "ELIT.2.WORD_CHOICE_IMAGERY"
+              ],
+              "prompt": "In lines 12–13 of Poem 2 ('And a pain still throbs in the old, old scars / And they pulse again with a keener sting'), the repetition of 'old' and the verbs 'throbs' and 'pulse' suggest that",
+              "choices": [
+                "the bird's injury happened once by accident and has nearly healed completely",
+                "historical wounds of bondage stay raw and revive sharply with every struggle",
+                "the bird grows numb over time and scarcely notices the iron cage bars",
+                "physical exertion eventually cures the bird's sorrow through steady endurance"
+              ],
+              "key": "B",
+              "rationale": "Doubling 'old, old' alongside living verbs of heartbeat pain ('throbs', 'pulse', 'keener sting') shows that past trauma compounds rather than fades inside ongoing captivity.",
+              "distractorNotes": {
+                "A": "The scars reopen with a 'keener sting' rather than healing cleanly from a single mishap.",
+                "C": "Throbbing, pulsing pain directly contradicts emotional or physical numbness.",
+                "D": "Beating the bars yields fresh blood and a bruised bosom rather than relieving sorrow."
+              }
+            },
+            {
+              "id": "elit-u2-mc12",
+              "stimulusId": "elit-u2-s2",
+              "topics": [
+                "ELIT.2.SIMILE_METAPHOR_FIGURATION"
+              ],
+              "prompt": "Taken as a whole, the caged bird throughout Poem 2 serves as a central metaphor for",
+              "choices": [
+                "an eccentric artist who deliberately retreats from crowded public society",
+                "a reckless traveler regretting the decision to leave a comfortable home",
+                "anyone trapped by oppression whose outward expression voices yearning for freedom",
+                "a seasonal cycle in which spring vitality naturally gives way to autumn decline"
+              ],
+              "key": "C",
+              "rationale": "Through physical confinement, inherited scars, and misunderstood song turned upward as prayer, the caged bird embodies oppressed individuals longing fiercely for emancipation.",
+              "distractorNotes": {
+                "A": "The bird does not choose solitude voluntarily; it beats against 'cruel bars' desperate to be free.",
+                "B": "The cage represents enforced bondage, never a comfortable home voluntarily abandoned.",
+                "D": "Spring flourishes vibrantly outside throughout the poem; the conflict is captivity versus liberty, not seasonal decay."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Poetry Analysis Essay (Q1)",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Read Poem 3 carefully and write a well-organized essay in 40 minutes. Ground your claims in specific lines, imagery, and structural shifts rather than paraphrasing stanzas.",
+          "items": [
+            {
+              "id": "elit-u2-fr1",
+              "type": "POE",
+              "stimulusId": "elit-u2-s3",
+              "topics": [
+                "ELIT.2.SPEAKER_SITUATION",
+                "ELIT.2.POETIC_STRUCTURE_CONTRASTS",
+                "ELIT.2.WORD_CHOICE_IMAGERY",
+                "ELIT.2.SIMILE_METAPHOR_FIGURATION"
+              ],
+              "prompt": "In Poem 3 above, Robert Frost's 'A Late Walk' (1913), a speaker walks alone across late-autumn fields and returns with a single flower.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay analyzing how Frost uses imagery, diction, figurative language, and structural progression to convey the speaker's complex attitude toward autumn loss and enduring affection.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Advances a defensible interpretive claim analyzing how Frost's autumn imagery, stark diction, subtle personification, and final-stanza shift convey a blend of quiet melancholy and tender devotion."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — General Evidence & Summary (1 of 4): Summarizes the speaker's walk through the field and garden with general observations about sadness and few specific textual ties."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Details with Partial Commentary (2 of 4): Quotes concrete details (such as 'headless aftermath', 'sober birds', 'rattling down', or 'faded blue') while explaining their effects inconsistently or mostly literally."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Clear Line of Reasoning & Analysis (3 of 4): Explains clearly how accumulating images of seasonal bareness prepare for the quiet emotional turn in stanza 4, linking poetic craft directly to the speaker's evolving stance."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Craft-to-Meaning Analysis (4 of 4): Maintains cohesive analytical depth across all four stanzas, unpacking diction ('headless', 'sober', 'disturbed... by my thought') and circular structure ('end not far from my going forth') to show how devotion persists inside decay."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Explores nuanced tonal complexity—such as how the speaker's whimsical projection ('Disturbed, I doubt not, by my thought') bridges outer winter bleakness and inner tenderness, or how the 'faded blue' aster preserves beauty without denying mortality."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Moving from stark images of seasonal truncation and muted grief toward an understated closing gesture of tenderness, Robert Frost uses somber sensory diction, subtle figurative projection, and a circular stanzaic turn in 'A Late Walk' to show how quiet human affection endures—rather than denies—the inevitability of autumn decay.\n\nModel Analytical Outline:\n1. Truncated Landscape and Muted Grief (Stanzas 1–2): Opening on a 'mowing field' reduced to 'headless aftermath,' Frost infuses agricultural imagery with subtle menace and severed vitality. Heavy dew weighs the grass 'Smooth-laid like thatch' until it 'Half closes the garden path,' signaling narrowing space and receding warmth. In stanza 2, 'sober birds' rising from 'withered weeds' sound 'sadder than any words,' showing that nature's hushed departure outstrips direct human lament.\n2. Inner Consciousness Meeting Bareness (Stanza 3): Beside the 'bare' tree, a lone brown leaf lingers until—'Disturbed, I doubt not, by my thought'—it comes 'softly rattling down.' This dry, delicate personification blurs boundary between mind and landscape: the speaker's brooding awareness of transience feels heavy enough to dislodge summer's final remnant.\n3. Circular Turn Toward Quiet Devotion (Stanza 4): Returning 'not far from my going forth,' the poem introduces its first human addressee ('you') only in the final word. Picking the 'faded blue / Of the last remaining aster flower' refuses false cheerfulness—the bloom is explicitly 'faded' and 'last'—yet carrying it 'again to you' transforms late-autumn scarcity into an intimate emblem of steadfast love.",
+                  "steps": [
+                    "Check Row A: Does your thesis capture BOTH poles of the speaker's attitude (somber autumn loss AND enduring devotion) linked to specific poetic choices?",
+                    "Check Structural Shift: Did you analyze how stanzas 1–3 build solitary desolation before stanza 4 pivots toward the implied addressee ('to carry again to you')?",
+                    "Check Precision: Did you unpack individual word choices ('headless aftermath', 'sober birds', 'faded blue') instead of writing vaguely that Frost 'uses nature imagery'?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

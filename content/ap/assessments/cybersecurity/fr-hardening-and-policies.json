@@ -1,0 +1,262 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "fr-hardening-and-policies",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Device Hardening and Security Policies (DSA)",
+  "author": "cybersecurity-author",
+  "directions": "This free-response workshop practises Device Security Analysis (DSA) tasks focused on baseline hardening, segmentation design, physical/environmental resilience, and policy compliance. Complete both 12-point questions at 50 minutes each (100 minutes total), no calculator permitted. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-fr-hardening-and-policies-f1",
+      "alt": "Target branch network diagram linking Internet through Edge FW (Default Deny, TLS 443 Only) to Public DMZ 203.0.113.0/28 and Internal Staff 10.30.10.0/24, with a one-way dashed arrow from Internal Staff to an immutable offline-backed Backup Vault 10.30.99.0/28.",
+      "caption": "Target hardened branch office architecture for Question 1."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-fr-hardening-and-policies-s1",
+      "title": "Workshop Packet 3: Branch Office Consolidation Audit",
+      "text": "Organization: Northstar Credit Union branch migrating from a flat single-subnet network (`10.30.10.0/24`) to the Target Hardened Branch Office Architecture shown below.\n\nCurrent Misconfigurations Found in Pre-Migration Audit:\n```\nLayer        Current Finding\nPhysical     Server rack unlocked in shared copy room; no UPS; retired HDDs boxed\nNetwork      Public web portal shares 10.30.10.0/24 with teller workstations; Telnet open\nEndpoint     All 18 tellers run as local Admin; backup script mode is -rwxrwxrwx\nData/Backup  Daily backups stored on a live writable folder mapped to every teller PC\n```\n\nGovernance Mandate:\n- Policy 1.1: Implement defense in depth aligning physical access, DMZ/VLAN segmentation, least-privilege endpoints, and 3-2-1 ransomware-resilient backups.",
+      "figureIds": [
+        "cyb-fr-hardening-and-policies-f1"
+      ]
+    },
+    {
+      "id": "cyb-fr-hardening-and-policies-s2",
+      "title": "Workshop Packet 4: Cloud & IoT Warehouse Telemetry Gateway `gw-iot-07`",
+      "text": "Device: `gw-iot-07` (`10.55.30.4`, Linux edge gateway collecting readings from 40 cold-storage temperature sensors and uploading summaries to cloud object bucket `coldchain-metrics`).\n\nSecurity Policy Excerpt:\n- Section 5.1: IoT gateways must isolate sensors on a dedicated VLAN, disable default credentials and unused ports, and authenticate cloud uploads using scoped least-privilege IAM roles.\n- Section 5.4: Data in transit must use TLS 1.2/1.3 with valid PKI certificates, and cloud storage must enforce encryption at rest and block public reads.\n\nAudit Snapshot of `gw-iot-07` and Cloud Storage:\n```\nComponent          Observed State\nSensor Network     Sensors share corporate Finance VLAN; 40 sensors keep factory password\nGateway Services   SSH (TCP 22) with root password login, HTTP (TCP 80), FTP (TCP 21)\nCloud Credentials  Hardcoded cloud AdministratorAccess key committed in /opt/gw/upload.py\nStorage Bucket     Public-read enabled; server-side encryption disabled; no lifecycle rule\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 100,
+          "calculator": "none",
+          "directions": "Complete both Device Security Analysis questions (50 minutes each). Ground every hardening recommendation in specific audit findings and policy requirements.",
+          "items": [
+            {
+              "id": "cyb-fr-hardening-and-policies-fr1",
+              "prompt": "Review Workshop Packet 3 and the Target Hardened Branch Office Architecture diagram to complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.2.PHYSICAL_CONTROLS",
+                "CYB.3.FIREWALLS_SEGMENTATION",
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE",
+                "CYB.5.DATA_LIFECYCLE_BACKUPS"
+              ],
+              "stimulusId": "cyb-fr-hardening-and-policies-s1",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify three physical or media-lifecycle vulnerabilities in the current branch audit and specify a concrete safeguard for each.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the unlocked server rack in the shared copy room and specifies moving it into a locked, badge-controlled room or cabinet with entry tracking."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the lack of a UPS and specifies installing battery-backed UPS power protection to preserve server availability and prevent abrupt shutdowns."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the boxed retired HDDs as a data-remanence exposure and specifies purging, degaussing, or physically destroying them with chain-of-custody documentation."
+                    }
+                  ],
+                  "answer": "Three physical and media-lifecycle vulnerabilities appear in the pre-migration audit: (1) The server rack sits unlocked inside a shared copy room, allowing unescorted staff or visitors direct hardware access; safeguard it by relocating the rack into a locked, badge-controlled wiring room with an automatic door closer and entry logging. (2) There is no UPS protecting the branch hardware, leaving servers exposed to abrupt outages and file corruption during voltage dips; safeguard availability by installing a properly sized UPS (with surge protection and graceful shutdown). (3) Retired hard drives are left sitting unsanitized in boxes rather than sanitized, creating data-remanence exposure; safeguard confidentiality by securing them in locked custody and purging, degaussing, or physically shredding the drives with documented chain-of-custody records.",
+                  "steps": [
+                    "Relocating equipment into locked badge-controlled enclosures, adding UPS backup power, and purging or destroying retired drives close physical theft, power-availability, and residual-data risks simultaneously."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain how migrating to the Target Hardened Branch Office Architecture remedies the current flat-network risks, including how many usable hosts exist in the `/28` DMZ subnet and what rule governs DMZ-to-LAN traffic.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates 14 usable hosts for the /28 Public DMZ subnet (2^(32 − 28) − 2 = 14) and notes its isolation from the 10.30.10.0/24 staff LAN."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how the default-deny Edge Firewall permits only encrypted TLS (TCP 443) to the web portal while closing cleartext Telnet (TCP 23)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States the DMZ-to-LAN traffic rule: DMZ hosts cannot initiate connections to Internal Staff (10.30.10.0/24) or Backup Vault (10.30.99.0/28), preventing lateral movement."
+                    }
+                  ],
+                  "answer": "Migrating from the flat 10.30.10.0/24 network to the Target Hardened Branch Office Architecture separates the internet-facing web portal into a dedicated Public DMZ (203.0.113.0/28) behind a default-deny Edge Firewall that permits only TLS/HTTPS (TCP 443) and eliminates cleartext Telnet (TCP 23). A /28 subnet has 32 − 28 = 4 host bits, providing 2^4 − 2 = 14 usable host addresses—tightly scoping the DMZ address space. Critically, the segmentation rule forbids DMZ hosts from initiating connections into the Internal Staff subnet (10.30.10.0/24) or the Backup Vault (10.30.99.0/28), containing a compromised web portal so attackers cannot pivot directly to teller workstations or backups.",
+                  "steps": [
+                    "Segmenting public web services into a `/28` DMZ (14 usable hosts) behind a default-deny firewall while removing Telnet prevents external compromises from initiating connections into internal staff or backup subnets."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Analyze the two endpoint least-privilege flaws on teller workstations and scripts, explaining the security improvement achieved by fixing each.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies all 18 tellers running as local Administrators and explains that demoting daily accounts to standard non-admin privileges contains malware and accidental system changes."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the world-writable backup script (-rwxrwxrwx / 777) and recommends restricting write access to the script owner only (e.g., mode 700 or 750) to block unauthorized modification."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects both fixes accurately to least privilege while preserving normal teller workflows and automated backup execution."
+                    }
+                  ],
+                  "answer": "First, all 18 tellers run daily sessions as local Administrators, violating least privilege because any phished link, malicious attachment, or accidental mistake executes with full OS control and can disable security tools or harvest credentials; moving tellers to standard non-admin accounts (paired with MFA, patching, and separate IT admin accounts) confines malware to a limited user context. Second, the backup script carries mode -rwxrwxrwx (777), allowing any unprivileged user or compromised teller process to edit the script and tamper with automated backup execution or escalate privileges; tightening ownership and permissions to owner-only write (such as 700 or 750 owned by root/backup service) protects script integrity while keeping scheduled backups working.",
+                  "steps": [
+                    "Moving daily teller logins to standard non-admin roles limits malware impact, and restricting script write access prevents unprivileged tampering with automated tasks. Both changes enforce least privilege."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Compare the current backup layout with the target immutable Backup Vault (`10.30.99.0/28`), explaining how the target design preserves availability under ransomware.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains why the current writable folder mapped to every teller PC fails under ransomware (endpoint ransomware can encrypt or erase live backups directly)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how the segmented Backup Vault (10.30.99.0/28) with one-way flow and immutability prevents compromised teller endpoints from altering or deleting stored snapshots."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains how combining immutable vault snapshots with an offline/off-site copy (3-2-1 resilience under Policy 1.1) preserves recovery integrity and availability."
+                    }
+                  ],
+                  "answer": "Currently, daily backups reside on a live writable folder mapped directly to every teller PC, which means ransomware executing on even one teller workstation can traverse the mapped drive and encrypt or delete every backup file alongside live data. The target architecture moves backups into a segmented Backup Vault (10.30.99.0/28) receiving controlled one-way transfers from Internal Staff into immutable storage paired with an offline copy (supporting 3-2-1 resilience under Policy 1.1). Because teller endpoints cannot directly write to, overwrite, or delete immutable snapshots—and an offline copy sits outside network reach—the branch can rebuild systems and restore clean data availability even after a widespread ransomware infection.",
+                  "steps": [
+                    "Removing writable network-share mappings from workstations and isolating immutable, offline-backed snapshots inside a segmented vault ensures ransomware on teller PCs cannot encrypt recovery copies."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cyb-fr-hardening-and-policies-fr2",
+              "prompt": "Review Workshop Packet 4 for `gw-iot-07` and `coldchain-metrics` to complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED",
+                "CYB.4.OS_HARDENING_PATCHING",
+                "CYB.5.CLOUD_PRIVACY_COMPLIANCE",
+                "CYB.5.SECURE_CODING_SDLC"
+              ],
+              "stimulusId": "cyb-fr-hardening-and-policies-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why sharing the Finance VLAN with 40 factory-password sensors violates Policy Section 5.1 and specify the segmentation and credential hardening required.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains why placing factory-password sensors on the Finance VLAN violates Policy Section 5.1 and enables direct lateral pivoting into financial systems."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies relocating all 40 sensors onto a dedicated IoT VLAN separated from Finance by default-deny inter-VLAN firewall rules."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies replacing the factory password across all 40 sensors with unique strong per-device credentials or certificates."
+                    }
+                  ],
+                  "answer": "Placing 40 cold-storage temperature sensors that still use a shared factory password onto the corporate Finance VLAN directly violates Policy Section 5.1, which mandates isolating sensors on a dedicated VLAN and disabling default credentials. Constrained IoT sensors rarely run endpoint security agents and are trivial to compromise via factory logins; sharing the Finance VLAN lets an attacker pivot directly from a compromised sensor to sensitive accounting servers on the same broadcast domain. Remediation requires moving all 40 sensors and the sensor-facing interface of gw-iot-07 onto a dedicated IoT VLAN behind default-deny firewall rules that block sensor-initiated traffic to Finance, and replacing factory credentials with unique strong passwords or per-device certificates.",
+                  "steps": [
+                    "Constrained IoT devices with factory credentials offer easy initial access; isolating them on a restricted IoT VLAN with unique credentials blocks lateral pivoting into finance hosts."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Audit the listening services on `gw-iot-07` and recommend concrete OS hardening steps to reduce its attack surface and enforce encrypted management.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies cleartext HTTP (TCP 80) and FTP (TCP 21) as insecure/unnecessary services and recommends disabling them in favor of encrypted TLS 1.2/1.3 or SFTP if needed."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies SSH (TCP 22) direct root password login as a critical exposure and recommends disabling root login and password auth in favor of SSH keys and MFA on a non-root admin account."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Includes host-level attack-surface reduction such as firewall-scoping SSH to an admin subnet and applying ongoing OS security updates."
+                    }
+                  ],
+                  "answer": "gw-iot-07 exposes three risky listening services: cleartext HTTP (TCP 80) and cleartext FTP (TCP 21), which violate Policy Sections 5.1 and 5.4 by enlarging the attack surface and exposing telemetry or credentials to passive sniffing, plus SSH (TCP 22) configured with direct root password login, which invites brute-force takeover. Concrete OS hardening requires disabling and uninstalling unused HTTP and FTP daemons (migrating any required management or file transfer to HTTPS over TLS 1.2/1.3 or SFTP), disabling PermitRootLogin and password authentication in sshd_config, requiring SSH key-based authentication with MFA on a standard admin account, restricting SSH access via host firewall to a designated management subnet, and keeping OS packages patched.",
+                  "steps": [
+                    "Disabling cleartext HTTP and FTP, blocking direct root password logins over SSH, and requiring key-based MFA management over TLS eliminate passive sniffing and credential-stuffing paths."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Analyze the cloud credential flaw in `/opt/gw/upload.py` and explain how to redesign authentication using least-privilege IAM and secure secrets management.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the hardcoded AdministratorAccess key in /opt/gw/upload.py violates Policy Section 5.1 and risks full cloud-tenant compromise if leaked."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies immediately revoking/rotating the exposed key and removing static secrets from /opt/gw/upload.py and version history."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies authenticating via a least-privilege IAM role issuing short-lived credentials scoped solely to uploading objects to coldchain-metrics."
+                    }
+                  ],
+                  "answer": "Hardcoding a static cloud AdministratorAccess key directly in /opt/gw/upload.py violates Policy Section 5.1's requirement for scoped least-privilege IAM roles and exposes the entire cloud account if the gateway, filesystem, or source repository is compromised. Remediation starts by immediately revoking and rotating the exposed AdministratorAccess key and purging it from /opt/gw/upload.py and any Git commit history. Next, redesign authentication so gw-iot-07 obtains short-lived temporary credentials through a dedicated IAM role (or secrets manager / workload identity) whose policy grants only the narrow write permission (such as s3:PutObject) required to upload sensor summaries to the coldchain-metrics bucket and nothing else.",
+                  "steps": [
+                    "Hardcoded administrator keys risk complete cloud tenant compromise if source code or host files leak. Rotating exposed keys immediately and adopting short-lived, write-scoped IAM roles enforces least privilege."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Evaluate the `coldchain-metrics` storage bucket against Policy Section 5.4 and specify the configuration changes required under the cloud shared responsibility model.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the Policy Section 5.4 violations on coldchain-metrics: public-read enabled, server-side encryption disabled, and missing lifecycle governance."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly applies the cloud shared responsibility model, explaining that bucket ACLs, encryption configuration, and retention policies belong to the customer rather than the provider."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies concrete remediation: enforce private bucket policies blocking public reads, enable server-side encryption (KMS) and TLS-only access, and add lifecycle retention rules."
+                    }
+                  ],
+                  "answer": "The coldchain-metrics bucket fails Policy Section 5.4 in three ways: public-read access is enabled (allowing unauthenticated internet users to download warehouse data), server-side encryption is disabled (leaving stored data unencrypted at rest), and no lifecycle rule exists to govern data retention or disposal. Under the cloud shared responsibility model, the cloud provider secures the underlying physical data centers and storage infrastructure, while the customer owns bucket access policies, IAM controls, encryption settings, and lifecycle governance. Remediation requires blocking all public bucket access via private IAM/bucket policies, enabling KMS-backed server-side encryption at rest alongside a TLS-only transport policy, turning on access logging, and configuring automated lifecycle archival/expiration rules.",
+                  "steps": [
+                    "Because bucket ACLs, encryption at rest, and retention policies belong to the cloud customer, remediation disables public reads, enables KMS-backed server-side encryption, and configures lifecycle retention limits."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

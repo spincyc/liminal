@@ -1,0 +1,543 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Political Systems, Regimes, and Governments",
+  "author": "cgov-units-author",
+  "directions": "This Unit 1 practice test contains 15 multiple-choice questions (18 minutes) and 2 free-response questions—1 Conceptual Analysis (4 points, 15 minutes) and 1 Quantitative Analysis (5 points, 20 minutes)—for 53 minutes total. No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "cgov-u1-f1",
+      "alt": "Grouped bar chart of a Comparative Practice Dataset comparing Civil Liberties Index (0–60) and Human Development Score (HDI × 100) across six countries: UK 54 and 94, Mexico 36 and 78, Nigeria 24 and 55, Russia 12 and 82, Iran 8 and 78, and China 6 and 79.",
+      "caption": "Comparative Practice Dataset: Civil Liberties Index (0–60) and HDI Score (×100) across the six core countries."
+    },
+    {
+      "id": "cgov-u1-f2",
+      "alt": "Scatterplot of a Comparative Practice Dataset plotting GDP per Capita PPP in thousands of USD (0 to 60) on the x-axis against Electoral Democracy Index (0 to 100) on the y-axis for six labeled countries: UK ($54k, 88), Mexico ($24k, 62), Nigeria ($6k, 48), Russia ($38k, 20), Iran ($18k, 16), and China ($25k, 8).",
+      "caption": "Comparative Practice Dataset: GDP per Capita (PPP) versus Electoral Democracy Index across six core countries."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-u1-s1",
+      "title": "Comparative Indicators across Six Core Countries",
+      "text": "Comparative political scientists frequently pair social-development measures such as the Human Development Index (HDI, scaled 0–100 here for visual comparison) with civil-liberties indices (0–60) to examine how living standards relate to political freedom across regimes.",
+      "figureIds": [
+        "cgov-u1-f1"
+      ]
+    },
+    {
+      "id": "cgov-u1-s2",
+      "title": "Scholarly Excerpt: Distinguishing States, Regimes, and Governments",
+      "text": "In comparative analysis, precision requires separating three nested concepts. A state is the enduring territorial organization that claims sovereignty and a monopoly on legitimate coercion through permanent courts, tax bureaus, and security forces. A regime consists of the fundamental constitutional rules, institutions, and norms governing who may hold power and how authority is constrained. A government comprises the temporary officials—presidents, prime ministers, and cabinets—occupying those offices at a given moment. Routine elections rotate governments while leaving the underlying democratic regime intact; revolutions, constitutional overhauls, or military takeovers replace the regime itself, even while much of the state's administrative apparatus endures."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-u1-mc01",
+              "prompt": "Based on the comparative practice chart, what is the difference in Civil Liberties Index points between the United Kingdom and Russia?",
+              "choices": [
+                "12 points",
+                "30 points",
+                "42 points",
+                "48 points"
+              ],
+              "key": "C",
+              "rationale": "The United Kingdom scores 54 and Russia scores 12 on the 0–60 Civil Liberties Index, giving a difference of 54 − 12 = 42 points.",
+              "distractorNotes": {
+                "A": "Reports Russia's own Civil Liberties score rather than the gap separating it from the United Kingdom.",
+                "B": "Subtracts Nigeria's score from the United Kingdom's score rather than using Russia's plotted bar.",
+                "D": "Subtracts China's Civil Liberties score from the United Kingdom's score instead of Russia's score."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ],
+              "stimulusId": "cgov-u1-s1"
+            },
+            {
+              "id": "cgov-u1-mc02",
+              "prompt": "Which empirical pattern is directly supported by comparing the Civil Liberties and Human Development (HDI × 100) bars in the chart?",
+              "choices": [
+                "Rising life expectancy and schooling automatically expand press freedoms.",
+                "Every state above 75 on HDI also scores above 35 on civil liberties.",
+                "Countries with federal constitutional systems consistently record higher HDI scores than unitary states.",
+                "High human development coexists with low civil liberties in some authoritarian states."
+              ],
+              "key": "D",
+              "rationale": "China (79 HDI, 6 civil liberties), Iran (78 HDI, 8 civil liberties), and Russia (82 HDI, 12 civil liberties) show that strong social-development indicators can accompany tightly restricted civil liberties.",
+              "distractorNotes": {
+                "A": "The cross-sectional bar chart shows high HDI alongside low civil liberties in China, Iran, and Russia, and cannot prove automatic causation.",
+                "B": "Russia (82), China (79), and Iran (78) all exceed 75 on HDI × 100 while scoring 12 or lower on civil liberties.",
+                "C": "Unitary UK (94) and China (79) outscore federal Nigeria (55) and Mexico (78), contradicting that generalization."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ],
+              "stimulusId": "cgov-u1-s1"
+            },
+            {
+              "id": "cgov-u1-mc03",
+              "prompt": "A student writes four statements after inspecting the chart. Which statement is a normative claim rather than an empirical observation?",
+              "choices": [
+                "Nigeria's Civil Liberties score of 24 exceeds the combined scores of China, Iran, and Russia.",
+                "Mexico and Iran share an identical HDI × 100 score of 78 despite a 28-point gap in civil liberties.",
+                "High-HDI governments have a moral duty to expand civil liberties.",
+                "Among the six countries displayed, the United Kingdom records the highest value on both indicators."
+              ],
+              "key": "C",
+              "rationale": "Normative claims make value judgments about what governments ought to do ('moral duty'), whereas empirical statements make verifiable claims about observable data.",
+              "distractorNotes": {
+                "A": "Comparing 24 against 6 + 8 + 12 = 26 is an empirical statement (even though factually false, it is verifiable from numbers).",
+                "B": "This is a directly verifiable empirical comparison drawn straight from the plotted bars (36 − 8 = 28).",
+                "D": "Checking whether 54 and 94 are the maxima on the chart is an empirical factual claim."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "stimulusId": "cgov-u1-s1"
+            },
+            {
+              "id": "cgov-u1-mc04",
+              "prompt": "According to the passage, what distinguishes a change of government from a change of regime?",
+              "choices": [
+                "Government change swaps officeholders, while regime change alters the underlying rules.",
+                "Government change occurs via coups, while regime change occurs via ballots.",
+                "Government turnover redraws international borders, while regime change replaces only local municipal councils.",
+                "Government change dissolves civil-service agencies while leaving cabinets intact."
+              ],
+              "key": "A",
+              "rationale": "A government consists of the current leaders holding office under existing rules, whereas a regime is the fundamental set of institutions, norms, and procedures governing how power is won and exercised.",
+              "distractorNotes": {
+                "B": "The passage explains the opposite: elections normally rotate governments, whereas coups or revolutions often replace regimes.",
+                "C": "Redrawing borders alters state territory rather than distinguishing routine leadership turnover from constitutional rules.",
+                "D": "States and permanent bureaucracies typically survive both government turnover and many regime transitions."
+              },
+              "topics": [
+                "CGOV.1.STATES_NATIONS_REGIMES"
+              ],
+              "stimulusId": "cgov-u1-s2"
+            },
+            {
+              "id": "cgov-u1-mc05",
+              "prompt": "Which real-world transition among the six core countries best illustrates the passage's concept of a regime transition rather than mere government turnover?",
+              "choices": [
+                "China's periodic appointment of a new Premier to head the State Council at the National People's Congress.",
+                "The United Kingdom's parliamentary alternation between Conservative and Labour prime ministers after elections.",
+                "Mexico's 2024 presidential handoff from one elected Morena president to another under the 1917 Constitution.",
+                "Nigeria's 1999 shift from military rule to the elected Fourth Republic."
+              ],
+              "key": "D",
+              "rationale": "Replacing military rule with an elected civilian constitution in 1999 transformed the fundamental rules of accessing and exercising authority in Nigeria—a regime transition.",
+              "distractorNotes": {
+                "A": "Rotating administrative officials inside continuous CCP party-state rules preserves the existing authoritarian regime.",
+                "B": "Alternating parties within Westminster's established parliamentary rules is classic government turnover without regime change.",
+                "C": "A scheduled presidential succession inside the same constitutional framework reflects government change rather than regime replacement."
+              },
+              "topics": [
+                "CGOV.1.STATES_NATIONS_REGIMES",
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY"
+              ],
+              "stimulusId": "cgov-u1-s2"
+            },
+            {
+              "id": "cgov-u1-mc06",
+              "prompt": "In comparative political science, why is the United Kingdom classified as a multinational state rather than a single homogeneous nation-state?",
+              "choices": [
+                "Distinct historical identities in England, Scotland, Wales, and Northern Ireland coexist under one sovereign state.",
+                "Each constituent region maintains an independent military force and separate seat in the United Nations.",
+                "The UK's written federal constitution grants each region a permanent veto over Westminster legislation.",
+                "Citizens in Scotland and Wales hold no voting representation in the national House of Commons."
+              ],
+              "key": "A",
+              "rationale": "A multinational state encompasses multiple distinct cultural or historical nations (English, Scottish, Welsh, Northern Irish communities) within a single internationally recognized sovereign state.",
+              "distractorNotes": {
+                "B": "Sovereignty, defense, and UN representation belong exclusively to the single UK state in London.",
+                "C": "The UK has an uncodified unitary constitution where Westminster retains legal parliamentary sovereignty.",
+                "D": "Voters across all four nations elect MPs to the 650-seat House of Commons alongside devolved assemblies."
+              },
+              "topics": [
+                "CGOV.1.STATES_NATIONS_REGIMES",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc07",
+              "prompt": "Which feature most reliably distinguishes a consolidated liberal democracy from an illiberal or procedural democracy?",
+              "choices": [
+                "Achieving voter turnout above 65 percent in national presidential or parliamentary contests.",
+                "Holding regularly scheduled national elections with multiple printed candidate names on every ballot.",
+                "Maintaining a written constitution that formally lists freedom of speech and equality before the law.",
+                "Consistent protection of civil liberties, independent courts, and minority rights between elections."
+              ],
+              "key": "D",
+              "rationale": "Substantive (liberal) democracy requires not just elections (procedural democracy) but enforceable rule of law, free press, civil liberties, and institutional checks protecting minorities.",
+              "distractorNotes": {
+                "A": "High turnout can occur in coercive or mobilized authoritarian elections and does not measure liberal protections.",
+                "B": "Both consolidated liberal democracies and illiberal/hybrid regimes hold scheduled multi-candidate elections.",
+                "C": "Many authoritarian and illiberal constitutions list formal rights on paper without independent enforcement."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc08",
+              "prompt": "How does the Chinese Communist Party primarily sustain political legitimacy in the post-1978 era alongside formal socialist ideology?",
+              "choices": [
+                "Hereditary dynastic succession recognized through ceremonial authority under an uncodified constitution.",
+                "Competitive multiparty presidential elections held every four years.",
+                "Performance legitimacy rooted in economic growth and rising living standards.",
+                "Clerical jurist guardianship ratified by an elected assembly of scholars."
+              ],
+              "key": "C",
+              "rationale": "Since Deng Xiaoping's reforms, the CCP has relied heavily on output/performance legitimacy—delivering poverty reduction, infrastructure, and economic modernization—combined with nationalism.",
+              "distractorNotes": {
+                "A": "Hereditary constitutional monarchy characterizes the UK, not the People's Republic of China.",
+                "B": "China does not hold direct competitive multiparty national elections; the CCP retains single-party rule.",
+                "D": "Clerical guardianship (velayat-e faqih) and the Assembly of Experts define Iran's theocratic regime, not China."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc09",
+              "prompt": "Which source of legitimacy most distinctively anchors the authority of Iran's Supreme Leader compared with executives in Mexico and the United Kingdom?",
+              "choices": [
+                "Direct popular mandate earned through nationwide single-round plurality presidential balloting.",
+                "Religious authority rooted in the Shia doctrine of jurist guardianship.",
+                "Command of a legislative majority in a directly elected lower house subject to no-confidence votes.",
+                "Rotational regional power-sharing mandated by federal state governors across thirty-six states."
+              ],
+              "key": "B",
+              "rationale": "Iran's 1979 Constitution institutionalizes velayat-e faqih (guardianship of the Islamic jurist), giving the Supreme Leader religious-ideological legitimacy above elected republican officials.",
+              "distractorNotes": {
+                "A": "Mexico's president wins via direct national plurality; Iran's Supreme Leader is selected by the Assembly of Experts, not direct popular vote.",
+                "C": "Parliamentary majority confidence legitimizes the UK Prime Minister, whereas Iran's Supreme Leader serves for life outside Majles removal.",
+                "D": "Federal regional rotation and 36-state rules pertain to Nigeria's federal presidential system, not unitary Iran."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc10",
+              "prompt": "Which trio correctly identifies the three core course countries that operate under formally federal constitutions?",
+              "choices": [
+                "Mexico, Nigeria, and Russia",
+                "China, Iran, and the United Kingdom",
+                "Mexico, Nigeria, and the United Kingdom",
+                "China, Mexico, and Russia"
+              ],
+              "key": "A",
+              "rationale": "Mexico (31 states + CDMX), Nigeria (36 states + FCT), and Russia (asymmetric federal subjects) are the three formally federal systems among the six core countries.",
+              "distractorNotes": {
+                "B": "All three are formally unitary states (even though the UK practices devolution and China decentralizes economic administration).",
+                "C": "The UK is a unitary state with parliamentary sovereignty and devolved regional legislatures, not a federal constitution.",
+                "D": "China is a unitary party-state; central CCP leadership retains constitutional authority over provinces and autonomous regions."
+              },
+              "topics": [
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc11",
+              "prompt": "Why do comparative political scientists classify the United Kingdom's territorial system as devolution within a unitary state rather than true federalism?",
+              "choices": [
+                "Westminster Parliament granted regional powers by statute and retains legal sovereignty to alter them.",
+                "Regional assemblies in Scotland and Wales lack authority to manage local healthcare or school budgets.",
+                "British counties and regions hold constitutionally entrenched veto power over all parliamentary treaties.",
+                "London directly appoints every member of the Scottish Parliament and Northern Ireland Assembly."
+              ],
+              "key": "A",
+              "rationale": "Under UK parliamentary sovereignty, Westminster delegated authority to Scotland, Wales, and Northern Ireland by statute and legally retains supremacy—unlike a federal constitution dividing sovereignty.",
+              "distractorNotes": {
+                "B": "Both the Scottish Parliament and Welsh Senedd exercise substantial devolved authority over health, education, and local services.",
+                "C": "Constitutional entrenchment and subnational vetoes define federalism, whereas the UK's devolved powers rest on Acts of Parliament.",
+                "D": "Voters in Scotland, Wales, and Northern Ireland directly elect their devolved legislatures."
+              },
+              "topics": [
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc12",
+              "prompt": "How has Russia's asymmetric federalism evolved in practice since 2000 under the federal 'power vertical'?",
+              "choices": [
+                "Ethnic republics gained independent foreign-policy treaty rights and separate national currencies.",
+                "Central presidential control over regional governors, fiscal flows, and security agencies strengthened sharply.",
+                "The central government dissolved the Federation Council and replaced all republics with unitary counties.",
+                "Regional legislatures acquired constitutional authority to veto federal presidential decrees nationwide."
+              ],
+              "key": "B",
+              "rationale": "While Russia remains constitutionally federal with varied regional statuses, federal districts, presidential envoys, and centralized fiscal/party control consolidated authority in Moscow.",
+              "distractorNotes": {
+                "A": "Moscow revoked many bilateral autonomy treaties from the 1990s and centralized foreign policy and taxation.",
+                "C": "Russia retained its formal federal subjects and upper-chamber Federation Council while centralizing real political authority.",
+                "D": "Presidential envoys and federal laws override conflicting regional legislation rather than granting regional vetoes."
+              },
+              "topics": [
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc13",
+              "prompt": "In a comparative practice study of 40 countries, researchers find that higher press-freedom scores correlate strongly with lower perceived corruption (r = −0.74). What methodological caution applies?",
+              "choices": [
+                "Observing r = −0.74 proves a single press statute ends bribery.",
+                "A negative correlation means press freedom and integrity are unrelated.",
+                "Cross-national indices cannot measure empirical trends unless every country shares identical regime rules.",
+                "Correlation does not prove press freedom causes low corruption without ruling out confounders."
+              ],
+              "key": "D",
+              "rationale": "Correlation measures co-movement, not causation: omitted variables such as judicial independence, state capacity, or reverse causality must be evaluated before making causal claims.",
+              "distractorNotes": {
+                "A": "Correlation cannot establish one-way causation; independent courts, income levels, or civic norms may drive both variables.",
+                "B": "The minus sign shows inverse direction (higher press freedom paired with lower corruption), while |r| = 0.74 indicates a strong relationship.",
+                "C": "Comparative indices are explicitly designed to compare empirical variation across diverse democratic and authoritarian regimes."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc14",
+              "prompt": "A comparative practice budget table reports that a federal state transfers $42 billion of its $70 billion total public revenue from central accounts to subnational governments. What percentage of total public revenue is transferred?",
+              "choices": [
+                "40%",
+                "60%",
+                "70%",
+                "84%"
+              ],
+              "key": "B",
+              "rationale": "Dividing subnational transfers ($42 billion) by total public revenue ($70 billion) gives 42 / 70 = 0.60, or 60%.",
+              "distractorNotes": {
+                "A": "Computes the share retained at the center (28 / 70 = 40%) rather than the share transferred to subnational governments.",
+                "C": "Confuses the total budget denominator ($70 billion) with the transferred percentage.",
+                "D": "Doubles the $42 billion transfer numerator rather than dividing $42 billion by the $70 billion total public revenue."
+              },
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ]
+            },
+            {
+              "id": "cgov-u1-mc15",
+              "prompt": "Which indicator most directly signals democratic backsliding inside an electoral democracy rather than a sudden military coup?",
+              "choices": [
+                "Military officers suspending the constitution overnight via coup.",
+                "Elected leaders incrementally weakening courts, election boards, and free media.",
+                "Voters replacing an incumbent ruling party with an opposition coalition in a verified election.",
+                "Parliament delegating local schooling to newly created regional assemblies."
+              ],
+              "key": "B",
+              "rationale": "Democratic backsliding (executive aggrandizement) typically unfolds incrementally through legalistic steps by elected incumbents that erode horizontal checks, media pluralism, and electoral fairness.",
+              "distractorNotes": {
+                "A": "An overnight military takeover is a classic sudden coup d'état rather than gradual incumbent-led democratic backsliding.",
+                "C": "Peaceful partisan alternation through verified ballots is a hallmark of democratic consolidation, not backsliding.",
+                "D": "Devolution redistributes territorial authority without inherently eroding democratic accountability or civil liberties."
+              },
+              "topics": [
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 35,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Conceptual Analysis, 4 points, ~15 min) and Question 2 (Quantitative Analysis, 5 points, ~20 min) in clearly labeled subparts. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-u1-fr1",
+              "type": "CON",
+              "topics": [
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ],
+              "prompt": "Political scientists analyze how both democratic and authoritarian regimes maintain political legitimacy and respond when public trust erodes.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define political legitimacy in comparative political science.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines political legitimacy accurately as the public's belief that a regime or government has the rightful authority to rule and make binding decisions."
+                    }
+                  ],
+                  "answer": "Political legitimacy is citizens' widespread acceptance that a state's regime and governing institutions possess the rightful authority to exercise power and enforce laws.",
+                  "steps": [
+                    "State that legitimacy rests on public recognition of rightful authority to govern, distinct from mere coercive compliance."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe how rational-legal legitimacy operates differently from charismatic legitimacy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes rational-legal legitimacy as resting on established constitutional rules, laws, and formal offices, whereas charismatic legitimacy rests on devotion to an individual leader's personal appeal or heroic qualities."
+                    }
+                  ],
+                  "answer": "Rational-legal legitimacy attaches authority to impersonal constitutional rules, statutes, and institutional procedures regardless of who holds office, whereas charismatic legitimacy attaches authority to the personal magnetism, vision, or revolutionary stature of a specific individual leader.",
+                  "steps": [
+                    "Contrast impersonal institutional rules/procedures (rational-legal) with personal devotion to an individual leader (charismatic)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one way an authoritarian regime can strengthen its legitimacy without holding free and fair multiparty elections.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete non-electoral legitimacy strategy—such as performance legitimacy via economic growth/poverty reduction, nationalist appeal, religious ideology, or delivering public order/services—and links it to public acceptance."
+                    }
+                  ],
+                  "answer": "An authoritarian regime can build performance legitimacy by delivering sustained economic growth, rising household incomes, and modern infrastructure (as the CCP did after 1978), persuading many citizens to accept single-party rule in exchange for material improvement and stability.",
+                  "steps": [
+                    "Identify a valid non-electoral mechanism (economic performance, nationalism, religious doctrine, or stability) and explain how it builds citizen consent."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one reason heavy reliance on economic performance legitimacy can create political vulnerability for a regime.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly that when a regime anchors legitimacy primarily in economic outcomes, downturns, inflation, unemployment, or external price shocks directly undermine public support and can spark protest or elite fractures."
+                    }
+                  ],
+                  "answer": "Because performance legitimacy depends on continuous material delivery rather than institutional electoral consent, an economic slowdown, high youth unemployment, or commodity price crash directly erodes public support and leaves the regime with fewer peaceful mechanisms to channel citizen frustration.",
+                  "steps": [
+                    "Connect economic downturns or fiscal shocks directly to eroded consent and rising instability or protest pressure."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-u1-fr2",
+              "type": "QA",
+              "topics": [
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM"
+              ],
+              "prompt": "Refer to the scatterplot showing GDP per Capita (PPP, in thousands of USD) and Electoral Democracy Index scores (0–100) in the Comparative Practice Dataset across the six core course countries to answer parts (a)–(e).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the country with the highest Electoral Democracy Index score and the country with the lowest GDP per capita (PPP) in the scatterplot.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the United Kingdom (88) as highest on the Electoral Democracy Index AND Nigeria ($6k) as lowest in GDP per capita (PPP)."
+                    }
+                  ],
+                  "answer": "The United Kingdom has the highest Electoral Democracy Index score (88), and Nigeria has the lowest GDP per capita ($6,000 PPP).",
+                  "steps": [
+                    "Read the highest y-value (UK, 88) and leftmost x-value (Nigeria, $6k)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the difference in GDP per capita (PPP) AND the difference in Electoral Democracy Index points between Russia and Nigeria.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately calculates Russia − Nigeria GDP per capita = $38k − $6k = $32k ($32,000) higher for Russia, AND Electoral Democracy difference = 48 − 20 = 28 points higher for Nigeria (or −28 points for Russia)."
+                    }
+                  ],
+                  "answer": "Russia's GDP per capita ($38,000) is $32,000 higher than Nigeria's ($6,000), yet Nigeria's Electoral Democracy Index score (48) is 28 points higher than Russia's (20).",
+                  "steps": [
+                    "Compute $38k − $6k = $32k and 48 − 20 = 28 index points with clear direction."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe the overall pattern in the scatterplot and explain why the six core countries do NOT support a simple linear claim that higher GDP per capita automatically produces higher electoral democracy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes the mixed/weak overall association AND cites concrete counterexamples from the plot—such as Russia ($38k, 20) and China ($25k, 8) having much higher GDP per capita than Nigeria ($6k, 48) or Mexico ($24k, 62) yet far lower democracy scores."
+                    }
+                  ],
+                  "answer": "Although the richest country (the UK at $54k, 88) is the most democratic, the middle- and upper-middle-income countries scatter sharply: Russia ($38k) and China ($25k) have far higher GDP per capita than Nigeria ($6k) and comparable or higher GDP than Mexico ($24k), yet record much lower Electoral Democracy scores (20 and 8 versus 48 and 62). Thus wealth does not automatically generate democracy.",
+                  "steps": [
+                    "Note the UK high-high anchor, then contrast wealthy authoritarian outliers (Russia, China) with lower-income electoral democracies (Nigeria, Mexico)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Using one core country from the scatterplot as evidence, explain how an authoritarian regime can sustain relatively high GDP per capita while maintaining low electoral democracy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Applies an accurate country-specific mechanism—e.g., China combining state-guided market liberalization/SEZs/export growth with single-party CCP control, OR Russia generating high GDP per capita through oil/gas export rents while centralizing authoritarian executive power."
+                    }
+                  ],
+                  "answer": "China expanded GDP per capita to $25k through state-directed market reforms, Special Economic Zones, and global manufacturing exports while preserving single-party CCP control, censorship, and indirect national selection—preventing economic modernization from opening multiparty competition (similarly, Russia leveraged oil and gas revenues alongside centralized state capitalism).",
+                  "steps": [
+                    "Link a specific core country's economic engine (China SEZs/export growth or Russia energy rents) directly to authoritarian institutional control."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one limitation of relying solely on this single-year scatterplot to evaluate modernization theory, and identify one additional piece of data a researcher should collect.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid methodological limitation (e.g., tiny sample of 6 countries, cross-sectional single-year snapshot cannot establish causal sequence over time, or GDP per capita masks inequality/rentier wealth) AND names specific additional data (e.g., multi-decade time-series data, Gini inequality, education/middle-class share, or non-oil GDP)."
+                    }
+                  ],
+                  "answer": "Because this scatterplot captures only six countries in a single year (cross-sectional data), it cannot show whether economic growth historically preceded democratization or whether resource wealth distorts GDP per capita. Collecting longitudinal time-series data across several decades (or disaggregating non-oil GDP and Gini inequality) would better test whether broad-based middle-class growth drives democratization.",
+                  "steps": [
+                    "State a concrete statistical/comparative limitation (small n, cross-sectional timing, omitted variables) plus one specific extra indicator."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "cgov-u1-f2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

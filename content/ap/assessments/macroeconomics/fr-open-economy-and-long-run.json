@@ -1,0 +1,267 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "fr-open-economy-and-long-run",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Open Economy, Phillips Curve, and Long-Run Growth",
+  "author": "mac-author",
+  "directions": "This workshop contains 1 Long (10 points, 30 minutes) and 2 Short (5 points, 15 minutes each) free-response questions totaling 20 raw points in 60 minutes. Only a four-function calculator is permitted; no formula sheet is provided. Pay close attention to currency ratio labels, CA + CFA = 0, and Phillips curve movements versus shifts. Raw points are practice diagnostics only, not AP® scores.",
+  "figures": [
+    {
+      "id": "mac-fr-open-economy-and-long-run-f1",
+      "alt": "Completed side-by-side graphs. Left panel: Foreign exchange market for Solarian pesos (USD/Peso vs. Quantity of Pesos) with supply shifting rightward from S_1 to dashed S_2, lowering exchange rate from e_1 to e_2. Right panel: AD-AS graph initially in a recessionary gap (Y_1 < Y_f) with AD_1 shifting rightward to dashed AD_2, raising output from Y_1 to Y_2 and price level from PL_1 to PL_2."
+    },
+    {
+      "id": "mac-fr-open-economy-and-long-run-f2",
+      "alt": "Completed Phillips curve scaled 0 to 10 on both axes with vertical LRPC at 5%. Initial point A sits at (5%, 6%) on SRPC_1, moves down-right along SRPC_1 to point B (7%, 4%), and then SRPC_1 shifts downward to dashed SRPC_2 reaching long-run equilibrium point C at (5%, 3%)."
+    },
+    {
+      "id": "mac-fr-open-economy-and-long-run-f3",
+      "alt": "Completed PPC graph with Consumer Goods and Capital Goods scaled 0 to 100 showing bowed-out PPC_1 shifting outward to dashed PPC_2 with a diagonal arrow."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 60,
+          "calculator": "four-function",
+          "directions": "Answer all three questions in 60 minutes (suggested: 30 min for Question 1, 15 min each for Questions 2 and 3). Show all Balance of Payments and quantity-theory steps clearly.",
+          "items": [
+            {
+              "id": "mac-fr-open-economy-and-long-run-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.6.BALANCE_OF_PAYMENTS",
+                "MAC.6.FOREIGN_EXCHANGE_MARKETS",
+                "MAC.6.NET_EXPORTS_CAPITAL_FLOWS"
+              ],
+              "prompt": "Solaria (currency: the Solarian peso) trades heavily with the United States under a floating exchange-rate regime. Currently Solaria is in a recessionary gap (Y_1 < Y_f). Last year, Solaria's international accounts recorded:\n\n| International Account Category | Billions of Dollars |\n| --- | --- |\n| Exports of goods and services | $210 |\n| Imports of goods and services | $175 |\n| Net primary investment income | −$10 |\n| Net secondary transfers | −$5 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Solaria's Current Account balance and state the offsetting Capital and Financial Account balance (assuming zero statistical discrepancy). Explain what the sign of the Capital and Financial Account implies about Solaria's net capital flows.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates Current Account = ($210B − $175B) − $10B − $5B = +$20 billion (a $20B surplus)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the Capital and Financial Account must equal −$20 billion (a $20B deficit) because CA + CFA = 0."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a −$20B CFA means Solarian residents purchased $20B more in foreign financial assets abroad than foreigners purchased in Solaria (net capital outflow)."
+                    }
+                  ],
+                  "answer": "Current Account = +$20 billion (surplus); Capital and Financial Account = −$20 billion (deficit). A negative CFA means Solaria experienced a net financial capital outflow of $20 billion.",
+                  "steps": [
+                    "Trade balance = $210B − $175B = +$35B.",
+                    "CA = $35B − $10B − $5B = +$20B → CFA = −$20B (net capital outflow)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Now suppose Solaria's central bank lowers Solaria's real interest rate significantly below the U.S. real interest rate. Draw a correctly labeled graph of the foreign exchange market for Solarian pesos (USD per peso on vertical axis) showing how this interest-rate drop shifts the market (labeling e_1 and e_2). State whether the Solarian peso appreciates or depreciates.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled FX graph for Solarian pesos (USD/Peso on vertical axis, Quantity of Pesos on horizontal axis) with initial equilibrium (Q_1, e_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts supply of pesos rightward from S_1 to S_2 (and/or demand for pesos leftward) as investors move capital from Solaria toward higher-yielding U.S. assets, lowering the exchange rate from e_1 to e_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States explicitly that the Solarian peso depreciates against the U.S. dollar."
+                    }
+                  ],
+                  "answer": "See left panel of completed graph (mac-fr-open-economy-and-long-run-f1): lower relative real interest rates in Solaria cause investors to move funds toward U.S. bonds, shifting supply of Solarian pesos rightward from S_1 to S_2 (and/or demand left), lowering USD/Peso from e_1 to e_2 so the Solarian peso depreciates.",
+                  "steps": [
+                    "Solaria r falls below U.S. r → capital flows out of Solaria → S_{peso} shifts right (and/or D_{peso} left).",
+                    "USD/Peso drops (e_1 → e_2) → Solarian peso depreciates."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-open-economy-and-long-run-f1"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the exchange-rate movement in part (b) affects Solaria's exports, imports, and net exports.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that the depreciated peso makes Solarian goods cheaper for U.S. buyers (exports increase) and makes U.S. goods more expensive in peso terms (imports decrease)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Concludes that Solaria's net exports (X − M) increase."
+                    }
+                  ],
+                  "answer": "The depreciated Solarian peso makes Solarian exports cheaper in dollar terms (exports rise) and U.S. imports costlier in peso terms (imports fall), increasing Solaria's net exports.",
+                  "steps": [
+                    "Peso depreciates → X ↑ and M ↓ → NX ↑."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Draw a correctly labeled AD-AS graph for Solaria starting in its recessionary gap (Y_1 < Y_f) and show the effect of the net-export change from part (c) on Solaria's short-run equilibrium real GDP and price level (labeling AD_2, Y_2, and PL_2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph initially in a recessionary gap (Y_1 < Y_f, PL_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts AD rightward from AD_1 to AD_2, showing real GDP rising from Y_1 toward Y_f (Y_2) and price level rising from PL_1 to PL_2."
+                    }
+                  ],
+                  "answer": "See right panel of completed graph (mac-fr-open-economy-and-long-run-f1): higher net exports shift AD_1 rightward to AD_2, increasing Solaria's real GDP (Y_1 → Y_2) and price level (PL_1 → PL_2) and helping close its recessionary gap.",
+                  "steps": [
+                    "NX ↑ → AD_1 shifts right to AD_2 → real GDP rises toward Y_f and PL rises."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-fr-open-economy-and-long-run-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.5.PHILLIPS_CURVE_SHORT_LONG",
+                "MAC.5.FISCAL_MONETARY_COMBINATIONS"
+              ],
+              "prompt": "The economy of Taldor begins in long-run equilibrium with a 5% natural rate of unemployment and a 6% actual (and expected) inflation rate. Taldor's central bank commits to a credible contractionary monetary policy to reduce long-run inflation from 6% down to 3%.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw a correctly labeled Phillips curve graph for Taldor showing vertical LRPC at 5%, initial SRPC_1, and initial long-run equilibrium point A at (5%, 6%). On the same graph, label point B showing the immediate short-run impact of contractionary monetary policy before inflation expectations change.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled Phillips curve (Inflation Rate % vs. Unemployment Rate %) with vertical LRPC at 5%, downward SRPC_1, and point A at (5%, 6%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Plots point B down and to the right along SRPC_1 (unemployment > 5%, inflation < 6%)."
+                    }
+                  ],
+                  "answer": "See completed graph (mac-fr-open-economy-and-long-run-f2): initial equilibrium sits at point A (5%, 6%) on SRPC_1 and LRPC; contractionary monetary policy shifts AD left, moving Taldor down-right along SRPC_1 to point B (higher unemployment above 5%, lower inflation below 6%).",
+                  "steps": [
+                    "Plot LRPC at 5% and A at (5%, 6%); AD left moves along SRPC_1 down-right to B (e.g., 7%, 4%)."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-open-economy-and-long-run-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Once workers and firms observe lower inflation and credibly revise their expected inflation downward to 3%, show the long-run adjustment on your graph by drawing and labeling SRPC_2 and the new long-run equilibrium point C at (5%, 3%). Explain why this adjustment occurs.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts SRPC downward/leftward from SRPC_1 to SRPC_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Labels point C at the intersection of SRPC_2 and vertical LRPC at (5%, 3%)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that lower expected inflation reduces nominal wage demands as contracts reset, shifting SRAS right and SRPC down until unemployment returns to the 5% natural rate at 3% inflation."
+                    }
+                  ],
+                  "answer": "As households and firms revise expected inflation downward to 3%, nominal wage demands moderate when contracts reset, lowering unit costs (shifting SRAS right) and shifting SRPC_1 downward to SRPC_2 until Taldor reaches point C at (5%, 3%) on vertical LRPC.",
+                  "steps": [
+                    "Lower expected inflation → lower nominal wage growth → SRPC_1 shifts down to SRPC_2 → point C (5%, 3%)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-fr-open-economy-and-long-run-fr3",
+              "type": "SHORT",
+              "topics": [
+                "MAC.5.QUANTITY_THEORY_INFLATION",
+                "MAC.5.LONG_RUN_ECONOMIC_GROWTH"
+              ],
+              "prompt": "In Veridia, the money supply M is $800 billion, the velocity of money V is constant at 3, and real GDP Y is 1,200 billion units.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the quantity equation M × V = P × Y, calculate Veridia's current aggregate price level P. Show your work.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates P = ($800B × 3) / 1,200B = 2,400 / 1,200 = 2.0."
+                    }
+                  ],
+                  "answer": "Aggregate price level P = 2.0.",
+                  "steps": [
+                    "P = (M × V) / Y = (800 × 3) / 1,200 = 2,400 / 1,200 = 2.0."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Suppose over the next decade Veridia expands engineering apprenticeships and modernizes freight rail infrastructure so real GDP grows at 4% per year, while the central bank grows the money supply at 6% per year (velocity constant). Calculate Veridia's approximate annual inflation rate, and draw a correctly labeled PPC showing Veridia's long-run capacity growth from PPC_1 to PPC_2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates approximate annual inflation = %ΔM + %ΔV − %ΔY = 6% + 0% − 4% = 2%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled PPC (e.g., Capital Goods vs. Consumer Goods) with initial bowed-out curve PPC_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts the entire frontier outward to PPC_2 with a clear outward shift arrow."
+                    }
+                  ],
+                  "answer": "Approximate annual inflation = 6% − 4% = 2%. See completed PPC graph (mac-fr-open-economy-and-long-run-f3) showing PPC_1 shifting outward to PPC_2.",
+                  "steps": [
+                    "%ΔP ≈ %ΔM + %ΔV − %ΔY = 6% + 0% − 4% = 2%.",
+                    "Draw bowed-out PPC_1 shifting outward to PPC_2."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-open-economy-and-long-run-f3"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why Veridia's 4% real GDP growth helps keep inflation moderate at 2% despite 6% annual money growth.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that faster growth in real output (more goods and services produced) absorbs a large portion of the extra money growth, reducing upward pressure on the aggregate price level."
+                    }
+                  ],
+                  "answer": "Because real output of goods and services grows by 4% per year, a larger real economy absorbs two-thirds of the 6% money-supply expansion, leaving only 2% excess nominal spending growth to push prices upward.",
+                  "steps": [
+                    "More real goods chasing the expanding money supply absorbs 4% of the 6% money growth, holding inflation to 2%."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

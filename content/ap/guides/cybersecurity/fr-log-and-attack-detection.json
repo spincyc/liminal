@@ -1,0 +1,73 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "fr-log-and-attack-detection",
+  "kind": "fr-archetype",
+  "title": "Log and Attack Detection (DSA)",
+  "author": "cybersecurity-author",
+  "summary": "Workshop guide for Device Security Analysis prompts emphasizing timeline reconstruction, firewall first-match debugging, web/auth anomaly triage, and immediate containment.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "what-it-asks",
+      "title": "Focus of log and attack detection scenarios",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Detection-focused Device Security Analysis tasks provide a single device's firewall ACLs, host/web/auth logs, permissions, and security policy. Your job is to connect chronological anomalies across sources to root-cause misconfigurations and containment steps."
+        },
+        {
+          "type": "rule",
+          "title": "Correlate timestamps before recommending fixes",
+          "text": "Order events chronologically across firewall, authentication, process, and outbound logs to separate initial entry from post-compromise escalation and data exfiltration."
+        },
+        {
+          "type": "model",
+          "prompt": "Concise response pattern for timeline triage and containment.",
+          "text": "At [timestamp], [event] succeeded because [rule/permission flaw]. Subsequent activity at [timestamp] shows [escalation/exfiltration]. Immediately isolate the host, preserve volatile memory and hashed logs, revoke compromised credentials, and repair [root control]."
+        },
+        {
+          "type": "trap",
+          "text": "Jumping straight to patching or wiping the host before isolating the network interface and preserving volatile evidence.",
+          "fix": "Follow the incident-response order: contain and preserve forensic artifacts first, then eradicate root causes and recover cleanly."
+        },
+        {
+          "type": "example",
+          "prompt": "A log shows external SSH allowed by a broad Rule 2, followed by logins on a weak service account and an abnormal outbound DNS burst. Summarize the analytical workflow.",
+          "answer": "First, evaluate the firewall ACL top-down to show that broad Rule 2 matched inbound SSH before any lower deny entry (rule shadowing). Second, correlate timestamps across the firewall, authentication, and outbound DNS logs to confirm that external SSH led to service-account compromise and suspected DNS tunneling exfiltration. Third, contain first by isolating the host and preserving volatile memory and hashed logs, revoke the service account's credentials and active sessions, then harden by restricting SSH to the designated admin VPN subnet, disabling interactive logins on the service account, and confining outbound DNS to internal resolvers.",
+          "steps": [
+            "Trace top-down ACL matching to identify the shadowed deny rule, correlate the auth and DNS timestamps to confirm compromise and covert egress, then pair immediate isolation with VPN-scoped SSH and internal-only DNS filtering."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-fr-log-and-attack-detection-c1",
+          "prompt": "Why does correlating an inbound authentication spike with an outbound high-volume DNS or non-standard port transfer strengthen incident triage compared with reading either log alone?",
+          "hint": "Think about distinguishing blocked scans from successful compromise.",
+          "answer": "Internet-facing services receive constant automated brute-force probes that generate noisy authentication spikes without succeeding, while an isolated outbound burst might look like a routine backup or misconfigured client. Linking an inbound login anomaly chronologically to an unexpected outbound DNS burst or non-standard port transfer establishes a causal chain from entry to post-compromise exfiltration, confirming an active incident that warrants immediate containment.",
+          "steps": [
+            "Inbound probes happen continuously as background noise, whereas paired internal file access or unusual outbound traffic confirms an active breach requiring immediate containment."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Log and Attack Detection practice set",
+              "ref": "test:fr-log-and-attack-detection"
+            },
+            {
+              "label": "Log and Attack Detection key",
+              "ref": "key:fr-log-and-attack-detection"
+            },
+            {
+              "label": "Free-response writing guide",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

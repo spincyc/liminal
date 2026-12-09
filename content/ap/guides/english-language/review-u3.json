@@ -1,0 +1,268 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Reasoning and Organization",
+  "author": "elang-review-author",
+  "summary": "A retrieval-first review of AP® English Language Unit 3 (Reasoning and Organization): methods of development (comparison, causation, definition, exemplification), deductive versus inductive and analogical reasoning chains, cohesive transitions, sentence and paragraph ordering, and conclusions that broaden implications. Answer all six checks cold first.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "elang-review-u3-g1",
+      "alt": "Diagram showing four Methods of Development boxes across the top—Definition, Exemplification, Comparison, and Cause and Effect—feeding downward via arrows into a wide base box labeled Cumulative Paragraph Progression and Cohesion: explicit transitions connect each move to the prior claim, culminating in a conclusion that widens implications.",
+      "caption": "Methods of development are deliberate reasoning moves that build cumulative momentum from opening claim to conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Reasoning and Organization cold checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work through all six checks from memory before checking the solutions. Each missed check directs you to the exact summary section below."
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u3-c1",
+          "see": "methods-and-logic",
+          "prompt": "Compare deductive reasoning, inductive reasoning, and analogical reasoning in nonfiction prose, and name one way each reasoning chain can break down.",
+          "hint": "Track whether the writer moves from general rule to case, from specific cases to general pattern, or from familiar domain to unfamiliar domain.",
+          "answer": "Deductive reasoning moves from a general principle to a specific conclusion (fails if the major premise is flawed or overly broad). Inductive reasoning generalizes a pattern from multiple specific observations or data points (fails via hasty generalization or unrepresentative samples). Analogical reasoning illuminates an unfamiliar claim by comparing it to a familiar situation (fails via false analogy when critical differences outweigh similarities).",
+          "steps": [
+            "Deductive example: 'Silencing any opinion assumes infallibility; censors are fallible; therefore censorship is illegitimate.'",
+            "Inductive example: 'Four coastal estuaries that rebuilt oyster beds saw storm-surge attenuation; therefore living shorelines buffer coastal towns.'"
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u3-c2",
+          "see": "methods-and-logic",
+          "prompt": "Why does an essayist often open an argument with a 'method of definition' before introducing causes or policy recommendations?",
+          "hint": "Think about contested terms like 'practicality', 'progress', 'desert', or 'self-reliance'.",
+          "answer": "Defining or redefining a contested term sets the criteria on which the entire argument rests; by expanding or sharpening what counts as 'practical' or 'productive', the writer shifts the baseline before opposing assumptions can dominate.",
+          "steps": [
+            "Bertrand Russell redefines 'practical' beyond food for the body to include food for the mind before defending philosophy.",
+            "Mary Austin rejects the mapmaker's narrow definition of 'desert' as lifeless before cataloging desert abundance."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u3-c3",
+          "see": "cohesion-and-ordering",
+          "prompt": "On a Writing-passage sentence-placement question, what three textual clues reveal the exact slot where a displaced sentence belongs?",
+          "hint": "Look for demonstrative pronouns, repeated key nouns, and chronological or cause-effect sequence.",
+          "answer": "Check (1) pronoun and demonstrative antecedents ('this shift', 'such barriers', 'these reefs' must follow immediately after the noun they name), (2) old-to-new information flow (linking a concept introduced at the end of sentence N to the opening of sentence N+1), and (3) logical or chronological sequence (problem before solution, cause before effect, earlier date before later date).",
+          "steps": [
+            "Never judge placement by vibe alone; test whether the sentence immediately before AND immediately after both connect seamlessly.",
+            "Check whether removing the sentence from its original spot repairs an awkward break there too."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u3-c4",
+          "see": "cohesion-and-ordering",
+          "prompt": "Paragraph 2 of a draft explains how 19th-century railroads adopted four standardized time zones in 1883 to prevent scheduling collisions. Paragraph 3 opens with: 'Nevertheless, standardized time soon reshaped factory shifts, school bells, and urban civic clocks far beyond rail depots.' What transition error appears in that opening word, and what connector repairs it?",
+          "hint": "Check whether paragraph 3 contradicts paragraph 2 or extends its consequences into broader daily life.",
+          "answer": "'Nevertheless' falsely signals contrast or opposition when paragraph 3 actually extends paragraph 2's railway standardization into broader civic consequences. Replacing it with a causal or additive bridge—such as 'Consequently,' 'Soon afterward,' or 'Beyond the rail yards,'—restores logical cohesion.",
+          "steps": [
+            "Always name the exact relationship between the previous paragraph's closing idea and the new paragraph's controlling idea.",
+            "Contrast transitions ('however', 'nevertheless', 'conversely') belong strictly where a tension, exception, or counter-point begins."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u3-c5",
+          "see": "traps-and-models",
+          "prompt": "Why do conclusions that merely restate the thesis and list body-paragraph topics ('In conclusion, we have seen X, Y, and Z') fall short on AP® Writing MC and essays? What should a purposeful conclusion do instead?",
+          "hint": "Think about moving the reader forward to broader stakes, unanswered tensions, or forward-looking implications.",
+          "answer": "Mechanical summary conclusions add zero new insight and flatten a dynamic line of reasoning into repetition. A purposeful conclusion synthesizes the essay's tensions and widens the frame—identifying civic consequences, long-term stakes, or a resonant closing shift that shows why the argument matters beyond the immediate case.",
+          "steps": [
+            "Do not introduce an unrelated new argument in the final paragraph.",
+            "Instead, zoom out from the specific evidence already established to show its wider significance."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u3-c6",
+          "see": "worked-examples",
+          "prompt": "An author structures a four-paragraph essay by first narrating a personal moment of awe on the Mississippi River, then contrasting that memory with how professional piloting stripped away visual wonder, and finally asking whether physicians face the same trade-off when looking at human beauty. What two methods of development drive this progression, and what cumulative effect does the final shift achieve?",
+          "hint": "Trace the structural jump from personal narrative to technical contrast to a broader profession.",
+          "answer": "The progression pairs narration with comparison-contrast (novice awe vs. pilot utility), then pivots to analogy (pilots compared to physicians). That final shift generalizes a personal occupational lament into a universal question about whether specialized expertise always costs wonder.",
+          "steps": [
+            "Paragraph 1 sets the baseline via vivid sensory narration.",
+            "Paragraph 2 contrasts two modes of seeing the exact same details.",
+            "Paragraph 3 widens the stakes through analogy so readers outside steamboating recognize the dilemma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methods-and-logic",
+      "title": "Methods of development and reasoning chains",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "elang-review-u3-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Core methods of development tested across AP® English Language Reading and Writing sets.",
+          "head": [
+            "Method",
+            "How it works structurally",
+            "Rhetorical payoff"
+          ],
+          "rows": [
+            [
+              "Comparison & contrast",
+              "Places two eras, policies, or perspectives side by side on shared criteria",
+              "Clarifies hidden trade-offs and sharpens evaluation without caricature"
+            ],
+            [
+              "Cause & effect",
+              "Traces concrete mechanisms from catalyst to short- and long-term outcomes",
+              "Moves a claim from correlation or complaint to actionable diagnosis"
+            ],
+            [
+              "Definition / redefinition",
+              "Establishes boundaries, excludes misleading usages, or reclaims a contested term",
+              "Controls the terms of debate before weighing evidence"
+            ],
+            [
+              "Exemplification & narration",
+              "Uses vivid historical cases or brief anecdotes to embody an abstract claim",
+              "Anchors abstract reasoning in human reality and memorable scenes"
+            ],
+            [
+              "Classification / division",
+              "Breaks a broad problem into distinct categories (for example, material vs. immaterial barriers)",
+              "Creates crisp roadmap clarity and prevents muddled overgeneralization"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cohesion-and-ordering",
+      "title": "Transitions, cohesion, and cumulative paragraph progression",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Choosing the right transitional cue by exact logical relationship.",
+          "head": [
+            "Logical relationship",
+            "Accurate cues",
+            "Common mismatch to avoid"
+          ],
+          "rows": [
+            [
+              "Contrast / concession",
+              "Yet, however, nevertheless, still, conversely, although",
+              "Using 'moreover' or 'therefore' when introducing a counter-point"
+            ],
+            [
+              "Cause / consequence",
+              "Consequently, therefore, as a result, accordingly, thus",
+              "Using 'meanwhile' or 'similarly' when one event directly causes another"
+            ],
+            [
+              "Extension / emphasis",
+              "Furthermore, moreover, indeed, more importantly, in fact",
+              "Using 'for example' when adding a second independent reason rather than an illustration"
+            ],
+            [
+              "Exemplification",
+              "For instance, specifically, to illustrate, consider",
+              "Using 'therefore' right before a concrete anecdote"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Idea-echo transitions beat mechanical single-word adverbs",
+          "text": "The strongest transitions between paragraphs echo a key concept from the preceding paragraph inside a subordinate clause before launching the next claim ('While oyster reefs buffer storm surges, their long-term survival depends on...').",
+          "conditions": [
+            "Single-word transitions ('Furthermore', 'Also') often mask disconnected paragraphs.",
+            "On Writing MC, favor choices that bridge specific ideas over vague generic connectors ('In addition to this')."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Selecting a transition word on Writing MC by reading only the sentence containing the blank.",
+          "fix": "Always read at least the last two sentences BEFORE the transition and the entire sentence AFTER it; transitions express a two-sided logical bridge."
+        },
+        {
+          "type": "trap",
+          "text": "Treating chronological order as the only valid paragraph sequence.",
+          "fix": "Arguments frequently progress from concession to main claim, from symptom to root cause, or from local example to national implication—match paragraph order to the persuasive arc."
+        },
+        {
+          "type": "model",
+          "prompt": "Model concluding move that broadens implications without repeating the introduction verbatim.",
+          "text": "Restoring urban oyster beds will not eliminate coastal storm risk alone, nor can engineering replace zoning reform; yet treating shorelines as living infrastructure rather than disposable barriers models how cities can work with ecological processes instead of endlessly rebuilding against them."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Consider three draft sentences: [1] Early nineteenth-century towns kept local solar noon, leaving neighboring stations minutes apart. [2] Such discrepancies forced conductors to carry multiple pocket watches and caused deadly single-track collisions. [3] In November 1883, North American rail managers synchronized clocks into four uniform zones. Where should sentence [4]—'Before long, municipal councils adopted the railway zones for courts, schools, and factories'—be placed, and why?",
+          "answer": "Immediately after sentence [3]. Sentence [4] refers to 'the railway zones', whose antecedent first appears in sentence [3], and extends the chronological cause-and-effect chain from railway adoption to civic life.",
+          "steps": [
+            "Check pronoun/noun antecedent: 'the railway zones' cannot appear before sentence [3] introduces the four uniform zones.",
+            "Check timeline: solar noon ([1]) → collisions ([2]) → 1883 synchronization ([3]) → civic adoption ([4])."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "An essay on urban noise argues first that quiet parks improve children's reading scores, then introduces a study showing low-income neighborhoods face twice the highway decibels of affluent districts. Explain how ordering the inequity data second creates cumulative emphasis.",
+          "answer": "Establishing the cognitive harm of noise first proves that quiet is a developmental necessity rather than a luxury; presenting the neighborhood disparity second then frames uneven noise exposure as an urgent civic-equity problem rather than a minor annoyance.",
+          "steps": [
+            "Paragraph 1 establishes WHY quiet matters universally.",
+            "Paragraph 2 reveals WHO is systematically denied it—raising the moral stakes cumulatively."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "Argument workshop guide",
+              "ref": "guide:fr-argument"
+            },
+            {
+              "label": "Practise Mixed set 3",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

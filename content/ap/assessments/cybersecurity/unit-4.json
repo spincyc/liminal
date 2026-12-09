@@ -1,0 +1,477 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Securing Devices",
+  "author": "cybersecurity-author",
+  "directions": "This practice test has two sections. Section I has 15 multiple-choice questions worth 1 point each (20 minutes); Section II has 1 Device Security Analysis free-response question worth 12 points (50 minutes). No calculator is allowed. Record raw points from the key; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "cyb-u4-f1",
+      "alt": "Six-step linear flowchart of the incident response lifecycle from Prepare, Detect, Contain, Eradicate, Recover, to Lessons Learned, with a dashed feedback arrow returning from Lessons Learned to Prepare.",
+      "caption": "Endpoint incident response lifecycle."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cyb-u4-s1",
+      "title": "Linux Server File Permission Listing",
+      "text": "```text\nPermissions  Owner    Group    Path\n-rw-------   root     root     /etc/shadow-key.pem\n-rw-r-----   svc_app  auditors /var/log/app-audit.log\n-rwxrwxrwx   svc_app  staff    /opt/scripts/backup.sh\n-rw-r--r--   root     root     /etc/app-banner.txt\n```"
+    },
+    {
+      "id": "cyb-u4-s2",
+      "title": "Unit 4 Device Security Packet: App Host `srv-files-02`",
+      "text": "Device: `srv-files-02` (Linux server, 10.40.12.9, OS kernel unpatched for 11 months).\n\nEndpoint Hardening Policy Excerpt:\n- Section 5.1: Private keys and service scripts must prohibit write access by non-owners; sensitive secrets must allow owner read/write only (`600`).\n- Section 5.4: Unused services must be disabled and critical OS patches applied within 14 days.\n\nFile Permissions & Services Summary:\n```\n-rw-r--r--  root     root   /etc/tls/private.key\n-rwxrwxrwx  root     staff  /usr/local/bin/nightly-sync.sh\nListening:  TCP 443 (nginx), TCP 23 (telnetd), TCP 22 (sshd)\n```\n\nHost Event & Process Excerpt:\n```\n14:02:10 UTC  AUTH_OK    user=intern_03   tty=pts/1  src=10.40.12.44\n14:03:05 UTC  FILE_MOD   user=intern_03   path=/usr/local/bin/nightly-sync.sh\n14:05:40 UTC  PROC_START user=root        parent=cron  cmd=/usr/local/bin/nightly-sync.sh\n14:05:44 UTC  NET_OUT    user=root        dst=198.51.100.91:4444  bytes=94000\n```"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. There is no penalty for guessing.",
+          "items": [
+            {
+              "id": "cyb-u4-mc01",
+              "prompt": "Before placing a newly imaged Linux workstation into production, an administrator applies a documented hardening baseline, disables unused print and remote-desktop daemons, and removes default guest accounts. What is the primary security effect?",
+              "choices": [
+                "Reducing exposed services and default weaknesses.",
+                "Encrypting packets to external DNS.",
+                "Eliminating future OS security patches.",
+                "Replacing electronic badge readers on the office perimeter doorway."
+              ],
+              "key": "A",
+              "rationale": "OS hardening reduces the host attack surface by removing unnecessary services, guest accounts, and insecure factory defaults.",
+              "distractorNotes": {
+                "B": "Hardening local daemons removes unnecessary listening ports rather than encrypting outbound DNS lookups.",
+                "C": "Initial baseline hardening lowers exposure at launch but never removes the need for ongoing OS security patches.",
+                "D": "Host OS hardening protects software interfaces and cannot substitute for physical doorway access controls."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc02",
+              "prompt": "Why should critical operating-system patches be validated in a staging group before mass deployment to production hospital servers?",
+              "choices": [
+                "To wait until scanning activity stops.",
+                "To catch regressions while meeting rapid patch timelines.",
+                "To skip recording baseline compliance.",
+                "To let hospital users retain local administrator rights during reboots."
+              ],
+              "key": "B",
+              "rationale": "Staged patch testing balances rapid vulnerability remediation against availability risks from unexpected software conflicts.",
+              "distractorNotes": {
+                "A": "Internet scanning never stops; waiting indefinitely leaves critical hospital systems exposed to known exploits.",
+                "C": "Staged rollouts work alongside compliance tracking rather than eliminating patch-baseline documentation.",
+                "D": "Patch validation protects clinical availability and has nothing to do with granting users local admin rights."
+              },
+              "topics": [
+                "CYB.4.OS_HARDENING_PATCHING"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc03",
+              "prompt": "In the Linux Server File Permission Listing, which numeric `chmod` octal mode matches `/var/log/app-audit.log` (`-rw-r-----`)?",
+              "choices": [
+                "600",
+                "640",
+                "644",
+                "750"
+              ],
+              "key": "B",
+              "rationale": "Owner `rw-` equals 6, group `r--` equals 4, and others `---` equals 0, giving octal mode 640.",
+              "distractorNotes": {
+                "A": "600 corresponds to -rw-------, which omits the group read bit shown in -rw-r-----.",
+                "C": "644 corresponds to -rw-r--r--, which grants read access to others even though the final triplet is ---.",
+                "D": "750 corresponds to -rwxr-x---, which includes execute bits for owner and group absent from -rw-r-----."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ],
+              "stimulusId": "cyb-u4-s1"
+            },
+            {
+              "id": "cyb-u4-mc04",
+              "prompt": "Based on the Linux Server File Permission Listing, which file poses the highest risk of unauthorized code tampering and privilege abuse?",
+              "choices": [
+                "`/var/log/app-audit.log` (auditors read).",
+                "`/etc/shadow-key.pem` (root only).",
+                "`/opt/scripts/backup.sh` due to world-writable mode.",
+                "`/etc/app-banner.txt` because `root` owns the standard login banner text."
+              ],
+              "key": "C",
+              "rationale": "World-writable permissions (`777`) on an executable script let unprivileged users alter commands that higher-privileged tasks may run.",
+              "distractorNotes": {
+                "A": "/var/log/app-audit.log is mode 640, restricting writes to svc_app and granting only read access to auditors.",
+                "B": "/etc/shadow-key.pem is properly locked down to mode 600 (-rw-------) owned exclusively by root.",
+                "D": "/etc/app-banner.txt holds a non-sensitive login banner writable only by root (644), posing minimal tampering risk."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ],
+              "stimulusId": "cyb-u4-s1"
+            },
+            {
+              "id": "cyb-u4-mc05",
+              "prompt": "An administrator changes a private configuration file so the owner has read and write access (`rw-`), while group members and all others have no access (`---`). Which numeric `chmod` value enforces this policy?",
+              "choices": [
+                "600",
+                "640",
+                "644",
+                "700"
+              ],
+              "key": "A",
+              "rationale": "Owner read (4) plus write (2) equals 6, and zero bits for group and others yield octal 600.",
+              "distractorNotes": {
+                "B": "640 (-rw-r-----) grants group read access, violating the requirement that group members have no access.",
+                "C": "644 (-rw-r--r--) grants read access to both group members and all other local users.",
+                "D": "700 (-rwx------) unnecessarily adds the execute bit (1) to the owner on a plain configuration file."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc06",
+              "prompt": "Why does the principle of least privilege forbid daily office users from browsing email and the web while logged into local administrator accounts?",
+              "choices": [
+                "Standard user profiles automatically filter out all phishing emails.",
+                "Standard accounts cannot use HTTPS.",
+                "Admin sessions turn off disk encryption.",
+                "Malicious code launched during browsing inherits full rights."
+              ],
+              "key": "D",
+              "rationale": "Restricting everyday accounts to standard privileges limits the impact of malicious software or unintended commands.",
+              "distractorNotes": {
+                "A": "Account privilege level does not filter incoming email; phishing filtering happens at mail gateways and awareness layers.",
+                "B": "Standard non-admin users browse HTTPS sites normally without needing local administrator rights.",
+                "C": "Running an admin session does not disable full-disk encryption; the danger is unrestricted OS modification by malware."
+              },
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc07",
+              "prompt": "Which malware category disguises itself as a legitimate software installer or utility to trick a user into executing it without self-propagating across the network?",
+              "choices": [
+                "Trojan.",
+                "Self-propagating network worm.",
+                "Time-triggered logic bomb inside payroll code.",
+                "Signed vendor UEFI firmware patch."
+              ],
+              "key": "A",
+              "rationale": "A Trojan relies on deception by masquerading as benign software rather than autonomously scanning and spreading like a worm.",
+              "distractorNotes": {
+                "B": "A worm spreads autonomously across networks without needing a user to launch a disguised installer.",
+                "C": "A logic bomb lies dormant inside existing code until a specific condition or date triggers it.",
+                "D": "A signed vendor UEFI firmware patch is legitimate maintenance software rather than deceptive malware."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc08",
+              "prompt": "Traditional signature-based antivirus misses a newly compiled unknown binary on a laptop, but an Endpoint Detection and Response (EDR) agent flags it when the process rapidly encrypts user documents. Which detection method triggered the alert?",
+              "choices": [
+                "Static hash allow-listing.",
+                "Behavioral anomaly detection.",
+                "Firewall port-number filtering.",
+                "Physical server chassis tamper switches."
+              ],
+              "key": "B",
+              "rationale": "Behavioral detection identifies suspicious runtime actions—such as mass file encryption—even when no prior file signature exists.",
+              "distractorNotes": {
+                "A": "Static hash allow-listing checks file digests before launch rather than observing mass encryption at runtime.",
+                "C": "Firewall port filtering inspects network packet headers and cannot detect local file-encryption activity.",
+                "D": "Physical chassis tamper switches detect opening a server case rather than software ransomware behavior."
+              },
+              "topics": [
+                "CYB.4.ENDPOINT_LOGS_MALWARE"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc09",
+              "prompt": "Why do security teams deploy UEFI Secure Boot on managed endpoints?",
+              "choices": [
+                "To speed up restarts after outages.",
+                "To encrypt roaming Wi-Fi web requests.",
+                "To verify digital signatures on bootloaders and kernels.",
+                "To automatically rotate local account passphrases every thirty days."
+              ],
+              "key": "C",
+              "rationale": "Secure Boot checks digital signatures along the startup chain, preventing unauthorized bootkits or tampered kernels from loading.",
+              "distractorNotes": {
+                "A": "Secure Boot adds cryptographic signature verification during startup rather than accelerating system reboots.",
+                "B": "Roaming Wi-Fi traffic confidentiality is handled by WPA3, TLS, and VPNs rather than firmware boot checks.",
+                "D": "Local passphrase rotation is governed by OS identity policy, not UEFI bootloader signature validation."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc10",
+              "prompt": "A clinic deploys 35 networked infusion pumps running vendor-locked firmware that cannot install host EDR agents. What is the strongest compensating network and device control?",
+              "choices": [
+                "Disable port-level traffic logging on switches serving the pumps.",
+                "Connect pumps to public guest Wi-Fi.",
+                "Reuse one printed factory password.",
+                "Isolate pumps on an IoT VLAN with strict ACLs and unique logins."
+              ],
+              "key": "D",
+              "rationale": "Isolating constrained IoT devices onto a dedicated VLAN with minimal traffic rules and unique credentials limits exposure when host agents are unsupported.",
+              "distractorNotes": {
+                "A": "Disabling switch traffic logging removes detective visibility needed to spot compromised medical IoT devices.",
+                "B": "Placing clinical infusion pumps on public guest Wi-Fi exposes life-critical devices directly to untrusted visitors.",
+                "C": "Sharing one printed factory password lets a single credential leak compromise all 35 infusion pumps at once."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc11",
+              "prompt": "An employee loses a company-managed smartphone containing synced corporate email. Which Mobile Device Management (MDM) capability best protects confidentiality immediately?",
+              "choices": [
+                "Remote wipe paired with enforced full-device encryption.",
+                "Disabling automatic OS updates.",
+                "Opening Bluetooth discovery.",
+                "Deleting the handset's serial number from the hardware asset register."
+              ],
+              "key": "A",
+              "rationale": "Full-device encryption protects data while offline, and MDM remote wipe erases corporate storage if the device reconnects.",
+              "distractorNotes": {
+                "B": "Disabling OS updates leaves the smartphone vulnerable to unpatched exploits and does nothing to protect lost data.",
+                "C": "Enabling Bluetooth discovery increases attack surface without protecting or erasing email on a missing handset.",
+                "D": "Deleting the serial number from the asset register destroys tracking records needed to locate or wipe the phone."
+              },
+              "topics": [
+                "CYB.4.MOBILE_IOT_EMBEDDED"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc12",
+              "prompt": "Referring to the Endpoint Incident Response Lifecycle diagram, which phase immediately follows Detection and Analysis once an endpoint compromise is confirmed?",
+              "choices": [
+                "Lessons learned policy edits.",
+                "Containment, such as isolating the host network link.",
+                "Immediate full traffic recovery.",
+                "Preparation by purchasing initial intrusion-monitoring sensors."
+              ],
+              "key": "B",
+              "rationale": "Containment limits the blast radius immediately after confirmed detection, preventing lateral spread before eradication and recovery.",
+              "distractorNotes": {
+                "A": "Lessons Learned happens at the final post-incident stage after containment, eradication, and recovery finish.",
+                "C": "Restoring full production traffic before containing and eradicating a confirmed breach lets attackers keep spreading.",
+                "D": "Preparation occurs before an incident begins rather than immediately after confirming an active compromise."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ],
+              "figureIds": [
+                "cyb-u4-f1"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc13",
+              "prompt": "During forensic preservation of a suspected compromised server, why should volatile memory (RAM) be captured before powering off the machine?",
+              "choices": [
+                "Memory dumps patch kernel flaws.",
+                "Shutdown erases solid-state disks.",
+                "RAM holds active processes and keys lost on shutdown.",
+                "Memory captures replace the need to image persistent local drives."
+              ],
+              "key": "C",
+              "rationale": "Following the order of volatility preserves transient runtime evidence that vanishes as soon as system power is removed.",
+              "distractorNotes": {
+                "A": "Capturing RAM collects forensic evidence passively and does not patch operating-system kernel flaws.",
+                "B": "Solid-state disks are non-volatile storage whose contents persist across power loss unlike volatile RAM.",
+                "D": "RAM captures preserve transient runtime state and complement—never replace—bit-exact imaging of persistent disks."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc14",
+              "prompt": "A forensic analyst computes a SHA-256 hash of a cloned disk image immediately upon acquisition and again before court review. What property does matching hashes establish?",
+              "choices": [
+                "Authorization confirming the analyst held domain administrator rights.",
+                "Confidentiality of raw disk sectors.",
+                "Availability of the original host.",
+                "Evidence integrity, proving the image remained unaltered."
+              ],
+              "key": "D",
+              "rationale": "Cryptographic hash verification proves a forensic copy has remained bit-for-bit unchanged throughout analysis and custody.",
+              "distractorNotes": {
+                "A": "Matching cryptographic hashes verify file bit-exactness, not the examiner's directory privilege level.",
+                "B": "Hashing verifies integrity rather than encrypting disk sectors to conceal confidential contents.",
+                "C": "Disk image hashes confirm forensic copy accuracy and say nothing about whether the source server stays online."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ]
+            },
+            {
+              "id": "cyb-u4-mc15",
+              "prompt": "After ransomware containment and system wiping, an IT team restores a workstation from a clean verified image, applies missing patches, and monitors host logs closely. Which incident-response phase does this represent?",
+              "choices": [
+                "Automated detection.",
+                "Initial preparation.",
+                "Recovery.",
+                "External reconnaissance."
+              ],
+              "key": "C",
+              "rationale": "Recovery returns validated, hardened systems to production while monitoring closely to confirm normal operation without reinfection.",
+              "distractorNotes": {
+                "A": "Detection occurs earlier when suspicious activity is first identified, before containment and wiping.",
+                "B": "Preparation builds baselines and playbooks prior to an attack rather than restoring wiped endpoints afterward.",
+                "D": "External reconnaissance is an attacker's pre-compromise discovery phase, not a defender's restoration step."
+              },
+              "topics": [
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ],
+              "figureIds": [
+                "cyb-u4-f1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Device Security Analysis",
+          "minutes": 50,
+          "calculator": "none",
+          "directions": "Use the Unit 4 Device Security Packet to answer parts (a)–(d). Cite specific paths, permissions, timestamps, and policy rules.",
+          "items": [
+            {
+              "id": "cyb-u4-fr1",
+              "prompt": "Review the Unit 4 Device Security Packet for Linux host `srv-files-02` and complete parts (a) through (d).",
+              "type": "DSA",
+              "topics": [
+                "CYB.4.PERMISSIONS_LEAST_PRIVILEGE",
+                "CYB.4.OS_HARDENING_PATCHING",
+                "CYB.4.ENDPOINT_LOGS_MALWARE",
+                "CYB.4.INCIDENT_RESPONSE_FORENSICS"
+              ],
+              "stimulusId": "cyb-u4-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify two file-permission or service-hardening violations on `srv-files-02` and state the exact policy section each violates.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a valid Policy Section 5.1 file-permission violation with exact artifact (/etc/tls/private.key at -rw-r--r--/644 instead of 600, OR /usr/local/bin/nightly-sync.sh at -rwxrwxrwx/777 allowing non-owner writes)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a second distinct violation with exact policy section (either the other Policy 5.1 permission flaw, or Policy Section 5.4: telnetd listening on TCP 23 or the 11-month unpatched kernel vs. 14-day SLA)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the direct security risk (private-key disclosure, privilege escalation, credential sniffing, or unpatched kernel exploitation) for each cited violation."
+                    }
+                  ],
+                  "answer": "Multiple policy violations exist on srv-files-02: Under Policy Section 5.1, /etc/tls/private.key is configured with mode 644 (-rw-r--r--), making the TLS private key readable by all local users instead of owner-only 600, and /usr/local/bin/nightly-sync.sh has mode 777 (-rwxrwxrwx), violating the prohibition on non-owner write access for service scripts. Under Policy Section 5.4, legacy cleartext telnetd is listening on TCP port 23 instead of being disabled, and the Linux OS kernel has remained unpatched for 11 months—far exceeding the 14-day critical patching SLA.",
+                  "steps": [
+                    "Auditing file modes and listening ports against hardening policy reveals exposed private keys, world-writable privileged scripts, and cleartext legacy services. Comparing active state against baselines pinpoints privilege-escalation and exposure paths."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Trace the chronological log sequence from `14:02:10 UTC` to `14:05:44 UTC` to explain how an unprivileged user achieved root-level outbound activity.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects intern_03's 14:02:10 UTC login to the 14:03:05 UTC modification of /usr/local/bin/nightly-sync.sh enabled by its world-writable -rwxrwxrwx (777) permissions."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains the 14:05:40 UTC escalation: cron executed the modified script as user=root, giving unprivileged intern_03 indirect root execution."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects the 14:05:44 UTC NET_OUT transfer (94,000 bytes as root to 198.51.100.91:4444) as unauthorized exfiltration or C2 triggered by the tampered script."
+                    }
+                  ],
+                  "answer": "At 14:02:10 UTC, unprivileged user intern_03 authenticated over pts/1 from 10.40.12.44. Less than a minute later, at 14:03:05 UTC, intern_03 modified /usr/local/bin/nightly-sync.sh—an edit permitted solely because the root-owned script had world-writable permissions (-rwxrwxrwx / 777). At 14:05:40 UTC, the system cron daemon launched /usr/local/bin/nightly-sync.sh as user=root, automatically executing intern_03's injected commands with root privileges (local privilege escalation). Four seconds later, at 14:05:44 UTC, that root process transmitted 94,000 bytes outbound to 198.51.100.91 on non-standard port 4444, indicating root-level data exfiltration or reverse-shell communication.",
+                  "steps": [
+                    "When an automated scheduled job executes a world-writable script as root, any low-privilege user who edits that script gains indirect root execution. Correlating file modification timestamps with scheduled execution exposes privilege escalation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Outline the immediate containment and forensic-preservation actions responders should take before wiping or patching `srv-files-02`.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Specifies immediate network containment (isolating srv-files-02 without powering it off) and suspending/revoking intern_03's account and sessions."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies capturing volatile evidence first (RAM, running processes, open sockets) plus collecting auth, cron, and network logs."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Specifies acquiring write-blocked forensic disk clones and tampered script copies verified with SHA-256 hashes and chain of custody before wiping or patching."
+                    }
+                  ],
+                  "answer": "Before wiping or patching srv-files-02, responders must first contain the breach by isolating the server's network interface (blocking egress to 198.51.100.91:4444 and internal lateral paths) without cutting power, while disabling intern_03's account and terminating active sessions. Next, preserve volatile artifacts in order of volatility by capturing live RAM, active process trees, and network socket tables before any reboot. Finally, collect centralized and host logs, preserve copies of the modified nightly-sync.sh, and acquire write-blocked disk clones verified with SHA-256 cryptographic hashes and documented chain-of-custody records so forensic integrity stays intact.",
+                  "steps": [
+                    "Containment isolates the host from the network and revokes compromised credentials or keys to halt further data loss. Capturing volatile memory and hashed disk images preserves tamper-evident forensic artifacts before eradication."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Specify four concrete device-hardening changes required during eradication and recovery so the same compromise cannot recur.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Fixes file permissions and exposed secrets: restricts /etc/tls/private.key to 600 with key/certificate rotation AND removes world-writable permissions on /usr/local/bin/nightly-sync.sh (700 or 750 owned by root)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Hardens services and OS patching: disables/removes telnetd (TCP 23) and rebuilds/patches the 11-month outdated kernel under Policy Section 5.4's 14-day SLA."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Closes persistence and egress paths: audits scheduled tasks/accounts, adds file-integrity monitoring, and blocks unauthorized outbound ports such as TCP 4444."
+                    }
+                  ],
+                  "answer": "Four concrete hardening changes prevent recurrence during eradication and recovery: (1) Rebuild srv-files-02 from a clean verified OS image and apply all pending security patches, enforcing automated patch management within Policy Section 5.4's 14-day window to close the 11-month kernel lag. (2) Fix file permissions per Policy Section 5.1 by setting /etc/tls/private.key to 600 (root:root) while revoking and reissuing the exposed TLS certificate/key pair, and changing /usr/local/bin/nightly-sync.sh to root-only write (700 or 750 owned by root:root). (3) Disable and remove legacy cleartext telnetd (TCP 23) per Policy Section 5.4, leaving only hardened SSH and HTTPS. (4) Audit cron jobs and accounts for hidden persistence, deploy file-integrity monitoring on privileged scripts, and enforce default-deny outbound firewall rules blocking unexpected destinations such as TCP 4444.",
+                  "steps": [
+                    "Durable recovery corrects file modes to least privilege (`600` on private keys, non-world-writable scripts), disables legacy services like Telnet, rotates exposed TLS keys, and restores timely OS patching."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

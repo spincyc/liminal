@@ -1,0 +1,489 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Scales, Demography, Culture, and Geopolitics",
+  "author": "hg-author",
+  "directions": "This interleaved mixed set contains 20 five-choice (A–E) multiple-choice questions spanning all seven AP® Human Geography units in 20 minutes (exam pace: 1 minute per question). Focuses on discriminating easily confused terms across Units 1–7, including stationary pyramids, diffusion pathways, and agricultural systems. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores.",
+  "figures": [
+    {
+      "id": "hg-mixed-1-f1",
+      "alt": "Horizontal population pyramid for Country S in 2025 showing a nearly vertical rectangular shape across ten-year cohorts 0–9 through 50–59 (each sex roughly 6.1% to 6.7%), tapering gently at 60–69 (5.8%) and 70+ (5.4% M, 5.8% F). Subtitle reports CBR = 11, CDR = 10 per 1,000, and TFR = 2.0.",
+      "caption": "2025 age-sex distribution for Country S."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-mixed-1-s1",
+      "title": "Demographic Profile of Country S (2025)",
+      "text": "Examine the population pyramid and vital rates for Country S below.",
+      "figureIds": [
+        "hg-mixed-1-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each of the 20 questions in 20 minutes. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-mixed-1-mc01",
+              "prompt": "Which thematic map uses smooth continuous curves connecting all geographic locations that share an identical numerical measurement—such as 500 millimeters of annual precipitation or 1,000 meters of elevation?",
+              "choices": [
+                "A graduated-symbol map scaling discrete circles over individual metropolitan capitals.",
+                "A value-by-area cartogram stretching country outlines proportionally to national exports.",
+                "An isoline map displaying continuous spatial gradients across Earth's surface.",
+                "A choropleth map shading county polygons uniformly by poverty.",
+                "A dot-distribution map placing fixed-value dots across pastures."
+              ],
+              "key": "C",
+              "rationale": "Isoline maps (including contour elevation lines, isotherms, and isohyets) connect points of equal value across a continuous geographic surface.",
+              "distractorNotes": {
+                "A": "Graduated symbols plot discrete point totals (e.g., city populations) rather than continuous field contours.",
+                "B": "Cartograms distort administrative areas to represent totals rather than plotting smooth equal-value lines.",
+                "D": "Choropleth maps shade bounded administrative polygons rather than drawing continuous isolines.",
+                "E": "Dot maps show discrete point clustering rather than continuous equal-value contour lines."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc02",
+              "prompt": "A city sits where two navigable rivers join atop a limestone bluff (offering clean drinking water and flood protection) and connects directly to four interstate rail corridors. Which geographic pairing accurately labels these attributes?",
+              "choices": [
+                "The river bluff and freshwater represent site; the interstate rail links represent situation.",
+                "The interstate rail links represent site; the limestone bluff represents situation.",
+                "Both attributes represent absolute location expressed strictly in decimal degrees.",
+                "Both attributes represent environmental determinism forcing rail construction automatically.",
+                "The limestone bluff represents time-space compression; the rivers represent distance decay."
+              ],
+              "key": "A",
+              "rationale": "Site captures internal physical traits (bluff, water, confluence); situation captures relative connectivity to external trade and transport corridors.",
+              "distractorNotes": {
+                "B": "Internal physical terrain is site; external connectivity to outside markets is situation.",
+                "C": "Absolute location uses latitude/longitude coordinates, not physical terrain or rail connectivity.",
+                "D": "Humans built interstate rail corridors through technological investment (possibilism), not environmental force.",
+                "E": "Time-space compression and distance decay describe changing interaction friction rather than site vs. situation."
+              },
+              "topics": [
+                "HG.1.SPATIAL_CONCEPTS_DIFFUSION"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc03",
+              "prompt": "Refer to Country S's 2025 population pyramid and vital rates above. Which Demographic Transition stage and population trajectory best describe Country S?",
+              "choices": [
+                "Stage 1 (high stationary), with matching high birth and death rates above 40 per 1,000.",
+                "Stage 2 (early expanding), with a wide youth base doubling total population every 25 years.",
+                "Stage 3 (late expanding), with crude birth rates exceeding 28 per 1,000.",
+                "Stage 5 (rapid collapse), with crude death rates exceeding crude birth rates by 10 per 1,000.",
+                "Stage 4 (low stationary), with near-zero natural growth and stable rectangular cohorts."
+              ],
+              "key": "E",
+              "rationale": "Nearly equal low vital rates (CBR = 11, CDR = 10, NIR = 0.1%), near-replacement TFR (2.0), and a boxy rectangular age profile define a Stage 4 stationary population.",
+              "distractorNotes": {
+                "A": "Country S has low CBR (11) and low CDR (10) with high survival into ages 70+, classic Stage 4.",
+                "B": "Country S's 0–9 cohort (12.2%) is slightly narrower than ages 30–39 (13.4%), showing minimal growth.",
+                "C": "With CBR = 11, CDR = 10, and TFR = 2.0, Country S has already completed Stage 3 fertility decline.",
+                "D": "Country S still has slight positive natural increase (CBR 11 > CDR 10, NIR = +0.1%)."
+              },
+              "topics": [
+                "HG.2.POPULATION_PYRAMIDS_POLICIES",
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-mixed-1-s1"
+            },
+            {
+              "id": "hg-mixed-1-mc04",
+              "prompt": "Using Country S's Crude Birth Rate (11) and Crude Death Rate (10) per 1,000 from the stimulus above, approximately how many years would Country S's population take to double under the Rule of 70 if NIR stays constant and net migration is zero?",
+              "choices": [
+                "7 years",
+                "35 years",
+                "70 years",
+                "140 years",
+                "700 years"
+              ],
+              "key": "E",
+              "rationale": "NIR = (11 − 10) / 10 = 0.1%. Applying the Rule of 70: 70 / 0.1 = 700 years—confirming near-zero Stage 4 population growth.",
+              "distractorNotes": {
+                "A": "Divides 70 by 10 (CDR) instead of dividing 70 by NIR = 0.1%.",
+                "B": "Corresponds to NIR = 2.0%, twenty times faster than Country S's 0.1% rate.",
+                "C": "Confuses CBR − CDR = 1 per 1,000 with 1.0% (1 per 1,000 is 0.1%, not 1.0%!).",
+                "D": "Corresponds to NIR = 0.5% rather than (11 − 10) / 10 = 0.1%."
+              },
+              "topics": [
+                "HG.2.DEMOGRAPHIC_EPIDEMIOLOGIC_TRANSITION"
+              ],
+              "stimulusId": "hg-mixed-1-s1"
+            },
+            {
+              "id": "hg-mixed-1-mc05",
+              "prompt": "An arid nation has 50,000,000 inhabitants spread across 1,000,000 km² of total territory, of which only 50,000 km² (5%) is arable farmland. What are its arithmetic density and physiological density, respectively?",
+              "choices": [
+                "25 people/km² arithmetic; 500 people/km² physiological",
+                "50 people/km² arithmetic; 1,000 people/km² physiological",
+                "50 people/km² arithmetic; 250 people/km² physiological",
+                "100 people/km² arithmetic; 500 people/km² physiological",
+                "1,000 people/km² arithmetic; 50 people/km² physiological"
+              ],
+              "key": "B",
+              "rationale": "Arithmetic density = 50,000,000 / 1,000,000 km² = 50/km². Physiological density = 50,000,000 / 50,000 km² = 1,000/km².",
+              "distractorNotes": {
+                "A": "Halves both correct density values by miscomputing 50M / 1M and 50M / 50k.",
+                "C": "Computes arithmetic density correctly (50) but divides 50M by 200,000 instead of 50,000 km² arable land.",
+                "D": "Doubles arithmetic density (100 instead of 50) and halves physiological density (500 instead of 1,000).",
+                "E": "Reverses the two ratios: physiological density always equals or exceeds arithmetic density because arable land <= total land."
+              },
+              "topics": [
+                "HG.2.POPULATION_DISTRIBUTION_DENSITY"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc06",
+              "prompt": "Which historical movement illustrates an environmental push factor triggering large-scale internal migration?",
+              "choices": [
+                "Skilled computer scientists relocating voluntarily from London to Austin for equity bonuses.",
+                "Empires forcibly shipping prisoners overseas to penal islands.",
+                "Tourists flying south for one-week winter resort vacations.",
+                "The 1930s Dust Bowl droughts pushing Plains farm families toward California.",
+                "College students commuting daily twenty kilometers by train to an urban university campus."
+              ],
+              "key": "D",
+              "rationale": "Severe multi-year drought and wind-driven topsoil erosion across the 1930s Great Plains ruined harvests, creating an acute environmental push driving families westward.",
+              "distractorNotes": {
+                "A": "Higher tech pay and stock options act as economic pull factors rather than an environmental disaster push.",
+                "B": "Penal transport is political/forced deportation rather than an environmental push factor.",
+                "C": "Short recreational trips are tourism rather than residential migration.",
+                "E": "Daily commuting is periodic circulation, not permanent environmental migration."
+              },
+              "topics": [
+                "HG.2.MIGRATION_PUSH_PULL_LAWS"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc07",
+              "prompt": "A major metropolitan fashion designer debuts a bold coat silhouette in Paris and Milan; within months, department stores in Tokyo, New York, and Toronto copy the look before suburban malls carry budget versions a year later. Which diffusion process best explains this spread?",
+              "choices": [
+                "Hierarchical diffusion cascading from elite global fashion capitals down through urban tiers.",
+                "Relocation diffusion requiring French tailors to emigrate permanently to every suburban town.",
+                "Reverse hierarchical diffusion starting in small rural villages before reaching Paris.",
+                "Ethnic isolation keeping the garment exclusively inside one ancestral alpine valley.",
+                "Linguistic creolization merging French and Japanese grammar along shipping ports."
+              ],
+              "key": "A",
+              "rationale": "Diffusion originating among elite trendsetters and global fashion hubs before descending to mid-tier cities and suburban retail chains exemplifies classic top-down hierarchical diffusion.",
+              "distractorNotes": {
+                "B": "The style spreads via corporate buyers and media from top fashion nodes rather than mass tailor emigration.",
+                "C": "The coat originated at top global fashion nodes (Paris/Milan) and flowed downward, not upward from rural towns.",
+                "D": "Rapid global adoption across major fashion hubs contradicts cultural isolation.",
+                "E": "Creolization applies to hybrid language formation rather than commercial fashion diffusion."
+              },
+              "topics": [
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc08",
+              "prompt": "Why do Hinduism and Judaism appear on global religion maps as heavily concentrated in specific regions (South Asia and Israel/urban diasporas) compared with the broader continental spread of Christianity and Islam?",
+              "choices": [
+                "Both religions arose after 1960 and lacked time to spread widely.",
+                "Both are ethnic faiths anchored to homelands rather than global proselytizing.",
+                "Both faiths legally bar followers from migrating abroad.",
+                "Physical ocean currents block printed religious texts from leaving South Asia or Israel.",
+                "Both religions are classified as universalizing sects requiring daily global broadcasts."
+              ],
+              "key": "B",
+              "rationale": "Ethnic religions tie identity deeply to specific ancestral lineages, sacred rivers/homelands, and cultural calendars, spreading internationally primarily via relocation of adherents rather than proselytizing.",
+              "distractorNotes": {
+                "A": "Both Hinduism and Judaism are among humanity's oldest living religious traditions, predating Christianity and Islam.",
+                "C": "Both Hindu and Jewish diasporas thrive worldwide through relocation diffusion without seeking mass proselytizing.",
+                "D": "Their spatial concentration stems from cultural non-missionary traditions rather than physical printing limits.",
+                "E": "Universalizing religions actively proselytize across ethnic lines; Hinduism and Judaism are ethnic religions."
+              },
+              "topics": [
+                "HG.3.LANGUAGE_RELIGION_HEARTHS"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc09",
+              "prompt": "When a small Alpine minority community blends centuries-old local folk carvings with digital e-commerce platforms to market handmade wooden instruments directly to buyers worldwide, which cultural outcome occurs?",
+              "choices": [
+                "Forced assimilation compelling local artisans to abandon woodworking for fast-food franchises.",
+                "Complete placelessness erasing regional timber traditions across the Alpine valley.",
+                "Glocalization preserving local vernacular heritage while engaging global digital markets.",
+                "Balkanization splitting the valley into three rival sovereign microstates.",
+                "Environmental determinism blocking rural artisans from adopting internet connectivity."
+              ],
+              "key": "C",
+              "rationale": "Glocalization links local distinctiveness with global distribution networks, enabling local communities to adapt global tools to sustain regional craft and identity.",
+              "distractorNotes": {
+                "A": "Selling local craft via global tools sustains heritage livelihoods rather than erasing them.",
+                "B": "Highlighting authentic regional craftsmanship strengthens local sense of place.",
+                "D": "Balkanization refers to geopolitical state breakup rather than artisan e-commerce.",
+                "E": "Using global digital tools from a mountain village exemplifies possibilism, not determinism."
+              },
+              "topics": [
+                "HG.3.ACCULTURATION_SYNCRETISM",
+                "HG.3.DIFFUSION_PROCESSES_GLOBALIZATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc10",
+              "prompt": "When the United States and Canada established the 49th parallel as their western border across sparsely settled interior prairies in 1818—before railroads and towns later grew up along both sides—what type of international boundary was created?",
+              "choices": [
+                "A relic boundary defunct politically since nineteenth-century union.",
+                "A consequent border curving sharply around dense French parishes.",
+                "An UNCLOS territorial sea limit reaching 12 nm into the Arctic.",
+                "An antecedent geometric boundary established prior to dense Euro-American settlement.",
+                "A physical watershed border tracing the winding Mississippi River."
+              ],
+              "key": "D",
+              "rationale": "Drawn along a straight line of latitude (geometric) prior to dense modern settlement of the western interior plains, the 49th parallel is a textbook antecedent geometric boundary.",
+              "distractorNotes": {
+                "A": "The 49th parallel remains an active, administered international boundary between two sovereign states.",
+                "B": "The 49th parallel is a straight latitude line (geometric), not a curved cultural consequent line.",
+                "C": "The 49th parallel is an inland terrestrial border spanning the western plains and Rockies.",
+                "E": "It follows an astronomical line of latitude rather than a river channel or mountain crest."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc11",
+              "prompt": "How does a multinational state like Spain differ from a nation-state like Iceland?",
+              "choices": [
+                "Spain unites multiple regional nations; Iceland aligns one nation with one state.",
+                "Iceland has seven language republics while Spain has no regional tongues.",
+                "Spain lacks sovereignty while Iceland joins four landlocked federations.",
+                "Iceland is a stateless EU nation while Spain is a colonial enclave.",
+                "Spain acts strictly as an empty sea buffer between France and Morocco."
+              ],
+              "key": "A",
+              "rationale": "Nation-states closely align one homogeneous cultural nation with sovereign borders (Iceland, Japan), whereas multinational states contain multiple historic national communities within one country (Spain, Canada, UK).",
+              "distractorNotes": {
+                "B": "This reverses both countries: Spain recognizes autonomous communities and regional languages while Iceland is culturally homogeneous.",
+                "C": "Both Spain and Iceland are fully sovereign countries, and Iceland is an island nation.",
+                "D": "Iceland is an independent sovereign nation-state, not a stateless nation.",
+                "E": "Spain is a major populous sovereign state with diverse historical autonomous nationalities."
+              },
+              "topics": [
+                "HG.4.STATES_NATIONS_SOVEREIGNTY"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc12",
+              "prompt": "Which sequence accurately contrasts the spatial reach of a state's Contiguous Zone (24 nm) versus its Exclusive Economic Zone (200 nm) under UNCLOS?",
+              "choices": [
+                "States hold no 24 nm powers and bar foreign ships inside 200 nm.",
+                "Within 200 nm states exercise full sovereign airspace control; beyond 24 nm waters become High Seas.",
+                "Both 24 nm and 200 nm zones apply strictly to inland mountain lakes.",
+                "Within 24 nm states share fisheries globally; out to 200 nm states levy domestic income taxes on foreign crews.",
+                "Within 24 nm states police customs; to 200 nm states control marine resources."
+              ],
+              "key": "E",
+              "rationale": "UNCLOS layers maritime authority outward: 0–12 nm full sovereignty (Territorial Sea); 12–24 nm customs/fiscal/immigration enforcement (Contiguous Zone); 0–200 nm exclusive living and mineral resource control (EEZ).",
+              "distractorNotes": {
+                "A": "Coastal states enforce customs/sanitary rules in the 24 nm contiguous zone, and foreign ships enjoy freedom of navigation in the EEZ.",
+                "B": "Full airspace and territorial sovereignty end at 12 nm, while High Seas begin beyond 200 nm.",
+                "C": "UNCLOS governs coastal oceanic baselines rather than inland mountain lakes.",
+                "D": "Fisheries belong exclusively to the coastal state all the way to 200 nm, without taxing foreign passing crews."
+              },
+              "topics": [
+                "HG.4.BOUNDARIES_TERRITORIALITY_UNCLOS"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc13",
+              "prompt": "Which agricultural innovation was the defining hallmark of the Third (Green) Agricultural Revolution during the 1950s–1970s rather than the First or Second Agricultural Revolutions?",
+              "choices": [
+                "Neolithic domestication of einkorn wheat and goats in Southwest Asia.",
+                "Breeding semi-dwarf grain hybrids paired with synthetic fertilizers and pumps.",
+                "Eighteenth-century British enclosure acts, horse-drawn seed drills, and four-field turnip rotation.",
+                "Prehistoric slash-and-burn clearing of Amazonian rainforest patches for cassava cultivation.",
+                "Medieval three-field ox plowing around nucleated manor villages."
+              ],
+              "key": "B",
+              "rationale": "Led by plant scientists such as Norman Borlaug, the Green Revolution paired high-yielding hybrid cereal cultivars with synthetic fertilizers, pesticides, and mechanized irrigation across developing Asia and Latin America.",
+              "distractorNotes": {
+                "A": "Initial plant and animal domestication defined the First (Neolithic) Agricultural Revolution ~10,000 years ago.",
+                "C": "Enclosure, seed drills, and Norfolk rotation characterized the Second Agricultural Revolution.",
+                "D": "Tropical swidden farming is an ancient extensive subsistence practice, not the twentieth-century Green Revolution.",
+                "E": "Medieval three-field plowing predated the Green Revolution by roughly a millennium."
+              },
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc14",
+              "prompt": "Why does commercial dairy farming—traditionally tightly clustered in Von Thünen's Ring 1 'milkshed' around cities—now thrive in rural Wisconsin, New Zealand, and Ireland thousands of kilometers from global buyers?",
+              "choices": [
+                "Urban shoppers drink no fluid milk and buy only raw hay.",
+                "Wisconsin and New Zealand prohibit pasture grazing and grow dairy cows inside high-rise downtown offices.",
+                "Cold-chain shipping and durable cheese or butter processing cut spoilage.",
+                "Von Thünen's 1826 model placed dairy farms in outer Ring 4.",
+                "Dairy farms moved outward strictly because municipal zoning banned refrigerated trucks from highways."
+              ],
+              "key": "C",
+              "rationale": "Cold-chain refrigeration expanded fluid milksheds dramatically, while processing milk into cheese, butter, and milk powder turns a perishable liquid into a durable global export commodity.",
+              "distractorNotes": {
+                "A": "Global dairy demand expanded sharply, supplied via cold chains and processed storable dairy products.",
+                "B": "Both regions leverage abundant cool temperate pastures paired with modern cold-chain and dairy-processing tech.",
+                "D": "Von Thünen placed highly perishable dairy in innermost Ring 1, not Ring 4.",
+                "E": "Refrigerated highway and ocean reefer technology specifically enabled distant specialized dairy regions."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc15",
+              "prompt": "In an arid coastal delta, heavy over-pumping of coastal freshwater wells for export vegetable greenhouses draws seawater inland underground into the aquifer, ruining drinking water and crops. What environmental hazard is occurring?",
+              "choices": [
+                "Eutrophication triggering freshwater lake algae strictly from alpine snowmelt.",
+                "Afforestation expanding coastal mangrove marshes naturally across urban roads.",
+                "Urban heat-island mitigation cooling coastal farms through shaded street canopies.",
+                "Saltwater intrusion tainting coastal aquifers via groundwater overdraft.",
+                "Terrace collapse flattening inland desert plateaus during spring monsoons."
+              ],
+              "key": "D",
+              "rationale": "Excessive coastal groundwater pumping lowers the freshwater table, allowing denser marine saltwater to migrate inland into aquifers—degrading both irrigation and urban drinking supplies.",
+              "distractorNotes": {
+                "A": "Seawater seeping into over-pumped coastal aquifers is saltwater intrusion, not alpine snowmelt eutrophication.",
+                "B": "Aquifer salinization degrades water and soil rather than restoring forests.",
+                "C": "Groundwater overdraft threatens coastal agriculture and drinking water, unrelated to heat-island shade.",
+                "E": "Saltwater intrusion occurs beneath coastal plains where aquifer pressure drops below sea level."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc16",
+              "prompt": "Which contrast correctly distinguishes Burgess's Concentric Zone Model from Vance's Galactic (Peripheral) City Model?",
+              "choices": [
+                "Burgess centers jobs in one CBD; Galactic metros add outer beltway edge cities.",
+                "Burgess models freeway edge cities; Galactic cities depict 1920s trolleys.",
+                "Galactic cities ban highways so commuters walk into one central plaza.",
+                "Burgess models Latin squatter rings; Galactic cities depict African CBDs.",
+                "Neither model includes residential areas or retail zones in the metro."
+              ],
+              "key": "A",
+              "rationale": "Burgess (1925) captured the monocentric industrial rail city with a dominant downtown CBD; the Galactic/Peripheral model captures late-twentieth-century auto-dependent metros ringed by beltways and suburban edge cities.",
+              "distractorNotes": {
+                "B": "This reverses both eras: Burgess (1925) reflects rail/streetcar monocentricity; Galactic reflects freeway-era polycentricity.",
+                "C": "Outer ring beltways and highway interchanges are the structural spine of the Galactic City model.",
+                "D": "Both Burgess and Vance modeled North American cities during different transportation eras.",
+                "E": "Both models explain the changing spatial distribution of housing, retail, offices, and industry."
+              },
+              "topics": [
+                "HG.6.URBAN_INTERNAL_STRUCTURE_MODELS"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc17",
+              "prompt": "Why do urban planners promote transit-oriented development (TOD)—clustering mid-rise apartments, offices, and grocery stores within a ten-minute walk of rail stations?",
+              "choices": [
+                "It maximizes single-family cul-de-sac lot acreage along outer rural interstate exits.",
+                "It lowers auto emissions and traffic while supporting walkable local retail.",
+                "It requires demolishing rail lines to replace them with eight-lane urban expressways.",
+                "It forces all urban residents to live strictly inside unregulated peripheral squatter camps.",
+                "It eliminates all municipal tree canopy so parking lots cover ninety percent of station blocks."
+              ],
+              "key": "B",
+              "rationale": "Transit-oriented development integrates dense mixed-use housing and shops directly beside rail or BRT stations, making walking and transit the easiest daily options and curbing auto sprawl.",
+              "distractorNotes": {
+                "A": "TOD promotes compact multi-family infill around transit stops, the opposite of low-density cul-de-sac sprawl.",
+                "C": "TOD anchors neighborhood growth directly around high-capacity public rail or bus rapid transit.",
+                "D": "TOD relies on planned formal mixed-use urban infrastructure and accessible transit hubs.",
+                "E": "Walkable TOD streetscapes minimize surface parking and favor shaded sidewalks, parks, and bike lanes."
+              },
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc18",
+              "prompt": "Which activity belongs squarely in the QUINARY economic sector rather than the primary, secondary, or routine tertiary sectors?",
+              "choices": [
+                "Commercial fishermen harvesting wild salmon off coastal continental shelves.",
+                "Assembly-line welders fabricating steel shipping containers inside a port factory.",
+                "Grocery checkout cashiers and restaurant servers assisting everyday retail customers.",
+                "Coal miners extracting bituminous seams from underground Appalachian shafts.",
+                "Corporate CEOs, cabinet ministers, and top university decision-makers."
+              ],
+              "key": "E",
+              "rationale": "The quinary sector represents the highest tier of executive decision-making—top corporate CEOs, national policy leaders, supreme court justices, and apex research directors clustered in global cities.",
+              "distractorNotes": {
+                "A": "Harvesting natural ocean resources is primary-sector extraction.",
+                "B": "Manufacturing physical goods from raw materials is secondary-sector industry.",
+                "C": "Everyday consumer retail and hospitality services belong to the tertiary sector.",
+                "D": "Mineral mining is classic primary-sector extraction."
+              },
+              "topics": [
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc19",
+              "prompt": "Why can a country with a rapidly growing GDP per capita still score poorly on sustainability and social equity benchmarks?",
+              "choices": [
+                "GDP calculations subtract all factory output whenever industrial exports rise.",
+                "GDP per capita measures strictly childhood vaccination rates without tracking monetary output.",
+                "Aggregate GDP omits income inequality, unpaid care, and resource depletion.",
+                "Rising GDP automatically reduces adult literacy and forces women out of university classrooms.",
+                "International economists prohibit countries with high GDP from reporting HDI or GII data."
+              ],
+              "key": "C",
+              "rationale": "GDP per capita averages total market output across all residents; it counts cleanup of pollution as output while missing wealth inequality, informal livelihoods, gender gaps, and environmental degradation.",
+              "distractorNotes": {
+                "A": "Manufactured exports ADD to GDP; the limitation is that GDP omits distribution and ecological damage.",
+                "B": "GDP per capita measures average monetary output per person, not direct health or vaccination rates.",
+                "D": "Growth does not automatically reduce literacy, yet uneven growth can leave marginalized groups and ecosystems behind.",
+                "E": "The UN publishes HDI, Inequality-Adjusted HDI, and GII precisely to supplement raw GDP per capita."
+              },
+              "topics": [
+                "HG.7.DEVELOPMENT_MEASURES_HDI_GII"
+              ]
+            },
+            {
+              "id": "hg-mixed-1-mc20",
+              "prompt": "Under Walt Rostow's Modernization Model, which stage follows Take-Off (Stage 3) as technological innovation spreads broadly from one or two leading industries into diversified machinery, chemicals, and domestic consumer markets?",
+              "choices": [
+                "Stage 1: Traditional Society.",
+                "Stage 2: Preconditions for Take-Off.",
+                "Stage 5: High Mass Consumption.",
+                "Stage 4: Drive to Maturity.",
+                "Wallerstein's Periphery."
+              ],
+              "key": "D",
+              "rationale": "Rostow's five stages run sequentially: (1) Traditional Society → (2) Preconditions for Take-Off → (3) Take-Off → (4) Drive to Maturity (broad industrial diversification) → (5) Age of High Mass Consumption.",
+              "distractorNotes": {
+                "A": "Stage 1 precedes modernization completely.",
+                "B": "Stage 2 lays infrastructure groundwork BEFORE Stage 3 Take-Off.",
+                "C": "Stage 5 follows Stage 4 Drive to Maturity once broad industrial capacity shifts toward mass consumer services.",
+                "E": "Core–periphery extraction belongs to Wallerstein's World-Systems Theory, not Rostow's Stage 4."
+              },
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "fr-document-based",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Document-Based Question (DBQ)",
+  "author": "wh-fr-guide-author",
+  "summary": "How to earn up to 7 of 7 raw points in 60 minutes on the seven-document DBQ: disciplined 15-minute reading and grouping, evaluative thesis, using 6–7 docs as insurance for the >=4 threshold, HIPP sourcing for >=2 docs (aim for 3), outside evidence, and complexity.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "rubric-anatomy",
+      "title": "The 7 atomic DBQ points and safety margins",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The DBQ carries 25% of total exam weight (60 minutes suggested, including a 15-minute reading period). You receive a packet of 7 historical documents—including at least one non-text visual document such as a chart or map—spanning multiple regions and viewpoints. Build safety margins into every numerical threshold so one misread document never costs you a point."
+        },
+        {
+          "type": "table",
+          "caption": "Exact 7-point atomic DBQ rubric with high-reliability target margins.",
+          "head": [
+            "Row",
+            "Points",
+            "Minimum threshold",
+            "Recommended target"
+          ],
+          "rows": [
+            [
+              "Thesis / Claim",
+              "1",
+              "Defensible evaluative claim + line of reasoning",
+              "Put in last 1–2 sentences of Intro using 'Although..., X because A and B'."
+            ],
+            [
+              "Contextualization",
+              "1",
+              "Broad concrete developments framing the prompt",
+              "3–4 specific pre-prompt sentences opening the Intro before your thesis."
+            ],
+            [
+              "Doc Description",
+              "1",
+              "Accurately describe >= 3 documents",
+              "Describe 6–7 documents cleanly in your own words."
+            ],
+            [
+              "Doc Support",
+              "1",
+              "Use >= 4 documents actively to prove claims",
+              "Group 6–7 documents into 2–3 thematic argument paragraphs."
+            ],
+            [
+              "Outside Evidence",
+              "1",
+              "1 concrete relevant historical fact not in Docs 1–7",
+              "Include 2 distinct specific outside facts tied explicitly to claims."
+            ],
+            [
+              "HIPP Sourcing",
+              "1",
+              "Explain H, I, P, or P relevance for >= 2 docs",
+              "Execute explicit HIPP analysis on 3–4 documents as safety buffer."
+            ],
+            [
+              "Complexity",
+              "1",
+              "Nuanced multi-angle analysis throughout essay",
+              "Corroborate qualitative docs with visual Doc 7 AND qualify extent across regions."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "sixty-minute-blueprint",
+      "title": "60-minute DBQ execution blueprint",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–15 (Read, Annotate, Group): Read the prompt verb and dates twice. Skim each document's attribution first, jot a 5-word gist, note one HIPP angle, and sort the 7 documents into 2 or 3 thematic buckets (never write one paragraph per document!). Jot down 2 concrete outside historical facts.",
+            "Minutes 15–22 (Intro Paragraph): Write 3–4 concrete contextualization sentences leading smoothly into a sharp evaluative thesis previewing your thematic buckets.",
+            "Minutes 22–52 (2–3 Thematic Body Paragraphs): Open each paragraph with an analytical topic sentence (NOT 'Document 1 is about...'). Weave 2–3 documents in conversation per paragraph, embed HIPP sourcing naturally right after a document ('Because the author was lobbying Parliament for free trade, his framing downplays...'), and drop in your outside evidence with full explanation.",
+            "Minutes 52–60 (Short Conclusion & Audit): Restate your qualified thesis insight cleanly and count mentally: Thesis? Context? >=4 docs supporting claims? >=2 HIPP explanations? >=1 outside fact?"
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Ignoring the visual document (chart or map) or merely writing 'Document 7 shows trade changed.'",
+          "fix": "Pair quantitative/visual Document 7 directly with text documents in the same paragraph, citing exact chart figures or routes to corroborate qualitative human voices."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take DBQ workshop set (2 full DBQs, 120 min)",
+              "ref": "test:fr-document-based"
+            },
+            {
+              "label": "DBQ workshop answer key",
+              "ref": "key:fr-document-based"
+            },
+            {
+              "label": "Proceed to LEQ workshop guide",
+              "ref": "guide:fr-long-essay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

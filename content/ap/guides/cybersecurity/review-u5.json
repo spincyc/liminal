@@ -1,0 +1,179 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Securing Applications and Data",
+  "author": "cybersecurity-author",
+  "summary": "Retrieval-first review of Unit 5: symmetric/asymmetric/hybrid cryptography, salted hashing, PKI, SQLi/XSS/CSRF/IDOR defenses, secure SDLC, 3-2-1 backups, and cloud shared responsibility.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "cyb-review-u5-g1",
+      "alt": "Sequence diagram between Client and Server showing four TLS steps: ClientHello, Server Certificate for asymmetric authentication, Ephemeral Key Exchange (ECDHE), and Bulk Data encrypted with symmetric AES-GCM.",
+      "caption": "Hybrid cryptography inside a modern TLS handshake."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Attempt every recall check below from memory before viewing the summary tables and diagram."
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Contrast symmetric encryption, asymmetric encryption, and cryptographic hashing, and state how many keys 10 hosts need under pairwise symmetric vs. asymmetric keying.",
+          "hint": "Compare reversibility, key scaling `n(n−1)/2` vs `2n`, and primary CIA property.",
+          "answer": "Symmetric encryption uses one shared secret key for fast reversible confidentiality of bulk data; asymmetric encryption uses a linked public/private key pair for secure key exchange, confidentiality, and digital signatures; cryptographic hashing applies a one-way function to produce a fixed-length digest for integrity checks and cannot be reversed. For n = 10 hosts, pairwise symmetric keying requires n(n − 1)/2 = 45 shared keys, whereas asymmetric keying requires 2n = 20 keys (10 public/private pairs).",
+          "steps": [
+            "Symmetric ciphers encrypt bulk data rapidly, asymmetric keys solve key exchange and digital signatures with linear scaling, and one-way hashes verify integrity."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Explain why password databases require both a unique random salt and a slow key-derivation hash rather than an unsalted fast hash.",
+          "hint": "Think about rainbow tables and offline brute-force speed.",
+          "answer": "A unique random per-user salt ensures identical passwords produce different hashes, defeating precomputed rainbow tables and hiding duplicate passwords across accounts. A slow, memory-hard key-derivation hash (such as Argon2id, bcrypt, or scrypt) forces high computational cost per guess, severely throttling offline brute-force and dictionary attacks compared with fast unsalted hashes.",
+          "steps": [
+            "Per-user salts ensure identical passwords yield distinct hashes, defeating precomputed tables, while slow hashing raises computational cost for offline guessing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u5-c3",
+          "see": "traps-and-patterns",
+          "prompt": "Match each web vulnerability—SQL injection, XSS, CSRF, and broken access control (IDOR)—with its primary server-side defense.",
+          "hint": "Pair parameterized queries, output encoding/CSP, anti-CSRF tokens/SameSite, and ownership checks.",
+          "answer": "SQL injection: parameterized queries (prepared statements) separating SQL syntax from bound user values. XSS: context-aware output encoding paired with a strict Content Security Policy (CSP). CSRF: unpredictable anti-CSRF tokens combined with SameSite session cookies. Broken access control (IDOR): server-side object-level ownership and permission checks on every request rather than trusting client-supplied record IDs.",
+          "steps": [
+            "Preventing web exploitation separates data from code via prepared statements and output encoding while validating request origin and object-level ownership server-side."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u5-c4",
+          "see": "traps-and-patterns",
+          "prompt": "Distinguish SAST from DAST in the secure SDLC and explain why secrets must never be hardcoded in source repositories.",
+          "hint": "Contrast static source inspection versus live runtime probing.",
+          "answer": "SAST analyzes source code, bytecode, or configuration files without executing the application to detect coding flaws early, while DAST tests a running application externally to uncover runtime, authentication, and configuration vulnerabilities. Secrets must never be hardcoded in source repositories because version history retains leaked credentials across clones and CI pipelines, exposing accounts widely and complicating rotation; store them in a dedicated secrets manager instead.",
+          "steps": [
+            "Combining early static code inspection with dynamic runtime testing catches complementary flaws, while external secrets managers keep credentials out of repository history."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Explain the 3-2-1 backup rule, differentiate RPO from RTO, and identify what remains the customer's responsibility in cloud IaaS.",
+          "hint": "Focus on off-site immutable copies, data age vs. recovery duration, and IAM/bucket settings.",
+          "answer": "The 3-2-1 rule keeps at least 3 total copies of data across 2 different storage media types, with at least 1 isolated or immutable copy stored off-site. RPO (Recovery Point Objective) sets the maximum acceptable age of lost data (backup frequency), whereas RTO (Recovery Time Objective) sets the maximum acceptable downtime to restore service. In cloud IaaS, the customer remains responsible for guest OS patching, application code, firewall/security-group rules, least-privilege IAM roles, storage bucket privacy, and data encryption.",
+          "steps": [
+            "Resilient data protection keeps immutable off-site recovery copies aligned with RPO/RTO targets and enforces least-privilege cloud IAM and encryption under shared responsibility."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cyb-review-u5-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Application and data defenses across Unit 5.",
+          "head": [
+            "Layer",
+            "Primary risk",
+            "Core safeguard"
+          ],
+          "rows": [
+            [
+              "Cryptography & PKI",
+              "Key scaling, weak hashes, revoked certs",
+              "Hybrid TLS, salted slow hashes, CRL/OCSP checks"
+            ],
+            [
+              "Web & SDLC",
+              "Injection, XSS, CSRF, broken authz",
+              "Parameterized queries, encoding, anti-CSRF, server authz"
+            ],
+            [
+              "Data & Cloud",
+              "Ransomware, public buckets, over-collection",
+              "3-2-1 immutable backups, private IAM, minimization"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-patterns",
+      "title": "Common traps and patterns",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Relying solely on browser-side form validation to stop injection or unauthorized parameter tampering.",
+          "fix": "Treat all client input as untrusted and enforce validation, parameterization, and ownership checks on the server."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming cloud providers automatically configure private storage buckets and least-privilege customer IAM roles.",
+          "fix": "Under shared responsibility, customers own identity policies, data encryption settings, and bucket access rules."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked conceptual example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "An audit reveals string-concatenated SQL routes, public-read cloud storage, and backups saved on the live database disk. Summarize the three fixes required.",
+          "answer": "(1) Rewrite all string-concatenated SQL routes using parameterized queries (prepared statements) with server-side input validation to close SQL injection. (2) Disable public-read access on the cloud storage bucket, enforce least-privilege private IAM policies, enable encryption at rest and in transit, and turn on access logging. (3) Relocate database backups off the live volume into an off-site, immutable 3-2-1 vault with separate credentials and verify restore procedures periodically.",
+          "steps": [
+            "Rewriting queries with bound parameters eliminates injection, enforcing private IAM and encryption at rest protects cloud confidentiality, and moving backups to an off-site immutable vault restores ransomware resilience."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-more",
+      "title": "Practice more",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Unit 5 test key",
+              "ref": "key:unit-5"
+            },
+            {
+              "label": "Hardening & Policies workshop",
+              "ref": "test:fr-hardening-and-policies"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

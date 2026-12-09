@@ -1,0 +1,207 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u7",
+  "kind": "unit-review",
+  "unitId": "u7",
+  "title": "Unit 7 review: Period 7: 1890–1945",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 7 (1890–1945): 1898 overseas empire and anti-imperialism, Progressive regulation and amendments, World War I homefront and Versailles, 1920s modernism vs. nativism, Great Depression and New Deal, and World War II mobilization and superpower rise.",
+  "minutes": 55,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 7 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u7-c1",
+          "see": "what-to-know",
+          "prompt": "Compare the arguments of 1898–1900 imperialists (Beveridge, Mahan, Theodore Roosevelt) against the American Anti-Imperialist League over annexing the Philippines.",
+          "hint": "Overseas markets/naval bases/'civilizing mission' vs. Declaration 'consent of the governed,' militarism, and racial hypocrisy.",
+          "answer": "Imperialists argued the U.S. needed Pacific naval bases, access to China's markets, and global prestige following the 1890 frontier closing. Anti-imperialists (Twain, Addams, Bryan, Carnegie, and Black critics) argued governing overseas subjects without consent betrayed the Declaration of Independence, risked militarism, and exposed domestic Jim Crow hypocrisy.",
+          "steps": [
+            "Give two expansionist motives.",
+            "Give two anti-imperialist arguments."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u7-c2",
+          "see": "what-to-know",
+          "prompt": "Identify all four Progressive Era constitutional amendments (16th, 17th, 18th, 19th) AND explain one major blind spot of mainstream white Progressivism.",
+          "hint": "Income tax, direct Senate election, Prohibition, women's suffrage; Jim Crow segregation.",
+          "answer": "16th (1913): federal graduated income tax. 17th (1913): direct popular election of U.S. senators. 18th (1919): nationwide Prohibition. 19th (1920): women's suffrage nationwide. Major blind spot: mainstream white Progressives largely accepted Jim Crow segregation and disenfranchisement (Woodrow Wilson even segregated federal Washington agencies), leaving Black activists like the NAACP to battle racial injustice independently.",
+          "steps": [
+            "Name all four amendments accurately.",
+            "State the racial limitation clearly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u7-c3",
+          "see": "traps-and-models",
+          "prompt": "Explain how World War I transformed American society on the homefront across three dimensions: civil liberties, African American migration, and postwar foreign-policy debate.",
+          "hint": "Espionage/Sedition Acts & Schenck (1919), Great Migration, and Senate rejection of Versailles/League of Nations.",
+          "answer": "Civil liberties: Espionage and Sedition Acts curtailed anti-war speech (upheld under 'clear and present danger' in Schenck, 1919) and fed the 1919–20 First Red Scare. Migration: wartime northern factory demand triggered the Great Migration of hundreds of thousands of Black Southerners (feeding 1920s Harlem Renaissance and Red Summer clashes). Foreign policy: Henry Cabot Lodge's Senate opposition over Article X war powers defeated the Treaty of Versailles and kept the U.S. out of the League of Nations.",
+          "steps": [
+            "Address civil liberties, Great Migration, and Versailles cleanly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u7-c4",
+          "see": "what-to-know",
+          "prompt": "Distinguish Relief, Recovery, and Reform programs of FDR's New Deal—naming two concrete examples of each—and explain how critics on both the left and right shaped the 1935 Second New Deal.",
+          "hint": "CCC/WPA (Relief), AAA/NRA (Recovery), FDIC/SEC/Social Security/Wagner Act (Reform); Huey Long & Liberty League.",
+          "answer": "Relief: CCC and WPA hired unemployed workers directly. Recovery: AAA and NRA tried to stabilize farm and industrial prices (struck down by the Supreme Court). Reform: FDIC, SEC, Social Security Act, and Wagner Act built permanent financial, welfare, and union protections. Pressured from the left by Huey Long and Francis Townsend and from the right by the American Liberty League, FDR launched the bolder 1935 Second New Deal.",
+          "steps": [
+            "Classify two agencies cleanly under Relief, Recovery, and Reform.",
+            "Connect left/right pressure to 1935 Second New Deal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 7 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u7-c5",
+          "see": "worked-examples",
+          "prompt": "Trace the step-by-step evolution of U.S. policy from 1935 Neutrality Acts to full World War II mobilization—and contrast U.S. homefront labor opportunities with civil-liberties violations.",
+          "hint": "Cash-and-Carry -> Destroyers-for-Bases -> Lend-Lease -> Pearl Harbor; Rosie the Riveter/EO 8802/Bracero vs. EO 9066 internment.",
+          "answer": "Moving past 1930s Neutrality Acts and America First resistance, FDR backed Cash-and-Carry (1939), Destroyers-for-Bases (1940), and Lend-Lease (1941) before Japan's December 7, 1941 Pearl Harbor attack brought full war entry. Mobilization wiped out joblessness, drew millions of women ('Rosie the Riveter'), Black workers (Executive Order 8802), and Mexican Braceros into industry—yet simultaneously violated constitutional rights by interning ~120,000 Japanese Americans under Executive Order 9066 (upheld in Korematsu, 1944).",
+          "steps": [
+            "Sequence 1935–1941 neutrality breakdown cleanly.",
+            "Contrast expanded labor inclusion against Japanese American internment."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u7-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain how the 1920s combined rapid urban cultural modernism with fierce traditionalist and nativist backlash.",
+          "hint": "Contrast autos/radio/Harlem Renaissance/flappers against 1924 Quota Act, Scopes Trial, Prohibition, and second KKK.",
+          "answer": "Urban prosperity, consumer installment buying, commercial radio, jazz, and the Harlem Renaissance celebrated modern mobility and artistic pride—provoking intense anxiety among rural traditionalists and nativists who championed Prohibition, fundamentalism in the 1925 Scopes Trial, the revived Ku Klux Klan, and the 1924 National Origins Quota Act slashing Southern/Eastern European and Asian immigration.",
+          "steps": [
+            "Give two concrete modernist examples.",
+            "Pair directly with two concrete traditionalist/nativist examples."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 7: 1890–1945)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 7 (1890–1945) turning points across empire, reform, depression, and two world wars.",
+          "head": [
+            "Era / Milestone",
+            "Date",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Spanish-American War, Open Door & Roosevelt Corollary",
+              "1898–1904",
+              "Acquired overseas Pacific/Caribbean territories; asserted U.S. hemispheric policing"
+            ],
+            [
+              "Square Deal, Muckrakers & 16th–19th Amendments",
+              "1901–1920",
+              "Expanded trust/food regulation, Federal Reserve, conservation, and white/women's voting"
+            ],
+            [
+              "WWI, Great Migration, Schenck & Versailles Rejection",
+              "1917–1920",
+              "Wartime speech curbs; Black urban migration; Senate refused League of Nations"
+            ],
+            [
+              "Harlem Renaissance, Scopes Trial & 1924 Quota Act",
+              "1920–1929",
+              "Consumer boom & Black cultural flowering collided with nativism and fundamentalism"
+            ],
+            [
+              "1929 Crash, First & Second New Deal & 1937 Court Shift",
+              "1929–1939",
+              "FDIC, SEC, WPA, Wagner Act, Social Security forged New Deal Democratic coalition"
+            ],
+            [
+              "Lend-Lease, Pearl Harbor, EO 9066, D-Day & Atomic Age",
+              "1941–1945",
+              "Ended Depression; interned Japanese Americans; emerged leading UN & Bretton Woods"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 7 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming the New Deal completely ended Great Depression unemployment by 1938.",
+          "fix": "New Deal agencies sharply cut suffering and stabilized banking, yet unemployment rebounded to 17–19% in 1937–1939 after budget cuts; full employment (1.2% jobless) arrived only with massive World War II defense spending."
+        },
+        {
+          "type": "trap",
+          "text": "Describing the 1920s United States as completely isolated from world affairs.",
+          "fix": "While staying outside the League of Nations, 1920s leaders practiced 'independent internationalism' via the Washington Naval Conference (1921–22), Dawes Plan loans to Europe (1924), and the Kellogg-Briand Pact (1928)."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 7 continuity-and-change sentence linking 1919 and 1945:",
+          "text": "Whereas Senate fears of foreign entanglement blocked U.S. entry into the League of Nations after World War I, the shock of Pearl Harbor and World War II's total mobilization produced overwhelming bipartisan backing for permanent U.S. leadership inside the United Nations and Bretton Woods institutions in 1945."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 7 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain how the Supreme Court's relationship with federal economic power shifted dramatically between 1918–1936 and 1937.",
+          "answer": "From Hammer v. Dagenhart (1918) through Schechter Poultry (1935) and Butler (1936), conservative justices used narrow Commerce Clause interpretations to invalidate child-labor laws, NIRA, and the AAA. In 1937—amid FDR's landslide re-election and controversial court-packing proposal—the Court pivoted in West Coast Hotel and NLRB v. Jones & Laughlin Steel, upholding state minimum wages and Congress's Wagner Act and ushering in decades of broad federal economic authority.",
+          "steps": [
+            "Name earlier narrow rulings (Hammer, Schechter).",
+            "Contrast directly with the 1937 constitutional revolution (Jones & Laughlin Steel)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 7 course plan",
+              "ref": "unit:u7"
+            },
+            {
+              "label": "Take Unit 7 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-7"
+            },
+            {
+              "label": "Take DBQ workshop set",
+              "ref": "test:fr-document-based"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

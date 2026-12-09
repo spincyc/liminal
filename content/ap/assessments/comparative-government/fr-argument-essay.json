@@ -1,0 +1,258 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-argument-essay",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Argument Essay (ARG)",
+  "author": "cgov-fr-author",
+  "directions": "This workshop contains 3 Argument Essay (ARG) free-response questions (5 raw points each, 35 minutes per essay, 105 minutes total; practice one essay per sitting). No calculator is permitted. Every essay must state a defensible claim with a line of reasoning, support it with specific accurate evidence from TWO distinct core course countries, link evidence explicitly back to the claim, and address an alternative perspective via refutation, rebuttal, or concession. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 105,
+          "calculator": "none",
+          "directions": "Answer each Argument Essay in clearly structured parts (a)–(d) (5 points each; suggested pace 35 minutes per essay). Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-fr-argument-essay-fr1",
+              "type": "ARG",
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION",
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY"
+              ],
+              "prompt": "Develop an argument that evaluates whether single-member district (SMD) plurality electoral systems or proportional/mixed-member electoral systems better serve democratic governance and representation. Use specific evidence from at least TWO of the six core course countries (China, Iran, Mexico, Nigeria, Russia, or the United Kingdom).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State a clear, defensible claim (thesis) establishing a line of reasoning that responds directly to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Establishes a defensible claim with a clear line of reasoning—e.g., arguing that mixed-member/proportional systems better serve democratic representation by limiting vote distortion and expanding minority/gender inclusion, while SMD plurality favors governing decisiveness at the cost of severe disproportionality (or an equally defensible claim favoring SMD plurality)."
+                    }
+                  ],
+                  "answer": "Mixed-member and proportional electoral systems better serve democratic governance than pure single-member district (SMD) plurality because they curb extreme vote-to-seat distortion and broaden party and gender representation while still preserving workable legislative coalitions.",
+                  "steps": [
+                    "Take a clear evaluative stance with an explicit 'because' line of reasoning comparing representation and governance."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim with specific evidence from ONE core country and explain clearly how that evidence advances your line of reasoning.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a first named core country (e.g., Mexico's 500-seat Chamber of Deputies combining 300 SMD seats with 200 regional PR seats and enforceable gender-parity quotas—enabling multiparty representation and lifting women's representation to ~50% while retaining local constituency links)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly links that country-specific electoral evidence back to the thesis explaining how it strengthens democratic representation."
+                    }
+                  ],
+                  "answer": "Mexico's mixed-member Chamber of Deputies combines 300 single-member districts with 200 regional proportional-representation seats and statutory gender-parity rules. This proportional tier enabled smaller national parties to gain legislative representation during Mexico's transition out of PRI dominance and lifted women's seat share to roughly 50%—demonstrating how adding proportionality broadens representation without eliminating local district ties.",
+                  "steps": [
+                    "Cite Mexico's exact mixed-member structure (300 SMD + 200 PR + gender parity).",
+                    "Link directly to broader representation and inclusion."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Support your claim with specific evidence from a SECOND distinct core country and link it explicitly to your line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a second distinct core country (e.g., the UK's 650-seat SMD House of Commons regularly awarding single-party majorities on 34%–44% of national votes while penalizing dispersed national parties like the Liberal Democrats or Greens; OR Nigeria's SMD National Assembly producing very low women's representation under 5% and high wasted-vote shares) AND ties it explicitly to the thesis."
+                    }
+                  ],
+                  "answer": "By contrast, the United Kingdom's pure SMD plurality system in the 650-seat House of Commons routinely produces severe disproportionality—awarding decisive single-party majorities to parties winning roughly 34%–44% of the national vote while drastically underrepresenting dispersed smaller national parties such as the Liberal Democrats and Greens. This distortion leaves millions of voters feeling unrepresented in Westminster, reinforcing the representational advantage of proportional or mixed rules.",
+                  "steps": [
+                    "Cite UK (or Nigeria) SMD disproportionality with concrete institutional specifics and tie back to the thesis."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify an alternative perspective to your claim and respond to it using refutation, rebuttal, or concession.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific alternative perspective—e.g., arguing that SMD plurality better serves democratic governance by producing decisive single-party majorities, direct constituency accountability, and clear voter attribution of credit/blame (as in Westminster), or noting that mixed rules alone cannot create democracy when manipulated under authoritarianism (as in Russia's 225+225 Duma)—AND responds thoughtfully via concession or rebuttal."
+                    }
+                  ],
+                  "answer": "Defenders of SMD plurality rightly note that first-past-the-post rules usually manufacture cohesive single-party majorities in the UK House of Commons, preventing fragile multiparty coalition paralysis and giving voters clear accountability for a single governing party. While conceding that SMD aids swift parliamentary decision-making, mixed-member designs with reasonable thresholds (such as Mexico's 3% threshold) avoid extreme legislative fragmentation while sparing democracies the steep legitimacy cost of governing majorities backed by barely a third of voters.",
+                  "steps": [
+                    "Present the decisive-governance/accountability counterargument cleanly, then concede or rebut with comparative evidence."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-fr-argument-essay-fr2",
+              "type": "ARG",
+              "topics": [
+                "CGOV.1.DEMOCRATIZATION_LEGITIMACY",
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM",
+                "CGOV.3.RIGHTS_LIBERTIES_PROTEST"
+              ],
+              "prompt": "Develop an argument that evaluates whether authoritarian regimes rely more heavily on coercive repression or on economic performance and co-optation to maintain long-term regime stability. Use specific evidence from at least TWO of the six core course countries (China, Iran, Mexico, Nigeria, Russia, or the United Kingdom).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State a clear, defensible claim (thesis) establishing a line of reasoning that responds directly to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Establishes a defensible claim with a line of reasoning—e.g., arguing that durable authoritarian regimes rely primarily on economic performance, patronage co-optation, and information framing to maintain everyday compliance, holding coercive repression in reserve when performance falters (or an equally defensible stance arguing coercion is the decisive foundation)."
+                    }
+                  ],
+                  "answer": "Durable authoritarian regimes depend more heavily on economic performance, patronage co-optation, and media framing to sustain everyday stability, deploying open coercive repression primarily as a backstop when material delivery or public consent erodes.",
+                  "steps": [
+                    "Take a clear evaluative stance distinguishing everyday compliance mechanisms from coercive backstops."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim with specific evidence from ONE core country and explain clearly how that evidence advances your line of reasoning.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a first named core country (e.g., China's post-1978 economic liberalization, coastal SEZs, WTO export boom, and massive poverty reduction building strong CCP performance legitimacy alongside state-corporatist ACFTU co-optation and targeted local responsiveness)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly links that country-specific evidence back to the thesis explaining why material delivery and co-optation sustain stability more durably than constant mass terror alone."
+                    }
+                  ],
+                  "answer": "In China, the CCP sustained decades of stability after 1978 primarily through economic performance legitimacy—lifting hundreds of millions out of poverty via Special Economic Zones, WTO trade expansion, and rising urban incomes—paired with elite co-optation and localized responsiveness to narrow economic petitions. Delivering tangible prosperity persuaded broad segments of the growing middle class to tolerate single-party rule at far lower political cost than relying exclusively on continuous street crackdowns.",
+                  "steps": [
+                    "Cite concrete Chinese economic/co-optation institutions (SEZs, WTO growth, poverty reduction, consultative channels).",
+                    "Explain explicitly how material output lowers reliance on open coercion."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Support your claim with specific evidence from a SECOND distinct core country and link it explicitly to your line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a second distinct core country (e.g., Russia's 2000s energy-driven income rebound, pension stability, and United Russia elite co-optation anchoring popular backing before shifting toward heavier censorship/coercion as growth slowed and war/sanctions hit; OR Iran's bonyad welfare/subsidy patronage alongside heavy IRGC/Basij crackdowns once sanctions and inflation eroded economic legitimacy; OR Mexico's historical 71-year PRI corporatist co-optation) AND links it explicitly to the thesis."
+                    }
+                  ],
+                  "answer": "Similarly, Russia's post-2000 stabilization initially rested heavily on rising hydrocarbon-funded wages, restored pension payments, and co-opting regional governors and oligarchs into United Russia. Only as real income growth stagnated after 2014 and geopolitical sanctions mounted did Moscow escalate overt repression through 'foreign agent' closures, media bans, and harsh protest sentences—confirming that coercion intensifies most sharply precisely when performance legitimacy weakens.",
+                  "steps": [
+                    "Provide concrete second-country evidence (Russia, Iran, or historical PRI Mexico) showing how economic co-optation and coercion interact."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify an alternative perspective to your claim and respond to it using refutation, rebuttal, or concession.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific alternative perspective—e.g., arguing that coercive security capacity is ultimately decisive because regimes like Iran survive severe inflation, sanctions, and widespread protests (2009, 2019, 2022–2023) primarily through unified IRGC/Basij force even after economic performance collapses—AND responds via thoughtful concession or rebuttal."
+                    }
+                  ],
+                  "answer": "An opposing perspective argues that coercive force is the truly decisive foundation of authoritarian survival, citing Iran's clerical regime enduring severe sanctions, chronic inflation, and mass demonstrations in 2009, 2019, and 2022–2023 through unified IRGC and Basij policing. Conceding that loyal security forces are essential to survive acute crises, Iran's persistent protest waves simultaneously demonstrate that coercion without broad economic delivery yields brittle, recurring instability rather than durable consent.",
+                  "steps": [
+                    "Present the security-coercion counterargument (e.g., Iran's IRGC/Basij) and weigh its limits cleanly."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-fr-argument-essay-fr3",
+              "type": "ARG",
+              "topics": [
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ],
+              "prompt": "Develop an argument that evaluates whether independent judicial review and legal checks are more effective than electoral competition at preventing executive abuse of power. Use specific evidence from at least TWO of the six core course countries (China, Iran, Mexico, Nigeria, Russia, or the United Kingdom).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "State a clear, defensible claim (thesis) establishing a line of reasoning that responds directly to the prompt.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Establishes a defensible claim with a line of reasoning—e.g., arguing that electoral competition and independent courts are interdependent, with independent judicial checks proving indispensable between elections because ballots alone cannot restrain incumbent overreach once a majority takes power (or an equally defensible position arguing competitive elections/parliamentary accountability are more decisive)."
+                    }
+                  ],
+                  "answer": "Independent judicial review is indispensable alongside electoral competition—and often more effective at restraining day-to-day executive overreach between election cycles—because popular majorities alone can still erode constitutional rights unless neutral courts enforce legal limits.",
+                  "steps": [
+                    "State an unambiguous evaluative thesis comparing judicial checks versus electoral competition with a causal mechanism."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Support your claim with specific evidence from ONE core country and explain clearly how that evidence advances your line of reasoning.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a first named core country (e.g., Mexico's post-1994 Supreme Court using constitutional controversies and amparo writs to check executive decrees and protect individual rights even when governing parties hold strong legislative support; OR Nigeria's Supreme Court annulling flawed gubernatorial elections and arbitrating federal-state disputes despite imperfect electoral logistics)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly explains how that country-specific judicial evidence restrains executive abuse more reliably between ballots than elections alone."
+                    }
+                  ],
+                  "answer": "In Nigeria, despite recurring logistical flaws and patronage pressures in national and state ballots, independent electoral tribunals and the Supreme Court have repeatedly overturned tainted gubernatorial results, blocked unlawful federal interference in state accounts, and defended constitutional boundaries—demonstrating how autonomous courts safeguard rules even when electoral processes face manipulation.",
+                  "steps": [
+                    "Cite concrete Nigerian (or Mexican) judicial actions.",
+                    "Link explicitly to restraining executive/electoral abuse between ballots."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Support your claim with specific evidence from a SECOND distinct core country and link it explicitly to your line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Provides accurate, specific evidence from a second distinct core country (e.g., Russia holding formal multiparty elections while subordinating its Constitutional Court and ordinary courts to Kremlin control—allowing incumbents to disqualify rivals and neutralize election competition; OR Iran holding direct presidential/Majles elections without an independent judiciary, enabling Revolutionary Courts and the Guardian Council to silence opposition; OR the UK pairing parliamentary accountability with an independent Supreme Court blocking unlawful executive prorogation in 2019) AND links it explicitly to the thesis."
+                    }
+                  ],
+                  "answer": "Conversely, Russia demonstrates why holding formal elections without judicial independence fails to check executive abuse: because Russian courts answer to Kremlin authority rather than enforcing neutral constitutional limits, officials routinely use selective prosecutions and legal disqualifications to bar independent challengers before voters ever enter the polling booth.",
+                  "steps": [
+                    "Provide concrete second-country evidence (Russia, Iran, Mexico, or UK) reinforcing the necessity of judicial checks."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Identify an alternative perspective to your claim and respond to it using refutation, rebuttal, or concession.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a specific alternative perspective—e.g., arguing that competitive parliamentary elections and party accountability are ultimately more decisive, pointing to the United Kingdom where the UK Supreme Court cannot strike down primary Acts of Parliament yet vigorous Commons elections, opposition scrutiny, and party caucus votes keep prime ministers accountable—AND responds via thoughtful concession or rebuttal."
+                    }
+                  ],
+                  "answer": "An opposing view contends that competitive electoral and legislative accountability matters more than constitutional judicial review, pointing to the United Kingdom—where parliamentary sovereignty bars the UK Supreme Court from invalidating Acts of Parliament, yet free elections, Question Time, and Commons confidence votes effectively constrain prime ministers. Even in Britain, however, independent courts still enforce statutory limits on executive ministers (as when the UK Supreme Court ruled unlawful executive suspension of Parliament), showing that independent legal review remains vital even inside parliamentary democracies.",
+                  "steps": [
+                    "Present the UK parliamentary-accountability counterargument accurately and respond with concrete institutional nuance."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

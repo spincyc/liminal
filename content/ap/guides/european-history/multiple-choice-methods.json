@@ -1,0 +1,112 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Multiple-choice methods for stimulus-based European History sets",
+  "author": "eh-strategy-author",
+  "summary": "How to decode primary sources, secondary historiographical excerpts, tables, and visual maps/charts rapidly at one minute per question without falling for anachronisms or over-literal reading traps.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "stimulus-workflow",
+      "title": "The four-step stimulus workflow (3 minutes per 3-question set)",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Read the attribution line first (author, role, place, and year). Often 50% of the answer sits right in the date and speaker—for example, seeing 'Metternich, 1820' immediately activates Congress of Vienna conservatism, while 'Jules Ferry, July 1885' activates French New Imperialism.",
+            "Identify the historical process before reading every word. Place the stimulus inside one of the four macro-periods (1450–1648, 1648–1815, 1815–1914, or 1914–Present) so anachronistic distractors vanish immediately.",
+            "Preview the question stems in the set so you know whether you need close textual comprehension (what the author argues), causation/context (what triggered the document), or comparison/CCOT (how a later era diverged).",
+            "Eliminate systematically by era, geography, and causal direction rather than hunting for the longest or fanciest-sounding choice."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Treat visual maps and quantitative charts as historical arguments",
+          "text": "On charts (such as coal output, steel production, urbanization, or Weimar vote shares), check the y-axis unit, start/end dates, and crossover points before reading options. On schematic maps (Westphalia 1648, Napoleonic Europe 1812, Iron Curtain), read the legend and dividing boundaries first.",
+          "conditions": [
+            "Never confuse percentage share with raw absolute volume (e.g., Germany's small colonial export share vs. huge total industrial exports).",
+            "Always tie a statistical trend to its concrete historical cause (e.g., 1929 Great Depression triggering Weimar's 1930–1932 Nazi vote surge)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distractor-patterns",
+      "title": "Four classic AP® European History distractor traps",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Diagnosing wrong answers rapidly on 4-choice stimulus sets.",
+          "head": [
+            "Distractor type",
+            "How it fools readers",
+            "Fast elimination test"
+          ],
+          "rows": [
+            [
+              "Chronological anachronism",
+              "True European fact from the wrong century (e.g., citing 1861 Italian unification for 1513 Machiavelli)",
+              "Compare the event's era strictly against the stimulus date"
+            ],
+            [
+              "Wrong state or confession",
+              "Attributes a French, British, Prussian, or Calvinist development to the wrong realm/sect",
+              "Check exact country, dynasty, and denomination (Lutheran vs. Calvinist vs. Anglican)"
+            ],
+            [
+              "Reversed causation / extreme absolutism",
+              "Flips cause and effect or claims 'every European peasant' or 'complete abolition'",
+              "Suspect extreme words like 'all', 'never', 'completely', or 'eliminated'"
+            ],
+            [
+              "True statement, wrong question",
+              "Historically accurate fact that does not answer the specific prompt or stem",
+              "Re-read the exact task verb: cause, effect, comparison, or author's claim"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Getting stuck re-reading dense seventeenth-century prose for four minutes on a single item.",
+          "fix": "Paraphrase the speaker's core attitude in five plain words (e.g., 'Bossuet: kings answer only to God'), eliminate two obvious era/country misfits, choose the sharper remaining match, and move on inside 60 seconds."
+        },
+        {
+          "type": "example",
+          "prompt": "A stimulus quotes a 1689 English document banning royal suspension of laws and peacetime standing armies without legislative consent. A question asks what immediate political crisis triggered it, offering: (i) Charles I's 1649 execution, (ii) James II's Catholic absolutist ambitions, (iii) George III's 1765 Stamp Act, or (iv) Louis XIV's 1713 Treaty of Utrecht. How do you narrow and verify cleanly?",
+          "answer": "Eliminate (iii) and (iv) immediately as post-1689 anachronisms (1765 and 1713 happen decades later). Between (i) and (ii), Charles I's 1649 execution led to Cromwell's Commonwealth forty years earlier; James II's 1685–1688 suspension of laws and Catholic heir triggered the 1688 Glorious Revolution and 1689 Bill of Rights—confirming (ii).",
+          "steps": [
+            "Use the 1689 date as an instant timeline filter to strike any post-1689 events.",
+            "Distinguish the two Stuart crises cleanly: 1640s Civil War (Charles I -> Cromwell) vs. 1688 Glorious Revolution (James II -> William & Mary + Bill of Rights)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Mixed set 1 (20 MC, 20 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practise Mixed set 2 (20 MC, 20 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

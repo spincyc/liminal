@@ -1,0 +1,104 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Writing and graphing high-scoring macroeconomics free responses",
+  "author": "mac-author",
+  "summary": "How AP® Macroeconomics free-response rubrics award points: decoding task verbs (Draw, Calculate, Identify, Explain), mandatory graph labels, explicit causal chains, and consistency scoring across multi-part prompts.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "task-verbs",
+      "title": "Decode the four AP® Macroeconomics task verbs",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Macroeconomics free-response answers are crisp, structured, and technical — never long essays. Rubric points are earned by executing the exact task verb cleanly and supplying every required graph label and intermediate causal link."
+        },
+        {
+          "type": "table",
+          "caption": "Task verbs and minimum requirements to earn credit.",
+          "head": [
+            "Task verb",
+            "What earns the point",
+            "Common way students lose the point"
+          ],
+          "rows": [
+            [
+              "Identify / State",
+              "A direct, unambiguous answer (e.g., 'recessionary gap', 'appreciates', 'increases').",
+              "Hedging with 'it might rise or fall' or leaving out the direction."
+            ],
+            [
+              "Calculate / Show your work",
+              "Explicit formula setup + exact arithmetic + unit/sign (e.g., '$120B / 4 = $30 billion').",
+              "Writing only '$30' with no formula or units, or flipping the sign on a tax cut."
+            ],
+            [
+              "Draw a correctly labeled graph",
+              "Exact axis labels, all required curves labeled, dashed lines to equilibrium values on BOTH axes, and directional shift arrows.",
+              "Writing 'P' and 'Q' on AD-AS instead of 'Price Level' and 'Real GDP', or omitting equilibrium ticks/arrows."
+            ],
+            [
+              "Explain",
+              "Complete cause-and-effect chain linking the policy/shock → intermediate variable → final outcome.",
+              "Skipping the middle link (e.g., jumping straight from 'IORB rises' to 'AD falls' without mentioning higher borrowing rates cutting I and C)."
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how a central-bank decrease in Interest on Reserve Balances (IORB) affects real GDP in the short run under ample reserves.",
+          "text": "Lowering IORB lowers the equilibrium policy interest rate in the reserve market, which reduces market borrowing rates across the economy. Lower borrowing rates stimulate interest-sensitive private investment (I) and durable consumption (C), shifting aggregate demand rightward and increasing equilibrium real GDP in the short run."
+        },
+        {
+          "type": "trap",
+          "text": "Using shorthand 'P' and 'Q' on every graph regardless of market.",
+          "fix": "Memorize exact axis pairs: AD-AS uses Price Level and Real GDP; Money Market uses Nominal Interest Rate and Quantity of Money; Reserve Market uses Policy Rate and Quantity of Reserves; Loanable Funds uses Real Interest Rate and Quantity of Loanable Funds; Phillips Curve uses Inflation Rate and Unemployment Rate; FX uses Foreign Currency / Domestic Currency and Quantity of Domestic Currency."
+        }
+      ]
+    },
+    {
+      "id": "consistency",
+      "title": "Consistency scoring and the 10-minute reading period",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Never leave a downstream part blank even if you doubt an earlier part",
+          "text": "Macroeconomics rubrics regularly credit downstream conclusions that are logically consistent with your answer to an earlier subpart (for example, tracing your real-interest-rate direction correctly into the FX market and net exports). Always finish every part cleanly."
+        },
+        {
+          "type": "check",
+          "id": "mac-free-response-writing-c1",
+          "prompt": "A student writes: 'Because the federal budget deficit increased, the U.S. dollar appreciated and net exports fell.' Why would an 'Explain' rubric withhold the justification point from that sentence, and how would you repair it?",
+          "hint": "Ask which two intermediate links connect 'federal budget deficit increased' to 'the U.S. dollar appreciated.'",
+          "answer": "It skips the loanable funds and capital-flow links. Repaired: 'Increased federal deficit borrowing shifts demand for loanable funds right (or supply left), raising U.S. real interest rates. Higher U.S. real interest rates attract foreign financial capital inflows, increasing demand for U.S. dollars in the FX market so the dollar appreciates; the stronger dollar makes U.S. exports costlier abroad and imports cheaper, reducing net exports.'",
+          "steps": [
+            "Link 1: Deficit ↑ → D_{LF} right → U.S. real interest rate r ↑.",
+            "Link 2: Higher relative r → foreign capital inflows ↑ → demand for USD right → USD appreciates.",
+            "Link 3: Stronger USD → exports ↓, imports ↑ → net exports ↓."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Workshop guide: AD-AS and Fiscal Policy",
+              "ref": "guide:fr-ad-as-and-fiscal-policy"
+            },
+            {
+              "label": "Workshop guide: Money, Banking, and Monetary Policy",
+              "ref": "guide:fr-money-banking-and-monetary-policy"
+            },
+            {
+              "label": "Workshop guide: Open Economy and Long-Run",
+              "ref": "guide:fr-open-economy-and-long-run"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

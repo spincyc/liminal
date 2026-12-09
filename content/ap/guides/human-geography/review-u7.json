@@ -1,0 +1,177 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "review-u7",
+  "kind": "unit-review",
+  "unitId": "u7",
+  "title": "Unit 7 review: Industrial and Economic Development Patterns and Processes",
+  "author": "hg-author",
+  "summary": "Retrieval-first review of AP® Human Geography Unit 7: five economic sectors, Weber's least-cost theory, GDP/GNI/HDI/GII and informal economy, Rostow vs. Wallerstein, SEZs/EPZs and post-Fordism, and microlending/ecotourism/SDGs.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "hg-review-u7-g1",
+      "alt": "Two-panel comparison of development theories. Left shows Rostow's 5 linear modernization staircase stages (Traditional, Preconditions, Take-off, Maturity, High Mass Consumption). Right shows Wallerstein's Core, Semi-Periphery, and Periphery tiers linked by upward raw-material/labor flows and downward high-value tech/capital flows.",
+      "caption": "Rostow's internal linear stages contrasted with Wallerstein's global World-Systems hierarchy."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 7 recall check cold on paper before revealing the solution. Follow the linked section whenever you miss a definition, formula, or spatial distinction."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u7-c1",
+          "see": "what-to-know",
+          "prompt": "List all five economic sectors (primary through quinary) with one concrete occupation in each, and explain how sectoral shares shift from periphery to core economies.",
+          "hint": "Progress from raw extraction -> manufacturing -> everyday services -> R&D/data -> apex executive decisions.",
+          "answer": "Primary: farming/mining/logging. Secondary: factory assembly/steelmaking. Tertiary: retail/healthcare/hospitality. Quaternary: software engineering/R&D/finance analytics. Quinary: CEOs/cabinet policymakers/university presidents. Peripheral states employ most workers in primary extraction; semi-peripheral industrializers expand secondary manufacturing; core post-industrial states concentrate 75%+ in tertiary, quaternary, and quinary work.",
+          "steps": [
+            "Name all five sectors with accurate job examples.",
+            "Link sectoral dominance to Periphery -> Semi-Periphery -> Core."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u7-c2",
+          "see": "traps-and-models",
+          "prompt": "Explain Weber's Least-Cost Location rule for bulk-reducing vs. bulk-gaining industries, and define break-of-bulk point, agglomeration, and footloose industry.",
+          "hint": "Compare weight loss during smelting with adding ubiquitous water during bottling.",
+          "answer": "Bulk-reducing industries shed heavy waste (e.g., copper smelting) and locate near raw materials; bulk-gaining industries gain weight/volume via ubiquitous inputs (e.g., beverage bottling) and locate near markets. A break-of-bulk point is an intermodal transfer hub (seaport/rail terminal); agglomeration is cost-saving geographic clustering of linked firms; footloose industries (software, chip design) have negligible physical freight costs and locate near skilled talent.",
+          "steps": [
+            "Bulk-reducing -> raw material; Bulk-gaining -> market.",
+            "Define break-of-bulk, agglomeration, and footloose cleanly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u7-c3",
+          "see": "what-to-know",
+          "prompt": "Contrast HDI (three components and direction) with GII (dimensions and direction), and explain why reported GDP per capita misses the informal economy.",
+          "hint": "Remember HDI rises toward 1.0 (better) while GII falls toward 0.0 (better).",
+          "answer": "HDI (0–1, higher = better) combines GNI per capita (PPP), years of schooling, and life expectancy at birth. GII (0–1, LOWER = better equality) combines reproductive health (maternal mortality, adolescent fertility), empowerment (female parliamentary seats, secondary schooling), and female labor-force participation. Reported GDP misses untaxed, unregulated street-vending, subsistence, and home-based informal livelihoods.",
+          "steps": [
+            "HDI = GNI/cap PPP + education + life expectancy (higher better).",
+            "GII = health + empowerment + labor (lower better).",
+            "Informal economy = untaxed/unrecorded real economic work."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u7-c4",
+          "see": "what-to-know",
+          "prompt": "Compare Rostow's Modernization Model with Wallerstein's World-Systems Theory, and explain the role of SEZs/EPZs and post-Fordist just-in-time logistics.",
+          "hint": "Contrast independent internal 5-stage climb with asymmetric global core–periphery structure.",
+          "answer": "Rostow models independent internal growth climbing 5 linear stages (Traditional -> Preconditions -> Take-Off -> Maturity -> Mass Consumption). Wallerstein models one interdependent global capitalist economy where Core firms capture high-value innovation while Semi-Periphery manufactures and Periphery exports raw commodities. SEZs/EPZs use tax breaks and duty-free customs to attract outsourced assembly under post-Fordist flexible, just-in-time global supply chains.",
+          "steps": [
+            "Rostow = internal linear ladder; Wallerstein = interdependent global hierarchy.",
+            "SEZs/EPZs + JIT post-Fordism = globalized flexible production."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 7 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply concepts to concrete scenarios and calculations before reading the worked summary below."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u7-c5",
+          "see": "traps-and-models",
+          "prompt": "A steel furnace uses 5 tons of iron ore (RM1) and 3 tons of coal (RM2) to yield 2 tons of steel for Market M. Distances are RM1–RM2 = 100 km, RM1–M = 200 km, RM2–M = 200 km at $1/ton-km. Compute total transport cost at RM1 versus at Market M.",
+          "hint": "At RM1, haul 3 t coal (100 km) + 2 t steel (200 km). At M, haul 5 t ore (200 km) + 3 t coal (200 km).",
+          "answer": "At RM1: (3 × 100) + (2 × 200) = $300 + $400 = $700. At Market M: (5 × 200) + (3 × 200) = $1,000 + $600 = $1,600. Because smelting is bulk-reducing (8 t -> 2 t), locating at RM1 saves $900 per batch.",
+          "steps": [
+            "Cost at RM1 = $300 + $400 = $700.",
+            "Cost at Market = $1,000 + $600 = $1,600 -> raw-material orientation confirmed."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u7-c6",
+          "see": "what-to-know",
+          "prompt": "Explain how microlending and community-owned ecotourism each advance UN Sustainable Development Goals while avoiding heavy external sovereign debt.",
+          "hint": "Link collateral-free grassroots women's enterprise loans and local conservation wage retention to SDGs 1, 5, 8, and 15.",
+          "answer": "Microlending extends small collateral-free working capital primarily to women entrepreneurs, lifting families out of poverty (SDG 1) and boosting gender equity (SDG 5) locally. Community-owned ecotourism retains guide and lodge earnings locally (SDG 8) while giving villages a direct financial stake in protecting forests and wildlife (SDG 15).",
+          "steps": [
+            "Microlending -> grassroots women's enterprises -> SDGs 1 & 5.",
+            "Ecotourism -> local ownership + low-impact conservation -> SDGs 8 & 15."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "hg-review-u7-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Fordist versus Post-Fordist production",
+          "text": "Fordism: single-roof mass assembly lines, standardized identical products, large component stockpiles, unionized vertical integration inside core nations. Post-Fordism: flexible computerized small-batch manufacturing, global outsourcing across NIDL supply chains, lean just-in-time (JIT) deliveries with minimal warehousing."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Interpreting a high GII score (such as 0.58) as high gender equality.",
+          "fix": "GII measures INEQUALITY: 0.00 represents complete gender parity, while scores rising toward 1.00 represent severe disadvantage for women—always double-check that lower GII is better!"
+        },
+        {
+          "type": "model",
+          "prompt": "Explain ONE reason core-country deindustrialization creates uneven regional outcomes domestically.",
+          "text": "As corporations offshore routine assembly to lower-wage semi-peripheral EPZs, legacy industrial cities lose blue-collar manufacturing jobs and municipal tax bases (leaving vacant brownfields), whereas high-paying quaternary R&D and finance jobs expand in coastal global cities and university technopoles—widening subnational inequality."
+        },
+        {
+          "type": "example",
+          "prompt": "Country X has GNI per capita (PPP) of $46,000 from oil exports yet mean schooling of 8.5 years and GII of 0.44. Why does HDI stay moderate despite high GNI?",
+          "answer": "Because HDI weights schooling and life expectancy equally with GNI per capita, lagging education pulls HDI down, while elevated GII (0.44) exposes gender barriers in labor and political empowerment that raw petroleum income fails to resolve.",
+          "steps": [
+            "Note oil export wealth inflates GNI per capita.",
+            "Explain how lower schooling and high GII (0.44) reveal uneven social development."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Unit 7 test (15 MC + 1 FR)",
+              "ref": "test:unit-7"
+            },
+            {
+              "label": "Practice Mixed set 4 (interleaved Units 1–7)",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Take full-length Practice exam B (135 min)",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

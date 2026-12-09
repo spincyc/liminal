@@ -1,0 +1,238 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "fr-short-answer",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Short-Answer Questions (SAQ)",
+  "author": "eh-fr-author",
+  "directions": "Single-type Short-Answer workshop featuring all three May 2027 required SAQ formats—secondary-source interpretation, primary-source text, and non-text visual data—paced at 13 minutes each (39 minutes total, inside the 40-minute exam block). No calculator is permitted. Score each part (a), (b), and (c) as 0 or 1 raw point. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-fr-short-answer-f1",
+      "alt": "Grouped bar chart titled European Great-Power Defense Expenditures (1890 vs. 1913) in millions of British pounds equivalent: Germany jumps from 28 to 111, Russia from 29 to 92, Britain from 31 to 77, France from 37 to 74, Austria-Hungary from 13 to 29, and Italy from 15 to 29.",
+      "caption": "Estimated annual army and navy spending of the six European Great Powers, 1890 vs. 1913."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-fr-short-answer-s1",
+      "title": "SAQ 1 Secondary Sources: Thomas Babington Macaulay (1848) vs. Liminal Practice Historian B on the 1688 Glorious Revolution",
+      "text": "Source 1 (Public Domain — Thomas Babington Macaulay, The History of England, 1848): \"The Revolution of 1688 was a preserving revolution... It finally decided the great question whether the popular element which had ever since the age of Fitzwalter been found in the English polity should be destroyed by the monarchical element, or should be suffered to develop itself freely and to become dominant. From that auspicious year onward, liberty and property rested securely under law.\"\n\nSource 2 (Liminal Practice Secondary Source — Historian B): \"Celebrating 1688 as a purely peaceful domestic triumph of English liberty obscures both foreign power politics and narrow class exclusions. William of Orange invaded England with a massive Dutch fleet chiefly to bring British wealth and warships into his continental coalition against Louis XIV, while the resulting settlement left voting confined to a small Anglican landed oligarchy and intensified brutal repression in Catholic Ireland.\""
+    },
+    {
+      "id": "eh-fr-short-answer-s2",
+      "title": "SAQ 2 Primary Source: John Locke, A Letter Concerning Toleration (1689)",
+      "text": "Context: Composed while John Locke lived in political exile in the tolerant Dutch Republic and published in England right after the Glorious Revolution, this letter argued for separating civil governance from religious coercion.\n\n\"The commonwealth seems to me to be a society of men constituted only for the procuring, preserving, and advancing their own civil interests... Civil interests I call life, liberty, health, and indolency of body; and the possession of outward things, such as money, lands, houses, furniture, and the like... The care of souls cannot belong to the civil magistrate, because his power consists only in outward force; but true and saving religion consists in the inward persuasion of the mind... Yet those are not at all to be tolerated who deny the being of a God, nor a church whose members deliver themselves up to the protection and service of a foreign prince.\""
+    },
+    {
+      "id": "eh-fr-short-answer-s3",
+      "title": "SAQ 3 Non-Text Visual Source: European Great-Power Defense Expenditures (1890 vs. 1913)",
+      "text": "Note: Examine the grouped bar chart comparing estimated annual military and naval spending (millions of British pounds sterling equivalent) across six major European powers in 1890 and 1913.",
+      "figureIds": [
+        "eh-fr-short-answer-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short-Answer Questions",
+          "minutes": 39,
+          "calculator": "none",
+          "directions": "Answer all three Short-Answer Questions (parts a, b, and c for each) in 39 minutes (13 minutes per question). Use concise, historically specific sentences applying the ACE method (Answer, Cite, Explain).",
+          "items": [
+            {
+              "id": "eh-fr-short-answer-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH",
+                "EH.3.BALANCE_OF_POWER_DIPLOMACY"
+              ],
+              "prompt": "Using the two secondary-source excerpts on England's Glorious Revolution (1688) and your knowledge of seventeenth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major difference between Macaulay's and Historian B's interpretations of the Glorious Revolution.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Macaulay presents 1688 as a peaceful domestic victory for constitutional liberty and Parliamentary supremacy over absolutism, whereas Historian B frames it as a Dutch-led military intervention driven by balance-of-power war against Louis XIV that yielded an oligarchic settlement and harsh Irish repression."
+                    }
+                  ],
+                  "answer": "Macaulay interprets 1688 as a bloodless domestic triumph establishing Parliamentary liberty and secure property under law, whereas Historian B emphasizes William of Orange's foreign anti-French military aims and notes that the settlement preserved narrow landed oligarchy while worsening repression in Ireland.",
+                  "steps": [
+                    "Summarize Macaulay's Whig constitutional-triumph view.",
+                    "Directly contrast it with Historian B's geopolitical and social-exclusion critique."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE specific piece of historical evidence from 1688 to 1701 that supports Macaulay's interpretation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains a concrete constitutional safeguard—such as the 1689 Bill of Rights (barring royal taxation or standing armies without Parliament's consent and protecting Parliamentary free speech), the 1689 Toleration Act granting worship freedom to Protestant Dissenters, the 1694 Triennial Act ensuring regular parliaments, or the 1701 Act of Settlement guaranteeing judicial independence."
+                    }
+                  ],
+                  "answer": "The English Bill of Rights of 1689 directly supports Macaulay: accepted by William III and Mary II, it outlawed suspending laws, levying crown taxes, or keeping peacetime standing armies without Parliament's consent, embedding durable constitutional limits on the monarchy.",
+                  "steps": [
+                    "Name a specific 1689–1701 statute (Bill of Rights, Toleration Act, Triennial Act, or Act of Settlement).",
+                    "Explain how it locked in Parliamentary supremacy or legal liberty."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE specific piece of historical evidence from 1688 to 1713 that supports Historian B's interpretation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains concrete evidence supporting Historian B—such as William III immediately bringing Britain into the Nine Years' War (League of Augsburg) and War of the Spanish Succession against Louis XIV, William's bloody 1690 Battle of the Boyne victory followed by harsh anti-Catholic Penal Laws in Ireland, or narrow property qualifications restricting voting to wealthy Protestant landowners."
+                    }
+                  ],
+                  "answer": "After taking the English throne, William III immediately committed British troops and Bank of England credit to the Nine Years' War against Louis XIV, while crushing James II's Irish Catholic supporters at the Battle of the Boyne (1690) and imposing severe Penal Laws stripping Irish Catholics of land and civil rights—confirming Historian B's critique.",
+                  "steps": [
+                    "Cite either Britain's immediate entry into anti-Louis XIV wars OR the Battle of the Boyne and Irish Penal Laws.",
+                    "Connect that evidence explicitly to Historian B's geopolitical or exclusionary claim.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-fr-short-answer-s1"
+            },
+            {
+              "id": "eh-fr-short-answer-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS",
+                "EH.3.ENGLISH_CONSTITUTIONALISM_DUTCH"
+              ],
+              "prompt": "Using the excerpt from John Locke's A Letter Concerning Toleration (1689) and your knowledge of seventeenth- and eighteenth-century European intellectual history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe John Locke's main argument in the excerpt regarding the proper boundary between government authority and religious belief.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Locke restricts civil government solely to protecting outward secular interests (life, liberty, health, and property) and insists magistrates have no legitimate power over souls because coercive force cannot produce sincere inward faith."
+                    }
+                  ],
+                  "answer": "Locke argues that civil government exists solely to safeguard outward material interests—life, liberty, health, and property—and must not coerce religious belief because outward force can never create genuine inward persuasion of the mind.",
+                  "steps": [
+                    "Identify the limited domain of the civil magistrate (outward civil interests).",
+                    "Explain why Locke rejects religious coercion (faith requires inward persuasion)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE historical reason why Locke excluded Catholics ('service of a foreign prince') and atheists from his framework of toleration in 1689.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains either: (1) writing immediately after Catholic King James II's attempt to subvert Parliament and Louis XIV's 1685 Revocation of the Edict of Nantes, Locke feared Catholic allegiance to a foreign pope or Catholic absolutist king threatened Protestant constitutional liberty; OR (2) in seventeenth-century legal culture, oaths sworn before God bound contracts and courts, so Locke assumed atheists could not be trusted to keep civil oaths."
+                    }
+                  ],
+                  "answer": "Writing right after Louis XIV revoked the Edict of Nantes (1685) and Catholic King James II challenged Parliament, Locke feared Catholics owed higher political obedience to the pope or foreign absolutist crowns, and he excluded atheists because seventeenth-century courts relied on sacred oaths before God to bind civic trust.",
+                  "steps": [
+                    "Link the exclusion of Catholics to 1680s fears of papal/Louis XIV/James II absolutism, OR link atheists to sacred civic oaths.",
+                    "Anchor the reasoning firmly in the late seventeenth-century historical situation."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way later eighteenth-century Enlightenment writers or rulers broadened religious toleration beyond Locke's 1689 boundaries.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains a concrete eighteenth-century expansion—such as Voltaire's Treatise on Toleration (1763) defending universal brotherhood across faiths, Emperor Joseph II's 1781–1782 Patents of Toleration extending civil rights to Protestants, Orthodox Christians, and Jews in Austria, Frederick II welcoming Catholics and Jews in Prussia, OR the 1789 French Declaration and 1791 emancipation granting full citizenship to French Protestants and Jews."
+                    }
+                  ],
+                  "answer": "Later eighteenth-century reformers pushed past Locke's confessional boundaries: Voltaire's Treatise on Toleration (1763) argued for universal human brotherhood, Habsburg Emperor Joseph II extended civil toleration to Protestants, Orthodox subjects, and Jews in 1781–1782, and the French National Assembly emancipated Protestants and Jews as equal citizens by 1791.",
+                  "steps": [
+                    "Cite a named eighteenth-century thinker, ruler, or decree (Voltaire, Joseph II, Frederick II, or French Revolution).",
+                    "Explain explicitly how it went wider than Locke's Protestant-only civil toleration.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-fr-short-answer-s2"
+            },
+            {
+              "id": "eh-fr-short-answer-fr3",
+              "type": "SAQ",
+              "topics": [
+                "EH.7.NEW_IMPERIALISM_CONSEQUENCES",
+                "EH.8.WWI_VERSAILLES_RUSSIAN_REVOLUTION"
+              ],
+              "prompt": "Using the grouped bar chart showing defense expenditures of six European Great Powers in 1890 and 1913 and your knowledge of late nineteenth- and early twentieth-century European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major comparative pattern shown in the chart between 1890 and 1913, citing exact spending figures from at least two powers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies a steep, continent-wide arms race across all six Great Powers—citing exact spending jumps such as Germany nearly quadrupling from £28M to £111M (overtaking every rival), Russia more than tripling from £29M to £92M, Britain rising from £31M to £77M, and France doubling from £37M to £74M."
+                    }
+                  ],
+                  "answer": "Every European Great Power roughly doubled—and four more than doubled—defense spending between 1890 and 1913, led by Germany nearly quadrupling outlays from £28M to £111M and Russia more than tripling spending from £29M to £92M—driving matching surges in Britain (£31M to £77M) and France (£37M to £74M).",
+                  "steps": [
+                    "Identify the rapid across-the-board escalation (arms race).",
+                    "Cite exact 1890 and 1913 values for at least two named powers."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE strategic or diplomatic cause of the sharp escalation in German (£28M to £111M) and British (£31M to £77M) defense spending between 1890 and 1913.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains the Anglo-German naval race triggered by Kaiser Wilhelm II's Weltpolitik and Admiral Tirpitz's Naval Laws (1898/1900) building dreadnought battleships—forcing Britain to spend heavily to defend its Two-Power naval standard—OR Germany's parallel land-army buildup facing the 1894 Franco-Russian Alliance."
+                    }
+                  ],
+                  "answer": "Under Kaiser Wilhelm II's Weltpolitik and Admiral Tirpitz's Fleet Laws (1898–1900), Germany built a modern High Seas Fleet of dreadnought battleships to challenge British maritime supremacy while also expanding its land army against the Franco-Russian Alliance, compelling Britain to accelerate HMS Dreadnought construction.",
+                  "steps": [
+                    "Name the Anglo-German dreadnought naval race (Tirpitz Fleet Laws) or two-front Franco-Russian encirclement.",
+                    "Connect it directly to the spending spike in Germany and Britain."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the militarization reflected in the chart directly contributed to the outbreak and scale of World War I in July–August 1914.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that massive standing armies, conscription reserves, and rigid railway mobilization schedules (notably Germany's Schlieffen Plan and Russia's full mobilization) turned the localized Austro-Serbian crisis after Sarajevo into an unstoppable chain reaction—because generals warned leaders that delaying mobilization even by days meant national defeat."
+                    }
+                  ],
+                  "answer": "Enormous conscript armies tied to rigid railway mobilization timetables—above all Germany's Schlieffen Plan requiring an immediate strike through Belgium against France before Russia completed mobilization—left statesmen almost no room to pause diplomacy after the Sarajevo assassination, converting a Balkan crisis into continental total war.",
+                  "steps": [
+                    "Link massive pre-1914 military outlays to rigid mobilization timetables (Schlieffen Plan / Russian mobilization).",
+                    "Explain how military imperatives overrode diplomatic de-escalation in July 1914.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-fr-short-answer-s3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

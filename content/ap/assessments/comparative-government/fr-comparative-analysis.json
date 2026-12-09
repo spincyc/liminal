@@ -1,0 +1,288 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-comparative-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Comparative Analysis (COMP)",
+  "author": "cgov-fr-author",
+  "directions": "This workshop contains 3 Comparative Analysis (COMP) free-response questions (5 raw points each, 20 minutes per question, 60 minutes total) pairing all six core course countries (China vs. Iran, Nigeria vs. Russia, and UK vs. Mexico). No calculator is permitted. Always write explicit comparative bridges linking both countries directly—never two disconnected country summaries. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer all three Comparative Analysis questions (5 points each; suggested pace 20 minutes per question). Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-fr-comparative-analysis-fr1",
+              "type": "COMP",
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM",
+                "CGOV.2.EXECUTIVE_AUTHORITY_TERM_LIMITS",
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT"
+              ],
+              "prompt": "Authoritarian regimes rely on different ideological foundations and institutional architectures to preserve political control. Compare regime authority and institutional decision-making in China and Iran.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define authoritarianism.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines authoritarianism accurately as a regime type in which political power is concentrated in unelected or unaccountable leaders/institutions, with tightly restricted political competition, weak institutional checks, and limited civil liberties."
+                    }
+                  ],
+                  "answer": "Authoritarianism is a political regime characterized by concentrated executive or ruling-group authority, limited or non-competitive political pluralism, weak independent judicial/legislative checks, and restricted civil liberties.",
+                  "steps": [
+                    "Capture concentrated power, restricted competition/pluralism, and weak checks/civil liberties."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe how supreme political authority is institutionalized and legitimized in China.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes China's secular CCP single-party state centered in the General Secretary / Politburo Standing Committee (parallel party-state hierarchy, nomenklatura, CMC military control, indirect NPC) legitimized primarily through Marxist-Leninist/socialist ideology, nationalism, and economic performance legitimacy."
+                    }
+                  ],
+                  "answer": "China is a secular single-party state where supreme authority rests in the CCP General Secretary and Politburo Standing Committee above formal state organs (State Council and indirectly elected NPC). The CCP sustains authority through nomenklatura control, party command of the PLA, nationalism, and post-1978 economic performance legitimacy.",
+                  "steps": [
+                    "Name CCP General Secretary / Politburo Standing Committee, indirect NPC, and performance/nationalist legitimacy."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how supreme political authority is institutionalized and legitimized in Iran.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Iran's theocratic hybrid republic anchored in the unelected life-term Supreme Leader (velayat-e faqih), Guardian Council vetting/veto, and IRGC/judiciary oversight alongside directly elected republican offices (President and 290-seat Majles), legitimized through Shia Islamic doctrine and vetted elections."
+                    }
+                  ],
+                  "answer": "Iran is a theocratic republic where ultimate sovereignty rests in the unelected Supreme Leader (selected for life by the vetted Assembly of Experts) under Shia jurist guardianship (velayat-e faqih), backed by the Guardian Council and IRGC. Alongside clerical institutions sit directly elected—but Guardian-Council-vetted—republican offices: the President and the 290-seat Majles.",
+                  "steps": [
+                    "Name Supreme Leader, velayat-e faqih, Guardian Council, and directly elected vetted President/Majles."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one direct difference in how popular elections operate in China compared with Iran.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States an explicit direct contrast: Iran holds competitive direct popular elections for national executive (President) and legislative (Majles) offices—albeit filtered by Guardian Council vetting among rival principlist/reformist factions—whereas China holds NO direct competitive national ballots for President or NPC, confining direct voting strictly to non-partisan local grassroots committees under CCP monopoly."
+                    }
+                  ],
+                  "answer": "Whereas Iran holds direct national popular elections for both its President and 290-seat Majles—allowing voters to choose among Guardian-Council-vetted conservative and reformist contenders—China prohibits direct national competitive elections altogether, selecting the NPC indirectly and keeping national leadership strictly inside the single-party CCP.",
+                  "steps": [
+                    "Write an explicit side-by-side contrast contrasting Iran's direct vetted national elections with China's indirect single-party system."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one similarity in how both China and Iran limit independent political opposition.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete shared mechanism clearly applied to both countries—e.g., both regimes subordinate their judiciaries to political/clerical leadership ('rule by law'), enforce heavy digital/media censorship (China's Great Firewall; Iran's internet throttling and state broadcasting), and prevent autonomous national opposition parties from contesting power."
+                    }
+                  ],
+                  "answer": "Both China and Iran prevent autonomous political opposition by subordinating courts to regime leadership and enforcing tight digital and media censorship—Beijing via the Great Firewall and CCP platform monitoring, and Tehran via state broadcasting monopoly, internet throttling, and security arrests during protests.",
+                  "steps": [
+                    "Identify a shared mechanism (censorship, subordinate courts, or party/civil-society restrictions) backed by concrete specifics from BOTH China and Iran."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-fr-comparative-analysis-fr2",
+              "type": "COMP",
+              "topics": [
+                "CGOV.5.TRADE_RENTIER_RESOURCE_CURSE",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION",
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ],
+              "prompt": "Hydrocarbon wealth shapes fiscal stability, federalism, and governance quality across major energy exporters. Compare the political-economy effects of oil and gas dependence in Nigeria and Russia.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define a rentier state.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines a rentier state accurately as a state that derives a substantial portion of its national government revenue from external rents—typically exporting natural resources such as oil or natural gas—rather than broad domestic taxation of citizens."
+                    }
+                  ],
+                  "answer": "A rentier state is a country whose government obtains a large share of central fiscal revenue from external rents—most commonly crude-oil and natural-gas exports—rather than taxing domestic economic activity broadly.",
+                  "steps": [
+                    "Specify heavy dependence on external commodity/export rents over broad domestic taxation."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe how oil dependence shapes fiscal governance and regional politics in Nigeria.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Nigeria's heavy reliance on crude oil via NNPC for central revenue and foreign exchange, federal revenue sharing across 36 states, prebendalism/corruption, fuel-subsidy disputes, and Niger Delta environmental and resource-allocation grievances."
+                    }
+                  ],
+                  "answer": "Nigeria derives the majority of its central budget and foreign exchange from crude-oil exports managed through NNPC, redistributing oil accounts from Abuja to 36 states. This fuels intense federal-state revenue disputes (especially in the polluted Niger Delta), widespread prebendal patronage, and sharp public protests whenever fuel subsidies are cut during fiscal crunches.",
+                  "steps": [
+                    "Include NNPC/oil budget reliance, 36-state federal transfers, Niger Delta conflict, and prebendalism/subsidies."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how oil and natural gas dependence shapes state capitalism and foreign vulnerability in Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Russia's state-capitalist control over energy giants (Gazprom, Rosneft), reliance on hydrocarbon revenues (~35–40% of central revenue) to finance state budgets and social stability, and acute exposure to global oil/gas price swings and multilateral sanctions."
+                    }
+                  ],
+                  "answer": "In Russia, post-2000 state capitalism consolidated strategic oil and gas giants such as Rosneft and Gazprom under Kremlin-aligned leadership. Hydrocarbon export rents finance a major share of federal budgets, security agencies, and pensions, yet expose Russia to global commodity swings and Western energy/financial sanctions.",
+                  "steps": [
+                    "Include Gazprom/Rosneft state capitalism, budget reliance, and price/sanctions vulnerability."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one direct similarity in how hydrocarbon rents affect governance quality in Nigeria and Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States an explicit direct similarity linking both countries: in both Nigeria and Russia, concentrated state-controlled oil and gas rents foster entrenched corruption/patronage networks (prebendalism in Nigeria; Kremlin-linked oligarchs/siloviki in Russia) and hinder non-oil industrial diversification (Dutch disease) while exposing public budgets to commodity price shocks."
+                    }
+                  ],
+                  "answer": "In both Nigeria and Russia, concentrated hydrocarbon rents flowing through state energy firms fuel deep patronage and corruption—prebendal elite networks in Nigeria and Kremlin-aligned oligarchs and siloviki in Russia—while leaving central budgets vulnerable to sharp oil-price drops and crowding out non-oil manufacturing.",
+                  "steps": [
+                    "Link both countries explicitly on a shared governance mechanism (corruption/patronage, Dutch disease, or fiscal volatility)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one direct difference in how domestic political institutions channel public discontent over economic or energy shocks in Nigeria compared with Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States an explicit direct contrast: as an electoral democracy, Nigeria channels public economic anger into competitive multiparty elections (even unseating incumbents like 2015), vocal independent unions (NLC strikes), and open press debate, whereas authoritarian Russia suppresses autonomous protests, censors independent media, and insulates Kremlin leadership from competitive electoral ouster."
+                    }
+                  ],
+                  "answer": "When energy shocks or inflation squeeze households, Nigeria's competitive electoral democracy allows citizens to organize nationwide NLC union strikes, criticize leaders in independent media, and vote out incumbent parties (as in 2015), whereas Russia's authoritarian regime uses media control, 'foreign agent' laws, and policing to suppress independent protests and prevent competitive electoral turnover.",
+                  "steps": [
+                    "Contrast democratic electoral/union channels in Nigeria directly with authoritarian media/policing suppression in Russia."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-fr-comparative-analysis-fr3",
+              "type": "COMP",
+              "topics": [
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION",
+                "CGOV.5.SOCIAL_WELFARE_ENVIRONMENTAL_POLICY"
+              ],
+              "prompt": "Democratic states use contrasting territorial and institutional strategies to accommodate distinct regional, ethnic, or national identities. Compare how the United Kingdom and Mexico manage regional and identity cleavages.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define a social cleavage.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines a social cleavage accurately as a deep, persistent division within society—based on ethnicity, religion, language, region, or socioeconomic class—that shapes political identities, group loyalties, and party or policy competition."
+                    }
+                  ],
+                  "answer": "A social cleavage is a durable division within a population—rooted in ethnicity, religion, language, region, or class—that organizes political identities, interests, and competition.",
+                  "steps": [
+                    "State durable societal division (identity/class/region) that shapes political behavior."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe one major regional or identity cleavage in the United Kingdom and the primary institutional strategy Westminster used to address it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes UK multinational cleavages (Scotland, Wales, Northern Ireland unionist/nationalist divides) AND asymmetric devolution (Scottish Parliament, Welsh Senedd, Northern Ireland Stormont power-sharing under the 1998 Good Friday Agreement) while retaining Westminster parliamentary sovereignty."
+                    }
+                  ],
+                  "answer": "The United Kingdom encompasses distinct national identities in Scotland, Wales, and Northern Ireland (where sectarian unionist-nationalist divisions drove decades of conflict). Westminster responded through asymmetric devolution in the late 1990s—creating the Scottish Parliament, Welsh Senedd, and Northern Ireland's consociational power-sharing Assembly under the Good Friday Agreement.",
+                  "steps": [
+                    "Identify UK multinational/sectarian cleavages + asymmetric devolution and Stormont power-sharing."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe one major regional or identity cleavage in Mexico and one policy or institutional strategy the Mexican state has used to address it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Mexico's north-south regional/socioeconomic and indigenous-mestizo cleavage (e.g., marginalized indigenous communities in Chiapas/Oaxaca vs. industrialized north) AND a concrete Mexican state response (federalism with 31 states, targeted conditional cash transfers/social-welfare programs, constitutional recognition of indigenous rights/customary local governance usos y costumbres, or southern infrastructure investment)."
+                    }
+                  ],
+                  "answer": "Mexico faces a sharp north-south socioeconomic and ethnic cleavage separating wealthier, export-oriented northern industrial states from poorer, heavily indigenous southern states like Chiapas and Oaxaca. The Mexican state combines constitutional federalism (31 states + CDMX) with targeted antipoverty social transfers, constitutional recognition of indigenous local governance (usos y costumbres), and federal regional infrastructure spending.",
+                  "steps": [
+                    "Identify north-south/indigenous cleavage + federal/welfare/indigenous-recognition responses."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one direct difference in the constitutional framework through which the United Kingdom and Mexico divide territorial authority.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States an explicit direct contrast: Mexico operates a formal written federal constitution dividing power across 31 states and CDMX (with a bicameral Senate representing states), whereas the United Kingdom operates an uncodified unitary constitution where regional assemblies exercise devolved powers granted by Westminster statute and legally reversible by Parliament."
+                    }
+                  ],
+                  "answer": "Mexico divides territorial authority through a written federal constitution with 31 constitutionally entrenched states and a federal Senate, whereas the United Kingdom remains a unitary state with an uncodified constitution in which Scottish, Welsh, and Northern Irish powers rest on Westminster devolution statutes rather than constitutional federalism.",
+                  "steps": [
+                    "Write a direct side-by-side constitutional contrast (federal written charter vs. unitary statutory devolution)."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one ongoing limitation or tension in how EITHER the United Kingdom OR Mexico manages its regional cleavages.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete ongoing tension—e.g., in the UK, Brexit deepened territorial friction because Scotland and Northern Ireland voted Remain while Westminster enacted Leave (sparking Scottish independence calls and Irish Sea trade disputes); OR in Mexico, federal fiscal centralization, persistent southern poverty, and cartel insecurity continue to leave indigenous southern regions lagging behind northern manufacturing hubs."
+                    }
+                  ],
+                  "answer": "In the United Kingdom, Brexit exposed the limits of asymmetric devolution: because Westminster holds parliamentary sovereignty over foreign trade, the UK exited the European Union even though clear majorities in Scotland and Northern Ireland voted Remain—fueling recurring Scottish independence pressure and Irish Sea trade tensions.",
+                  "steps": [
+                    "Connect a real ongoing tension (Brexit territorial clash in UK OR persistent fiscal/poverty gaps in Mexico) directly to the territorial framework."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

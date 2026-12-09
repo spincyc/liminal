@@ -1,0 +1,140 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "fr-document-based",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Document-Based Question (DBQ)",
+  "author": "ush-fr-guide-author",
+  "summary": "How to earn up to 7 raw points in 60 minutes on the 7-document DBQ: disciplined 15-minute packet grouping, analytical document weaving, HIPP sourcing on 2+ documents, concrete outside evidence, and authentic complexity.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "ush-fr-document-based-g1",
+      "alt": "Four-stage workflow diagram for the 7-point DBQ across 60 minutes: Minutes 0-15 Read and Group all 7 documents noting HIPP cues and 2-3 themes; Minutes 15-23 Intro with Contextualization (1 pt) and Thesis (1 pt); Minutes 23-52 Body paragraphs integrating 4+ docs (2 pts), Outside Evidence (1 pt), and HIPP on 2+ docs (1 pt); Minutes 52-60 Audit for Complexity (1 pt) and rubric check.",
+      "caption": "60-minute pacing and rubric workflow for the 7-document AP® U.S. History DBQ."
+    }
+  ],
+  "sections": [
+    {
+      "id": "dbq-workflow",
+      "title": "The 60-minute DBQ workflow and 7-point rubric",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 4 carries 25% of your entire AP® U.S. History exam score—the single highest-weighted prompt in Section II. You receive 60 minutes (including a recommended 15-minute reading period) to synthesize a 7-document historical packet—always containing at least one visual or quantitative source—into a cohesive argument."
+        },
+        {
+          "type": "figure",
+          "id": "ush-fr-document-based-g1"
+        },
+        {
+          "type": "table",
+          "caption": "All 7 atomic 1-point DBQ rubric rows and execution targets.",
+          "head": [
+            "Row",
+            "Pts",
+            "Rubric skill tested",
+            "Safe practice target"
+          ],
+          "rows": [
+            [
+              "1. Thesis",
+              "1",
+              "Historically defensible claim + line of reasoning",
+              "2 crisp sentences in Intro weighing extent/categories"
+            ],
+            [
+              "2. Context",
+              "1",
+              "Broader historical developments tied to prompt",
+              "3–4 specific sentences opening Intro before thesis"
+            ],
+            [
+              "3. Doc Description",
+              "1",
+              "Accurately describe content of at least 3 docs",
+              "Aim to integrate 6 or all 7 documents accurately"
+            ],
+            [
+              "4. Doc Argument",
+              "1",
+              "Use at least 4 docs to support an argument",
+              "Group docs thematically (never Doc 1, Doc 2, Doc 3...)"
+            ],
+            [
+              "5. Outside Evidence",
+              "1",
+              "1+ concrete fact beyond the packet supporting claim",
+              "Include 2 distinct named facts (e.g., statute/case/event)"
+            ],
+            [
+              "6. Sourcing (HIPP)",
+              "1",
+              "Explain HIPP relevance to argument on 2+ docs",
+              "Attempt HIPP on 3–4 docs for a solid safety buffer"
+            ],
+            [
+              "7. Complexity",
+              "1",
+              "Nuanced corroboration, counterargument, or 7 docs / 4 HIPP",
+              "Pair corroborating/clashing docs & qualify limits"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "reading-and-traps",
+      "title": "15-minute reading strategy and common DBQ traps",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–2: Dissect the prompt's exact dates, geographic scope, and reasoning skill (Causation, Comparison, or CCOT). Jot down 2–3 outside facts that immediately come to mind before reading.",
+            "Minutes 2–12: Read Documents 1–7 briskly. Next to each document, jot 5 words for its main claim plus one HIPP letter ('A: election swing voters', 'H: 1933 25% jobless').",
+            "Minutes 12–15: Sort the 7 documents into 2 or 3 thematic analytical buckets (including one bucket that qualifies or complicates your main claim), place your 2 outside facts, and draft your thesis."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing a 'laundry-list' essay that summarizes Document 1 in paragraph 1, Document 2 in paragraph 2, and so on without grouping or argument.",
+          "fix": "Organize every body paragraph around an analytical claim ('Judicial rulings initially restrained federal labor rules before reversing sharply in 1937') and weave 2–3 documents into conversation inside each paragraph."
+        },
+        {
+          "type": "trap",
+          "text": "Naming an author's identity ('Doc 3 was written by a Southern senator') without explaining HOW that point of view shapes the document's meaning for your argument.",
+          "fix": "Complete the HIPP bridge with 'which explains why...': 'Speaking as a South Carolina planter facing free-state California's entry (POV/Situation), Calhoun rejected compromise outright to rally Southern resistance—demonstrating how territorial balance felt existential to slaveholders.'"
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take DBQ workshop set (2 DBQs, 120 min)",
+              "ref": "test:fr-document-based"
+            },
+            {
+              "label": "DBQ workshop answer key",
+              "ref": "key:fr-document-based"
+            },
+            {
+              "label": "LEQ workshop guide",
+              "ref": "guide:fr-long-essay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

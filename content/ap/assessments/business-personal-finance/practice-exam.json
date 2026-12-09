@@ -1,0 +1,1832 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A",
+  "author": "bpf-author",
+  "directions": "This full-length practice exam follows the May 2027 AP® Business with Personal Finance Exam format (Units 1–4 assessed; Unit 5 is optional enrichment and is not tested here). Section I contains 60 set-based four-choice multiple-choice questions in 70 minutes (60% exam weight). Section II contains 4 free-response questions in 90 minutes (40% exam weight): 1 Business Canvas Validation prompt (10 Liminal raw points, ~25 minutes) and 3 Business and Personal Finance Case Analysis prompts (8 Liminal raw points each, ~21–22 minutes each). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted on both sections; no formula sheet is supplied. Liminal's sample Business Canvas prompts are for practice only and do not replace a student's own course-completed Business Canvas Project. Record raw points only; they are practice tallies and do not convert to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-pe-f1",
+      "alt": "Monthly break-even coordinate graph for BreezeLine Portable Fans with Monthly Units Sold from 0 to 1400 on the horizontal axis and Dollars from $0 to $70k on the vertical axis. A dashed Fixed Cost line sits at $24,000, a dashed Total Cost line rises from (0, $24,000) to (1400, $52,000), and a solid Total Revenue line rises from (0, $0) to (1400, $70,000), intersecting at the break-even point (800, $40,000).",
+      "caption": "BreezeLine Portable Fans monthly revenue and total cost break-even graph."
+    },
+    {
+      "id": "bpf-pe-f2",
+      "alt": "Grouped vertical bar chart for CloudQuill Note App comparing CAC and LTV in dollars from $0 to $280 across three channels: Campus Ambassadors (CAC $25, LTV $175), Paid Search (CAC $60, LTV $240), and Podcast Sponsorships (CAC $95, LTV $190).",
+      "caption": "CloudQuill Note App customer acquisition cost and lifetime value by channel."
+    },
+    {
+      "id": "bpf-pe-f3",
+      "alt": "Vertical bar chart showing Jordan's monthly budget allocation of $4,800 net income with Monthly Dollars from $0 to $1,600 on the vertical axis: Housing $1,440, Food & Transit $960, Debt Payments $720, Utilities & Personal $720, and Savings $960.",
+      "caption": "Jordan's monthly allocation of $4,800 net after-tax income."
+    },
+    {
+      "id": "bpf-pe-f4",
+      "alt": "Inventory sawtooth line graph for SummitPack Trail Backpacks over Days 0 to 24 with Inventory (units) from 0 to 600 on the vertical axis. Starting at 500 units, stock drops at 25 units/day, crossing the dashed Reorder Point at 200 units (Order on Day 12), touching the shaded 50-unit safety stock band on Day 18, and jumping by 450 units back to 500.",
+      "caption": "SummitPack Trail Backpacks daily inventory cycle and reorder point."
+    },
+    {
+      "id": "bpf-pe-f5",
+      "alt": "Nine-block Business Model Canvas diagram for ReCycle Campus Bike-Share showing Key Partners (university transit office, local bike mechanics, smart-lock vendor), Key Activities (dock rebalancing, upkeep, app support), Key Resources (120 bikes, 6 solar smart-docks, billing app), Value Propositions (guaranteed 3-min ride, no lock/repair hassles, $18/mo student pass), Customer Relationships (in-app support, semester discount), Channels (orientation fairs, dock QR signs), Customer Segments (off-campus undergrads, graduate TAs), Cost Structure ($4,200/mo fixed; $3/member/mo variable), and Revenue Streams ($18/mo pass targeting 400 members; $3 guest unlocks estimated $600/mo).",
+      "caption": "Sample Business Model Canvas for ReCycle Campus Bike-Share (Question 1)."
+    },
+    {
+      "id": "bpf-pe-f6",
+      "alt": "Bar chart comparing total interest paid on Apex Print Co.'s $40,000 equipment loan with vertical axis from $0 to $12,000: Option A (48 months, 7.2% APR, $961.57/mo) at $6,155 total interest, and Option B (72 months, 7.8% APR, $697.43/mo) at $10,215 total interest.",
+      "caption": "Apex Print Co. $40,000 commercial printer loan interest comparison (Question 3)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-pe-s1",
+      "title": "BreezeLine Portable Fans — Monthly Break-Even Exhibit",
+      "text": "BreezeLine designs USB-rechargeable misting fans for outdoor concerts and summer sports. Each fan sells for $50 with $20 variable production and shipping costs and $24,000 in monthly fixed overhead.",
+      "figureIds": [
+        "bpf-pe-f1"
+      ]
+    },
+    {
+      "id": "bpf-pe-s2",
+      "title": "HarborLeaf Tea Co. — Business Structure & Ethics Brief",
+      "text": "Three founders operate HarborLeaf Tea Co., blending loose-leaf teas for regional cafes. They are converting from an informal partnership into a formal entity while evaluating whether to keep buying cheaper tea leaves from a broker accused of unsafe farm labor practices.\n\n| Feature | General Partnership | Multi-Member LLC | C-Corporation |\n| --- | --- | --- | --- |\n| Owner personal asset shield | None | Yes | Yes |\n| Federal income taxation | Pass-through | Pass-through (default) | Corporate + dividend tax |\n| Institutional VC preferred equity | Not supported | Rarely used | Standard |"
+    },
+    {
+      "id": "bpf-pe-s3",
+      "title": "MetroTutor Online — Market Sizing & Competitor Audit",
+      "text": "MetroTutor is testing a live algebra tutoring subscription at $120/year. The founding team pulled state enrollment statistics and ran 300 parent interviews across suburban high schools:\n\n| Sizing Layer | Estimate |\n| --- | --- |\n| State high-school students enrolled in Algebra 1 or 2 (TAM base) | 80,000 students |\n| Share whose families pay for supplemental math support (SAM filter) | 25% |\n| Realistic Year 1 capture rate (SOM) | 10% |\n| Annual subscription price per student | $120 |"
+    },
+    {
+      "id": "bpf-pe-s4",
+      "title": "GreenStitch Uniform Rental — Business Model Canvas Excerpt",
+      "text": "GreenStitch rents flame-resistant work uniforms to independent auto-repair shops under a recurring monthly laundry-and-replacement contract:\n\n| Canvas Block | GreenStitch Entry |\n| --- | --- |\n| Value Proposition | Weekly pickup, industrial wash, and free tear replacement for $32/uniform/month |\n| Key Partners | Regional industrial laundromat, uniform textile mill |\n| Cost Structure | $15,000/month fixed (vans, sales, software); $12/uniform/month variable (washing, repairs) |\n| Customer Segments | Independent repair garages employing 5–25 mechanics |"
+    },
+    {
+      "id": "bpf-pe-s5",
+      "title": "CloudQuill Note App — Channel Acquisition Economics",
+      "text": "CloudQuill offers a $15/month student note-organization subscription carrying an 80% gross profit margin ($12 gross profit per subscriber per month). Marketing compared CAC and lifetime gross profit (LTV) across three channels.",
+      "figureIds": [
+        "bpf-pe-f2"
+      ]
+    },
+    {
+      "id": "bpf-pe-s6",
+      "title": "AlpineTrek Hydration Packs — Pricing & Margin Analysis",
+      "text": "AlpineTrek produces lightweight trail-running hydration packs at $45 direct unit cost and currently sells them direct-to-consumer for $75. A rival recently introduced a comparable pack at $68, prompting AlpineTrek's marketing director to test a 10% price cut (to $67.50) versus emphasizing its lifetime bladder-replacement guarantee."
+    },
+    {
+      "id": "bpf-pe-s7",
+      "title": "SunCrest Home Espresso — Distribution & Product Life Cycle",
+      "text": "SunCrest sells countertop espresso machines currently entering the Maturity stage of their product life cycle. Management compares selling direct online versus through regional kitchenware retailers:\n\n| Per-Unit Channel Line | Direct Website | Kitchenware Wholesale |\n| --- | --- | --- |\n| Price received by SunCrest | $220 | $140 |\n| Manufacturing COGS | $90 | $90 |\n| Shipping, payment & handling | $20 | $6 |"
+    },
+    {
+      "id": "bpf-pe-s8",
+      "title": "PulseWear Running Socks — Segmentation & Digital Funnel",
+      "text": "PulseWear targets marathon trainees who buy blister-free compression socks every 3 months and follow endurance-running podcasts. Its latest social campaign delivered 50,000 ad impressions for $1,800 total spend, achieving a 3.0% click-through rate and a 4.0% checkout conversion rate."
+    },
+    {
+      "id": "bpf-pe-s9",
+      "title": "Jordan's Monthly Net Income Budget & Savings Plan",
+      "text": "Jordan brings home $4,800/month in net after-tax pay and allocates every dollar across five categories shown in the bar chart. Separately, Jordan invests a $6,000 cash bonus into a 5-year certificate of deposit earning 4.0% APR compounded quarterly.",
+      "figureIds": [
+        "bpf-pe-f3"
+      ]
+    },
+    {
+      "id": "bpf-pe-s10",
+      "title": "Sam's Revolving Credit & Student Loan Profile",
+      "text": "Sam holds one credit card with a $10,000 credit limit, a $4,200 carried balance, and an 18.0% APR compounded monthly (1.5% monthly periodic rate). Sam also carries a $9,000 student loan at 5.5% APR and a $3,500 personal loan at 11.0% APR, and can afford $250/month extra above all minimum payments."
+    },
+    {
+      "id": "bpf-pe-s11",
+      "title": "BlueRidge Roastery — Income Statement & Balance Sheet",
+      "text": "Review BlueRidge Roastery's year-end financial statements:\n\n| Income Statement | Amount ($) | Balance Sheet | Amount ($) |\n| --- | --- | --- | --- |\n| Revenue | $600,000 | Cash | $45,000 |\n| Cost of Goods Sold | $330,000 | Accounts Receivable | $55,000 |\n| Operating Expenses (incl. $22,000 depr.) | $174,000 | Inventory | $60,000 |\n| Interest Expense | $18,000 | Roasting Equipment (net) | $240,000 |\n| Income Tax Expense | $18,000 | Accounts Payable | $50,000 |\n| | | Short-Term Credit Line | $30,000 |\n| | | Long-Term SBA Loan | $120,000 |"
+    },
+    {
+      "id": "bpf-pe-s12",
+      "title": "BlueRidge Roastery — Annual Cash-Flow Changes",
+      "text": "Over the fiscal year summarized in the prior statements, BlueRidge Roastery recorded $60,000 in Net Income and $22,000 in non-cash depreciation. During the same year, Accounts Receivable rose by $18,000, Inventory rose by $12,000, and Accounts Payable rose by $8,000."
+    },
+    {
+      "id": "bpf-pe-s13",
+      "title": "CinderBlock Craft Furniture — Equipment ROI & Equity Offer",
+      "text": "CinderBlock is evaluating a $60,000 CNC woodworking router projected to generate $78,000 in cumulative net operating cash inflows over three years. To fund expansion without bank debt, an angel investor also offers $80,000 cash in exchange for a 20% common-equity ownership stake."
+    },
+    {
+      "id": "bpf-pe-s14",
+      "title": "SummitPack Trail Backpacks — Inventory Management Chart",
+      "text": "SummitPack sells 25 canvas trail backpacks per day. Its sewn-shell supplier requires a 6-day shipping lead time, and management holds 50 backpacks as safety stock. Last year's COGS totaled $360,000 on average inventory of $45,000.",
+      "figureIds": [
+        "bpf-pe-f4"
+      ]
+    },
+    {
+      "id": "bpf-pe-s15",
+      "title": "Oakwood Packaging — Sequential Box-Folding Line",
+      "text": "Oakwood manufactures custom shipping cartons across four sequential workstations operating one 8-hour shift daily:\n\n| Workstation | Maximum Hourly Capacity (boxes/hr) |\n| --- | --- |\n| 1. Die Cutting | 120 |\n| 2. Creasing & Folding | 90 |\n| 3. Gluing & Sealing | 75 |\n| 4. Pallet Stacking | 100 |\n\nDuring a recent 1,500-box rush order, 4.0% of boxes failed glue-seam inspection and cost $3.00 each to rework."
+    },
+    {
+      "id": "bpf-pe-s16",
+      "title": "VistaCare Dental Clinics — Operations, HR & Risk Summary",
+      "text": "VistaCare manages 4 suburban dental offices employing 40 hygienists and assistants. Over the past 12 months, 8 clinical staff departed (costing $5,500 each to recruit and train replacements). Meanwhile, patient scheduling wait times grew from 6 days to 19 days, and all four clinics share one unbacked-up on-premise patient billing server."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 70,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–D) for each of the 60 questions. Any Only a four-function calculator is permitted (scientific and graphing calculators are not allowed).",
+          "items": [
+            {
+              "id": "bpf-pe-mc01",
+              "prompt": "Using the BreezeLine break-even chart ($50 price, $20 variable cost, $24,000 fixed cost), how many fans must BreezeLine sell per month to earn a target monthly operating profit of $9,000?",
+              "choices": [
+                "660 units",
+                "800 units",
+                "1,100 units",
+                "1,650 units"
+              ],
+              "key": "C",
+              "rationale": "Unit contribution margin = $50 − $20 = $30. Required volume = (Fixed Costs + Target Profit) / CM = ($24,000 + $9,000) / $30 = $33,000 / $30 = 1,100 fans.",
+              "distractorNotes": {
+                "A": "Divides $33,000 (fixed cost plus target profit) by the $50 selling price instead of the $30 unit contribution margin.",
+                "B": "Reports the zero-profit break-even volume ($24,000 / $30) without adding the $9,000 profit target.",
+                "D": "Divides $33,000 by the $20 unit variable cost instead of the $30 unit contribution margin."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-pe-s1"
+            },
+            {
+              "id": "bpf-pe-mc02",
+              "prompt": "If competitive pressure forces BreezeLine to cut its selling price from $50 to $45 while variable cost stays $20 and fixed cost stays $24,000, what is the new monthly break-even quantity?",
+              "choices": [
+                "533 units",
+                "800 units",
+                "880 units",
+                "960 units"
+              ],
+              "key": "D",
+              "rationale": "At $45 price, contribution margin drops from $30 to $25 ($45 − $20). New break-even quantity = $24,000 / $25 = 960 units.",
+              "distractorNotes": {
+                "A": "Divides $24,000 fixed costs by the new $45 price rather than by the $25 contribution margin.",
+                "B": "Assumes break-even volume stays unchanged despite the $5 reduction in unit contribution margin.",
+                "C": "Increases break-even volume by 10% instead of computing $24,000 / ($45 − $20) = 960 units."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-pe-s1"
+            },
+            {
+              "id": "bpf-pe-mc03",
+              "prompt": "On the BreezeLine break-even graph, what happens to the Total Revenue line if BreezeLine introduces a higher-capacity battery edition priced at $60 instead of $50?",
+              "choices": [
+                "The Total Revenue line flattens horizontally once monthly sales cross 800 units",
+                "The Total Revenue line shifts straight up in parallel from $24,000 on the vertical axis",
+                "The Fixed Cost dashed line drops downward proportionally with every extra fan sold",
+                "The Total Revenue line rotates steeper upward from the origin"
+              ],
+              "key": "D",
+              "rationale": "Total Revenue = Price × Quantity passes through (0, 0) with slope equal to Price, so raising price from $50 to $60 pivots the ray steeper upward.",
+              "distractorNotes": {
+                "A": "At a constant $60 selling price, Total Revenue remains a straight upward ray with slope $60 per unit.",
+                "B": "Total Revenue starts at (0, $0) because zero units sold yield zero revenue; higher price increases slope, not y-intercept.",
+                "C": "Fixed costs do not change with selling price; a price increase changes only the Total Revenue slope."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-pe-s1"
+            },
+            {
+              "id": "bpf-pe-mc04",
+              "prompt": "BreezeLine's $24,000 monthly fixed cost includes warehouse rent, engineering salaries, and design-patent amortization. Why do fixed costs create higher operating risk during winter off-season months?",
+              "choices": [
+                "Fixed obligations stay $24,000 even if winter fan sales fall far below 800 units",
+                "Fixed costs rise automatically each time monthly unit sales drop below the break-even threshold",
+                "Variable shipping costs immediately turn into permanent multi-year debt contracts during slow quarters",
+                "Accounting rules prohibit seasonal businesses from holding cash reserves between summer and winter"
+              ],
+              "key": "A",
+              "rationale": "Because fixed costs must be paid regardless of seasonal volume, falling below 800 monthly units produces immediate operating losses that drain cash.",
+              "distractorNotes": {
+                "B": "Total fixed costs stay constant rather than rising when volume drops, though fixed cost per unit rises.",
+                "C": "Variable shipping costs drop to zero when no units ship; fixed leases and salaries are what persist.",
+                "D": "Businesses routinely retain summer cash surpluses specifically to cover winter fixed overhead."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-pe-s1"
+            },
+            {
+              "id": "bpf-pe-mc05",
+              "prompt": "HarborLeaf's three founders want personal asset protection against cafe food-safety lawsuits while keeping simple pass-through taxation because they have no plans to raise outside venture capital. Which structure fits best?",
+              "choices": [
+                "General Partnership",
+                "Multi-Member LLC",
+                "C-Corporation",
+                "Sole Proprietorship"
+              ],
+              "key": "B",
+              "rationale": "A Multi-Member LLC protects the founders' personal assets from business lawsuits while preserving default pass-through taxation without C-Corporation double taxation.",
+              "distractorNotes": {
+                "A": "A general partnership provides pass-through taxation but leaves all three founders exposed to unlimited personal liability.",
+                "C": "A C-Corporation shields personal assets but introduces corporate-level taxation and heavier governance unneeded without VC plans.",
+                "D": "A sole proprietorship cannot have three co-owners and offers zero personal liability protection."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-pe-s2"
+            },
+            {
+              "id": "bpf-pe-mc06",
+              "prompt": "HarborLeaf discovers its low-cost tea broker sources from farms with documented worker-safety violations. Switching to an audited fair-trade cooperative raises tea cost by 8% but protects brand integrity. Which principle best guides a stakeholder-oriented decision?",
+              "choices": [
+                "Dissolve the LLC immediately because ethical sourcing is legally permitted only for nonprofit charities",
+                "Continue buying from the broker secretly while advertising 'ethical craft tea' on retail tins",
+                "Ignore upstream farm labor conditions because legal ethics rules apply solely inside domestic warehouses",
+                "Switch to the audited supplier and communicate transparent sourcing to justify cafe pricing"
+              ],
+              "key": "D",
+              "rationale": "Ethical supply-chain stewardship safeguards workers, honors customer trust, and avoids brand-destroying boycotts, often supporting premium wholesale positioning.",
+              "distractorNotes": {
+                "A": "For-profit LLCs and corporations routinely adopt verified ethical sourcing as a durable competitive differentiator.",
+                "B": "Misleading labeling constitutes deceptive marketing and exposes HarborLeaf to legal penalties and reputational ruin.",
+                "C": "Stakeholder responsibility and brand reputation extend across the entire supply chain, not just local offices."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-pe-s2"
+            },
+            {
+              "id": "bpf-pe-mc07",
+              "prompt": "How does a C-Corporation differ from a General Partnership in ownership continuity if one founder exits or sells their stake?",
+              "choices": [
+                "Corporations have perpetual existence; general partnerships dissolve or reorganize on exit",
+                "A general partnership automatically trades shares on public stock exchanges whenever one founder leaves the firm",
+                "A C-Corporation legally shuts down within 30 days whenever any founding shareholder resigns from management",
+                "Neither structure permits written buyout terms because state law bans ownership transfers before ten years"
+              ],
+              "key": "A",
+              "rationale": "Because a C-Corporation is a separate legal person with transferable shares, it continues seamlessly when owners change, unlike default general partnerships.",
+              "distractorNotes": {
+                "B": "General partnerships cannot list shares on public exchanges; transferable corporate shares enable continuous existence.",
+                "C": "A C-Corporation is an independent legal entity that continues operating regardless of ownership or officer changes.",
+                "D": "Both structures allow buyout agreements, though corporate shares transfer far more seamlessly than partnership interests."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-pe-s2"
+            },
+            {
+              "id": "bpf-pe-mc08",
+              "prompt": "Before finalizing their LLC operating agreement, why should HarborLeaf's three co-founders document profit splits, decision voting rights, and buyout valuation rules in writing?",
+              "choices": [
+                "Federal tax authorities refuse to issue an Employer Identification Number without a 100-page corporate charter",
+                "Clear governance rules prevent deadlocks and costly founder disputes as profits or workloads change",
+                "Writing an operating agreement eliminates all state sales taxes owed on wholesale tea deliveries",
+                "An operating agreement ensures outside banks must issue low-interest startup loans automatically"
+              ],
+              "key": "B",
+              "rationale": "A written operating agreement clarifies capital contributions, voting thresholds, profit allocation, and exit mechanics before high-stakes disagreements arise.",
+              "distractorNotes": {
+                "A": "Obtaining an EIN is straightforward; an operating agreement protects internal governance and founder alignment.",
+                "C": "Internal operating agreements govern ownership and decision rights, not state sales-tax obligations.",
+                "D": "Lenders evaluate cash flow, collateral, and creditworthiness; clean governance helps but never ensures automatic loan approval."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-pe-s2"
+            },
+            {
+              "id": "bpf-pe-mc09",
+              "prompt": "Using MetroTutor's market-sizing table, what is the venture's projected Year 1 Serviceable Obtainable Market (SOM) in annual revenue?",
+              "choices": [
+                "$240,000",
+                "$960,000",
+                "$2,400,000",
+                "$9,600,000"
+              ],
+              "key": "A",
+              "rationale": "SAM = 80,000 × 25% = 20,000 students. SOM = 20,000 × 10% = 2,000 students. Year 1 SOM revenue = 2,000 × $120 = $240,000.",
+              "distractorNotes": {
+                "B": "Applies 10% directly to the entire 80,000-student TAM (8,000 × $120) without applying the 25% SAM filter first.",
+                "C": "Calculates total SAM revenue (20,000 paying math-support families × $120) without applying the 10% Year 1 SOM capture rate.",
+                "D": "Calculates raw TAM revenue (80,000 students × $120) assuming every algebra student in the state subscribes."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-pe-s3"
+            },
+            {
+              "id": "bpf-pe-mc10",
+              "prompt": "In MetroTutor's research plan, 72% of surveyed suburban parents said they 'might try' a $120/year tutoring service, yet none paid a deposit. Why is this an important feasibility caution?",
+              "choices": [
+                "Surveying parents violates market-research ethics because only students may answer pricing questions",
+                "Primary parent interviews are invalid whenever sample size exceeds 100 respondents in one school year",
+                "Secondary enrollment tables automatically disprove every qualitative finding gathered from parent interviews",
+                "Stated survey interest often exceeds actual paid conversion unless validated with real purchase commitments"
+              ],
+              "key": "D",
+              "rationale": "Hypothetical 'might try' responses suffer from social-desirability bias; founders validate true demand via landing-page pre-orders, paid pilots, or binding deposits.",
+              "distractorNotes": {
+                "A": "Parents are the economic buyers paying for high-school tutoring subscriptions, so interviewing them is appropriate.",
+                "B": "Larger samples generally reduce sampling noise; the concern here is hypothetical intention bias, not excess sample size.",
+                "C": "Enrollment counts size the population but do not measure willingness to pay; both data types serve distinct roles."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-pe-s3"
+            },
+            {
+              "id": "bpf-pe-mc11",
+              "prompt": "MetroTutor learns that free video platforms already explain algebra concepts well, while local in-person tutors charge $65/hour. Where is MetroTutor's strongest competitive white space?",
+              "choices": [
+                "Offering affordable interactive live troubleshooting at $10/month that bridges free videos and costly private tutors",
+                "Charging $80/hour for recorded videos so parents perceive higher quality than live human tutoring",
+                "Competing directly on zero-price ad-supported videos while hiring full-time salaried teachers for every student",
+                "Ignoring all competing homework apps because patents protect algebra formulas from outside competitors"
+              ],
+              "key": "A",
+              "rationale": "Positioning between passive free videos (zero live feedback) and expensive $65/hour private tutors fills an underserved middle tier of interactive, budget-friendly help.",
+              "distractorNotes": {
+                "B": "Priced above live local tutors while delivering only passive recordings offers worse value on both price and interactivity.",
+                "C": "High fixed tutor payroll cannot be funded sustainably by tiny video-ad impressions alone.",
+                "D": "Standard algebra curriculum cannot be patented; competitive differentiation depends on delivery experience and price-value fit."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-pe-s3"
+            },
+            {
+              "id": "bpf-pe-mc12",
+              "prompt": "Which metric would best serve as a Minimum Viable Product (MVP) validation test for MetroTutor before spending $50,000 coding a custom video platform?",
+              "choices": [
+                "Purchasing full-page magazine ads across three neighboring states before recruiting any algebra tutors",
+                "Enrolling 40 paying families in a 4-week pilot run over existing video-call tools and tracking weekly repeat attendance",
+                "Building an automated AI grading engine and native smartphone apps before speaking to a single local school",
+                "Collecting 500 unpaid email signups from an anonymous social giveaway offering free gift cards"
+              ],
+              "key": "B",
+              "rationale": "A concierge MVP using existing video tools tests real paid demand and retention cheaply before committing $50,000 to bespoke software engineering.",
+              "distractorNotes": {
+                "A": "Spending heavily on broad advertising before proving product-market fit wastes startup capital.",
+                "C": "Heavy upfront engineering prior to customer demand validation is the opposite of lean MVP testing.",
+                "D": "Gift-card giveaway signups attract prize seekers rather than measuring genuine willingness to pay for tutoring."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-pe-s3"
+            },
+            {
+              "id": "bpf-pe-mc13",
+              "prompt": "Based on GreenStitch's Business Canvas excerpt ($32/uniform/month revenue, $12/uniform/month variable cost, $15,000/month fixed cost), how many active rented uniforms are needed each month to break even?",
+              "choices": [
+                "125 uniforms",
+                "469 uniforms",
+                "600 uniforms",
+                "750 uniforms"
+              ],
+              "key": "D",
+              "rationale": "Contribution margin = $32 − $12 = $20 per uniform per month. Break-even = $15,000 / $20 = 750 active uniforms.",
+              "distractorNotes": {
+                "A": "Computes only one-sixth of the monthly break-even base ($15,000 / $120) instead of dividing by $20 contribution margin.",
+                "B": "Divides $15,000 fixed costs by the $32 monthly price instead of the $20 unit contribution margin.",
+                "C": "Uses a $25 contribution margin instead of $32 − $12 = $20 per uniform."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-pe-s4"
+            },
+            {
+              "id": "bpf-pe-mc14",
+              "prompt": "Why does GreenStitch's Business Canvas list a regional industrial laundromat under Key Partners rather than buying its own $400,000 industrial laundry plant at launch?",
+              "choices": [
+                "Outsourcing laundering converts massive upfront fixed plant costs into variable per-uniform fees while testing demand",
+                "Industrial laundromats legally prohibit uniform rental firms from hiring delivery van drivers directly",
+                "Partnering eliminates all variable laundering costs so every $32 monthly rental fee becomes pure net profit",
+                "Key Partners automatically assume 100% of GreenStitch's customer billing and marketing obligations for free"
+              ],
+              "key": "A",
+              "rationale": "Leveraging a Key Partner avoids heavy fixed capital outlay and high break-even thresholds during startup, trading a per-unit variable fee for lower financial risk.",
+              "distractorNotes": {
+                "B": "GreenStitch already operates delivery vans; outsourcing washing is a capital-efficiency choice, not a legal ban.",
+                "C": "Outsourcing still incurs the $12/uniform/month variable charge rather than eliminating variable costs.",
+                "D": "An industrial laundry partner cleans uniforms for a fee; GreenStitch still manages customer sales and billing."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-pe-s4"
+            },
+            {
+              "id": "bpf-pe-mc15",
+              "prompt": "If GreenStitch expands from 5–25 mechanic garages into 300-employee regional trucking hubs demanding custom embroidered patches and 24-hour emergency sizing swaps, which pair of Canvas blocks will require the largest immediate revision?",
+              "choices": [
+                "Customer Segments only, because existing weekly wash routes already satisfy 24-hour custom embroidery promises",
+                "Key Activities and Key Resources, to support custom embroidery inventory and rapid 24-hour fulfillment",
+                "Revenue Streams only, because larger fleets never require changes to uniform inventory or delivery speed",
+                "No blocks need updating because Business Canvases are locked permanently once a firm signs its first garage"
+              ],
+              "key": "B",
+              "rationale": "Moving upmarket to demanding enterprise fleets changes operational requirements—requiring custom embroidery workflows (Key Activities), deeper safety stock (Key Resources), and updated pricing/cost blocks.",
+              "distractorNotes": {
+                "A": "Promising 24-hour custom swaps requires operational upgrades beyond simply adding a new label in Customer Segments.",
+                "C": "Serving larger fleets with rapid custom swaps directly reshapes inventory holdings, activities, and cost structure.",
+                "D": "A Business Canvas is a living validation tool updated whenever target segments or delivery promises evolve."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-pe-s4"
+            },
+            {
+              "id": "bpf-pe-mc16",
+              "prompt": "Using the CloudQuill CAC vs. LTV bar chart, what is the LTV-to-CAC ratio for Paid Search?",
+              "choices": [
+                "2.0:1",
+                "3.0:1",
+                "4.0:1",
+                "7.0:1"
+              ],
+              "key": "C",
+              "rationale": "For Paid Search, LTV is $240 and CAC is $60, giving an LTV-to-CAC ratio of $240 / $60 = 4.0:1.",
+              "distractorNotes": {
+                "A": "Computes Podcast Sponsorships' ratio ($190 / $95 = 2.0:1) instead of Paid Search.",
+                "B": "Subtracts CAC before dividing (($240 − $60) / $60 = 3.0), which is net return on CAC rather than LTV:CAC.",
+                "D": "Computes Campus Ambassadors' ratio ($175 / $25 = 7.0:1) instead of Paid Search."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-pe-s5"
+            },
+            {
+              "id": "bpf-pe-mc17",
+              "prompt": "Given CloudQuill's $15/month subscription price and 80% gross margin ($12/month gross profit per subscriber), how many months does it take to recover Paid Search's $60 CAC?",
+              "choices": [
+                "5 months",
+                "8 months",
+                "16 months",
+                "20 months"
+              ],
+              "key": "A",
+              "rationale": "CAC Payback = CAC / Monthly Gross Profit per Subscriber = $60 / ($15 × 0.80) = $60 / $12 = 5 months.",
+              "distractorNotes": {
+                "B": "Uses a $7.50 monthly gross profit assumption instead of $15 × 80% = $12 per subscriber.",
+                "C": "Divides Paid Search LTV ($240) by $15 price instead of dividing CAC ($60) by $12 monthly gross profit.",
+                "D": "Computes total average subscriber lifetime ($240 LTV / $12 monthly gross profit) rather than CAC payback months."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-pe-s5"
+            },
+            {
+              "id": "bpf-pe-mc18",
+              "prompt": "CloudQuill has $12,000 in discretionary quarterly ad spend and wants maximum net lifetime gross profit above CAC across scalable channels. Which budget allocation is best supported by the chart?",
+              "choices": [
+                "Divide the $12,000 equally ($4,000 each) across all three channels regardless of unit-economics differences",
+                "Move 100% of funds into Podcast Sponsorships because its $190 LTV exceeds Campus Ambassadors' $175 LTV",
+                "Prioritize Campus Ambassadors, scale Paid Search, and pause Podcast Sponsorships",
+                "Cut Campus Ambassadors entirely because its $175 LTV is the lowest absolute dollar figure on the graph"
+              ],
+              "key": "C",
+              "rationale": "Every dollar spent yields $7 LTV on Ambassadors and $4 on Paid Search, versus only $2 on Podcasts; prioritizing Ambassadors then Paid Search maximizes return per ad dollar.",
+              "distractorNotes": {
+                "A": "Equal splits subsidize an underperforming 2.0:1 channel while starving 4.0:1 and 7.0:1 channels.",
+                "B": "Podcast Sponsorships net only $95 per buyer ($190 − $95) with a weak 2.0:1 ratio, far behind Ambassadors ($150 net, 7.0:1) and Search ($180 net, 4.0:1).",
+                "D": "Each $1 spent on Ambassadors returns $7 in LTV ($6 net), making it the most capital-efficient channel."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-pe-s5"
+            },
+            {
+              "id": "bpf-pe-mc19",
+              "prompt": "If CloudQuill introduces a shared group-study folder feature that reduces monthly student churn and raises Paid Search average subscriber lifetime from 20 months to 25 months (at $12/month gross profit), what becomes Paid Search's new LTV?",
+              "choices": [
+                "$240",
+                "$275",
+                "$300",
+                "$375"
+              ],
+              "key": "C",
+              "rationale": "New LTV = 25 months × $12 monthly gross profit = $300 (lifting Paid Search LTV:CAC from 4.0:1 to 5.0:1).",
+              "distractorNotes": {
+                "A": "Leaves LTV at the original 20-month retention level (20 × $12 = $240).",
+                "B": "Adds only $35 instead of 5 extra months × $12/month = $60 in additional gross profit.",
+                "D": "Multiplies 25 months by full $15 subscription revenue instead of $12 monthly gross profit."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION",
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-pe-s5"
+            },
+            {
+              "id": "bpf-pe-mc20",
+              "prompt": "At AlpineTrek's current $75 selling price and $45 direct cost, what are AlpineTrek's markup percentage on cost and gross profit margin on price?",
+              "choices": [
+                "66.7% markup on cost and 60.0% gross profit margin",
+                "40.0% markup on cost and 66.7% gross profit margin",
+                "60.0% markup on cost and 40.0% gross profit margin",
+                "66.7% markup on cost and 40.0% gross profit margin"
+              ],
+              "key": "D",
+              "rationale": "Gross profit = $75 − $45 = $30. Markup on cost = $30 / $45 = 66.7%. Gross profit margin = $30 / $75 = 40.0%.",
+              "distractorNotes": {
+                "A": "Uses COGS/Price (60%) instead of Gross Profit/Price (40%) for the gross profit margin.",
+                "B": "Swaps markup (gross profit / cost = $30 / $45) with gross margin (gross profit / price = $30 / $75).",
+                "C": "Uses COGS ratio ($45 / $75 = 60%) instead of markup ($30 / $45 = 66.7%)."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-pe-s6"
+            },
+            {
+              "id": "bpf-pe-mc21",
+              "prompt": "If AlpineTrek cuts its pack price by 10% (from $75.00 to $67.50) while unit cost remains $45.00, by what percentage must unit sales volume increase just to keep total gross profit dollars unchanged?",
+              "choices": [
+                "10.0%",
+                "25.0%",
+                "33.3%",
+                "50.0%"
+              ],
+              "key": "C",
+              "rationale": "Unit gross profit falls from $30.00 to $22.50 ($67.50 − $45.00). Maintaining total gross profit requires $30.00 / $22.50 = 1.3333 times current volume—a 33.3% unit sales jump.",
+              "distractorNotes": {
+                "A": "Assumes a 10% price cut requires only a 10% volume lift, ignoring that unit gross profit fell 25% (from $30 to $22.50).",
+                "B": "Reports the percentage drop in unit gross profit ($7.50 / $30 = 25%) rather than the required percentage volume increase ($30 / $22.50 − 1).",
+                "D": "Overstates the required lift by assuming unit gross profit fell by one-third instead of one-quarter."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-pe-s6"
+            },
+            {
+              "id": "bpf-pe-mc22",
+              "prompt": "Why does emphasizing AlpineTrek's lifetime bladder-replacement guarantee represent value-based pricing rather than cost-plus pricing?",
+              "choices": [
+                "It ties price to customer durability value instead of a rigid cost markup",
+                "It requires setting selling price strictly below unit production cost to drive competitors out of retail stores",
+                "It ignores customer willingness to pay completely and adds a flat 20% fee above raw nylon material costs",
+                "It guarantees zero warranty claims so AlpineTrek never needs to reserve funds for replacement bladders"
+              ],
+              "key": "A",
+              "rationale": "Value-based pricing justifies a premium over rivals by highlighting differentiated customer benefits (lifetime warranty reliability) rather than mechanically marking up unit cost.",
+              "distractorNotes": {
+                "B": "Pricing below unit cost is predatory/loss-leader pricing, not value-based pricing.",
+                "C": "Adding a flat percentage onto material cost defines cost-plus pricing, not value-based pricing.",
+                "D": "Value-based pricing captures perceived customer benefit while still budgeting for expected warranty replacement costs."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-pe-s6"
+            },
+            {
+              "id": "bpf-pe-mc23",
+              "prompt": "When would penetration pricing—launching intentionally at a low introductory price—be strategically superior to AlpineTrek's premium positioning?",
+              "choices": [
+                "When selling a patented luxury item with constrained artisan supply and highly price-insensitive buyers",
+                "When entering a price-sensitive mass market where rapid scale lowers unit costs and locks in network effects",
+                "When unit variable manufacturing costs exceed the introductory retail price with no follow-on subscription revenue",
+                "When a brand wants to signal exclusive prestige solely through the highest price tag in its retail aisle"
+              ],
+              "key": "B",
+              "rationale": "Penetration pricing works best when buyers are price-sensitive, economies of scale rapidly lower unit costs, and early market share discourages rival entry.",
+              "distractorNotes": {
+                "A": "Patented, scarce luxury goods with inelastic demand favor price skimming rather than penetration pricing.",
+                "C": "Selling below variable cost without recurring add-on revenue loses money faster as volume scales.",
+                "D": "Prestige signaling relies on high price positioning, the opposite of penetration pricing."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-pe-s6"
+            },
+            {
+              "id": "bpf-pe-mc24",
+              "prompt": "Using the SunCrest channel table, how many espresso machines must SunCrest sell via Kitchenware Wholesale to earn the exact same total contribution dollars as 400 Direct Website machines?",
+              "choices": [
+                "629 machines",
+                "800 machines",
+                "1,000 machines",
+                "1,250 machines"
+              ],
+              "key": "C",
+              "rationale": "Direct contribution = $220 − $90 − $20 = $110/unit → 400 × $110 = $44,000. Wholesale contribution = $140 − $90 − $6 = $44/unit. Required wholesale units = $44,000 / $44 = 1,000 machines.",
+              "distractorNotes": {
+                "A": "Compares gross selling prices ($220 / $140 × 400) without deducting manufacturing and handling costs.",
+                "B": "Assumes wholesale contribution is half of direct website contribution ($55 instead of $44 per machine).",
+                "D": "Deducts the $20 DTC shipping fee from wholesale as well, understating wholesale contribution at $30."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-pe-s7"
+            },
+            {
+              "id": "bpf-pe-mc25",
+              "prompt": "Despite earning $66 less contribution per machine on wholesale than direct online, why might SunCrest partner with regional kitchenware retailers during the Maturity stage?",
+              "choices": [
+                "Entering retail stores automatically moves a mature appliance back into the zero-competition Introduction stage",
+                "Retail stores legally absorb 100% of SunCrest's factory manufacturing COGS whenever machines sit unsold",
+                "Wholesale distribution eliminates the need for any product warranties or customer service documentation",
+                "In-store demos reach hesitant buyers who want to inspect build quality firsthand, expanding total volume"
+              ],
+              "key": "D",
+              "rationale": "Specialty retailers provide physical product discovery, hands-on demonstrations, and foot traffic that online ads miss, boosting total contribution if incremental volume is high enough.",
+              "distractorNotes": {
+                "A": "Adding retail outlets extends reach during Maturity but does not erase existing competitors.",
+                "B": "SunCrest still pays the $90 manufacturing COGS per unit; retailers earn their margin between $140 wholesale and retail price.",
+                "C": "Manufacturer warranties still apply to retail-sold appliances regardless of distribution channel."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-pe-s7"
+            },
+            {
+              "id": "bpf-pe-mc26",
+              "prompt": "Which marketing-mix adjustment is most typical of the Maturity stage that SunCrest's espresso machines are now entering?",
+              "choices": [
+                "Defending market share with loyalty bundles, subtle feature refreshes, and targeted promotional offers",
+                "Educating consumers from scratch on what espresso is while limiting stock to three pilot showrooms",
+                "Discontinuing all replacement gaskets and parts immediately to force instant product liquidation",
+                "Doubling retail sticker prices while halting all digital advertising because brand awareness already peaked"
+              ],
+              "key": "A",
+              "rationale": "Mature markets feature intense competition and slower category growth; brands defend share through incremental upgrades, accessory bundles (grinders/descalers), and retention perks.",
+              "distractorNotes": {
+                "B": "Basic category education and pilot-only availability characterize Introduction, not Maturity.",
+                "C": "Phasing out parts and liquidating inventory belong to late Decline, not early Maturity.",
+                "D": "Doubling price in crowded Maturity invites immediate defection to rival espresso brands."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-pe-s7"
+            },
+            {
+              "id": "bpf-pe-mc27",
+              "prompt": "SunCrest lets website shoppers buy an espresso machine online and pick it up the same afternoon at a partnering kitchenware shop while syncing warranty registration in one app. What distribution approach is this?",
+              "choices": [
+                "Exclusive direct-mail distribution prohibiting physical storefronts from carrying inventory",
+                "Omnichannel distribution integrating online ordering with local physical retail fulfillment",
+                "Pure wholesale brokerage separating SunCrest completely from end-consumer data and warranty support",
+                "Vertical backward integration into coffee-bean farming and stainless-steel mining"
+              ],
+              "key": "B",
+              "rationale": "Omnichannel distribution blends digital and brick-and-mortar touchpoints (buy online, pick up in store; unified warranty app) into one seamless customer journey.",
+              "distractorNotes": {
+                "A": "Partnering with local physical stores for pickup is the opposite of direct-mail-only distribution.",
+                "C": "Unified app registration and online-to-store pickup connect SunCrest directly with end buyers.",
+                "D": "Backward integration involves owning upstream input suppliers, not coordinating downstream retail fulfillment."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS"
+              ],
+              "stimulusId": "bpf-pe-s7"
+            },
+            {
+              "id": "bpf-pe-mc28",
+              "prompt": "From PulseWear's digital campaign data (50,000 impressions, 3.0% CTR, 4.0% checkout conversion, $1,800 ad spend), what was PulseWear's Customer Acquisition Cost (CAC)?",
+              "choices": [
+                "$30.00",
+                "$45.00",
+                "$60.00",
+                "$90.00"
+              ],
+              "key": "A",
+              "rationale": "Website visitors = 50,000 × 0.03 = 1,500. Paying customers = 1,500 × 0.04 = 60. CAC = $1,800 / 60 = $30.00.",
+              "distractorNotes": {
+                "B": "Assumes only 40 paying orders instead of 50,000 × 0.03 × 0.04 = 60 orders.",
+                "C": "Halves the completed conversion count to 30 buyers, doubling true CAC.",
+                "D": "Uses 20 paying orders (omitting a factor of 3 from the 3.0% CTR) when dividing $1,800 spend."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-pe-s8"
+            },
+            {
+              "id": "bpf-pe-mc29",
+              "prompt": "PulseWear defines its target market by endurance-running lifestyle interests (podcast listeners) and quarterly sock replacement frequency. Which two segmentation bases is PulseWear applying?",
+              "choices": [
+                "Firmographic and regional climate segmentation",
+                "Geographic and age-cohort demographic segmentation",
+                "Psychographic and behavioral segmentation",
+                "Income-bracket and household-size demographic segmentation"
+              ],
+              "key": "C",
+              "rationale": "Endurance-running lifestyle and media interests are psychographic variables; quarterly repurchase frequency and blister-prevention usage occasions are behavioral variables.",
+              "distractorNotes": {
+                "A": "Firmographic traits describe business-to-business companies, whereas PulseWear targets individual runners.",
+                "B": "Neither podcast lifestyle interests nor quarterly repurchase habits segment runners by city or age bracket.",
+                "D": "The prompt specifies lifestyle/interests and repeat-purchase frequency rather than income or household size."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-pe-s8"
+            },
+            {
+              "id": "bpf-pe-mc30",
+              "prompt": "Which sentence is a complete, effective positioning statement for PulseWear?",
+              "choices": [
+                "Everyone who wears shoes anywhere should buy PulseWear because socks are required daily apparel",
+                "PulseWear sells socks in four colors online using social media ads that achieved a 3.0% click-through rate",
+                "PulseWear aims to raise quarterly corporate net income by 18% through lower warehouse rent expenses",
+                "For marathon trainees seeking blister-free miles, PulseWear delivers medical-grade arch compression that outlasts basic cotton socks"
+              ],
+              "key": "D",
+              "rationale": "A strong positioning statement specifies the target segment (marathon trainees), distinct benefit (blister-free medical-grade arch compression), and point of differentiation against alternatives.",
+              "distractorNotes": {
+                "A": "Broad undifferentiated appeal lacks a specific target segment and distinctive competitive point of difference.",
+                "B": "Lists internal ad metrics and SKU colors rather than stating target audience, frame of reference, and differentiated benefit.",
+                "C": "States an internal financial goal rather than communicating customer-facing brand positioning."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-pe-s8"
+            },
+            {
+              "id": "bpf-pe-mc31",
+              "prompt": "According to Jordan's monthly budget bar chart ($4,800 net income), what are Jordan's monthly savings rate and housing share of net income?",
+              "choices": [
+                "20.0% savings rate and 30.0% housing share",
+                "15.0% savings rate and 30.0% housing share",
+                "20.0% savings rate and 20.0% housing share",
+                "35.0% savings rate and 30.0% housing share"
+              ],
+              "key": "A",
+              "rationale": "Savings rate = $960 / $4,800 = 20.0%. Housing share = $1,440 / $4,800 = 30.0%.",
+              "distractorNotes": {
+                "B": "Uses Debt Payments ($720 / $4,800 = 15%) instead of Savings ($960 / $4,800 = 20%).",
+                "C": "Reads Food & Transit ($960 = 20%) instead of Housing ($1,440 = 30%).",
+                "D": "Combines Debt Payments and Savings ($1,680 / $4,800 = 35%) as pure savings."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-pe-s9"
+            },
+            {
+              "id": "bpf-pe-mc32",
+              "prompt": "If Jordan invests the $6,000 bonus into a 5-year CD earning 4.0% APR compounded quarterly (4 times per year), what is the ending balance after 5 years, rounded to the nearest dollar? (Reference factors: (1.04)^5 ≈ 1.21665; (1.01)^5 ≈ 1.05101; (1.01)^20 ≈ 1.22019.)",
+              "choices": [
+                "$7,000",
+                "$7,200",
+                "$7,300",
+                "$7,321"
+              ],
+              "key": "D",
+              "rationale": "With quarterly compounding, r/n = 0.04/4 = 0.01 and n·t = 4 × 5 = 20 quarters. A = $6,000 × (1.01)^20 = $7,321.14 ≈ $7,321.",
+              "distractorNotes": {
+                "A": "Applies a 3.3% simple annual return instead of 4.0% compounded quarterly over 5 years.",
+                "B": "Uses simple interest ($6,000 × (1 + 0.04 × 5) = $7,200) instead of quarterly compounding.",
+                "C": "Uses annual compounding ($6,000 × (1.04)^5 = $7,300) rather than quarterly compounding (20 quarters at 1%)."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-pe-s9"
+            },
+            {
+              "id": "bpf-pe-mc33",
+              "prompt": "Jordan classifies Housing ($1,440), Food & Transit ($960), and minimum Debt Payments ($720) as essential monthly expenses ($3,120/month) and holds $3,120 in a savings account today. How many months of Jordan's $960 monthly savings will it take to expand that emergency fund to a full 4-month essential-expense cushion (ignoring interest)?",
+              "choices": [
+                "6.5 months",
+                "9.75 months",
+                "13.0 months",
+                "15.0 months"
+              ],
+              "key": "B",
+              "rationale": "4-month target = 4 × $3,120 = $12,480. Remaining gap = $12,480 − $3,120 = $9,360. Months needed = $9,360 / $960 = 9.75 months.",
+              "distractorNotes": {
+                "A": "Targets only a 3-month emergency fund ($9,360 − $3,120 = $6,240 / $960) instead of 4 months.",
+                "C": "Divides the entire 4-month target ($12,480) by $960 without subtracting the $3,120 Jordan already holds.",
+                "D": "Uses total net income ($4,800) instead of essential expenses ($3,120) to set the emergency-fund target."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-pe-s9"
+            },
+            {
+              "id": "bpf-pe-mc34",
+              "prompt": "Why should Jordan keep the emergency fund in an FDIC-insured high-yield savings account rather than locking it inside a 5-year CD with steep early-withdrawal penalties?",
+              "choices": [
+                "High-yield savings accounts always pay higher guaranteed interest than every 5-year CD in all economic cycles",
+                "Emergency reserves require immediate penalty-free liquidity and principal safety when unexpected layoffs or repairs occur",
+                "Federal banking law bans individuals from owning both a savings account and a certificate of deposit simultaneously",
+                "Savings accounts are exempt from federal income taxes on interest whereas CD interest is taxed at 50%"
+              ],
+              "key": "B",
+              "rationale": "An emergency fund's primary job is instant, penalty-free access without market loss, making FDIC-insured liquid high-yield savings ideal.",
+              "distractorNotes": {
+                "A": "5-year CDs often pay equal or higher rates; savings accounts are chosen for immediate liquidity without withdrawal penalties.",
+                "C": "Consumers freely hold both liquid savings accounts and CDs simultaneously for different time horizons.",
+                "D": "Interest earned in both standard savings accounts and standard CDs is taxed as ordinary income."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-pe-s9"
+            },
+            {
+              "id": "bpf-pe-mc35",
+              "prompt": "If Sam makes no new purchases this month, how much interest accrues during the current billing cycle on Sam's $4,200 credit card balance at 18.0% APR (1.5% monthly rate)?",
+              "choices": [
+                "$35.00",
+                "$63.00",
+                "$75.60",
+                "$756.00"
+              ],
+              "key": "B",
+              "rationale": "Monthly periodic rate = 18.0% / 12 = 1.5%. One month's interest = $4,200 × 0.015 = $63.00.",
+              "distractorNotes": {
+                "A": "Applies a 10% annual rate instead of 18.0% APR (1.5% monthly periodic rate).",
+                "C": "Applies 1.8% per month instead of dividing 18.0% APR by 12 months (1.5% per month).",
+                "D": "Applies the full annual 18% rate in a single month instead of dividing by 12 billing cycles."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-pe-s10"
+            },
+            {
+              "id": "bpf-pe-mc36",
+              "prompt": "What is the effective Annual Percentage Yield (APY / EAR) on Sam's 18.0% APR credit card compounded monthly? (Reference factors: (1.045)^4 ≈ 1.19252; (1.015)^12 ≈ 1.19562; (1.015)^6 ≈ 1.09344.)",
+              "choices": [
+                "18.00%",
+                "18.81%",
+                "19.56%",
+                "21.60%"
+              ],
+              "key": "C",
+              "rationale": "Effective annual rate = (1 + 0.18/12)^12 − 1 = (1.015)^12 − 1 ≈ 0.19562, or 19.56%.",
+              "distractorNotes": {
+                "A": "Treats nominal APR as effective annual cost, ignoring monthly compounding of unpaid interest.",
+                "B": "Uses semiannual compounding ((1 + 0.18/2)^2 − 1 = 18.81%) rather than 12 monthly cycles.",
+                "D": "Multiplies 18.0% by 1.2 instead of evaluating (1 + 0.015)^12 − 1."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-pe-s10"
+            },
+            {
+              "id": "bpf-pe-mc37",
+              "prompt": "Sam has $250/month extra to accelerate debt payoff across the credit card ($4,200 at 18.0% APR), personal loan ($3,500 at 11.0% APR), and student loan ($9,000 at 5.5% APR). Which debt gets the extra $250/month first under the Debt Avalanche method versus the Debt Snowball method?",
+              "choices": [
+                "Both methods target the $9,000 student loan first because its balance is the largest total liability",
+                "Debt Avalanche targets the $9,000 student loan first; Debt Snowball targets the 18.0% credit card first",
+                "Avalanche targets the 18.0% card first; Snowball targets the $3,500 loan first",
+                "Debt Avalanche splits the $250 equally three ways; Debt Snowball skips minimum payments on lower-rate loans"
+              ],
+              "key": "C",
+              "rationale": "Debt Avalanche prioritizes the highest APR (18.0% card) to minimize total interest paid; Debt Snowball prioritizes the smallest dollar balance ($3,500 personal loan) for rapid psychological momentum.",
+              "distractorNotes": {
+                "A": "Neither standard method starts with the lowest-rate, largest-balance loan.",
+                "B": "Avalanche ranks by highest interest rate (18% card), while Snowball ranks by smallest balance ($3,500 personal loan).",
+                "D": "Both methods pay minimums on every debt and direct all extra cash to a single priority debt."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-pe-s10"
+            },
+            {
+              "id": "bpf-pe-mc38",
+              "prompt": "Sam's revolving credit utilization is currently 42% ($4,200 / $10,000). Paying down the card balance from $4,200 to $900 while keeping the account open will lower utilization to 9%. How does this typically affect Sam's credit profile?",
+              "choices": [
+                "The card issuer automatically cancels the $10,000 credit limit whenever a cardholder pays down principal",
+                "Credit score drops sharply because credit bureaus penalize consumers whose utilization falls below 30%",
+                "Credit score remains frozen because revolving utilization has zero weight inside credit-scoring models",
+                "Score improves as revolving utilization drops below the 30% caution zone"
+              ],
+              "key": "D",
+              "rationale": "Credit utilization is the second-largest factor in credit scoring; lowering utilization from 42% to 9% while keeping the open limit improves creditworthiness substantially.",
+              "distractorNotes": {
+                "A": "Paying down balances strengthens cardholder standing and does not trigger automatic cancellation.",
+                "B": "Lower revolving utilization (especially under 10%) signals responsible credit capacity and boosts scores.",
+                "C": "Amounts owed / credit utilization accounts for roughly 30% of standard credit scores."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-pe-s10"
+            },
+            {
+              "id": "bpf-pe-mc39",
+              "prompt": "From BlueRidge Roastery's income statement, what are its Gross Profit and Net Income?",
+              "choices": [
+                "$270,000 gross profit and $60,000 net income",
+                "$270,000 gross profit and $96,000 net income",
+                "$330,000 gross profit and $60,000 net income",
+                "$270,000 gross profit and $82,000 net income"
+              ],
+              "key": "A",
+              "rationale": "Gross Profit = $600k − $330k = $270,000. Net Income = $270k − $174k − $18k − $18k = $60,000.",
+              "distractorNotes": {
+                "B": "Stops at Operating Income ($270k − $174k = $96k) without deducting $18k interest and $18k income taxes.",
+                "C": "Reports Cost of Goods Sold ($330,000) instead of Gross Profit ($600,000 − $330,000 = $270,000).",
+                "D": "Adds back $22,000 depreciation to Net Income, confusing Operating Cash Flow adjustments with accrual Net Income."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-pe-s11"
+            },
+            {
+              "id": "bpf-pe-mc40",
+              "prompt": "Using BlueRidge Roastery's balance sheet, what are Total Current Assets, Total Liabilities, and Total Owner's Equity?",
+              "choices": [
+                "Current Assets $100,000; Total Liabilities $200,000; Owner's Equity $200,000",
+                "Current Assets $160,000; Total Liabilities $200,000; Owner's Equity $200,000",
+                "Current Assets $160,000; Total Liabilities $80,000; Owner's Equity $320,000",
+                "Current Assets $400,000; Total Liabilities $200,000; Owner's Equity $200,000"
+              ],
+              "key": "B",
+              "rationale": "Current Assets = $45k + $55k + $60k = $160,000; Total Assets = $160k + $240k = $400,000. Total Liabilities = $50k + $30k + $120k = $200,000. Owner's Equity = $400k − $200k = $200,000.",
+              "distractorNotes": {
+                "A": "Excludes $60,000 Inventory from Current Assets; Inventory is a current asset alongside Cash and AR.",
+                "C": "Omits the $120,000 long-term SBA loan from Total Liabilities, overstating Owner's Equity.",
+                "D": "Includes $240,000 long-term net roasting equipment inside Current Assets."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-pe-s11"
+            },
+            {
+              "id": "bpf-pe-mc41",
+              "prompt": "What are BlueRidge Roastery's Current Ratio and Net Working Capital at year-end?",
+              "choices": [
+                "Current ratio 3.20 and working capital $110,000",
+                "Current ratio 1.25 and working capital $20,000",
+                "Current ratio 2.00 and working capital $80,000",
+                "Current ratio 0.80 and working capital −$40,000"
+              ],
+              "key": "C",
+              "rationale": "Current Assets = $160,000; Current Liabilities = $50,000 + $30,000 = $80,000. Current Ratio = $160k / $80k = 2.00; Working Capital = $160k − $80k = $80,000.",
+              "distractorNotes": {
+                "A": "Omits the $30,000 short-term credit line from Current Liabilities, understating short-term debt at $50,000.",
+                "B": "Excludes Inventory ($60k) from Current Assets, computing the quick ratio ($100k / $80k = 1.25) instead of the current ratio.",
+                "D": "Divides Current Assets ($160k) by Total Liabilities ($200k) instead of Current Liabilities ($80k)."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-pe-s11"
+            },
+            {
+              "id": "bpf-pe-mc42",
+              "prompt": "In late December, BlueRidge Roastery receives $15,000 cash upfront from a hotel chain for roasted coffee beans to be delivered in January and February. Under accrual accounting, how does that $15,000 upfront receipt appear on the December 31 balance sheet?",
+              "choices": [
+                "Inventory immediately drops by $15,000 while Long-Term Debt falls by $15,000",
+                "Cash rises by $15,000 and December Revenue immediately rises by $15,000 on the income statement",
+                "Accounts Receivable rises by $15,000 and Owner's Equity falls by $15,000 until January delivery",
+                "Cash rises by $15,000 and Unearned (Deferred) Revenue liability rises by $15,000"
+              ],
+              "key": "D",
+              "rationale": "Prepaid customer cash creates a Cash asset (+$15k) and an Unearned Revenue current liability (+$15k) until the coffee is delivered in January and February.",
+              "distractorNotes": {
+                "A": "No beans have been delivered yet, so inventory has not moved to COGS and long-term debt is unaffected.",
+                "B": "Accrual accounting recognizes revenue only when goods are delivered, not merely when cash is prepaid.",
+                "C": "Because the hotel already paid cash, BlueRidge holds Cash and an obligation to deliver beans, not a receivable."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-pe-s11"
+            },
+            {
+              "id": "bpf-pe-mc43",
+              "prompt": "Based on BlueRidge Roastery's Net Income ($60,000), non-cash depreciation ($22,000), and working-capital changes (AR +$18,000, Inventory +$12,000, AP +$8,000), what was its Operating Cash Flow for the year?",
+              "choices": [
+                "$60,000",
+                "$74,000",
+                "$82,000",
+                "$104,000"
+              ],
+              "key": "A",
+              "rationale": "OCF = $60,000 + $22,000 − $18,000 − $12,000 + $8,000 = $60,000.",
+              "distractorNotes": {
+                "B": "Omits the $12,000 Inventory increase and miscounts Accounts Payable changes when reconciling Operating Cash Flow.",
+                "C": "Adds depreciation ($60k + $22k) while ignoring the −$22,000 net working-capital cash outflow.",
+                "D": "Adds the increases in AR and Inventory instead of subtracting them; growing current assets consume cash."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-pe-s12"
+            },
+            {
+              "id": "bpf-pe-mc44",
+              "prompt": "Using BlueRidge Roastery's $60,000 Net Income, $400,000 Total Assets, and $200,000 Owner's Equity, what are its Return on Assets (ROA) and Return on Equity (ROE)?",
+              "choices": [
+                "ROA of 15.0% and ROE of 30.0%",
+                "ROA of 30.0% and ROE of 15.0%",
+                "ROA of 10.0% and ROE of 30.0%",
+                "ROA of 15.0% and ROE of 60.0%"
+              ],
+              "key": "A",
+              "rationale": "ROA = $60,000 / $400,000 = 15.0%. ROE = $60,000 / $200,000 = 30.0%. Leverage (Assets = 2× Equity) amplifies ROE to twice ROA.",
+              "distractorNotes": {
+                "B": "Swaps the denominators: ROA divides Net Income by Total Assets ($400k), while ROE divides by Equity ($200k).",
+                "C": "Confuses Net Profit Margin ($60k / $600k = 10%) with Return on Assets ($60k / $400k = 15%).",
+                "D": "Divides Net Income by $100k instead of BlueRidge's $200,000 Owner's Equity."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-pe-s12"
+            },
+            {
+              "id": "bpf-pe-mc45",
+              "prompt": "Which operational policy change would most quickly shorten BlueRidge Roastery's cash conversion cycle and boost Operating Cash Flow without hurting sales volume?",
+              "choices": [
+                "Extending customer credit terms from 30 days to 90 days so Accounts Receivable triples next quarter",
+                "Offering wholesale cafes a 2% early-pay discount for settling invoices within 10 days instead of 45 days",
+                "Stockpiling nine months of perishable green coffee beans upfront in cash to double warehouse inventory",
+                "Paying all supplier Accounts Payable invoices 20 days before their contractual due dates without discounts"
+              ],
+              "key": "B",
+              "rationale": "Accelerating Accounts Receivable collections turns accrual revenue into bank cash faster, shrinking the working-capital cash gap.",
+              "distractorNotes": {
+                "A": "Longer customer collection windows tie up more cash in Accounts Receivable and worsen operating cash flow.",
+                "C": "Over-buying inventory drains immediate cash and increases spoilage risk.",
+                "D": "Paying vendors early without a discount accelerates cash outflows and shrinks working capital."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-pe-s12"
+            },
+            {
+              "id": "bpf-pe-mc46",
+              "prompt": "What is CinderBlock's simple Return on Investment (ROI) over three years for the $60,000 CNC router projected to return $78,000 in cumulative net operating cash inflows?",
+              "choices": [
+                "23.1%",
+                "30.0%",
+                "76.9%",
+                "130.0%"
+              ],
+              "key": "B",
+              "rationale": "ROI = (Net Cash Inflows − Initial Cost) / Initial Cost = ($78,000 − $60,000) / $60,000 = $18,000 / $60,000 = 30.0%.",
+              "distractorNotes": {
+                "A": "Divides the $18,000 net gain by $78,000 total inflows instead of dividing by the $60,000 investment cost.",
+                "C": "Divides initial cost ($60,000) by cumulative inflows ($78,000) instead of computing (Gain − Cost) / Cost.",
+                "D": "Divides total inflows ($78,000) by $60,000 without subtracting the $60,000 initial capital outlay."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-pe-s13"
+            },
+            {
+              "id": "bpf-pe-mc47",
+              "prompt": "If CinderBlock accepts the angel investor's offer of $80,000 for a 20% common-equity stake, what post-money valuation does that deal imply for the entire company?",
+              "choices": [
+                "$160,000",
+                "$320,000",
+                "$400,000",
+                "$480,000"
+              ],
+              "key": "C",
+              "rationale": "Post-money valuation = Investment / Ownership Share = $80,000 / 0.20 = $400,000 (with pre-money valuation of $320,000).",
+              "distractorNotes": {
+                "A": "Multiplies $80,000 by 2 instead of dividing $80,000 by the 0.20 ownership share.",
+                "B": "Reports the pre-money valuation ($400,000 − $80,000 = $320,000) rather than the post-money valuation.",
+                "D": "Adds $80,000 onto $400,000, mistakenly treating $400,000 as pre-money rather than post-money."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-pe-s13"
+            },
+            {
+              "id": "bpf-pe-mc48",
+              "prompt": "Suppose CinderBlock has unpredictable seasonal orders and thin cash reserves. Why might the founders favor the $80,000 equity investment over an $80,000 short-term bank loan at 11% APR?",
+              "choices": [
+                "Bank loans always dilute founder ownership percentage by 20% whenever interest rates exceed 10%",
+                "Equity investors are legally banned from voting on major decisions or receiving future profit distributions",
+                "Equity avoids mandatory monthly debt payments that could force default during a slow furniture season",
+                "Accepting equity lets CinderBlock deduct the investor's $80,000 cash infusion as an immediate tax loss"
+              ],
+              "key": "C",
+              "rationale": "When cash flow is volatile, fixed loan repayments create insolvency risk; equity trades permanent ownership dilution for flexible cash-flow survival.",
+              "distractorNotes": {
+                "A": "Standard bank loans carry interest obligations rather than diluting equity ownership.",
+                "B": "Common equity holders share proportional ownership rights and future profits; the benefit is payment flexibility.",
+                "D": "Raising equity is a financing inflow on the balance sheet, not a tax-deductible operating loss."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-pe-s13"
+            },
+            {
+              "id": "bpf-pe-mc49",
+              "prompt": "Using SummitPack's inventory sawtooth chart (25 backpacks/day demand, 6-day lead time, 50-unit safety stock), if peak summer sales jump to 35 backpacks/day while lead time and safety stock stay unchanged, what is the new Reorder Point?",
+              "choices": [
+                "100 units",
+                "200 units",
+                "210 units",
+                "260 units"
+              ],
+              "key": "D",
+              "rationale": "New ROP = (35 units/day × 6 days) + 50 safety stock = 210 + 50 = 260 backpacks.",
+              "distractorNotes": {
+                "A": "Applies only 2 days of summer lead-time usage plus safety stock instead of the full 6-day transit window.",
+                "B": "Keeps the off-peak ROP (25 × 6 + 50 = 200), risking stockouts during the 35-unit/day summer surge.",
+                "C": "Calculates summer lead-time demand (35 × 6 = 210) while forgetting to add the 50-unit safety stock."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-pe-s14"
+            },
+            {
+              "id": "bpf-pe-mc50",
+              "prompt": "Based on SummitPack's annual COGS of $360,000 and average inventory of $45,000, what is its Inventory Turnover Ratio?",
+              "choices": [
+                "6.0 times",
+                "8.0 times",
+                "10.0 times",
+                "12.5%"
+              ],
+              "key": "B",
+              "rationale": "Inventory Turnover = COGS / Average Inventory = $360,000 / $45,000 = 8.0 times per year.",
+              "distractorNotes": {
+                "A": "Confuses the 6-day supplier lead time with SummitPack's annual inventory turnover ratio.",
+                "C": "Divides maximum stock (500) by safety stock (50) instead of dividing annual COGS by average inventory.",
+                "D": "Inverts the turnover formula ($45,000 / $360,000 = 12.5%) instead of computing COGS / Average Inventory."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-pe-s14"
+            },
+            {
+              "id": "bpf-pe-mc51",
+              "prompt": "On the SummitPack sawtooth graph, a supplier freight delay stretches one replenishment shipment from 6 days to 8 days while demand stays at 25 backpacks/day. What happens immediately before the delayed truck arrives?",
+              "choices": [
+                "Daily customer demand automatically drops to zero whenever stock crosses below the dashed ROP line",
+                "SummitPack suffers 100 backordered units immediately because safety stock only covers 0.5 days of demand",
+                "Inventory automatically rebounds back to 500 units on Day 18 even before the supplier truck unloads",
+                "Inventory hits 0 right at delivery as safety stock covers the extra 2 days"
+              ],
+              "key": "D",
+              "rationale": "At 25 units/day, 8 days of transit consumes 200 units—exactly equal to the 200-unit ROP—so the 50-unit safety buffer covers the exact 2-day delay and reaches 0 right at delivery.",
+              "distractorNotes": {
+                "A": "Customer orders continue independently of internal ROP triggers.",
+                "B": "At 25 units/day, 50 units of safety stock cover exactly 2 full extra days (50 / 25 = 2 days).",
+                "C": "Stock cannot replenish until physical boxes arrive; the safety buffer is what prevents stockout during the 2-day delay."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-pe-s14"
+            },
+            {
+              "id": "bpf-pe-mc52",
+              "prompt": "If SummitPack triples its order size from 450 to 1,350 backpacks to capture a 2% bulk discount, which hidden holding cost could offset that discount?",
+              "choices": [
+                "Higher warehouse rent, insurance, tied-up working capital, and markdown risk if seasonal colors go out of style",
+                "Higher per-shipment freight brokerage fees because ordering larger batches forces daily truck deliveries",
+                "Lower gross margin percentage on every backpack sold solely because bulk discounts raise COGS",
+                "Complete loss of supplier lead-time predictability because larger warehouses legally require single-sourcing"
+              ],
+              "key": "A",
+              "rationale": "Economic order decisions balance bulk purchase discounts against holding costs—storage space, tied-up cash, insurance, damage, and seasonal obsolescence.",
+              "distractorNotes": {
+                "B": "Larger batch sizes reduce order frequency rather than forcing daily deliveries; the penalty is higher holding cost.",
+                "C": "A bulk discount lowers unit purchase cost; the offsetting financial drag comes from storage, obsolescence, and cash tie-up.",
+                "D": "Holding more inventory does not legally mandate single-sourcing."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-pe-s14"
+            },
+            {
+              "id": "bpf-pe-mc53",
+              "prompt": "Based on Oakwood Packaging's sequential workstation table, what is the line's maximum output in one 8-hour shift, and what is Pallet Stacking's capacity utilization at that steady-state pace?",
+              "choices": [
+                "800 boxes per shift and 100.0% utilization at Pallet Stacking",
+                "600 boxes per shift and 75.0% utilization at Pallet Stacking",
+                "720 boxes per shift and 90.0% utilization at Pallet Stacking",
+                "600 boxes per shift and 62.5% utilization at Pallet Stacking"
+              ],
+              "key": "B",
+              "rationale": "Gluing & Sealing is the bottleneck at 75 boxes/hr, capping 8-hour output at 75 × 8 = 600 boxes. Pallet Stacking utilization = 75 / 100 = 75.0%.",
+              "distractorNotes": {
+                "A": "Uses Pallet Stacking's own 100/hr rate while overlooking the upstream 75/hr Gluing & Sealing bottleneck.",
+                "C": "Uses Creasing & Folding (90/hr) instead of the true slowest station, Gluing & Sealing (75/hr).",
+                "D": "Computes Die Cutting utilization (75 / 120 = 62.5%) rather than Pallet Stacking utilization (75 / 100 = 75%)."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-pe-s15"
+            },
+            {
+              "id": "bpf-pe-mc54",
+              "prompt": "During Oakwood's 1,500-box rush order (4.0% glue-seam defect rate at $3.00 rework cost per defective box), what was the direct rework expense?",
+              "choices": [
+                "$60",
+                "$120",
+                "$180",
+                "$450"
+              ],
+              "key": "C",
+              "rationale": "Defective cartons = 1,500 × 0.04 = 60 boxes. Direct rework cost = 60 × $3.00 = $180.",
+              "distractorNotes": {
+                "A": "Reports the count of defective boxes (1,500 × 0.04 = 60) without multiplying by the $3.00 rework cost per box.",
+                "B": "Uses a 2.7% defect rate (40 boxes × $3) instead of 4.0% of 1,500 boxes.",
+                "D": "Applies a 10% defect rate (150 boxes × $3) rather than the actual 4.0% rate."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-pe-s15"
+            },
+            {
+              "id": "bpf-pe-mc55",
+              "prompt": "Under lean quality-management principles, why is installing an automated glue-temperature sensor right at Station 3 (preventing bad seams immediately) superior to inspecting finished pallets after Station 4?",
+              "choices": [
+                "Temperature sensors automatically double Die Cutting capacity from 120 to 240 boxes per hour",
+                "Post-stacking inspections are prohibited by manufacturing accounting standards on custom box orders",
+                "Catching defects at the source stops wasted stacking labor and prevents faulty cartons from piling up downstream",
+                "Preventive sensors eliminate the need for employee training or workstation maintenance schedules"
+              ],
+              "key": "C",
+              "rationale": "Quality-at-the-source (poka-yoke / lean error-proofing) prevents defects before downstream workstations waste labor stacking and unstacking defective cartons.",
+              "distractorNotes": {
+                "A": "Sensors improve first-pass quality at Gluing rather than doubling upstream cutting speed.",
+                "B": "End-of-line inspection is permitted but wasteful because bad units already consumed downstream labor and materials.",
+                "D": "Sensors complement preventive maintenance and staff training rather than replacing them."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-pe-s15"
+            },
+            {
+              "id": "bpf-pe-mc56",
+              "prompt": "Oakwood cross-trains two Die Cutting operators to assist Gluing & Sealing whenever glue backlog builds, lifting Gluing from 75 to 95 boxes/hour while Die Cutting drops from 120 to 105 boxes/hour. What is the new line capacity per hour?",
+              "choices": [
+                "75 boxes/hour",
+                "90 boxes/hour",
+                "95 boxes/hour",
+                "105 boxes/hour"
+              ],
+              "key": "B",
+              "rationale": "New workstation capacities are Die Cutting 105, Creasing & Folding 90, Gluing 95, Pallet Stacking 100. The lowest station is now Creasing & Folding at 90 boxes/hour (+20% line gain).",
+              "distractorNotes": {
+                "A": "Ignores the Gluing capacity gain from cross-training.",
+                "C": "Overlooks that Creasing & Folding remains at 90 boxes/hour and now becomes the new system bottleneck.",
+                "D": "Uses Die Cutting's new rate instead of the minimum across all four stations (105, 90, 95, 100)."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY",
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-pe-s15"
+            },
+            {
+              "id": "bpf-pe-mc57",
+              "prompt": "From VistaCare's clinical staffing summary (8 annual departures out of 40 staff at $5,500 replacement cost each), what were VistaCare's annual staff turnover rate and total direct replacement cost?",
+              "choices": [
+                "20.0% turnover rate and $44,000 direct replacement cost",
+                "16.7% turnover rate and $44,000 direct replacement cost",
+                "20.0% turnover rate and $220,000 direct replacement cost",
+                "8.0% turnover rate and $44,000 direct replacement cost"
+              ],
+              "key": "A",
+              "rationale": "Turnover rate = 8 / 40 = 20.0%. Direct replacement cost = 8 × $5,500 = $44,000.",
+              "distractorNotes": {
+                "B": "Divides 8 departures by 48 instead of the 40 average clinical headcount.",
+                "C": "Multiplies $5,500 by all 40 staff members rather than the 8 employees who departed.",
+                "D": "Confuses the raw departure count (8 people) with an 8.0% turnover percentage."
+              },
+              "topics": [
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR",
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-pe-s16"
+            },
+            {
+              "id": "bpf-pe-mc58",
+              "prompt": "Which risk-mitigation action directly addresses VistaCare's highest-impact operational continuity vulnerability described in the summary?",
+              "choices": [
+                "Repainting reception waiting rooms across all four clinics to shorten scheduling delays",
+                "Implementing automated encrypted cloud backups and failover for the shared patient billing server",
+                "Eliminating all patient intake compliance forms so hygienists see two extra patients daily",
+                "Consolidating all four clinics into one building while keeping the unbacked-up billing server unchanged"
+              ],
+              "key": "B",
+              "rationale": "An unbacked-up shared billing and records server is a catastrophic single point of failure (plus HIPAA/compliance risk); automated encrypted cloud backup and failover directly mitigate it.",
+              "distractorNotes": {
+                "A": "Cosmetic updates do not resolve either the single-point-of-failure server risk or clinical staffing shortages.",
+                "C": "Dropping healthcare privacy and intake compliance creates severe regulatory and malpractice liability.",
+                "D": "Leaving the single server unbacked-up preserves the catastrophic data-loss and outage exposure."
+              },
+              "topics": [
+                "BPF.4.PROJECT_RISK_CONTINGENCY"
+              ],
+              "stimulusId": "bpf-pe-s16"
+            },
+            {
+              "id": "bpf-pe-mc59",
+              "prompt": "VistaCare's leadership wants to track one leading operational KPI every Monday so managers detect rising appointment delays before patients cancel and switch clinics. Which metric best serves as that leading KPI?",
+              "choices": [
+                "Total historical purchase price paid five years ago for dental X-ray machines",
+                "Prior-year audited corporate net profit margin published each April",
+                "Weekly ratio of booked patient appointment demand to open hygienist chair hours",
+                "Annual count of patients who formally requested their records transferred last year"
+              ],
+              "key": "C",
+              "rationale": "Tracking weekly appointment demand against available hygienist chair hours spots capacity strain weeks before wait times jump to 19 days and trigger patient churn.",
+              "distractorNotes": {
+                "A": "Historical equipment cost is a static balance-sheet figure that provides zero forward signal on clinic bottlenecks.",
+                "B": "Annual audited profit margin is a classic lagging indicator reported months after scheduling bottlenecks hurt retention.",
+                "D": "Past patient defections are a lagging measure of damage that has already occurred."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-pe-s16"
+            },
+            {
+              "id": "bpf-pe-mc60",
+              "prompt": "All 40 clinical staff across four clinics currently report directly to a single regional operations director, causing slow shift approvals and burnout. What organizational adjustment best improves span of control and retention?",
+              "choices": [
+                "Replacing every full-time hygienist weekly with rotating unscreened contractors to cut onboarding costs",
+                "Expanding the single director's direct reports to 60 staff by adding front-desk receptionists as well",
+                "Removing all written clinic shift policies so staff self-assign patients without oversight",
+                "Appointing one trained lead coordinator at each clinic to manage local scheduling and staff coaching"
+              ],
+              "key": "D",
+              "rationale": "A 40:1 span of control across four sites creates severe managerial bottlenecks; adding site-level lead coordinators narrows span of control to ~10:1, speeding decisions and strengthening retention.",
+              "distractorNotes": {
+                "A": "Constant temporary churn raises errors, erodes patient trust, and spikes administrative coordination costs.",
+                "B": "Widening an already overloaded 40:1 span of control worsens approval delays and supervisor burnout.",
+                "C": "Unstructured scheduling in clinical healthcare causes coverage gaps, double bookings, and compliance errors."
+              },
+              "topics": [
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-pe-s16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Business Canvas Validation & Case Analysis (Calculator allowed)",
+          "minutes": 90,
+          "calculator": "four-function",
+          "directions": "Answer all 4 questions (1 Business Canvas Validation prompt worth 10 points and 3 Case Analysis prompts worth 8 points each). Show all financial formulas, intermediate steps, and exhibit-backed justifications.",
+          "items": [
+            {
+              "id": "bpf-pe-fr1",
+              "type": "BCV",
+              "prompt": "Notice: Liminal's sample Business Canvas briefs and Business Canvas Validation practice prompts are for independent exam preparation only and do not replace a student's own course-completed Business Canvas Project or satisfy official AP Course Audit requirements.\n\nExamine the sample Business Model Canvas diagram for ReCycle Campus Bike-Share, a student-founded mobility venture proposing 120 smart-locked bicycles across 6 university docks. Additional validation survey notes gathered by the founders:\n\n| Validation Exhibit | Finding |\n| --- | --- |\n| Monthly fixed costs (bike leases, dock upkeep, insurance) | $4,200 / month |\n| Variable cost per monthly pass member (parts, card fees) | $3.00 / member / month |\n| Monthly student pass price & Year 1 academic-year target | $18 / member / month; target 400 active members |\n| Single-ride guest unlocks (negligible marginal cost) | $3 / ride; estimated $600 / month during academic year |\n| Summer term (June–August) campus enrollment drop | Projected active passes drop to 160; guest unlocks drop to $300/mo |\n| Campus transit interview finding | University requires a formal municipal dock permit and warns that 70% of riders commute downhill in the morning, leaving hilltop docks empty by 9:30 a.m. |",
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS",
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the alignment between ReCycle's Value Propositions ('guaranteed 3-min cross-campus ride') and its Key Activities / Key Resources given the campus transit interview finding about morning downhill traffic.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the operational misalignment: because 70% of students ride downhill in the morning, hilltop docks empty by 9:30 a.m., breaking the 'guaranteed 3-min ride' value proposition."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects this gap directly to Key Activities/Key Resources: the canvas mentions dock rebalancing, yet omits a dedicated rebalancing van/staff cost or dynamic rider-incentive system needed to keep hilltop docks stocked."
+                    }
+                  ],
+                  "answer": "There is a critical alignment gap between ReCycle's 'guaranteed 3-minute ride' promise and its Key Activities/Resources. Because 70% of riders travel downhill each morning, hilltop docks empty by 9:30 a.m., stranding late-morning students. Although 'dock rebalancing' appears under Key Activities, Key Resources and Cost Structure omit a rebalancing truck or peak-hour rebalancing labor needed to deliver that guarantee.",
+                  "steps": [
+                    "Match the 'guaranteed 3-min ride' promise against the 70% downhill demand skew.",
+                    "Identify missing Key Resources/costs (rebalancing van, peak-hour staff, or software rider credits) required to sustain availability."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate (i) the monthly break-even number of $18 student pass members ignoring guest unlocks, (ii) projected monthly operating profit during the academic year at 400 members plus $600 in guest unlocks, and (iii) projected monthly operating profit or loss during the summer term (160 members plus $300 in guest unlocks). Show all work.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes contribution margin = $18 − $3 = $15/member and break-even volume = $4,200 / $15 = 280 monthly members."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes academic-year monthly profit = (400 × $15) + $600 − $4,200 = $6,600 − $4,200 = $2,400/month (or Revenue $7,800 − VC $1,200 − FC $4,200)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes summer-term monthly loss = (160 × $15) + $300 − $4,200 = $2,700 − $4,200 = −$1,500/month (a $1,500 monthly loss)."
+                    }
+                  ],
+                  "answer": "(i) Break-even is 280 members/month ($4,200 / $15). (ii) Academic-year monthly operating profit at 400 members plus $600 guest rides is $2,400/month. (iii) Summer-term monthly operating result drops to a −$1,500/month loss ($4,500 cumulative loss across 3 summer months).",
+                  "steps": [
+                    "Unit CM = $18 − $3 = $15/member → Break-even = $4,200 / $15 = 280 members.",
+                    "Academic month: Rev = (400 × $18) + $600 = $7,800; TC = $4,200 + (400 × $3) = $5,400 → Profit = $2,400.",
+                    "Summer month: Rev = (160 × $18) + $300 = $3,180; TC = $4,200 + (160 × $3) = $4,680 → Loss = −$1,500."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify two distinct non-financial validation risks (one regulatory/partner risk and one customer-acquisition or retention risk) exposed by the canvas and interview notes, and explain how each threatens Year 1 feasibility.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies the regulatory/Key Partner risk: needing a formal municipal dock permit and university transit approval could delay launch past fall orientation or restrict prime dock locations."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a distinct customer-acquisition or retention risk (e.g., relying heavily on orientation fairs and dock QR signs may miss reaching 400 paid subscribers before winter weather, OR poor uphill availability/broken bikes could trigger rapid monthly pass cancellations)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Links both risks clearly to Year 1 financial feasibility (missing the 280-member break-even base or missing fall semester enrollment peak)."
+                    }
+                  ],
+                  "answer": "First (regulatory/partner risk), installing 6 solar docks requires both university transit approval and municipal permits; permitting delays past fall orientation would forfeit ReCycle's primary acquisition window and leave fixed lease costs running with minimal revenue. Second (retention/acquisition risk), if morning downhill surges leave empty docks or winter weather cuts ridership, monthly cancel-anytime subscribers could quickly fall below the 280-member break-even mark.",
+                  "steps": [
+                    "Cite university/municipal dock permitting as a blocking Key Partner dependency.",
+                    "Cite seasonality/retention or single-channel fall orientation dependence as a threat to staying above 280 members."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Propose two coordinated Business Canvas revisions (naming the exact Canvas blocks updated) that directly mitigate the summer loss OR the downhill imbalance, and state the expected financial or operational effect of each.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete first revision naming exact Canvas blocks (e.g., Customer Segments + Revenue Streams: add summer camp/tourist weekend passes or semester-long prepaid passes; OR Cost Structure + Key Partners: negotiate seasonal 9-month bike lease pauses to cut summer fixed costs)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a second distinct revision naming exact Canvas blocks (e.g., Customer Relationships + Revenue Streams: offer $1 ride-credit rewards for riding bikes uphill back to hilltop docks, OR Value Propositions: revise the '3-min ride promise' to a 'real-time app dock availability map' with realistic expectations) with concrete impact."
+                    }
+                  ],
+                  "answer": "Revision 1 (Customer Segments & Revenue Streams): Add summer conference attendees and local downtown tourists via $12 day passes and sell prepaid 9-month academic passes ($145 upfront) to lock in fall/spring retention and generate cash reserves covering summer fixed overhead. Revision 2 (Customer Relationships & Key Activities): Offer automated $1 account credits in the billing app to riders who dock bikes at empty hilltop stations before 10 a.m., crowdsourcing uphill rebalancing far more cheaply than leasing a dedicated rebalancing truck.",
+                  "steps": [
+                    "Tie each concrete revision explicitly to named Canvas blocks.",
+                    "Explain how the revision improves unit economics, seasonal cash flow, or operational reliability."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-pe-f5"
+              ]
+            },
+            {
+              "id": "bpf-pe-fr2",
+              "type": "CASE",
+              "prompt": "VerveFit manufactures recycled-nylon athletic leggings at a direct production cost of $22 per pair. Management sells leggings direct-to-consumer on its website for $88 (with $10 per pair in shipping and payment fees) and is evaluating an offer from regional fitness boutiques to buy wholesale at $52 per pair (with $2 per pair in bulk freight). Separately, VerveFit's latest digital campaign spent $2,700 for 40,000 ad impressions, earning a 2.5% click-through rate and a 6.0% checkout conversion rate; acquired direct buyers average 3.0 pairs over their customer lifetime.",
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "For VerveFit's direct-to-consumer leggings ($88 price, $22 direct production cost), compute (i) gross profit margin percentage on price and (ii) markup percentage on cost.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes gross profit = $88 − $22 = $66 and gross profit margin = $66 / $88 = 75.0%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes markup on cost = $66 / $22 = 300.0%."
+                    }
+                  ],
+                  "answer": "Gross profit margin is 75.0% ($66 / $88), and markup on cost is 300.0% ($66 / $22).",
+                  "steps": [
+                    "Gross profit = $88 − $22 = $66 per pair.",
+                    "Gross margin = $66 / $88 = 75.0%; Markup on cost = $66 / $22 = 300.0%."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the unit contribution margin (after direct cost and channel shipping/fees) for both Direct-to-Consumer and Fitness Boutique Wholesale, and determine how many wholesale pairs VerveFit must sell to match the contribution dollars of 500 direct pairs.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes DTC contribution = $88 − $22 − $10 = $56/pair and Wholesale contribution = $52 − $22 − $2 = $28/pair."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes required wholesale volume = (500 × $56) / $28 = $28,000 / $28 = 1,000 wholesale pairs (exactly 2× DTC volume)."
+                    }
+                  ],
+                  "answer": "DTC unit contribution is $56/pair and wholesale unit contribution is $28/pair. VerveFit must sell 1,000 wholesale pairs to match the $28,000 contribution of 500 direct pairs.",
+                  "steps": [
+                    "DTC CM = $88 − $22 − $10 = $56/pair → 500 pairs = $28,000.",
+                    "Wholesale CM = $52 − $22 − $2 = $28/pair → $28,000 / $28 = 1,000 pairs."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using the digital campaign metrics, compute (i) total new paying customers acquired, (ii) Customer Acquisition Cost (CAC), (iii) lifetime contribution value (LTV) using $56/pair contribution across 3.0 lifetime pairs, and (iv) the LTV-to-CAC ratio.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes visitors = 40,000 × 0.025 = 1,000; buyers = 1,000 × 0.06 = 60 customers; CAC = $2,700 / 60 = $45.00."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes LTV = 3.0 × $56 = $168.00 and LTV:CAC = $168 / $45 = 3.73:1."
+                    }
+                  ],
+                  "answer": "The campaign acquired 60 buyers at a $45.00 CAC. With an LTV of $168.00 (3.0 pairs × $56), the LTV-to-CAC ratio is 3.73:1.",
+                  "steps": [
+                    "Visitors = 40,000 × 2.5% = 1,000; Paying customers = 1,000 × 6.0% = 60.",
+                    "CAC = $2,700 / 60 = $45.00; LTV = 3.0 × $56 = $168.00; LTV:CAC = $168 / $45 = 3.73:1."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Should VerveFit expand into fitness boutiques while continuing its digital DTC channel? Recommend a channel strategy and address one specific channel-conflict safeguard.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends selective omnichannel expansion (or prioritizing DTC with selective boutique partners) justified with unit economics—e.g., DTC has a healthy 3.73:1 LTV:CAC and $56 CM, while boutiques offer zero-CAC physical try-on exposure if incremental volume justifies the $28 CM."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a concrete channel-conflict safeguard (e.g., Minimum Advertised Price [MAP] policy keeping retail at $88, avoiding deep website flash sales that undercut boutiques, or offering boutique-exclusive colorways)."
+                    }
+                  ],
+                  "answer": "Adopt a selective omnichannel strategy: keep scaling digital DTC (strong 3.73:1 LTV:CAC and $56 unit contribution) while partnering selectively with high-traffic yoga and fitness boutiques where zero-CAC physical try-ons introduce new customers to the brand. To prevent channel conflict, enforce a consistent $88 pricing policy (avoiding frequent website markdowns that undercut boutique shelves) or release boutique-exclusive colorways.",
+                  "steps": [
+                    "Weigh DTC's 3.73:1 ratio and $56 margin against boutiques' physical discovery benefits at $28 margin.",
+                    "Include a concrete anti-conflict safeguard (price parity/MAP or exclusive SKUs)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bpf-pe-fr3",
+              "type": "CASE",
+              "prompt": "Carlos owns Apex Print Co. and needs $40,000 to purchase a wide-format commercial printer. His bank offers two fixed-rate equipment loans shown in the bar chart: Option A (48 months, 7.2% APR, $961.57/month, $6,155 total interest) and Option B (72 months, 7.8% APR, $697.43/month, $10,215 total interest). Apex's pre-loan year-end financials appear below:\n\n| Apex Print Co. Financial Line | Amount ($) |\n| --- | --- |\n| Net Income (for the year just ended) | $34,000 |\n| Non-cash Depreciation included in operating expenses | $16,000 |\n| Year-over-year increase in Accounts Receivable | +$22,000 |\n| Year-over-year increase in Accounts Payable | +$4,000 |\n| Current Assets / Current Liabilities | $72,000 / $48,000 |\n| Total Assets / Total Liabilities | $210,000 / $126,000 |",
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET",
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the equipment loan bar chart, calculate (i) how much monthly cash outflow Option B saves compared with Option A, and (ii) how much extra total interest Option B costs over the life of the loan.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates monthly cash-flow savings under Option B = $961.57 − $697.43 = $264.14/month."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates extra total interest under Option B = $10,215 − $6,155 = $4,060."
+                    }
+                  ],
+                  "answer": "Option B lowers the monthly payment by $264.14/month ($697.43 vs. $961.57), but costs $4,060 more in total interest over the loan term ($10,215 vs. $6,155).",
+                  "steps": [
+                    "Monthly savings = $961.57 − $697.43 = $264.14/month.",
+                    "Extra total interest = $10,215 − $6,155 = $4,060."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "From the pre-loan financial table, compute Apex Print Co.'s (i) Owner's Equity, (ii) Current Ratio, and (iii) Debt-to-Equity Ratio.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Owner's Equity = $210,000 − $126,000 = $84,000 and Current Ratio = $72,000 / $48,000 = 1.50."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Debt-to-Equity = $126,000 / $84,000 = 1.50."
+                    }
+                  ],
+                  "answer": "Owner's Equity is $84,000; Current Ratio is 1.50; Debt-to-Equity Ratio is 1.50.",
+                  "steps": [
+                    "Owner's Equity = Total Assets ($210,000) − Total Liabilities ($126,000) = $84,000.",
+                    "Current Ratio = $72,000 / $48,000 = 1.50 (Working Capital = $24,000).",
+                    "Debt-to-Equity = $126,000 / $84,000 = 1.50."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Reconcile Apex Print Co.'s Operating Cash Flow from Net Income, depreciation, and working-capital changes (assuming zero Inventory change), and explain why cash flow lagged behind Net Income plus depreciation.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Operating Cash Flow = $34,000 + $16,000 − $22,000 + $4,000 = $32,000."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that a $22,000 jump in uncollected Accounts Receivable absorbed cash (only partially offset by $4,000 in added Accounts Payable), pulling OCF down from $50,000 to $32,000."
+                    }
+                  ],
+                  "answer": "Operating Cash Flow was $32,000 ($34k NI + $16k depreciation − $22k AR increase + $4k AP increase). Even though Net Income plus non-cash depreciation totaled $50,000, $22,000 in unpaid customer invoices tied up working capital and left cash flow below accounting profit.",
+                  "steps": [
+                    "OCF = $34,000 + $16,000 − $22,000 + $4,000 = $32,000.",
+                    "Note that rising AR (+$22,000) is a cash outflow because billed print clients have not yet paid."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Recommend either Option A or Option B for Apex Print Co., justifying your choice using both total borrowing cost ($4,060 gap) and Apex's current operating cash flow / working-capital condition. Also note one rule Carlos must follow regarding separating personal and business finances.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends Option A (saves $4,060 in interest and retires debt 2 years faster while annual payments of ~$11,539 remain well within $32,000 OCF) OR Option B (preserves $264/month liquidity cushion while collecting slow AR and managing post-loan D/E rising to 1.98) with explicit math."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States a concrete personal-vs.-business financial discipline rule (e.g., keep dedicated business checking/loan accounts separate from Carlos's personal emergency fund and avoid commingling household expenses to preserve accurate statements and LLC liability protection)."
+                    }
+                  ],
+                  "answer": "Recommend Option A (48 months) paired with tighter AR collection: annual loan payments of $11,539 are comfortably covered by $32,000 in Operating Cash Flow (leaving ~$20,461/year before new printer profits) and save $4,060 in total interest while reducing post-loan leverage ($166k / $84k = 1.98 D/E) two years faster. (Option B is also defensible if client AR delays remain chronic and cash preservation is paramount.) Regardless of loan term, Carlos must keep business accounts strictly separate from personal bank accounts and emergency reserves to preserve accurate accounting and liability protection.",
+                  "steps": [
+                    "Compare annual debt service ($11,539/yr for A vs. $8,369/yr for B) against $32,000 OCF and the $4,060 interest difference.",
+                    "Emphasize separating personal finances/emergency savings from business accounts."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "bpf-pe-f6"
+              ]
+            },
+            {
+              "id": "bpf-pe-fr4",
+              "type": "CASE",
+              "prompt": "QuickCrate Fulfillment packs subscription boxes for e-commerce brands across four sequential workstations operating one 8-hour daily shift. QuickCrate wants to accept a new client requiring daily capacity of 640 orders/shift.\n\n| Operations & Supply-Chain Exhibit | Value |\n| --- | --- | \n| Workstation capacities (orders/hour) | Receiving: 110 · Picking: 85 · Packing: 65 · Dispatch: 95 |\n| Packing upgrade option | Adding 1 cross-trained packer raises Packing by +20 orders/hr |\n| Shipping-tape roll usage & supplier terms | 50 rolls/day; 5-day normal lead time; 80 rolls safety stock |\n| Cardboard box sourcing (100,000 boxes/year) | Single vendor: $0.90/box; Dual-sourcing blended cost: $0.96/box |\n| Single-vendor disruption risk | 20% annual probability of port strike causing $45,000 fulfillment loss |",
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY",
+                "BPF.4.SUPPLY_CHAIN_INVENTORY",
+                "BPF.4.PROJECT_RISK_CONTINGENCY",
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify QuickCrate's current bottleneck and current 8-hour shift capacity. Then calculate the new bottleneck rate and new 8-hour shift capacity if QuickCrate adds the cross-trained packer (+20 orders/hr to Packing), and state whether QuickCrate can meet the 640-order/shift target.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies Packing (65 orders/hr) as the current bottleneck with current shift capacity = 65 × 8 = 520 orders/shift."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes new Packing rate = 85 orders/hr (tying Picking at 85 orders/hr as the new bottleneck) and new shift capacity = 85 × 8 = 680 orders/shift, confirming QuickCrate exceeds the 640-order target."
+                    }
+                  ],
+                  "answer": "Current bottleneck is Packing at 65 orders/hr, capping output at 520 orders per 8-hour shift. Adding one packer raises Packing to 85 orders/hr (tying Picking as the new bottleneck), lifting capacity to 680 orders/shift—sufficient to meet the 640-order target.",
+                  "steps": [
+                    "Current capacity = min(110, 85, 65, 95) × 8 = 65 × 8 = 520 orders/shift.",
+                    "Upgraded capacity = min(110, 85, 85, 95) × 8 = 85 × 8 = 680 orders/shift ≥ 640."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate QuickCrate's Reorder Point (ROP) for shipping-tape rolls at the normal 5-day lead time, and recalculate the revised ROP if peak-season freight congestion extends supplier lead time to 8 days.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates normal ROP = (50 × 5) + 80 = 330 rolls."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates congested-season ROP = (50 × 8) + 80 = 480 rolls (+150 rolls earlier trigger)."
+                    }
+                  ],
+                  "answer": "Normal Reorder Point is 330 rolls; during 8-day peak congestion, the Reorder Point rises to 480 rolls.",
+                  "steps": [
+                    "Normal ROP = (50 rolls/day × 5 days) + 80 safety stock = 250 + 80 = 330 rolls.",
+                    "Peak ROP = (50 rolls/day × 8 days) + 80 safety stock = 400 + 80 = 480 rolls."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Quantify the annual cost premium of dual-sourcing cardboard boxes versus the expected annual disruption loss of staying single-sourced, and recommend which sourcing strategy QuickCrate should adopt.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes dual-source annual premium = ($0.96 − $0.90) × 100,000 = $6,000/year."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes expected single-source disruption loss = 0.20 × $45,000 = $9,000/year and recommends dual-sourcing because paying $6,000 saves $3,000/year in expected risk cost while avoiding contract penalties."
+                    }
+                  ],
+                  "answer": "Recommend dual-sourcing. Paying an extra $0.06/box across 100,000 boxes costs $6,000/year, which is $3,000 less than the $9,000 expected annual outage loss (20% × $45,000) under single-sourcing and shields e-commerce client SLAs during port disruptions.",
+                  "steps": [
+                    "Dual-source premium = $0.06 × 100,000 = $6,000/year.",
+                    "Expected outage loss = 0.20 × $45,000 = $9,000/year → dual-sourcing saves $3,000/year in expected total cost."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Design one employee incentive adjustment and one operational KPI that will prevent packing errors from rising as QuickCrate scales from 520 to 640 daily orders.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a balanced team/individual incentive linking pay or bonuses to BOTH order throughput and error-free accuracy (rather than speed alone)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Defines a concrete operational KPI (e.g., Order Accuracy Rate / Mis-pick Rate, On-Time Dispatch %, or Cost per Accurate Order) with how management acts if it drifts off target."
+                    }
+                  ],
+                  "answer": "Incentive: award weekly team bonuses only when shifts hit ≥640 orders AND maintain ≥99.2% packing accuracy, preventing staff from cutting corners for speed. KPI: track daily Order Accuracy Rate (percentage of boxes shipped with zero missing or damaged items) on the floor dashboard so supervisors immediately pause and retrain stations if error rates exceed 0.8%.",
+                  "steps": [
+                    "Pair speed incentives with quality gates to avoid misaligned rushing.",
+                    "Select a daily leading/operational accuracy KPI with a clear intervention trigger."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

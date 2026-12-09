@@ -1,0 +1,179 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "exam-format",
+  "kind": "strategy",
+  "title": "How the exam runs and how to pace it",
+  "author": "mic-guides-author",
+  "summary": "Complete structure of the May 2027 AP® Microeconomics Exam: 60 five-choice (A–E) questions in 70 minutes, 3 free-response questions in 60 minutes (10-minute reading period + 50 minutes writing), hybrid digital Bluebook plus paper FR booklet delivery, four-function calculator rules, unit weights, and pacing checkpoints.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "structure",
+      "title": "May 2027 exam structure and weights",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The May 2027 AP® Microeconomics Exam runs 2 hours 10 minutes (130 minutes total) across two sections. Unlike four-option STEM exams, AP® Microeconomics uses five-option (A–E) multiple-choice questions and allows only a basic four-function calculator."
+        },
+        {
+          "type": "table",
+          "caption": "May 2027 AP® Microeconomics Exam format. Source: College Board's AP® Microeconomics exam pages, checked 2026-12-09.",
+          "head": [
+            "Section",
+            "Questions",
+            "Minutes",
+            "Calculator",
+            "Exam weight"
+          ],
+          "rows": [
+            [
+              "Section I: Multiple choice",
+              "60 five-choice (A–E) questions",
+              "70",
+              "Four-function only",
+              "66.7%"
+            ],
+            [
+              "Section II: Free response",
+              "3 questions (1 Long, 2 Short)",
+              "60 (includes 10-min reading period)",
+              "Four-function only",
+              "33.3%"
+            ],
+            [
+              "Total exam",
+              "60 MC + 3 FR",
+              "130 (2 hr 10 min)",
+              "Four-function only throughout",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hybrid digital delivery: Section I multiple-choice items are answered in Bluebook, while Section II free-response questions—including all hand-drawn graphs—are written in a paper response booklet. Liminal practice exams are printed for markup and graph practice.",
+            "Calculator policy: Only a four-function calculator (+, −, ×, ÷, and basic square root/percent) is permitted on both sections; scientific and graphing calculators are NOT allowed. Bluebook supplies a built-in four-function calculator in Section I.",
+            "No formula sheet: No reference or equation sheet is provided on exam day. You must recall midpoint elasticity, area formulas for surplus/DWL, cost identities, profit-maximization rules, and marginal utility/input ratios directly.",
+            "Raw points only: Liminal practice exams score Section I out of 60 raw points (1 point per MC) and Section II out of 20 raw points (10 points for Question 1 Long, 5 points each for Questions 2 and 3 Short). Liminal reports raw points only and does not convert totals to the 1–5 scale."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Six-unit scope and Section I weighting. Source: College Board's AP® Microeconomics course overview, checked 2026-12-09.",
+          "head": [
+            "Unit",
+            "Topic focus",
+            "Exam MC weight",
+            "Questions on each Liminal practice exam"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Basic Economic Concepts",
+              "12–15%",
+              "8 of 60"
+            ],
+            [
+              "Unit 2",
+              "Supply and Demand",
+              "20–25%",
+              "13 of 60"
+            ],
+            [
+              "Unit 3",
+              "Production, Cost, and the Perfect Competition Model",
+              "22–25%",
+              "14 of 60"
+            ],
+            [
+              "Unit 4",
+              "Imperfect Competition",
+              "15–22%",
+              "11 of 60"
+            ],
+            [
+              "Unit 5",
+              "Factor Markets",
+              "10–13%",
+              "7 of 60"
+            ],
+            [
+              "Unit 6",
+              "Market Failure and the Role of Government",
+              "8–13%",
+              "7 of 60"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Notice the concentration: Units 2, 3, and 4 together account for roughly 60–70% of Section I (38 of 60 questions on each Liminal practice exam) and anchor the Long free-response question. Yet Units 1, 5, and 6 supply crisp, high-yield calculation and graphing points that regularly decide the two Short free-response questions."
+        }
+      ]
+    },
+    {
+      "id": "pacing",
+      "title": "Pacing checkpoints and where pacing breaks down",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Section I target: 70 seconds per question via two passes",
+          "text": "Sixty five-choice questions in 70 minutes averages 1 minute 10 seconds per question. Checkpoints: Question 20 by minute 22, Question 40 by minute 45, and Question 60 by minute 65—leaving 5 minutes to revisit flagged calculations and verify zero blank answers.",
+          "conditions": [
+            "There is zero guessing penalty; never leave a bubble blank even if time runs short.",
+            "If a dense cost table or multi-step area calculation stalls past 90 seconds, mark your best provisional choice, flag the item, and finish straightforward conceptual items first."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Section II split: 10-minute reading period + 25 / 12.5 / 12.5 writing",
+          "text": "Use the 10-minute reading period to sketch every required graph in miniature, identify market structure (perfect competition vs. monopoly vs. monopsony vs. externality), and check arithmetic setups for all three prompts. Then spend ~25 minutes on Question 1 (Long, half of Section II weight) and ~12–13 minutes each on Questions 2 and 3 (Short).",
+          "conditions": [
+            "Pacing breaks down when students spend 40 minutes polishing Question 1 and leave Question 3 half-empty; finishing every subpart cleanly earns far more raw points than perfection on one question."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Bringing a graphing or scientific calculator to exam day or relying on graphing-calculator memory during practice.",
+          "fix": "Practice every single Liminal unit test, mixed set, and practice exam strictly with a plain four-function calculator so midpoint fractions and triangle areas stay effortless under exam rules."
+        },
+        {
+          "type": "check",
+          "id": "mic-exam-format-c1",
+          "prompt": "Evaluate each claim about the May 2027 AP® Microeconomics Exam as true or false, and fix any false claim: (a) Section I contains 60 four-choice questions in 70 minutes. (b) A scientific calculator is allowed on Section II. (c) Section II lasts 60 minutes including a 10-minute reading period and comprises 1 Long and 2 Short questions. (d) No formula sheet is supplied on exam day.",
+          "hint": "Check choice count (4 vs. 5) and calculator tier (four-function vs. scientific).",
+          "answer": "(a) False: Section I contains 60 FIVE-choice (A–E) questions in 70 minutes. (b) False: only a FOUR-function calculator is permitted on both sections. (c) True. (d) True.",
+          "steps": [
+            "Verify Section I choice count: AP® Microeconomics uses 5 options (A–E), not 4.",
+            "Verify calculator policy: four-function only throughout both sections; scientific and graphing models are barred.",
+            "Confirm Section II timing (60 min total with 10-min reading period; 1 Long + 2 Short) and absence of a formula sheet."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Five-choice multiple-choice strategy",
+              "ref": "guide:multiple-choice-methods"
+            },
+            {
+              "label": "Free-response graphing and writing guide",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Key graphs and formulas to memorize",
+              "ref": "guide:key-graphs-and-formulas"
+            },
+            {
+              "label": "Take Practice exam A (130 min)",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "practice-exam",
+  "kind": "practice-exam",
+  "title": "Practice exam A",
+  "author": "elang-exam-a-author",
+  "directions": "This full-length AP® English Language and Composition practice exam follows the May 2027 format: Section I contains 45 multiple-choice questions across 5 sets (24 Reading questions and 21 Writing questions) in 60 minutes (45% of exam weight), and Section II contains 3 essays (Synthesis, Rhetorical Analysis, Argument) in 135 minutes including a 15-minute reading period (55% of exam weight; 195 minutes total). No calculator or external reference sheet is allowed. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "figures": [
+    {
+      "id": "elang-pe-f1",
+      "alt": "Dual-series line graph titled Library Digital Checkouts vs. E-Book License Spending (2016–2025) across 120 simulated municipal library systems. Solid line shows Materials Budget on E-Book Licenses rising from 22% in 2016 to 29% (2018), 41% (2020), 49% (2022), 55% (2024), and 58% (2025). Dashed line shows Digital Share of Checkouts rising from 18% in 2016 to 23% (2018), 36% (2020), 39% (2022), 42% (2024), and 44% (2025).",
+      "caption": "Source F (Question 1): Simulated 2016–2025 digital circulation share versus metered e-book licensing budget share."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "elang-pe-s1",
+      "title": "Passage 1 (Reading): Henry David Thoreau, Walden (1854), Chapter II: 'Where I Lived, and What I Lived For'",
+      "text": "Context: After spending two years living simply beside Walden Pond outside Concord, Massachusetts, Henry David Thoreau addresses nineteenth-century American readers absorbed in commercial bustle and daily news.\n\nWe must learn to reawaken and keep ourselves awake, not by mechanical aids, but by an infinite expectation of the dawn, which does not forsake us in our soundest sleep. I know of no more encouraging fact than the unquestionable ability of man to elevate his life by a conscious endeavor. It is something to be able to paint a particular picture, or to carve a statue, and so to make a few objects beautiful; but it is far more glorious to carve and paint the very atmosphere and medium through which we look, which morally we can do. To affect the quality of the day, that is the highest of arts. Every man is tasked to make his life, even in its details, worthy of the contemplation of his most elevated and critical hour. If we refused, or rather used up, such paltry information as we get, the oracles would distinctly inform us how this might be done.\n\nI went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life, to live so sturdily and Spartan-like as to put to rout all that was not life, to cut a broad swath and shave close, to drive life into a corner, and reduce it to its lowest terms, and, if it proved to be mean, why then to get the whole and genuine meanness of it, and publish its meanness to the world; or if it were sublime, to know it by experience, and be able to give a true account of it in my next excursion. For most men, it appears to me, are in a strange uncertainty about it, whether it is of the devil or of God, and have somewhat hastily concluded that it is the chief end of man here to \"glorify God and enjoy him forever.\"\n\nWhy should we live with such hurry and waste of life? We are determined to be starved before we are hungry. Men say that a stitch in time saves nine, and so they take a thousand stitches to-day to save nine tomorrow. As for work, we haven't any of any consequence. We have the Saint Vitus' dance, and cannot possibly keep our heads still. If I should only give a few pulls at the parish bell-rope, as for a fire, that is, without setting the bell, there is hardly a man on his farm in the outskirts of Concord, notwithstanding that press of engagements which was his excuse so many times this morning, nor a boy, nor a woman, I might almost say, but would forsake all and follow that sound, not mainly to save property from the flames, but, if we will confess the truth, much more to see it burn, since burn it must, and we, be it known, did not set it on fire,—or to see it put out, and have a hand in it, if that is done as handsomely; yes, even if it were the parish church itself. Hardly a man takes a half hour's nap after dinner, but when he wakes he holds up his head and asks, \"What's the news?\" as if the rest of mankind had stood his sentinels. Some give directions to be waked every half hour, doubtless for no other purpose; and then, to pay for it, they tell what they have dreamed. After a night's sleep the news is as indispensable as the breakfast. \"Pray tell me any thing new that has happened to a man any where on this globe,\"—and he reads it over his coffee and rolls, that a man has had his eyes gouged out this morning on the Wachito River; never dreaming the while that he lives in the dark unfathomed mammoth cave of this world, and has but the rudiment of an eye himself."
+    },
+    {
+      "id": "elang-pe-s2",
+      "title": "Passage 2 (Reading): 'The Paradox of Predictive Maps' (Original Liminal Essay)",
+      "text": "Context: The following original analytical essay examines how turn-by-turn satellite navigation reshapes spatial memory and local civic awareness.\n\nTwo decades ago, finding an unfamiliar address across a mid-sized city required unfolding a creased paper map, memorizing three arterial landmarks, and scanning street signs with alert peripheral vision. Today, a glowing dashboard arrow strips navigation down to obedient micro-commands: turn right in four hundred feet, merge left at the ramp, recalculate silently whenever traffic stalls. Commuters undoubtedly arrive faster and suffer fewer missed highway exits, yet cognitive neuroscientists and urban historians warn that outsourcing orientation carries an overlooked civic cost.\n\nControlled navigation experiments reveal a striking neurological contrast between map-based wayfinding and turn-by-turn prompting. Participants who follow spoken GPS commands navigate accurately on their first trip, yet when asked afterward to sketch the neighborhood's layout or locate landmarks three blocks off the main corridor, they perform dramatically worse than walkers who navigated using static maps. Spatial orientation relies on the hippocampus constructing a flexible mental atlas—an internal grid built only through active landmark comparison, occasional wrong turns, and self-correction. When an algorithm handles every spatial decision, the brain shifts from exploratory mapping into passive stimulus-response habits.\n\nThat cognitive narrowing radiates outward into neighborhood commerce and community life. Predictive routing algorithms optimize strictly for single-vehicle travel time, diverting thousands of non-local commuters down quiet residential side streets to shave ninety seconds off an arterial backup while steering drivers past independent bakeries, hardware stores, and pocket parks that sit just outside algorithmic 'fastest-path' corridors. Residents who never glance away from the blue line inhabit their own hometowns as isolated tunnels linking home, office, and big-box parking lots rather than as interconnected neighborhoods.\n\nSkeptics fairly counter that nostalgic tributes to paper atlases romanticize frustrating delays—and for emergency paramedics, visually impaired pedestrians using audio cues, or delivery drivers on tight schedules, real-time digital routing is an indispensable triumph. The constructive remedy is neither banning navigation apps nor pretending folded glovebox maps will return. Rather, drivers and city walkers can reclaim spatial agency selectively: turning off spoken prompts on familiar local errands, consulting an overview map before departing, and treating occasional detours not as wasted minutes, but as the quiet price of genuinely knowing where we live."
+    },
+    {
+      "id": "elang-pe-s3",
+      "title": "Passage 3 (Writing): Draft Feature on Adaptive Reuse of Industrial Grain Silos (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of an architectural feature essay examining the adaptive reuse of decommissioned industrial grain silos.\n\n[1] Rising like pale concrete cylinders beside riverfronts and railway sidings across the American Midwest, hundreds of abandoned grain elevators stand as monumental relics of twentieth-century bulk agriculture. [2] Built with poured slip-form concrete walls up to twelve inches thick, these towering cylinders resist weather so stubbornly that demolishing a single complex with explosives can cost municipalities more than two million dollars. [3] Adaptive reuse architects have therefore begun reimagining hollow grain silos as museums, indoor climbing centers, neighborhood libraries, and sunlit residential lofts. [4] Carvers using diamond-wire concrete saws slice soaring elliptical atriums straight through clustered cylindrical tubes, transforming dark storage bins into luminous sculptural galleries. [5] In 1938, a Danish textile designer introduced a bestselling wool chair at an exhibition in Copenhagen. [6] Skeptical municipal developers often warn that curved concrete interiors complicate standard plumbing lines, elevator shafts, and thermal insulation. [7] While retrofitting cylindrical shells indeed demands custom engineering and careful moisture sealing, life-cycle carbon audits show that reusing existing concrete cores avoids up to 65% of the embodied greenhouse emissions released by demolishing and pouring new steel-and-glass structures. [8] Moreover, keeping historic grain complexes intact anchors neighborhood identity, reminding residents of the rail workers and farm cooperatives whose labor shaped local riverfront towns. [9] Walking past a restored concrete silo glowing softly at dusk, visitors sense both industrial endurance and creative renewal. [10] Adaptive reuse cannot rescue every structurally fractured industrial ruin, yet where concrete shells remain sound, turning yesterday's storage monoliths into public gathering spaces offers cities a leaner, richer future."
+    },
+    {
+      "id": "elang-pe-s4",
+      "title": "Passage 4 (Writing): Draft Science Article on Citizen-Science Bird-Banding Networks (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of an article examining how volunteer bird-banding networks help ecologists track climate-driven seasonal shifts.\n\n[1] Every April before dawn, volunteer ornithologists string fine nylon mist nets along coastal dunes and wooded river corridors to intercept migrating warblers resting overnight. [2] Gently untangling each tiny songbird, a licensed bander weighs the bird, inspects its wing feathers, slips a featherlight numbered aluminum ring around one leg, and releases it back into the canopy within three minutes. [3] Although amateur field observers have clipped metal bands onto birds for over a century, pooling millions of volunteer recaptures into open digital databases has turned a quiet pastime into a continental climate instrument. [4] Comparing banding logs from the 1970s against records gathered over the past decade reveals that several North American songbird species now arrive at northern breeding grounds five to nine days earlier each spring. [5] However, earlier spring arrival does not automatically protect migrating flocks from warming ecosystems. [6] Oak leaf emergence and caterpillar hatches—triggered directly by local spring warmth—often advance even faster than long-distance migrants flying north from Central America on fixed day-length cues, creating a perilous 'phenological mismatch' when hungry nestlings hatch after peak insect food has passed. [7] Professional university field stations rarely possess the staffing or grant budgets needed to monitor hundreds of dispersed stopover valleys simultaneously. [8] Consequently, trained citizen banders supply dense geographic coverage that lone academic teams could never replicate independently. [9] Strict federal permitting, hands-on apprenticeship hours, and careful bird-handling protocols ensure that volunteer enthusiasm never compromises animal welfare or scientific data integrity. [10] Ultimately, banding stations prove how disciplined public participation can extend ecological science far beyond university walls."
+    },
+    {
+      "id": "elang-pe-s5",
+      "title": "Passage 5 (Writing): Draft Cultural Essay on Letterpress Printing Revival (Original Liminal Draft)",
+      "text": "Context: The following passage is an early draft of a cultural essay examining why independent printmakers and young designers are returning to historic letterpress printing.\n\n[1] Inside a sunlit storefront workshop just blocks from sleek software studios, an iron platen press built in 1914 clatters rhythmically as a printmaker slides crisp cotton cardstock against inked lead type. [2] At first glance, setting individual metal letters backward by hand in an era of instant digital layout seems hopelessly slow and economically irrational. [3] Yet independent bookmakers, poetry presses, and university design studios report steady growth in letterpress apprenticeships and community print-shop memberships. [4] Designers drawn to metal type rarely reject digital tools altogether; they seek the tactile discipline that physical spacing imposes on every word. [5] On a glowing laptop monitor, a writer can swap forty typefaces in ten seconds without pausing to consider rhythm, margin balance, or paper weight. [6] By contrast, hand-setting lead characters forces deliberate patience—every comma, em-space, and line break occupies real metallic width inside a steel frame. [7] Running a hand-fed press also leaves a subtle physical impression pressed lightly into cotton fiber, giving finished broadsides a durability and sensory presence flat laser toner never captures. [8] Critics occasionally dismiss letterpress workshops as expensive artisanal nostalgia catering solely to luxury wedding invitations. [9] Although commercial stationery indeed helps many print shops pay studio rent, those same presses routinely fund free neighborhood zine nights, student chapbooks, and accessible poster workshops for local community groups. [10] In an age of effortless scrolling and disposable screens, locking metal letters into an iron chase reminds makers that slowing the craft often deepens the thought."
+    },
+    {
+      "id": "elang-pe-s6",
+      "title": "Synthesis Packet (Question 1): Public Libraries in an Increasingly Digital Era (Original Practice Sources A–F)",
+      "text": "Note: Sources A through F are original simulated practice documents authored by Liminal for exam preparation.\n\nSource A (Civic Architecture Journal, 2025): Public libraries remain among the very few indoor civic spaces where every resident—retiree, job seeker, teenager, or parent with a stroller—is welcomed all day without purchasing a coffee or showing a membership card. During extreme summer heat waves and winter freezes, urban branches double as vital climate refuges and neighborhood meeting halls. Shrinking physical square footage to chase purely digital delivery risks severing one of democracy's last shared 'third places.'\n\nSource B (Digital Publishing and Licensing Forum Brief, 2025): Unlike a hardcover book that a library buys once for $28 and lends indefinitely under the legal doctrine of first sale, major commercial publishers license popular e-books to libraries under metered contracts costing $55 to $85 each and expiring automatically after 24 months or 26 checkouts. To keep pace with patron waitlists on digital reading apps, library directors must repurchase the exact same bestsellers repeatedly, draining funds from nonfiction backlists and physical stacks.\n\nSource C (Rural Broadband and Equity Working Paper, 2024): Across forty-eight rural and low-income suburban counties surveyed, nearly 27% of households lacked reliable home broadband or a dedicated computer suitable for filing benefit claims, applying for jobs, or completing remote coursework. Branch systems that shifted modest funds toward lending portable Wi-Fi hotspots, laptops, and audio e-books recorded sharp increases in adult credential completion and reading access among homebound seniors and shift workers.\n\nSource D (Municipal Operations Audit Commentary, 2025): Over the past decade, city councils have quietly offloaded social-service gaps—homelessness intake, tax assistance, emergency shelter, and digital troubleshooting—onto branch librarians without adding specialized social workers or proportional staffing budgets. Branch staff burnout and turnover reached record highs in 2024. Auditors warn that asking libraries to serve simultaneously as digital portals, print archives, and unmanaged social agencies dilutes core literacy missions unless cities fund dedicated partner staff.\n\nSource E (Archival Preservation Society Essay, 2024): Algorithmic recommendation carousels inside commercial e-book apps steer patrons overwhelmingly toward recent top-ten bestsellers, homogenizing reading tastes and burying small-press titles. Physical open shelves invite serendipitous discovery—wandering one aisle over to encounter an unexpected regional history, biography, or field guide—while local-history print collections safeguard municipal records that commercial digital vendors never digitize.\n\nSource F (Municipal Library Panel Survey — Visual Chart, 2025): Examine the dual-series line graph below tracking simulated 2016–2025 trends across 120 municipal library systems comparing Digital Share of Total Checkouts (%) against Share of Annual Materials Budget Spent on Metered E-Book Licenses (%).",
+      "figureIds": [
+        "elang-pe-f1"
+      ]
+    },
+    {
+      "id": "elang-pe-s7",
+      "title": "Rhetorical Analysis Passage (Question 2): Frederick Douglass, Narrative of the Life of Frederick Douglass (1845), Chapter II",
+      "text": "Context: Writing in 1845 for a largely Northern readership—many of whom misunderstood or romanticized plantation life—abolitionist and formerly enslaved orator Frederick Douglass explains the true meaning of the songs sung by enslaved people on Colonel Lloyd's Maryland plantation.\n\nThe slaves selected to go to the Great House Farm, for the monthly allowance for themselves and their fellow-slaves, were peculiarly enthusiastic. While on their way, they would make the dense old woods, for miles around, reverberate with their wild songs, revealing at once the highest joy and the deepest sadness. They would compose and sing as they went along, consulting neither time nor tune. The thought that came up, came out—if not in the word, in the sound; —and as frequently in the one as in the other. They would sometimes sing the most pathetic sentiment in the most rapturous tone, and the most rapturous sentiment in the most pathetic tone. Into all of their songs they would manage to weave something of the Great House Farm. Especially would they do this, when leaving home. They would then sing most exultingly the following words:—\n\n“I am going away to the Great House Farm! O, yea! O, yea! O!”\n\nThis they would sing, as a chorus, to words which to many would seem unmeaning jargon, but which, nevertheless, were full of meaning to themselves. I have sometimes thought that the mere hearing of those songs would do more to impress some minds with the horrible character of slavery, than the reading of whole volumes of philosophy on the subject could do.\n\nI did not, when a slave, understand the deep meaning of those rude and apparently incoherent songs. I was myself within the circle; so that I neither saw nor heard as those without might see and hear. They told a tale of woe which was then altogether beyond my feeble comprehension; they were tones loud, long, and deep; they breathed the prayer and complaint of souls boiling over with the bitterest anguish. Every tone was a testimony against slavery, and a prayer to God for deliverance from chains. The hearing of those wild notes always depressed my spirit, and filled me with ineffable sadness. I have frequently found myself in tears while hearing them. The mere recurrence to those songs, even now, afflicts me; and while I am writing these lines, an expression of feeling has already found its way down my cheek. To those songs I trace my first glimmering conception of the dehumanizing character of slavery. I can never get rid of that conception. Those songs still follow me, to deepen my hatred of slavery, and quicken my sympathies for my brethren in bonds. If any one wishes to be impressed with the soul-killing effects of slavery, let him go to Colonel Lloyd's plantation, and, on allowance-day, place himself in the deep pine woods, and there let him, in silence, analyze the sounds that shall pass through the chambers of his soul,—and if he is not thus impressed, it will only be because “there is no flesh in his obdurate heart.”\n\nI have often been utterly astonished, since I came to the north, to find persons who could speak of the singing, among slaves, as evidence of their contentment and happiness. It is impossible to conceive of a greater mistake. Slaves sing most when they are most unhappy. The songs of the slave represent the sorrows of his heart; and he is relieved by them, only as an aching heart is relieved by its tears. At least, such is my experience. I have often sung to drown my sorrow, but seldom to express my happiness. Crying for joy, and singing for joy, were alike uncommon to me while in the jaws of slavery. The singing of a man cast away upon a desolate island might be as appropriately considered as evidence of contentment and happiness, as the singing of a slave; the songs of the one and of the other are prompted by the same emotion."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 60,
+          "calculator": "none",
+          "directions": "Answer all 45 multiple-choice questions across Passages 1–5 (Sets 1–2 Reading; Sets 3–5 Writing). Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "elang-pe-mc01",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "In paragraph 1 of Passage 1, Thoreau asserts that people must awaken 'not by mechanical aids, but by an infinite expectation of the dawn' primarily to",
+              "choices": [
+                "contrast inner moral alertness with superficial industrial routines",
+                "argue alarm clocks harmed sleep in Concord",
+                "advise rural farmers to begin harvesting fields strictly before sunrise each summer",
+                "concede that philosophical insight arrives only during deep unconscious dreaming"
+              ],
+              "key": "A",
+              "rationale": "Pitting 'mechanical aids' against 'infinite expectation of the dawn' frames Thoreau's spiritual call for deliberate self-elevation over rote external habits.",
+              "distractorNotes": {
+                "B": "Alarm clocks are figurative ('mechanical aids'), not a medical argument about sleep deprivation.",
+                "C": "Thoreau is addressing moral consciousness rather than giving literal farm-harvest timetables.",
+                "D": "He insists humans must stay actively awake ('reawaken and keep ourselves awake'), not rely on dreaming."
+              }
+            },
+            {
+              "id": "elang-pe-mc02",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.1.WRITER_CONTEXT_PERSONA"
+              ],
+              "prompt": "When Thoreau declares in paragraph 2 that if life proves 'mean,' he will 'publish its meanness to the world; or if it were sublime, to know it by experience,' he projects a persona of",
+              "choices": [
+                "a cautious minister defending catechisms",
+                "a bitter recluse denying life has beauty",
+                "an empirical seeker testing existence directly without illusions",
+                "a professional travel journalist gathering amusing gossip for Boston newspapers"
+              ],
+              "key": "C",
+              "rationale": "Expressing willingness to report honestly whether reality proves 'mean' or 'sublime' casts Thoreau as an unflinching experimental investigator rather than a starry-eyed romantic.",
+              "distractorNotes": {
+                "A": "He immediately questions the hasty conventional catechism ('glorify God and enjoy him forever').",
+                "B": "He explicitly keeps open the prospect that life is 'sublime' and calls living 'so dear.'",
+                "D": "Paragraph 3 mocks news-chasing fiercely rather than adopting a newspaper gossip persona."
+              }
+            },
+            {
+              "id": "elang-pe-mc03",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "In paragraph 2, Thoreau strings together a rapid cascade of infinitives—'to live deep and suck out all the marrow... to put to rout... to cut a broad swath and shave close, to drive life into a corner, and reduce it to its lowest terms.' This cumulative syntax conveys",
+              "choices": [
+                "fierce, disciplined rigor stripping life to essentials",
+                "passive resignation to rural poverty",
+                "hesitant uncertainty over whether retiring to Walden Pond was wise",
+                "playful mockery of classical Spartan military history"
+              ],
+              "key": "A",
+              "rationale": "Piling vigorous physical verbs ('suck out', 'put to rout', 'cut', 'shave close', 'drive', 'reduce') generates relentless forward momentum mirroring Thoreau's uncompromising rigor.",
+              "distractorNotes": {
+                "B": "Thoreau explicitly rejects resignation ('nor did I wish to practise resignation').",
+                "C": "The decisive verbs express total resolve rather than hesitation.",
+                "D": "'Spartan-like' is invoked approvingly as disciplined sturdiness, not mocked."
+              }
+            },
+            {
+              "id": "elang-pe-mc04",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Why does Thoreau cite the catechism phrase '\"glorify God and enjoy him forever\"' at the close of paragraph 2?",
+              "choices": [
+                "To illustrate how most people borrow ready-made answers instead of testing life firsthand",
+                "To affirm that his Concord neighbors already understood life's highest purpose thoroughly",
+                "To argue that religious instruction should be outlawed across Massachusetts schools",
+                "To prove that ancient philosophers agreed completely with Puritan theology"
+              ],
+              "key": "A",
+              "rationale": "Calling the recited maxim something people 'somewhat hastily concluded' exposes passive conformity to inherited slogans in contrast to his own experiential inquiry.",
+              "distractorNotes": {
+                "B": "He says most people remain 'in a strange uncertainty' despite repeating the slogan.",
+                "C": "Outlawing school religious instruction is never mentioned in the excerpt.",
+                "D": "No ancient philosophers are compared with Puritan theology in paragraph 2."
+              }
+            },
+            {
+              "id": "elang-pe-mc05",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "In paragraph 3, Thoreau opens with 'Why should we live with such hurry and waste of life?' and twists the proverb 'a stitch in time saves nine' into taking 'a thousand stitches to-day to save nine tomorrow.' This rhetorical move functions primarily to",
+              "choices": [
+                "praise frugal tailors who mend worn clothes quickly",
+                "expose frantic modern busyness as absurd false economy",
+                "prove quantitatively that Concord farms suffered severe labor shortages",
+                "advise readers to postpone all household repairs until winter"
+              ],
+              "key": "B",
+              "rationale": "Hyperbolically inflating a familiar maxim of prudence ('a thousand stitches... to save nine') turns society's prized 'efficiency' inside out as compulsive waste.",
+              "distractorNotes": {
+                "A": "Stitching is a figurative satire of anxious haste, not literal praise of tailors.",
+                "C": "No labor-shortage data appears; Thoreau jokes 'As for work, we haven't any of any consequence.'",
+                "D": "Thoreau critiques obsessive anxiety over tomorrow, not literal repair schedules."
+              }
+            },
+            {
+              "id": "elang-pe-mc06",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "In paragraph 3, what point does Thoreau's hypothetical anecdote about pulling 'the parish bell-rope, as for a fire' illustrate?",
+              "choices": [
+                "People boasting of busyness abandon duties instantly for spectacle.",
+                "Concord townspeople possessed unusually brave volunteer firefighting squads.",
+                "Church bells should never ring falsely on quiet days.",
+                "Rural farmers cared more about preserving barns than protecting parish churches."
+              ],
+              "key": "A",
+              "rationale": "Showing farmers abandoning their boasted 'press of engagements' mostly 'to see it burn' exposes how society's plea of urgent busyness masks restless craving for distraction.",
+              "distractorNotes": {
+                "B": "Thoreau undercuts noble firefighting motives ('not mainly to save property... much more to see it burn').",
+                "C": "The bell-pull is a satirical thought experiment, not a civic safety rule.",
+                "D": "He remarks people would rush out 'even if it were the parish church itself,' not ranking barns above churches."
+              }
+            },
+            {
+              "id": "elang-pe-mc07",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In paragraph 3, diagnosing frantic society with 'the Saint Vitus' dance' (an involuntary twitching disorder) creates a tone that is",
+              "choices": [
+                "solemnly clinical toward medical sufferers",
+                "quietly reverent toward disciplined nineteenth-century labor",
+                "nostalgic for livelier village dances from colonial New England",
+                "bitingly satiric, mocking busyness as compulsive twitching"
+              ],
+              "key": "D",
+              "rationale": "Likening busy citizens who 'cannot possibly keep our heads still' to a nervous spasm disorder injects sharp satirical ridicule into his critique of hurry.",
+              "distractorNotes": {
+                "A": "Thoreau invokes the ailment humorously to puncture social pretension rather than offer medical sympathy.",
+                "C": "Saint Vitus' dance is a neurological malady, not a nostalgic folk dance.",
+                "B": "He dismisses contemporary bustle as 'waste of life,' the opposite of reverence."
+              }
+            },
+            {
+              "id": "elang-pe-mc08",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "At the end of paragraph 3, Thoreau contrasts a man reading over breakfast about 'a man [who] has had his eyes gouged out... on the Wachito River' with the reader himself living in 'the dark unfathomed mammoth cave of this world' with 'but the rudiment of an eye himself.' This closing metaphor underscores",
+              "choices": [
+                "physical dangers along southern rivers",
+                "the geological similarity between Kentucky limestone caverns and Walden woods",
+                "the need for improved optical medicine in nineteenth-century Massachusetts towns",
+                "the irony of chasing distant gore while staying blind at home"
+              ],
+              "key": "D",
+              "rationale": "Pitting lurid remote gossip ('eyes gouged out') against the news-consumer's own undeveloped 'rudiment of an eye' drives home Thoreau's indictment of shallow distraction.",
+              "distractorNotes": {
+                "A": "The gruesome Wachito River headline serves only as an example of sensational newspaper trivia.",
+                "C": "'Rudiment of an eye' signifies stunted spiritual perception, not literal eye disease.",
+                "B": "'Mammoth cave of this world' is a metaphor for spiritual darkness, not a geological comparison."
+              }
+            },
+            {
+              "id": "elang-pe-mc09",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "Which progression accurately traces Thoreau's line of reasoning across the three paragraphs of Passage 1?",
+              "choices": [
+                "From quoting religious catechisms approvingly, to defending volunteer firefighters, to endorsing morning coffee rituals",
+                "From attacking newspaper editors personally, to describing Walden cabin carpentry, to apologizing for leaving Concord",
+                "From urging awakening, to his woods experiment, to satirizing frantic hurry and news",
+                "From explaining geological cave formations, to comparing ancient Spartan laws, to praising modern postal efficiency"
+              ],
+              "key": "C",
+              "rationale": "Paragraph 1 calls for moral elevation ('conscious endeavor'); paragraph 2 announces his deliberate retreat to test essential facts; paragraph 3 contrasts that purpose with society's frantic gossip-chasing.",
+              "distractorNotes": {
+                "B": "Cabin carpentry never appears, and Thoreau never apologizes for living deliberately.",
+                "A": "Thoreau critiques hasty catechisms, ironic fire-spectators, and sensational breakfast news alike.",
+                "D": "Postal efficiency is not discussed here, and 'mammoth cave' is strictly metaphorical."
+              }
+            },
+            {
+              "id": "elang-pe-mc10",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS"
+              ],
+              "prompt": "Which claim best represents the overarching thesis advanced in Passage 1?",
+              "choices": [
+                "Resignation and steady habitual routines offer the surest protection against philosophical uncertainty.",
+                "Modern communication networks strengthen rural democracy by keeping isolated farmers informed.",
+                "Human beings cannot elevate their lives morally without withdrawing permanently into wilderness caves.",
+                "Deliberate living rejects anxious hurry and trivial gossip to confront life directly."
+              ],
+              "key": "D",
+              "rationale": "Thoreau unites paragraph 1's call to 'elevate his life by a conscious endeavor,' paragraph 2's quest to 'front only the essential facts,' and paragraph 3's satire of hurry and gossip.",
+              "distractorNotes": {
+                "B": "Thoreau mocks daily news obsession as spiritual blindness rather than praising communication networks.",
+                "C": "Thoreau went to the woods temporarily to learn essential facts—not demanding permanent cave exile for everyone.",
+                "A": "Paragraph 2 explicitly rejects resignation ('nor did I wish to practise resignation')."
+              }
+            },
+            {
+              "id": "elang-pe-mc11",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In paragraph 3, why does Thoreau shift repeatedly from 'I' to 'we' ('Why should we live with such hurry... We are determined to be starved... We have the Saint Vitus' dance')?",
+              "choices": [
+                "To signal that multiple coauthors drafted Walden collaboratively",
+                "To speak on behalf of an organized Concord political party running for town office",
+                "To include himself inside shared human folly rather than preaching from above",
+                "To distance himself completely from ordinary Massachusetts neighbors"
+              ],
+              "key": "C",
+              "rationale": "Inclusive 'we' pulls readers into wry self-examination alongside the speaker, softening what might otherwise sound like smug condescension.",
+              "distractorNotes": {
+                "B": "Thoreau represents no political party or town slate.",
+                "A": "Walden is famously single-authored autobiographical prose.",
+                "D": "'We' bridges speaker and audience rather than distancing him from neighbors."
+              }
+            },
+            {
+              "id": "elang-pe-mc12",
+              "stimulusId": "elang-pe-s1",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "In paragraph 3, the detail that a napping man wakes asking '\"What's the news?\" as if the rest of mankind had stood his sentinels' extends the preceding parish-bell anecdote primarily by",
+              "choices": [
+                "introducing a historical reminiscence about Revolutionary War guards in Concord",
+                "contradicting the fire anecdote by proving townspeople prefer quiet afternoon naps",
+                "offering a second comic portrait of the same restless hunger for external novelty",
+                "shifting focus toward the economic cost of printing morning newspapers"
+              ],
+              "key": "C",
+              "rationale": "Moving from chasing false fire alarms straight to demanding hourly news updates after a thirty-minute nap reinforces the paragraph's cumulative indictment of compulsive distraction.",
+              "distractorNotes": {
+                "B": "Even his naps are ruined by ordering others to wake him every half hour for gossip.",
+                "A": "'Sentinels' is a satirical metaphor for self-importance, not a Revolutionary War reminiscence.",
+                "D": "Printing costs are never mentioned in this passage."
+              }
+            },
+            {
+              "id": "elang-pe-mc13",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.1.STRATEGIC_INTRODUCTIONS"
+              ],
+              "prompt": "In paragraph 1 of Passage 2, the writer contrasts unfolding 'a creased paper map' with obeying 'a glowing dashboard arrow' mainly to",
+              "choices": [
+                "frame the shift from active spatial engagement to passive navigation clearly at the outset",
+                "prove modern drivers arrive far slower",
+                "urge automobile manufacturers to remove digital touchscreens from passenger dashboards",
+                "recount the engineering history of military global-positioning satellites"
+              ],
+              "key": "A",
+              "rationale": "Setting concrete sensory memories of paper maps alongside terse GPS micro-commands immediately establishes the essay's central cognitive and civic tension.",
+              "distractorNotes": {
+                "B": "Paragraph 1 explicitly grants that 'Commuters undoubtedly arrive faster' with GPS.",
+                "C": "Paragraph 4 explicitly rejects banning navigation apps.",
+                "D": "Military satellite engineering is never discussed anywhere in the essay."
+              }
+            },
+            {
+              "id": "elang-pe-mc14",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "In paragraph 2, why does the writer pair controlled navigation experiments with an explanation of how the hippocampus builds a mental atlas?",
+              "choices": [
+                "To argue static-map walkers never err",
+                "To link observed memory deficits directly to a brain mechanism",
+                "To show that spoken audio commands impair human hearing over several decades",
+                "To prove that cognitive neuroscientists oppose every form of digital mapping software"
+              ],
+              "key": "B",
+              "rationale": "Showing BOTH what happens (poor neighborhood sketching after GPS use) AND why it happens (the hippocampus needs active landmark comparison and self-correction) fortifies the causal claim.",
+              "distractorNotes": {
+                "A": "Paragraph 2 explicitly notes mental atlases grow through 'occasional wrong turns, and self-correction.'",
+                "C": "Auditory hearing impairment is never mentioned.",
+                "D": "Neuroscientists warn of an overlooked cost; they are not depicted opposing all digital maps."
+              }
+            },
+            {
+              "id": "elang-pe-mc15",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "How does the opening sentence of paragraph 3 ('That cognitive narrowing radiates outward into neighborhood commerce and community life') advance the essay's organization?",
+              "choices": [
+                "It shifts chronologically backward to describe nineteenth-century streetcar suburbs.",
+                "It signals a retreat from neurological evidence because brain scans proved inconclusive.",
+                "It adds an unrelated profile of big-box profit margins.",
+                "It bridges paragraph 2's cognitive cost directly to paragraph 3's civic impact."
+              ],
+              "key": "D",
+              "rationale": "'That cognitive narrowing' echoes paragraph 2's hippocampal finding while 'radiates outward' widens the analytical lens from the individual mind to urban streets and local shops.",
+              "distractorNotes": {
+                "B": "Paragraph 3 builds on rather than retreating from paragraph 2's controlled experiments.",
+                "C": "Big-box parking lots appear only as part of the 'isolated tunnels' critique of civic disconnection.",
+                "A": "Nineteenth-century streetcar suburbs are never mentioned."
+              }
+            },
+            {
+              "id": "elang-pe-mc16",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "In paragraph 3, describing drivers who 'inhabit their own hometowns as isolated tunnels linking home, office, and big-box parking lots' uses metaphor primarily to convey",
+              "choices": [
+                "how single-minded routing severs residents from neighborhood life",
+                "engineering elegance of urban tunnels",
+                "the financial hardship faced by downtown parking-garage attendants",
+                "how quiet residential side streets benefit from absorbing diverted highway traffic"
+              ],
+              "key": "A",
+              "rationale": "'Isolated tunnels' evokes blind enclosure: moving efficiently between destinations while losing sight of the living bakeries, parks, and neighbors just blocks off the blue line.",
+              "distractorNotes": {
+                "B": "'Tunnels' is figurative for psychological and civic insulation, not literal highway engineering.",
+                "C": "Parking-garage attendants are never mentioned in the essay.",
+                "D": "Diverting thousands of non-local commuters onto quiet residential streets is framed as civic disruption, not benefit."
+              }
+            },
+            {
+              "id": "elang-pe-mc17",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "In paragraph 4, why does the writer explicitly name 'emergency paramedics, visually impaired pedestrians using audio cues, or delivery drivers on tight schedules'?",
+              "choices": [
+                "To prove that only professional specialists should be legally permitted to install GPS apps",
+                "To concede where real-time routing stays vital before urging selective habits",
+                "To argue that visually impaired pedestrians navigate better with folded paper atlases",
+                "To refute paragraph 2's claim that GPS prompting reduces spatial memory"
+              ],
+              "key": "B",
+              "rationale": "Granting clear boundary cases where instant audio routing saves lives, aids accessibility, or sustains livelihoods prevents accusations of romantic Luddism and makes selective restraint credible.",
+              "distractorNotes": {
+                "A": "Paragraph 4 explicitly rejects banning or legally restricting navigation apps.",
+                "C": "The essay praises audio cues for visually impaired pedestrians as 'an indispensable triumph.'",
+                "D": "Acknowledging practical benefits does not contradict the neurological finding about spatial memory."
+              }
+            },
+            {
+              "id": "elang-pe-mc18",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS"
+              ],
+              "prompt": "Which statement best captures the qualified thesis about satellite navigation developed across Passage 2?",
+              "choices": [
+                "Predictive routing algorithms improve local bakery sales by guiding regional commuters down unfamiliar neighborhood side streets.",
+                "Because satellite navigation harms residential streets and weakens memory, municipal councils should outlaw predictive routing apps inside city boundaries.",
+                "Paper atlases remain faster and more reliable than digital dashboards for paramedics, commuters, and delivery fleets alike.",
+                "Although GPS aids speed and access, uncritical use erodes memory unless balanced by active wayfinding."
+              ],
+              "key": "D",
+              "rationale": "This thesis accurately reflects every turn of Passage 2: acknowledging speed/accessibility gains, diagnosing hippocampal and civic costs, and urging selective spatial agency.",
+              "distractorNotes": {
+                "B": "Paragraph 4 explicitly rejects 'banning navigation apps.'",
+                "C": "Paragraph 1 concedes GPS is faster, and paragraph 4 calls it indispensable for paramedics and delivery drivers.",
+                "A": "Paragraph 3 argues the exact opposite—algorithms steer drivers PAST independent bakeries and hardware stores."
+              }
+            },
+            {
+              "id": "elang-pe-mc19",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In paragraph 1, referring to GPS directions as 'obedient micro-commands' rather than 'helpful step-by-step guidance' subtly conveys the writer's view that turn-by-turn software",
+              "choices": [
+                "operates with harsh, intimidating vocal tones that frighten novice drivers",
+                "frequently gives factually erroneous street names inside older cities",
+                "requires expensive monthly subscription fees from suburban commuters",
+                "fosters passive compliance at the expense of independent human awareness"
+              ],
+              "key": "D",
+              "rationale": "'Obedient' and 'micro-commands' cast the driver as an unthinking follower taking fragmented orders, setting up paragraph 2's contrast with 'exploratory mapping.'",
+              "distractorNotes": {
+                "B": "Paragraph 2 affirms GPS participants 'navigate accurately on their first trip,' not with factual errors.",
+                "C": "Subscription pricing is never mentioned anywhere in Passage 2.",
+                "A": "The phrase critiques behavioral passivity, not aggressive vocal loudness."
+              }
+            },
+            {
+              "id": "elang-pe-mc20",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "Which pair of methods of development primarily drives paragraphs 2 and 3 of Passage 2?",
+              "choices": [
+                "Extended biography followed by dictionary etymology",
+                "Experimental comparison followed by causal civic analysis",
+                "Humorous personal anecdote followed by a point-by-point legal rebuttal",
+                "Deductive syllogism followed by a chronological timeline of smartphone patents"
+              ],
+              "key": "B",
+              "rationale": "Paragraph 2 contrasts GPS followers against static-map walkers in controlled trials; paragraph 3 traces how single-vehicle optimization causes residential cut-through traffic and civic detachment.",
+              "distractorNotes": {
+                "A": "Neither personal biography nor word etymology appears in paragraphs 2 and 3.",
+                "C": "The prose stays analytical and measured, with neither humorous anecdotes nor legal briefs.",
+                "D": "Smartphone patent timelines never appear in the essay."
+              }
+            },
+            {
+              "id": "elang-pe-mc21",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "Why does the writer mention 'shave ninety seconds off an arterial backup' in paragraph 3?",
+              "choices": [
+                "To prove ninety-second gains save fuel",
+                "To contrast tiny commuter time gains against real street disruption",
+                "To show that predictive algorithms accurately predict residential sidewalk pedestrian volumes",
+                "To argue that arterial highways should be widened across historic urban cores"
+              ],
+              "key": "B",
+              "rationale": "Juxtaposing 'thousands of non-local commuters' flooding quiet streets against saving a mere 'ninety seconds' underscores how narrow algorithmic optimization overlooks collective civic harm.",
+              "distractorNotes": {
+                "A": "Fleet fuel savings are never calculated or argued in paragraph 3.",
+                "C": "The essay criticizes algorithms for ignoring neighborhood conditions, not tracking pedestrians accurately.",
+                "D": "Widening arterial highways is never proposed."
+              }
+            },
+            {
+              "id": "elang-pe-mc22",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "In the final sentence of Passage 2, framing occasional wrong turns as 'the quiet price of genuinely knowing where we live' functions as an effective conclusion because it",
+              "choices": [
+                "concedes that urban residents should avoid traveling outside their own blocks",
+                "abandons the essay's earlier praise for emergency paramedic navigation tools",
+                "introduces a sudden new policy proposal taxing private navigation app downloads",
+                "reframes mild detours as deeper belonging without recapping earlier citations"
+              ],
+              "key": "D",
+              "rationale": "Elevating modest detours into 'genuinely knowing where we live' unifies spatial neuroscience and neighborhood attachment into a resonant closing insight.",
+              "distractorNotes": {
+                "B": "The opening of paragraph 4 keeps paramedic and accessibility benefits fully intact.",
+                "C": "No app tax is proposed anywhere in the conclusion.",
+                "A": "The writer encourages exploring hometowns actively rather than staying indoors."
+              }
+            },
+            {
+              "id": "elang-pe-mc23",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "Which audience is Passage 2 primarily designed to persuade?",
+              "choices": [
+                "State transportation lawyers drafting commercial trucking weight ordinances",
+                "Aerospace engineers designing clocks",
+                "Everyday motorists and residents relying reflexively on GPS apps",
+                "Elementary school geography teachers selecting wall globes for classrooms"
+              ],
+              "key": "C",
+              "rationale": "The relatable everyday scenes (commutes, familiar local errands, overview maps) and practical personal call to action directly address ordinary app-reliant motorists and walkers.",
+              "distractorNotes": {
+                "B": "Orbital atomic clocks and satellite physics are absent from the essay.",
+                "A": "Commercial trucking weight statutes are never discussed.",
+                "D": "Elementary geography curricula and globes are never mentioned."
+              }
+            },
+            {
+              "id": "elang-pe-mc24",
+              "stimulusId": "elang-pe-s2",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "Overall, how does the writer position their stance toward modern digital navigation technology?",
+              "choices": [
+                "Unconditionally hostile to all apps",
+                "Measured and discriminating—valuing its practical triumphs while urging mindful boundaries",
+                "Enthusiastically promotional—celebrating algorithmic optimization as flawless civic progress",
+                "Indifferent—suggesting navigation habits have negligible impact on cognition or neighborhoods"
+              ],
+              "key": "B",
+              "rationale": "Calling GPS an 'indispensable triumph' for urgent needs while advocating selective offline wayfinding models balanced, nuanced judgment.",
+              "distractorNotes": {
+                "A": "Paragraph 4 explicitly rejects banning apps and honors their lifesaving and accessibility uses.",
+                "C": "Paragraphs 2 and 3 devote substantial space to exposing cognitive and civic costs.",
+                "D": "The entire essay argues that navigation habits deeply affect both hippocampal memory and community life."
+              }
+            },
+            {
+              "id": "elang-pe-mc25",
+              "stimulusId": "elang-pe-s3",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "In Passage 3, should the writer keep or delete sentence [5] ('In 1938, a Danish textile designer introduced a bestselling wool chair at an exhibition in Copenhagen')?",
+              "choices": [
+                "Keep it, because mid-century Scandinavian design proves museums need comfortable lobby seating.",
+                "Keep it, because citing Copenhagen gives the Midwest architectural article global balance.",
+                "Delete it, because a 1938 wool chair has zero connection to repurposing concrete grain silos.",
+                "Delete it, because Danish chairs were manufactured from timber rather than poured concrete."
+              ],
+              "key": "C",
+              "rationale": "Sentence [5] inserts unrelated furniture trivia right between diamond-wire concrete carving ([4]) and municipal developer objections ([6]), disrupting cohesion.",
+              "distractorNotes": {
+                "A": "Lobby chairs are completely irrelevant to structural silo reuse.",
+                "B": "Unrelated European design trivia weakens focus rather than providing meaningful balance.",
+                "D": "Material differences are beside the point—the sentence simply does not belong to the draft's topic."
+              }
+            },
+            {
+              "id": "elang-pe-mc26",
+              "stimulusId": "elang-pe-s3",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "In Passage 3, why does 'therefore' in sentence [3] ('Adaptive reuse architects have therefore begun reimagining hollow grain silos...') work effectively right after sentence [2]?",
+              "choices": [
+                "It links steep demolition costs directly as a catalyst for reuse.",
+                "It signals a sharp contrast between concrete thickness and rural railway sidings.",
+                "It introduces a concession admitting that climbing centers rarely draw downtown visitors.",
+                "It shifts chronologically backward from modern museums to nineteenth-century wheat farming."
+              ],
+              "key": "A",
+              "rationale": "Sentence [2] establishes that blasting twelve-inch concrete walls costs over $2 million; 'therefore' marks adaptive reuse as a direct economic and practical response.",
+              "distractorNotes": {
+                "B": "'Therefore' signals cause and consequence, not contrast.",
+                "C": "Sentence [3] introduces adaptive reuse positively rather than conceding weak attendance.",
+                "D": "The draft moves forward from historic construction to contemporary architectural reuse."
+              }
+            },
+            {
+              "id": "elang-pe-mc27",
+              "stimulusId": "elang-pe-s3",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "How do sentences [6] and [7] strengthen the writer's credibility with city-planning readers?",
+              "choices": [
+                "By arguing that climate audits matter only when demolition costs drop below one million dollars",
+                "By proving that curved concrete towers cost less to insulate than standard rectangular brick boxes",
+                "By accusing skeptical municipal developers of ignoring historic Midwest rail labor history",
+                "By granting curved-shell hurdles while showing steep carbon savings"
+              ],
+              "key": "D",
+              "rationale": "Granting plumbing, elevator, and moisture-sealing hurdles ([6]–[7]) before presenting the 65% embodied-carbon savings shows balanced technical realism.",
+              "distractorNotes": {
+                "B": "Sentence [7] concedes retrofitting cylindrical shells 'demands custom engineering,' not that insulation is cheaper.",
+                "C": "Developer objections are treated respectfully as genuine technical constraints.",
+                "A": "No $1 million threshold for climate audits is ever suggested."
+              }
+            },
+            {
+              "id": "elang-pe-mc28",
+              "stimulusId": "elang-pe-s3",
+              "topics": [
+                "ELANG.1.STRATEGIC_INTRODUCTIONS"
+              ],
+              "prompt": "The writer wants to add a concise thesis sentence immediately after sentence [3] to forecast ALL major strands of Passage 3. Which addition works best?",
+              "choices": [
+                "Architects face intriguing aesthetic puzzles whenever they remodel cylindrical concrete storage buildings.",
+                "Grain elevators across Iowa and Minnesota were constructed rapidly alongside expanding steamship canals.",
+                "Repurposing dormant silos avoids demolition, cuts carbon, and honors local heritage.",
+                "Every abandoned factory across North America must immediately be converted into an art museum."
+              ],
+              "key": "C",
+              "rationale": "This thesis cleanly maps all three arguments developed across sentences [2]–[10]: avoiding costly demolition, cutting embodied carbon ([7]), and preserving riverfront heritage ([8]).",
+              "distractorNotes": {
+                "B": "A historical background detail about canals makes no arguable claim forecasting the essay.",
+                "A": "Saying architects face 'intriguing puzzles' states no defensible thesis or civic rationale.",
+                "D": "An unqualified mandate ('Every abandoned factory') clashes directly with sentence [10]'s caveat about fractured ruins."
+              }
+            },
+            {
+              "id": "elang-pe-mc29",
+              "stimulusId": "elang-pe-s3",
+              "topics": [
+                "ELANG.4.GRAMMAR_MECHANICS_REVISION"
+              ],
+              "prompt": "Which revision of sentence [4] tightens phrasing and clarifies grammatical subject-verb flow without losing vivid detail?",
+              "choices": [
+                "Slicing soaring elliptical atriums with diamond-wire saws, dark storage bins transform clustered tubes into sunlit concrete galleries.",
+                "Using diamond-wire saws, crews slice soaring elliptical atriums through clustered concrete tubes, turning dark bins into sunlit galleries.",
+                "Diamond-wire concrete saws, slicing soaring elliptical atriums through tubes, making luminous sculptural galleries out of dark bins.",
+                "Crews demolish clustered cylindrical tubes completely in order to build luminous sculptural galleries from fresh concrete."
+              ],
+              "key": "B",
+              "rationale": "Replacing awkward 'Carvers using diamond-wire concrete saws' with crisp 'Using diamond-wire saws, crews slice...' keeps active agency and vivid visual contrast.",
+              "distractorNotes": {
+                "A": "Creates a dangling modifier making 'dark storage bins' wield diamond-wire saws.",
+                "C": "Produces a sentence fragment lacking a finite main verb.",
+                "D": "Reverses adaptive reuse completely into demolition and new concrete pouring."
+              }
+            },
+            {
+              "id": "elang-pe-mc30",
+              "stimulusId": "elang-pe-s3",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "Why does placing sentence [9] ('Walking past a restored concrete silo glowing softly at dusk...') directly after sentence [8] strengthen the flow into sentence [10]?",
+              "choices": [
+                "It provides quantitative carbon data that belongs before sentence [7].",
+                "It introduces an unexpected critique of nighttime architectural lighting costs.",
+                "It grounds heritage in dusk imagery before the qualified closing verdict.",
+                "It shifts the draft's audience from municipal planners to rural grain farmers."
+              ],
+              "key": "C",
+              "rationale": "Moving from cultural heritage ([8]) to an evocative dusk vignette ([9]) builds emotional resonance right before sentence [10] synthesizes practical boundaries and civic promise.",
+              "distractorNotes": {
+                "B": "The glowing silo at dusk is celebrated warmly as 'creative renewal,' not criticized for lighting costs.",
+                "A": "Sentence [9] contains zero carbon data; that appeared in sentence [7].",
+                "D": "The civic public-space audience remains completely consistent through sentences [8]–[10]."
+              }
+            },
+            {
+              "id": "elang-pe-mc31",
+              "stimulusId": "elang-pe-s3",
+              "topics": [
+                "ELANG.1.RHETORICAL_REVISIONS"
+              ],
+              "prompt": "If the writer adapts Passage 3 for a municipal sustainability commission focused primarily on climate targets, which expansion would best serve that audience?",
+              "choices": [
+                "Replacing sentence [7] with nostalgic poems celebrating nineteenth-century prairie wheat harvests",
+                "Comparing tons of CO2 saved in two Midwest silo retrofits versus new builds",
+                "Deleting sentence [10]'s structural-fracture caveat so adaptive reuse appears universally effortless",
+                "Expanding sentence [4] with a step-by-step operating manual for diamond-wire saw blades"
+              ],
+              "key": "B",
+              "rationale": "Sustainability commissioners evaluating climate targets need verified tonnage metrics comparing real silo retrofits against demolition-and-rebuild baselines.",
+              "distractorNotes": {
+                "A": "Replacing carbon data with prairie poems directly undercuts a climate commission's core criteria.",
+                "C": "Hiding structural-safety limits damages credibility with municipal engineers and commissioners.",
+                "D": "Saw-blade operating manuals suit construction contractors, not municipal climate policy reviewers."
+              }
+            },
+            {
+              "id": "elang-pe-mc32",
+              "stimulusId": "elang-pe-s4",
+              "topics": [
+                "ELANG.1.STRATEGIC_INTRODUCTIONS"
+              ],
+              "prompt": "In Passage 4, how do sentences [1] and [2] function as an opening for a general science-magazine readership?",
+              "choices": [
+                "They immerse readers in a vivid predawn field scene before introducing broader climate-data synthesis.",
+                "They open with statistical regression models explaining spring temperature anomalies across five decades.",
+                "They warn casual hikers not to disturb federally regulated coastal wildlife refuges.",
+                "They debate whether plastic color bands outperform aluminum leg rings in saltwater marshes."
+              ],
+              "key": "A",
+              "rationale": "Opening with fine mist nets at dawn and a gentle three-minute bird release immediately engages non-specialist readers and establishes the care behind volunteer science.",
+              "distractorNotes": {
+                "B": "Historical climate comparisons do not appear until sentence [4], and no regression formulas are used.",
+                "C": "No hiker warning appears in sentences [1] and [2].",
+                "D": "Plastic versus aluminum bands are never debated."
+              }
+            },
+            {
+              "id": "elang-pe-mc33",
+              "stimulusId": "elang-pe-s4",
+              "topics": [
+                "ELANG.3.COHESION_TRANSITIONS"
+              ],
+              "prompt": "What structural role does sentence [5] ('However, earlier spring arrival does not automatically protect migrating flocks from warming ecosystems') serve in Passage 4?",
+              "choices": [
+                "It transitions directly from bird-handling ethics to university grant budgets.",
+                "It retracts sentence [4] by arguing that songbird arrival dates have stayed constant since the 1970s.",
+                "It pivots smoothly from documenting earlier arrival dates to explaining ecological food-timing mismatch.",
+                "It summarizes why amateur volunteers should stop logging coastal stopover records."
+              ],
+              "key": "C",
+              "rationale": "Right after sentence [4] shows songbirds arriving 5 to 9 days earlier, sentence [5] prevents readers from assuming birds have adapted safely, launching sentence [6]'s caterpillar-mismatch explanation.",
+              "distractorNotes": {
+                "B": "Sentence [5] accepts earlier arrival as fact while questioning whether it suffices for survival.",
+                "A": "University grant budgets do not appear until sentence [7].",
+                "D": "The draft strongly defends volunteer banding throughout."
+              }
+            },
+            {
+              "id": "elang-pe-mc34",
+              "stimulusId": "elang-pe-s4",
+              "topics": [
+                "ELANG.2.COMMENTARY_LINE_OF_REASONING"
+              ],
+              "prompt": "In sentence [6], why does the writer explain that oak leaves and caterpillars respond to 'local spring warmth' while migrants depart Central America on 'fixed day-length cues'?",
+              "choices": [
+                "To argue that Central American rainforests have cooled significantly since the 1970s",
+                "To clarify the biological cause behind why migrating nestlings miss peak insect food",
+                "To prove that oak trees release chemical toxins whenever warblers arrive early",
+                "To criticize volunteer banders for recording daylight hours inaccurately"
+              ],
+              "key": "B",
+              "rationale": "Contrasting temperature-driven insect hatches against photoperiod-driven tropical departure supplies the exact causal link defining 'phenological mismatch.'",
+              "distractorNotes": {
+                "A": "Central American cooling is never claimed; the mismatch comes from fixed day length versus warming northern springs.",
+                "C": "Oak toxins are never mentioned in the draft.",
+                "D": "Volunteer banders are praised for accurate records, never criticized for daylight logging."
+              }
+            },
+            {
+              "id": "elang-pe-mc35",
+              "stimulusId": "elang-pe-s4",
+              "topics": [
+                "ELANG.3.PARAGRAPH_PROGRESSION"
+              ],
+              "prompt": "The writer wants to insert the following sentence into Passage 4: 'Without thousands of morning net checks logged across dozens of states each April, ecologists could never separate isolated coastal weather flukes from genuine continental trends.' Where does it fit best?",
+              "choices": [
+                "After sentence [10], weakening the essay's concise closing synthesis",
+                "Before sentence [1], to define continental statistical variance before mentioning mist nets",
+                "Immediately after sentence [2], interrupting the transition from hands-on banding to digital databases",
+                "After sentence [8], reinforcing why broad volunteer sampling is irreplaceable"
+              ],
+              "key": "D",
+              "rationale": "Sentence [8] asserts that citizen banders supply geographic coverage lone academic teams cannot replicate; inserting this causal explanation immediately after [8] explains WHY broad sampling matters statistically.",
+              "distractorNotes": {
+                "B": "Opening with 'morning net checks' before sentence [1] introduces mist nets confuses readers.",
+                "C": "Sentence [3] already bridges neatly from individual banding ([2]) to pooled digital databases.",
+                "A": "Appending operational sampling justification after sentence [10] undercuts the closing takeaway."
+              }
+            },
+            {
+              "id": "elang-pe-mc36",
+              "stimulusId": "elang-pe-s4",
+              "topics": [
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION"
+              ],
+              "prompt": "Which additional detail would most effectively bolster sentence [9]'s claim about data integrity and bird welfare?",
+              "choices": [
+                "A colorful anecdote about a volunteer discovering a rare painted bunting while drinking morning coffee",
+                "Federal permits requiring 100 supervised hours and standardized wing checks",
+                "A retail price list for binoculars and field boots",
+                "A brief history of nineteenth-century museum taxidermy displays in natural history halls"
+              ],
+              "key": "B",
+              "rationale": "Concrete federal training thresholds ('100 supervised apprenticeship hours') and standardized measurements directly verify that volunteer datasets meet rigorous scientific and ethical standards.",
+              "distractorNotes": {
+                "A": "A charming rare-bird sighting does not prove training rigor or data quality.",
+                "C": "Binocular prices address gear cost, not animal welfare or data reliability.",
+                "D": "Historical museum taxidermy is unrelated to live catch-and-release banding protocols."
+              }
+            },
+            {
+              "id": "elang-pe-mc37",
+              "stimulusId": "elang-pe-s4",
+              "topics": [
+                "ELANG.1.PERSPECTIVE_BIAS_STANCE"
+              ],
+              "prompt": "In sentence [3], describing pooled volunteer recaptures as transforming 'a quiet pastime into a continental climate instrument' signals a perspective that views citizen scientists as",
+              "choices": [
+                "unpaid rivals threatening the job security of university field ornithologists",
+                "well-meaning hobbyists whose casual checklists rarely meet academic publication standards",
+                "political lobbyists seeking stricter federal bans on coastal residential development",
+                "essential contributors producing rigorous, large-scale environmental knowledge"
+              ],
+              "key": "D",
+              "rationale": "Calling volunteer logs 'a continental climate instrument' elevates citizen observation from quaint hobby to indispensable empirical infrastructure.",
+              "distractorNotes": {
+                "B": "Sentence [9] explicitly defends their 'scientific data integrity,' refuting any dismissal as casual.",
+                "C": "Coastal zoning bans and lobbying are never mentioned in Passage 4.",
+                "A": "Sentences [7]–[8] frame citizen banders as vital partners filling staffing gaps, not rivals."
+              }
+            },
+            {
+              "id": "elang-pe-mc38",
+              "stimulusId": "elang-pe-s4",
+              "topics": [
+                "ELANG.4.RHETORICAL_PUNCTUATION_MODIFIERS"
+              ],
+              "prompt": "In sentence [6], why does the writer place paired em-dashes around 'triggered directly by local spring warmth'?",
+              "choices": [
+                "To spotlight the warmth cue directly before contrasting it with day length",
+                "To separate an independent concluding sentence from a preceding fragment",
+                "To indicate that local spring warmth plays only a minor, negligible role in insect hatching",
+                "To repair a parallel-structure error between 'oak leaf emergence' and 'caterpillar hatches'"
+              ],
+              "key": "A",
+              "rationale": "Setting off 'triggered directly by local spring warmth' inside em-dashes highlights the crucial causal trigger that clashes with migrants' fixed photoperiod departure.",
+              "distractorNotes": {
+                "B": "Sentence [6] is one continuous sentence with a participial modifier, not a fragment.",
+                "C": "The phrase stresses 'triggered directly,' showing warmth is central, not negligible.",
+                "D": "'Oak leaf emergence and caterpillar hatches' are already parallel noun phrases."
+              }
+            },
+            {
+              "id": "elang-pe-mc39",
+              "stimulusId": "elang-pe-s5",
+              "topics": [
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY"
+              ],
+              "prompt": "In sentence [4] of Passage 5, how does the semicolon ('rarely reject digital tools altogether; they seek the tactile discipline that physical spacing imposes on every word') enhance the draft's style?",
+              "choices": [
+                "It introduces an itemized shopping list of cotton paper grades and black inks.",
+                "It joins two unrelated paragraphs about software engineering salaries and vintage iron machinery.",
+                "It softens the contrast between digital layout speed and manual letterpress craft.",
+                "It sharpens a balanced clarification correcting a misconception right beside the true motive."
+              ],
+              "key": "D",
+              "rationale": "Pairing what modern printmakers do NOT do ('rarely reject digital tools') directly across a semicolon with what they DO seek ('tactile discipline') creates crisp antithetical clarity.",
+              "distractorNotes": {
+                "B": "Both clauses stay tightly focused on printmakers' relationship to digital and manual tools.",
+                "C": "A tight semicolon antithesis sharpens rather than softens the clarification.",
+                "A": "No shopping list of paper or ink grades follows the semicolon."
+              }
+            },
+            {
+              "id": "elang-pe-mc40",
+              "stimulusId": "elang-pe-s5",
+              "topics": [
+                "ELANG.3.METHODS_OF_DEVELOPMENT"
+              ],
+              "prompt": "How do sentences [5] and [6] develop sentence [4]'s claim about 'tactile discipline'?",
+              "choices": [
+                "By narrating the complete industrial biography of the 1914 iron platen press manufacturer",
+                "By contrasting rapid font clicks against the metallic width of hand-set type",
+                "By citing national economic surveys tracking paper-mill employment across three decades",
+                "By arguing that modern word-processing software produces illegible typography on laptop screens"
+              ],
+              "key": "B",
+              "rationale": "Direct side-by-side contrast makes 'tactile discipline' concrete: frictionless screen clicking ([5]) versus physical metallic width inside a steel chase ([6]).",
+              "distractorNotes": {
+                "A": "No press manufacturer biography appears in sentences [5] and [6].",
+                "C": "No paper-mill employment statistics are cited anywhere in the passage.",
+                "D": "Sentence [5] critiques effortless haste ('without pausing to consider'), not screen illegibility."
+              }
+            },
+            {
+              "id": "elang-pe-mc41",
+              "stimulusId": "elang-pe-s5",
+              "topics": [
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "How does sentence [9] respond to the criticism voiced in sentence [8] ('Critics occasionally dismiss letterpress workshops as expensive artisanal nostalgia catering solely to luxury wedding invitations')?",
+              "choices": [
+                "It argues that luxury stationery buyers deserve municipal tax credits for supporting iron presses.",
+                "It denies that any independent letterpress studio ever prints commercial wedding stationery.",
+                "It concedes commercial jobs pay rent while funding free community workshops.",
+                "It concedes that letterpress printing cannot survive outside wealthy private design academies."
+              ],
+              "key": "C",
+              "rationale": "Conceding commercial stationery's financial role ('helps many print shops pay studio rent') while pointing to free zine nights, student chapbooks, and neighborhood posters cleanly refutes 'solely luxury.'",
+              "distractorNotes": {
+                "B": "Sentence [9] openly grants that commercial stationery helps pay rent.",
+                "A": "Municipal tax credits for wedding stationery are never proposed.",
+                "D": "Sentence [9] highlights open neighborhood programs, directly refuting private-academy exclusivity."
+              }
+            },
+            {
+              "id": "elang-pe-mc42",
+              "stimulusId": "elang-pe-s5",
+              "topics": [
+                "ELANG.4.DICTION_CONNOTATION_TONE"
+              ],
+              "prompt": "In sentence [1], why is the pairing 'sleek software studios' beside 'an iron platen press built in 1914 clatters rhythmically' an effective stylistic choice?",
+              "choices": [
+                "Contrasting smooth gloss with rhythmic clatter dramatizes old and new craft.",
+                "The harsh sound word 'clatters' warns readers that century-old presses violate urban noise ordinances.",
+                "The adjective 'sleek' proves the writer regards software design as superior to manual printing.",
+                "The opening phrase introduces an ironic tone mocking historic machinery as broken scrap."
+              ],
+              "key": "A",
+              "rationale": "Placing smooth contemporary 'sleek software studios' a few blocks from a century-old 'rhythmically' clattering iron press sets up the essay's constructive dialogue between digital and tactile craft.",
+              "distractorNotes": {
+                "B": "'Clatters rhythmically' conveys energetic, musical craft—not a noise-ordinance complaint.",
+                "C": "The essay celebrates manual letterpress deeply without ranking software superior.",
+                "D": "The press is depicted producing crisp cotton prints reliably, never as broken scrap."
+              }
+            },
+            {
+              "id": "elang-pe-mc43",
+              "stimulusId": "elang-pe-s5",
+              "topics": [
+                "ELANG.4.GRAMMAR_MECHANICS_REVISION"
+              ],
+              "prompt": "Which revision of sentence [7] preserves its exact comparison while tightening syntax and active verb punch?",
+              "choices": [
+                "A hand-fed press also bites lightly into cotton paper, lending broadsides a tactile durability flat laser toner cannot match.",
+                "Running a hand-fed press, subtle physical impressions press into cotton fiber, and laser toner never has sensory durability.",
+                "Flat laser toner never captures subtle physical impressions, being pressed lightly into cotton fiber by hand-fed presses.",
+                "Cotton fiber impressed lightly by hand-fed presses, giving finished broadsides durability that digital laser printers lack."
+              ],
+              "key": "A",
+              "rationale": "Replacing wordy 'leaves a subtle physical impression pressed lightly into' with the vivid active verb 'bites lightly into' tightens craft prose without dropping a single nuance.",
+              "distractorNotes": {
+                "B": "Creates a dangling modifier ('subtle physical impressions' are not running the press).",
+                "C": "Misplaces 'being pressed lightly into cotton fiber' as if laser toner were pressed into cotton.",
+                "D": "Produces a sentence fragment lacking a finite main verb."
+              }
+            },
+            {
+              "id": "elang-pe-mc44",
+              "stimulusId": "elang-pe-s5",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS"
+              ],
+              "prompt": "Which statement best articulates the implicit thesis unifying Passage 5?",
+              "choices": [
+                "Because wedding invitations are unprofitable, independent print shops survive strictly through municipal arts subsidies.",
+                "University design departments should replace laptop typography software with cast-iron platen presses to improve commercial printing speed.",
+                "Reviving letterpress restores craft discipline and open community art alongside digital tools.",
+                "Flat laser printing has destroyed modern readers' ability to appreciate poetry chapbooks and neighborhood posters."
+              ],
+              "key": "C",
+              "rationale": "This thesis captures every strand of Passage 5: coexistence with digital tools ([4]), deliberate tactile pacing ([5]–[7]), community access beyond luxury stationery ([8]–[9]), and deepened thought ([10]).",
+              "distractorNotes": {
+                "B": "Sentence [2] notes letterpress is slow, and sentence [4] states designers 'rarely reject digital tools.'",
+                "A": "Sentence [9] says commercial stationery DOES help pay studio rent, funding free community nights.",
+                "D": "The draft never claims laser printing destroyed readers' ability to appreciate poetry."
+              }
+            },
+            {
+              "id": "elang-pe-mc45",
+              "stimulusId": "elang-pe-s5",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE"
+              ],
+              "prompt": "In sentence [10], why does the writer close with 'reminds makers that slowing the craft often deepens the thought' instead of focusing narrowly on vintage printing machines?",
+              "choices": [
+                "To tie studio craft to a wider creative principle for hurried digital readers",
+                "To concede that mechanical letterpress techniques hold no practical lesson for modern digital workers",
+                "To advertise historic platen presses for sale to suburban book collectors",
+                "To shift the essay's focus abruptly toward regulating smartphone screen-time limits for children"
+              ],
+              "key": "A",
+              "rationale": "Broadening 'locking metal letters into an iron chase' into the universal creative insight that 'slowing the craft often deepens the thought' gives readers who never touch a press a lasting stake.",
+              "distractorNotes": {
+                "B": "Closing on a shared lesson for all 'makers' argues the exact opposite—letterpress teaches a vital broader discipline.",
+                "C": "The essay is cultural commentary, not a commercial equipment advertisement.",
+                "D": "Children's screen-time regulation is never mentioned in the essay."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Synthesis, Rhetorical Analysis, and Argument Essays",
+          "minutes": 135,
+          "calculator": "none",
+          "directions": "Section II lasts 135 minutes total (including a 15-minute reading period). Suggested pacing: 55 minutes for Question 1 (Synthesis, including 15m reading), 40 minutes for Question 2 (Rhetorical Analysis), and 40 minutes for Question 3 (Argument). Write each essay on separate lined sheets or in the booklet workspace. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+          "items": [
+            {
+              "id": "elang-pe-fr1",
+              "type": "SYN",
+              "stimulusId": "elang-pe-s6",
+              "topics": [
+                "ELANG.2.SYNTHESIS_SOURCE_INTEGRATION",
+                "ELANG.2.DEFENSIBLE_THESIS",
+                "ELANG.2.QUALIFICATION_COUNTERARGUMENT"
+              ],
+              "prompt": "Question 1 (Synthesis — suggested time: 55 minutes, including 15-minute reading period). Public libraries face growing pressure to expand digital e-book collections and technology lending while maintaining physical gathering spaces, permanent print archives, and stretched branch staffs. Carefully read Sources A through F in the Synthesis Packet above, including the visual graph in Source F.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Synthesize material from at least three of the sources and develop your position on what priorities municipal leaders and library boards should emphasize when reshaping public libraries for an increasingly digital era. Make your own line of reasoning central.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Presents a defensible, specific stance establishing clear priorities for shaping public libraries (for example, defending physical civic space and permanent archives while reforming metered e-book costs and funding targeted digital equity plus dedicated social-service staff)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Incorporates relevant material from at least two provided sources on library services, budgets, or digital access."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Source Threshold & Specifics (2 of 4): Accurately cites specific details from at least three distinct sources (A–F), including concrete policy facts or exact chart figures."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Line-of-Reasoning Commentary (3 of 4): Consistently explains HOW integrated evidence builds and qualifies claims rather than summarizing one source per paragraph."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Sustained Source Conversation (4 of 4): Weaves sources into direct dialogue throughout—such as pairing Source B's expiring $55–$85 e-book licenses with Source F's 58% budget vs. 44% circulation squeeze, while reconciling Source C's rural broadband access with Sources A, D, and E."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains nuanced civic complexity—analyzing the asymmetric cost structure revealed by Sources B and F, separating essential library literacy missions from unfunded municipal offloading (Source D), or writing with commanding clarity."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Municipal leaders and library boards should protect public libraries' physical civic spaces and permanent print collections as non-negotiable foundations—funding targeted digital access (hotspots and audio lending) for underserved residents while capping runaway metered e-book spending and staffing social-service needs with dedicated municipal partners rather than overburdened librarians.\n\nModel Line of Reasoning Outline:\n1. Exposing the E-Book Licensing Trap (Sources B, E, and F): Put Source B and Source F into direct conversation: unlike permanent $28 hardcover purchases under first-sale rights, expiring $55–$85 metered e-book licenses drove digital spending from 22% to 58% of acquisition budgets between 2016 and 2025 even though digital checkouts rose only from 18% to 44% (Source F). Pair Source E to show that letting metered apps swallow budgets simultaneously narrows browsing toward algorithmic bestsellers and starves permanent local-history archives.\n2. Preserving Shared Physical Space While Targeting Real Digital Equity (Sources A and C): Honor Source C's equity imperative—27% of surveyed rural and lower-income households lack home broadband, so Wi-Fi hotspots, loaner laptops, and accessible audiobooks unlock vital jobs and adult credentials. Yet pair Source C with Source A to prove digital tools must complement, never shrink, non-commercial 'third places' serving seniors, students, and heat-wave residents.\n3. Solving Institutional Role-Creep Honestly (Sources A and D): Engage Source D's audit warning that offloading homelessness intake and crisis shelter onto branch librarians fuels record burnout. Argue that cities valuing libraries as civic refuges (Source A) must co-locate funded municipal social workers inside branches rather than treating librarians as unpaid catch-all agencies.",
+                  "steps": [
+                    "Check Row A: Does your thesis establish clear priorities rather than saying 'libraries should balance digital and physical services'?",
+                    "Check Quantitative Synthesis: Did you connect Source F's growing divergence (58% budget vs. 44% checkouts by 2025) directly to Source B's expiring-license pricing?",
+                    "Check Source Conversation: Did at least three (ideally four or five) sources actively converse inside claim-driven paragraphs?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elang-pe-fr2",
+              "type": "RA",
+              "stimulusId": "elang-pe-s7",
+              "topics": [
+                "ELANG.1.EXIGENCE_AUDIENCE_PURPOSE",
+                "ELANG.4.SYNTAX_SENTENCE_VARIETY",
+                "ELANG.4.FIGURATIVE_COMPARISONS"
+              ],
+              "prompt": "Question 2 (Rhetorical Analysis — suggested time: 40 minutes). Read the excerpt above from Chapter II of Frederick Douglass's Narrative of the Life of Frederick Douglass (1845), in which Douglass examines the songs sung by enslaved people traveling to the Great House Farm and confronts a widespread Northern misconception.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay that analyzes the rhetorical choices Frederick Douglass makes to dismantle Northern readers' misconceptions about the songs of enslaved people and convey the psychological horror of slavery.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Makes a defensible claim analyzing specific rhetorical choices Douglass makes (for example, paradoxical chiasmus, candid admission of retrospective perspective, visceral personal testimony, direct immersive challenge, and castaway analogy) to overturn Northern myths."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): References general elements of Douglass's passage with sparse analysis or heavy plot summary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Textual Evidence (2 of 4): Embeds concrete details across multiple paragraphs (such as 'pathetic sentiment in the most rapturous tone', 'within the circle', tear on his cheek while writing, 'pine woods' challenge, or 'cast away upon a desolate island') with uneven commentary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Choice-to-Audience Commentary (3 of 4): Explains clearly HOW Douglass's choices confront Northern readers' comforting assumptions and appeal to both moral reason and visceral empathy."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Analysis (4 of 4): Traces Douglass's deliberate structural movement seamlessly from descriptive paradox to personal witness to logical refutation, keeping audience effect sharp in every paragraph."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Illuminates broader rhetorical tensions—such as how Douglass anticipates skepticism by contrasting insider blindness ('within the circle') against retrospective clarity, or links abolitionist ethos directly to emotional restraint and logical analogy."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Writing for Northern readers tempted to mistake plantation singing for contentment, Frederick Douglass exposes the spiritual agony of slavery by framing the songs through jarring syntactic paradox, bridging insider lived experience with present-tense emotional vulnerability, issuing an unflinching sensory challenge to skeptics, and closing with an unanswerable castaway analogy.\n\nModel Chronological Analysis Outline:\n1. Shattering Surface Appearances via Paradox (Paragraphs 1–3): Douglass opens by portraying the 'wild songs' through sharp antithesis ('highest joy and the deepest sadness') and mirror-inverted chiasmus ('sing the most pathetic sentiment in the most rapturous tone, and the most rapturous sentiment in the most pathetic tone'). Syntactically twisting tone against meaning immediately warns Northern readers that taking surface exuberance at face value is a grave misreading—and arguing that hearing these songs surpasses 'whole volumes of philosophy' elevates lived auditory witness over abstract treatises.\n2. Earning Epistemic Ethos and Visceral Pathos (Paragraph 4): Candidly admitting he did not fully decode the songs while 'within the circle' establishes remarkable intellectual honesty: Douglass explains WHY slavery numbs perception from inside before demonstrating how distance sharpened his insight. Bringing the memory abruptly into the present tense ('while I am writing these lines, an expression of feeling has already found its way down my cheek') proves the trauma remains raw years after escape. He then confronts indifferent listeners directly with a vivid second-person test ('place himself in the deep pine woods... analyze the sounds'), leaving skeptics zero excuse save an 'obdurate heart.'\n3. Dismantling the Contentment Myth via Logical Analogy (Paragraph 5): Naming his Northern audience's error plainly ('utterly astonished... impossible to conceive of a greater mistake'), Douglass refutes it first through universal emotional psychology (songs relieve grief 'as an aching heart is relieved by its tears') and then seals the argument with stark analogical logic: calling an enslaved person's song proof of happiness is as absurd as calling a shipwrecked castaway's song on a 'desolate island' evidence of joy.",
+                  "steps": [
+                    "Check Row A: Did you name specific rhetorical moves Douglass deploys (paradox, chiasmus, present-tense pathos, analogy) tied directly to dismantling Northern misconceptions?",
+                    "Check Audience Focus: Did you explain WHY Douglass's confession of being 'within the circle' and his direct 'pine woods' challenge move skeptical 1845 Northern readers?",
+                    "Check Avoiding Summary: Did you explain the rhetorical effect of the castaway analogy rather than merely restating what it says?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "elang-pe-fr3",
+              "type": "ARG",
+              "topics": [
+                "ELANG.2.DEFENSIBLE_THESIS",
+                "ELANG.2.STRATEGIC_EVIDENCE_SELECTION",
+                "ELANG.3.CONCLUSIONS_IMPLICATIONS"
+              ],
+              "prompt": "Question 3 (Argument — suggested time: 40 minutes). Throughout most of human history, everyday conversations, youthful errors, and half-formed experiments faded naturally from memory, granting individuals and communities room to evolve. In an era of searchable cloud archives, permanent screenshots, and algorithmic indexing, ordinary statements and mistakes can follow a person indefinitely.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay that argues your position on the value of forgetting or impermanence in individual growth and public life. Support your argument with specific, well-explained evidence from your reading, historical or civic knowledge, or observation.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Presents a defensible, specific—ideally qualified—claim evaluating the value of impermanence or forgetting (for example, distinguishing personal developmental grace from institutional historical memory)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — Initial Evidence & Relevance (1 of 4): Connects broadly to memory, privacy, or digital media with minimal or generalized support."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Evidence (2 of 4): Introduces concrete cases from law, history, psychology, literature, or civic life rather than vague hypotheticals, with partial analytical commentary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Consistent Commentary (3 of 4): Explains clearly HOW each concrete case substantiates the thesis along a cohesive line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Nuanced Evidence & Counterargument (4 of 4): Pairs contrasting concrete domains seamlessly AND engages the strongest objection (preserving historical injustices, public-office accountability, or archival truth) cleanly within the line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Sustains genuine ethical complexity throughout—drawing a principled boundary between private second chances and public historical reckoning, widening civic implications in the close, or writing with crisp stylistic mastery."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Although societies must preserve permanent public archives to hold powerful institutions accountable and honor historical victims, deliberate space for forgetting and digital impermanence is essential for ordinary individuals' moral growth, creative risk-taking, and genuine second chances.\n\nModel Line of Reasoning Outline:\n1. Legal and Civic Precedent for Second Chances (Law / Policy): Examine juvenile record-sealing statutes in the U.S. justice system and Europe's 'Right to Be Forgotten' rulings (such as the 2014 Google Spain decision allowing private citizens to delist obsolete personal debt notices from search results). Explain causally why legal traditions recognized long before smartphones that binding people forever to outdated youthful errors deters rehabilitation and freezes human identity.\n2. Creative and Intellectual Experimentation Requires Safe Error (Education / Arts): Draw on historical and literary craft—such as drafts, studio notebooks, or adolescent classroom inquiry where learners test imperfect ideas aloud before refining judgment. When permanent social-media indexing turns every awkward high-school draft or naive remark into a permanent dossier, young thinkers default to timid self-censorship rather than honest intellectual growth.\n3. Concession & Principled Boundary — Where Permanence Is Mandatory (History / Public Accountability): Acknowledge squarely that forgetting becomes dangerous when wielded by powerful actors to erase systemic abuse or war crimes—citing historical truth archives (such as Holocaust testimonies, civil-rights journalism, or public financial disclosures of elected officials). Reconcile both truths cleanly: democratic memory should stay permanent for institutions and public power, while restoring humane impermanence to ordinary private growth.",
+                  "steps": [
+                    "Check Row A: Does your thesis take an arguable stance on forgetting/impermanence rather than saying 'permanent records have pros and cons'?",
+                    "Check Evidence Specificity: Did you cite concrete real-world institutions, laws, historical archives, or literary cases rather than nameless 'teenagers on social media'?",
+                    "Check Boundary Condition: Did you reconcile personal forgiveness with institutional or historical accountability without contradicting yourself?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

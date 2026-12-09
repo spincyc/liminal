@@ -1,0 +1,206 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: American Political Ideologies and Beliefs",
+  "author": "usgov-review-author",
+  "summary": "Retrieval-first review of AP® U.S. Government Unit 4: core American civic values, agents of socialization, lifecycle vs. generational effects, scientific polling methodology and margin-of-error interpretation, and liberal, conservative, and libertarian views on social, fiscal, and monetary policy.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "usgov-review-u4-g1",
+      "alt": "Horizontal confidence-interval chart illustrating polling results with ±3.5% margin of error (simulated national survey, n = 800 likely voters). Candidate A at 49% (45.5% to 52.5%) overlaps Candidate B at 47% (43.5% to 50.5%), shaded as a statistical tie. Below a dashed divider, Support Policy at 58% (54.5% to 61.5%) does not overlap Oppose Policy at 39% (35.5% to 42.5%), showing a clear lead.",
+      "caption": "Using ±3.5% confidence intervals to distinguish a statistical tie from a statistically clear lead."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your recall of political socialization, polling science, and ideological economic/social frameworks before reading the summary below."
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Name five core values of American political culture, identify the strongest early agent of political socialization, and contrast lifecycle effects with generational effects.",
+          "hint": "Think individualism, equal opportunity, free enterprise, rule of law, limited government; family; personal aging vs. shared historical shocks.",
+          "answer": "Core values: individualism, equality of opportunity, free enterprise, rule of law, and limited government. Strongest early socialization agent: the family (joined later by schools, peers, media, religious institutions, and globalization). Lifecycle effects reflect attitude shifts tied to individual adult stages (college, parenting, retirement); generational effects reflect lasting imprints left on an entire age cohort by major historical events (such as the Great Depression, Vietnam era, or 2008 financial crisis).",
+          "steps": [
+            "Lifecycle = personal stage of aging.",
+            "Generational = shared historical event shaping a cohort."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "Identify four scientific criteria required for a reliable public-opinion poll, and distinguish benchmark, tracking, exit, and push polls.",
+          "hint": "Think random sampling, sample size/MOE, neutral question wording, and demographic weighting.",
+          "answer": "Scientific criteria: (1) representative random probability sample (avoiding opt-in/landline bias), (2) adequate sample size (~1,000 yields roughly ±3% margin of error), (3) neutral, unbiased question wording, and (4) census demographic weighting and likely-voter screening. Poll types: benchmark (early baseline), tracking (continuous rolling updates), exit (Election Day post-voting interviews), and push poll (non-scientific negative persuasion disguised as a survey).",
+          "steps": [
+            "Remember a push poll is a campaign attack tactic, NOT scientific measurement."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u4-c3",
+          "see": "what-to-know",
+          "prompt": "Compare modern liberal, conservative, and libertarian positions across BOTH economic regulation/social welfare AND personal/social liberties.",
+          "hint": "Map each ideology on two axes: economic intervention vs. personal autonomy.",
+          "answer": "Modern liberals favor active federal economic regulation and robust social safety nets alongside broad personal/civil liberties. Conservatives favor lower taxes, deregulation, free enterprise, and state/private social support alongside greater emphasis on traditional social order and law enforcement. Libertarians favor minimal government intervention in BOTH economic markets and personal social choices.",
+          "steps": [
+            "Check how libertarians pair conservative economics with liberal personal autonomy."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u4-c4",
+          "see": "traps-and-models",
+          "prompt": "Contrast fiscal policy (Keynesian vs. supply-side) with monetary policy conducted by the Federal Reserve when responding to (i) a recession and (ii) high inflation.",
+          "hint": "Separate Congress/president taxing & spending from Federal Reserve interest rates and bond operations.",
+          "answer": "Fiscal policy (Congress and president): during recessions, Keynesians boost federal spending or cut middle-class taxes to raise demand, while supply-siders cut marginal business/income tax rates and regulations to spur investment. Monetary policy (Federal Reserve): during recessions, the Fed lowers interest rates and buys Treasury bonds to expand credit; during high inflation, the Fed raises interest rates and sells Treasury bonds to cool spending.",
+          "steps": [
+            "Fiscal = Congress + President (taxes & spending).",
+            "Monetary = Federal Reserve (interest rates & open-market Treasury bond trading)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 4 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "usgov-review-u4-c5",
+          "see": "worked-examples",
+          "prompt": "A statewide probability poll of 900 likely voters (margin of error ±3.3%) reports Candidate J at 50% and Candidate K at 46%. Determine both 95% confidence intervals and explain whether Candidate J holds a statistically clear lead.",
+          "hint": "Add and subtract 3.3% from both 50% and 46%, then check for overlap.",
+          "answer": "Candidate J's interval is 46.7% to 53.3%; Candidate K's interval is 42.7% to 49.3%. Because the two intervals overlap between 46.7% and 49.3%, the race is within the margin of error (a statistical tie), so Candidate J does not hold a statistically clear lead.",
+          "steps": [
+            "Candidate J: 50 − 3.3 = 46.7% to 50 + 3.3 = 53.3%.",
+            "Candidate K: 46 − 3.3 = 42.7% to 46 + 3.3 = 49.3%.",
+            "Overlap [46.7%, 49.3%] -> statistical tie."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain why a poll asking 'Should Congress protect families by capping prescription prices?' might yield 78% support while a concurrent poll asking 'Should government impose price controls that could slow new medical research?' yields 41% support.",
+          "hint": "Look at emotionally loaded benefits versus highlighted costs.",
+          "answer": "This 37-point divergence illustrates question-wording framing bias: the first prompt frames the proposal solely around an appealing goal ('protect families'), whereas the second emphasizes negative terms ('price controls') and a salient trade-off ('slow new medical research').",
+          "steps": [
+            "Identify question-wording / framing bias and cite both asymmetric cues."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Ideologies and polling methodology reference",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing the three major American political ideologies.",
+          "head": [
+            "Ideology",
+            "Role of government in economy",
+            "Role of government in social/personal issues"
+          ],
+          "rows": [
+            [
+              "Modern Liberal",
+              "Active regulation, progressive taxation, federal social safety nets, Keynesian demand support",
+              "Strong protection for personal privacy, civil rights, and equal protection"
+            ],
+            [
+              "Conservative",
+              "Lower taxes, deregulation, free enterprise, supply-side growth, state/private welfare discretion",
+              "Emphasis on traditional social order, strong national defense, and strict constitutional interpretation"
+            ],
+            [
+              "Libertarian",
+              "Minimal taxation, extensive deregulation, sharply reduced federal spending",
+              "Minimal government restriction on personal lifestyle, privacy, and free expression"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "usgov-review-u4-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 4 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that the Federal Reserve sets federal income tax brackets or passes stimulus spending bills.",
+          "fix": "Taxing and spending are FISCAL policy controlled strictly by Congress and the president; the Federal Reserve conducts MONETARY policy via interest rates, open-market Treasury bond operations, and reserve rules."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming a larger sample size fixes biased question wording or a non-random internet opt-in poll.",
+          "fix": "Larger samples shrink random sampling margin of error ONLY when the sample is randomly drawn; a 50,000-person self-selected online poll remains fatally biased."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence interpreting a narrow polling lead accurately:",
+          "text": "Although Candidate A leads Candidate B 49% to 47%, applying the ±3.5% margin of error produces overlapping confidence intervals (45.5%–52.5% vs. 43.5%–50.5%), indicating a statistical tie rather than a definitive lead."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 4 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Inflation rises to 6.5% annually while unemployment stays low at 3.7%. Identify the appropriate monetary policy response by the Federal Reserve and explain how it curbs rising prices.",
+          "answer": "The Federal Reserve conducts contractionary monetary policy—raising benchmark interest rates and selling Treasury securities on the open market—which makes consumer and business borrowing more expensive, slows aggregate spending, and cools price inflation.",
+          "steps": [
+            "Match high inflation to contractionary monetary policy (raise rates / sell bonds).",
+            "Trace causal path: higher borrowing costs -> slower spending -> cooling inflation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Quantitative Analysis workshop",
+              "ref": "test:fr-quantitative-analysis"
+            },
+            {
+              "label": "Mixed set 3 (20 MC)",
+              "ref": "test:mixed-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

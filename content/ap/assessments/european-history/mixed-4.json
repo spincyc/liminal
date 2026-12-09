@@ -1,0 +1,498 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Economic Divergence, Total War, and European Unity",
+  "author": "eh-mixed-author",
+  "directions": "Timed mixed multiple-choice practice set spanning multiple AP® European History periods and themes: 20 stimulus-based four-choice questions in 20 minutes. No calculator is permitted. Record raw points by unit only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "eh-mixed-4-f1",
+      "alt": "Dual-series line graph titled Postwar Economic Divergence: Western Europe vs. Eastern Bloc (1950–1989, Western Europe 1950 = 100): Western Europe climbs steadily from 100 to 158 (1960), 232 (1970), 296 (1980), and 354 (1989), while Eastern Bloc climbs modestly from 48 to 70 (1960), 96 (1970), 118 (1980), then dips to 112 in 1989.",
+      "caption": "Illustrative historical estimates of GDP per capita index comparing Western Europe and the Eastern Bloc, 1950–1989."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-mixed-4-s1",
+      "title": "Visual Data: Postwar Economic Divergence — Western Europe vs. Eastern Bloc (1950–1989)",
+      "text": "Note: Illustrative historical economic estimates tracking indexed GDP per capita (Western Europe 1950 = 100) across twelve core Western European market economies versus six Eastern Bloc command economies.",
+      "figureIds": [
+        "eh-mixed-4-f1"
+      ]
+    },
+    {
+      "id": "eh-mixed-4-s2",
+      "title": "Liminal Historical Summary: Jean Bodin, Six Books of the Commonwealth (1576)",
+      "text": "Context: Jean Bodin, French jurist and political theorist, Paris, 1576.\n\nIn his Six Books of the Commonwealth, Bodin defined sovereignty as the supreme, indivisible, and perpetual authority vested in a state. He argued that the chief mark of a sovereign prince is the power to enact laws binding on all subjects collectively and individually without requiring consent from any superior, equal, or subordinate estate."
+    },
+    {
+      "id": "eh-mixed-4-s3",
+      "title": "Liminal Historical Summary: Adam Smith (1776) vs. Karl Marx (1867) on Industrial Division of Labor",
+      "text": "Context: Scottish economist Adam Smith (1776) and German social theorist Karl Marx (1867).\n\nAdam Smith (1776): Celebrated pin-factory division of labor for multiplying output per worker dramatically and lowering consumer prices—though even Smith worried repetitive tasks might dull workers' minds without public schooling.\n\nKarl Marx (Capital, 1867): Argued that industrial machinery turns the skilled craftsperson into a mere 'appendage of the machine,' alienating workers from their labor while capitalists extract unpaid 'surplus value.'"
+    },
+    {
+      "id": "eh-mixed-4-s4",
+      "title": "Liminal Historical Summary: Treaty of Frankfurt (May 1871) & Paris Commune",
+      "text": "Context: Following Prussia's swift victory over Napoleon III's Second Empire in the Franco-Prussian War, the newly proclaimed German Empire imposed stiff peace terms on France.\n\nSummary of 1871 events: France ceded mineral-rich Alsace and Lorraine to Germany and paid a five-billion-franc war indemnity. In spring 1871, radical Parisian workers and national guards briefly established the revolutionary Paris Commune before conservative Third Republic troops crushed it in the 'Bloody Week,' killing roughly 20,000 Parisians."
+    },
+    {
+      "id": "eh-mixed-4-s5",
+      "title": "Liminal Illustrative Historical Summary: Interwar Economic Stabilization vs. Global Contagion (1924–1933)",
+      "text": "Note: Original Liminal economic summary of Europe's fragile 1920s financial architecture.\n\n- Circular Credit Loop (1924–1929): Under the Dawes Plan, private U.S. banks lent dollars to Weimar Germany -> Germany paid WWI reparations to Britain and France -> Britain and France repaid wartime loans to the United States.\n- Systemic Contagion (1929–1931): After the October 1929 Wall Street Crash froze new American lending, Austria's largest bank (Creditanstalt) collapsed in May 1931, triggering panic runs across German banks, high protectionist tariffs worldwide, and collapsing European trade."
+    },
+    {
+      "id": "eh-mixed-4-s6",
+      "title": "Liminal Historical Summary: The Royal Society of London & Experimental Science (1660s)",
+      "text": "Context: The Royal Society of London, chartered by King Charles II, England, 1660.\n\nLiminal historical note: Adopting the Latin motto 'Nullius in verba' ('Take nobody's word for it'), Royal Society members tested barometers, air pumps (Robert Boyle), microscopes (Robert Hooke and Antonie van Leeuwenhoek), and celestial mechanics through reproducible public demonstrations published in the journal Philosophical Transactions."
+    },
+    {
+      "id": "eh-mixed-4-s7",
+      "title": "Liminal Historical Summary: Concert of Europe & the 1830 Revolutions",
+      "text": "Context: Fifteen years after the 1815 Congress of Vienna, a wave of liberal and nationalist uprisings tested Metternich's conservative settlement.\n\nSummary of 1830 outcomes: In France, urban barricades toppled reactionary Bourbon King Charles X, installing the 'Bourgeois King' Louis-Philippe. Catholic Belgian liberals broke away from the Protestant Dutch Kingdom to win recognized neutrality (1831/1839), whereas Russian armies crushed Poland's nationalist insurrection and Austrian forces suppressed Italian revolts."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Answer all 20 stimulus-based multiple-choice questions in 20 minutes. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-mixed-4-mc01",
+              "prompt": "Based on the GDP per capita chart, what critical economic shift between 1970 and 1989 deepened crisis across the Soviet Bloc?",
+              "choices": [
+                "Western European economies contracted steadily from 1970 through 1989.",
+                "Both blocs experienced identical zero growth between 1950 and 1989.",
+                "Eastern Bloc GDP stalled in the 1980s while Western Europe kept climbing.",
+                "Eastern Bloc per-capita GDP overtook Western Europe sharply after 1973."
+              ],
+              "key": "C",
+              "rationale": "While Western Europe rose from 232 (1970) to 354 (1989)—more than tripling its 1950 base—Eastern Bloc command economies plateaued at 118 (1980) and slipped to 112 (1989), widening the relative gap past 3-to-1.",
+              "distractorNotes": {
+                "A": "Despite 1970s oil shocks, Western European per-capita GDP continued expanding from 232 (1970) to 296 (1980) and 354 (1989).",
+                "B": "Western Europe more than tripled its 1950 index (100 to 354), demonstrating massive long-term divergence.",
+                "D": "Even at its 1980 peak (118), Eastern Bloc per-capita GDP stood far below Western Europe's 296."
+              },
+              "topics": [
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989"
+              ],
+              "stimulusId": "eh-mixed-4-s1"
+            },
+            {
+              "id": "eh-mixed-4-mc02",
+              "prompt": "Why did central planning's economic lag worsen so sharply after the 1973 oil shock and technological shift marked on the chart?",
+              "choices": [
+                "Western Europe abolished market competition and adopted Soviet central planning.",
+                "Rigid state quotas could not adapt to microchips, services, and innovation.",
+                "Eastern Bloc states lacked any coal, iron ore, or heavy steel factories.",
+                "Eastern Europe neglected higher education in mathematics and engineering."
+              ],
+              "key": "B",
+              "rationale": "Command quotas could mobilize brute heavy steel and electricity in the 1950s, yet bureaucratic ministries proved utterly unsuited to flexible information technology, precision electronics, and consumer services after 1973.",
+              "distractorNotes": {
+                "A": "Western Europe integrated markets through the EEC Single Market and deregulated sectors rather than adopting central planning.",
+                "C": "Eastern Europe and the USSR possessed massive heavy-industrial steel, coal, and oil resources.",
+                "D": "Soviet and Eastern Bloc schools actually excelled in mathematics and basic science, yet rigid planning stifled commercial innovation."
+              },
+              "topics": [
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989",
+                "EH.9.WESTERN_WELFARE_EASTERN_DISSENT"
+              ],
+              "stimulusId": "eh-mixed-4-s1"
+            },
+            {
+              "id": "eh-mixed-4-mc03",
+              "prompt": "How did the widening economic gap shown in 1980–1989 directly motivate Mikhail Gorbachev's 1985 reform agenda?",
+              "choices": [
+                "Gorbachev sought perestroika and arms cuts to revive growth.",
+                "Gorbachev rejected nuclear arms treaties to double Soviet defense spending.",
+                "Gorbachev invited NATO armies to occupy Moscow in 1985.",
+                "Gorbachev sought to restore Stalin's 1930s Great Purge show trials."
+              ],
+              "key": "A",
+              "rationale": "Recognizing that bloated Cold War military budgets and Brezhnev-era stagnation were bankrupting the USSR, Gorbachev sought INF nuclear arms reductions with the U.S. alongside perestroika to revive socialism.",
+              "distractorNotes": {
+                "B": "Gorbachev signed the landmark 1987 INF nuclear treaty with Ronald Reagan specifically to reduce crushing Soviet defense burdens.",
+                "C": "Gorbachev aimed to revitalize and reform the Soviet system, not invite foreign occupation.",
+                "D": "Through glasnost, Gorbachev opened archives exposing Stalinist crimes rather than reviving purges."
+              },
+              "topics": [
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989"
+              ],
+              "stimulusId": "eh-mixed-4-s1"
+            },
+            {
+              "id": "eh-mixed-4-mc04",
+              "prompt": "Which immediate sixteenth-century French crisis convinced Jean Bodin that society needed indivisible royal sovereignty?",
+              "choices": [
+                "Peasant uprisings demanding abolition of serfdom in Swabia during 1525",
+                "English parliamentary statutes breaking church ties with Rome in 1534",
+                "Naval clashes preceding Philip II's Spanish Armada campaign of 1588",
+                "Sectarian noble factions fighting the French Wars of Religion"
+              ],
+              "key": "D",
+              "rationale": "Writing four years after the 1572 St. Bartholomew's Day Massacre, Bodin belonged to the politique circle arguing that only an undisputed sovereign king above religious factions could restore civil peace.",
+              "distractorNotes": {
+                "A": "The 1524–1525 German Peasants' War occurred in the Holy Roman Empire five decades before Bodin published in France.",
+                "B": "Henry VIII's 1534 Act of Supremacy was an English dynastic-ecclesiastical break rather than a French civil crisis of the 1570s.",
+                "C": "The Spanish Armada sailed against England in 1588, twelve years after Bodin published Six Books of the Commonwealth in 1576."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-mixed-4-s2"
+            },
+            {
+              "id": "eh-mixed-4-mc05",
+              "prompt": "Which seventeenth-century French royal minister translated Bodin's theory of supreme crown authority into practice by crushing noble duels and Huguenot castles?",
+              "choices": [
+                "Maximilien Robespierre leading the Jacobin Committee of Public Safety",
+                "Oliver Cromwell leading Parliament's New Model Army in England",
+                "Count Camillo di Cavour serving Piedmont-Sardinia in Italy",
+                "Cardinal Richelieu serving as chief minister under King Louis XIII"
+              ],
+              "key": "D",
+              "rationale": "Guided by raison d'etat ('reason of state'), Cardinal Richelieu dismantled Huguenot military strongholds (La Rochelle, 1628), leveled rebellious noble fortresses, and deployed royal intendants across France.",
+              "distractorNotes": {
+                "A": "Robespierre was an eighteenth-century revolutionary republican who overthrew the Bourbon monarchy.",
+                "B": "Oliver Cromwell fought against royal absolutism in the English Civil War.",
+                "C": "Cavour was a nineteenth-century liberal-monarchist architect of Italian unification."
+              },
+              "topics": [
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-mixed-4-s2"
+            },
+            {
+              "id": "eh-mixed-4-mc06",
+              "prompt": "Which competing political theory—developed by Huguenot and Calvinist thinkers in the 1570s (Vindiciae Contra Tyrannos)—directly challenged Bodin's doctrine of absolute obedience?",
+              "choices": [
+                "Marxist historical materialism calling for urban proletarian dictatorship",
+                "Mercantilism arguing states should accumulate bullion through colonial trade",
+                "Resistance theory holding that magistrates may depose rulers who violate law",
+                "Social Darwinism claiming military empires evolve through racial struggle"
+              ],
+              "key": "C",
+              "rationale": "Persecuted French Huguenots (Monarchomachs) argued that kings ruled under a covenant with God and the people, justifying lawful resistance by lesser magistrates against tyrannical monarchs.",
+              "distractorNotes": {
+                "A": "Marxism was a nineteenth-century industrial critique of capitalism, not sixteenth-century Reformed politics.",
+                "B": "Mercantilism was a commercial economic doctrine rather than a constitutional theory of resistance.",
+                "D": "Social Darwinism emerged three centuries later in the late nineteenth century."
+              },
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA",
+                "EH.3.FRENCH_EASTERN_ABSOLUTISM"
+              ],
+              "stimulusId": "eh-mixed-4-s2"
+            },
+            {
+              "id": "eh-mixed-4-mc07",
+              "prompt": "How do Adam Smith's (1776) and Karl Marx's (1867) views of the industrial division of labor overlap despite their opposing economic conclusions?",
+              "choices": [
+                "Both advocated violent seizure of private factories by industrial workers.",
+                "Both warned that repetitive factory tasks could dull or alienate workers.",
+                "Both claimed repetitive machine labor elevated workers' intellectual range.",
+                "Both urged restoring medieval guild monopolies to ban factory machines."
+              ],
+              "key": "B",
+              "rationale": "While Smith celebrated division of labor for creating immense national wealth and Marx indicted it for capitalist exploitation, even Smith famously warned that repeating one tiny operation dulls human understanding unless countered by public education.",
+              "distractorNotes": {
+                "A": "Smith staunchly defended private enterprise and peaceful commercial society, opposing violent revolution.",
+                "C": "Both writers explicitly noted the psychological narrowing caused by monotonous specialized tasks.",
+                "D": "Smith criticized medieval guild monopolies fiercely, and Marx saw industrial capitalism as historically superseding feudal guilds."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-mixed-4-s3"
+            },
+            {
+              "id": "eh-mixed-4-mc08",
+              "prompt": "Which narrow set of legitimate public duties did Adam Smith still assign to government despite advocating laissez-faire markets?",
+              "choices": [
+                "Setting fixed annual wheat prices and assigning workers to factories",
+                "Abolishing national taxes, military forces, and civil judicial courts",
+                "National defense, impartial justice, and essential public infrastructure",
+                "Operating royal monopolies over overseas spice and cotton voyages"
+              ],
+              "key": "C",
+              "rationale": "Smith was not an anarchist: he explicitly argued the state must fund national defense, enforce contracts and property through impartial courts, and build public infrastructure (roads, harbors, basic schooling) private firms neglect.",
+              "distractorNotes": {
+                "A": "Price controls and state labor assignment violated Smith's core market principles.",
+                "B": "Smith viewed public defense, justice, and core infrastructure as indispensable foundations for free markets.",
+                "D": "Smith specifically attacked mercantilist state-chartered monopolies like the East India Company."
+              },
+              "topics": [
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-mixed-4-s3"
+            },
+            {
+              "id": "eh-mixed-4-mc09",
+              "prompt": "Which nineteenth-century German labor shift undermined Marx's prediction that industrial workers would become universally more impoverished until capitalism collapsed?",
+              "choices": [
+                "Employers stopped paying wages in currency and issued feudal land titles.",
+                "Marxist revolution toppled Kaiser William I and established communism in 1875.",
+                "Germany abolished industrial factories and returned to serfdom in 1885.",
+                "Rising real wages, unions, and Bismarck's insurance lifted workers' standards."
+              ],
+              "key": "D",
+              "rationale": "Growing industrial productivity, trade-union bargaining, expanding male suffrage, and social insurance raised Western/Central European workers' living standards after 1870—fueling Bernstein's evolutionary revisionism.",
+              "distractorNotes": {
+                "A": "Cash wage labor became nearly universal across industrial cities rather than reverting to feudal tenure.",
+                "B": "Imperial Germany remained a conservative monarchy until defeat in World War I in November 1918.",
+                "C": "German industrialization surged massively during the late nineteenth century, surpassing Britain in steel and chemicals."
+              },
+              "topics": [
+                "EH.6.IDEOLOGIES_LIBERALISM_SOCIALISM"
+              ],
+              "stimulusId": "eh-mixed-4-s3"
+            },
+            {
+              "id": "eh-mixed-4-mc10",
+              "prompt": "Why did Germany's annexation of Alsace-Lorraine in the 1871 Treaty of Frankfurt permanently poison Franco-German diplomacy until 1914?",
+              "choices": [
+                "French nationalists sought revanchism to recover lost provinces.",
+                "Germany returned both provinces peacefully to France in 1878.",
+                "France had willingly offered Alsace-Lorraine to Prussia in 1866.",
+                "Alsace-Lorraine contained zero strategic value or iron ore deposits."
+              ],
+              "key": "A",
+              "rationale": "Humiliated by losing industrial Alsace-Lorraine and seeing the German Empire proclaimed inside Versailles's Hall of Mirrors, France refused reconciliation with Germany—forcing Bismarck to spend two decades diplomatically isolating Paris.",
+              "distractorNotes": {
+                "B": "Germany kept Alsace-Lorraine until the 1919 Treaty of Versailles returned it to France.",
+                "C": "France fought bitterly against Prussia in 1870–1871 and lost Alsace-Lorraine strictly through military defeat.",
+                "D": "Lorraine held vast iron-ore deposits crucial to Europe's Second Industrial steel boom, alongside strategic Rhine defenses."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-mixed-4-s4"
+            },
+            {
+              "id": "eh-mixed-4-mc11",
+              "prompt": "How did the bloody suppression of the 1871 Paris Commune shape politics inside France's newly formed Third Republic?",
+              "choices": [
+                "It installed Karl Marx as permanent president of a French socialist state.",
+                "It convinced French voters to crown Napoleon III's son in 1871.",
+                "It reassured rural voters that a republic could guard order.",
+                "It abolished universal male suffrage across France until 1945."
+              ],
+              "key": "C",
+              "rationale": "By crushing the radical Parisian Commune under Adolphe Thiers, moderate republicans proved to cautious rural peasants and bourgeois voters that a conservative republic did not mean social anarchy—helping the Third Republic endure until 1940.",
+              "distractorNotes": {
+                "A": "Though Marx praised the Commune as a prototype of proletarian rule, conservative French troops crushed it within ten weeks.",
+                "B": "Divided between Legitimist and Orleanist royalists, monarchists failed to agree on a king, letting the Third Republic survive.",
+                "D": "The French Third Republic maintained universal male suffrage for the Chamber of Deputies throughout its existence."
+              },
+              "topics": [
+                "EH.7.MASS_POLITICS_WELFARE_STATE"
+              ],
+              "stimulusId": "eh-mixed-4-s4"
+            },
+            {
+              "id": "eh-mixed-4-mc12",
+              "prompt": "Which diplomatic ploy did Bismarck use in July 1870 to provoke France's Napoleon III into declaring war first—uniting reluctant southern German states behind Prussia?",
+              "choices": [
+                "Issuing the Zimmerman Telegram urging Mexico to invade France",
+                "Assassinating Archduke Franz Ferdinand inside Habsburg Sarajevo",
+                "Editing the Ems Telegram to make a polite meeting sound insulting",
+                "Signing a secret military alliance with Queen Victoria to invade Paris"
+              ],
+              "key": "C",
+              "rationale": "By trimming King William I's Ems Dispatch to look like a blunt diplomatic snub, Bismarck inflamed French public honor into declaring war, activating Prussia's defensive treaties with Bavaria, Wurttemberg, and Baden.",
+              "distractorNotes": {
+                "A": "The Zimmermann Telegram occurred during World War I in 1917 and targeted the United States.",
+                "B": "Archduke Franz Ferdinand's assassination in Sarajevo occurred forty-four years later in June 1914, sparking WWI.",
+                "D": "Britain stayed neutral during the 1870–1871 Franco-Prussian War."
+              },
+              "topics": [
+                "EH.7.NATIONALISM_UNIFICATION_REALPOLITIK"
+              ],
+              "stimulusId": "eh-mixed-4-s4"
+            },
+            {
+              "id": "eh-mixed-4-mc13",
+              "prompt": "What systemic vulnerability of Europe's 1924–1929 economic recovery is exposed by the Dawes Plan credit loop?",
+              "choices": [
+                "European recovery relied on rolling short-term American bank loans.",
+                "Germany had already repaid World War I reparations in full by 1924.",
+                "European trade remained insulated from New York financial markets.",
+                "Soviet industrial exports financed British and French war debts."
+              ],
+              "key": "A",
+              "rationale": "Because Weimar Germany paid reparations largely with borrowed American short-term capital, the moment U.S. banks called loans home after October 1929, Central European banking collapsed rapidly.",
+              "distractorNotes": {
+                "B": "Reparations schedules stretched across decades under the Dawes (1924) and Young (1929) plans until suspended at Lausanne in 1932.",
+                "C": "European banks and national budgets were tightly linked to Wall Street capital flows throughout the late 1920s.",
+                "D": "The USSR stayed largely outside Western interwar credit circuits during the 1920s."
+              },
+              "topics": [
+                "EH.8.INTERWAR_DEPRESSION_TOTALITARIANISM"
+              ],
+              "stimulusId": "eh-mixed-4-s5"
+            },
+            {
+              "id": "eh-mixed-4-mc14",
+              "prompt": "How did most European governments initially respond to the 1931 banking crisis—making the Great Depression significantly deeper?",
+              "choices": [
+                "By abolishing protective tariffs globally to create a European Union",
+                "By printing unlimited shared European paper money through the League of Nations",
+                "By launching massive coordinated Keynesian deficit spending in 1930",
+                "By cutting public budgets, defending gold, and erecting high tariff walls"
+              ],
+              "key": "D",
+              "rationale": "Following orthodox balanced-budget austerity and beggar-thy-neighbor tariffs (like Britain's Imperial Preference and U.S. Smoot-Hawley), states shrank demand and choked international trade until later devaluation and stimulus policies took hold.",
+              "distractorNotes": {
+                "A": "Interwar states retreated into economic nationalism and high tariffs; European economic integration began only after WWII.",
+                "B": "The League of Nations possessed no central bank or shared continental currency.",
+                "C": "Keynes published his General Theory in 1936; early Depression governments initially slashed spending and defended balanced budgets."
+              },
+              "topics": [
+                "EH.8.INTERWAR_DEPRESSION_TOTALITARIANISM"
+              ],
+              "stimulusId": "eh-mixed-4-s5"
+            },
+            {
+              "id": "eh-mixed-4-mc15",
+              "prompt": "Which Scandinavian model—notably in Sweden—demonstrated in the 1930s that parliamentary democracies could combat the Depression without turning to fascism?",
+              "choices": [
+                "Outlawing opposition parties and launching aggressive foreign invasions",
+                "Social democratic public works, labor bargaining, and welfare safety nets",
+                "Forcibly collectivizing Swedish farms into Soviet-style state communes",
+                "Abolishing unemployment insurance and industrial labor unions"
+              ],
+              "key": "B",
+              "rationale": "Sweden's Social Democratic government pioneered counter-cyclical public works, currency devaluation, collective wage agreements, and robust welfare pensions while preserving full democratic liberties.",
+              "distractorNotes": {
+                "A": "Scandinavian democracies preserved multi-party parliamentary elections and remained peaceful neutral or non-fascist states.",
+                "C": "Sweden maintained private capitalist farms and export firms alongside progressive taxes and social welfare.",
+                "D": "Sweden strengthened rather than abolished collective labor bargaining and unemployment protections."
+              },
+              "topics": [
+                "EH.8.INTERWAR_DEPRESSION_TOTALITARIANISM"
+              ],
+              "stimulusId": "eh-mixed-4-s5"
+            },
+            {
+              "id": "eh-mixed-4-mc16",
+              "prompt": "What epistemic revolution is encapsulated in the Royal Society's 1660 motto 'Nullius in verba' ('Take nobody's word for it')?",
+              "choices": [
+                "Scientific truth rests on repeatable experiments, not venerated ancient texts.",
+                "Scientific findings should remain unpublished trade secrets of royal guilds.",
+                "Religious sermons should replace laboratory instruments in chemistry.",
+                "Natural scientists had to accept Aristotle and Galen without questioning."
+              ],
+              "key": "A",
+              "rationale": "Championing Baconian empiricism, Royal Society fellows demanded public, verifiable experiments using air pumps, barometers, and microscopes rather than citing ancient authorities.",
+              "distractorNotes": {
+                "B": "Publishing repeatable experiments openly in Philosophical Transactions defined modern peer-reviewed science.",
+                "C": "Experimental instruments like Robert Boyle's air pump and Hooke's microscope stood at the center of Royal Society research.",
+                "D": "The motto directly repudiated uncritical scholastic reliance on Aristotle, Ptolemy, and Galen."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-mixed-4-s6"
+            },
+            {
+              "id": "eh-mixed-4-mc17",
+              "prompt": "Which seventeenth-century medical breakthrough—published by William Harvey in 1628—applied this same empirical method to overthrow ancient Galenic physiology?",
+              "choices": [
+                "Discovering penicillin antibiotics to cure bacterial infections",
+                "Proving the heart pumps blood in one closed circulatory loop",
+                "Mapping the double-helix structure of human DNA molecules",
+                "Confirming that balancing four bodily humors cured epidemic fevers"
+              ],
+              "key": "B",
+              "rationale": "Through quantitative measurements and anatomical dissections, Harvey demonstrated that the heart operates as a mechanical pump circulating one unified blood supply rather than two separate Galenic blood systems consumed by organs.",
+              "distractorNotes": {
+                "A": "Alexander Fleming discovered penicillin three centuries later in 1928.",
+                "C": "Watson, Crick, and Franklin elucidated DNA's double helix in 1953.",
+                "D": "Harvey's mechanical circulatory evidence dealt a decisive blow to Galen's ancient four-humors framework."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM"
+              ],
+              "stimulusId": "eh-mixed-4-s6"
+            },
+            {
+              "id": "eh-mixed-4-mc18",
+              "prompt": "Despite female scientists like Margaret Cavendish and Maria Winkelmann making real contributions to seventeenth-century astronomy and natural philosophy, how did royal academies treat women?",
+              "choices": [
+                "Half of salaried Royal Society fellows in 1700 were women astronomers.",
+                "London's Royal Society and Berlin's Academy barred women.",
+                "Enlightenment universities granted women automatic medical professorships.",
+                "Women were legally forbidden from looking through private family telescopes."
+              ],
+              "key": "B",
+              "rationale": "Although elite women conducted experiments in artisan workshops or aristocratic households—such as Winkelmann discovering a comet in 1702—formal state academies systematically denied women membership and salaried posts.",
+              "distractorNotes": {
+                "A": "Both the Royal Society of London and the French Academy of Sciences excluded women from formal membership into the twentieth century.",
+                "C": "European universities barred women from formal degrees and faculty chairs throughout the seventeenth and eighteenth centuries.",
+                "D": "Women frequently assisted astronomer husbands or brothers in private artisan observatories (e.g., Maria Winkelmann and Caroline Herschel)."
+              },
+              "topics": [
+                "EH.4.SCIENTIFIC_REVOLUTION_EMPIRICISM",
+                "EH.4.ENLIGHTENMENT_THOUGHT_SALONS"
+              ],
+              "stimulusId": "eh-mixed-4-s6"
+            },
+            {
+              "id": "eh-mixed-4-mc19",
+              "prompt": "Why did the 1830 Belgian Revolution succeed in winning independence while the simultaneous Polish uprising against Russia failed?",
+              "choices": [
+                "Britain and France backed Belgium while Poland stood alone.",
+                "Metternich enthusiastically championed Belgian nationalism in 1830.",
+                "Tsar Nicholas I voluntarily freed Poland while Britain invaded Brussels.",
+                "Belgium possessed a larger standing army than the entire Russian Empire."
+              ],
+              "key": "A",
+              "rationale": "Because liberal Britain and newly Orleanist France supported an independent neutral Belgium (1839 Treaty of London) while Russia was tied down crushing Poland, Belgium broke free from Vienna's Dutch buffer—whereas isolated Polish rebels were overwhelmed by Russian armies.",
+              "distractorNotes": {
+                "B": "Metternich detested Belgian secession as a breach of the 1815 Vienna settlement yet could not intervene against Britain and France.",
+                "C": "Tsar Nicholas I ruthlessly crushed the Polish November Uprising and revoked Poland's autonomy under the Organic Statute.",
+                "D": "Tiny Belgium could not have survived without Anglo-French diplomatic backing deterring Dutch and eastern intervention."
+              },
+              "topics": [
+                "EH.5.CONGRESS_OF_VIENNA_ROMANTICISM",
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-mixed-4-s7"
+            },
+            {
+              "id": "eh-mixed-4-mc20",
+              "prompt": "Why did French King Louis-Philippe ('the Bourgeois King'), who took power in the 1830 July Revolution, eventually face overthrow himself in February 1848?",
+              "choices": [
+                "He launched a disastrous military invasion of Great Britain in 1846.",
+                "He abolished private property and nationalized Parisian commercial banks.",
+                "He granted universal adult suffrage across France too rapidly in 1831.",
+                "He restricted ballots to elites and ignored urban misery."
+              ],
+              "key": "D",
+              "rationale": "Under Premier Francois Guizot ('Enrich yourselves!'), the July Monarchy limited suffrage to roughly 200,000 wealthy taxpayers and banned reform banquets during the 1846–1848 economic slump—igniting the February 1848 Revolution.",
+              "distractorNotes": {
+                "A": "Louis-Philippe pursued a cautious, peaceful foreign policy toward Britain rather than invading England.",
+                "B": "Louis-Philippe strongly favored bankers, railway promoters, and upper-bourgeois property owners rather than socialists.",
+                "C": "Refusing to widen the tiny property-qualified franchise was the primary grievance uniting middle-class reformers and workers in 1848."
+              },
+              "topics": [
+                "EH.6.REVOLUTIONS_1848_REFORM"
+              ],
+              "stimulusId": "eh-mixed-4-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

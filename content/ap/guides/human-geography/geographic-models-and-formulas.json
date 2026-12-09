@@ -1,0 +1,177 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "geographic-models-and-formulas",
+  "kind": "strategy",
+  "title": "Core geographic models, diagrams, and formulas to recall",
+  "author": "hg-author",
+  "summary": "Visual and quantitative reference guide to the six foundational AP® Human Geography models (DTM, population pyramids, Von Thünen, Christaller, North American urban models, Weber) and essential no-calculator formulas.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "hg-geographic-models-and-formulas-g1",
+      "alt": "Demographic Transition Model across Stages 1 to 5 plotting Crude Birth Rate (solid) and Crude Death Rate (dashed) per 1,000 from 0 to 50. Shaded natural increase spans Stages 2 and 3; shaded natural decrease appears in Stage 5 where CBR falls below CDR.",
+      "caption": "Demographic Transition Model (Stages 1–5) with natural increase and Stage 5 natural decrease."
+    },
+    {
+      "id": "hg-geographic-models-and-formulas-g2",
+      "alt": "Three side-by-side population pyramids with explicit percentage axes (0 to 20%): Expansive Stage 2 wide triangular base, Stationary Stage 4 boxy rectangular bars, and Constrictive Stage 5 narrow base with wide middle/upper cohorts.",
+      "caption": "Three core population pyramid archetypes across demographic stages."
+    },
+    {
+      "id": "hg-geographic-models-and-formulas-g3",
+      "alt": "Two-panel Von Thünen model diagram. Left shows four concentric agricultural rings around a Market: 1 Dairy, 2 Forest, 3 Grain, 4 Ranching. Right plots quantitative bid-rent lines ($/ha vs km from market) intersecting cleanly as distance grows.",
+      "caption": "Von Thünen concentric agricultural rings and underlying bid-rent lines."
+    },
+    {
+      "id": "hg-geographic-models-and-formulas-g4",
+      "alt": "Christaller Central Place hexagonal lattice showing a large 1st-order regional city hexagon enclosing 2nd-order towns and 3rd-order villages, with a Range arrow labeled from center to vertex.",
+      "caption": "Christaller Central Place hexagonal service areas, settlement orders, and range."
+    },
+    {
+      "id": "hg-geographic-models-and-formulas-g5",
+      "alt": "Four-panel diagram comparing North American urban models: Burgess Concentric Zone, Hoyt Sector wedges, Harris–Ullman Multiple Nuclei districts, and Galactic Peripheral City beltway with outer edge nodes.",
+      "caption": "Four North American urban internal-structure models compared."
+    },
+    {
+      "id": "hg-geographic-models-and-formulas-g6",
+      "alt": "Two Weber locational triangles comparing Bulk-Reducing copper smelting (RM1 6t + RM2 4t -> Market 3t, plant P pulled near raw materials) and Bulk-Gaining bottling (Syrup 1t + Cans 1t + water -> Market 8t, plant P pulled to market).",
+      "caption": "Weber least-cost locational triangles for bulk-reducing vs. bulk-gaining industries."
+    }
+  ],
+  "sections": [
+    {
+      "id": "formulas",
+      "title": "Essential no-calculator formulas to memorize",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Because AP® Human Geography supplies no formula sheet and permits no calculator, memorize these seven compact formulas and check your units carefully on every quantitative stimulus."
+        },
+        {
+          "type": "table",
+          "caption": "Core AP® Human Geography quantitative formulas.",
+          "head": [
+            "Metric",
+            "Formula",
+            "Diagnostic interpretation"
+          ],
+          "rows": [
+            [
+              "Arithmetic density",
+              "Total Population / Total Land Area",
+              "Average crowding over all territory; hides uninhabitable deserts or mountains"
+            ],
+            [
+              "Physiological density",
+              "Total Population / Arable Land Area",
+              "Human food-carrying pressure on fertile farmland (always >= arithmetic density)"
+            ],
+            [
+              "Agricultural density",
+              "Number of Farmers / Arable Land Area",
+              "Farm labor intensity; low values signal mechanized commercial agriculture"
+            ],
+            [
+              "Natural Increase Rate (NIR %)",
+              "(CBR − CDR) / 10",
+              "Annual % natural growth (excluding migration); divide per-1,000 difference by 10"
+            ],
+            [
+              "Rule of 70 Doubling Time",
+              "70 / NIR (%)",
+              "Approximate years for a population to double at constant NIR > 0"
+            ],
+            [
+              "Dependency Ratio",
+              "[(Pop 0–14 + Pop 65+) / Pop 15–64] × 100",
+              "Non-working youth & elderly dependents per 100 working-age adults"
+            ],
+            [
+              "Rank-Size Rule",
+              "P_n = P_1 / n",
+              "Expected size of nth-largest city; Primate City holds P_1 > 2 × P_2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "population-models",
+      "title": "Demographic Transition and Population Pyramids",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "hg-geographic-models-and-formulas-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Reading DTM stages from vital rates",
+          "text": "Stage 1: High CBR, high CDR (~40), near-zero NIR. Stage 2: High CBR, plunging CDR (sanitation/medicine), explosive NIR. Stage 3: Falling CBR (urbanization/female schooling), low CDR, moderating growth. Stage 4: Low CBR ≈ low CDR (~10–12), stationary population. Stage 5: Very low CBR < CDR (aging population), negative NIR.",
+          "conditions": [
+            "Every DTM stage ignores net international migration—always check whether a prompt mentions guest workers or emigration."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "hg-geographic-models-and-formulas-g2"
+        }
+      ]
+    },
+    {
+      "id": "spatial-economic-models",
+      "title": "Von Thünen, Christaller, Urban Models, and Weber",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "hg-geographic-models-and-formulas-g3"
+        },
+        {
+          "type": "figure",
+          "id": "hg-geographic-models-and-formulas-g4"
+        },
+        {
+          "type": "figure",
+          "id": "hg-geographic-models-and-formulas-g5"
+        },
+        {
+          "type": "figure",
+          "id": "hg-geographic-models-and-formulas-g6"
+        },
+        {
+          "type": "check",
+          "id": "hg-geographic-models-and-formulas-c1",
+          "prompt": "Compare the primary assumption that modern technology weakens in (a) Von Thünen's model and (b) Weber's least-cost triangle.",
+          "hint": "Think about cold-chain shipping for Von Thünen and footloose digital/containerized logistics for Weber.",
+          "answer": "(a) Cold-chain refrigeration, highways, and container shipping let perishable dairy, produce, and cut flowers locate thousands of kilometers from consumers rather than strictly in Ring 1. (b) Containerization, cheap global sea freight, and footloose quaternary industries (software, R&D) reduce raw-material transport pull relative to labor wages, tax incentives, and skilled talent clusters.",
+          "steps": [
+            "Von Thünen critique: refrigeration + global cold chains weaken local perishability rings.",
+            "Weber critique: container freight + footloose tech elevate labor costs, SEZs, and talent over pure weight-distance."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 review: Population and Migration",
+              "ref": "guide:review-u2"
+            },
+            {
+              "label": "Unit 5 review: Agriculture and Von Thünen",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 6 review: Cities and Urban Models",
+              "ref": "guide:review-u6"
+            },
+            {
+              "label": "Unit 7 review: Industrialization and Weber",
+              "ref": "guide:review-u7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

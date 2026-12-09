@@ -1,0 +1,81 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "fr-two-stimuli",
+  "kind": "fr-archetype",
+  "title": "Two-Stimuli Free Response (Q3)",
+  "author": "hg-author",
+  "summary": "How to synthesize paired maps, charts, pyramids, and tables in Section II Question 3 (Two Stimuli, 7 points in 25 minutes): cross-referencing scales of analysis, linking cause and consequence across stimuli, and avoiding single-stimulus tunnel vision.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "synthesis-method",
+      "title": "Synthesizing two stimuli across scales of analysis",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 3 is the capstone synthesis prompt of Section II: two distinct stimuli (such as a map paired with a bar chart, a historical DTM chart paired with a current pyramid, or a national export chart paired with a subnational inequality comparison) followed by seven subparts (a–g) in 25 minutes. Several subparts explicitly require linking evidence from BOTH Stimulus 1 and Stimulus 2 to uncover a deeper spatial insight neither figure shows alone. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "rule",
+          "title": "The cross-stimulus bridge checklist",
+          "text": "Before drafting subpart (a), ask three diagnostic questions across the pair: (1) Do the two stimuli show DIFFERENT SCALES (e.g., national vs. subnational or metro vs. neighborhood)? (2) Does Stimulus 1 explain the CAUSE of a trend visible in Stimulus 2? (3) Does pairing them expose an apparent paradox (such as +78% neighborhood income growth alongside only +24% legacy resident wage growth)?",
+          "conditions": [
+            "When a subpart asks you to 'synthesize both stimuli' or 'using both stimuli,' cite at least one concrete detail or figure from Stimulus 1 AND one from Stimulus 2."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Using Stimulus 1 (District 4 median income +78%) and Stimulus 2 (District 4 legacy service wages +24%, apartment rent +92%), explain the socioeconomic shift in District 4.",
+          "text": "Stimulus 2 proves legacy service workers did not receive 78% raises—their wages grew only 24% while median apartment rents surged 92%. Combining this with Stimulus 1's +78% jump in District 4 median household income reveals gentrification-driven demographic turnover: higher-earning newcomers replaced displaced lower-income legacy tenants."
+        },
+        {
+          "type": "trap",
+          "text": "Discussing only Stimulus 1 on a synthesis subpart and forgetting to pull in the quantitative link from Stimulus 2.",
+          "fix": "Write 'Stimulus 1 shows..., whereas Stimulus 2 reveals...' explicitly in synthesis subparts so the analytical bridge between both sources is unmistakable."
+        }
+      ]
+    },
+    {
+      "id": "worked-and-checks",
+      "title": "Worked model and self-checks",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Stimulus 1 shows Country T's manufactured exports rose from 18% (1980) to 84% (2025). Stimulus 2 shows Country T's Coastal SEZ has HDI 0.84 ($22,400 GDP/cap) while its Rural Interior has HDI 0.58 ($5,600 GDP/cap). Explain how pairing both stimuli clarifies Country T's development.",
+          "answer": "Stimulus 1 alone suggests broad national industrialization elevating Country T from Periphery into Semi-Periphery (84% manufactured exports). Adding Stimulus 2 at the subnational scale reveals that export-led gains concentrated heavily inside the Coastal SEZ (HDI 0.84, 4× higher GDP/cap) while leaving the Rural Interior (HDI 0.58) far behind—classic uneven internal core–periphery development.",
+          "steps": [
+            "Summarize national takeaway from Stimulus 1 (export industrialization -> Semi-Periphery).",
+            "Modify/qualify it with Stimulus 2's subnational scale (Coastal SEZ 0.84 vs. Interior 0.58)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-fr-two-stimuli-c1",
+          "see": "synthesis-method",
+          "prompt": "Suppose Stimulus 1 shows Smallholders (<2 ha) operate 74% of farms yet earn only 12% of basin export revenue, and Stimulus 2 shows groundwater extraction reached 152% of recharge with 42% salinized cropland. State the two-stimulus link explaining who bears the heaviest economic vulnerability.",
+          "hint": "Connect smallholders' tiny revenue margin (Stimulus 1) to the high capital cost of drilling deeper wells or fixing salinized soils (Stimulus 2).",
+          "answer": "Because 74% of farmers capture only 12% of export earnings (Stimulus 1), smallholders lack cash reserves or formal credit to finance deeper pumps or drainage needed to cope with 152% aquifer overdraft and 42% soil salinization (Stimulus 2), exposing them to debt and farm displacement far more acutely than well-capitalized corporate agribusiness.",
+          "steps": [
+            "Pull revenue/capital constraint from Stimulus 1.",
+            "Link directly to ecological overdraft/salinity cost shock in Stimulus 2."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Complete the Two-Stimuli FR practice set (3 Qs, 75 min)",
+              "ref": "test:fr-two-stimuli"
+            },
+            {
+              "label": "Take full-length Practice exam A (135 min)",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

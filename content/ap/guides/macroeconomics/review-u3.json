@@ -1,0 +1,234 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: National Income and Price Determination",
+  "author": "mac-author",
+  "summary": "Retrieval-first review of AP® Macroeconomics Unit 3: downward-sloping AD effects and shifters, MPC/MPS and spending/tax/balanced-budget multipliers, sticky-wage SRAS versus vertical LRAS, stagflation and long-run self-adjustment, and discretionary fiscal policy versus automatic stabilizers.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "mac-review-u3-g1",
+      "alt": "AD-AS graph showing initial equilibrium E_1 (Y_1, PL_1) to the left of vertical LRAS at Y_f, with AD_1 shifting rightward to dashed AD_2 to restore full employment E_2 at Y_f and higher price level PL_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every check from memory before looking at the rules and diagram below."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Name the three macroeconomic reasons the aggregate demand (AD) curve slopes downward (do NOT use single-market substitution!).",
+          "hint": "Think about nominal cash wealth, money demand and interest rates, and international trade competitiveness.",
+          "answer": "(1) Real-wealth effect (higher PL lowers real purchasing power of nominal assets → C ↓); (2) Interest-rate effect (higher PL raises money demand and interest rates → I ↓); (3) Exchange-rate / net-exports effect (higher domestic PL makes exports costlier abroad and imports cheaper → NX ↓).",
+          "steps": [
+            "All three effects explain movement ALONG a fixed AD curve when the aggregate price level changes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Given MPC, write the formulas for MPS, the spending multiplier, the lump-sum tax multiplier, and the balanced-budget multiplier, and explain why |tax multiplier| is always 1 less than the spending multiplier.",
+          "hint": "Trace round one of $1 of government spending versus $1 of a lump-sum tax cut.",
+          "answer": "MPS = 1 − MPC; Spending multiplier = 1 / MPS; Tax multiplier = −MPC / MPS; Balanced-budget multiplier = 1. A $1 tax cut increases initial spending by only MPC (households save MPS on round one), whereas $1 of government spending enters spending directly at 100%, making the spending multiplier exactly 1 larger.",
+          "steps": [
+            "Check identity: (1 / MPS) + (−MPC / MPS) = (1 − MPC) / MPS = MPS / MPS = 1."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "Starting from a recessionary gap (Y_1 < Y_f) and separately from an inflationary gap (Y_1 > Y_f), trace how the economy self-adjusts back to Y_f in the long run with ZERO policy intervention.",
+          "hint": "Which curve shifts in long-run self-adjustment — AD, SRAS, or LRAS — and what happens to nominal wages?",
+          "answer": "From a recessionary gap: high unemployment pushes nominal wages and input prices down, shifting SRAS RIGHTWARD back to Y_f at a lower PL. From an inflationary gap: tight labor markets bid nominal wages and input prices up, shifting SRAS LEFTWARD back to Y_f at a higher PL. In both cases, AD and LRAS stay put.",
+          "steps": [
+            "Long-run self-adjustment ALWAYS works via flexible nominal wages shifting SRAS, never AD or LRAS."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u3-c4",
+          "see": "traps-and-models",
+          "prompt": "Explain why discretionary demand-side fiscal policy faces an unavoidable dilemma when confronting stagflation (a leftward shift of SRAS).",
+          "hint": "Check what shifting AD right versus shifting AD left does to BOTH inflation and unemployment.",
+          "answer": "Fiscal policy shifts AD, which moves inflation and unemployment in opposite directions: shifting AD right cures unemployment but pushes the price level even higher, whereas shifting AD left curbs inflation but deepens the recession and raises unemployment.",
+          "steps": [
+            "AD right → lower unemployment, worse inflation.",
+            "AD left → lower inflation, worse unemployment."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 3 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test your multiplier calculations and fiscal policy distinctions cold."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u3-c5",
+          "see": "traps-and-models",
+          "prompt": "An economy with MPC = 0.75 has actual real GDP of $720 billion and potential real GDP of $900 billion. Assuming constant prices and no crowding out, calculate (a) the minimum increase in government purchases to close the gap and (b) the minimum lump-sum tax cut to close the gap alone.",
+          "hint": "Find the output gap first, then divide by the spending multiplier (4) and tax multiplier magnitude (3).",
+          "answer": "Gap = $900B − $720B = $180B recessionary gap. Spending multiplier = 1/0.25 = 4, tax multiplier = −0.75/0.25 = −3. (a) Minimum ΔG = $180B / 4 = +$45 billion. (b) Minimum lump-sum tax cut = $180B / 3 = $60 billion (ΔT = −$60B).",
+          "steps": [
+            "Gap = $180B; MPS = 0.25.",
+            "ΔG = 180 / 4 = +$45B; ΔT = −180 / 3 = −$60B."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u3-c6",
+          "see": "what-to-know",
+          "prompt": "Classify each shift on an AD-AS graph (AD, SRAS, or BOTH SRAS & LRAS, and left or right): (a) a sudden nationwide surge in consumer optimism; (b) a 15% increase in nominal union wages with unchanged productivity; (c) a permanent nationwide upgrade to high-speed manufacturing robotics.",
+          "hint": "Ask whether each event changes spending (AD), short-run nominal input cost (SRAS), or permanent physical/human productive capacity (SRAS & LRAS).",
+          "answer": "(a) AD shifts right; (b) SRAS shifts left (LRAS unchanged); (c) Both SRAS and LRAS shift right.",
+          "steps": [
+            "(a) Consumer confidence boosts C → AD right.",
+            "(b) Nominal wage spike raises unit costs without destroying capital → SRAS left only.",
+            "(c) Permanent capital/tech gain boosts productivity and potential GDP → SRAS and LRAS right."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u3-c7",
+          "see": "what-to-know",
+          "prompt": "Distinguish how progressive income taxes and unemployment insurance act automatically during a recession versus a discretionary infrastructure bill, and note one major drawback of discretionary fiscal policy.",
+          "hint": "Focus on whether new legislative enactment is required and how timing lags work.",
+          "answer": "Progressive taxes (falling revenue as incomes drop) and unemployment insurance (rising transfers as layoffs rise) act immediately without new legislation to cushion disposable income. Discretionary infrastructure bills require congressional passage and suffer recognition, legislative, and implementation lags that can cause stimulus to arrive too late during recovery.",
+          "steps": [
+            "Automatic stabilizers = instant cushion built into existing tax/transfer law.",
+            "Discretionary fiscal policy = requires new laws → timing lags + potential crowding out."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mac-review-u3-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Quick multiplier reference across common MPC values.",
+          "head": [
+            "MPC",
+            "MPS",
+            "Spending mult (1/MPS)",
+            "Tax mult (−MPC/MPS)",
+            "Balanced-budget mult"
+          ],
+          "rows": [
+            [
+              "0.50",
+              "0.50",
+              "2.0",
+              "−1.0",
+              "+1.0"
+            ],
+            [
+              "0.60",
+              "0.40",
+              "2.5",
+              "−1.5",
+              "+1.0"
+            ],
+            [
+              "0.75",
+              "0.25",
+              "4.0",
+              "−3.0",
+              "+1.0"
+            ],
+            [
+              "0.80",
+              "0.20",
+              "5.0",
+              "−4.0",
+              "+1.0"
+            ],
+            [
+              "0.90",
+              "0.10",
+              "10.0",
+              "−9.0",
+              "+1.0"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Why upward-sloping SRAS makes actual ΔY smaller than the simple multiplier",
+          "text": "The simple multiplier formula assumes a flat horizontal SRAS (constant price level). Along an upward-sloping SRAS curve, shifting AD right raises the price level, triggering wealth, interest-rate, and net-export offsets that dampen the actual increase in real GDP."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Shifting AD to self-correct a recessionary gap when the prompt specifies 'no policy action.'",
+          "fix": "Without policy intervention, AD does NOT spontaneously shift back to Y_f. Self-adjustment works strictly through nominal wages and input costs adjusting so SRAS shifts to intersect AD on vertical LRAS."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how an inflationary gap self-adjusts in the long run with no policy intervention.",
+          "text": "Because actual real GDP exceeds Y_f and unemployment sits below the natural rate, tight labor markets and higher price expectations bid nominal wages and resource prices upward as contracts renew. Higher per-unit production costs shift SRAS leftward until equilibrium real GDP returns to Y_f at a permanently higher price level."
+        },
+        {
+          "type": "example",
+          "prompt": "With MPC = 0.80 and constant prices, Parliament cuts government spending by $20B and simultaneously cuts lump-sum taxes by $20B. Find the net change in real GDP.",
+          "answer": "Real GDP decreases by $20 billion.",
+          "steps": [
+            "Spending multiplier = 5 → ΔG = −$20B yields −$100B.",
+            "Tax multiplier = −4 → ΔT = −$20B yields +$80B.",
+            "Net ΔY = −$100B + $80B = −$20 billion (balanced-budget multiplier = 1)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Unit 3 test (15 MC + 2 FR)",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "AD-AS & Fiscal Policy FR workshop guide",
+              "ref": "guide:fr-ad-as-and-fiscal-policy"
+            },
+            {
+              "label": "Continue to Unit 4 review",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

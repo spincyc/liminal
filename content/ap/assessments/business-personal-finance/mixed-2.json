@@ -1,0 +1,493 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Debt payoff, market sizing, margins, and risk",
+  "author": "bpf-author",
+  "directions": "Complete all 20 multiple-choice questions across Units 1–4 in 24 minutes (exam pace). A four-function calculator is permitted; no formula sheet is provided. Unit 5 is not tested on mixed sets. Record raw points only.",
+  "figures": [
+    {
+      "id": "bpf-mixed-2-f1",
+      "alt": "Vertical bar chart comparing total interest paid on a $3,600 credit card balance at 24% APR with vertical axis from $0 to $3,200: $100/mo (65 months) at $2,828 total interest; $200/mo (23 months) at $908 total interest; and $350/mo (12 months) at $471 total interest.",
+      "caption": "Total interest paid on a $3,600 credit card balance at 24% APR across three monthly payment plans."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-mixed-2-s1",
+      "title": "Credit Card Payoff Interest Comparison ($3,600 Balance at 24% APR)",
+      "text": "Riley carries a $3,600 balance on a credit card charging 24.0% APR (2.0% monthly periodic rate) and stops adding new purchases. The bar chart compares total cumulative interest paid and payoff months across three fixed monthly payment plans ($100/mo, $200/mo, and $350/mo).",
+      "figureIds": [
+        "bpf-mixed-2-f1"
+      ]
+    },
+    {
+      "id": "bpf-mixed-2-s2",
+      "title": "LeafyLoom Vertical Herb Planters — Venture Feasibility & Canvas",
+      "text": "LeafyLoom plans to sell countertop hydroponic herb gardens for $48 each ($18 variable cost, $9,600 monthly fixed overhead). Regional apartment market sizing estimates 50,000 renter households (TAM), 30% interested in indoor cooking herbs (SAM), and 12% Year 1 obtainable capture (SOM) at $100 average annual spend including seed pods."
+    },
+    {
+      "id": "bpf-mixed-2-s3",
+      "title": "GlidePro Electric Scooters — Product Life Cycle & Pricing",
+      "text": "GlidePro's commuter e-scooter is shifting from late Growth into Maturity as three rival brands launch similar scooters at $399. GlidePro currently charges $480 on a $240 manufacturing cost and evaluates cutting price to $420 versus bundling a free 2-year battery replacement plan."
+    },
+    {
+      "id": "bpf-mixed-2-s4",
+      "title": "Beacon Diagnostic Labs — Statements, Working Capital & Capital Choice",
+      "text": "Beacon Labs earned $42,000 Net Income on $420,000 Revenue and holds $300,000 Total Assets ($120,000 Current Assets) against $180,000 Total Liabilities ($80,000 Current Liabilities). Management is evaluating a $40,000 sample-sorting machine projected to return $52,000 in net cash savings over 3 years."
+    },
+    {
+      "id": "bpf-mixed-2-s5",
+      "title": "PineCrest Cabin Kits — Supply Chain & Operational Risk",
+      "text": "PineCrest buys custom roof trusses from one out-of-state lumber supplier with annual COGS of $480,000 and average inventory of $80,000. Management estimates a 25% annual chance of a winter freight disruption causing a $40,000 project delay loss; qualifying a local backup truss yard adds $6,500/year in slightly higher material cost."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 24,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–D) for each question.",
+          "items": [
+            {
+              "id": "bpf-mixed-2-mc01",
+              "prompt": "Using the credit card payoff chart, how much total interest does Riley save by paying $350/month (12 months, $471 interest) instead of $100/month (65 months, $2,828 interest)?",
+              "choices": [
+                "$437",
+                "$1,920",
+                "$2,357",
+                "$2,828"
+              ],
+              "key": "C",
+              "rationale": "Total interest drops from $2,828 to $471, saving $2,828 − $471 = $2,357 (and cutting payoff time by 53 months).",
+              "distractorNotes": {
+                "A": "Compares $200/month ($908) against $350/month ($471) rather than $100/month against $350/month.",
+                "B": "Compares $100/month ($2,828) against $200/month ($908) rather than $350/month.",
+                "D": "Reports full $100/month interest without subtracting the $471 interest still paid under $350/month."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-mixed-2-s1"
+            },
+            {
+              "id": "bpf-mixed-2-mc02",
+              "prompt": "Under Riley's $100/month plan on the $3,600 balance at 24.0% APR (2.0%/month), how much of Month 1's $100 payment goes toward interest versus reducing principal?",
+              "choices": [
+                "$86 to interest and $14 to principal",
+                "$28 to interest and $72 to principal",
+                "$24 to interest and $76 to principal",
+                "$72 to interest and $28 to principal"
+              ],
+              "key": "D",
+              "rationale": "Month 1 interest = $3,600 × 0.02 = $72. The remaining $100 − $72 = $28 reduces principal.",
+              "distractorNotes": {
+                "A": "Applies a 2.4% monthly rate instead of 24.0% / 12 = 2.0% per month.",
+                "B": "Reverses the split; Month 1 interest is 2% of $3,600 = $72, leaving only $28 for principal.",
+                "C": "Assumes 24% APR means $24/month interest instead of multiplying $3,600 by 2.0%."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-mixed-2-s1"
+            },
+            {
+              "id": "bpf-mixed-2-mc03",
+              "prompt": "What is the effective Annual Percentage Yield (EAR/APY) on Riley's 24.0% APR credit card compounded monthly? (Reference factors: (1.02)^4 ≈ 1.08243; (1.02)^12 ≈ 1.26824; (1.24)^2 ≈ 1.53760.)",
+              "choices": [
+                "24.00%",
+                "25.44%",
+                "26.00%",
+                "26.82%"
+              ],
+              "key": "D",
+              "rationale": "Effective annual rate = (1 + 0.24/12)^12 − 1 = (1.02)^12 − 1 ≈ 0.26824 = 26.82%.",
+              "distractorNotes": {
+                "A": "Ignores monthly compounding by treating nominal APR as effective annual cost.",
+                "B": "Applies semiannual compounding ((1.12)^2 − 1 = 25.44%) rather than 12 monthly cycles.",
+                "C": "Adds one 2% monthly rate linearly to 24% instead of compounding (1.02)^12 − 1."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT",
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-mixed-2-s1"
+            },
+            {
+              "id": "bpf-mixed-2-mc04",
+              "prompt": "Why does doubling Riley's monthly payment from $100 to $200 cut total interest paid by more than two-thirds (from $2,828 down to $908)?",
+              "choices": [
+                "Extra cash cuts principal directly, rapidly shrinking interest charges",
+                "Issuers automatically cut a cardholder's 24% APR down to 8% once monthly payments exceed $150",
+                "Higher payments eliminate federal sales taxes levied on monthly credit card billing statements",
+                "Paying $200 converts revolving debt into simple interest that never accrues on unpaid balances"
+              ],
+              "key": "A",
+              "rationale": "At $100/mo, $72 pays interest and only $28 cuts principal; at $200/mo, principal paydown jumps more than fourfold ($128 in Month 1), collapsing both duration and interest.",
+              "distractorNotes": {
+                "B": "The card's APR stays 24%; faster principal reduction is what slashes cumulative interest.",
+                "C": "Credit card statements do not carry a special federal sales tax that vanishes with larger payments.",
+                "D": "Interest still compounds monthly at 2%, but principal disappears in 23 months instead of 65."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-mixed-2-s1"
+            },
+            {
+              "id": "bpf-mixed-2-mc05",
+              "prompt": "Using LeafyLoom's market-sizing assumptions (50,000 TAM, 30% SAM, 12% SOM, $100 annual spend), what is LeafyLoom's projected Year 1 SOM revenue?",
+              "choices": [
+                "$180,000",
+                "$600,000",
+                "$1,500,000",
+                "$5,000,000"
+              ],
+              "key": "A",
+              "rationale": "SAM = 50,000 × 0.30 = 15,000. SOM = 15,000 × 0.12 = 1,800 households × $100 = $180,000.",
+              "distractorNotes": {
+                "B": "Applies 12% directly to all 50,000 households without applying the 30% SAM filter first.",
+                "C": "Computes total SAM revenue (15,000 × $100) without applying the 12% SOM share.",
+                "D": "Computes raw TAM revenue (50,000 × $100) assuming 100% market capture."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-mixed-2-s2"
+            },
+            {
+              "id": "bpf-mixed-2-mc06",
+              "prompt": "How many $48 countertop herb planters ($18 variable cost, $9,600 monthly fixed overhead) must LeafyLoom sell each month to break even?",
+              "choices": [
+                "200 planters",
+                "320 planters",
+                "533 planters",
+                "640 planters"
+              ],
+              "key": "B",
+              "rationale": "Unit contribution margin = $48 − $18 = $30. Break-even = $9,600 / $30 = 320 planters/month.",
+              "distractorNotes": {
+                "A": "Divides $9,600 by the $48 selling price instead of the $30 unit contribution margin.",
+                "C": "Divides $9,600 by the $18 variable cost instead of the $30 contribution margin.",
+                "D": "Doubles the true break-even volume of 320 units by using a $15 contribution margin."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY"
+              ],
+              "stimulusId": "bpf-mixed-2-s2"
+            },
+            {
+              "id": "bpf-mixed-2-mc07",
+              "prompt": "LeafyLoom sells a starter planter once ($48) and then sells recurring monthly organic seed-pod refill subscriptions ($12/month). What Business Canvas revenue architecture is LeafyLoom using?",
+              "choices": [
+                "A franchise-royalty model where apartment renters pay percentage royalties on cooked meals",
+                "A pure single-transaction liquidation model discouraging repeat customer contact",
+                "A razor-and-blade hybrid model pairing hardware sales with high-margin recurring refills",
+                "An ad-supported freemium model giving physical planters away free to every city resident"
+              ],
+              "key": "C",
+              "rationale": "Pairing an affordable durable base unit with recurring consumable refills builds predictable subscription cash flow and boosts customer LTV.",
+              "distractorNotes": {
+                "A": "Renters pay for tangible seed pods rather than licensing commercial franchise rights.",
+                "B": "Monthly refill subscriptions explicitly cultivate repeat lifetime revenue rather than one-off sales.",
+                "D": "LeafyLoom charges $48 upfront for the hardware rather than relying on advertising subsidies."
+              },
+              "topics": [
+                "BPF.1.VALUE_PROPOSITION_MODELS",
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-mixed-2-s2"
+            },
+            {
+              "id": "bpf-mixed-2-mc08",
+              "prompt": "Before launching, LeafyLoom discovers its plastic planter shell cracks if left near a sunny windowsill. Shipping anyway without redesigning violates which core business-ethics commitment?",
+              "choices": [
+                "Eliminating primary market research once secondary census counts are published",
+                "Minimizing double taxation across C-Corporation shareholder dividends",
+                "Maximizing inventory turnover by shipping faulty units ahead of schedule",
+                "Product safety and honest quality disclosure to trusting retail buyers"
+              ],
+              "key": "D",
+              "rationale": "Knowingly shipping defective products breaches customer trust, invites costly returns/reviews, and violates basic stakeholder ethics.",
+              "distractorNotes": {
+                "A": "Product reliability disclosure is an ethical obligation independent of census market sizing.",
+                "B": "Concealing a known durability defect concerns customer honesty and quality ethics, not dividend taxes.",
+                "C": "Shipping defective units triggers warranty returns and destroys brand reputation rather than improving healthy turnover."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-mixed-2-s2"
+            },
+            {
+              "id": "bpf-mixed-2-mc09",
+              "prompt": "Why does LeafyLoom test demand first by collecting 150 refundable $15 pre-order deposits on a simple web page before paying $35,000 for custom injection-molding tooling?",
+              "choices": [
+                "Pre-order deposits verify real financial commitment cheaply before locking capital into fixed tooling",
+                "Injection-molding factories legally refuse orders unless a startup collects exactly 150 web emails",
+                "Refundable deposits count immediately as earned non-refundable net income under accrual accounting",
+                "Web pre-orders automatically eliminate shipping lead times from overseas component vendors"
+              ],
+              "key": "A",
+              "rationale": "Collecting actual payment commitments validates willingness to pay prior to sinking $35,000 into irreversible fixed manufacturing molds.",
+              "distractorNotes": {
+                "B": "Factories accept cash regardless; the startup runs deposit tests to de-risk its own $35,000 capital.",
+                "C": "Customer deposits prior to shipment are Unearned Revenue liabilities, not earned income.",
+                "D": "Demand validation confirms buyer interest rather than altering factory shipping lead times."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-mixed-2-s2"
+            },
+            {
+              "id": "bpf-mixed-2-mc10",
+              "prompt": "At GlidePro's current $480 selling price and $240 manufacturing cost, if GlidePro cuts price to $420 (cost unchanged), by what percentage must unit volume rise just to keep total gross profit dollars flat?",
+              "choices": [
+                "12.5%",
+                "25.0%",
+                "33.3%",
+                "50.0%"
+              ],
+              "key": "C",
+              "rationale": "Gross profit per scooter drops from $240 to $180 ($420 − $240). Maintaining total gross profit requires $240 / $180 = 1.3333× volume (+33.3%).",
+              "distractorNotes": {
+                "A": "Matches the 12.5% price cut ($60 / $480), overlooking that unit gross profit dropped 25% ($240 → $180).",
+                "B": "Reports the percentage fall in unit gross profit ($60 / $240) instead of the required volume jump ($240 / $180 − 1).",
+                "D": "Assumes unit gross profit fell by one-third instead of one-quarter."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-mixed-2-s3"
+            },
+            {
+              "id": "bpf-mixed-2-mc11",
+              "prompt": "Why might bundling a 2-year battery replacement plan at $480 protect GlidePro's profits better than cutting price to $420 during Maturity?",
+              "choices": [
+                "It forces all three rival scooter brands to raise their prices above $600 overnight",
+                "It eases battery fears while defending unit margin against a price war",
+                "Battery warranties carry $0 expected future claim costs regardless of daily scooter mileage",
+                "Bundling automatically moves scooters back into the zero-competitor Introduction stage"
+              ],
+              "key": "B",
+              "rationale": "Non-price differentiation (battery reliability guarantee) directly resolves buyer anxiety and avoids triggering a margin-destroying price race with $399 rivals.",
+              "distractorNotes": {
+                "A": "Value differentiation protects GlidePro's own margins without compelling rivals to hike prices.",
+                "C": "Warranties carry modest expected replacement reserves that are typically far cheaper than a $60 across-the-board price cut.",
+                "D": "Value bundles extend competitiveness inside Maturity rather than erasing existing competitors."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-mixed-2-s3"
+            },
+            {
+              "id": "bpf-mixed-2-mc12",
+              "prompt": "GlidePro targets daily train-station commuters living 1–3 miles from transit hubs who value folding portability. Which segmentation bases define this target?",
+              "choices": [
+                "Age-cohort only and wholesale retail-channel intensity",
+                "Income-only demographic and industrial firmographic segmentation",
+                "Geographic proximity and behavioral commute occasion",
+                "Climatic zone only and corporate tax-bracket classification"
+              ],
+              "key": "C",
+              "rationale": "Living 1–3 miles from rail hubs is geographic segmentation; daily last-mile commuting is behavioral usage-occasion segmentation.",
+              "distractorNotes": {
+                "A": "Neither age brackets nor wholesale channel count appear in GlidePro's target definition.",
+                "B": "Commute distance from rail hubs is geographic and daily transit usage is behavioral.",
+                "D": "GlidePro segments individual riders by commute geography and usage occasion, not corporate tax brackets."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-mixed-2-s3"
+            },
+            {
+              "id": "bpf-mixed-2-mc13",
+              "prompt": "If GlidePro sells through vetted urban bike shops that assemble and tune scooters in person rather than dumping stock into discount big-box chains, which distribution strategy is it using?",
+              "choices": [
+                "Unbranded liquidation wholesaling with no dealer service requirements",
+                "Intensive convenience distribution across every discount retailer",
+                "Zero-intermediary direct-only factory warehousing",
+                "Selective distribution through service-capable specialty dealers"
+              ],
+              "key": "D",
+              "rationale": "Selective distribution chooses vetted dealers capable of assembly, test rides, and warranty tuning, supporting GlidePro's $480 premium positioning.",
+              "distractorNotes": {
+                "A": "Vetted specialty shops uphold GlidePro's brand and technical tuning standards.",
+                "B": "Intensive distribution prioritizes ubiquitous mass placement over vetted technical service shops.",
+                "C": "Partnering with vetted urban bike shops uses retail intermediaries rather than pure direct-only fulfillment."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS"
+              ],
+              "stimulusId": "bpf-mixed-2-s3"
+            },
+            {
+              "id": "bpf-mixed-2-mc14",
+              "prompt": "GlidePro tracks an email referral program costing $35 in referral credits per new scooter buyer who yields $210 in lifetime gross profit. What is the referral channel's LTV-to-CAC ratio?",
+              "choices": [
+                "5.0:1",
+                "6.0:1",
+                "7.0:1",
+                "16.7:1"
+              ],
+              "key": "B",
+              "rationale": "LTV:CAC = $210 / $35 = 6.0:1, well above the typical 3.0:1 benchmark.",
+              "distractorNotes": {
+                "A": "Subtracts CAC before dividing (($210 − $35) / $35 = 5.0), computing net return multiple instead of LTV:CAC.",
+                "C": "Uses a $30 CAC assumption instead of $35 ($210 / $35 = 6.0).",
+                "D": "Inverts the ratio ($35 / $210 = 16.7%) and misreads the percentage as a multiple."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-mixed-2-s3"
+            },
+            {
+              "id": "bpf-mixed-2-mc15",
+              "prompt": "From Beacon Diagnostic Labs's financial summary ($300k Assets, $120k Current Assets, $180k Liabilities, $80k Current Liabilities, $42k Net Income), what are its Current Ratio and Return on Equity (ROE)?",
+              "choices": [
+                "Current Ratio 1.50 and ROE 35.0%",
+                "Current Ratio 1.67 and ROE 35.0%",
+                "Current Ratio 1.50 and ROE 14.0%",
+                "Current Ratio 1.50 and ROE 23.3%"
+              ],
+              "key": "A",
+              "rationale": "Current Ratio = $120k / $80k = 1.50. Owner's Equity = $300k − $180k = $120k → ROE = $42k / $120k = 35.0%.",
+              "distractorNotes": {
+                "B": "Divides Total Assets by Total Liabilities ($300k / $180k = 1.67) rather than Current Assets by Current Liabilities.",
+                "C": "Reports ROA ($42k / $300k = 14.0%) instead of ROE ($42k / $120k Equity = 35.0%).",
+                "D": "Divides Net Income by Total Liabilities ($42k / $180k) instead of Owner's Equity ($120k)."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN",
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET"
+              ],
+              "stimulusId": "bpf-mixed-2-s4"
+            },
+            {
+              "id": "bpf-mixed-2-mc16",
+              "prompt": "What is Beacon Labs's cumulative three-year Return on Investment (ROI) on the $40,000 sample-sorting machine projected to yield $52,000 in net cash savings?",
+              "choices": [
+                "23.1%",
+                "30.0%",
+                "76.9%",
+                "130.0%"
+              ],
+              "key": "B",
+              "rationale": "ROI = ($52,000 − $40,000) / $40,000 = $12,000 / $40,000 = 30.0%.",
+              "distractorNotes": {
+                "A": "Divides the $12,000 net gain by $52,000 total savings rather than by the $40,000 initial cost.",
+                "C": "Divides $40,000 cost by $52,000 inflows instead of computing ($52,000 − $40,000) / $40,000.",
+                "D": "Divides $52,000 by $40,000 without subtracting the $40,000 equipment cost."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-mixed-2-s4"
+            },
+            {
+              "id": "bpf-mixed-2-mc17",
+              "prompt": "Using PineCrest's annual COGS ($480,000) and average inventory ($80,000), what is its Inventory Turnover Ratio?",
+              "choices": [
+                "6.0 times",
+                "8.0 times",
+                "12.0 times",
+                "16.7 times"
+              ],
+              "key": "A",
+              "rationale": "Inventory Turnover = COGS / Average Inventory = $480,000 / $80,000 = 6.0 times per year.",
+              "distractorNotes": {
+                "B": "Misreads $80,000 inventory as an 8.0 turnover multiple instead of computing $480,000 / $80,000.",
+                "C": "Doubles the actual 6.0 turnover ratio.",
+                "D": "Inverts the ratio ($80k / $480k = 16.7%) instead of dividing COGS by average inventory."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-mixed-2-s5"
+            },
+            {
+              "id": "bpf-mixed-2-mc18",
+              "prompt": "Comparing the $6,500 annual dual-sourcing cost premium against PineCrest's expected annual single-source disruption loss (25% × $40,000), which decision minimizes expected annual cost?",
+              "choices": [
+                "Stay strictly single-sourced, because $6,500 exceeds the $4,000 expected annual outage loss",
+                "Add the local backup yard, saving $3,500/year in expected cost",
+                "Stay strictly single-sourced, because a 25% annual probability means disruptions can never happen twice",
+                "Qualify the backup supplier solely because dual-sourcing eliminates 100% of annual COGS expenses"
+              ],
+              "key": "B",
+              "rationale": "Expected single-source disruption loss = 0.25 × $40,000 = $10,000/year. Paying $6,500/year for a local backup saves $3,500/year in expected cost and shields cabin schedules.",
+              "distractorNotes": {
+                "A": "Expected outage loss is 25% × $40,000 = $10,000 (not $4,000), which exceeds the $6,500 premium.",
+                "C": "Each winter carries an independent 25% risk of a severe $40,000 project delay.",
+                "D": "Dual-sourcing raises annual COGS by $6,500 to avoid an expected $10,000 outage loss rather than erasing COGS."
+              },
+              "topics": [
+                "BPF.4.PROJECT_RISK_CONTINGENCY",
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-mixed-2-s5"
+            },
+            {
+              "id": "bpf-mixed-2-mc19",
+              "prompt": "To monitor supplier reliability before winter storms cause construction delays, which leading KPI should PineCrest review weekly?",
+              "choices": [
+                "Total historical cost of PineCrest's showroom desks purchased six years ago",
+                "Last year's final corporate income tax payment filed in April",
+                "On-time truss delivery rate and days-of-supply on hand",
+                "Annual count of customer lawsuits closed three years earlier"
+              ],
+              "key": "C",
+              "rationale": "Tracking supplier on-time delivery rate and days-of-supply buffer weekly flags vendor slippage early enough to shift orders to the local backup yard.",
+              "distractorNotes": {
+                "A": "Historical furniture cost has no connection to live lumber-supplier delivery reliability.",
+                "B": "Prior-year tax payments are retrospective accounting figures offering zero early supply-chain warning.",
+                "D": "Multi-year closed disputes are deeply lagging metrics rather than weekly supply-chain alerts."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS"
+              ],
+              "stimulusId": "bpf-mixed-2-s5"
+            },
+            {
+              "id": "bpf-mixed-2-mc20",
+              "prompt": "As PineCrest expands from 12 to 45 cabin-kit employees across Design, Carpentry, Sales, and Logistics, the owner can no longer directly supervise all 45 staff. Which organizational change best resolves this management bottleneck?",
+              "choices": [
+                "Lay off all logistics coordinators so carpenters also negotiate freight contracts during shift breaks",
+                "Eliminate written project schedules so all 45 workers independently choose which cabin kits to build",
+                "Require every single lumber purchase over $20 to wait for the owner's personal handwritten signature",
+                "Create department leads over Design, Carpentry, Sales, and Logistics to establish a manageable span of control"
+              ],
+              "key": "D",
+              "rationale": "Delegating day-to-day oversight to four functional leads narrows span of control from 45:1 to ~10–12:1, restoring fast decisions and clear accountability.",
+              "distractorNotes": {
+                "A": "Removing specialized logistics roles overloads carpenters and slows assembly throughput.",
+                "B": "Removing coordination in custom assembly causes missing parts, safety hazards, and missed delivery dates.",
+                "C": "Centralizing trivial approvals worsens the managerial bottleneck instead of delegating effectively."
+              },
+              "topics": [
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-mixed-2-s5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

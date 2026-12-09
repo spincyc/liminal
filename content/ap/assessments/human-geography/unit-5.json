@@ -1,0 +1,540 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Agriculture and Rural Land-Use Patterns and Processes",
+  "author": "hg-author",
+  "directions": "This Unit 5 practice test contains 15 five-choice multiple-choice questions (20 minutes) and 1 seven-point Two-Stimuli free-response question (25 minutes), totaling 45 minutes. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-u5-f1",
+      "alt": "Modified Von Thünen land-use diagram showing four concentric elliptical zones Z1 through Z4 around a central Market stretched horizontally along a Navigable River corridor. Zone 1 is Dairy and Produce, Zone 2 is Timber, Zone 3 is Grains, and Zone 4 is Livestock Ranching.",
+      "caption": "Von Thünen land-use model modified by a low-cost navigable river corridor."
+    },
+    {
+      "id": "hg-u5-f2",
+      "alt": "Two-series line chart for Region P from 1965 to 2025. Solid Wheat Yield (in tenths of metric tons per hectare) rises from 14 in 1965 to 28 in 1980, 42 in 1995, 48 in 2010, and levels off at 46 in 2025. Dashed Water Table Depth (meters below surface) deepens steadily from 8 m in 1965 to 15 m in 1980, 27 m in 1995, 41 m in 2010, and 54 m in 2025.",
+      "caption": "Stimulus 1: Green Revolution irrigated wheat yields and groundwater drawdown in Region P, 1965–2025."
+    },
+    {
+      "id": "hg-u5-f3",
+      "alt": "Three side-by-side rural land-survey diagrams. Panel I shows Long-Lot narrow parallel strips fronting a central river. Panel II shows Metes and Bounds irregular polygons tracing natural creeks and ridges. Panel III shows Township and Range uniform rectangular grid squares.",
+      "caption": "Stimulus 2: Three historical rural cadastral land-survey patterns."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-u5-s1",
+      "title": "Von Thünen Model Modified by River Transport",
+      "text": "The diagram below relaxes Von Thünen's uniform-plain assumption by introducing a low-cost navigable river passing directly through the central market city.",
+      "figureIds": [
+        "hg-u5-f1"
+      ]
+    },
+    {
+      "id": "hg-u5-s2",
+      "title": "Agricultural Transformation and Rural Land-Survey Systems",
+      "text": "Stimulus 1 tracks irrigated wheat yields and aquifer water-table depth across sixty years of intensive Green Revolution farming in Region P. Stimulus 2 illustrates three distinct rural land-survey systems shaping farm parcel geometry across North America.",
+      "figureIds": [
+        "hg-u5-f2",
+        "hg-u5-f3"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-u5-mc01",
+              "prompt": "Which agricultural system relies on high capital or labor inputs per hectare to produce high yields on relatively small plots of land, such as wet-rice terraces in Monsoon Asia or commercial market gardens near metropolitan cities?",
+              "choices": [
+                "Extensive agriculture spreading low inputs across vast semi-arid grazing ranges.",
+                "Shifting cultivation clearing rainforest plots briefly before leaving soils fallow for decades.",
+                "Pastoral nomadism rotating livestock seasonally across arid desert plateaus without crops.",
+                "Intensive agriculture maximizing output per unit of scarce or costly arable land.",
+                "Commodity ranching shipping beef herds thousands of kilometers by freight rail."
+              ],
+              "key": "D",
+              "rationale": "Intensive agriculture applies dense labor (as in Asian wet-rice cultivation) or dense capital (as in commercial truck farming and greenhouses) to extract high yields from limited acreage.",
+              "distractorNotes": {
+                "A": "Extensive agriculture (like cattle ranching or nomadic herding) uses sparse labor and capital per hectare over large areas.",
+                "B": "Shifting cultivation (slash-and-burn) is an extensive tropical subsistence system rather than high-input intensive farming.",
+                "C": "Pastoral nomadism is an extensive herding system suited to dry climates where crop cultivation is impractical.",
+                "E": "Commercial ranching is classic extensive agriculture occupying low-rent frontier land."
+              },
+              "topics": [
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ]
+            },
+            {
+              "id": "hg-u5-mc02",
+              "prompt": "Mediterranean agriculture thrives in Southern Europe, coastal California, central Chile, and southwestern Australia primarily because all five regions share which distinctive climatic and crop profile?",
+              "choices": [
+                "Year-round equatorial torrential rainfall supporting flooded paddy rice and oil palm.",
+                "Hot, dry summers and mild, wet winters supporting olives, grapes, citrus, and tree nuts.",
+                "Short subarctic summers and permafrost soils supporting seasonal reindeer pastoralism.",
+                "Extreme arid deserts receiving minimal rain that rely exclusively on nomadic camel herding.",
+                "Deep continental snowfall supporting large-scale spring wheat monoculture without irrigation."
+              ],
+              "key": "B",
+              "rationale": "Mediterranean climates feature dry summers and moist, frost-free winters along western mid-latitude coasts, ideal for high-value drought-tolerant specialty crops like grapes, olives, figs, and citrus.",
+              "distractorNotes": {
+                "A": "Year-round rain characterizes tropical rainforests (plantation/shifting agriculture), not dry-summer Mediterranean zones.",
+                "C": "Subarctic tundra climates cannot sustain commercial orchards or viticulture.",
+                "D": "Mediterranean climates receive reliable winter cyclonic rainfall supporting specialized horticulture.",
+                "E": "Continental steppe interiors support extensive grain farming rather than specialty Mediterranean tree crops."
+              },
+              "topics": [
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ]
+            },
+            {
+              "id": "hg-u5-mc03",
+              "prompt": "In rural river valleys of Quebec and southern Louisiana originally settled by French colonists, farmhouses cluster near the riverbank while narrow rectangular fields stretch far inland from the water. What land-survey system created this landscape?",
+              "choices": [
+                "The long-lot survey system ensuring every farm parcel direct access to river transport.",
+                "The township-and-range grid dividing plains into rigid six-mile-square survey blocks.",
+                "The metes-and-bounds system tracing irregular property lines between rocks and trees.",
+                "The nucleated feudal manor clustering all cottages around a fortified hilltop castle.",
+                "The central-place hexagonal survey minimizing straight-line trips to regional wheat silos."
+              ],
+              "key": "A",
+              "rationale": "The French long-lot (seigneurial) system divided farmland into narrow strips perpendicular to rivers or roads so every farm received direct transportation and water frontage.",
+              "distractorNotes": {
+                "B": "Township-and-range creates square checkerboards aligned to latitude/longitude rather than narrow river-fronting strips.",
+                "C": "Metes-and-bounds produces irregular polygons common in British colonial eastern states, not parallel river ribbons.",
+                "D": "Feudal manors formed clustered village commons rather than linear colonial river-strip parcels.",
+                "E": "Hexagonal lattices describe Christaller's retail service theory, not historical rural parcel surveys."
+              },
+              "topics": [
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT"
+              ]
+            },
+            {
+              "id": "hg-u5-mc04",
+              "prompt": "Which pairing accurately matches an independent hearth of the First (Neolithic) Agricultural Revolution with a staple crop first domesticated there?",
+              "choices": [
+                "Fertile Crescent of Southwest Asia: potatoes, quinoa, and llamas.",
+                "Andean South America: wheat, barley, and domesticated sheep.",
+                "East Asian river valleys: cacao, avocados, and sweet chili peppers.",
+                "Sub-Saharan West Africa: rye, oats, and sugar beets.",
+                "Mesoamerica: maize (corn), squash, and common beans."
+              ],
+              "key": "E",
+              "rationale": "Mesoamerica was a major independent Neolithic hearth where indigenous farmers domesticated maize, beans, and squash long before Columbian Exchange diffusion.",
+              "distractorNotes": {
+                "A": "Potatoes, quinoa, and llamas were domesticated in the Andean highlands of South America, not Southwest Asia.",
+                "B": "Wheat, barley, and sheep were domesticated in the Fertile Crescent of Southwest Asia.",
+                "C": "East Asia domesticated rice, soybeans, and millet; cacao and avocados originated in Mesoamerica.",
+                "D": "Sub-Saharan hearths domesticated sorghum, yams, millet, and coffee rather than northern European grains."
+              },
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH"
+              ]
+            },
+            {
+              "id": "hg-u5-mc05",
+              "prompt": "How did the Second Agricultural Revolution in eighteenth- and nineteenth-century Britain directly accelerate the Industrial Revolution?",
+              "choices": [
+                "Genetically modified seeds eliminated rural farm work within five years.",
+                "Slash-and-burn clearances expanded spice plantations in northern England.",
+                "Mechanization and crop rotation raised food surpluses and freed rural factory labor.",
+                "Collective farms banned urban migration, keeping households in villages.",
+                "Refrigerated container ships imported British grain from Australia by 1780."
+              ],
+              "key": "C",
+              "rationale": "Seed drills, iron plows, enclosure, and four-course crop rotation increased agricultural output per worker, feeding growing industrial towns and releasing displaced rural workers to factory cities.",
+              "distractorNotes": {
+                "A": "Genetic engineering belonged to late twentieth-century biotechnology, not the eighteenth-century Second Revolution.",
+                "B": "Britain used enclosed mixed farming and Norfolk four-course rotation rather than tropical shifting cultivation.",
+                "D": "Enclosure acts displaced smallholders and spurred mass rural-to-urban migration into industrial cities.",
+                "E": "Containerization began in the 1950s; Britain's early industrial takeoff relied on domestic agricultural improvements."
+              },
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH"
+              ]
+            },
+            {
+              "id": "hg-u5-mc06",
+              "prompt": "Which criticism is most frequently raised by geographers regarding the social and ecological impacts of the twentieth-century Green Revolution in South Asia and Latin America?",
+              "choices": [
+                "Green Revolution wheat and rice seeds failed to raise grain yields anywhere.",
+                "Green Revolution programs banned irrigation pumps and synthetic fertilizers.",
+                "Sub-Saharan millet farmers received subsidies causing chronic wheat surpluses.",
+                "Costly hybrid seeds, fertilizers, and pumps sidelined smallholders and drained aquifers.",
+                "Ending agribusiness let subsistence plots replace global grain exports."
+              ],
+              "key": "D",
+              "rationale": "While Green Revolution high-yield seeds massively increased staple harvests, dependence on purchased chemical inputs and irrigation favored wealthier commercial farmers and drove aquifer depletion and runoff.",
+              "distractorNotes": {
+                "A": "High-yielding varieties dramatically boosted grain output in India, Mexico, and Southeast Asia, averting famine.",
+                "B": "The Green Revolution relied heavily on synthetic fertilizers, pesticides, and intensive groundwater irrigation.",
+                "C": "Sub-Saharan Africa benefited least because Green Revolution packages prioritized irrigated wheat, rice, and maize.",
+                "E": "The Green Revolution favored larger capitalized farms and integrated developing regions into commercial agribusiness."
+              },
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-u5-mc07",
+              "prompt": "Refer to the modified Von Thünen diagram above. Why do agricultural zones Z1 through Z4 stretch outward along the navigable river rather than remaining perfect circles around the market city?",
+              "choices": [
+                "River flooding destroys all livestock pastures near the water, forcing cattle into Zone 1.",
+                "Cheaper barge shipping cuts river transport costs, stretching each zone outward.",
+                "Von Thünen assumed mountain barriers always force dairy farms to locate farthest from consumers.",
+                "Navigable waterways eliminate urban land rent entirely inside the central market city.",
+                "Farmers along the river refuse to sell commercial output in the central market city."
+              ],
+              "key": "B",
+              "rationale": "Because water transport is far cheaper per ton-kilometer than overland wagons, farms located farther from the city along the navigable river earn positive net rent, stretching every zone parallel to the river.",
+              "distractorNotes": {
+                "A": "Livestock ranching stays in outermost Zone 4 because low land rent outweighs transport cost.",
+                "C": "Perishable dairy stays closest to the market (Zone 1) because spoilage and daily shipping costs are steep.",
+                "D": "Land rent remains highest near the market city and along the accessible river corridor.",
+                "E": "Elongated river zones exist precisely because river barges speed commercial delivery into the central market."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS"
+              ],
+              "stimulusId": "hg-u5-s1"
+            },
+            {
+              "id": "hg-u5-mc08",
+              "prompt": "Under a simplified Von Thünen model around one market city, dairy farmers earn net rent R_dairy = 70 − 5d (dollars per acre at distance d km), while wheat farmers earn R_wheat = 40 − d. Beyond what distance from the market does wheat outbid dairy for farmland?",
+              "choices": [
+                "4.0 km",
+                "6.0 km",
+                "7.5 km",
+                "10.0 km",
+                "14.0 km"
+              ],
+              "key": "C",
+              "rationale": "Set R_dairy = R_wheat: 70 − 5d = 40 − d → 30 = 4d → d = 7.5 km. Beyond 7.5 km, wheat yields higher land rent than dairy.",
+              "distractorNotes": {
+                "A": "Underestimates the crossover distance; at 4.0 km dairy earns $50/acre while wheat earns only $36/acre.",
+                "B": "Divides 30 by 5 instead of dividing 30 by the slope difference (5 − 1 = 4).",
+                "D": "At 10.0 km dairy rent drops to $20/acre, already well below wheat's $30/acre.",
+                "E": "Reports the zero-rent edge of dairy farming (70 / 5 = 14 km) rather than where wheat first overtakes dairy."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-u5-mc09",
+              "prompt": "Why do refrigerated intermodal shipping containers, interstate highways, and air-cargo cold chains weaken the classic concentric pattern of Von Thünen's 1826 model today?",
+              "choices": [
+                "Perishable produce can now ship profitably from distant lower-cost climate zones.",
+                "Modern cities no longer buy fresh dairy, fruit, or greens from outside.",
+                "Heavy timber is still harvested right beside downtown for heating fuel.",
+                "Shipping costs now exceed ninety percent of developed-country food prices.",
+                "Every state enforces autarky laws barring agricultural imports nationwide."
+              ],
+              "key": "A",
+              "rationale": "Cold-chain refrigeration and fast long-haul transport slash spoilage and distance friction, allowing perishable fruits, dairy, and cut flowers to be sourced from distant specialized climate zones (e.g., California, Chile, Kenya).",
+              "distractorNotes": {
+                "B": "Urban demand for fresh produce has grown, yet supply now arrives from distant national and global growing regions.",
+                "C": "Fossil fuels and electricity replaced local firewood, removing Von Thünen's classic inner forestry ring.",
+                "D": "Containerization and highways slashed per-unit transport costs to a small fraction of modern retail prices.",
+                "E": "Global commodity chains link farms and supermarkets across continents via routine international trade."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS"
+              ]
+            },
+            {
+              "id": "hg-u5-mc10",
+              "prompt": "When a single multinational agribusiness corporation owns soybean farms, grain elevators, livestock feedlots, meatpacking plants, and refrigerated distribution fleets, what organizational strategy is it practicing?",
+              "choices": [
+                "Subsistence polyculture growing diverse heirloom grains strictly for local village barter.",
+                "Community-supported agriculture selling weekly seasonal produce shares directly to neighborhood families.",
+                "Terrace conservation sculpting hillside slopes manually to curb tropical monsoon soil erosion.",
+                "Fair-trade cooperative certification guaranteeing minimum export prices for independent smallholders.",
+                "Vertical integration controlling successive links along a single agricultural commodity chain."
+              ],
+              "key": "E",
+              "rationale": "Vertical integration consolidates upstream inputs, farming, processing, packaging, and logistics under one corporate umbrella to capture economies of scale and tighten quality control.",
+              "distractorNotes": {
+                "A": "Corporate ownership of multi-stage processing and distribution is the antithesis of small-scale subsistence polyculture.",
+                "B": "CSA connects local small farms directly to nearby consumers without corporate multi-stage supply chains.",
+                "C": "Terracing is a physical landform modification rather than a corporate supply-chain ownership structure.",
+                "D": "Fair-trade cooperatives empower independent growers rather than consolidating every production link under one firm."
+              },
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS",
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH"
+              ]
+            },
+            {
+              "id": "hg-u5-mc11",
+              "prompt": "In arid and semi-arid basins where farmers repeatedly flood cropland with irrigation water lacking adequate drainage, evaporation leaves concentrated mineral salts in the topsoil until crops fail. What environmental degradation process is occurring?",
+              "choices": [
+                "Terrace subsidence collapsing steep alpine rice paddies during heavy winter snowmelt.",
+                "Eutrophication triggering algal blooms strictly inside deep open-ocean trenches.",
+                "Soil salinization degrading topsoil fertility through evaporated irrigation minerals.",
+                "Afforestation restoring native hardwood canopy cover across abandoned urban brownfields.",
+                "Shifting-cultivation regeneration replenishing tropical forest ash nutrients naturally."
+              ],
+              "key": "C",
+              "rationale": "Soil salinization occurs in dry irrigated landscapes when water evaporates from fields faster than it drains downward, concentrating dissolved salts in the root zone and poisoning crops.",
+              "distractorNotes": {
+                "A": "Salt buildup from rapid evaporation in arid irrigated soils is salinization, not alpine snowmelt collapse.",
+                "B": "Eutrophication is nutrient-runoff enrichment of lakes and coastal waters, not salt crusts in irrigated fields.",
+                "D": "Afforestation plants new forest cover rather than degrading irrigated cropland with dissolved salts.",
+                "E": "Fallow regeneration restores soil fertility in humid forests, whereas mineral salt accumulation destroys arid soils."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-u5-mc12",
+              "prompt": "Overgrazing by expanding livestock herds combined with prolonged drought and removal of native woody shrubs along the southern fringe of the Sahara (the Sahel) accelerates which major land-degradation process?",
+              "choices": [
+                "Aquaculture expansion constructing coastal fish ponds across tropical mangrove deltas.",
+                "Urban heat-island amplification warming asphalt downtown plazas during summer nights.",
+                "Polder reclamation draining shallow coastal seafloors behind engineered earthen dikes.",
+                "Desertification, degrading fragile drylands into unproductive desert terrain.",
+                "Slash-and-burn fallow cycling restoring canopy biodiversity inside equatorial rainforests."
+              ],
+              "key": "D",
+              "rationale": "Desertification degrades fertile dryland ecosystems into barren terrain through overgrazing, deforestation for fuelwood, unsustainable tillage, and climate-driven drought.",
+              "distractorNotes": {
+                "A": "Aquaculture is aquatic farming in coastal or inland ponds, unrelated to semi-arid Sahelian range degradation.",
+                "B": "Urban heat islands occur in built metropolitan cores rather than rural pastoral grasslands.",
+                "C": "Polder reclamation creates arable lowland farmland (as in the Netherlands) rather than degrading dry grasslands.",
+                "E": "The Sahel is a semi-arid savanna margin prone to desertification, not an equatorial rainforest."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-u5-mc13",
+              "prompt": "A low-income urban neighborhood lacks any full-service supermarket within two miles, has limited public bus connections, and offers residents mainly convenience stores selling calorie-dense processed snacks. How do geographers classify this area?",
+              "choices": [
+                "A food desert with inadequate geographic and economic access to fresh food.",
+                "A specialized truck-farming enclave supplying organic greens to luxury downtown restaurants.",
+                "A value-added fair-trade export corridor linking local residents to international coffee markets.",
+                "A suburban feedlot zone zoned exclusively for concentrated animal feeding operations.",
+                "An extensive ranching frontier with low physiological density and abundant arable cropland."
+              ],
+              "key": "A",
+              "rationale": "Food deserts are urban neighborhoods or rural towns where residents—often low-income or without private vehicles—lack convenient, affordable access to fresh fruits, vegetables, and whole foods.",
+              "distractorNotes": {
+                "B": "Truck farming produces fresh produce commercially; a food desert lacks affordable retail access to fresh produce.",
+                "C": "Fair-trade export corridors market specialty farm goods globally rather than describing local retail food scarcity.",
+                "D": "CAFO feedlots are rural/peri-urban livestock facilities, not underserved urban residential neighborhoods.",
+                "E": "Urban food deserts occur inside populated cities despite abundant regional food production elsewhere."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD"
+              ]
+            },
+            {
+              "id": "hg-u5-mc14",
+              "prompt": "Across much of Sub-Saharan Africa and South Asia, women perform roughly half or more of all agricultural planting, weeding, and harvesting labor, yet often record lower farm yields than male farmers in the same districts. Which structural factor best explains this productivity gap?",
+              "choices": [
+                "Women farmers grow exclusively ornamental flowers rather than staple household food crops.",
+                "Discriminatory land-tenure laws and unequal access to bank credit, extension training, and inputs.",
+                "Physical rainfall totals differ systematically between male-owned and female-tended adjacent fields.",
+                "International trade agreements prohibit women-led cooperatives from joining fair-trade networks.",
+                "Sub-Saharan African governments forbid women from working outside urban manufacturing factories."
+              ],
+              "key": "B",
+              "rationale": "When customary or legal land-tenure rules deny women formal title deeds, women cannot pledge collateral for agricultural credit to purchase improved seeds, fertilizer, or drip irrigation—depressing yields.",
+              "distractorNotes": {
+                "A": "Women farmers produce a dominant share of household staple foods (cassava, maize, vegetables) across developing regions.",
+                "C": "Neighboring plots in the same village share identical climate; the yield gap stems from institutional resource inequality.",
+                "D": "Many fair-trade and microlending organizations actively partner with women-led agricultural cooperatives.",
+                "E": "Rural women perform vast agricultural labor across Sub-Saharan Africa; barriers involve land title and credit, not farm work bans."
+              },
+              "topics": [
+                "HG.5.WOMEN_IN_AGRICULTURE"
+              ]
+            },
+            {
+              "id": "hg-u5-mc15",
+              "prompt": "How does fair-trade coffee certification aim to improve rural livelihoods for smallholder farmers in Latin America and East Africa?",
+              "choices": [
+                "By replacing all smallholder farms with mechanized corporate monoculture plantations.",
+                "By banning coffee exports to core-country consumers so beans are sold solely inside local villages.",
+                "By subsidizing chemical deforestation of highland rainforests to double short-term acreage.",
+                "By fixing identical retail wages for urban coffee baristas regardless of national currency rates.",
+                "By guaranteeing a minimum price floor, community premiums, and sustainable standards."
+              ],
+              "key": "E",
+              "rationale": "Fair-trade certification shields smallholders from volatile global commodity crashes via guaranteed minimum prices, transparent buyer contracts, and social premiums reinvested in local schools, water, and clinics.",
+              "distractorNotes": {
+                "A": "Fair-trade certification specifically partners with democratic smallholder cooperatives rather than corporate plantations.",
+                "B": "Fair-trade coffee connects developing-world producers directly to higher-paying consumers in core markets.",
+                "C": "Fair-trade standards encourage shade-grown, environmentally sustainable practices rather than forest clearance.",
+                "D": "Fair-trade certification focuses on upstream farm-gate minimum prices and social premiums for rural growers."
+              },
+              "topics": [
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD",
+                "HG.5.WOMEN_IN_AGRICULTURE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all seven parts (a–g) of the free-response question clearly using exact AP® Human Geography terminology and scale-of-analysis precision. Total: 7 raw points.",
+          "items": [
+            {
+              "id": "hg-u5-fr1",
+              "type": "FR2S",
+              "topics": [
+                "HG.5.REVOLUTIONS_GREEN_BIOTECH",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD",
+                "HG.5.AGRICULTURAL_PRACTICES_SETTLEMENT",
+                "HG.5.WOMEN_IN_AGRICULTURE"
+              ],
+              "prompt": "Refer to Stimulus 1 (Irrigated Wheat Yield & Water Table Depth in Region P, 1965–2025) and Stimulus 2 (Rural Land-Survey Systems) above.",
+              "stimulusId": "hg-u5-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe the trend in wheat yield in Region P between 1965 and 2025 shown in Stimulus 1, citing specific numerical values from the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes that wheat yield rose sharply from 1.4 tons/ha (14) in 1965 to 4.8 tons/ha (48) in 2010—more than tripling—before plateauing and edging slightly down to 4.6 tons/ha (46) in 2025."
+                    }
+                  ],
+                  "answer": "Wheat yield in Region P more than tripled between 1965 and 2010—climbing from 1.4 tons/ha (14 on the 0.1 t/ha scale) in 1965 to 2.8 tons/ha in 1980, 4.2 tons/ha in 1995, and a peak of 4.8 tons/ha in 2010—before declining slightly to 4.6 tons/ha in 2025.",
+                  "steps": [
+                    "Convert plotted values (0.1 t/ha): 1965 = 1.4 t/ha, 2010 peak = 4.8 t/ha, 2025 = 4.6 t/ha.",
+                    "Describe both the rapid Green Revolution rise and the post-2010 plateau/slight dip."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain TWO technological inputs of the Green Revolution that drove the dramatic rise in Region P's wheat yield between 1965 and 2010.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two distinct Green Revolution inputs: high-yielding dwarf/hybrid seed varieties, synthetic chemical fertilizers, chemical pesticides/herbicides, or mechanized diesel/electric groundwater irrigation pumps."
+                    }
+                  ],
+                  "answer": "First, scientists introduced semi-dwarf high-yielding wheat hybrids bred to convert extra nutrients into heavy grain heads without toppling over. Second, expanded application of synthetic nitrogen fertilizers paired with electric tube-well irrigation ensured reliable nutrients and water across dry growing seasons.",
+                  "steps": [
+                    "Input 1: High-yielding hybrid/dwarf seeds.",
+                    "Input 2: Synthetic fertilizers, pesticides, or mechanized irrigation pumping."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using Stimulus 1, explain the environmental trade-off revealed by the water-table depth curve and how it threatens Region P's long-term agricultural sustainability.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites the groundwater drop from 8 m below surface in 1965 to 54 m in 2025 and explains that overdrafting aquifers faster than natural recharge raises pumping energy costs, risks dry wells/soil salinization, and undermines future yields (already dipping to 4.6 t/ha)."
+                    }
+                  ],
+                  "answer": "The water table plunged from 8 meters below the surface in 1965 to 54 meters in 2025 because intensive irrigation extracted groundwater far faster than rainfall could recharge the aquifer. Deeper wells demand far more fuel and capital—squeezing small farmers out—and risk aquifer exhaustion or salinization that threatens future food security.",
+                  "steps": [
+                    "Cite exact values: 8 m (1965) to 54 m (2025).",
+                    "Connect unsustainable aquifer drawdown to rising pumping costs, small-farmer vulnerability, and future yield decline."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain ONE sustainable agricultural practice farmers in Region P could adopt to reduce groundwater depletion while maintaining wheat or food production.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete water-saving practice such as drip/micro-irrigation, drought-tolerant crop diversification (millets/pulses), laser land leveling, no-till moisture-conserving mulch, or crop rotation."
+                    }
+                  ],
+                  "answer": "Farmers could shift from open flood irrigation to drip or precision sprinkler irrigation combined with drought-tolerant crop rotations (such as pulses or millet), delivering water directly to crop roots to slash evaporation losses and allow aquifer recharge.",
+                  "steps": [
+                    "Name a specific water-conservation method.",
+                    "Explain how it lowers extraction per ton of food produced."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Using Stimulus 2, contrast the geographic rationale of Survey System I (Long-Lot) with Survey System III (Township and Range).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Contrasts Long-Lot (narrow strips perpendicular to a river/road to give every farmer equitable water and transport frontage) with Township and Range (rectangular surveyed grid aligned to meridians/baselines to rapidly divide, sell, and record vast western frontier lands)."
+                    }
+                  ],
+                  "answer": "System I (Long-Lot) partitioned land into narrow parallel strips fronting a river so every household shared equal access to water and boat transportation. By contrast, System III (Township and Range) imposed a standardized rectangular grid aligned to latitude and longitude to enable rapid, uniform federal land surveying, sale, and settlement across expansive interior plains.",
+                  "steps": [
+                    "Long-Lot = riverfront transport/water access for every parcel.",
+                    "Township & Range = standardized geometric division for rapid frontier surveying and land sales."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Describe ONE way Survey System II (Metes and Bounds) differs visually on the rural landscape from Survey System III (Township and Range).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that Metes and Bounds creates irregular, unequal-shaped parcels bounded by natural physical features (creeks, ridges, roads), whereas Township and Range creates a checkerboard of uniform square/rectangular fields and straight intersecting section roads."
+                    }
+                  ],
+                  "answer": "Metes and Bounds produces irregular, asymmetrical field boundaries following local creeks, hilltops, and winding lanes, whereas Township and Range imposes a rigid checkerboard of uniform rectangular fields and straight 90-degree intersecting country roads.",
+                  "steps": [
+                    "Contrast irregular physical-feature polygons (Metes & Bounds) with uniform geometric checkerboards (Township & Range)."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain ONE way granting women formal legal land titles and credit access in an agricultural region like Region P could improve household food security or climate resilience.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that legal land ownership allows women farmers to use land as collateral for loans to invest in drip irrigation, improved seeds, or storage, raising farm yields and directing a higher share of household income toward family nutrition and schooling."
+                    }
+                  ],
+                  "answer": "When women farmers hold legal land titles, they can qualify for formal agricultural loans and extension services to adopt water-efficient drip irrigation and drought-tolerant seeds—raising total harvest resilience and increasing household spending on children's nutrition and education.",
+                  "steps": [
+                    "Link secure land title -> access to credit & water-saving inputs.",
+                    "Connect higher female-controlled productivity to improved household nutrition and resilience."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

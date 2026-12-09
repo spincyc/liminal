@@ -1,0 +1,222 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "review-u3",
+  "kind": "unit-review",
+  "unitId": "u3",
+  "title": "Unit 3 review: Absolutism and Constitutionalism (c. 1648–1815)",
+  "author": "eh-review-author",
+  "summary": "Retrieval-first review of AP® European History Unit 3: English Civil War and Glorious Revolution, Dutch Golden Age, Louis XIV's Versailles absolutism, Eastern absolutism in Prussia, Austria, and Russia, mercantilism, and Utrecht balance-of-power diplomacy.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "eh-review-u3-g1",
+      "alt": "Side-by-side institutional comparison diagram titled Absolutism vs. Constitutionalism in Seventeenth-Century Europe contrasting Absolutism (Louis XIV's France: divine right, Estates-General uncalled, royal intendants, Versailles court control, Edict of Nantes revoked, Colbert's mercantilism) with Constitutionalism (Britain and Dutch Republic: social contract/law, sovereign Parliament/Estates, legislative tax consent, 1689 Bill of Rights, 1689 Toleration Act, Bank of England).",
+      "caption": "Institutional contrast between French absolutism and Anglo-Dutch constitutionalism."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Complete these four cold recall checks from memory before reading the tables and models below. Every missed check points straight to the review section you should study."
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u3-c1",
+          "see": "what-to-know",
+          "prompt": "Compare Thomas Hobbes's argument in Leviathan (1651) with John Locke's argument in Two Treatises of Government (1689) regarding the social contract and rebellion.",
+          "hint": "Contrast Hobbes's fear of Civil War anarchy against Locke's natural rights and Glorious Revolution justification.",
+          "answer": "Writing amid the English Civil War, Hobbes argued humans surrender all liberty irrevocably to an undivided sovereign to escape violent anarchy; writing alongside the Glorious Revolution, Locke argued citizens retain natural rights to life, liberty, and property and hold the right to replace any ruler who breaks constitutional trust.",
+          "steps": [
+            "Pair Hobbes (1651) -> undivided absolute sovereign for survival; no political rebellion.",
+            "Pair Locke (1689) -> limited consent government protecting natural rights; right of revolution."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u3-c2",
+          "see": "what-to-know",
+          "prompt": "Explain two distinct strategies King Louis XIV used to neutralize aristocratic resistance after experiencing the Fronde rebellions in his youth.",
+          "hint": "Think Versailles court etiquette AND provincial middle-class officials.",
+          "answer": "First, Louis XIV required great nobles to attend elaborate rituals at Versailles, tying aristocratic prestige and pensions directly to royal favor; second, he bypassed hereditary provincial governors by relying on salaried middle-class intendants to collect taxes and enforce royal edicts.",
+          "steps": [
+            "Explain Versailles court domestication of the 'nobility of the sword.'",
+            "Explain royal intendants enforcing crown decrees in the provinces."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u3-c3",
+          "see": "what-to-know",
+          "prompt": "State the core assumptions of seventeenth-century mercantilism and name one specific policy enacted by France (Colbert) and England respectively.",
+          "hint": "Zero-sum bullion wealth -> Colbert's tariffs/luxury workshops & English Navigation Acts.",
+          "answer": "Mercantilists assumed global wealth was fixed in gold and silver bullion, requiring export surpluses and protected colonial markets; Colbert raised protective tariffs, subsidized French luxury manufactures, and built canals, while England enacted the Navigation Acts requiring colonial trade on English-crewed ships.",
+          "steps": [
+            "Define zero-sum bullionism and favorable trade balance.",
+            "Cite Colbert's tariffs/subsidies AND England's Navigation Acts."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u3-c4",
+          "see": "traps-and-models",
+          "prompt": "Why did Poland-Lithuania suffer complete territorial erasure through three partitions (1772, 1793, 1795) while neighboring Russia, Prussia, and Austria expanded?",
+          "hint": "Recall Poland's elected monarchy and the noble liberum veto.",
+          "answer": "Unlike centralized absolute neighbors building massive standing armies and tax bureaucracies, Poland-Lithuania remained a decentralized 'noble republic' with an elected king and the liberum veto allowing any single noble deputy to paralyze its legislature and block military funding.",
+          "steps": [
+            "Cite Poland's elected crown and liberum veto paralysis.",
+            "Contrast directly with the fiscal-military centralization of Russia, Prussia, and Austria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 3 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "eh-review-u3-c5",
+          "see": "worked-examples",
+          "prompt": "Explain why Great Britain could borrow funds at much lower interest rates than wealthier, more populous Bourbon France during eighteenth-century wars.",
+          "hint": "Compare Parliamentary public credit and the Bank of England (1694) against French arbitrary crown debt and noble tax exemptions.",
+          "answer": "Because Britain's sovereign Parliament controlled taxation transparently and backed the Bank of England (1694), investors trusted British bonds to be repaid reliably—whereas French monarchs borrowed personally, exempted wealthy nobles and clergy from the taille, and repeatedly defaulted.",
+          "steps": [
+            "Connect British Parliamentary oversight + Bank of England to investor trust and low interest.",
+            "Contrast with Bourbon fiscal opacity and aristocratic tax immunity."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "eh-review-u3-c6",
+          "see": "traps-and-models",
+          "prompt": "In what fundamental social way did Eastern European absolutism (Prussia and Russia) differ from Western European absolutism (France)?",
+          "hint": "Focus on the legal status of peasants and the size of commercial urban classes.",
+          "answer": "With smaller commercial middle classes than Western Europe, Hohenzollern Prussia and Romanov Russia secured aristocratic service in the officer corps and bureaucracy by hardening hereditary serfdom over rural peasants, whereas French serfdom had largely faded into free peasant tenancy burdened by royal and manorial dues.",
+          "steps": [
+            "Contrast Eastern 'second serfdom' (Prussian Junkers, Russian Table of Ranks/soul tax) with Western free-peasant tenancy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Constitutional states, absolutist monarchies, and mercantilism",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing seventeenth- and early eighteenth-century European state models.",
+          "head": [
+            "State / System",
+            "Key Rulers / Landmarks",
+            "Core Institutions & Limits"
+          ],
+          "rows": [
+            [
+              "English Constitutionalism",
+              "Civil War (1642–49), Glorious Revolution (1688), Bill of Rights (1689)",
+              "Parliamentary sovereignty over taxes/laws, Bank of England (1694), propertied oligarchy"
+            ],
+            [
+              "Dutch Republic",
+              "House of Orange stadtholders, States General, VOC, Bank of Amsterdam",
+              "Federated merchant oligarchy, religious toleration, carrying-trade hub strained by wars"
+            ],
+            [
+              "French Absolutism",
+              "Richelieu, Louis XIV (1643–1715), Colbert, Versailles, Fontainebleau (1685)",
+              "Divine right (Bossuet), salaried intendants, co-opted nobles; crippled by war debt & tax exemptions"
+            ],
+            [
+              "Brandenburg-Prussia",
+              "Great Elector Frederick William, Frederick William I ('Soldiers' King')",
+              "Junker bargain (full control over serfs for permanent military taxes & officer loyalty)"
+            ],
+            [
+              "Petrine Russia",
+              "Peter the Great (1682–1725), Table of Ranks (1722), St. Petersburg",
+              "Forced Western military/technical modernization, Holy Synod, soul tax, deepened serfdom"
+            ],
+            [
+              "Balance of Power",
+              "War of Spanish Succession -> Treaty of Utrecht (1713); Polish Partitions",
+              "Blocked Bourbon Franco-Spanish union; Britain won Gibraltar & asiento; weak Poland erased (1772–95)"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "eh-review-u3-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 3 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Saying England became a modern mass democracy after the 1689 Bill of Rights.",
+          "fix": "Post-1689 Britain was a constitutional OLIGARCHY: Parliament checked the king, yet voting stayed limited to wealthy propertied Protestant men while Catholics and non-propertied workers remained excluded."
+        },
+        {
+          "type": "trap",
+          "text": "Assuming Louis XIV exercised literal twentieth-century totalitarian control over every French village.",
+          "fix": "Historians emphasize that early modern absolutism was negotiated in practice—Louis XIV still respected regional customs, corporate privileges, and noble tax exemptions to maintain cooperation."
+        },
+        {
+          "type": "model",
+          "prompt": "Model comparison linking Peter the Great and Louis XIV:",
+          "text": "While both Louis XIV and Peter the Great subordinated hereditary aristocrats to centralized state agendas, Louis XIV preserved noble prestige inside Versailles court ritual whereas Peter compelled Russian boyars into mandatory technical and military service through the 1722 Table of Ranks."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 3 reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain how Louis XIV's 1685 Revocation of the Edict of Nantes (Edict of Fontainebleau) simultaneously hurt France economically and strengthened its rivals.",
+          "answer": "Outlawing Protestant worship forced roughly 200,000 skilled Huguenot textile weavers, watchmakers, merchants, and military officers to flee abroad—draining French tax revenue and craft talent while enriching Protestant Prussia, England, and the Dutch Republic and rallying Europe's League of Augsburg against Louis XIV.",
+          "steps": [
+            "Identify the religious policy ('one king, one law, one faith' -> 1685 Edict of Fontainebleau).",
+            "Connect Huguenot emigration to both French economic loss and Protestant rival gains."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 course plan",
+              "ref": "unit:u3"
+            },
+            {
+              "label": "Take Unit 3 test (15 MC + 2 SAQs)",
+              "ref": "test:unit-3"
+            },
+            {
+              "label": "SAQ workshop (includes 1688 Glorious Revolution SAQ)",
+              "ref": "test:fr-short-answer"
+            },
+            {
+              "label": "Unit 4 review: Scientific Revolution & Enlightenment",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

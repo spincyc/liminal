@@ -1,0 +1,486 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Marketing",
+  "author": "bpf-author",
+  "directions": "This Unit 2 practice test has two sections: Section I contains 15 four-choice multiple-choice questions (25 minutes), and Section II contains 1 Business and Personal Finance Case Analysis free-response question worth 8 raw points (25 minutes; 50 minutes total). Any four-function calculator (scientific and graphing calculators are not allowed) is permitted on both sections. No external formula sheet is provided. Show all steps clearly on free-response parts. Results are raw points for practice only and are not converted to an AP® score.",
+  "figures": [
+    {
+      "id": "bpf-u2-f1",
+      "alt": "Product life-cycle line chart for VeloAir Smart Bike Helmet showing Quarterly Revenue ($k) from $0k to $400k over Quarters Q1 to Q16 divided into four stages: Intro (Q1 $30k to Q4 $90k), Growth (Q4 $90k to Q8 $300k), Maturity (peaking at Q11 $360k), and Decline (dropping through Q14 $290k to Q16 $210k).",
+      "caption": "VeloAir Smart Bike Helmet quarterly revenue across product life-cycle stages."
+    },
+    {
+      "id": "bpf-u2-f2",
+      "alt": "Grouped vertical bar chart for NorthStar Fitness App comparing Customer Acquisition Cost (CAC) and Customer Lifetime Value (LTV) in dollars from $0 to $320 across three channels: Member Referral (CAC $30, LTV $210), Paid Search Ads (CAC $80, LTV $280), and Social Video Ads (CAC $110, LTV $220).",
+      "caption": "NorthStar Fitness App CAC and LTV by customer acquisition channel."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-u2-s1",
+      "title": "VeloAir Smart Bike Helmet — Product Life-Cycle Data",
+      "text": "VeloAir launched an LED-signaling bicycle helmet four years ago and tracked quarterly revenue over 16 quarters across four life-cycle stages.",
+      "figureIds": [
+        "bpf-u2-f1"
+      ]
+    },
+    {
+      "id": "bpf-u2-s2",
+      "title": "NorthStar Fitness App — Customer Acquisition Economics",
+      "text": "NorthStar sells a $20/month workout subscription with an 80% gross profit margin ($16 gross profit per subscriber per month). Marketing compared Customer Acquisition Cost (CAC) and lifetime gross-profit value (LTV) across three channels.",
+      "figureIds": [
+        "bpf-u2-f2"
+      ]
+    },
+    {
+      "id": "bpf-u2-s3",
+      "title": "TerraSip Reusable Bottles — Pricing & Distribution Channels",
+      "text": "TerraSip manufactures insulated stainless bottles at $18 direct production cost per unit and evaluates two distribution channels alongside retail pricing rules:\n\n| Metric | Direct-to-Consumer (Website) | Specialty Retail Wholesale |\n| --- | --- | --- |\n| Selling price received by TerraSip | $60.00 | $36.00 |\n| Manufacturing cost (COGS) | $18.00 | $18.00 |\n| Shipping, packaging & selling fee per unit | $12.00 | $2.00 |\n| Projected monthly baseline volume | 1,000 bottles | To be evaluated |"
+    },
+    {
+      "id": "bpf-u2-s4",
+      "title": "Kestrel Coffee Roasters — Market Segmentation & Funnel Metrics",
+      "text": "Kestrel Coffee Roasters plans a digital ad campaign targeting remote software engineers and graduate students who brew pour-over coffee daily. A trial ad run generated 20,000 ad impressions at a total ad spend of $2,400, with a 4% click-through rate to the website and a 5% checkout conversion rate among site visitors."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Select the best answer (A–D) for each question. Only a four-function calculator is permitted (scientific and graphing calculators are not allowed).",
+          "items": [
+            {
+              "id": "bpf-u2-mc01",
+              "prompt": "Between Quarter 4 and Quarter 8, VeloAir's quarterly revenue rose from $90k to $300k. Which marketing objective is most appropriate during this Growth stage?",
+              "choices": [
+                "Eliminate brand differentiation and cut price below unit variable cost to discourage all future sales",
+                "Slash all customer support and phase out retail displays to harvest remaining cash before exit",
+                "Hold production strictly at pilot levels so only early tech adopters can test basic safety features",
+                "Expand distribution partnerships and emphasize brand differentiation as imitators enter the market"
+              ],
+              "key": "D",
+              "rationale": "During the Growth stage, competitors enter quickly; winning firms broaden distribution channels and reinforce differentiated brand features to capture durable share.",
+              "distractorNotes": {
+                "A": "Pricing below unit variable cost generates an immediate loss on every helmet sold and destroys brand equity.",
+                "B": "Harvesting and cutting support belong to late Decline, not rapid Growth when market share is still expanding.",
+                "C": "Pilot-scale testing for innovators characterizes Introduction rather than high-momentum Growth."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-u2-s1"
+            },
+            {
+              "id": "bpf-u2-mc02",
+              "prompt": "In Quarter 11, VeloAir's quarterly revenue peaked at $360k before flattening and sliding toward $210k by Quarter 16. Which product-lifecycle strategy best extends the Maturity stage without abandoning core riders?",
+              "choices": [
+                "Discontinue warranty service on existing helmets so past owners must immediately repurchase identical units",
+                "Introduce a refreshed VeloAir Gen-2 helmet with rechargeable USB-C turn signals and commuter visor accessories",
+                "Raise the legacy helmet's retail price by 45% without adding new features while competitors discount heavily",
+                "Stop all retail merchandising and rely purely on unverified word-of-mouth among first-time child cyclists"
+              ],
+              "key": "B",
+              "rationale": "Product modification—adding meaningful upgrades or complementary accessories—renews buyer demand and extends the Maturity phase before full decline sets in.",
+              "distractorNotes": {
+                "A": "Eliminating warranty support alienates existing customers and damages brand reputation rather than extending maturity.",
+                "C": "Steep price hikes on an aging product during competitive maturity accelerate volume loss into decline.",
+                "D": "Abandoning merchandising while shifting blindly to an unmatched child segment fails to revitalize the commuter brand."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-u2-s1"
+            },
+            {
+              "id": "bpf-u2-mc03",
+              "prompt": "By what percentage did VeloAir's quarterly revenue decline from its Quarter 11 peak ($360k) to Quarter 16 ($210k)?",
+              "choices": [
+                "41.7%",
+                "58.3%",
+                "71.4%",
+                "150.0%"
+              ],
+              "key": "A",
+              "rationale": "Percentage change = ($210k − $360k) / $360k = −$150k / $360k = −41.67%, a 41.7% revenue decline from peak.",
+              "distractorNotes": {
+                "B": "Reports the remaining share of peak revenue ($210k / $360k = 58.3%) rather than the percentage decline.",
+                "C": "Divides the $150k drop by the ending revenue ($210k) instead of the starting peak base ($360k).",
+                "D": "Confuses the absolute dollar drop of $150k with a 150% percentage reduction."
+              },
+              "topics": [
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-u2-s1"
+            },
+            {
+              "id": "bpf-u2-mc04",
+              "prompt": "When VeloAir originally launched in Quarter 1, it priced the patented smart helmet high at $220 for avid urban cyclists willing to pay for novel turn-signal safety before lowering price in Quarter 6. Which pricing strategy did VeloAir use at launch?",
+              "choices": [
+                "Loss-leader pricing",
+                "Penetration pricing",
+                "Price skimming",
+                "Cost-plus markdown pricing"
+              ],
+              "key": "C",
+              "rationale": "Price skimming launches a differentiated innovation at a high initial price to capture high-willingness-to-pay early adopters, then lowers price later to reach broader segments.",
+              "distractorNotes": {
+                "A": "Loss-leader pricing sells a flagship item below cost to attract store traffic for other profitable items.",
+                "B": "Penetration pricing sets an intentionally low initial price to win rapid mass-market share, the opposite of VeloAir's $220 launch.",
+                "D": "Cost-plus sets a fixed markup above unit cost rather than starting high for early adopters and stepping down over time."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.2.PRODUCT_BRAND_LIFECYCLE"
+              ],
+              "stimulusId": "bpf-u2-s1"
+            },
+            {
+              "id": "bpf-u2-mc05",
+              "prompt": "According to the NorthStar Fitness App chart, which channel delivers the highest LTV-to-CAC ratio, and what is that ratio?",
+              "choices": [
+                "Paid Search Ads at 4.0:1",
+                "Paid Search Ads at 3.5:1",
+                "Social Video Ads at 2.0:1",
+                "Member Referral at 7.0:1"
+              ],
+              "key": "D",
+              "rationale": "Comparing LTV/CAC across channels: Member Referral = $210 / $30 = 7.0:1; Paid Search = $280 / $80 = 3.5:1; Social Video = $220 / $110 = 2.0:1.",
+              "distractorNotes": {
+                "A": "Miscalculates $280 / $80 as 4.0 instead of 3.5, and still trails Member Referral's 7.0:1 ratio.",
+                "B": "Paid Search generates the highest absolute LTV ($280), yet its $80 CAC produces a lower 3.5:1 ratio than Referrals.",
+                "C": "Social Video carries the highest CAC ($110) and lowest LTV:CAC ratio (2.0:1) among the three channels."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-u2-s2"
+            },
+            {
+              "id": "bpf-u2-mc06",
+              "prompt": "For a NorthStar subscriber acquired through Paid Search Ads (CAC = $80), how many months of active subscription are required to recover the customer acquisition cost from monthly gross profit ($16/month)?",
+              "choices": [
+                "4 months",
+                "5 months",
+                "7 months",
+                "14 months"
+              ],
+              "key": "B",
+              "rationale": "CAC payback period = CAC / Monthly Gross Profit per Customer = $80 / ($20 × 0.80) = $80 / $16 = 5 months.",
+              "distractorNotes": {
+                "A": "Divides the $80 CAC by the full $20 monthly subscription price instead of the $16 monthly gross profit.",
+                "C": "Confuses Member Referral's 7.0 LTV:CAC ratio with the Paid Search CAC payback period in months.",
+                "D": "Divides total Paid Search LTV ($280) by $20 price instead of dividing CAC ($80) by $16 monthly gross profit."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-u2-s2"
+            },
+            {
+              "id": "bpf-u2-mc07",
+              "prompt": "NorthStar's CFO targets an LTV-to-CAC ratio of at least 3.0:1 before scaling ad budgets. Based on the chart, what decision is best supported for Social Video Ads?",
+              "choices": [
+                "Pause scaling Social Video Ads until creative tests lower CAC or onboarding lifts subscriber retention",
+                "Double Social Video Ads spend immediately because its $220 LTV exceeds Member Referral's $210 LTV",
+                "Shift all Paid Search budget into Social Video Ads because Search Ads fail to meet the 3.0:1 threshold",
+                "Keep spending aggressively on Social Video Ads because any ratio above 1.0:1 guarantees strong company net profit"
+              ],
+              "key": "A",
+              "rationale": "Social Video's LTV:CAC ratio is $220 / $110 = 2.0:1, well below the 3.0:1 target. Scaling an inefficient channel drains cash; NorthStar should optimize CAC or retention first while funding higher-return channels.",
+              "distractorNotes": {
+                "B": "Comparing LTV without CAC ignores that Social Video costs $110 per subscriber (2.0:1), failing the 3.0:1 hurdle.",
+                "C": "Paid Search delivers a 3.5:1 ratio ($280 / $80), which exceeds the 3.0:1 benchmark, whereas Social Video falls short.",
+                "D": "A 2.0:1 ratio leaves little room to cover fixed engineering, payroll, and overhead costs after acquisition spend."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-u2-s2"
+            },
+            {
+              "id": "bpf-u2-mc08",
+              "prompt": "Why might NorthStar still invest in Paid Search Ads (3.5:1 ratio) even though Member Referrals achieve a much stronger 7.0:1 ratio?",
+              "choices": [
+                "Paid Search guarantees zero monthly subscriber churn regardless of app quality or competing workout plans",
+                "Referral volume is capped by current member size, whereas Paid Search scales profitably above the 3.0:1 hurdle",
+                "Accounting rules forbid companies from spending marketing budgets on customer referral credits or discounts",
+                "Paid Search eliminates all fixed software hosting expenses whenever monthly clicks surpass 10,000 visitors"
+              ],
+              "key": "B",
+              "rationale": "Organic referral channels have outstanding unit economics but natural ceiling limits tied to the existing user base; Paid Search lets NorthStar acquire additional profitable volume at 3.5:1.",
+              "distractorNotes": {
+                "A": "Paid Search users still churn over time; higher LTV reflects longer average tenure, not zero churn.",
+                "C": "Referral incentives are completely legal and widely used; the practical constraint is organic reach capacity.",
+                "D": "Marketing channels acquire customers and do not eliminate fixed engineering or server hosting expenses."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-u2-s2"
+            },
+            {
+              "id": "bpf-u2-mc09",
+              "prompt": "On a separate stainless camp mug costing TerraSip $30 to produce and sold direct for $50, what are the markup percentage on cost and the gross profit margin percentage on selling price?",
+              "choices": [
+                "60.0% markup on cost and 60.0% gross profit margin",
+                "40.0% markup on cost and 66.7% gross profit margin",
+                "66.7% markup on cost and 40.0% gross profit margin",
+                "40.0% markup on cost and 40.0% gross profit margin"
+              ],
+              "key": "C",
+              "rationale": "Gross profit is $50 − $30 = $20. Markup on cost = $20 / $30 = 66.7%. Gross profit margin on price = $20 / $50 = 40.0%.",
+              "distractorNotes": {
+                "A": "Computes cost divided by price ($30 / $50 = 60%), which is the COGS ratio rather than markup or margin.",
+                "B": "Reverses the two denominators: markup divides profit by cost ($30), while margin divides profit by selling price ($50).",
+                "D": "Treats markup and margin as identical percentages even though their denominators ($30 vs. $50) differ."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-u2-s3"
+            },
+            {
+              "id": "bpf-u2-mc10",
+              "prompt": "Using the TerraSip bottle table, how many bottles must TerraSip sell through Specialty Retail Wholesale each month to generate the same total monthly contribution dollars as 1,000 Direct-to-Consumer bottles?",
+              "choices": [
+                "1,000 bottles",
+                "1,667 bottles",
+                "1,875 bottles",
+                "2,333 bottles"
+              ],
+              "key": "C",
+              "rationale": "DTC unit contribution = $60 − $18 − $12 = $30, yielding $30,000 across 1,000 bottles. Wholesale unit contribution = $36 − $18 − $2 = $16. Required wholesale volume = $30,000 / $16 = 1,875 bottles.",
+              "distractorNotes": {
+                "A": "Assumes equal unit contribution across channels, overlooking that DTC nets $30/bottle while wholesale nets $16/bottle.",
+                "B": "Compares gross selling prices ($60 / $36 = 1.667) without subtracting manufacturing and per-unit channel costs.",
+                "D": "Compares gross margin before DTC selling fees ($42 / $18) instead of net unit contribution after shipping and selling fees."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-u2-s3"
+            },
+            {
+              "id": "bpf-u2-mc11",
+              "prompt": "If TerraSip sells bottles both on its website at $60 and through specialty outdoor retailers who also charge $60, what channel risk must management monitor if the website starts running frequent 30%-off flash sales?",
+              "choices": [
+                "Geographic over-segmentation, because website shoppers cannot legally view product colors displayed in local stores",
+                "Vertical integration failure, because TerraSip no longer owns the factories producing raw stainless steel",
+                "Market skimming erosion, because wholesale retailers must raise their own sticker prices to match online discounts",
+                "Channel conflict, because specialty retailers lose in-store buyers who showroom locally then buy cheaper online"
+              ],
+              "key": "D",
+              "rationale": "Undercutting retail partners with steep website discounts creates channel conflict, prompting specialty stores to stop stocking or promoting TerraSip's bottles.",
+              "distractorNotes": {
+                "A": "Online visibility is unrestricted; the commercial conflict stems from undercutting partner retailers on price.",
+                "B": "Owning steel mills relates to upstream supply integration, not pricing disputes between direct and retail sales channels.",
+                "C": "Frequent online discounting undercuts retail partners rather than forcing retailers to raise prices."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS"
+              ],
+              "stimulusId": "bpf-u2-s3"
+            },
+            {
+              "id": "bpf-u2-mc12",
+              "prompt": "Which distribution intensity best fits TerraSip's goal of preserving a premium, eco-adventure brand image while reaching outdoor enthusiasts nationwide?",
+              "choices": [
+                "Selective distribution through curated outdoor-gear retailers plus TerraSip's direct website",
+                "Intensive distribution across every gas station, dollar store, and discount grocery checkout nationwide",
+                "Exclusive distribution restricted to a single boutique store located in one city across the entire country",
+                "Unbranded wholesale distribution where third-party liquidators set prices without brand packaging standards"
+              ],
+              "key": "A",
+              "rationale": "Selective distribution places a premium specialty product in vetted retailers that reinforce brand image while achieving broad nationwide coverage alongside direct e-commerce.",
+              "distractorNotes": {
+                "B": "Intensive mass-discount placement erodes premium positioning and triggers aggressive price markdowns.",
+                "C": "A single retail storefront cannot serve outdoor enthusiasts nationwide and severely limits sales reach.",
+                "D": "Stripping brand identity and standards destroys the differentiated eco-adventure positioning TerraSip wants."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-u2-s3"
+            },
+            {
+              "id": "bpf-u2-mc13",
+              "prompt": "Kestrel groups prospective buyers by occupation (remote software engineers, graduate students) and daily brewing habit (pour-over coffee drinkers). Which pair of market-segmentation bases is Kestrel combining?",
+              "choices": [
+                "Geographic and climatic segmentation",
+                "Demographic and behavioral segmentation",
+                "Geographic and industrial-size segmentation",
+                "Psychographic and climate-zone segmentation"
+              ],
+              "key": "B",
+              "rationale": "Occupation and education status are demographic variables, while daily pour-over usage frequency and product usage occasion are behavioral segmentation variables.",
+              "distractorNotes": {
+                "A": "Neither occupation nor daily pour-over brewing habit defines buyers by region, city density, or climate zone.",
+                "C": "Kestrel is targeting individual consumers by job and brewing behavior, not firms by location or headcount.",
+                "D": "While lifestyle overlaps slightly with coffee enthusiasm, occupation is demographic and daily usage is behavioral, with no climate filter."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "stimulusId": "bpf-u2-s4"
+            },
+            {
+              "id": "bpf-u2-mc14",
+              "prompt": "Based on Kestrel's trial ad run (20,000 impressions, 4% click-through rate, 5% checkout conversion rate, $2,400 total ad spend), what was Kestrel's Customer Acquisition Cost (CAC)?",
+              "choices": [
+                "$60.00",
+                "$120.00",
+                "$240.00",
+                "$300.00"
+              ],
+              "key": "A",
+              "rationale": "Site visitors = 20,000 × 0.04 = 800. Paying customers = 800 × 0.05 = 40. CAC = $2,400 / 40 = $60.00 per acquired customer.",
+              "distractorNotes": {
+                "B": "Divides $2,400 by 20 customers (halving the actual 40 conversions from the 4% × 5% funnel).",
+                "C": "Uses 0.5% checkout conversion instead of 5%, yielding only 10 buyers for the $2,400 ad spend.",
+                "D": "Divides $2,400 by 8 buyers, misplacing a decimal point when multiplying 800 site visitors by 5%."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-u2-s4"
+            },
+            {
+              "id": "bpf-u2-mc15",
+              "prompt": "If Kestrel simplifies its checkout page so site conversion rate doubles from 5% to 10% while impressions (20,000), click-through rate (4%), and ad spend ($2,400) remain constant, what happens to Kestrel's CAC?",
+              "choices": [
+                "CAC stays unchanged at $60.00 because impressions and click-through rates remained completely identical",
+                "CAC doubles from $60.00 to $120.00 because higher conversion rates require double the advertising spend",
+                "CAC drops by half from $60.00 to $30.00 because the same $2,400 now acquires 80 customers",
+                "CAC falls by 5% to $57.00 because checkout improvements affect only repeat orders after initial acquisition"
+              ],
+              "key": "C",
+              "rationale": "With 800 site visitors converting at 10%, paying customers rise from 40 to 80. Dividing the unchanged $2,400 ad spend by 80 cuts CAC in half to $30.00.",
+              "distractorNotes": {
+                "A": "CAC depends on final paying customers at the bottom of the funnel, not solely on top-of-funnel clicks.",
+                "B": "Ad spend stays fixed at $2,400; spreading the same spend across twice as many buyers lowers CAC rather than raising it.",
+                "D": "Doubling checkout conversion directly doubles new customer count from 40 to 80, cutting CAC by 50%."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-u2-s4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Case Analysis (Calculator allowed)",
+          "minutes": 25,
+          "calculator": "four-function",
+          "directions": "Answer all parts of the Case Analysis question using quantitative and strategic evidence from the exhibit.",
+          "items": [
+            {
+              "id": "bpf-u2-fr1",
+              "type": "CASE",
+              "prompt": "Solstice Skincare sells a botanical vitamin-C facial serum online for $56 per bottle; direct manufacturing and packaging cost is $14 per bottle. Management ran two equal-budget $9,600 acquisition test campaigns and tracked buyer retention over 12 months:\n\n| Campaign Metric | Campaign A: Short-Form Influencer Videos | Campaign B: Dermatologist Newsletter & Search Ads |\n| --- | --- | --- |\n| Total campaign ad spend | $9,600 | $9,600 |\n| New paying customers acquired | 160 customers | 120 customers |\n| Average bottles bought per customer over 12 months | 2.5 bottles | 6.0 bottles |\n| Target audience profile | Impulse beauty browsers (ages 18–24) | Skincare-routine buyers seeking clinical efficacy (ages 28–45) |",
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS",
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION",
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Solstice's (i) gross profit dollars per bottle, (ii) gross profit margin percentage on price, and (iii) markup percentage on cost. Show your formulas.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates gross profit = $56 − $14 = $42/bottle and gross profit margin = $42 / $56 = 75%."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates markup on cost = $42 / $14 = 300% and keeps margin and markup distinct."
+                    }
+                  ],
+                  "answer": "Gross profit is $42 per bottle; gross profit margin is 75% ($42 / $56); markup on cost is 300% ($42 / $14).",
+                  "steps": [
+                    "Gross profit per bottle = Selling Price − Direct Cost = $56 − $14 = $42.",
+                    "Gross profit margin = Gross Profit / Selling Price = $42 / $56 = 0.75 = 75%.",
+                    "Markup on cost = Gross Profit / Cost = $42 / $14 = 3.00 = 300%."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "For both Campaign A and Campaign B, calculate (i) Customer Acquisition Cost (CAC), (ii) 12-month gross-profit Lifetime Value (LTV) per customer, and (iii) the LTV-to-CAC ratio.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes Campaign A CAC = $9,600 / 160 = $60 and Campaign B CAC = $9,600 / 120 = $80."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Campaign A LTV = 2.5 × $42 = $105 and Campaign B LTV = 6.0 × $42 = $252."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes Campaign A LTV:CAC = $105 / $60 = 1.75:1 and Campaign B LTV:CAC = $252 / $80 = 3.15:1."
+                    }
+                  ],
+                  "answer": "Campaign A: CAC = $60, LTV = $105, LTV:CAC = 1.75:1. Campaign B: CAC = $80, LTV = $252, LTV:CAC = 3.15:1.",
+                  "steps": [
+                    "Campaign A: CAC = $9,600 / 160 = $60; LTV = 2.5 bottles × $42 gross profit = $105; LTV:CAC = $105 / $60 = 1.75:1.",
+                    "Campaign B: CAC = $9,600 / 120 = $80; LTV = 6.0 bottles × $42 gross profit = $252; LTV:CAC = $252 / $80 = 3.15:1."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Recommend which campaign should receive the majority of Solstice's next $30,000 marketing budget, justifying your choice with both total net contribution dollars (total gross profit minus ad spend) and segment-fit reasoning.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Recommends Campaign B (Dermatologist Newsletter & Search Ads) despite its higher initial CAC ($80 vs. $60)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Quantifies total 12-month net contribution: Campaign B nets 120 × ($252 − $80) = $20,640 (or $30,240 gross profit − $9,600 spend) versus Campaign A's 160 × ($105 − $60) = $7,200 (or $16,800 − $9,600)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Connects superior repeat purchasing (6.0 vs. 2.5 bottles) to better targeting/positioning fit with routine-driven buyers seeking clinical efficacy rather than one-off impulse browsers."
+                    }
+                  ],
+                  "answer": "Allocate the majority of the budget to Campaign B. Even though Campaign A acquired more initial buyers at a lower CAC ($60 vs. $80), Campaign B generated $20,640 in 12-month net contribution ($30,240 gross profit minus $9,600 spend) versus only $7,200 for Campaign A—nearly triple the dollar return—with a healthy 3.15:1 LTV:CAC ratio. Campaign B aligns tightly with Solstice's clinical-efficacy positioning, attracting habitual routine buyers who reorder 6 times per year rather than impulse shoppers who churn quickly.",
+                  "steps": [
+                    "Compute Campaign A 12-month net contribution: (160 × $105) − $9,600 = $16,800 − $9,600 = $7,200.",
+                    "Compute Campaign B 12-month net contribution: (120 × $252) − $9,600 = $30,240 − $9,600 = $20,640.",
+                    "Explain why lower CAC alone is misleading when target-segment fit drives repeat orders and LTV."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Renaissance and Exploration (c. 1450–1648)",
+  "author": "eh-units-author",
+  "directions": "Unit 1 practice test covering Renaissance humanism, print culture, New Monarchies, overseas exploration, and the Commercial Revolution: 15 stimulus-based multiple-choice questions (18 minutes) and 2 Short-Answer Questions (27 minutes; 45 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-u1-f1",
+      "alt": "Vertical bar chart titled Diffusion of Movable-Type Printing Presses Across Europe (1455–1500) showing the cumulative number of European cities with presses rising from 1 in 1455 to 18 in 1470, 110 in 1480, 195 in 1490, and 252 in 1500.",
+      "caption": "Estimated cumulative European cities operating movable-type printing presses, 1455–1500."
+    },
+    {
+      "id": "eh-u1-f2",
+      "alt": "Dual-series line graph comparing Seville silver import index against Castilian wheat price index from 1510 to 1600 (1510 = 100): silver rises to 145, 225, 320, 440, and 470, while wheat prices climb to 130, 185, 260, 345, and 415.",
+      "caption": "Illustrative historical estimates of Seville silver inflows and Castilian grain prices, 1510–1600."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-u1-s1",
+      "title": "Liminal Historical Summary: Giovanni Pico della Mirandola, Oration on the Dignity of Man (1486)",
+      "text": "Context: Giovanni Pico della Mirandola, Italian Renaissance humanist philosopher, Florence, 1486.\n\nIn his celebrated philosophical oration, Pico imagines God addressing Adam at creation without assigning humanity a fixed rank or single predetermined nature. Unlike beasts bound by instinct or angels fixed in pure intellect, human beings are placed at the center of creation with free will and rational judgment—capable of degrading themselves toward brutish existence or elevating their souls through learning and moral virtue toward divine perfection."
+    },
+    {
+      "id": "eh-u1-s2",
+      "title": "Visual Data: Diffusion of Movable-Type Printing Across Europe (1455–1500)",
+      "text": "Note: Illustrative historical bibliography estimates tracking the spread of Gutenberg-style movable-type presses from Mainz into commercial centers such as Venice, Paris, Lyon, Nuremberg, and Antwerp.",
+      "figureIds": [
+        "eh-u1-f1"
+      ]
+    },
+    {
+      "id": "eh-u1-s3",
+      "title": "Public-Domain Excerpt: Niccolo Machiavelli, The Prince (written 1513, published 1532)",
+      "text": "Context: Niccolo Machiavelli, former Florentine diplomat, writing near Florence, 1513.\n\n\"Hence it is necessary for a prince wishing to hold his own to know how to do wrong, and to make use of it or not according to necessity... A question arises: whether it be better to be loved than feared or feared than loved? It may be answered that one should wish to be both, but, because it is difficult to unite them in one person, it is much safer to be feared than loved, when, of the two, either must be dispensed with. Because this is to be asserted in general of men, that they are ungrateful, fickle, false, cowardly, covetous... Still, a prince should make himself feared in such a way that, if he does not win love, he avoids hatred.\""
+    },
+    {
+      "id": "eh-u1-s4",
+      "title": "Liminal Historical Summary: Bartolome de las Casas, A Short Account of the Destruction of the Indies (1542, published 1552)",
+      "text": "Context: Bartolome de las Casas, Dominican friar and former Bishop of Chiapas, writing in Spain, 1542.\n\nAppealing directly to the Spanish crown, Las Casas condemned the catastrophic depopulation of Indigenous communities across the Caribbean and Americas, attributing Spanish violence to relentless greed for gold and rapid social climbing. He described Indigenous peoples as gentle and defenseless subjects who had been parceled out among Spanish colonists like livestock under coercive labor grants, urging royal intervention to end these abuses."
+    },
+    {
+      "id": "eh-u1-s5",
+      "title": "Historical Table: Selected Commercial Innovations in Early Modern Europe (c. 1450–1620)",
+      "text": "Note: Liminal illustrative summary comparing major commercial and financial institutions emerging across Italy, the Low Countries, and England.\n\n| Institution | Principal Center | Core Mechanism | Economic Effect |\n| --- | --- | --- | --- | \n| Medici Bank branch network (15th c.) | Florence / Bruges / Rome | Double-entry bookkeeping and bills of exchange | Enabled papal remittances and long-distance credit without shipping coin |\n| Antwerp Bourse (1531) | Habsburg Netherlands | Centralized commodity and public-debt exchange | Connected Iberian spice trade with German silver and English wool |\n| Dutch East India Company — VOC (1602) | Amsterdam | Permanent joint-stock capital and monopoly charter | Pooled merchant investment and spread maritime risk across Asia |\n| Bank of Amsterdam (1609) | Dutch Republic | Standardized metallic-backed bank florin | Lowered interest rates and stabilized international merchant clearing |"
+    },
+    {
+      "id": "eh-u1-s6",
+      "title": "Liminal Practice Secondary Source — Historians on the Renaissance",
+      "text": "Note: Original Liminal practice historiographical excerpts contrasting two interpretations of the European Renaissance.\n\nHistorian A: \"Between 1400 and 1550, Italian urban elites broke decisively with medieval corporate traditions by celebrating individual genius, reviving classical Greek and Roman literature, and anchoring civic pride in realistic secular portraiture and architecture.\"\n\nHistorian B: \"Celebrations of a sudden Renaissance rupture exaggerate the experience of a tiny literate minority in Florence and Rome. For European peasants, artisans, and most women—whose legal and economic status actually narrowed in many Renaissance towns—daily rhythms, Christian piety, and patriarchal authority remained deeply continuous with the late Middle Ages.\""
+    },
+    {
+      "id": "eh-u1-s7",
+      "title": "Visual Data: Sixteenth-Century Price Revolution in Castile",
+      "text": "Note: Illustrative historical estimates comparing indexed inflows of American silver arriving in Seville with indexed Castilian wheat prices from 1510 to 1600.",
+      "figureIds": [
+        "eh-u1-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the best answer (A–D) for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u1-mc01",
+              "prompt": "Which core intellectual shift of Italian Renaissance humanism is most directly expressed in Pico della Mirandola's Oration summarized above?",
+              "choices": [
+                "Confidence in human reason, free will, and moral self-fashioning",
+                "Rejection of Christian scripture in favor of pagan temple worship",
+                "Belief that feudal birth rank fixed each person's moral ceiling",
+                "Demand that monastic vows replace urban merchant and civic careers"
+              ],
+              "key": "A",
+              "rationale": "Pico's Oration exemplifies Renaissance humanism by blending Christian creation imagery with deep faith in human free will, intellect, and moral self-cultivation.",
+              "distractorNotes": {
+                "B": "Italian humanists like Pico sought to harmonize classical philosophy with Christian theology rather than revive pagan temple cults.",
+                "C": "Pico stresses that humans are not assigned a single fixed nature and may elevate themselves through rational judgment, challenging static social fatalism.",
+                "D": "Civic humanists valued active engagement in urban political and scholarly life rather than universal monastic withdrawal."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-u1-s1"
+            },
+            {
+              "id": "eh-u1-mc02",
+              "prompt": "How did Northern Christian humanists such as Desiderius Erasmus later adapt the humanist approach represented by Pico?",
+              "choices": [
+                "They focused mainly on secular Florentine military history and civic architecture.",
+                "They backed peasant uprisings aimed at overturning European hereditary monarchies.",
+                "They discouraged translating classical or biblical works into affordable print.",
+                "They applied humanist textual criticism to scripture in order to reform church morals."
+              ],
+              "key": "D",
+              "rationale": "Northern humanists such as Erasmus and Thomas More turned philological scholarship toward early Christian texts and the New Testament to critique clerical corruption and encourage pious reform.",
+              "distractorNotes": {
+                "A": "Secular civic politics and classical architecture were hallmarks of Italian rather than Northern Christian humanism.",
+                "B": "Erasmus favored peaceful educational and moral reform inside the Catholic Church, opposing violent insurrection.",
+                "C": "Erasmus actively used printing presses in Basel and Antwerp to circulate his Greek New Testament and satires."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-u1-s1"
+            },
+            {
+              "id": "eh-u1-mc03",
+              "prompt": "Which development in Renaissance visual art best paralleled the intellectual outlook voiced in the summary?",
+              "choices": [
+                "Abandonment of biblical and devotional subjects by Florentine painters",
+                "Adherence to flat gold-leaf backgrounds rejecting earthly proportions",
+                "Linear perspective and lifelike anatomy centered on expressive human figures",
+                "Replacement of papal and merchant patrons with urban craft cooperatives"
+              ],
+              "key": "C",
+              "rationale": "Artists such as Masaccio, Leonardo, and Michelangelo translated humanist interest in nature and human dignity into mathematical perspective, anatomical accuracy, and individualized portraiture.",
+              "distractorNotes": {
+                "A": "Renaissance artists continued depicting biblical and saintly scenes extensively alongside classical mythology and portraits.",
+                "B": "Flat, non-naturalistic gold-leaf conventions characterized earlier medieval Byzantine and Gothic traditions rather than High Renaissance style.",
+                "D": "Renaissance artistic production depended on elite princely, civic, merchant, and papal patronage centuries before industrial factories."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-u1-s1"
+            },
+            {
+              "id": "eh-u1-mc04",
+              "prompt": "Based on the chart, during which interval did European printing presses expand by the largest number of additional cities?",
+              "choices": [
+                "1490 to 1500",
+                "1455 to 1470",
+                "1480 to 1490",
+                "1470 to 1480"
+              ],
+              "key": "D",
+              "rationale": "Cities with printing presses jumped from 18 in 1470 to 110 in 1480—an addition of 92 cities, larger than 17 (1455–1470), 85 (1480–1490), or 57 (1490–1500).",
+              "distractorNotes": {
+                "A": "From 1490 to 1500, 57 additional cities gained presses (195 to 252), continuing growth at a slower absolute pace.",
+                "B": "From 1455 to 1470, the count grew by only 17 cities (from 1 to 18), marking the early initial adoption phase.",
+                "C": "From 1480 to 1490, presses entered 85 new cities (110 to 195), slightly fewer than the 92 added during the 1470s."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-u1-s2"
+            },
+            {
+              "id": "eh-u1-mc05",
+              "prompt": "Which long-term cultural consequence resulted directly from the rapid expansion of printing presses shown in the chart?",
+              "choices": [
+                "Latin vanished rapidly from university lectures and papal diplomacy.",
+                "Vernacular literature spread faster and standardized regional languages.",
+                "Secular monarchs stopped issuing printed royal decrees to curb literacy.",
+                "Hand-copied monastic manuscripts regained control over European scholarship."
+              ],
+              "key": "B",
+              "rationale": "Affordable movable-type editions lowered book costs dramatically, widened vernacular readership beyond Latin scholars, and encouraged standardized spelling and grammar across regions.",
+              "distractorNotes": {
+                "A": "Latin remained the primary language of universities, law, and diplomacy across Europe well into the seventeenth century.",
+                "C": "Centralizing monarchs actively used printing presses to circulate royal edicts, tax ordinances, and dynastic propaganda.",
+                "D": "Mechanical movable type rapidly displaced scribal workshops for mass book production rather than restoring monastic monopolies."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS"
+              ],
+              "stimulusId": "eh-u1-s2"
+            },
+            {
+              "id": "eh-u1-mc06",
+              "prompt": "Why did commercial hubs like Venice, Antwerp, and Paris adopt movable-type printing far faster than isolated rural districts?",
+              "choices": [
+                "Dense commercial networks supplied paper, capital, and literate urban buyers.",
+                "Rural peasants were barred by royal decree from reading vernacular printed books.",
+                "Guild rules required urban artisans to purchase classical Greek folios.",
+                "Papal edicts confined movable-type printing to Mediterranean port cities."
+              ],
+              "key": "A",
+              "rationale": "Printing was a capital-intensive enterprise requiring metal typefounders, paper mills, merchant credit, and concentrated audiences of lawyers, clerics, merchants, and scholars.",
+              "distractorNotes": {
+                "B": "Low rural adoption stemmed primarily from poverty, lower literacy, and weaker market demand rather than universal bans on reading.",
+                "C": "Craft guilds regulated labor and prices rather than compelling artisans to buy expensive classical folios.",
+                "D": "Presses thrived in inland cities like Mainz, Nuremberg, Paris, and Basel as well as maritime centers like Venice and Antwerp."
+              },
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS",
+                "EH.1.NEW_MONARCHIES_STATECRAFT"
+              ],
+              "stimulusId": "eh-u1-s2"
+            },
+            {
+              "id": "eh-u1-mc07",
+              "prompt": "How did Machiavelli's political method in The Prince depart from medieval political treatises?",
+              "choices": [
+                "It advocated universal male suffrage and representative parliaments in Italy.",
+                "It argued that hereditary kings possessed unconditional divine-right immunity.",
+                "It judged rulers by pragmatic state stability rather than Christian virtue.",
+                "It urged Italian princes to submit military policy to papal arbitration."
+              ],
+              "key": "C",
+              "rationale": "Machiavelli broke with medieval 'mirror-for-princes' moralizing by analyzing power realistically—advising rulers to act ruthlessly when necessity demanded to preserve state security.",
+              "distractorNotes": {
+                "A": "The Prince counsels decisive single-ruler statecraft during political crisis rather than universal suffrage.",
+                "B": "Machiavelli grounded power in political skill (virtu) and fortune rather than medieval or seventeenth-century divine-right theology.",
+                "D": "Machiavelli blamed papal territorial politics in part for keeping Italy divided and vulnerable to foreign invaders."
+              },
+              "topics": [
+                "EH.1.NEW_MONARCHIES_STATECRAFT"
+              ],
+              "stimulusId": "eh-u1-s3"
+            },
+            {
+              "id": "eh-u1-mc08",
+              "prompt": "Which historical context in early sixteenth-century Italy most directly shaped Machiavelli's urgent call for disciplined statecraft?",
+              "choices": [
+                "Establishment of a single Protestant republic spanning Rome and Venice",
+                "Total withdrawal of Ottoman fleets from the eastern Mediterranean Sea",
+                "French and Spanish invasions exploiting rival Italian states",
+                "The peaceful unification of Italy under the House of Savoy"
+              ],
+              "key": "C",
+              "rationale": "Beginning with Charles VIII's 1494 French invasion, the Italian Wars turned fragmented states such as Milan, Florence, and Naples into battlegrounds for France and Habsburg Spain.",
+              "distractorNotes": {
+                "A": "Italy remained overwhelmingly Catholic and politically divided among republics, duchies, kingdoms, and the Papal States.",
+                "B": "Ottoman naval and territorial power expanded vigorously in the Mediterranean throughout the sixteenth century.",
+                "D": "Italian political unification under Piedmont-Savoy occurred more than three centuries later in the 1860s."
+              },
+              "topics": [
+                "EH.1.NEW_MONARCHIES_STATECRAFT"
+              ],
+              "stimulusId": "eh-u1-s3"
+            },
+            {
+              "id": "eh-u1-mc09",
+              "prompt": "Which policy of fifteenth- and sixteenth-century 'New Monarchs' in England, France, or Spain best mirrored Machiavelli's emphasis on centralized authority?",
+              "choices": [
+                "Abolishing royal bureaucracies in favor of autonomous medieval manors",
+                "Building royal courts, standing armies, and direct crown taxation",
+                "Granting regional dukes private armies and independent coinage rights",
+                "Subordinating crown judicial appointments to local peasant village assemblies"
+              ],
+              "key": "B",
+              "rationale": "Rulers such as Ferdinand and Isabella, Louis XI, Francis I, and Henry VII curbed noble autonomy through institutions like England's Star Chamber, France's taille and Concordat of Bologna, and Spain's Hermandades.",
+              "distractorNotes": {
+                "A": "Centralizing crowns expanded salaried royal officials and legal courts, weakening manorial autonomy.",
+                "C": "New Monarchs systematically dismantled private noble armies and livery retainers rather than expanding feudal decentralization.",
+                "D": "Early modern royal justice drew on university-trained lawyers and loyal gentry rather than autonomous peasant assemblies."
+              },
+              "topics": [
+                "EH.1.NEW_MONARCHIES_STATECRAFT"
+              ],
+              "stimulusId": "eh-u1-s3"
+            },
+            {
+              "id": "eh-u1-mc10",
+              "prompt": "Which immediate political goal motivated Bartolome de las Casas to write this account to Spanish royal authorities?",
+              "choices": [
+                "Curbing Spanish encomienda abuses against Indigenous peoples",
+                "Proving that European diseases had not affected Caribbean populations",
+                "Promoting the expansion of forced Indigenous tribute labor across New Spain",
+                "Convincing Spain to cede American silver mines to Protestant England"
+              ],
+              "key": "A",
+              "rationale": "Las Casas lobbied Charles V and Prince Philip to enact and enforce protective legislation—such as the New Laws of 1542—limiting hereditary encomienda coercion.",
+              "distractorNotes": {
+                "B": "Las Casas documented catastrophic demographic collapse caused by forced labor, violence, and epidemic disruption.",
+                "C": "The summary fiercely denounces Spanish colonists parceling out Indigenous communities like livestock under the coercive encomienda system.",
+                "D": "Las Casas remained a loyal Catholic Spanish friar advocating moral imperial reform under the Castilian crown, not English conquest."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "stimulusId": "eh-u1-s4"
+            },
+            {
+              "id": "eh-u1-mc11",
+              "prompt": "How did rivals such as England and the Dutch Republic later use translations of Las Casas's writings during the late sixteenth century?",
+              "choices": [
+                "As proof that European overseas colonies yielded negligible economic wealth",
+                "As anti-Spanish propaganda portraying Catholic Spain as uniquely cruel",
+                "As legal charters confirming Spain's exclusive Treaty of Tordesillas claims",
+                "As technical navigational charts for rounding the Cape of Good Hope"
+              ],
+              "key": "B",
+              "rationale": "Protestant rivals circulated translated editions of Las Casas to fuel the 'Black Legend,' justifying their own privateering and rival colonial ventures against Habsburg Spain.",
+              "distractorNotes": {
+                "A": "European rivals coveted Spain's American silver wealth and sought their own Atlantic empires.",
+                "C": "England and the Dutch Republic defied the 1494 Treaty of Tordesillas rather than validating Spanish monopoly claims.",
+                "D": "Las Casas wrote moral and legal polemics regarding colonial abuses, not hydrographic sailing manuals."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "stimulusId": "eh-u1-s4"
+            },
+            {
+              "id": "eh-u1-mc12",
+              "prompt": "What unintended Atlantic labor shift accompanied both steep Indigenous demographic collapse and crown limits on Indigenous enslavement?",
+              "choices": [
+                "Rapid expansion of the transatlantic African slave trade to the Americas",
+                "Large-scale migration of Eastern European serfs to Caribbean sugar estates",
+                "Shift of Spanish colonial economies away from American silver mining",
+                "Abolition of coerced labor regimes across Iberian Atlantic territories"
+              ],
+              "key": "A",
+              "rationale": "As Old World diseases and harsh exploitation decimated Indigenous populations, Iberian—and later Dutch, French, and British—merchants imported millions of enslaved Africans to sustain plantations and mines.",
+              "distractorNotes": {
+                "B": "Eastern European serfs remained bound to noble estates in Poland, Prussia, and Russia rather than migrating to the Caribbean.",
+                "C": "Silver extraction at Potosi and Zacatecas expanded dramatically throughout the sixteenth century.",
+                "D": "Coerced labor persisted through both the mita draft in the Andes and expanding chattel slavery across the Atlantic."
+              },
+              "topics": [
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "stimulusId": "eh-u1-s4"
+            },
+            {
+              "id": "eh-u1-mc13",
+              "prompt": "Which broad geographic shift in European economic leadership is demonstrated by the sequence of institutions in the table?",
+              "choices": [
+                "Eastern European grain ports eclipsed Amsterdam in joint-stock maritime credit.",
+                "Venice and Florence maintained unchallenged financial dominance through 1700.",
+                "Commercial primacy moved from Mediterranean city-states to Atlantic ports.",
+                "Habsburg Madrid replaced Antwerp and Amsterdam as Europe's banking clearinghouse."
+              ],
+              "key": "C",
+              "rationale": "As oceanic trade around Africa and across the Atlantic surged, Europe's financial center of gravity shifted northwestward from Florence and Venice to Antwerp and then Amsterdam.",
+              "distractorNotes": {
+                "A": "Baltic ports such as Danzig exported grain largely on Dutch ships financed by Amsterdam merchants rather than eclipsing Amsterdam.",
+                "B": "Although northern Italy remained wealthy, Atlantic powers overtook Mediterranean city-states in long-distance trade volume and capital markets.",
+                "D": "Habsburg Spain suffered repeated sovereign bankruptcies and relied heavily on Genoese and Antwerp bankers."
+              },
+              "topics": [
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY"
+              ],
+              "stimulusId": "eh-u1-s5"
+            },
+            {
+              "id": "eh-u1-mc14",
+              "prompt": "Why was the Dutch East India Company's permanent joint-stock structure (1602) especially effective for Asian maritime trade?",
+              "choices": [
+                "It prohibited foreign merchants from purchasing spices in European markets.",
+                "It pooled vast investor capital while limiting individual shipwreck losses.",
+                "It replaced state commercial monopolies with free artisanal craft guilds.",
+                "It financed Asian voyages through feudal land rents from rural estates."
+              ],
+              "key": "B",
+              "rationale": "Long-distance Asian voyages were hugely expensive and risky; issuing tradable permanent shares mobilized far greater capital than single-family partnerships and spread risk across many investors.",
+              "distractorNotes": {
+                "A": "Dutch merchants actively re-exported Asian pepper, cloves, and nutmeg across all European markets for profit.",
+                "C": "The VOC held a state-chartered monopoly over Dutch Asian trade, including treaty-making and military powers.",
+                "D": "Joint-stock funds drew primarily on urban merchant, burgher, and investor savings rather than Eastern-style serfdom."
+              },
+              "topics": [
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY"
+              ],
+              "stimulusId": "eh-u1-s5"
+            },
+            {
+              "id": "eh-u1-mc15",
+              "prompt": "Alongside the urban financial expansion summarized in the table, how did the Commercial Revolution reshape rural society in Western Europe?",
+              "choices": [
+                "Serfdom intensified across England and France until peasants lost legal freedom.",
+                "Subsistence three-field open farming remained untouched across English counties.",
+                "Rural landlords abandoned cash crops because food prices fell steadily after 1500.",
+                "Enclosure and market agriculture displaced some subsistence peasants into wage labor."
+              ],
+              "key": "D",
+              "rationale": "Rising urban demand and inflation pushed Western landowners—especially in England—toward commercial farming and enclosure of common lands, eroding traditional subsistence tenure and swelling rural wage labor.",
+              "distractorNotes": {
+                "A": "Serfdom declined in Western Europe while intensifying east of the Elbe River in Prussia, Poland, and Russia.",
+                "B": "English landlords enclosed substantial common pasture for wool and market grain, altering open-field villages.",
+                "C": "Sixteenth-century European food prices rose steeply during the Price Revolution, incentivizing commercial agriculture."
+              },
+              "topics": [
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY"
+              ],
+              "stimulusId": "eh-u1-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions (parts a, b, and c for each). Write concise, historically specific responses using complete sentences. No calculator is permitted.",
+          "items": [
+            {
+              "id": "eh-u1-fr1",
+              "type": "SAQ",
+              "topics": [
+                "EH.1.HUMANISM_PRINTING_ARTS",
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY"
+              ],
+              "prompt": "Using the two historiographical excerpts above (Historian A and Historian B) and your knowledge of European history from c. 1450 to 1600, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE major difference between Historian A's and Historian B's interpretations of the European Renaissance.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that Historian A portrays the Renaissance as a decisive break celebrating secular individualism and classical revival among elites, whereas Historian B emphasizes deep medieval continuity for the vast rural majority and notes narrowed legal/economic status for many urban women."
+                    }
+                  ],
+                  "answer": "Historian A views the Renaissance as a sharp cultural break from medieval corporate life driven by classical revival and elite individualism, whereas Historian B argues that for most peasants, artisans, and women, traditional medieval religious, social, and patriarchal patterns persisted or even tightened.",
+                  "steps": [
+                    "Name Historian A's claim (rupture/individualism/classical revival).",
+                    "Directly contrast it with Historian B's claim (continuity for non-elites and narrower status for women)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE specific historical development between 1450 and 1600 that supports Historian A's interpretation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains a concrete Renaissance cultural or intellectual example from 1450–1600 supporting rupture/individualism—such as Pico della Mirandola's Oration on the Dignity of Man (1486), Machiavelli's The Prince (1513), Desiderius Erasmus's 1516 Greek New Testament, the 1517 printed edition of Lorenzo Valla's philological exposure of the Donation of Constantine, Castiglione's Book of the Courtier (1528), Raphael's School of Athens (1509–1511), Michelangelo's David (1504), or Medici civic patronage."
+                    }
+                  ],
+                  "answer": "Giovanni Pico della Mirandola's Oration on the Dignity of Man (1486) and Desiderius Erasmus's critical Greek New Testament (1516) support Historian A: celebrating human free will and applying humanist classical philology directly to foundational texts (alongside the 1517 printed circulation of Lorenzo Valla's earlier critique of the Donation of Constantine), Renaissance scholars broke sharply with medieval scholastic deference.",
+                  "steps": [
+                    "Cite one named Renaissance humanist, artist, or patron from 1450–1600.",
+                    "Explain explicitly how that example shows classical revival or break with medieval norms."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE specific historical development between 1450 and 1600 that supports Historian B's interpretation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites and explains concrete evidence of social continuity or restricted women's status—such as 80–90% rural peasant subsistence life, elite dowry inflation restricting upper-class women's public roles (as noted in Laura Cereta's critiques or Leon Battista Alberti's domestic prescriptions), persistent guild exclusions of women, or enduring popular Christian devotion."
+                    }
+                  ],
+                  "answer": "In Renaissance Italian cities, aristocratic women's public political autonomy actually shrank relative to feudal noblewomen, as humanist domestic manuals and rising dowry costs confined elite women like Isabella d'Este's peers mostly to household management and patronage—corroborating Historian B's claim of enduring patriarchal limits.",
+                  "steps": [
+                    "Cite a concrete social reality affecting peasants, artisans, or women in 1450–1600.",
+                    "Tie that fact directly to Historian B's emphasis on medieval continuity or narrowed opportunities.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u1-s6"
+            },
+            {
+              "id": "eh-u1-fr2",
+              "type": "SAQ",
+              "topics": [
+                "EH.1.COMMERCIAL_REVOLUTION_SOCIETY",
+                "EH.1.OVERSEAS_EXPLORATION_EMPIRES"
+              ],
+              "prompt": "Using the visual graph comparing Seville silver inflows and Castilian wheat prices (1510–1600) and your knowledge of early modern European history, answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE major economic pattern shown in the graph between 1510 and 1600, using specific figures from both series.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that both Seville silver imports and Castilian wheat prices rose sharply and together across the sixteenth century, citing specific index values (e.g., silver rising from 100 in 1510 to 470 in 1600 while wheat prices climbed from 100 to 415)."
+                    }
+                  ],
+                  "answer": "Between 1510 and 1600, indexed American silver imports into Seville more than quadrupled from 100 to 470, closely accompanied by a sustained surge in Castilian wheat prices from an index of 100 to 415.",
+                  "steps": [
+                    "State the positive co-movement across 1510–1600.",
+                    "Include exact start and end index numbers from the chart."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE historical cause of the sixteenth-century Price Revolution beyond the arrival of American silver bullion alone.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a second valid historical driver—specifically rapid European population recovery after the Black Death increasing demand for scarce grain and land, OR crown coinage debasement and war borrowing (e.g., Habsburg military expenses)."
+                    }
+                  ],
+                  "answer": "Beyond American silver expanding the money supply, sustained sixteenth-century European population growth outpaced agricultural productivity, driving up demand for limited arable land and pushing staple grain prices sharply higher.",
+                  "steps": [
+                    "Name a non-silver driver (population recovery/food demand or war-driven currency debasement).",
+                    "Explain the supply-and-demand mechanism raising staple prices."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE social or political consequence of the inflation trend shown in the graph for a specific European group or monarchy between 1550 and 1648.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete consequence—such as Spanish Habsburg sovereign bankruptcies under Philip II despite silver wealth, impoverishment of urban wage laborers and fixed-rent landlords whose real income lagged behind food prices, OR commercial gains for merchants and market-oriented gentry who raised cash rents."
+                    }
+                  ],
+                  "answer": "Persistent inflation eroded the real wages of urban artisans and fixed-rent noble landlords while straining Habsburg Spain's treasury; combined with costly religious wars in the Netherlands and Mediterranean, rising military costs forced Philip II's crown into repeated debt defaults despite Potosi silver.",
+                  "steps": [
+                    "Name a specific affected group (wage workers, fixed-rent nobles, commercial gentry, or the Spanish Habsburg crown).",
+                    "Explain clearly how fourfold price inflation altered their economic or political position.",
+                    "Self-scoring notice: Award 0 or 1 point independently for each of parts (a), (b), and (c) (3 raw points maximum). Liminal SAQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-u1-s7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

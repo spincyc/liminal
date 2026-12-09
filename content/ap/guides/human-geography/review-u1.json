@@ -1,0 +1,218 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "review-u1",
+  "kind": "unit-review",
+  "unitId": "u1",
+  "title": "Unit 1 review: Thinking Geographically",
+  "author": "hg-author",
+  "summary": "Retrieval-first review of AP® Human Geography Unit 1: map types and projection distortions, GIS/GPS/remote sensing, site versus situation, distance decay and time-space compression, scale of analysis, regions, and possibilism.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "hg-review-u1-g1",
+      "alt": "Two side-by-side choropleth maps comparing the same 16 districts at National scale (one uniform 50% block) versus Local County scale (a 4-by-4 grid whose western eight cells average 77.5% and eastern eight cells average 22.5%).",
+      "caption": "How changing scale of analysis exposes subnational spatial clustering hidden by a national mean."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 1 recall check cold on paper before revealing the solution. Follow the linked section whenever you miss a definition, formula, or spatial distinction."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u1-c1",
+          "see": "what-to-know",
+          "prompt": "State the exact geometric trade-off separating the Mercator, Gall-Peters, and Robinson world map projections.",
+          "hint": "Pair each projection with what it preserves and what it noticeably distorts.",
+          "answer": "Mercator is conformal (preserves local angles and straight compass bearings for navigation) but severely exaggerates high-latitude land area (Greenland vs. Africa). Gall-Peters is equal-area (preserves relative continental size) but stretches shapes vertically near the equator. Robinson is a compromise projection that accepts slight distortion across all four properties to avoid extreme visual errors.",
+          "steps": [
+            "Mercator = conformal (angles/directions), distorts polar area.",
+            "Gall-Peters = equal-area, distorts equatorial/polar shapes.",
+            "Robinson = balanced compromise for general thematic atlases."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u1-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish GIS, GPS, and remote sensing by what each geospatial technology specifically collects or performs.",
+          "hint": "Separate orbital imagery, coordinate location signals, and multi-layer computer mapping.",
+          "answer": "GPS (Global Positioning System) determines exact absolute coordinates (latitude/longitude) from satellite atomic-clock signals. Remote sensing collects electromagnetic imagery of Earth's surface from satellites or aircraft (e.g., deforestation, urban heat). GIS (Geographic Information System) integrates multiple georeferenced data layers inside software for overlay analysis and decision-making.",
+          "steps": [
+            "GPS = absolute coordinates.",
+            "Remote sensing = overhead imagery/reflectance.",
+            "GIS = stacked digital map layers queried together."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u1-c3",
+          "see": "what-to-know",
+          "prompt": "Contrast formal (uniform), functional (nodal), and perceptual (vernacular) regions, naming one example of each.",
+          "hint": "Ask whether the region is defined by a uniform measurable trait, radial flows to a hub, or shared mental identity.",
+          "answer": "A formal region shares a uniform measurable political, cultural, or physical trait (e.g., Texas or the Sahara climate zone). A functional region is organized around a central node connected by movement or communication flows (e.g., a metro subway service zone or airport hub). A perceptual/vernacular region exists in people's cultural mental maps with fluid boundaries (e.g., the American South or the Middle East).",
+          "steps": [
+            "Formal = homogeneous trait throughout.",
+            "Functional = node + interaction flows.",
+            "Perceptual/vernacular = subjective cultural identity."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u1-c4",
+          "see": "traps-and-models",
+          "prompt": "Define environmental determinism and explain why modern human geographers use environmental possibilism instead.",
+          "hint": "Contrast rigid climatic control with human technological agency.",
+          "answer": "Environmental determinism claimed that physical climate and landforms rigidly dictate cultural traits and economic advancement—a discredited, often Eurocentric view. Modern geographers use possibilism: the physical environment poses constraints and opportunities, yet human culture, innovation, and technology expand the range of sustainable adaptations (such as desalination or polders).",
+          "steps": [
+            "Determinism = environment rigidly dictates human outcomes.",
+            "Possibilism = environment sets limits, humans innovate and choose responses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 1 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply concepts to concrete scenarios and calculations before reading the worked summary below."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u1-c5",
+          "see": "traps-and-models",
+          "prompt": "On a 1:50,000 municipal map, a straight bus route measures 6 centimeters. Calculate the real-world ground length in kilometers, and state whether 1:50,000 is a larger or smaller map scale than 1:5,000,000.",
+          "hint": "Multiply 6 cm × 50,000, divide by 100,000 cm/km, and compare the fractions 1/50,000 vs 1/5,000,000.",
+          "answer": "6 cm × 50,000 = 300,000 cm = 3.0 km. Because 1/50,000 is mathematically much larger than 1/5,000,000, 1:50,000 is a LARGER-scale map showing fine local detail over a smaller area.",
+          "steps": [
+            "300,000 cm / 100,000 cm per km = 3.0 km.",
+            "Smaller denominator = larger mathematical fraction = larger map scale."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u1-c6",
+          "see": "what-to-know",
+          "prompt": "A state averages 70% high-school graduation nationally, yet county maps show 92% in coastal suburbs and 48% in remote inland counties. Identify the core geographic concept illustrated and explain why policymakers need county-scale maps.",
+          "hint": "Connect coarse data aggregation to hidden spatial disparities.",
+          "answer": "This illustrates scale of analysis: aggregating graduation data to the national/state scale conceals a 44-percentage-point local disparity between coastal suburbs and inland counties, so policymakers need fine county-scale data to target school funding accurately.",
+          "steps": [
+            "Name scale of analysis.",
+            "Explain how coarse averages mask localized pockets of need."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Map scale versus scale of analysis",
+          "text": "Map scale is the mathematical ratio between distance on a map and distance on Earth (1:24,000 is large-scale/zoomed-in; 1:25,000,000 is small-scale/zoomed-out). Scale of analysis is the geographic level at which data are aggregated and displayed—global, national, regional/state, or local/county/census tract.",
+          "conditions": [
+            "Changing scale of analysis alters visible spatial patterns without changing the underlying mean."
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "hg-review-u1-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Five thematic map types tested frequently in Unit 1.",
+          "head": [
+            "Map type",
+            "Visual method",
+            "Best geographic use"
+          ],
+          "rows": [
+            [
+              "Choropleth",
+              "Shaded administrative polygons by rate/ratio",
+              "Comparing percentages or densities across states/counties"
+            ],
+            [
+              "Dot distribution",
+              "Fixed-value dots placed near actual locations",
+              "Showing exact spatial clustering or dispersion"
+            ],
+            [
+              "Graduated/Proportional symbol",
+              "Scaled circles/squares placed on locations",
+              "Comparing total counts across cities or ports"
+            ],
+            [
+              "Isoline",
+              "Continuous curves joining equal values",
+              "Mapping elevation, temperature, rainfall, or air pressure"
+            ],
+            [
+              "Cartogram",
+              "Distorting polygon area by data magnitude",
+              "Dramatizing total population, GDP, or electoral weight"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Calling a continental or world map a 'large-scale map' because it displays a large physical territory.",
+          "fix": "Think of scale as a fraction: 1/10,000 (large fraction = large scale = zoomed-in neighborhood) versus 1/50,000,000 (tiny fraction = small scale = zoomed-out globe)."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how high-speed fiber-optic networks alter spatial interaction between distant global cities.",
+          "text": "Although the absolute physical distance in kilometers between distant cities remains fixed, fiber-optic telecommunications produce time-space compression that cuts relative communication time and cost near zero, weakening distance decay and intensifying financial and cultural flows."
+        },
+        {
+          "type": "example",
+          "prompt": "Classify each statement about New Orleans as site or situation: (1) low-lying alluvial delta soil below sea level; (2) position near the mouth of the Mississippi River linking Midwest grain barges to global ocean freighters.",
+          "answer": "(1) Site (internal physical terrain and elevation); (2) Situation (external relative connectivity to interior river markets and global sea trade).",
+          "steps": [
+            "Internal physical characteristics (soil, elevation, floodplains) = site.",
+            "Relative position along trade networks and waterways = situation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Unit 1 test (15 MC + 1 FR)",
+              "ref": "test:unit-1"
+            },
+            {
+              "label": "Review Unit 1 plan and objectives",
+              "ref": "unit:u1"
+            },
+            {
+              "label": "Continue to Unit 2 review",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

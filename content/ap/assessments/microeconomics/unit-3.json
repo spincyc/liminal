@@ -1,0 +1,588 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "unit-3",
+  "kind": "unit-test",
+  "unitId": "u3",
+  "title": "Unit 3 test: Production, Cost, and the Perfect Competition Model",
+  "author": "mic-units-author",
+  "directions": "This original practice unit test covers Unit 3 of the Course for AP® Microeconomics and reports raw points only. A four-function calculator is permitted on both sections; no formula sheet is provided. Label all side-by-side market and firm graphs completely and show every cost calculation.",
+  "figures": [
+    {
+      "id": "mic-u3-f1",
+      "alt": "Short-run cost curves for a precision bolt firm with Quantity Q from 0 to 10 on the horizontal axis and Cost/Price from $0 to $64 on the vertical axis. Rising MC intersects dashed AVC at its minimum (4, $16), solid ATC at its minimum (6, $30), and reaches (8, $56). At Q = 8, ATC is plotted at (8, $33).",
+      "caption": "Short-run cost curves for a price-taking bolt workshop"
+    },
+    {
+      "id": "mic-u3-f2",
+      "alt": "Long-run average total cost (LRATC) curve with Output from 0 to 1,000 units/month and Cost from $0 to $60/unit. The curve slopes downward from $50 down to $20 at 400 units (labeled Economies of scale), remains flat at $20 from 400 to 700 units (labeled Constant returns), and rises above $20 beyond 700 units (labeled Diseconomies of scale).",
+      "caption": "Long-run average total cost curve"
+    },
+    {
+      "id": "mic-u3-f3",
+      "alt": "Completed answer side-by-side perfect competition diagram for Organic Oats. Left panel shows market D and S_1 intersecting at (48, $28) and dashed shifted S_2 intersecting D at (100, $15). Right panel shows firm MC cutting ATC at minimum (6, $15), horizontal MR_1 at $28 intersecting MC at q = 8 with shaded SR Profit rectangle from $16.50 to $28, and dashed MR_2 shifted down to $15.",
+      "caption": "Answer model for Question 1: short-run profit and long-run entry to zero economic profit"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "mic-u3-s1",
+      "title": "Short-Run Bakery Production Schedule",
+      "text": "Questions 1 and 2 refer to the short-run daily production schedule below for an artisan bakery with fixed oven capacity.\n\n| Workers (L) | Total Product (loaves/day) |\n| --- | --- |\n| 0 | 0 |\n| 1 | 14 |\n| 2 | 34 |\n| 3 | 57 |\n| 4 | 74 |\n| 5 | 84 |\n| 6 | 80 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 15 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-u3-mc01",
+              "prompt": "With which worker does diminishing marginal returns begin at the bakery?",
+              "choices": [
+                "The 2nd worker",
+                "The 5th worker",
+                "The 3rd worker",
+                "The 4th worker",
+                "The 6th worker"
+              ],
+              "key": "D",
+              "rationale": "Marginal product equals ΔTP/ΔL: 14, 20, 23, 17, 10, and −4 loaves. Because marginal product first declines from 23 to 17 on the 4th worker, diminishing marginal returns begins with the 4th worker.",
+              "distractorNotes": {
+                "A": "Marginal product rises from 14 to 20 loaves with the 2nd worker, showing increasing marginal returns.",
+                "B": "Marginal product already dropped from 23 to 17 loaves on the 4th worker before falling further to 10 on the 5th.",
+                "C": "Marginal product reaches its peak of 23 loaves with the 3rd worker before beginning to fall.",
+                "E": "The 6th worker marks the onset of negative marginal returns (−4 loaves), whereas diminishing returns began earlier."
+              },
+              "topics": [
+                "MIC.3.PRODUCTION_DIMINISHING_RETURNS"
+              ],
+              "stimulusId": "mic-u3-s1"
+            },
+            {
+              "id": "mic-u3-mc02",
+              "prompt": "At the bakery, what is the average product of labor when 4 workers are hired?",
+              "choices": [
+                "18.5 loaves",
+                "19.0 loaves",
+                "23.0 loaves",
+                "37.0 loaves",
+                "74.0 loaves"
+              ],
+              "key": "A",
+              "rationale": "Average product of labor equals TP / L = 74 / 4 = 18.5 loaves per worker.",
+              "distractorNotes": {
+                "B": "The value 19.0 is the average product of 3 workers (57/3), not 4 workers.",
+                "C": "The value 23.0 is the peak marginal product attained by the 3rd worker rather than average product at L = 4.",
+                "D": "Dividing 74 loaves by 2 instead of 4 workers overstates average product by a factor of two.",
+                "E": "The value 74.0 is total product for all 4 workers combined before dividing by 4 workers."
+              },
+              "topics": [
+                "MIC.3.PRODUCTION_DIMINISHING_RETURNS"
+              ],
+              "stimulusId": "mic-u3-s1"
+            },
+            {
+              "id": "mic-u3-mc03",
+              "prompt": "In the short run, if marginal product of labor is positive yet strictly less than average product of labor, what must be happening to total product and average product as another worker is hired?",
+              "choices": [
+                "Total product is increasing, and average product is rising.",
+                "Total product is constant, and average product is rising.",
+                "Total product is increasing at a decreasing rate, and average product is falling.",
+                "Total product is decreasing, and average product is falling.",
+                "Total product is at its maximum, and average product is constant."
+              ],
+              "key": "C",
+              "rationale": "Because MP > 0, total product continues to rise (though more slowly when MP is declining). Because MP < AP, the additional worker produces less than the existing average, pulling AP downward.",
+              "distractorNotes": {
+                "A": "When marginal product lies below average product (MP < AP), the marginal worker pulls the average downward.",
+                "B": "Positive marginal product strictly increases total product, and MP < AP forces average product downward.",
+                "D": "Whenever marginal product is positive (MP > 0), hiring another worker still adds to total product.",
+                "E": "Total product peaks only when marginal product equals zero, not while MP remains positive."
+              },
+              "topics": [
+                "MIC.3.PRODUCTION_DIMINISHING_RETURNS"
+              ]
+            },
+            {
+              "id": "mic-u3-mc04",
+              "prompt": "A small bike-frame fabricator faces the short-run total cost schedule below.\n\n| Output (Q) | Total Cost ($) |\n| --- | --- |\n| 0 | $60 |\n| 1 | $85 |\n| 2 | $105 |\n| 3 | $130 |\n| 4 | $165 |\n| 5 | $215 |\n\nWhat are the average fixed cost (AFC) and marginal cost (MC) of the 4th bike frame?",
+              "choices": [
+                "AFC = $60.00 and MC = $35.00",
+                "AFC = $15.00 and MC = $50.00",
+                "AFC = $15.00 and MC = $35.00",
+                "AFC = $26.25 and MC = $35.00",
+                "AFC = $15.00 and MC = $41.25"
+              ],
+              "key": "C",
+              "rationale": "Total fixed cost equals TC(0) = $60, so AFC(4) = $60 / 4 = $15.00. Marginal cost of the 4th frame is TC(4) − TC(3) = $165 − $130 = $35.00.",
+              "distractorNotes": {
+                "A": "The figure $60.00 is total fixed cost before dividing by Q = 4 frames.",
+                "B": "The figure $50.00 is the marginal cost of the 5th bike frame ($215 − $165), not the 4th frame.",
+                "D": "The figure $26.25 is average variable cost ($105/4) rather than average fixed cost ($60/4).",
+                "E": "The figure $41.25 is average total cost ($165/4), not the marginal cost of producing the 4th frame ($165 − $130)."
+              },
+              "topics": [
+                "MIC.3.SHORT_RUN_COST_CURVES"
+              ]
+            },
+            {
+              "id": "mic-u3-mc05",
+              "prompt": "Why does the vertical distance between a firm's short-run average total cost (ATC) curve and its average variable cost (AVC) curve shrink continuously as output expands?",
+              "choices": [
+                "Long-run economies of scale eliminate fixed inputs whenever short-run plant production expands rapidly.",
+                "Marginal cost drops below average variable cost at high output levels, compressing both average curves.",
+                "Average variable cost rises faster than total cost once factory equipment becomes increasingly crowded.",
+                "The gap equals average fixed cost (FC/Q), which falls as output expands.",
+                "Total fixed costs decline steadily toward zero once workers pass the point of diminishing marginal returns."
+              ],
+              "key": "D",
+              "rationale": "Since TC = FC + VC, dividing by Q gives ATC = AFC + AVC, so ATC − AVC = AFC = FC/Q. Because FC is constant in the short run, AFC approaches zero as Q increases.",
+              "distractorNotes": {
+                "A": "In the short run, at least one input remains fixed; spreading fixed cost across more output reduces AFC.",
+                "B": "At high output levels, diminishing returns push MC above both AVC and ATC rather than below them.",
+                "C": "Because TC = FC + VC, ATC always lies above AVC by exactly AFC, regardless of how fast AVC rises.",
+                "E": "Total fixed cost stays constant at all short-run output levels; only fixed cost per unit declines."
+              },
+              "topics": [
+                "MIC.3.SHORT_RUN_COST_CURVES"
+              ]
+            },
+            {
+              "id": "mic-u3-mc06",
+              "prompt": "Refer to the short-run cost curves for the precision bolt firm. If the firm is a price taker, at what market prices are its short-run shutdown point and zero-economic-profit breakeven point?",
+              "choices": [
+                "Shutdown below $16; breakeven at $30",
+                "Shutdown below $30; breakeven at $56",
+                "Shutdown below $16; breakeven at $33",
+                "Shutdown below $12; breakeven at $30",
+                "Shutdown below $24; breakeven at $34"
+              ],
+              "key": "A",
+              "rationale": "A competitive firm shuts down in the short run when P < minimum AVC = $16 (at Q = 4) and breaks even with zero economic profit when P = minimum ATC = $30 (at Q = 6).",
+              "distractorNotes": {
+                "B": "At $30 the firm covers all costs and breaks even; shutting down occurs only below minimum AVC ($16).",
+                "C": "At Q = 8, ATC is $33, which is above the minimum ATC of $30 attained at Q = 6.",
+                "D": "Minimum AVC occurs where MC intersects AVC at (4, $16), not at $12.",
+                "E": "At Q = 4, ATC is $34 (above minimum ATC), and minimum AVC is $16 rather than $24."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN",
+                "MIC.3.SHORT_RUN_COST_CURVES"
+              ],
+              "figureIds": [
+                "mic-u3-f1"
+              ]
+            },
+            {
+              "id": "mic-u3-mc07",
+              "prompt": "Refer to the short-run cost curves for the precision bolt firm. If the competitive market price is $56 per unit, what is the firm's profit-maximizing output and maximum short-run economic profit?",
+              "choices": [
+                "8 units and an economic profit of $256",
+                "8 units and an economic profit of $184",
+                "8 units and an economic profit of $448",
+                "6 units and an economic profit of $156",
+                "6 units and an economic profit of $0"
+              ],
+              "key": "B",
+              "rationale": "Setting P = MC ($56 = MC) gives Q = 8 units. At Q = 8, ATC = $33, so economic profit = (P − ATC) × Q = ($56 − $33) × 8 = $23 × 8 = $184.",
+              "distractorNotes": {
+                "A": "Subtracting AVC ($24) from $56 gives ($32 × 8 = $256), which omits the $72 in fixed costs.",
+                "C": "The figure $448 is total revenue ($56 × 8) without subtracting total cost ($33 × 8 = $264).",
+                "D": "At Q = 6, MC is $30 < $56, so producing units 7 and 8 adds more to revenue than to cost.",
+                "E": "Zero profit occurs when price is $30, not when price is $56 above ATC."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ],
+              "figureIds": [
+                "mic-u3-f1"
+              ]
+            },
+            {
+              "id": "mic-u3-mc08",
+              "prompt": "Refer to the short-run cost curves for the precision bolt firm. If the competitive market price falls to $24 per unit, what is the firm's optimal short-run decision?",
+              "choices": [
+                "Produce 8 units because AVC equals $24 at Q = 8, preventing any variable operating loss.",
+                "Shut down immediately because $24 falls below minimum ATC ($30), creating an economic loss.",
+                "Operate at a short-run loss because $24 exceeds minimum AVC ($16).",
+                "Produce 6 units where ATC is minimized to keep per-unit losses as small as possible.",
+                "Raise its selling price to $30 so that total revenue covers minimum average total cost."
+              ],
+              "key": "C",
+              "rationale": "Because P = $24 lies strictly between minimum AVC ($16) and minimum ATC ($30), operating where MR = MC generates revenue that covers all variable cost plus part of fixed cost, yielding a smaller loss than shutting down.",
+              "distractorNotes": {
+                "A": "Profit maximization requires MR = MC; at Q = 8, MC is $56 >> $24, so units beyond where MC = $24 lose money.",
+                "B": "Shutting down sacrifices contribution margin whenever P > AVC_min, causing a larger loss equal to full fixed cost ($72).",
+                "D": "Minimizing average cost does not minimize total loss; the firm equates MR ($24) to MC on the rising portion of MC.",
+                "E": "A perfectly competitive price taker faces a horizontal demand curve and sells zero units if it raises price above market price."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ],
+              "figureIds": [
+                "mic-u3-f1"
+              ]
+            },
+            {
+              "id": "mic-u3-mc09",
+              "prompt": "Refer to the long-run average total cost (LRATC) curve. Over which output range does the firm experience economies of scale, and what is its minimum efficient scale?",
+              "choices": [
+                "Economies of scale occur from 0 to 400 units; minimum efficient scale is 400 units.",
+                "Economies of scale occur from 0 to 400 units; minimum efficient scale is 1,000 units.",
+                "Economies of scale occur from 700 to 1,000 units; minimum efficient scale is 700 units.",
+                "Economies of scale occur from 0 to 700 units; minimum efficient scale is 700 units.",
+                "Economies of scale occur from 400 to 700 units; minimum efficient scale is 700 units."
+              ],
+              "key": "A",
+              "rationale": "LRATC falls from 0 to 400 units (economies of scale) and first attains its lowest level of $20 at 400 units, which defines the minimum efficient scale (MES).",
+              "distractorNotes": {
+                "B": "At 1,000 units the plant suffers steep diseconomies of scale well above the $20 minimum LRATC.",
+                "C": "Beyond 700 units, LRATC rises with output, reflecting diseconomies of scale.",
+                "D": "Minimum efficient scale is the smallest output reaching minimum LRATC (400 units), not the largest output before costs rise.",
+                "E": "From 400 to 700 units, LRATC is flat at $20, representing constant returns to scale rather than economies of scale."
+              },
+              "topics": [
+                "MIC.3.LONG_RUN_ECONOMIES_OF_SCALE"
+              ],
+              "figureIds": [
+                "mic-u3-f2"
+              ]
+            },
+            {
+              "id": "mic-u3-mc10",
+              "prompt": "Which operational factor most directly causes diseconomies of scale when a manufacturing corporation grows beyond its efficient plant size?",
+              "choices": [
+                "Diminishing marginal returns from adding extra labor to a fixed-size factory building",
+                "Rising coordination, communication, and management bureaucracy costs across sprawling divisions",
+                "Bulk purchasing discounts negotiated with raw-material suppliers for high-volume orders",
+                "Greater specialization of labor along automated assembly lines as volume doubles",
+                "Spreading annual property taxes over a larger number of finished units each quarter"
+              ],
+              "key": "B",
+              "rationale": "In the long run all inputs are variable; diseconomies of scale arise when managerial coordination bottlenecks, slow information flows, and bureaucratic layers push LRATC upward.",
+              "distractorNotes": {
+                "A": "Diminishing marginal returns is a short-run phenomenon caused by a fixed input, whereas diseconomies of scale occur in the long run when all inputs vary.",
+                "C": "Bulk input discounts lower average cost as scale grows, generating economies of scale.",
+                "D": "Task specialization reduces per-unit cost and drives economies of scale, not diseconomies of scale.",
+                "E": "Spreading fixed overhead is a short-run AFC effect rather than long-run diseconomies of scale."
+              },
+              "topics": [
+                "MIC.3.LONG_RUN_ECONOMIES_OF_SCALE"
+              ]
+            },
+            {
+              "id": "mic-u3-mc11",
+              "prompt": "A perfectly competitive firm currently produces 500 units per day, where market price is $18, marginal cost is $14, and average variable cost is $11. Assuming MC is rising, by how much will the firm's daily economic profit change if it increases output to 501 units?",
+              "choices": [
+                "−$4",
+                "+$4",
+                "+$7",
+                "+$14",
+                "+$18"
+              ],
+              "key": "B",
+              "rationale": "For a competitive price taker, MR = P = $18. Adding one unit changes profit by MR − MC = $18 − $14 = +$4.",
+              "distractorNotes": {
+                "A": "Because marginal revenue ($18) exceeds marginal cost ($14), the 501st unit adds positively to profit.",
+                "C": "Using P − AVC ($18 − $11 = $7) confuses average variable cost with marginal cost ($14).",
+                "D": "The figure $14 is the extra cost of the 501st unit, not the net profit gain (MR − MC).",
+                "E": "The figure $18 is marginal revenue alone without subtracting the $14 marginal cost of producing the extra unit."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ]
+            },
+            {
+              "id": "mic-u3-mc12",
+              "prompt": "What defines a perfectly competitive firm's short-run supply curve?",
+              "choices": [
+                "The entire marginal cost curve from zero output upward, including prices below minimum AVC.",
+                "The portion of its marginal cost curve lying strictly above minimum average total cost.",
+                "The horizontal line equal to its minimum average variable cost at every market price.",
+                "The entire upward-sloping portion of its average total cost curve above the breakeven point.",
+                "The portion of its marginal cost curve lying on or above minimum average variable cost."
+              ],
+              "key": "E",
+              "rationale": "At any price P ≥ AVC_min, the firm chooses Q where P = MC; below AVC_min it sets Q = 0. Hence the short-run supply curve is the MC curve on or above minimum AVC.",
+              "distractorNotes": {
+                "A": "At any price strictly below minimum AVC, the firm shuts down and supplies zero output.",
+                "B": "Omitting the segment between min AVC and min ATC ignores prices where the firm profitably stays open to reduce short-run losses.",
+                "C": "Quantity supplied rises with price along MC above min AVC rather than remaining at a fixed price.",
+                "D": "A firm maximizes profit where P = MC, not P = ATC, and still supplies positive output between min AVC and min ATC."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN",
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mic-u3-mc13",
+              "prompt": "A constant-cost perfectly competitive industry is initially in long-run equilibrium. A permanent rise in consumer income increases market demand for this normal good. After complete long-run adjustment, how do the new market price, market quantity, and typical firm's output compare with their initial equilibrium values?",
+              "choices": [
+                "Market price stays permanently higher, market output is unchanged, and each firm produces larger output.",
+                "Market price falls below its initial level, market output rises, and each firm produces smaller output.",
+                "Market price returns to its initial level, market quantity returns to its initial level, and firms exit.",
+                "Market price stays permanently higher, market output rises, and each firm earns positive economic profit.",
+                "Price returns to its initial level, market output rises, and firm output is unchanged."
+              ],
+              "key": "E",
+              "rationale": "Short-run profits attract new firms, shifting industry supply rightward. In a constant-cost industry, input prices do not change, so entry continues until price falls back to original minimum ATC, leaving more firms, higher industry Q, and unchanged per-firm output.",
+              "distractorNotes": {
+                "A": "Only in the short run does price stay higher with existing firms producing more; long-run entry shifts market supply rightward.",
+                "B": "Entry stops once price reaches minimum ATC; in a constant-cost industry, minimum ATC does not fall below its original level.",
+                "C": "Higher demand permanently sustains a larger number of firms and a larger total industry output at the original price.",
+                "D": "Free entry in a constant-cost industry expands supply until price falls back to minimum ATC and economic profit returns to zero."
+              },
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mic-u3-mc14",
+              "prompt": "In long-run equilibrium of a perfectly competitive industry, which equality simultaneously demonstrates both productive efficiency and allocative efficiency?",
+              "choices": [
+                "P = MR > MC = ATC",
+                "P = AFC = minimum AVC",
+                "P = AVC < MC = ATC",
+                "P = MC = minimum ATC",
+                "MR = MC < P = ATC"
+              ],
+              "key": "D",
+              "rationale": "In competitive long-run equilibrium, P = MC satisfies allocative efficiency (marginal benefit equals marginal cost), while P = minimum ATC satisfies productive efficiency (output produced at lowest possible unit cost).",
+              "distractorNotes": {
+                "A": "Whenever P > MC, output is inefficiently low (allocative inefficiency), and price takers always have P = MR = MC.",
+                "B": "Firms do not equate price to AFC or minimum AVC in long-run equilibrium; they cover full minimum ATC.",
+                "C": "In long-run equilibrium, firms cannot sustain losses where P = AVC < ATC; exit raises price to minimum ATC.",
+                "E": "MR < P occurs under market power (monopoly or monopolistic competition), not perfect competition."
+              },
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mic-u3-mc15",
+              "prompt": "Suppose a perfectly competitive firm operates in an increasing-cost industry currently in long-run equilibrium. If market demand drops permanently, how does the new long-run equilibrium price compare with the initial long-run price?",
+              "choices": [
+                "It remains permanently below minimum AVC as remaining firms continue absorbing ongoing losses.",
+                "It equals the initial price because free exit always restores the exact same minimum ATC.",
+                "It is indeterminate because entry and exit occur simultaneously in an increasing-cost market.",
+                "It is higher than the initial price because fewer firms remain to supply the shrinking market.",
+                "It is lower because exiting firms reduce industry input demand and lower input costs."
+              ],
+              "key": "E",
+              "rationale": "In an increasing-cost industry, industry contraction lowers demand for specialized inputs, reducing input prices and shifting every remaining firm's ATC curve downward. Thus zero-profit long-run equilibrium occurs at a lower price than before.",
+              "distractorNotes": {
+                "A": "Firms never remain in an industry permanently at a loss; exit restores zero economic profit at the new minimum ATC.",
+                "B": "Unchanged long-run price occurs only in a constant-cost industry, not an increasing-cost industry.",
+                "C": "Short-run losses trigger net exit only; with falling input prices, the direction of the new long-run price is determinately lower.",
+                "D": "Although exit raises price above the short-run trough, falling input costs lower minimum ATC below the initial long-run price."
+              },
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 45,
+          "calculator": "four-function",
+          "directions": "Answer both questions (1 Long question worth 10 raw points, 1 Short question worth 5 raw points). Show all calculations and label side-by-side diagrams completely.",
+          "items": [
+            {
+              "id": "mic-u3-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG",
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ],
+              "prompt": "The market for organic oats is perfectly competitive, constant-cost, and currently in short-run equilibrium at a price of $28 per bushel. At $28, a typical farm maximizes profit by producing 8,000 bushels (labeled q = 8 in thousands) at an average total cost of $16.50 per bushel. The farm's minimum average total cost is $15 per bushel at q = 6 (6,000 bushels).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw correctly labeled side-by-side graphs for the organic oats market and a typical farm. On your graphs, show: (i) initial market equilibrium price P_1 = $28 and quantity Q_1, (ii) the farm's demand/marginal revenue curve MR_1, marginal cost MC, and average total cost ATC, (iii) the farm's profit-maximizing output q_1 = 8, and (iv) the shaded area representing the farm's short-run economic profit.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws the market graph with downward-sloping D, upward-sloping S_1, and equilibrium labeled at P_1 = $28 and Q_1."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws the firm graph with horizontal D = MR_1 = $28 linked from the market, rising MC intersecting ATC at its minimum ($15 at q = 6), and profit-maximizing output q_1 = 8 where MR_1 = MC."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Correctly shades the short-run economic profit rectangle between P_1 = $28 and ATC(8) = $16.50 from q = 0 to q = 8."
+                    }
+                  ],
+                  "answer": "Side-by-side market (D, S_1 intersecting at P_1 = $28) and typical firm (horizontal MR_1 = $28, MC passing through minimum ATC at (6, $15) and hitting $28 at q = 8, shaded profit rectangle from $16.50 to $28 across q = 0 to 8; see answer figure).",
+                  "steps": [
+                    "Draw market D and S_1 intersecting at P_1 = $28, Q_1.",
+                    "Extend horizontal dashed line from $28 to firm graph as D_1 = MR_1 = AR = P.",
+                    "Plot MC cutting ATC at minimum (6, $15) and intersecting MR_1 at q_1 = 8; shade rectangle from ATC = $16.50 up to $28."
+                  ],
+                  "answerFigureIds": [
+                    "mic-u3-f3"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate the typical farm's short-run economic profit (in dollars) at P_1 = $28, showing your work.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates total economic profit as ($28 − $16.50) × 8,000 = $92,000 (or $92 thousand)."
+                    }
+                  ],
+                  "answer": "Economic profit = ($28.00 − $16.50) × 8,000 = $11.50 × 8,000 = $92,000.",
+                  "steps": [
+                    "Profit per bushel = P − ATC = $28.00 − $16.50 = $11.50.",
+                    "Multiply by 8,000 bushels: $11.50 × 8,000 = $92,000."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the organic oats industry adjusts from this short-run equilibrium to long-run equilibrium, and show the long-run transition on your side-by-side graphs (labeling S_2, Q_2, P_2, MR_2, and q_2).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that positive economic profit attracts new firms to enter the market, shifting market supply rightward from S_1 to S_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows market price falling from $28 to P_2 = $15 and market quantity rising from Q_1 to Q_2 on the market graph."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows the firm's horizontal MR curve shifting down from MR_1 to MR_2 = $15, tangent to minimum ATC at q_2 = 6 (6,000 bushels)."
+                    }
+                  ],
+                  "answer": "Positive economic profit induces new farms to enter, shifting market supply right from S_1 to S_2. Market quantity rises to Q_2 and price falls to P_2 = $15. On the firm graph, MR shifts down to MR_2 = $15, reducing each farm's output to q_2 = 6,000 bushels where P = MC = min ATC and economic profit equals $0.",
+                  "steps": [
+                    "Entry shifts market supply rightward (S_1 → S_2), lowering P to $15 and expanding industry Q.",
+                    "Firm MR drops to $15, intersecting MC at minimum ATC (q_2 = 6,000 bushels).",
+                    "Economic profit falls to $0, ending further entry."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "In the new long-run equilibrium at P_2 = $15, state what happens to each of the following compared with the initial short-run equilibrium: (i) the number of farms in the industry, (ii) total market output, and (iii) whether the industry is productively and allocatively efficient. Explain part (iii).",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that both the number of farms and total market output increase."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the industry achieves productive efficiency because each farm produces at minimum ATC ($15)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the industry achieves allocative efficiency because P = MC ($15 = $15), equating marginal social benefit to marginal social cost."
+                    }
+                  ],
+                  "answer": "(i) The number of farms increases due to entry. (ii) Total market output increases (even though each individual farm shrinks from 8,000 to 6,000 bushels). (iii) The industry is both productively efficient (P = minimum ATC = $15) and allocatively efficient (P = MC = $15).",
+                  "steps": [
+                    "Entry increases firm count and shifts supply right, increasing total market output.",
+                    "At P = $15, firms operate at minimum ATC (productive efficiency) and P = MC (allocative efficiency)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-u3-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.3.SHORT_RUN_COST_CURVES",
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ],
+              "prompt": "A competitive ceramic tile workshop operates with the following short-run variable cost schedule and fixed cost of $40 per day:\n\n| Output (boxes/day) | Fixed Cost ($) | Variable Cost ($) |\n| --- | --- | --- |\n| 0 | $40 | $0 |\n| 1 | $40 | $20 |\n| 2 | $40 | $34 |\n| 3 | $40 | $54 |\n| 4 | $40 | $84 |\n| 5 | $40 | $125 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Total Cost (TC), Marginal Cost (MC), Average Variable Cost (AVC), and Average Total Cost (ATC) for Q = 4 boxes.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates TC(4) = $124 and MC(4) = $124 − $94 = $30."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates AVC(4) = $84 / 4 = $21 and ATC(4) = $124 / 4 = $31."
+                    }
+                  ],
+                  "answer": "At Q = 4: TC = $124, MC = $30, AVC = $21, and ATC = $31.",
+                  "steps": [
+                    "TC(3) = $40 + $54 = $94; TC(4) = $40 + $84 = $124.",
+                    "MC(4) = TC(4) − TC(3) = $124 − $94 = $30.",
+                    "AVC(4) = $84 / 4 = $21; ATC(4) = $124 / 4 = $31."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "If the competitive market price of ceramic tiles is $35 per box, find the workshop's profit-maximizing daily output and economic profit. Show your reasoning using marginal analysis.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies optimal output as 4 boxes because MC(4) = $30 ≤ $35 while MC(5) = $41 > $35."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates economic profit as (4 × $35) − $124 = $140 − $124 = $16."
+                    }
+                  ],
+                  "answer": "Optimal output is 4 boxes (MC = $30 ≤ $35, whereas the 5th box has MC = $41 > $35). Economic profit = $140 − $124 = $16 per day.",
+                  "steps": [
+                    "Compare P = MR = $35 against MC: MC = [20, 14, 20, 30, 41].",
+                    "Produce up to Q = 4 since $35 ≥ $30, but skip Q = 5 since $35 < $41.",
+                    "Profit = TR − TC = (4 × $35) − $124 = $16."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "If the market price drops to $16 per box, should the workshop produce or shut down in the short run? Justify your answer numerically.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States the workshop should shut down (Q = 0) because $16 is below minimum AVC ($17 at Q = 2), so shutting down limits loss to $40 (FC) rather than losing at least $42 by operating."
+                    }
+                  ],
+                  "answer": "Shut down (Q = 0). The lowest AVC is $17 (at Q = 2: $34/2). Because $16 < $17, every positive output level loses more than fixed cost (e.g., Q = 2 loses $74 − $32 = $42 > $40).",
+                  "steps": [
+                    "Compute AVC across Q = 1..5: $20, $17, $18, $21, $25 → minimum AVC is $17.",
+                    "Since P = $16 < $17, shutting down loses $40 (FC), strictly less than operating."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

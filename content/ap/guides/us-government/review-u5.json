@@ -1,0 +1,215 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Political Participation",
+  "author": "usgov-review-author",
+  "summary": "Retrieval-first review of AP® U.S. Government Unit 5 (20–27% exam weight): suffrage amendments, voting-behavior models and turnout barriers, political parties and realignments, interest groups and free-rider obstacles, Electoral College and campaign finance (Citizens United), and modern media polarization.",
+  "minutes": 50,
+  "figures": [
+    {
+      "id": "usgov-review-u5-g1",
+      "alt": "Grouped bar chart of simulated eligible-voter turnout by age cohort comparing presidential versus midterm elections: Ages 18–29 (50% presidential, 28% midterm), Ages 30–44 (62%, 42%), Ages 45–64 (70%, 54%), and Ages 65+ (74%, 64%).",
+      "caption": "Simulated voter turnout across age cohorts in presidential versus midterm elections."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 5 accounts for 20–27% of Section I and anchors many Quantitative Analysis and Argument Essay prompts. Answer all six checks cold before reading the summary."
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Match the 15th, 17th, 19th, 23rd, 24th, and 26th Amendments to the exact expansion of voting rights each enacted, and define all four voting-behavior models (rational-choice, retrospective, prospective, party-line).",
+          "hint": "Recall race, direct Senate, women, D.C. electors, poll taxes, and age 18; then self-interest, past track record, future promises, and partisan cue.",
+          "answer": "Amendments: 15th (race/color suffrage), 17th (direct election of U.S. Senators), 19th (women's suffrage), 23rd (3 Electoral College votes for D.C.), 24th (banned federal poll taxes), 26th (voting age lowered to 18). Models: rational-choice (voting in personal self-interest), retrospective (judging incumbents on recent track record), prospective (judging future platform promises), party-line (voting consistently by partisan identity).",
+          "steps": [
+            "Drill all six amendment numbers in chronological order (15, 17, 19, 23, 24, 26).",
+            "Contrast retrospective (past results) with prospective (future promises)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "Explain why the United States sustains a durable two-party system (structural barriers to third parties) and contrast party realignment with party dealignment.",
+          "hint": "Think single-member winner-take-all districts (Duverger's Law), Electoral College, and major-party co-optation.",
+          "answer": "Single-member, winner-take-all plurality districts and winner-take-all state Electoral College rules award zero seats to second- or third-place finishers, discouraging strategic voting and donations for third parties (plus ballot-access hurdles and major-party co-optation of third-party issues). Party realignment is a lasting shift in demographic coalitions backing the two major parties; party dealignment is a rise in voters identifying as independents detached from both parties.",
+          "steps": [
+            "Link winner-take-all single-member districts directly to two-party dominance."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Define the free-rider problem faced by public-interest groups, name two tactics groups use to overcome it or influence courts/Congress, and explain why elite critics say pluralism is unequal.",
+          "hint": "Think selective member benefits, amicus briefs, inside vs. outside lobbying, and corporate resource advantages.",
+          "answer": "The free-rider problem arises when people enjoy non-excludable public goods (like clean air) without paying dues; groups counter it by offering selective material benefits (discounts, publications) exclusively to paying members. Groups influence policy through inside lobbying, grassroots outside mobilization, campaign PACs, and test-case litigation / amicus curiae briefs. Critics argue wealthy corporate and trade groups face fewer collective-action hurdles and buy vastly greater full-time lobbying access than ordinary citizens.",
+          "steps": [
+            "Free-rider obstacle -> selective material benefits.",
+            "Inside lobbying (committees/agencies) + outside mobilization + judicial amicus briefs."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "State the exact constitutional holding of Citizens United v. FEC (2010), distinguish traditional PACs from Super PACs, and explain why winner-take-all Electoral College rules concentrate presidential campaigns in swing states.",
+          "hint": "Recall First Amendment independent expenditures, contribution caps vs. non-coordination, and 270 electoral votes.",
+          "answer": "Citizens United v. FEC (2010) held that independent political spending by corporations and unions is protected First Amendment speech, striking down BCRA bans on independent electioneering ads. Traditional PACs face strict contribution limits ($5,000 per candidate per election) and donate directly to candidates; Super PACs raise and spend unlimited sums strictly independently without coordinating with candidates. Under winner-take-all Electoral College rules (48 states; 270 needed to win), extra votes in Safe states add zero electors, steering campaigns intensely toward narrow Swing states.",
+          "steps": [
+            "Never say Citizens United legalized unlimited DIRECT corporate donations to candidates—it protected INDEPENDENT expenditures!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 5 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "usgov-review-u5-c5",
+          "see": "worked-examples",
+          "prompt": "Using the voter-turnout chart in the summary below (or from memory of typical U.S. turnout patterns), explain TWO reasons why midterm turnout among 18–29-year-olds drops far below presidential turnout and stays far below voters aged 65+.",
+          "hint": "Consider election salience/media attention, registration/mobility barriers, and political efficacy.",
+          "answer": "First, midterm elections receive far less national broadcast media attention and lack a top-of-the-ticket presidential race, disproportionately losing lower-habit young voters (dropping 22 points from 50% to 28% in the simulated dataset). Second, young adults move frequently for school or early jobs—forcing repeated re-registration—and hold lower habitual civic engagement than older 65+ citizens (74% presidential, 64% midterm) who are settled homeowners with high stakes in Medicare and Social Security.",
+          "steps": [
+            "Contrast presidential vs. midterm salience.",
+            "Connect youth mobility/registration friction vs. senior stability and entitlement stakes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "usgov-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "Contrast the news media's watchdog/agenda-setting functions with horse-race journalism and ideological selective exposure in modern digital ecosystems.",
+          "hint": "Separate holding officeholders accountable from poll scorecards and partisan echo chambers.",
+          "answer": "In its watchdog and agenda-setting roles, investigative journalism uncovers misconduct and spotlights neglected policy crises for voters and lawmakers. By contrast, horse-race journalism treats elections like sporting contests (polling margins and fundraising totals over substance), while fragmented cable channels and algorithmic social-media feeds fuel selective exposure—reinforcing partisan echo chambers and lowering cross-party civic trust.",
+          "steps": [
+            "Watchdog/agenda setting = civic accountability; horse-race + selective exposure = shallower substance and deeper polarization."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Linkage institutions, campaigns, and turnout reference",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Comparing the four linkage institutions connecting citizens to federal policymaking.",
+          "head": [
+            "Linkage institution",
+            "Core function",
+            "Key AP® exam mechanism / trend"
+          ],
+          "rows": [
+            [
+              "Political Parties",
+              "Recruit/nominate candidates on the ballot, organize Congress, mobilize voters",
+              "Candidate-centered primaries weakened bosses; geographic sorting deepened partisan loyalty"
+            ],
+            [
+              "Interest Groups",
+              "Represent focused policy/economic aims via lobbying, PACs, and courts",
+              "Free-rider problem, inside vs. outside lobbying, iron triangles, amicus curiae briefs"
+            ],
+            [
+              "Elections & Campaigns",
+              "Translate citizen votes into officeholders via primaries and general elections",
+              "Incumbency advantage (>90% House), winner-take-all Electoral College (270), Citizens United Super PACs"
+            ],
+            [
+              "News & Digital Media",
+              "Inform citizens, act as watchdog, and set the national policy agenda",
+              "Horse-race coverage, framing, repeal of Fairness Doctrine, ideological echo chambers & microtargeting"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "usgov-review-u5-g1"
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 5 traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing that Citizens United v. FEC (2010) allows corporations to write unlimited checks directly into a presidential candidate's campaign account.",
+          "fix": "Direct corporate treasury donations to federal candidates remain ILLEGAL, and individual/PAC hard-money caps remain intact. Citizens United lifted caps strictly on INDEPENDENT expenditures (Super PACs) that do not coordinate with campaigns."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing open primaries (any registered voter may choose either party's primary ballot) with closed primaries (restricted solely to pre-registered party members).",
+          "fix": "Closed = registered party members only (lower turnout, stronger party gatekeeping). Open = any registered voter picks one party ballot on primary day (higher turnout, risk of crossover voting)."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence explaining incumbency advantage cleanly:",
+          "text": "House incumbents routinely win reelection at rates above 90% because constituent casework, high name recognition, safer redistricted maps, and superior PAC fundraising deter strong challengers from entering the race."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 5 analysis",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In the age-turnout bar chart above, calculate the percentage-point drop from presidential to midterm elections for Ages 18–29 versus Ages 65+, and state what this reveals about midterm electorate age skew.",
+          "answer": "Ages 18–29 drop 22 percentage points (50% to 28%), more than double the 10 percentage-point drop among Ages 65+ (74% to 64%), causing midterm electorates to skew significantly older than presidential electorates.",
+          "steps": [
+            "18–29 drop: 50% − 28% = 22 percentage points.",
+            "65+ drop: 74% − 64% = 10 percentage points.",
+            "Gap widens from 24 points (74 − 50) in presidential years to 36 points (64 − 28) in midterms."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 5 course plan",
+              "ref": "unit:u5"
+            },
+            {
+              "label": "Take Unit 5 test",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Argument Essay workshop",
+              "ref": "test:fr-argument-essay"
+            },
+            {
+              "label": "Mixed set 4 (20 MC)",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

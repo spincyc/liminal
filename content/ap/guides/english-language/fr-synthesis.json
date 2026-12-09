@@ -1,0 +1,171 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "fr-synthesis",
+  "kind": "fr-archetype",
+  "title": "Synthesis Essay (Q1): putting sources in conversation",
+  "author": "elang-fr-author",
+  "summary": "How to earn every point on Question 1 (Synthesis Essay) of the AP® English Language Exam: executing the 15-minute reading and source-clustering protocol, writing a defensible position thesis, integrating at least three sources (including quantitative charts) in conversation rather than summary, and self-scoring honestly against the 6-point rubric.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elang-fr-synthesis-g1",
+      "alt": "Side-by-side comparison diagram. Left panel labeled Trap: Source-by-Source Summary shows three stacked boxes (Body 1 Summarize Source A, Body 2 Summarize Source B, Body 3 Summarize Source C) with note that sources drive the essay and cap Row B low. Right panel labeled Strong: Claim-Driven Synthesis shows Claim 1 corroborating Source A and Source F chart, leading to Claim 2 conceding Source B and qualifying with Source D, anchored by Your Thesis Controls Every Paragraph.",
+      "caption": "Organize Synthesis paragraphs by YOUR claims, bringing two or more sources into conversation inside each body paragraph."
+    }
+  ],
+  "sections": [
+    {
+      "id": "task-and-rubric",
+      "title": "What Q1 asks and how the 6-point rubric scores it",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "College Board's AP® English Language exam pages (checked 2026-12-09) open Section II with a 15-minute reading period followed by 120 minutes of writing across three essays (no calculator or external reference sheet). Question 1 (Synthesis) supplies six short sources—typically five written excerpts and at least one visual chart, graph, or table—and asks you to develop a defensible position on a public, civic, or cultural issue using at least three sources. Liminal paces Synthesis at 55 minutes total (15 reading plus 40 writing) and scores it on six atomic 1-point rubric criteria. All Liminal rubrics are for self- or teacher-guided practice only, are not scored by official College Board readers, and produce raw practice points with no score conversion."
+        },
+        {
+          "type": "figure",
+          "id": "elang-fr-synthesis-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Liminal 6-point self-scoring rubric for Question 1 (Synthesis Essay).",
+          "head": [
+            "Rubric row",
+            "Points",
+            "Target standard",
+            "Common shortfall"
+          ],
+          "rows": [
+            [
+              "Row A: Thesis",
+              "1 pt",
+              "Takes a defensible, specific position on the prompt's issue that establishes a clear line of reasoning",
+              "Summarizes the debate ('there are many factors to consider') without taking a stance"
+            ],
+            [
+              "Row B1–B4: Evidence & Commentary",
+              "4 pts (0–4)",
+              "Integrates specific, accurate evidence from at least 3 sources (often 4) in genuine conversation, explaining consistently how each source supports, qualifies, or complicates your claim",
+              "Uses fewer than 3 sources (caps Row B at 2), summarizes one source per paragraph, or misreads a chart's axis/unit"
+            ],
+            [
+              "Row C: Sophistication",
+              "1 pt",
+              "Sustains complexity throughout: examines tensions among sources, weighs stakeholder trade-offs, situates the issue in wider civic context, or writes with vivid rhetorical control",
+              "Adds one broad closing sentence without engaging genuine tensions inside body paragraphs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fifteen-minute-protocol",
+      "title": "The 15-minute reading and clustering protocol",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 1–2: Read the prompt's exact assignment sentence twice and underline the decision or factors you must evaluate (for example, 'develop a position on what factors municipal leaders should prioritize...').",
+            "Minutes 3–12: Read Sources A through F actively (about 90 seconds per source). Write a 4-word stance tag and stakeholder label at the top of each source (for example, 'A: pro-access / riders', 'B: fiscal risk / budget', 'F: chart — digital budget gap').",
+            "Minutes 13–14: Cluster sources by CLAIM, not by side. Ask which two sources agree for different reasons and which two sources clash over a crucial assumption.",
+            "Minute 15: Lock your qualified thesis and a 3-bullet paragraph outline ensuring at least 3—ideally 4—distinct sources appear in conversation."
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Treat visual and quantitative sources as evidence to interrogate, not decorate",
+          "text": "Check the title, y-axis scale, units, sample scope, and date of every chart or table. Strong Synthesis writers pair quantitative figures from Source F directly against qualitative claims from written sources to confirm or expose exaggerations.",
+          "conditions": [
+            "Cite exact numbers with units ('22% in 2016 to 58% in 2025') rather than vague words like 'went up a lot'.",
+            "Watch for denominator illusions (such as a 14% drop in one tiny budget category producing less than 2% total savings)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models-traps-example",
+      "title": "Model wording, traps, and worked example",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Model Synthesis body paragraph putting two written sources and a visual data source into direct conversation on municipal libraries.",
+          "text": "Expanding digital lending meets undeniable equity needs for rural and shift-working residents who cannot visit branches during daytime hours (Source C), yet treating e-books as a straight cost-saving substitute for print misunderstands publisher licensing economics. Unlike print volumes owned permanently after a single purchase, metered e-book licenses cost three to five times more and expire after roughly two years or 26 checkouts (Source B). Survey data across 120 municipal systems confirm the resulting squeeze: by 2025, e-book licensing consumed 58% of acquisition budgets while accounting for only 44% of checkouts (Source F). Without legislative reform of digital licensing or capped digital allocations, libraries risk hollowing out both their permanent archives (Source E) and the non-commercial physical spaces that Anchor civic life (Source A)."
+        },
+        {
+          "type": "trap",
+          "text": "Dropping whole-sentence block quotes from Sources A, B, and C without embedding them into your own syntax or commenting on their stakes.",
+          "fix": "Integrate short 4-to-10-word phrases or concise accurate paraphrases cleanly inside your own sentences, cite '(Source B)', and follow immediately with 2 to 3 sentences explaining the logical implication."
+        },
+        {
+          "type": "trap",
+          "text": "Citing only two sources because time ran short on paragraph 3.",
+          "fix": "Always map at least four sources in your 15-minute plan so that even if your final paragraph is compressed, you have already integrated three or more sources cleanly."
+        },
+        {
+          "type": "example",
+          "prompt": "A Synthesis prompt asks whether cities should mandate free-fare public buses. Source A cites a 34% boarding surge in a zero-fare pilot; Source B warns about losing farebox revenue during recessions; Source D argues car commuters need reliable 10-minute bus frequency more than zero fares; Source F shows zero-fare pilots shifted only 5–6% of car drivers compared with 15–17% in frequency-upgrade cities. Draft a defensible thesis and a 2-paragraph source cluster plan.",
+          "answer": "Thesis: Although eliminating bus fares delivers immediate relief to transit-dependent households, mid-sized cities should prioritize funding frequent, reliable bus corridors over universal zero fares—reserving targeted fare waivers for low-income riders—because service frequency rather than ticket price drives car commuters out of private vehicles. Plan: Body 1 (Equity vs. Mode Shift: pair Sources A and F to show why raw boarding gains differ from car-commuter shift, corroborated by Source D); Body 2 (Fiscal Resilience & Targeted Alternative: concede Source B's revenue volatility and synthesize a targeted low-income pass rather than blanket zero fares).",
+          "steps": [
+            "Identify the central tension across sources: access/equity vs. mode-shift effectiveness and fiscal durability.",
+            "Group Sources A, D, and F inside Body 1 so sources actively test each other instead of sitting in isolated summaries.",
+            "Resolve the tension via a concrete qualified policy claim rather than sitting neutrally between sides."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-checks",
+      "title": "Workshop self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "elang-fr-synthesis-c1",
+          "see": "task-and-rubric",
+          "prompt": "A student writes a Synthesis essay with a sharp, nuanced thesis and insightful analysis of Source A and Source F, but never cites a third source. What is the maximum Row B score this essay can reasonably earn under AP® Synthesis standards?",
+          "hint": "Recall the minimum source-count threshold required across Row B for Synthesis.",
+          "answer": "At most 2 of 4 points in Row B. Even persuasive commentary caps at 2 points when an essay synthesizes fewer than three distinct sources.",
+          "steps": [
+            "AP® Synthesis explicitly requires integrating evidence from at least three of the six provided sources.",
+            "Always check off source letters (A, B, C, D, E, F) on your scratch sheet as you draft."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-fr-synthesis-c2",
+          "see": "fifteen-minute-protocol",
+          "prompt": "Source C (an agricultural cooperative newsletter) argues that dealer-only tractor software locks delay planting during tight weather windows, while Source B (a technology security council) warns that unrestricted firmware access risks safety tampering. Write one single sentence that puts Source C and Source B into productive conversation.",
+          "hint": "Subordinate one stakeholder's concern while pivoting to how the other's constraint reframes the solution.",
+          "answer": "While manufacturers reasonably worry that unrestricted firmware access could expose vehicle controls to unsafe tampering (Source B), locking routine diagnostic resets behind dealer monopolies inflicts severe harvest-window delays on farmers that standardized, audited repair portals could prevent without sacrificing safety (Source C).",
+          "steps": [
+            "Name each source's underlying stakeholder interest rather than treating either as absolute truth.",
+            "Propose a synthesis bridge ('audited repair portals') that resolves the collision between both sources."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Synthesis Essay workshop set (2 timed prompts)",
+              "ref": "test:fr-synthesis"
+            },
+            {
+              "label": "Synthesis Essay workshop answer key & rubrics",
+              "ref": "key:fr-synthesis"
+            },
+            {
+              "label": "Rhetorical choices and 6-point essay rubrics",
+              "ref": "guide:rhetorical-choices-and-rubrics"
+            },
+            {
+              "label": "Unit 2 review: Claims and Evidence",
+              "ref": "guide:review-u2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

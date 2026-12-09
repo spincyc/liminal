@@ -1,0 +1,520 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: The Global Tapestry (c. 1200–1450)",
+  "author": "wh-unit-author",
+  "directions": "Unit 1 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u1-f1",
+      "alt": "Four-panel schematic comparing Song China civil bureaucracy, Inca mit'a labor administration, Mexica tribute governance, and Western European manorial feudalism from c. 1200 to 1450.",
+      "caption": "Comparative administrative, ideological, and agricultural foundations across four regions (c. 1200–1450)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u1-s1",
+      "title": "Adapted Historical Primary-Source Summary: Zhu Xi on Neo-Confucian Learning (Song Dynasty, late 12th century)",
+      "text": "Context: The Song dynasty scholar Zhu Xi compiled commentaries on the Four Books that later became the standard curriculum for China's civil service examinations.\n\n\"To investigate the principle of things is to cultivate oneself first, then regulate the family, order the state, and bring harmony to all under Heaven. Rulers and ministers, parents and children, elder and younger must each fulfill their proper moral duties, while magistrates selected through classical scholarship govern the provinces rather than hereditary warlords.\""
+    },
+    {
+      "id": "wh-u1-s2",
+      "title": "Adapted Historical Primary-Source Summary: Baghdad Madrasas and Scientific Patronage (Late Abbasid & Post-Abbasid Era, c. 1200–1300)",
+      "text": "Context: Even as direct political control fragmented across the Abbasid Caliphate into regional Turkic sultanates such as the Seljuks and Mamluks, endowed Islamic colleges (madrasas) and libraries sustained scholarship across Dar al-Islam.\n\n\"In cities from Cairo and Damascus to Nishapur and Cordoba, endowments funded teachers of jurisprudence, astronomy, optics, and medicine. Scholars translated Greek mathematical treatises into Arabic, refined surgical manuals, and debated philosophy alongside Quranic commentary, drawing students across thousands of miles.\""
+    },
+    {
+      "id": "wh-u1-s3",
+      "title": "Adapted Historical Primary-Source Summary: Khmer Temple Inscriptions and Bhakti Poetry (South & Southeast Asia, c. 1200–1400)",
+      "text": "Context: Across South and Southeast Asia, rulers and devotional communities adapted Hindu, Buddhist, and Islamic traditions to local social conditions.\n\n\"At Angkor, monarchs constructed vast stone temple-reservoir complexes honoring Vishnu and later the Buddha to display cosmic legitimacy and manage monsoon rice irrigation. Meanwhile, across northern and southern India, vernacular Bhakti poets composed hymns praising direct personal devotion to the divine regardless of ritual birth rank.\""
+    },
+    {
+      "id": "wh-u1-s4",
+      "title": "Public-Domain Excerpt: Samuel Lee's Translation (1829) of Ibn Battuta on Mali (c. 1352)",
+      "text": "Context: Moroccan jurist Ibn Battuta visited the West African Empire of Mali during the reign of Mansa Sulayman and observed court justice, safety along caravan highways, and Islamic learning.\n\n\"Among their good qualities is the small amount of injustice amongst them, for of all people the inhabitants of this kingdom are the furthest from it. Their sultan does not pardon anyone in any matter connected with injustice. Another good quality is the complete security in their country: neither traveler nor inhabitant has anything to fear from robbers or men of violence. They are also diligent in observing Friday prayers and teaching their children the Quran.\""
+    },
+    {
+      "id": "wh-u1-s5",
+      "title": "Comparative State-Building Foundations Across Four Regions (c. 1200–1450)",
+      "text": "Study the four-panel schematic diagram comparing administrative authority, ideology, labor systems, and agriculture across Song China, the Inca Empire, the Mexica Empire, and Western Europe.",
+      "figureIds": [
+        "wh-u1-f1"
+      ]
+    },
+    {
+      "id": "wh-u1-s6",
+      "title": "Liminal Practice Secondary Source: Comparative State Consolidation (c. 1200–1450)",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Historians studying the thirteenth and fourteenth centuries emphasize that agrarian states did not follow one single blueprint for centralization. While imperial dynasties in East Asia expanded meritocratic exam bureaucracies anchored in commercial taxation, rulers in the Andes and Mesoamerica mobilized imperial infrastructure through reciprocal labor levies and tributary networks, and monarchs in Western Europe bargained cautiously with landed nobles and church hierarchies.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u1-mc01",
+              "prompt": "How did the Song dynasty use the Neo-Confucian principles summarized in the excerpt to strengthen state governance?",
+              "choices": [
+                "By replacing patriarchal families with village communes",
+                "By recruiting a loyal scholar-gentry bureaucracy through Neo-Confucian civil service exams",
+                "By restricting maritime commerce and abandoning southern internal canals",
+                "By delegating imperial taxation to autonomous hereditary military fiefs"
+              ],
+              "key": "B",
+              "rationale": "Song rulers expanded the imperial civil service examination grounded in Neo-Confucian classics to create a loyal scholar-gentry bureaucracy independent of aristocratic military clans.",
+              "distractorNotes": {
+                "A": "Neo-Confucianism reinforced filial piety and social hierarchy rather than egalitarian communes.",
+                "C": "Song China actively expanded the Grand Canal, paper money, and thriving maritime trade.",
+                "D": "Song emperors deliberately curbed military warlords rather than granting autonomous hereditary fiefs."
+              },
+              "topics": [
+                "WH.1.EAST_ASIA_SONG_STATE"
+              ],
+              "stimulusId": "wh-u1-s1"
+            },
+            {
+              "id": "wh-u1-mc02",
+              "prompt": "Which agricultural innovation most directly enabled Song China's demographic surge and rapid urbanization during this period?",
+              "choices": [
+                "European three-field rye rotation from Italy",
+                "High-altitude Andean potato cultivation carried across the Pacific Ocean",
+                "Fast-ripening, drought-resistant Champa rice imported from Vietnam",
+                "Mechanized steam-powered threshing machines installed along the Yellow River"
+              ],
+              "key": "C",
+              "rationale": "Drought-resistant, fast-ripening Champa rice allowed Chinese farmers in the Yangzi basin to harvest two crops per year, feeding dense cities such as Hangzhou.",
+              "distractorNotes": {
+                "A": "The three-field rotation belonged to medieval Western Europe, not wet-rice agriculture in southern China.",
+                "B": "Andean potatoes did not reach East Asia until after the sixteenth-century Columbian Exchange.",
+                "D": "Steam mechanization originated in eighteenth-century Britain, centuries after Song China."
+              },
+              "topics": [
+                "WH.1.EAST_ASIA_SONG_STATE"
+              ],
+              "stimulusId": "wh-u1-s1"
+            },
+            {
+              "id": "wh-u1-mc03",
+              "prompt": "How did neighboring East Asian states such as Korea and Vietnam respond to Chinese cultural and political models between 1200 and 1450?",
+              "choices": [
+                "They rejected Buddhism and Chinese characters to isolate courts",
+                "They surrendered direct provincial sovereignty to Song imperial magistrates",
+                "They required Song emperors to pay annual silver tribute for iron ore",
+                "They selectively adapted Chinese script, Buddhism, and exams while guarding autonomy"
+              ],
+              "key": "D",
+              "rationale": "Sinification was selective: Korea and Vietnam adopted Chinese script, Confucian bureaucracy, and Buddhism while retaining indigenous languages, aristocratic privileges, and political independence.",
+              "distractorNotes": {
+                "A": "Korea, Japan, and Vietnam widely adopted Chinese scripts, Buddhism, and administrative concepts.",
+                "B": "Korea (Goryeo/Joseon) and Vietnam (Dai Viet) maintained distinct political independence despite tributary ties.",
+                "C": "Under the tribute system, neighboring rulers sent diplomatic gifts to China rather than vice versa."
+              },
+              "topics": [
+                "WH.1.EAST_ASIA_SONG_STATE"
+              ],
+              "stimulusId": "wh-u1-s1"
+            },
+            {
+              "id": "wh-u1-mc04",
+              "prompt": "What broader historical pattern in Dar al-Islam between 1200 and 1450 is illustrated by the passage?",
+              "choices": [
+                "Islamic scholars refused to study pre-Islamic Greek, Persian, or Indian mathematics",
+                "Military sultanates eliminated merchant guilds and restricted travel between cities",
+                "Cultural and scientific unity persisted despite political fragmentation",
+                "Inquiry halted once Turkic rulers replaced Arab caliphs"
+              ],
+              "key": "C",
+              "rationale": "Although the unified Abbasid Empire fragmented into successor sultanates, shared Arabic scholarship, Sharia law, and madrasa endowments kept Dar al-Islam intellectually connected.",
+              "distractorNotes": {
+                "A": "Scholars across Dar al-Islam actively translated and built upon Greek, Persian, and Indian knowledge.",
+                "B": "Students, jurists, and merchants moved freely across urban networks linking Cairo, Damascus, and Central Asia.",
+                "D": "Madrasas, libraries, and observatories flourished under Seljuk, Mamluk, and Andalusian patronage."
+              },
+              "topics": [
+                "WH.1.DAR_AL_ISLAM_SCHOLARSHIP"
+              ],
+              "stimulusId": "wh-u1-s2"
+            },
+            {
+              "id": "wh-u1-mc05",
+              "prompt": "Which major institution helped Muslim rulers such as the Mamluks in Egypt consolidate military and administrative authority after Abbasid fragmentation?",
+              "choices": [
+                "Joint-stock trading corporations chartered by Genoese merchants to collect agrarian taxes",
+                "An elite cavalry and administrative corps drawn from enslaved Turkic soldiers",
+                "Elected parliamentary assemblies representing rural Christian and Muslim peasant estates",
+                "Hereditary Confucian scholars trained in Chinese law"
+              ],
+              "key": "B",
+              "rationale": "The Mamluk Sultanate (1250–1517) was founded by formerly enslaved Turkic cavalry soldiers who seized power in Cairo, halted Mongol expansion at Ain Jalut, and patronized Sunni madrasas.",
+              "distractorNotes": {
+                "A": "Joint-stock trading companies emerged in early modern Europe after 1600, not Mamluk Egypt.",
+                "C": "Mamluk Egypt was governed by a military oligarchy, not a representative peasant parliament.",
+                "D": "Confucian examination bureaucracies governed East Asia rather than the Mediterranean Islamic world."
+              },
+              "topics": [
+                "WH.1.DAR_AL_ISLAM_SCHOLARSHIP"
+              ],
+              "stimulusId": "wh-u1-s2"
+            },
+            {
+              "id": "wh-u1-mc06",
+              "prompt": "How did Sufi missionaries contribute to the expansion of Islam across South Asia, Southeast Asia, and sub-Saharan Africa between 1200 and 1450?",
+              "choices": [
+                "By emphasizing personal mystical devotion adaptable to local spiritual customs",
+                "By requiring converts to memorize Arabic law codes",
+                "By leading naval crusades against Hindu temples across Sumatra and the Swahili Coast",
+                "By banning merchant participation in religious brotherhoods across frontier towns"
+              ],
+              "key": "A",
+              "rationale": "Sufi mystics stressed direct emotional devotion to God and tolerance of local traditions, making Islam deeply attractive to rural communities and commercial towns beyond core Arab lands.",
+              "distractorNotes": {
+                "B": "Sufis spread Islam largely through vernacular poetry, shrines, and flexible spiritual practices.",
+                "C": "Islam spread across Southeast Asia and East Africa chiefly through peaceful trade and Sufi teaching.",
+                "D": "Sufi orders frequently overlapped with artisan guilds and long-distance caravan merchant networks."
+              },
+              "topics": [
+                "WH.1.DAR_AL_ISLAM_SCHOLARSHIP"
+              ],
+              "stimulusId": "wh-u1-s2"
+            },
+            {
+              "id": "wh-u1-mc07",
+              "prompt": "What does the Angkor temple-reservoir architecture described in the excerpt reveal about Khmer statecraft?",
+              "choices": [
+                "Southeast Asian kings rejected Indian religious traditions in favor of Latin Christianity",
+                "Angkor depended on nomadic pastoral herding rather than irrigated wet-rice farming",
+                "Khmer monarchs separated temples from rice water planning",
+                "Rulers merged Hindu-Buddhist temple symbolism with hydraulic irrigation control"
+              ],
+              "key": "D",
+              "rationale": "Khmer kings built monumental stone temples surrounded by massive water reservoirs (barays), pairing Hindu-Buddhist divine kingship with agricultural productivity.",
+              "distractorNotes": {
+                "A": "Khmer rulers drew extensively on Indian Hindu and Buddhist cosmological models, not Latin Christianity.",
+                "B": "Angkor's massive urban population depended on intensively irrigated monsoon rice harvests.",
+                "C": "Khmer barays (reservoirs) tied royal temple construction directly to rice-growing water management."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-u1-s3"
+            },
+            {
+              "id": "wh-u1-mc08",
+              "prompt": "How did the Bhakti movement in India resemble Sufi movements within Dar al-Islam during the period 1200–1450?",
+              "choices": [
+                "Both relied on papal crusading charters to suppress maritime trade along the Malabar Coast",
+                "Both demanded armed rebellion to overthrow regional kingdoms and establish clerical empires",
+                "Both emphasized vernacular, personal emotional devotion over rigid hierarchy",
+                "Both restricted sacred teachings to male Sanskrit priestly elites"
+              ],
+              "key": "C",
+              "rationale": "Both Bhakti saints and Sufi mystics offered vernacular, heart-centered spiritual paths that reached women, artisans, and marginalized groups beyond elite priestly rituals.",
+              "distractorNotes": {
+                "A": "Papal charters belonged to Catholic Europe and played no role in Indian Hindu or Muslim devotionalism.",
+                "B": "Neither Bhakti poets nor most Sufi orders sought armed revolutionary empires; both focused on spiritual devotion.",
+                "D": "Bhakti poets deliberately composed in vernacular regional tongues accessible to women and lower castes."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-u1-s3"
+            },
+            {
+              "id": "wh-u1-mc09",
+              "prompt": "How did maritime kingdoms such as Srivijaya and Majapahit in Southeast Asia generate wealth compared with agrarian land powers such as the Delhi Sultanate?",
+              "choices": [
+                "By taxing silver caravans across the Gobi Desert",
+                "By taxing commercial shipping through key straits linking India and China",
+                "By conquering the Mediterranean basin and imposing tariffs on Venetian spice galleys",
+                "By dropping maritime tariffs in favor of inland plantation slavery"
+              ],
+              "key": "B",
+              "rationale": "Sea-based kingdoms like Srivijaya and Majapahit controlled strategic chokepoints (especially the Strait of Malacca), collecting port revenues from spices, porcelain, and cotton cargoes.",
+              "distractorNotes": {
+                "A": "Srivijaya and Majapahit were archipelagic sea states in Indonesia, far from the Gobi Desert.",
+                "C": "Southeast Asian kingdoms operated in the Indian Ocean and South China Sea, not the Mediterranean.",
+                "D": "Malay-Indonesian sea states prospered precisely by levying port tolls and customs duties on maritime traders."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-u1-s3"
+            },
+            {
+              "id": "wh-u1-mc10",
+              "prompt": "What factor most directly enabled Mali's rulers to maintain the royal courts, security, and Islamic institutions Ibn Battuta praised?",
+              "choices": [
+                "Taxing trans-Saharan gold and salt trade across desert routes",
+                "Collecting maritime tolls along the Strait of Hormuz and the Red Sea coast",
+                "Enforcing feudal serfdom copied from French manors",
+                "Exporting industrial cotton textiles manufactured in water-powered river mills"
+              ],
+              "key": "A",
+              "rationale": "Mali controlled major goldfields and taxed salt-for-gold caravans linking Timbuktu and Gao to North Africa, financing cavalry patrols, royal courts, and mosques.",
+              "distractorNotes": {
+                "B": "Mali was an interior West African empire anchored on the Niger River, not the Persian Gulf.",
+                "C": "Mali organized labor through kinship clans, free farmers, artisans, and enslaved laborers rather than European manorialism.",
+                "D": "Mechanized water-powered textile mills emerged centuries later in industrializing Britain."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-u1-s4"
+            },
+            {
+              "id": "wh-u1-mc11",
+              "prompt": "Which other sub-Saharan African state between 1200 and 1450 built monumental stone enclosures and prospered through long-distance gold exports to the Indian Ocean?",
+              "choices": [
+                "The Kingdom of Kongo",
+                "The Kingdom of Ethiopia",
+                "The Hausa City-States",
+                "Great Zimbabwe"
+              ],
+              "key": "D",
+              "rationale": "Great Zimbabwe's dry-stone walled complexes stood near rich gold reserves connected overland to Swahili port cities like Sofala and Kilwa on the Indian Ocean.",
+              "distractorNotes": {
+                "A": "Kongo emerged in Central Africa along the Atlantic coast and expanded trade sharply after Portuguese arrival in the late 1400s.",
+                "B": "Christian Ethiopia built rock-hewn churches at Lalibela and traded via the Red Sea, not southern African stone gold enclosures.",
+                "C": "The Hausa cities lay in northern Nigeria along trans-Saharan corridors rather than southern African Indian Ocean gold links."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-u1-s4"
+            },
+            {
+              "id": "wh-u1-mc12",
+              "prompt": "How did political and religious organization in Western Europe c. 1200–1450 differ most sharply from Mali's centralized imperial court described by Ibn Battuta?",
+              "choices": [
+                "Western European kings eliminated aristocratic landholding through meritocratic civil exams",
+                "Western Europe had no shared continental religious institution linking separate realms",
+                "Western Europe remained politically fragmented among feudal lords and the Church",
+                "Western European states barred agricultural serfdom in favor of free wage factories"
+              ],
+              "key": "C",
+              "rationale": "Unlike centralized empires such as Mali or Song China, medieval Western Europe divided authority among overlapping monarchs, feudal nobles, independent towns, and the Catholic papacy.",
+              "distractorNotes": {
+                "A": "Medieval European nobles held hereditary fiefs and resisted royal centralization rather than taking civil exams.",
+                "B": "The Roman Catholic Church provided a powerful cross-regional religious and cultural institution across Western Europe.",
+                "D": "Manorial serfdom remained widespread across much of medieval Europe, while factories appeared centuries later."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "stimulusId": "wh-u1-s4"
+            },
+            {
+              "id": "wh-u1-mc13",
+              "prompt": "Based on the comparative diagram, how did the Inca state's extraction of public resources differ most directly from Mexica governance?",
+              "choices": [
+                "The Mexica prohibited agricultural intensification in favor of nomadic bison hunting",
+                "The Inca required rotational state labor rather than conquered-province goods tribute",
+                "The Inca allowed conquered provinces complete tax exemption if they built stone cathedrals",
+                "The Inca collected provincial taxes in silver coins minted at imperial workshops"
+              ],
+              "key": "B",
+              "rationale": "Whereas the Mexica Triple Alliance relied primarily on tribute in goods and captives from semi-autonomous subject city-states, the Inca mobilized direct mandatory labor (mit'a) for roads, terraces, and state granaries.",
+              "distractorNotes": {
+                "A": "The Mexica engineered highly productive chinampa lakebed gardens around Tenochtitlan.",
+                "C": "Inca rulers integrated conquered regions directly into rotational mit'a labor and state road obligations.",
+                "D": "The Inca Empire had no coined currency, tracking labor and storehouses with knotted quipu cords."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS",
+                "WH.1.EAST_ASIA_SONG_STATE"
+              ],
+              "stimulusId": "wh-u1-s5"
+            },
+            {
+              "id": "wh-u1-mc14",
+              "prompt": "Which common pattern across all four regions shown in the diagram best supported rising populations and state authority between 1200 and 1450?",
+              "choices": [
+                "Region-specific agricultural innovations increased food surpluses",
+                "Universal abolition of coerced labor freed peasants across every empire",
+                "Uniform adoption of Confucian bureaucracy standardized tax collection worldwide",
+                "Transoceanic steamship fleets redistributed grain rapidly between continents"
+              ],
+              "key": "A",
+              "rationale": "From Song Champa rice and European three-field rotation to Mexica chinampas and Inca mountain terraces, localized farming innovations generated the caloric surpluses underpinning states.",
+              "distractorNotes": {
+                "B": "Serfdom, tribute extraction, and mandatory mit'a labor remained central to pre-1450 agrarian economies.",
+                "C": "Confucian examination systems operated in East Asia, not in the Americas or medieval Western Europe.",
+                "D": "Steamships were nineteenth-century inventions and pre-1492 hemispheres were not linked by oceanic grain trade."
+              },
+              "topics": [
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING",
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-u1-s5"
+            },
+            {
+              "id": "wh-u1-mc15",
+              "prompt": "Why did Inca administrators develop the quipu system of knotted cords alongside an extensive Andean road network?",
+              "choices": [
+                "To print bilingual newspapers distributed weekly across Pacific fishing villages",
+                "To calculate compass bearings for trans-Pacific voyages to Ming Dynasty ports",
+                "To record Catholic canon law required by Spanish colonial viceroys in Lima",
+                "To track census tallies, labor quotas, and storehouse supplies without alphabetic writing"
+              ],
+              "key": "D",
+              "rationale": "Operating across rugged Andean valleys without alphabetic script, Inca officials used knotted, color-coded quipu cords carried by chasqui runners along stone highways to manage mit'a labor and granaries.",
+              "distractorNotes": {
+                "A": "Printing presses and newspapers did not exist in the pre-Columbian Andes.",
+                "B": "Inca quipus were administrative accounting records for highland governance, not transoceanic navigation tools.",
+                "C": "Quipus were indigenous Andean record-keeping devices developed long before Spanish conquest in 1532."
+              },
+              "topics": [
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS"
+              ],
+              "stimulusId": "wh-u1-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u1-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on comparative state consolidation (c. 1200–1450) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.1.EAST_ASIA_SONG_STATE",
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS",
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE specific administrative method Song China used to centralize imperial authority between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies a specific Song administrative mechanism (e.g., expanded civil service examinations based on Neo-Confucian classics, scholar-gentry magistrates replacing military aristocrats, or standardized paper currency/commercial tax offices)."
+                    }
+                  ],
+                  "answer": "Song China centralized governance by expanding the imperial civil service examination system based on Neo-Confucian classics, appointing literate scholar-gentry officials to administer provinces rather than hereditary military aristocrats.",
+                  "steps": [
+                    "Name a concrete Song state institution (civil service exams, scholar-gentry bureaucracy, or Grand Canal/fiscal administration) and link it to centralization."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify ONE specific method EITHER the Mexica (Aztec) OR the Inca Empire used to govern diverse territories in the Americas between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies a concrete Mexica or Inca governance tool (e.g., Mexica Triple Alliance tribute lists and ritual centralization in Tenochtitlan, OR Inca mit'a mandatory labor, quipu census accounting, and the Carpa Nan road network)."
+                    }
+                  ],
+                  "answer": "The Inca Empire unified diverse Andean populations through the mit'a system of mandatory rotational public labor, using knotted quipu cords and an extensive highland highway system with state storehouses to allocate workers and supplies.",
+                  "steps": [
+                    "Choose either Mexica or Inca and cite a specific administrative tool rather than vague generalities."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE key difference between how monarchs in Western Europe maintained political order and how rulers in EITHER East Asia OR Dar al-Islam did so between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly contrasts Western European decentralized feudalism (reciprocal noble fiefs, manorial obligations, and competing Catholic Church authority) against centralized bureaucratic exams in Song China OR military-religious sultanates/Sharia networks in Dar al-Islam."
+                    }
+                  ],
+                  "answer": "Unlike Song China, where emperors governed provinces through salaried scholar-gentry bureaucrats appointed via civil exams, Western European monarchs relied on decentralized feudal alliances with hereditary landed nobles who controlled local military levies and manorial courts alongside an autonomous Catholic Church.",
+                  "steps": [
+                    "State both sides of the contrast explicitly (Western Europe vs. chosen region) using accurate institutional evidence.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u1-s6"
+            },
+            {
+              "id": "wh-u1-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) regarding belief systems and cultural life across Afro-Eurasia between 1200 and 1450. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.1.DAR_AL_ISLAM_SCHOLARSHIP",
+                "WH.1.SOUTH_SOUTHEAST_ASIA_AMERICAS",
+                "WH.1.AFRICA_EUROPE_STATE_BUILDING"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE way Buddhism, Hinduism, or Islam influenced political legitimacy in South or Southeast Asia between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete political-religious connection (e.g., Khmer kings building Hindu-Buddhist temple complexes like Angkor Wat to project divine legitimacy, Vijayanagara patronizing Hindu temples, or Delhi Sultans consulting Islamic jurists while managing a Hindu majority)."
+                    }
+                  ],
+                  "answer": "Khmer monarchs in Southeast Asia constructed monumental temple complexes such as Angkor Wat dedicated to Hindu deities and later Buddhist figures to align royal authority with cosmic order and legitimize state rule.",
+                  "steps": [
+                    "Connect a specific belief system directly to a named South or Southeast Asian state's legitimacy."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE intellectual or scientific contribution fostered within Dar al-Islam between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete intellectual contribution (e.g., Nasir al-Din al-Tusi's astronomical tables and trigonometry, preservation and commentary on Greek philosophy, advances in optics/medicine/algebra, or manuscript scholarship in Timbuktu and Cairo madrasas)."
+                    }
+                  ],
+                  "answer": "Scholars working in endowed madrasas and observatories across Dar al-Islam, such as Nasir al-Din al-Tusi, advanced trigonometry and planetary modeling while preserving and expanding upon Greek, Persian, and Indian medical and mathematical treatises.",
+                  "steps": [
+                    "Name a concrete field, institution, or scholar and explain the intellectual contribution."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE similarity in how religious institutions shaped society in Western Europe and sub-Saharan Africa (such as Mali or Ethiopia) between 1200 and 1450.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid cross-regional similarity (e.g., religious leaders served as keepers of literacy and higher learning in monasteries/universities and Timbuktu madrasas; rulers built monumental churches or mosques to display legitimacy; or religious law reinforced moral order and diplomatic links)."
+                    }
+                  ],
+                  "answer": "In both Western Europe and Mali, religious institutions anchored formal literacy and legal scholarship: Catholic monasteries and cathedral universities trained European clerics and royal advisors just as Islamic madrasas in Timbuktu trained jurists and scribes serving Malian governance.",
+                  "steps": [
+                    "Establish a clear parallel function (literacy, royal patronage, or legal administration) supported by concrete examples in both regions.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

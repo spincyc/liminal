@@ -1,0 +1,184 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Political Patterns and Processes",
+  "author": "hg-author",
+  "summary": "Retrieval-first review of AP® Human Geography Unit 4: nations/states/sovereignty, antecedent/subsequent/superimposed/relic boundaries, UNCLOS maritime zones, unitary vs. federal systems, gerrymandering packing/cracking, devolution, and supranationalism.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "hg-review-u4-g1",
+      "alt": "UNCLOS maritime cross-section from coastal baseline (0 nm) seaward: 12 nm Territorial Sea (full sovereignty), 24 nm Contiguous Zone (customs enforcement), 200 nm Exclusive Economic Zone (sole resource rights), and beyond 200 nm High Seas.",
+      "caption": "UNCLOS maritime jurisdiction zones measured seaward from coastal baselines."
+    },
+    {
+      "id": "hg-review-u4-g2",
+      "alt": "Three five-by-five voting grids showing 15 Party X (60%) and 10 Party Y (40%) precincts divided into 5 districts: Proportional columns yield 3 X and 2 Y; Cracking horizontal rows yield 5 X and 0 Y; Packing X into two pure columns plus slicing remaining columns yields 2 X and 3 Y.",
+      "caption": "Gerrymandering mechanics: proportional split vs. cracking vs. packing on the exact same voter map."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer every Unit 4 recall check cold on paper before revealing the solution. Follow the linked section whenever you miss a definition, formula, or spatial distinction."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u4-c1",
+          "see": "what-to-know",
+          "prompt": "Distinguish five political entities cleanly: nation-state, multinational state, stateless nation, multistate nation, and autonomous region.",
+          "hint": "Think of concrete real-world anchors for each (Japan, Canada, Kurds, Koreans, Scotland/Greenland).",
+          "answer": "Nation-state: one homogeneous nation aligns with one sovereign state (Japan, Iceland). Multinational state: multiple nations inside one state (Canada, Spain, Belgium). Stateless nation: cultural nation lacking its own sovereign state (Kurds). Multistate nation: one nation straddling two or more sovereign states (Koreans, Hungarians, Kurds). Autonomous/semi-autonomous region: subnational territory governing internal domestic affairs under a parent state (Scotland, Greenland).",
+          "steps": [
+            "Match territorial sovereignty (state) against cultural identity (nation) across all five categories."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u4-c2",
+          "see": "what-to-know",
+          "prompt": "State the exact UNCLOS nautical-mile limits for the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone, and explain how overlapping claims under 400 nm are settled.",
+          "hint": "Recall 12 nm, 24 nm, 200 nm, and the median-line rule.",
+          "answer": "Territorial Sea = 12 nm (full sovereignty, innocent passage). Contiguous Zone = 24 nm (customs, immigration, fiscal enforcement). Exclusive Economic Zone (EEZ) = 200 nm (sole fishing and seabed resource rights; freedom of navigation remains). When opposing coasts lie less than 400 nm apart, states divide overlapping EEZs along an equidistant median line.",
+          "steps": [
+            "12 nm Territorial -> 24 nm Contiguous -> 200 nm EEZ -> >200 nm High Seas.",
+            "Opposing coasts < 400 nm (or < 24 nm for territorial sea) split via median line."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u4-c3",
+          "see": "traps-and-models",
+          "prompt": "Contrast the four boundary types—antecedent, subsequent/consequent, superimposed, and relic—and name the four stages of creating an international border.",
+          "hint": "Order border creation logically from treaty words to ground fences.",
+          "answer": "Antecedent: drawn before dense settlement (49th parallel). Subsequent/consequent: drawn after settlement to align with cultural divides (Ireland/Northern Ireland). Superimposed: imposed by outside powers ignoring local cultures (colonial Africa). Relic: defunct politically yet visible on the landscape (Berlin Wall). Creation stages: Definition -> Delimitation -> Demarcation -> Administration.",
+          "steps": [
+            "Classify by timing relative to settlement + cultural fit.",
+            "Creation stages: Define (treaty) -> Delimit (map) -> Demarcate (ground markers) -> Administer."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u4-c4",
+          "see": "traps-and-models",
+          "prompt": "Distinguish reapportionment from redistricting, and contrast packing with cracking in partisan gerrymandering.",
+          "hint": "Separate national seat allocation from boundary drawing inside a state.",
+          "answer": "Reapportionment recalculates how many legislative seats each state receives after a census; redistricting redraws district boundaries inside a state to keep equal populations. Packing concentrates rival voters into a few overwhelming landslide seats to waste surplus votes; cracking splits rival voters thinly across many districts so they lose narrowly everywhere.",
+          "steps": [
+            "Reapportionment = seat counts; redistricting = map lines.",
+            "Packing = concentrate rivals into few 90%+ wins; cracking = dilute rivals into 40% losses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 4 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply concepts to concrete scenarios and calculations before reading the worked summary below."
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u4-c5",
+          "see": "what-to-know",
+          "prompt": "Two opposing coastal countries lie 260 nautical miles apart, and an offshore oil field sits 105 nm from Country Alpha. Calculate the overlap width of their 200 nm EEZ claims, locate the UNCLOS median line, and state which country controls the oil field.",
+          "hint": "Compute 200 + 200 − 260 and 260 / 2.",
+          "answer": "Overlap width = 400 − 260 = 140 nm. The equidistant median line lies at 260 / 2 = 130 nm from each coast. Because 105 nm < 130 nm, the oil field lies inside Country Alpha's EEZ.",
+          "steps": [
+            "Overlap = 400 − 260 = 140 nm.",
+            "Median line = 130 nm; 105 nm sits on Country Alpha's side."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "hg-review-u4-c6",
+          "see": "traps-and-models",
+          "prompt": "Identify TWO centrifugal forces driving devolution inside a federal or unitary state, and explain ONE trade-off of joining a supranational economic bloc like the European Union.",
+          "hint": "Pair ethno-linguistic/economic/physical fractures with market gain vs. sovereignty loss.",
+          "answer": "Centrifugal triggers include concentrated regional ethno-linguistic identity, uneven economic wealth/tax resentment, or physical fragmentation (mountains/islands). Joining a supranational bloc expands tariff-free market scale and diplomatic clout, yet requires ceding partial sovereign control over tariffs, regulations, or currency.",
+          "steps": [
+            "Name two distinct centrifugal forces.",
+            "State both benefit (market scale/clout) and cost (reduced unilateral policy autonomy)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "hg-review-u4-g1"
+        },
+        {
+          "type": "figure",
+          "id": "hg-review-u4-g2"
+        },
+        {
+          "type": "rule",
+          "title": "Four types of boundary disputes",
+          "text": "Definitional (dispute over treaty wording), Locational (dispute over where the mapped line sits on Earth, e.g., shifting river), Operational (dispute over border management such as migration or tariffs), and Allocational (dispute over extracting shared transboundary resources like oil or aquifers)."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Thinking equal population ('one person, one vote') automatically prevents gerrymandering.",
+          "fix": "All three maps in the figure above have strictly equal 5-precinct districts and contiguous shapes, yet yield 3–2, 5–0, or 2–3 seats depending solely on packing and cracking."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain why federalism often reduces centrifugal tension inside large, diverse states.",
+          "text": "By constitutionally dividing authority between the central capital and elected provincial governments, federalism enables regionally clustered linguistic or ethnic minorities to govern local schools, courts, and heritage policies—fostering political inclusion and lessening separatist demands."
+        },
+        {
+          "type": "example",
+          "prompt": "Classify Lesotho (wholly enclosed inside South Africa) versus Kaliningrad (Russian Baltic territory detached from mainland Russia by Lithuania and Poland).",
+          "answer": "Lesotho is an independent sovereign enclave state (making South Africa a perforated state); Kaliningrad is an exclave of Russia.",
+          "steps": [
+            "Wholly enclosed inside another country = enclave.",
+            "Detached province separated from parent mainland = exclave."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Unit 4 test (15 MC + 1 FR)",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Practice One-Stimulus FR (includes UNCLOS chokepoint)",
+              "ref": "test:fr-one-stimulus"
+            },
+            {
+              "label": "Continue to Unit 5 review",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

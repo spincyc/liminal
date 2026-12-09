@@ -1,0 +1,581 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Factor Markets",
+  "author": "mic-units-author",
+  "directions": "This original practice unit test covers Unit 5 of the Course for AP® Microeconomics and reports raw points only. A four-function calculator is permitted on both sections; no formula sheet is provided. Label all side-by-side labor market graphs completely and verify every MRP, MRC, and MP/P comparison numerically.",
+  "figures": [
+    {
+      "id": "mic-u5-f1",
+      "alt": "Monopsony labor market graph for Copper Ridge Mining with Workers L from 0 to 54 and Wage/MRP from $0 to $54/hr. Upward-sloping S_L runs from (0, 12) through (24, 24) and (36, 30). Dashed MRC runs from (0, 12) through (24, 36). Downward-sloping MRP_L runs from (0, 48) through (24, 36) and (36, 30). Shaded triangle between L = 24 and L = 36 is labeled DWL.",
+      "caption": "Monopsony labor market: Copper Ridge Mining"
+    },
+    {
+      "id": "mic-u5-f2",
+      "alt": "Completed answer side-by-side competitive labor market diagram. Left panel shows market S_L intersecting D_{L1} at (400, $20) and dashed rightward-shifted D_{L2} at (600, $28). Right panel shows LogiPack's downward-sloping MRP_L intersecting horizontal MRC_1 = $20 at l = 16 and dashed upward-shifted MRC_2 = $28 at l = 12.",
+      "caption": "Answer model for Question 1: competitive labor market demand increase and firm hiring adjustment"
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "mic-u5-s1",
+      "title": "Competitive Bike Assembly Shop",
+      "text": "Questions 2 and 3 refer to the short-run production table below for a perfectly competitive bicycle assembly shop that sells each bike for $50.\n\n| Workers (L) | Total Bikes per Day (TP) |\n| --- | --- |\n| 0 | 0 |\n| 1 | 8 |\n| 2 | 15 |\n| 3 | 20 |\n| 4 | 23 |\n| 5 | 25 |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 18,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 15 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-u5-mc01",
+              "prompt": "Why is a firm's demand for factory welders called a derived demand?",
+              "choices": [
+                "It depends exclusively on how many workers graduate from regional vocational colleges.",
+                "It arises because workers directly enjoy consuming industrial welding supplies at work.",
+                "It is calculated by dividing total fixed equipment cost by total weekly hours worked.",
+                "It originates from consumer demand for the finished goods those welders help produce.",
+                "It is derived solely from government minimum-wage statutes in the local labor market."
+              ],
+              "key": "D",
+              "rationale": "Firms do not hire inputs for their own sake; demand for labor and capital is derived from consumer demand for the output those inputs produce (MRP = MP × MR).",
+              "distractorNotes": {
+                "A": "Graduate numbers shift labor supply rightward rather than generating employers' demand for labor.",
+                "B": "Derived demand links factor hiring to buyer demand for final output, not to workers' consumption preferences.",
+                "C": "Average fixed cost per hour measures overhead rather than the marginal revenue contribution of hiring labor.",
+                "E": "Minimum wages set a floor on labor prices rather than creating the underlying business demand for workers."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ]
+            },
+            {
+              "id": "mic-u5-mc02",
+              "prompt": "Using the bike assembly shop production schedule, what is the marginal revenue product (MRP) of the 3rd worker?",
+              "choices": [
+                "$150",
+                "$250",
+                "$350",
+                "$750",
+                "$1,000"
+              ],
+              "key": "B",
+              "rationale": "The 3rd worker increases output from 15 to 20 bikes (MP = 5 bikes). Because the firm sells bikes competitively at $50 each, MRP_3 = 5 × $50 = $250.",
+              "distractorNotes": {
+                "A": "The figure $150 is the MRP of the 4th worker (3 bikes × $50), not the 3rd worker.",
+                "C": "The figure $350 is the MRP of the 2nd worker (7 bikes × $50), not the 3rd worker.",
+                "D": "Multiplying 15 bikes by $50 computes total revenue of 2 workers rather than marginal revenue product of the 3rd.",
+                "E": "The figure $1,000 is total revenue across all 3 workers (20 bikes × $50) rather than the incremental revenue of the 3rd worker."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ],
+              "stimulusId": "mic-u5-s1"
+            },
+            {
+              "id": "mic-u5-mc03",
+              "prompt": "If the competitive daily wage for assembly workers is $180, how many workers should the bike shop hire to maximize daily profit?",
+              "choices": [
+                "1 worker",
+                "2 workers",
+                "3 workers",
+                "4 workers",
+                "5 workers"
+              ],
+              "key": "C",
+              "rationale": "Profit-maximizing hiring continues while MRP ≥ MRC ($180). MRPs for workers 1–5 are $400, $350, $250, $150, and $100, so the firm hires 3 workers.",
+              "distractorNotes": {
+                "A": "The 2nd and 3rd workers generate MRPs of $350 and $250, both exceeding the $180 daily wage and adding profit.",
+                "B": "Stopping at 2 workers foregoes $70 in daily profit from hiring the 3rd worker ($250 − $180).",
+                "D": "The 4th worker adds only $150 in revenue while costing $180, reducing daily profit by $30.",
+                "E": "The 5th worker adds only $100 in revenue at a $180 cost, lowering profit even further."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC",
+                "MIC.5.COMPETITIVE_LABOR_MARKETS"
+              ],
+              "stimulusId": "mic-u5-s1"
+            },
+            {
+              "id": "mic-u5-mc04",
+              "prompt": "An imperfectly competitive software firm hires a 3rd developer, raising output from 10 to 14 licenses per day. To sell all 14 licenses, the firm must lower its uniform license price from $25 to $22. What is the marginal revenue product (MRP) of the 3rd developer?",
+              "choices": [
+                "$58",
+                "$88",
+                "$100",
+                "$250",
+                "$308"
+              ],
+              "key": "A",
+              "rationale": "For an imperfect competitor, MRP = ΔTR / ΔL. Initial TR = 10 × $25 = $250; new TR = 14 × $22 = $308. Thus MRP = $308 − $250 = $58 (equivalently, 4 × $22 − 10 × $3 = $58).",
+              "distractorNotes": {
+                "B": "Computing MP × P (4 × $22 = $88) applies the competitive VMP formula and ignores the $3 price cut on the first 10 licenses.",
+                "C": "Computing MP × old price (4 × $25 = $100) ignores both the new selling price and the price reduction on earlier units.",
+                "D": "The figure $250 is initial total revenue at 10 licenses ($25 × 10), not the change in total revenue.",
+                "E": "The figure $308 is total revenue across all 14 licenses ($22 × 14) without subtracting initial total revenue ($250)."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ]
+            },
+            {
+              "id": "mic-u5-mc05",
+              "prompt": "Which change shifts a competitive firm's marginal revenue product of labor (MRP_L) curve rightward?",
+              "choices": [
+                "A decrease in the competitive market wage rate paid to hire each additional worker",
+                "A surge in immigration that expands the overall regional supply of skilled workers",
+                "A mandatory payroll tax levied on employers for each worker-hour hired",
+                "A decrease in the amount of complementary machinery available per worker on the floor",
+                "An increase in consumer demand that raises the market price of the firm's output"
+              ],
+              "key": "E",
+              "rationale": "Because MRP_L = MP_L × P (for a competitive seller), a higher product price or higher worker productivity shifts the entire MRP_L curve rightward; wage changes only cause movement along MRP_L.",
+              "distractorNotes": {
+                "A": "A lower market wage shifts the firm's horizontal MRC curve downward and causes movement along a stationary MRP_L curve.",
+                "B": "Higher labor supply lowers equilibrium market wages without directly changing each worker's output productivity or product price.",
+                "C": "A payroll tax raises marginal resource cost (MRC) rather than shifting workers' marginal revenue product rightward.",
+                "D": "Less complementary capital reduces workers' marginal product, shifting MRP_L leftward instead of rightward."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ]
+            },
+            {
+              "id": "mic-u5-mc06",
+              "prompt": "In a perfectly competitive labor market, how does the labor supply curve faced by an individual wage-taking firm compare with the market labor supply curve?",
+              "choices": [
+                "The market supply curve is horizontal, whereas the individual firm's supply slopes upward.",
+                "Both the market labor supply curve and the individual firm's supply curve slope upward.",
+                "Both the market labor supply curve and the individual firm's supply curve are vertical.",
+                "Market supply slopes upward; the individual firm's supply is horizontal at W*.",
+                "The firm's MRC curve lies strictly above its horizontal supply curve at every worker hired."
+              ],
+              "key": "D",
+              "rationale": "Market labor supply slopes upward because higher wages attract additional workers, whereas a single competitive firm is too small to affect the market wage and faces a perfectly elastic (horizontal) supply curve where S_L = MRC = W*.",
+              "distractorNotes": {
+                "A": "This reverses market and firm perspectives: higher aggregate wages draw more workers overall, while one tiny firm takes W* as given.",
+                "B": "An upward-sloping firm labor supply curve characterizes a monopsony, not a perfectly competitive wage taker.",
+                "C": "Neither curve is vertical in standard competitive labor markets because higher wages increase hours and participation.",
+                "E": "When a firm can hire any number of workers at constant market wage W*, its MRC equals W* along the horizontal supply curve."
+              },
+              "topics": [
+                "MIC.5.COMPETITIVE_LABOR_MARKETS"
+              ]
+            },
+            {
+              "id": "mic-u5-mc07",
+              "prompt": "Suppose a competitive regional market for solar installers is in equilibrium when the state announces a new safety certification requirement that raises the time and tuition needed to enter the trade. Holding product demand fixed, how do the equilibrium market wage, market employment, and a typical competitive firm's hiring change?",
+              "choices": [
+                "Market wage rises, market employment falls, and the typical firm hires fewer installers.",
+                "Market wage rises, market employment rises, and the typical firm hires more installers.",
+                "Market wage stays unchanged, market employment falls, and firm hiring stays unchanged.",
+                "Market wage falls, market employment rises, and the typical firm hires more installers.",
+                "Market wage rises, market employment falls, and the typical firm hires more installers."
+              ],
+              "key": "A",
+              "rationale": "Costlier certification shifts market labor supply leftward, raising equilibrium W* and lowering market employment L*. Each competitive firm faces a higher horizontal MRC = W* and moves up its MRP_L curve, hiring fewer workers.",
+              "distractorNotes": {
+                "B": "Higher wages and higher employment occur when labor demand shifts right, not when labor supply shifts left.",
+                "C": "A leftward shift in market labor supply creates a shortage at the old wage, bidding the equilibrium wage upward.",
+                "D": "Higher training barriers decrease labor supply (shifting S_L left), pushing wages up rather than down.",
+                "E": "With higher market wages, each firm's horizontal MRC shifts up along its downward-sloping MRP_L, reducing firm hiring."
+              },
+              "topics": [
+                "MIC.5.COMPETITIVE_LABOR_MARKETS"
+              ]
+            },
+            {
+              "id": "mic-u5-mc08",
+              "prompt": "Why does a non-discriminating monopsony employer's marginal resource cost (MRC) curve lie strictly above its upward-sloping labor supply curve?",
+              "choices": [
+                "Government unions force monopsony employers to pay above the competitive equilibrium wage.",
+                "Monopsonies must pay mandatory overtime rates on every worker's very first shift.",
+                "Workers in a monopsony town refuse to work unless wages exceed marginal revenue product.",
+                "Hiring an extra worker requires paying a higher wage to all previously hired workers too.",
+                "Diminishing marginal returns cause each additional worker to produce less output than the previous one."
+              ],
+              "key": "D",
+              "rationale": "Facing the entire upward-sloping market labor supply curve, a monopsony that pays one uniform wage must raise the wage for all existing workers whenever it offers a higher wage to attract one more worker, so MRC = W + L·(ΔW/ΔL) > W.",
+              "distractorNotes": {
+                "A": "Without a union or minimum wage, a monopsony uses market power to push wages below the competitive level.",
+                "B": "MRC > W arises from upward-sloping market labor supply under uniform wages, not from overtime regulations.",
+                "C": "Monopsonies actually pay wages strictly BELOW marginal revenue product (W_m < MRP_L = MRC).",
+                "E": "Diminishing marginal returns explains why MRP_L slopes downward, not why MRC lies above labor supply."
+              },
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ]
+            },
+            {
+              "id": "mic-u5-mc09",
+              "prompt": "A single-employer mining company faces the labor supply schedule below and must pay all workers the same hourly wage.\n\n| Workers (L) | Wage Rate ($/hr) |\n| --- | --- |\n| 1 | $10 |\n| 2 | $12 |\n| 3 | $14 |\n| 4 | $16 |\n| 5 | $18 |\n\nWhat is the marginal resource cost (MRC) of hiring the 4th worker?",
+              "choices": [
+                "$10",
+                "$14",
+                "$16",
+                "$18",
+                "$22"
+              ],
+              "key": "E",
+              "rationale": "Total labor cost for 3 workers is 3 × $14 = $42; for 4 workers it is 4 × $16 = $64. Thus MRC_4 = $64 − $42 = $22 (equivalently, $16 wage + 3 × $2 raise = $22).",
+              "distractorNotes": {
+                "A": "The figure $10 is the initial wage of the 1st worker, ignoring higher wages needed for additional hires.",
+                "B": "The figure $14 is the wage rate when 3 workers are hired, not the incremental labor cost of the 4th worker.",
+                "C": "The figure $16 is the wage paid to the 4th worker alone, omitting the $2/hr raise paid to the first 3 workers.",
+                "D": "The figure $18 is the MRC of the 3rd worker ($42 − $24), not the 4th worker."
+              },
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ]
+            },
+            {
+              "id": "mic-u5-mc10",
+              "prompt": "Refer to the monopsony labor market graph for Copper Ridge Mining. How many workers does the unregulated monopsony hire, and what hourly wage does it pay?",
+              "choices": [
+                "36 workers at a wage of $24 per hour",
+                "36 workers at a wage of $30 per hour",
+                "12 workers at a wage of $18 per hour",
+                "24 workers at a wage of $36 per hour",
+                "24 workers at a wage of $24 per hour"
+              ],
+              "key": "E",
+              "rationale": "The monopsony maximizes profit where MRC = MRP_L (L = 24 workers, where MRC = MRP = $36), then drops vertically to the labor supply curve S_L to find the minimum wage needed to attract 24 workers: W_m = $24/hr.",
+              "distractorNotes": {
+                "A": "At a $24 wage only 24 workers are willing to supply labor along S_L, so 36 workers cannot be hired at $24.",
+                "B": "Hiring 36 workers at $30/hr is the competitive labor market benchmark (S_L = MRP_L), not the monopsony outcome.",
+                "C": "At 12 workers, MRP ($42) far exceeds MRC ($24), so hiring more workers raises profit.",
+                "D": "The figure $36 is MRC (= MRP) at L = 24; the monopsony reads the wage down off the labor supply curve S_L ($24)."
+              },
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ],
+              "figureIds": [
+                "mic-u5-f1"
+              ]
+            },
+            {
+              "id": "mic-u5-mc11",
+              "prompt": "On the Copper Ridge Mining monopsony graph, suppose the state imposes a binding minimum wage of $30 per hour. Compared with the unregulated monopsony outcome, how do employment and the deadweight loss change?",
+              "choices": [
+                "Employment rises to 48 workers, creating a labor shortage of 12 workers.",
+                "Employment stays fixed at 24 workers while wages rise from $24 to $30.",
+                "Employment rises to 36 workers, and deadweight loss falls to $0.",
+                "Employment drops by 12 workers because the minimum wage pushes MRC over $36.",
+                "Employment drops below 24 workers, and deadweight loss rises above $72."
+              ],
+              "key": "C",
+              "rationale": "A $30 minimum wage makes MRC horizontal at $30 up to L = 36. Because MRP_L ≥ $30 for every worker up to L = 36, the firm expands hiring from 24 to 36 workers—restoring the competitive outcome and eliminating the $72 DWL.",
+              "distractorNotes": {
+                "A": "At $30/hr, both labor supply (S_L) and labor demand (MRP_L) equal exactly 36 workers with zero shortage or surplus.",
+                "B": "A $30 minimum wage flattens MRC at $30 up to L = 36, making it profitable for the firm to hire all the way to L = 36.",
+                "D": "At $30, the new flat MRC ($30) is actually LOWER than the unregulated MRC ($36) between L = 24 and L = 36.",
+                "E": "In a competitive labor market a minimum wage above equilibrium cuts employment, but in a monopsony setting W_min = W_c ($30) increases employment."
+              },
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ],
+              "figureIds": [
+                "mic-u5-f1"
+              ]
+            },
+            {
+              "id": "mic-u5-mc12",
+              "prompt": "A bakery currently uses labor (L) and commercial ovens (K) such that MP_L = 40 loaves at a wage P_L = $20, while MP_K = 90 loaves at an oven rental rate P_K = $30. To produce the exact same output at lower total cost, how should the bakery adjust its input mix?",
+              "choices": [
+                "Hire more workers (L) and fewer ovens (K) because workers have a lower per-unit price ($20 < $30).",
+                "Hire more ovens (K) and fewer workers (L) until MP_L / P_L equals MP_K / P_K.",
+                "Keep the current input mix unchanged because both inputs have positive marginal products.",
+                "Increase both labor and ovens in equal proportions until MP_L equals MP_K.",
+                "Hire fewer workers (L) and fewer ovens (K) simultaneously to cut total spending immediately."
+              ],
+              "key": "B",
+              "rationale": "Compute marginal product per dollar: MP_L/P_L = 40/$20 = 2 loaves per dollar, whereas MP_K/P_K = 90/$30 = 3 loaves per dollar. Shifting spending from labor toward ovens lowers cost until diminishing returns equate MP/P.",
+              "distractorNotes": {
+                "A": "Minimizing cost depends on marginal product per dollar (MP/P), not raw input price; ovens deliver 3 loaves/$ vs. labor's 2 loaves/$.",
+                "C": "Positive marginal products do not imply cost minimization when one input yields more output per dollar than another.",
+                "D": "Cost minimization requires equalizing MP per dollar (MP_L/P_L = MP_K/P_K), not equalizing raw MP_L and MP_K when prices differ.",
+                "E": "Reducing both inputs lowers total output instead of holding output constant at lower cost."
+              },
+              "topics": [
+                "MIC.5.LEAST_COST_INPUT_COMBINATION"
+              ]
+            },
+            {
+              "id": "mic-u5-mc13",
+              "prompt": "A competitive orchard sells apples at $5 per crate and hires labor at $25 per hour and tractors at $40 per hour. Which combination of marginal products satisfies the profit-maximizing multi-input rule?",
+              "choices": [
+                "MP_L = 25 crates/hr and MP_K = 40 crates/hr",
+                "MP_L = 4 crates/hr and MP_K = 6 crates/hr",
+                "MP_L = 5 crates/hr and MP_K = 8 crates/hr",
+                "MP_L = 8 crates/hr and MP_K = 5 crates/hr",
+                "MP_L = 10 crates/hr and MP_K = 16 crates/hr"
+              ],
+              "key": "C",
+              "rationale": "Profit-maximizing hiring requires MRP_L/P_L = MRP_K/P_K = 1, i.e., MP_L × P = P_L and MP_K × P = P_K. Solving 5 × MP_L = 25 gives MP_L = 5, and 5 × MP_K = 40 gives MP_K = 8.",
+              "distractorNotes": {
+                "A": "Setting MP equal to input prices omits multiplying MP by the $5 apple price, yielding MRP five times above input prices.",
+                "B": "Here MRP_L = $20 < $25 and MRP_K = $30 < $40, meaning both inputs cost more than the revenue they generate.",
+                "D": "Here MRP_L = $40 > $25 (too little labor) and MRP_K = $25 < $40 (too many tractors).",
+                "E": "Although MP_L/P_L = MP_K/P_K = 0.4 satisfies cost minimization, MRP_L/P_L = 50/25 = 2 > 1, so the firm should hire more of both inputs."
+              },
+              "topics": [
+                "MIC.5.LEAST_COST_INPUT_COMBINATION"
+              ]
+            },
+            {
+              "id": "mic-u5-mc14",
+              "prompt": "On the Copper Ridge Mining monopsony graph, what is the exact dollar value of the deadweight loss (per hour) caused by unregulated monopsony hiring compared with a competitive labor market?",
+              "choices": [
+                "$72",
+                "$144",
+                "$216",
+                "$288",
+                "$576"
+              ],
+              "key": "A",
+              "rationale": "At L_m = 24, MRP_L = $36 and S_L = $24 (vertical gap = $12). Competitive employment is L_c = 36 (lost employment = 12 workers). Thus DWL = 0.5 × $12 × 12 = $72 per hour.",
+              "distractorNotes": {
+                "B": "Computing ($36 − $24) × (36 − 24) = $144 omits the 1/2 factor in the triangle area formula.",
+                "C": "Multiplying $18 × 12 uses the wrong vertical height instead of the $12 gap between $36 and $24.",
+                "D": "The value $288 multiplies the $12 wage gap ($36 − $24) by the 24 employed workers rather than the 12 un-hired workers.",
+                "E": "The figure $576 is the monopsony's total hourly wage bill (24 × $24), not the deadweight loss."
+              },
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ],
+              "figureIds": [
+                "mic-u5-f1"
+              ]
+            },
+            {
+              "id": "mic-u5-mc15",
+              "prompt": "Why does the competitive market labor demand curve slope downward?",
+              "choices": [
+                "Workers negotiate lower product prices with customers whenever total employment expands.",
+                "Diminishing marginal product of labor reduces each extra worker's MRP as employment rises.",
+                "Higher market wages motivate current workers to choose more leisure and work fewer hours.",
+                "Lower wages cause firms to shut down factories immediately rather than hire extra labor.",
+                "Fixed capital costs rise proportionately every time an additional worker is added to a shift."
+              ],
+              "key": "B",
+              "rationale": "In the short run, adding labor to fixed capital triggers diminishing marginal returns, lowering MP_L and therefore MRP_L = MP_L × MR, so employers will hire additional workers only at lower wages.",
+              "distractorNotes": {
+                "A": "Firms' labor demand slopes downward due to diminishing MP_L (and lower MR for imperfect competitors), not worker price negotiations.",
+                "C": "A backward-bending income effect concerns individual labor supply, not employers' labor demand.",
+                "D": "Lower wages reduce production costs and encourage firms to expand hiring and output.",
+                "E": "Fixed capital stays constant in the short run; falling marginal product drives the downward slope of MRP_L."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC",
+                "MIC.5.COMPETITIVE_LABOR_MARKETS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 45,
+          "calculator": "four-function",
+          "directions": "Answer both questions (1 Long question worth 10 raw points, 1 Short question worth 5 raw points). Show all MRP/MRC calculations and label every graph completely.",
+          "items": [
+            {
+              "id": "mic-u5-fr1",
+              "type": "LONG",
+              "topics": [
+                "MIC.5.COMPETITIVE_LABOR_MARKETS",
+                "MIC.5.DERIVED_DEMAND_MRP_MRC",
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ],
+              "prompt": "Warehouse technicians are hired in a perfectly competitive regional labor market currently in equilibrium at a wage of W_1 = $20 per hour and total market employment of L_1 = 400 technicians. At $20 per hour, a typical wage-taking warehouse firm, LogiPack, hires l_1 = 16 technicians along its marginal revenue product curve MRP_L = 52 − 2l.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Draw correctly labeled side-by-side graphs for the regional competitive labor market and LogiPack. On your graphs, show: (i) market supply S_L, initial demand D_{L1}, equilibrium wage W_1 = $20, and market employment L_1 = 400; and (ii) LogiPack's initial supply/MRC curve MRC_1 = $20, downward-sloping MRP_L, and profit-maximizing hiring l_1 = 16.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws the labor market graph with upward-sloping S_L, downward-sloping D_{L1}, and equilibrium labeled at W_1 = $20 and L_1 = 400."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws the firm graph with horizontal S_firm = MRC_1 at $20 linked horizontally from the market equilibrium wage."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws downward-sloping MRP_L intersecting MRC_1 = $20 at l_1 = 16 technicians."
+                    }
+                  ],
+                  "answer": "Side-by-side competitive labor market (S_L, D_{L1} intersecting at L_1 = 400, W_1 = $20) linked horizontally to LogiPack's horizontal MRC_1 = $20 intersecting downward-sloping MRP_L at l_1 = 16 (see answer figure).",
+                  "steps": [
+                    "Draw market S_L and D_{L1} meeting at (400, $20).",
+                    "Carry W_1 = $20 horizontally to the firm panel as S = MRC_1.",
+                    "Plot MRP_L = 52 − 2l crossing MRC_1 at l_1 = 16."
+                  ],
+                  "answerFigureIds": [
+                    "mic-u5-f2"
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Now suppose booming e-commerce fulfillment across other logistics centers in the region increases market demand for warehouse technicians, raising the market equilibrium wage to W_2 = $28 per hour and market employment to L_2 = 600 technicians, while LogiPack's own product demand and productivity do not change. Show this change on both of your side-by-side graphs (labeling D_{L2}, W_2, L_2, MRC_2, and l_2) and calculate LogiPack's new optimal number of technicians l_2.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Shifts market labor demand rightward from D_{L1} to D_{L2}, raising W to $28 and L to 600."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts LogiPack's horizontal supply/MRC curve upward from MRC_1 = $20 to MRC_2 = $28."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates LogiPack's new optimal hiring by setting 52 − 2l = 28 → l_2 = 12 technicians."
+                    }
+                  ],
+                  "answer": "Market demand shifts right (D_{L1} → D_{L2}), raising W to $28 and L to 600. LogiPack's MRC shifts up to MRC_2 = $28. Setting MRP_L = MRC_2 gives 52 − 2l = 28 → l_2 = 12 technicians.",
+                  "steps": [
+                    "Shift D_{L1} rightward to D_{L2} intersecting S_L at (600, $28).",
+                    "Shift firm's horizontal MRC upward to $28.",
+                    "Solve 52 − 2l = 28 → 2l = 24 → l_2 = 12 technicians."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "At the new $28 wage, suppose LogiPack installs automated barcode sorters that raise every technician's marginal product by 25%. State what happens to LogiPack's MRP_L curve and optimal hiring, and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that LogiPack's MRP_L curve shifts rightward (upward) because higher MP_L increases MRP_L = MP_L × P at every worker count."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that LogiPack hires MORE technicians than 12 because MRP_L now exceeds $28 at l = 12."
+                    }
+                  ],
+                  "answer": "LogiPack's MRP_L curve shifts rightward/upward because MRP_L = MP_L × P increases by 25% at every employment level. Because MRP_L at l = 12 rises above $28 (to $35), LogiPack expands hiring past 12 technicians until the new MRP_L equals $28.",
+                  "steps": [
+                    "MRP_L = MP_L × P; a 25% rise in MP_L shifts MRP_L up by 25%.",
+                    "At l = 12, new MRP_L = 1.25 × $28 = $35 > $28 → firm hires additional technicians."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Contrast LogiPack's competitive labor market with a monopsony employer facing an upward-sloping labor supply curve. State how a monopsony's equilibrium wage and employment compare with the competitive benchmark, and explain why.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that a monopsony hires FEWER workers and pays a LOWER wage than a competitive labor market."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that because MRC lies above S_L for a monopsony, equating MRC = MRP_L stops hiring short of S_L = MRP_L, and the monopsony sets the wage down along S_L below MRP_L."
+                    }
+                  ],
+                  "answer": "A monopsony hires fewer workers and pays a lower wage than a competitive labor market. Because hiring an extra worker requires raising the wage for all existing workers, MRC lies strictly above S_L; equating MRC = MRP_L restricts employment below the competitive intersection and sets the wage down on S_L below both MRC and W_c.",
+                  "steps": [
+                    "Compare L_m < L_c and W_m < W_c.",
+                    "Cite MRC > S_L → MRC = MRP_L gives smaller L_m and lower wage off S_L."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mic-u5-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC",
+                "MIC.5.LEAST_COST_INPUT_COMBINATION"
+              ],
+              "prompt": "Vetro Studio is the sole local producer of hand-blown stained-glass vases (an imperfect competitor in the product market) and hires glassblowers in a perfectly competitive labor market at a daily wage of $60 per worker. Its daily production and product-price schedule is shown below:\n\n| Glassblowers (L) | Total Vases (Q) | Vase Price ($) |\n| --- | --- | --- |\n| 0 | 0 | — |\n| 1 | 6 | $30 |\n| 2 | 11 | $26 |\n| 3 | 15 | $22 |\n| 4 | 18 | $18 |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Total Revenue (TR) and Marginal Revenue Product (MRP) for the 1st, 2nd, 3rd, and 4th glassblowers. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes TR accurately: $180 (L=1), $286 (L=2), $330 (L=3), and $324 (L=4)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Computes MRP = ΔTR/ΔL accurately: $180 (1st), $106 (2nd), $44 (3rd), and −$6 (4th)."
+                    }
+                  ],
+                  "answer": "TR = $180, $286, $330, $324. MRP = $180 (1st), $106 (2nd), $44 (3rd), and −$6 (4th).",
+                  "steps": [
+                    "TR(1) = 6 × $30 = $180 → MRP_1 = $180.",
+                    "TR(2) = 11 × $26 = $286 → MRP_2 = $286 − $180 = $106.",
+                    "TR(3) = 15 × $22 = $330 → MRP_3 = $330 − $286 = $44.",
+                    "TR(4) = 18 × $18 = $324 → MRP_4 = $324 − $330 = −$6."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "How many glassblowers should Vetro Studio hire at the $60 daily wage to maximize profit? Justify your answer using MRP and MRC.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies 2 glassblowers as profit-maximizing because MRP_2 = $106 ≥ $60 (MRC) while MRP_3 = $44 < $60."
+                    }
+                  ],
+                  "answer": "Vetro Studio should hire 2 glassblowers because the 2nd worker adds $106 in revenue at a $60 wage (MRP > MRC), whereas the 3rd worker adds only $44 < $60 and would reduce profit by $16.",
+                  "steps": [
+                    "Competitive wage gives constant MRC = $60.",
+                    "Hire up to last worker with MRP ≥ $60: L = 2 ($106 ≥ $60, while L = 3 gives $44 < $60)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Separately, suppose Vetro Studio produces a target daily output using glassblowers (P_L = $60, MP_L = 12 vases) and annealing kilns (P_K = $100, MP_K = 30 vases). Determine whether this input combination minimizes cost, and if not, state which input Vetro Studio should use more of and which less of.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Computes MP_L/P_L = 12/$60 = 0.20 vases/$ and MP_K/P_K = 30/$100 = 0.30 vases/$ and concludes the mix is NOT least-cost."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Recommends hiring MORE annealing kilns (capital) and FEWER glassblowers (labor) until MP_L/P_L = MP_K/P_K."
+                    }
+                  ],
+                  "answer": "No, the mix is not least-cost because MP_L/P_L = 12/$60 = 0.20 vases/$ is less than MP_K/P_K = 30/$100 = 0.30 vases/$. Vetro Studio should rent more annealing kilns and hire fewer glassblowers until both ratios equalize.",
+                  "steps": [
+                    "Compare marginal products per dollar: labor = 12/60 = 0.20 vs. kilns = 30/100 = 0.30.",
+                    "Because kilns yield more vases per dollar, substitute kilns for labor."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

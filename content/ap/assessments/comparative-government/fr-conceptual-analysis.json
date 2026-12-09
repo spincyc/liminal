@@ -1,0 +1,240 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-conceptual-analysis",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Conceptual Analysis (CON)",
+  "author": "cgov-fr-author",
+  "directions": "This workshop contains 3 Conceptual Analysis (CON) free-response questions (4 raw points each, 15 minutes per question, 45 minutes total). No calculator is permitted. Define concepts cleanly without relying on vague circular synonyms, then explain clear cause-and-effect political mechanisms. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 45,
+          "calculator": "none",
+          "directions": "Answer all three Conceptual Analysis questions (4 points each; suggested pace 15 minutes per question). Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-fr-conceptual-analysis-fr1",
+              "type": "CON",
+              "topics": [
+                "CGOV.1.DEMOCRACY_AUTHORITARIANISM",
+                "CGOV.2.JUDICIAL_INDEPENDENCE_RULE_OF_LAW"
+              ],
+              "prompt": "Democratic regimes require more than holding periodic ballots; political scientists distinguish procedural (electoral) democracy from substantive (liberal) democracy when evaluating regime quality.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define substantive (liberal) democracy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines substantive/liberal democracy accurately as a democratic regime that pairs free and fair competitive elections with durable protections for civil liberties, independent rule of law, institutional checks, and minority rights."
+                    }
+                  ],
+                  "answer": "Substantive (liberal) democracy is a regime that combines free, fair, competitive elections with enforceable civil liberties, independent courts, horizontal checks on executive power, and protection of minority rights.",
+                  "steps": [
+                    "Include both competitive elections AND ongoing liberal protections (civil liberties, independent courts, minority rights)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe one institutional feature that can exist in a procedural (electoral) democracy yet remain weak compared with a consolidated liberal democracy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete feature—such as judicial independence, press freedom/media pluralism, independent electoral administration, or protection against corruption/intimidation—explaining how formal ballots occur while that check remains fragile."
+                    }
+                  ],
+                  "answer": "In a procedural democracy, regular multiparty ballots may occur while press freedom or judicial independence remains fragile—allowing incumbent governments or violent actors to intimidate journalists and skew public accountability between elections.",
+                  "steps": [
+                    "Name one concrete liberal pillar (courts, free press, electoral fairness, civil rights) and explain its weakness."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how independent civil society contributes to moving a state from procedural democracy toward substantive consolidation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly that autonomous NGOs, watchdogs, independent media, and civic groups monitor government conduct, educate voters, expose abuses between elections, and mobilize peaceful pressure for institutional accountability."
+                    }
+                  ],
+                  "answer": "Autonomous civil-society groups—such as independent election observers, anti-corruption NGOs, unions, and free media—monitor government actions between ballots, expose abuses of power, and cultivate civic habits of peaceful accountability.",
+                  "steps": [
+                    "Connect autonomous civic associations directly to continuous monitoring, transparency, and democratic norm-building."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one way incumbent elected leaders can trigger democratic backsliding without staging a military coup or abolishing elections.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains incremental executive aggrandizement—such as packing or weakening constitutional courts, restricting opposition media/NGOs, changing electoral commissions or district rules to favor incumbents, or extending term limits through legal amendments."
+                    }
+                  ],
+                  "answer": "Elected incumbents can erode democracy incrementally by weakening judicial independence, capturing electoral oversight bodies, pressuring independent media, or revising constitutional term limits—hollowing out substantive checks while keeping formal ballots in place.",
+                  "steps": [
+                    "Describe legalistic/incremental incumbent steps that erode checks without abolishing elections."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-fr-conceptual-analysis-fr2",
+              "type": "CON",
+              "topics": [
+                "CGOV.2.LEGISLATIVE_SYSTEMS_OVERSIGHT",
+                "CGOV.1.FEDERAL_UNITARY_DEVOLUTION"
+              ],
+              "prompt": "Constitutions organize national legislatures as either bicameral or unicameral assemblies, shaping lawmaking speed, regional representation, and executive oversight.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define a bicameral legislature.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines a bicameral legislature accurately as a lawmaking body divided into two separate chambers (typically a lower house representing population and an upper house representing regions/states or providing deliberation/revision)."
+                    }
+                  ],
+                  "answer": "A bicameral legislature is a national lawmaking institution composed of two distinct chambers—usually a lower house apportioned roughly by population and an upper chamber providing territorial representation or legislative revision.",
+                  "steps": [
+                    "Specify two distinct chambers and their typical distinct representational bases."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe one reason federal states commonly adopt bicameral legislatures.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes accurately that a bicameral upper house (Senate or regional council) gives subnational states or regions equal or protected representation alongside the population-based lower house, protecting smaller regions from being outvoted solely by populous districts."
+                    }
+                  ],
+                  "answer": "Federal states typically adopt bicameralism so an upper chamber (such as Nigeria's or Mexico's Senate) represents subnational states directly—giving less-populous regions a constitutional voice alongside the population-based lower chamber.",
+                  "steps": [
+                    "Link the upper chamber directly to subnational territorial representation and minority-region protection."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one governance advantage of a unicameral legislature (or weak asymmetric bicameralism) compared with strong symmetric bicameralism.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly that concentrating legislative power in one chamber (or one dominant lower chamber) reduces inter-chamber deadlocks, accelerates statute and budget passage, and clarifies partisan accountability for voters."
+                    }
+                  ],
+                  "answer": "Concentrating lawmaking authority in a single chamber (or a dominant lower house) avoids protracted inter-chamber gridlock, allowing governing majorities to enact budgets and policy reforms swiftly with clear accountability.",
+                  "steps": [
+                    "Connect single-chamber/dominant-house design to faster decision-making and reduced legislative gridlock."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one oversight drawback when a legislature—whether unicameral or bicameral—lacks autonomous committee capacity or opposition representation.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly that without independent committees, subpoena/budget scrutiny, or viable opposition parties, the legislature becomes a rubber stamp unable to check executive corruption, fiscal waste, or rights abuses."
+                    }
+                  ],
+                  "answer": "When legislative committees lack independent staffing, budget scrutiny, or genuine opposition voices, lawmakers cannot investigate ministerial corruption or amend flawed executive bills, leaving executive power effectively unchecked.",
+                  "steps": [
+                    "Connect weak committee/opposition autonomy directly to rubber-stamp lawmaking and unchecked executive errors."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cgov-fr-conceptual-analysis-fr3",
+              "type": "CON",
+              "topics": [
+                "CGOV.5.GLOBALIZATION_NEOLIBERALISM",
+                "CGOV.5.SUPRANATIONAL_INTERNATIONAL_PRESSURES"
+              ],
+              "prompt": "Economic globalization connects domestic economies to international trade agreements, foreign direct investment, and multinational corporations, generating both opportunities and political backlash.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define economic liberalization.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines economic liberalization accurately as policies that reduce state control over markets—such as lowering trade tariffs, privatizing state-owned enterprises, deregulating industries, and opening sectors to foreign direct investment."
+                    }
+                  ],
+                  "answer": "Economic liberalization is the shift toward market-oriented policies—including lowering trade barriers, privatizing state-owned firms, deregulating prices and industries, and welcoming foreign direct investment.",
+                  "steps": [
+                    "Include concrete market-opening policies (lower tariffs, privatization, deregulation, FDI openness)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe one way foreign direct investment (FDI) can strengthen a developing state's economy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete benefit—such as building manufacturing factories/infrastructure, creating formal export jobs, transferring advanced industrial technology and managerial skills, or diversifying non-oil export revenues."
+                    }
+                  ],
+                  "answer": "Foreign direct investment builds modern factories and supply chains, creates formal industrial jobs, transfers managerial and technical know-how, and diversifies exports beyond raw commodities.",
+                  "steps": [
+                    "Name a concrete FDI mechanism (jobs, factories, technology transfer, export diversification)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain one economic or social dislocation caused by rapid trade liberalization that can spark domestic political backlash.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly that lowering protective tariffs exposes uncompetitive domestic small farms or legacy industries to cheaper imports—driving job losses, widening urban-rural or regional income inequality, and fueling populist or nationalist resistance."
+                    }
+                  ],
+                  "answer": "Removing tariff protections quickly can undercut small domestic farmers and legacy manufacturing regions unable to match cheaper imports, widening regional inequality and sparking populist, labor, or indigenous backlash against trade treaties.",
+                  "steps": [
+                    "Connect import competition directly to sectoral/regional job losses, inequality, and domestic political backlash."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one policy tool governments use to cushion liberalization's social costs while remaining engaged in global trade.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete compensating policy—such as targeted conditional cash transfers/social safety nets, worker retraining and education investment, regional infrastructure spending, or selective industrial subsidies/state-capitalist guardrails."
+                    }
+                  ],
+                  "answer": "Governments can pair trade openness with expanded social safety nets—such as conditional cash transfers, healthcare coverage, and job-retraining programs—to shield vulnerable households and sustain political support for open markets.",
+                  "steps": [
+                    "Identify a specific compensating welfare or retraining policy and link it to mitigating inequality/backlash."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

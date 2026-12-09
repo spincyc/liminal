@@ -1,0 +1,265 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "review-u4",
+  "kind": "unit-review",
+  "unitId": "u4",
+  "title": "Unit 4 review: Style and Conventions",
+  "author": "elang-review-author",
+  "summary": "A retrieval-first review of AP® English Language Unit 4 (Style and Conventions): diction, connotation, register, and tonal shifts; syntactic variety (parallelism, antithesis, subordination, pacing); figurative comparisons, irony, and understatement; concision and modifier clarity; and rhetorical punctuation (dashes, colons, semicolons, appositives). Complete all six checks cold first.",
+  "minutes": 35,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Style and Conventions cold checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer all six checks cold before inspecting the solutions. Every missed check points directly to the relevant reference section below."
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u4-c1",
+          "see": "diction-and-tone",
+          "prompt": "Distinguish denotation from connotation, and explain how shifting from 'residents relocated' to 'families were uprooted' alters both register and rhetorical stance.",
+          "hint": "Compare clinical, bureaucratic neutrality against organic, emotionally charged imagery.",
+          "answer": "Denotation is a word's literal dictionary reference; connotation is the emotional, cultural, and evaluative association it carries. 'Residents relocated' adopts neutral administrative diction that softens agency and disruption, whereas 'families were uprooted' evokes living ties torn violently from soil, signaling moral criticism of displacement.",
+          "steps": [
+            "Active vs. passive framing and concrete ('families') vs. abstract ('residents') nouns steer audience sympathy immediately.",
+            "In Rhetorical Analysis, cite exact connotative clusters rather than saying 'the author uses strong diction'."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u4-c2",
+          "see": "syntax-and-figurative",
+          "prompt": "Explain the rhetorical difference between pairing two ideas with coordination ('The hall has gleaming marble lobbies, and its acoustics distort lower cello notes') versus subordination ('Although the hall boasts gleaming marble lobbies, its acoustics distort lower cello notes').",
+          "hint": "Decide which clause gets main-clause grammatical weight when two ideas stand in tension.",
+          "answer": "Coordination ('and') treats the marble lobbies and the acoustic flaw as grammatically equal facts; subordination ('Although...') demotes the marble lobbies to a conceded backdrop and concentrates full emphasis on the main clause's critique of acoustic distortion.",
+          "steps": [
+            "Put the idea you want readers to remember inside the independent (main) clause.",
+            "Use concessive subordinators ('although', 'while', 'even though') to frame secondary context cleanly."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u4-c3",
+          "see": "syntax-and-figurative",
+          "prompt": "How do antithesis and chiasmus sharpen persuasive claims? Identify the effect of Frederick Douglass writing that enslaved singers 'would sometimes sing the most pathetic sentiment in the most rapturous tone, and the most rapturous sentiment in the most pathetic tone.'",
+          "hint": "Observe how the inverted mirror structure dramatizes a contradiction that listeners overlook.",
+          "answer": "Antithesis places opposing ideas in parallel structure for stark contrast; chiasmus reverses the grammatical order (AB / BA) to make the inversion unforgettable. Douglass's mirror inversion dramatizes the paradox between sound and sorrow, shattering Northern listeners' naive equation of lively tempo with happiness.",
+          "steps": [
+            "Parallelism creates expectation; reversing the terms forces the reader to pause and re-examine both halves.",
+            "Link syntactic balance directly to the conceptual paradox the writer is exposing."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u4-c4",
+          "see": "editing-and-punctuation",
+          "prompt": "Identify and repair the dangling modifier and faulty parallelism in this draft sentence: 'Walking into the restored concert hall, the oak panels impressed visitors, who praised the warm reverberation, clear sightlines, and how comfortably the chairs were spaced.'",
+          "hint": "Check who is 'walking into the restored concert hall' and match all three items in the series to the same grammatical form.",
+          "answer": "Repair: 'Walking into the restored concert hall, visitors admired the oak panels and praised the warm reverberation, clear sightlines, and comfortable seating.' ('Oak panels' cannot walk; all three praised items are now parallel noun phrases.)",
+          "steps": [
+            "Place the actual actor ('visitors') immediately after an introductory participial phrase.",
+            "Keep series items parallel: adjective + noun, adjective + noun, adjective + noun."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u4-c5",
+          "see": "editing-and-punctuation",
+          "prompt": "Compare the rhetorical effects of separating an explanatory appositive or interruption with (a) parentheses, (b) paired commas, and (c) paired em-dashes.",
+          "hint": "Rank them from quietest whisper to most dramatic spotlight.",
+          "answer": "Parentheses de-emphasize an aside as quiet background or sly commentary; paired commas integrate an appositive smoothly into normal sentence cadence; paired em-dashes interrupt flow abruptly to spotlight a sharp qualification, dramatic detail, or ironic jolt.",
+          "steps": [
+            "A colon after a complete clause acts like a spotlight pointing forward to an explanation, reveal, or list.",
+            "A semicolon joins two closely balanced independent clauses—often to underscore contrast or tight logical equivalence."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u4-c6",
+          "see": "worked-examples",
+          "prompt": "Why does Virginia Woolf's understated comment after quoting a Cambridge examiner's dismissive remark about women's intellect—'it is this sequel that endears him and makes him a human figure of some bulk and majesty'—cut more sharply than an angry denunciation?",
+          "hint": "Analyze how verbal irony and mock-courtesy expose self-contradiction.",
+          "answer": "Woolf's dry irony and exaggerated praise ('bulk and majesty') invite the reader to see the absurdity of the examiner's pompous superiority for themselves; by letting his own hypocritical anecdote undercut his authority, she maintains poised intellectual control while dismantling his credibility.",
+          "steps": [
+            "Understatement and irony recruit the audience as sharp co-observers rather than lecturing them.",
+            "A calm, witty persona also defuses critics who expect emotional anger from a feminist reformer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diction-and-tone",
+      "title": "Diction, connotation, register, and tonal shifts",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Diagnostic checklist for reading diction and tone accurately.",
+          "head": [
+            "Stylistic lever",
+            "What to inspect",
+            "Precise vocabulary for analysis"
+          ],
+          "rows": [
+            [
+              "Register",
+              "Formal civic prose vs. conversational idiom vs. technical precision",
+              "Elevated, colloquial, judicial, clinical, elegiac, journalistic"
+            ],
+            [
+              "Connotative pattern",
+              "Recurring semantic fields (disease, commerce, botany, warfare, courtroom)",
+              "Frames an abstract policy through moral, organic, or mercenary associations"
+            ],
+            [
+              "Tonal shift",
+              "Pivot point where attitude moves from reflection to urgency, or irony to earnestness",
+              "Shifts from wistful reminiscence to wry skepticism; moves from conciliatory to urgent"
+            ],
+            [
+              "Irony & understatement",
+              "Gap between literal polite wording and sharp underlying critique",
+              "Sardonic, dryly ironic, restrained, pointedly understated"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Always distinguish two-word complex tones from flat one-word labels",
+          "text": "Strong nonfiction writers rarely remain stuck in one flat emotion. Look for compound tonal pairings—such as 'admiring yet skeptical', 'urgent yet measured', or 'wryly critical'—that capture nuance across shifts.",
+          "conditions": [
+            "Reject Reading MC tone choices whose second word contradicts half the passage.",
+            "Never confuse dry understatement with indifference; understated prose often conveys deep conviction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syntax-and-figurative",
+      "title": "Syntax, pacing, and figurative comparisons",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Sentence-length pacing: long cumulative or periodic sentences build layered reflection or mounting pressure; a sudden short declarative sentence delivers verdict and finality.",
+            "Anaphora and parallelism: repeating an opening phrase or grammatical frame unites distinct examples into one relentless moral rhythm (for example, Lincoln's parallel civic verbs or Du Bois's repeated 'two souls, two thoughts, two unreconciled strivings').",
+            "Extended metaphor and analogy: when a metaphor runs across a whole paragraph (Wollstonecraft's hothouse flowers; Twain's river as a language/book), analyze what the comparison illuminates AND what hidden assumptions it exposes.",
+            "Rhetorical questions: guide readers toward an inescapable conclusion or dramatize inner conflict without breaking conversational momentum."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing-and-punctuation",
+      "title": "Grammar, concision, and rhetorical punctuation",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "High-yield Writing-MC editing rules and punctuation functions.",
+          "head": [
+            "Convention",
+            "Rule",
+            "Rhetorical / clarity check"
+          ],
+          "rows": [
+            [
+              "Concision",
+              "Cut deadwood ('due to the fact that', 'in order to be able to') and redundant modifiers ('past history', 'completely eliminate altogether')",
+              "Choose the leanest edit that preserves EVERY required nuance and qualifier"
+            ],
+            [
+              "Modifier placement",
+              "Participial and prepositional openers must modify the exact grammatical subject that follows",
+              "Reject sentences where an inanimate object ('the study', 'the report') performs a human action ('reviewing the data...')"
+            ],
+            [
+              "Parallelism",
+              "Paired items (not only... but also; both... and) and lists must share grammatical form",
+              "Align verbs with verbs, nouns with nouns, clauses with clauses"
+            ],
+            [
+              "Colon (:)",
+              "Follows a complete independent clause to announce an explanation, definition, or emphasized reveal",
+              "Creates anticipatory focus without needing wordy lead-ins like 'which is namely'"
+            ],
+            [
+              "Semicolon (;)",
+              "Joins two complete, closely related clauses without a coordinating conjunction",
+              "Highlights tight antithesis or balanced cause-and-effect between equals"
+            ],
+            [
+              "Em-dash (—)",
+              "Sets off an emphatic appositive, sudden turn, or dramatic concluding clarification",
+              "Signals deliberate vocal pause and emphasis; use sparingly so it keeps punch"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Deleting a vital qualifying phrase just to pick the shortest answer on a concision question.",
+          "fix": "Concision removes redundancy, NEVER meaning. Verify that the shortest choice retains all causal links, time bounds, and qualifiers required by the draft."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence combining syntactic analysis with audience effect.",
+          "text": "After building a sprawling 70-word sentence cataloguing the sunlit river's colors and curves, Twain pivots in the next paragraph to brisk, clipped clauses ('that floating log means...', 'that slanting mark refers to...'), syntactically mirroring how technical mastery shrinks sensory wonder into a checklist of navigational hazards."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Revise this bloated sentence from a Writing draft on mechanical watchmaking while emphasizing longevity over status: 'In spite of the fact that luxury mechanical watches are very frequently purchased by wealthy buyers for the purpose of displaying status, their real lasting value is actually that skilled watchmakers can repair every single gear decades later.'",
+          "answer": "'Although wealthy buyers often purchase mechanical watches as status symbols, their enduring value lies in their repairability: a skilled watchmaker can service every gear decades later.'",
+          "steps": [
+            "Replace wordy filler ('In spite of the fact that', 'for the purpose of', 'very frequently', 'actually') with clean subordination ('Although...').",
+            "Place the core claim ('enduring value lies in their repairability') in the independent clause and spotlight the concrete proof after a colon."
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "In 'The Cutting of My Long Hair' (1921), Zitkala-Sa describes the breakfast bell as 'its loud metallic voice crashing through the belfry overhead' and calls the dining routine 'eating by formula.' Explain how these two diction choices shape tone.",
+          "answer": "Personifying the bell as a violent 'metallic voice crashing' and reducing a shared meal to mechanical 'formula' convey claustrophobic alienation and institutional coldness, inviting readers to feel boarding-school assimilation as coercive regimentation rather than benign instruction.",
+          "steps": [
+            "Pair auditory imagery ('crashing', 'clatter', 'squeaking') with impersonal phrasing ('formula').",
+            "Connect sensory discomfort directly to her wider rhetorical indictment of forced cultural erasure."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 course plan",
+              "ref": "unit:u4"
+            },
+            {
+              "label": "Take Unit 4 test",
+              "ref": "test:unit-4"
+            },
+            {
+              "label": "Practise Mixed set 4",
+              "ref": "test:mixed-4"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

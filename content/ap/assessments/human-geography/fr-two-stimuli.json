@@ -1,0 +1,454 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "fr-two-stimuli",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Two-Stimuli Free Response (Q3)",
+  "author": "hg-author",
+  "directions": "This workshop contains 3 original seven-point Two-Stimuli free-response questions (FR2S, 25 minutes each = 75 minutes total, 21 raw points). Each question requires synthesizing two complementary visual/quantitative stimuli across scales of analysis. No calculator is permitted. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-fr-two-stimuli-f1",
+      "alt": "Grouped bar chart of farm structure in Export Basin L (2025). Smallholder farms (<2 ha): 74% of farms, 18% of irrigated land, 12% of export revenue. Mid-sized farms (2–50 ha): 20% of farms, 24% of irrigated land, 22% of export revenue. Corporate Agribusiness (>50 ha): 6% of farms, 58% of irrigated land, 66% of export revenue.",
+      "caption": "Question 1 Stimulus 1: Distribution of farms, irrigated acreage, and export earnings in Basin L."
+    },
+    {
+      "id": "hg-fr-two-stimuli-f2",
+      "alt": "Two-series line chart of water extraction and salinity in Basin L from 1985 to 2025. Solid Extraction (% of natural recharge) rises from 64% (1985) to 88% (1995), 112% (2005), 134% (2015), and 152% (2025). Dashed Salinized Cropland (%) rises sevenfold from 6% (1985) to 12% (1995), 21% (2005), 31% (2015), and 42% (2025).",
+      "caption": "Question 1 Stimulus 2: Groundwater/river overdraft and cropland salinization in Basin L, 1985–2025."
+    },
+    {
+      "id": "hg-fr-two-stimuli-f3",
+      "alt": "Three-by-two choropleth grid showing 2010–2025 median household income growth across Districts D1–D6 of Metro Northbridge (metro average +24%). Outer districts D1 +28%, D2 +22%, D3 +18%. Light-rail corridor districts D4 +78% and D5 +64%. Southern District D6 +10%.",
+      "caption": "Question 2 Stimulus 1: Subnational household income growth across Metro Northbridge, 2010–2025."
+    },
+    {
+      "id": "hg-fr-two-stimuli-f4",
+      "alt": "Two-series line chart for District 4 (2010 = 100). Solid Median Rent Index climbs sharply from 100 (2010) to 124 (2015), 158 (2020), and 192 (2025). Dashed Legacy Service-Wage Index rises slowly from 100 (2010) to 108 (2015), 116 (2020), and 124 (2025).",
+      "caption": "Question 2 Stimulus 2: Rent index versus legacy resident wage index in District 4, 2010–2025."
+    },
+    {
+      "id": "hg-fr-two-stimuli-f5",
+      "alt": "Grouped bar chart of GDP share by sector for Core Country C vs Semi-Periphery Country S. Core C: 2% Primary, 18% Secondary, 80% Tertiary/Quaternary. Semi-Periphery S: 14% Primary, 42% Secondary, 44% Tertiary/Quaternary.",
+      "caption": "Question 3 Stimulus 1: Sectoral GDP shares of Core Country C and Semi-Periphery Country S."
+    },
+    {
+      "id": "hg-fr-two-stimuli-f6",
+      "alt": "Vertical bar chart showing share of a $1,000 smartphone's retail value captured at each production stage (summing to 100%): Raw Ore 4%, Final Assembly 8%, Branding/Retail 18%, Advanced Chips 28%, and R&D/Design 42%.",
+      "caption": "Question 3 Stimulus 2: Global value-chain capture across stages of a $1,000 smartphone."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-fr-two-stimuli-s1",
+      "title": "Question 1 Stimuli: Export Agribusiness and Water Sustainability in Basin L",
+      "text": "Stimulus 1 compares farm counts, irrigated acreage, and export earnings across three farm size classes in semi-arid Export Basin L. Stimulus 2 tracks irrigation water extraction (as a percent of natural aquifer/river recharge) and salinized cropland from 1985 to 2025.",
+      "figureIds": [
+        "hg-fr-two-stimuli-f1",
+        "hg-fr-two-stimuli-f2"
+      ]
+    },
+    {
+      "id": "hg-fr-two-stimuli-s2",
+      "title": "Question 2 Stimuli: Transit Redevelopment and Housing Affordability in Metro Northbridge",
+      "text": "Metro Northbridge opened a new rapid light-rail corridor through inner-ring Districts D4 and D5 in 2012. Stimulus 1 maps 2010–2025 median household income growth across Districts D1–D6; Stimulus 2 tracks apartment rents versus legacy service-worker wages inside District 4.",
+      "figureIds": [
+        "hg-fr-two-stimuli-f3",
+        "hg-fr-two-stimuli-f4"
+      ]
+    },
+    {
+      "id": "hg-fr-two-stimuli-s3",
+      "title": "Question 3 Stimuli: Global Value Chains and World-Systems Sectors",
+      "text": "Stimulus 1 compares national GDP shares by economic sector in Core Country C and Semi-Periphery Country S. Stimulus 2 breaks down how the $1,000 retail price of a global smartphone is distributed across five production stages.",
+      "figureIds": [
+        "hg-fr-two-stimuli-f5",
+        "hg-fr-two-stimuli-f6"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 75,
+          "calculator": "none",
+          "directions": "Answer all three free-response questions in 75 minutes (suggested pace: 25 minutes per question). Each question has seven subparts (a–g) worth 1 raw point each (21 raw points total). No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-fr-two-stimuli-fr1",
+              "type": "FR2S",
+              "topics": [
+                "HG.5.VON_THUNEN_COMMODITY_CHAINS",
+                "HG.5.ENVIRONMENT_SUSTAINABILITY_FOOD",
+                "HG.5.WOMEN_IN_AGRICULTURE"
+              ],
+              "prompt": "Refer to Stimulus 1 (Farm Structure in Export Basin L) and Stimulus 2 (Irrigation Extraction & Soil Salinity in Basin L, 1985–2025) above.",
+              "stimulusId": "hg-fr-two-stimuli-s1",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using Stimulus 1, contrast the economic share of Smallholder farms (<2 ha) with Corporate Agribusiness (>50 ha) in Basin L, citing exact percentages.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites exact data showing extreme concentration: Smallholders account for 74% of all farms yet control only 18% of irrigated land and 12% of export revenue, whereas Corporate Agribusiness makes up only 6% of farms yet controls 58% of irrigated land and 66% of export revenue."
+                    }
+                  ],
+                  "answer": "Smallholder farms (<2 ha) represent nearly three-quarters (74%) of all farms in Basin L yet hold only 18% of irrigated acreage and capture just 12% of export revenue. Conversely, Corporate Agribusiness (>50 ha) makes up just 6% of farms yet commands 58% of irrigated land and 66% of export earnings.",
+                  "steps": [
+                    "Quote Smallholder shares (74% farms, 18% irrigated, 12% export).",
+                    "Quote Agribusiness shares (6% farms, 58% irrigated, 66% export)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain TWO advantages of economies of scale or vertical integration that enable the 6% of Corporate Agribusiness operations to capture 66% of Basin L's export revenue.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains two concrete advantages: deep capital to drill motorized irrigation wells/cold-storage packinghouses, direct export contracts with multinational supermarkets meeting strict grading/certification standards, or lower per-unit machinery and input costs."
+                    }
+                  ],
+                  "answer": "First, agribusiness corporations command sufficient capital to fund deep motorized wells, on-site refrigerated packinghouses, and mechanized harvesting that smallholders cannot afford. Second, vertical integration gives corporate estates direct cold-chain export contracts with foreign supermarket chains while lowering per-unit shipping and input costs.",
+                  "steps": [
+                    "Advantage 1: Capital for deep wells/cold storage/mechanization.",
+                    "Advantage 2: Direct export commodity-chain contracts and unit-cost savings."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Using Stimulus 2, identify the approximate year Basin L crossed from sustainable water use into aquifer/river overdraft (>100% of recharge), and describe the resulting trend in soil salinity from 1985 to 2025.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies crossover around 2000 (between 88% in 1995 and 112% in 2005, reaching 152% by 2025) AND notes that salinized cropland multiplied sevenfold from 6% in 1985 to 42% in 2025."
+                    }
+                  ],
+                  "answer": "Basin L crossed 100% of natural recharge around 2000 (rising from 88% in 1995 to 112% in 2005 and 152% by 2025). Over the exact same 40-year span, salinized cropland expanded sevenfold from 6% in 1985 to 42% of Basin L's cropland in 2025.",
+                  "steps": [
+                    "Pinpoint 100% recharge crossover (~2000, between 1995 and 2005).",
+                    "Cite 6% -> 42% (7× increase) in salinized cropland."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain the physical geographic process linking intensive irrigation in semi-arid Basin L (Stimulus 2) to soil salinization.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that semi-arid heat evaporates surface irrigation water rapidly faster than water drains downward, leaving dissolved mineral salts behind in the upper root zone until toxic salt concentrations stunt or kill crops."
+                    }
+                  ],
+                  "answer": "In semi-arid climates, high solar heat and dry air cause irrigation water spread across fields to evaporate rapidly before leaching downward; dissolved mineral salts left behind accumulate in the topsoil root zone until rising salinity degrades soil structure and poisons crops.",
+                  "steps": [
+                    "High semi-arid evaporation + inadequate drainage -> dissolved mineral salts concentrate in topsoil."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Synthesize BOTH stimuli to explain why Smallholder farms (<2 ha) are disproportionately more vulnerable than Corporate Agribusiness to Basin L's 152% water overdraft and 42% salinization.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects Stimulus 1 (smallholders hold thin margins—12% export revenue across 74% of farms—and scarce capital/credit) with Stimulus 2 (falling water tables and rising salinity demand costly deeper wells, drip systems, or land relocation that agribusiness can finance but cash-poor smallholders cannot, risking farm loss and debt)."
+                    }
+                  ],
+                  "answer": "Because 74% of Basin L's farmers share just 12% of export earnings (Stimulus 1), smallholders lack the capital reserves or bank credit needed to drill deeper wells as extraction hits 152% of recharge or to invest in subsurface drainage/drip systems as 42% of soils salinize (Stimulus 2)—putting them at severe risk of crop failure, debt, and land dispossession.",
+                  "steps": [
+                    "Cross-link Stim 1 (low capital/revenue share among smallholders) + Stim 2 (152% overdraft / 42% salinity demands costly tech)."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE likely demographic migration impact inside Basin L if 42% soil salinization continues forcing smallholder households off their plots.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains accelerated rural-to-urban migration of displaced smallholders (or international labor emigration) seeking urban wages, expanding informal urban settlements while hollowing out rural farming villages."
+                    }
+                  ],
+                  "answer": "Salinized, unviable small plots act as a severe environmental and economic push factor, driving displaced smallholder families and young adults to migrate permanently to cities (or abroad) for wage labor, expanding peripheral urban informal housing while depopulating Basin L villages.",
+                  "steps": [
+                    "Salinized farm failure -> rural push -> rural-to-urban migration and urban housing strain."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Propose ONE equitable water-governance or agricultural policy Basin L authorities could enact to curb overdraft below 100% of recharge while supporting the 74% smallholder majority.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes a realistic combined policy such as tiered water-pricing/metering quotas capping corporate agribusiness over-pumping while subsidizing precision drip irrigation, soil-desalination drainage, drought-tolerant native crops, or cooperative fair-trade market access for smallholders."
+                    }
+                  ],
+                  "answer": "Basin authorities could enforce metered extraction caps and tiered water fees on heavy corporate users to pull extraction back below 100% of recharge, reinvesting fee revenue to subsidize shared drip-irrigation equipment, drought-tolerant crop diversification, and cooperative export certifications for Basin L's smallholder majority.",
+                  "steps": [
+                    "Address both ecological extraction cap (<100%) and equitable smallholder support."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-fr-two-stimuli-fr2",
+              "type": "FR2S",
+              "topics": [
+                "HG.6.URBAN_SUSTAINABILITY_GENTRIFICATION",
+                "HG.6.INFRASTRUCTURE_HOUSING_SEGREGATION",
+                "HG.1.SCALE_OF_ANALYSIS"
+              ],
+              "prompt": "Refer to Stimulus 1 (Household Income Change in Metro Northbridge, 2010–2025) and Stimulus 2 (Housing Rent vs. Legacy Service-Wage Index in District 4) above.",
+              "stimulusId": "hg-fr-two-stimuli-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using Stimulus 1, explain why relying ONLY on Metro Northbridge's metropolitan-wide income growth average (+24%) would mislead urban housing planners.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites exact district spread from Stimulus 1 (+78% in D4 and +64% in D5 along the rail corridor vs. just +10% in D6) and explains that the +24% metro average (coarse scale of analysis) hides intense localized gentrification and spatial polarization."
+                    }
+                  ],
+                  "answer": "The +24% metropolitan average masks dramatic intra-urban divergence across Districts D1–D6: rail-corridor Districts D4 (+78%) and D5 (+64%) grew roughly three times faster than the metro mean, while adjacent southern District D6 lagged at only +10%. Using a metro-scale average conceals where displacement pressure is acute.",
+                  "steps": [
+                    "Quote D4 (+78%), D5 (+64%), D6 (+10%) vs. +24% average.",
+                    "Link directly to scale-of-analysis masking."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Using Stimulus 2, compare the 2010–2025 change in District 4's median apartment rent with the change in legacy service-worker wages, citing exact index values.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Cites exact index values: Median Rent surged +92% (from 100 in 2010 to 192 in 2025), whereas Legacy Service Wages rose only +24% (from 100 to 124)—meaning rents grew nearly four times faster than longtime residents' earnings."
+                    }
+                  ],
+                  "answer": "Between 2010 and 2025, District 4's median apartment rent index surged by 92% (100 to 192), whereas legacy service-worker wages rose by only 24% (100 to 124)—meaning housing rents escalated nearly four times faster than longtime residents' paychecks.",
+                  "steps": [
+                    "Quote Rent: 100 -> 192 (+92%).",
+                    "Quote Wages: 100 -> 124 (+24%)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify the urban socioeconomic process unfolding in District 4 and explain how the 2012 light-rail corridor triggered it.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies gentrification (specifically transit-induced gentrification) and explains that new rail connectivity dramatically raised District 4's accessibility to downtown jobs, attracting real-estate developers, renovated luxury apartments, upscale cafes, and affluent newcomers who bid up land values and rents."
+                    }
+                  ],
+                  "answer": "District 4 is undergoing transit-induced gentrification. Opening the 2012 light-rail corridor sharply improved commute speed and walkability to the downtown core, attracting developers to renovate older buildings into upscale apartments and retail—drawing wealthier households (+78% district median income) and driving rents up 92%.",
+                  "steps": [
+                    "Name gentrification.",
+                    "Connect 2012 light-rail accessibility -> developer investment -> affluent inflow and surging rents."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain why District 4's median household income jumped +78% (Stimulus 1) even though legacy service-worker wages inside District 4 rose only +24% (Stimulus 2).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Synthesizes BOTH stimuli to explain compositional population turnover (displacement): District 4's rising median income does NOT mean original service workers suddenly got 78% raises—instead, affluent higher-income newcomers moved in while lower-income legacy renters were priced out (many shifting toward District 6)."
+                    }
+                  ],
+                  "answer": "Stimulus 2 proves original service workers did not receive 78% pay raises (their wages rose only 24%). Instead, District 4's +78% median income spike reflects residential turnover and displacement: higher-earning professionals moved into newly renovated rail-corridor housing as rent-burdened lower-income tenants were priced out toward lower-growth districts like D6.",
+                  "steps": [
+                    "Cross-link Stim 1 (+78% median income) vs. Stim 2 (+24% legacy wages) -> demographic turnover/displacement."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Describe ONE positive fiscal or physical benefit AND ONE negative cultural or community impact of gentrification inside District 4.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes one clear positive (e.g., renovated dilapidated buildings, expanded municipal property/sales tax base funding parks/schools, lower vacant storefronts, safer lit transit streets) AND one clear negative (displacement of legacy families, closure of affordable heritage/ethnic small businesses, loss of historic neighborhood identity and social networks)."
+                    }
+                  ],
+                  "answer": "Positive: Renovating aging structures and welcoming higher-spending residents expands municipal property-tax revenue and revitalizes commercial storefronts and streetscapes. Negative: Steep rent hikes displace working-class families and longtime family-owned heritage shops, fracturing community social networks and eroding District 4's historic sense of place.",
+                  "steps": [
+                    "State one concrete positive fiscal/physical gain.",
+                    "State one concrete negative social/cultural loss."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE secondary consequence experienced in Southern District D6 (+10% income growth, off the rail corridor) as displaced tenants relocate there from Districts D4 and D5.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a realistic spillover effect such as longer, costlier car or bus commutes back to core jobs (spatial mismatch), heightened overcrowding or rent pressure on D6's aging affordable stock, or concentrated poverty paired with underfunded local transit and schools."
+                    }
+                  ],
+                  "answer": "As displaced low-income renters relocate to off-rail District D6, they face longer, more expensive bus or car commutes back to central service jobs (spatial mismatch), while D6's lower municipal tax growth (+10%) strains local schools and transit infrastructure.",
+                  "steps": [
+                    "Link displaced inflow to D6 -> longer commutes/spatial mismatch or concentrated underinvestment."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Propose TWO specific urban housing policies Metro Northbridge could enact along future transit corridors to capture smart-growth benefits while preventing displacement.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Proposes two distinct anti-displacement housing policies—e.g., (1) inclusionary zoning requiring a percentage of below-market affordable units in all new rail-station buildings; (2) community land trusts (CLTs) or municipal acquisition preserving permanently affordable apartments; (3) property-tax circuit-breaker caps for legacy senior homeowners; or (4) right-to-return tenant protections and small-business rent stabilization."
+                    }
+                  ],
+                  "answer": "First, Metro Northbridge can enact inclusionary zoning requiring every new apartment project near light-rail stations to reserve at least 20% of units at permanently affordable rents tied to local service wages. Second, the city can fund community land trusts (CLTs) and legacy homeowner property-tax caps before breaking ground on future rail extensions so existing residents share directly in transit upgrades.",
+                  "steps": [
+                    "Policy 1: Inclusionary zoning near rail stations.",
+                    "Policy 2: Community land trusts, municipal affordable acquisition, or legacy property-tax caps."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hg-fr-two-stimuli-fr3",
+              "type": "FR2S",
+              "topics": [
+                "HG.7.ROSTOW_WALLERSTEIN_DEPENDENCY",
+                "HG.7.TRADE_GLOBAL_SUPPLY_CHAINS",
+                "HG.7.INDUSTRIALIZATION_WEBER_LOCATION"
+              ],
+              "prompt": "Refer to Stimulus 1 (GDP Composition by Sector: Core Country C vs. Semi-Periphery Country S) and Stimulus 2 (Global Value Chain Breakdown of a $1,000 Smartphone) above.",
+              "stimulusId": "hg-fr-two-stimuli-s3",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using Stimulus 2, calculate the combined dollar value of a $1,000 smartphone captured by R&D/Design, Advanced Chips, and Branding/Retail versus the combined dollar value captured by Raw Ore and Final Assembly.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates high-value stages = 42% + 28% + 18% = 88% ($880 of $1,000) versus extractive/assembly stages = 4% + 8% = 12% ($120 of $1,000)."
+                    }
+                  ],
+                  "answer": "R&D/Design ($420), Advanced Chips ($280), and Branding/Retail ($180) together capture 88%—or $880—of the $1,000 retail price. Raw Ore ($40) and Final Assembly ($80) together capture only 12%—or $120.",
+                  "steps": [
+                    "High-value stages: 42% + 28% + 18% = 88% = $880.",
+                    "Raw + Assembly stages: 4% + 8% = 12% = $120."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Synthesize Stimulus 1 and Stimulus 2 to explain which smartphone production stages are primarily located in Core Country C (80% Tertiary/Quaternary) versus Semi-Periphery Country S (42% Secondary).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Matches Core Country C (80% tertiary/quaternary GDP) with R&D/Design (42%), Branding/Retail (18%), and top-end chip architecture, while matching Semi-Periphery Country S (42% secondary manufacturing GDP) primarily with Final Assembly (8%) and mid-tier component fabrication."
+                    }
+                  ],
+                  "answer": "Core Country C—where tertiary and quaternary knowledge industries generate 80% of GDP (Stimulus 1)—captures high-margin R&D/Design (42%), Branding/Retail (18%), and leading-edge chip design (Stimulus 2). Semi-Periphery Country S—where secondary manufacturing accounts for 42% of GDP—specializes largely in physical component manufacturing and Final Assembly (8%).",
+                  "steps": [
+                    "Map Core C (80% tertiary/quat) -> R&D, Branding, advanced chip design.",
+                    "Map Semi-Periphery S (42% secondary) -> Final Assembly and factory components."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Identify the global economic geography term describing this spatial split of one product's design, raw minerals, assembly, and marketing across multiple countries.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the New International Division of Labor (NIDL) (also accepting global value chain / post-Fordist flexible spatial division of labor when tied explicitly to core–periphery functional split)."
+                    }
+                  ],
+                  "answer": "This spatial division of design, extraction, assembly, and marketing across core, semi-periphery, and periphery countries is known as the New International Division of Labor (NIDL).",
+                  "steps": [
+                    "Name the New International Division of Labor (NIDL)."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how Stimulus 2 supports Immanuel Wallerstein's World-Systems Theory regarding why global trade can preserve wealth inequalities between Core, Semi-Periphery, and Periphery.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that even when peripheral mines and semi-peripheral factories perform indispensable physical labor and supply materials, high-margin intellectual property, patents, and corporate branding (88% of value) flow overwhelmingly back to Core firms—perpetuating asymmetric global capital accumulation."
+                    }
+                  ],
+                  "answer": "Wallerstein argues global capitalism distributes profit asymmetrically across tiers: Stimulus 2 shows peripheral mineral exporters capture just 4% ($40) and semi-peripheral assembly plants capture only 8% ($80), while Core firms controlling patents, R&D, and global branding capture the lion's share ($880)—reinforcing core wealth dominance.",
+                  "steps": [
+                    "Cite 4% raw ore and 8% assembly vs. 88% R&D/chips/branding.",
+                    "Connect directly to Wallerstein's asymmetric value transfer to the Core."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain ONE reason a core-country smartphone firm locates final assembly in Semi-Periphery Country S rather than in Core Country C despite incurring transoceanic shipping costs.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that smartphones have very high value-to-weight ratios (lightweight, compact air/container shipping cost is tiny per $1,000 unit), so substantially lower assembly labor costs, supplier agglomeration ecosystems, and SEZ tax/customs breaks in Country S vastly outweigh freight expenses."
+                    }
+                  ],
+                  "answer": "Because smartphones are ultra-lightweight high-value items, transoceanic air or container freight costs only a few dollars per handset—far outweighed by lower assembly wages, dense electronics supplier clusters, and Special Economic Zone tax incentives inside Semi-Periphery Country S.",
+                  "steps": [
+                    "Note high value-to-weight ratio (low freight share) + lower wages/supplier clusters/SEZ incentives in Country S."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Explain ONE reason Core Country C experienced domestic regional economic disruption (such as Rust Belt factory closures) even as its national tertiary/quaternary GDP share reached 80%.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains deindustrialization: offshoring routine manufacturing to lower-wage semi-peripheral plants eliminated blue-collar factory jobs and municipal tax bases in older core industrial cities, while new quaternary R&D and finance jobs clustered in separate coastal technopoles requiring university degrees."
+                    }
+                  ],
+                  "answer": "As core manufacturers outsourced assembly abroad (deindustrialization), legacy industrial towns lost stable union factory jobs and tax bases; meanwhile, high-paying quaternary R&D and design jobs concentrated in separate university technopoles and global cities, widening subnational inequality inside Core Country C.",
+                  "steps": [
+                    "Connect deindustrialization to localized job/tax loss in legacy factory towns vs. coastal quaternary hubs."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Describe ONE long-term economic strategy Semi-Periphery Country S can pursue to climb higher up the value chain (from 8% assembly toward 28% Advanced Chips or 42% R&D/Design).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes investing heavily in STEM universities and technical engineering education, funding domestic R&D growth poles/technopoles and patent protections, building domestic global brands, or requiring technology-transfer partnerships with foreign firms."
+                    }
+                  ],
+                  "answer": "Country S can invest heavily in engineering universities, domestic semiconductor R&D labs, intellectual-property protections, and venture-backed technopoles—mirroring South Korea and Taiwan—to cultivate homegrown chipmakers and global consumer brands that capture the 28%–42% value-chain tiers.",
+                  "steps": [
+                    "Propose human-capital STEM investment, R&D technopoles, or domestic brand upgrading."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

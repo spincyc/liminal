@@ -1,0 +1,447 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "psychology",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: Learning Curves, Memory, Social Influence, and Therapy",
+  "author": "psy-mixed-author",
+  "directions": "Timed cumulative practice set: 20 four-choice multiple-choice questions spanning all five AP® Psychology units (4 per unit) in 24 minutes (1.2 minutes per item, matching May 2027 Section I pace). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "psy-mixed-2-f1",
+      "alt": "Line graph of classical conditioning plotting conditioned salivation response (0 to 10 drops) across Trials 1 to 30. Acquisition (Trials 1 to 12) rises smoothly from 0 to 9.2 drops; dashed Extinction with CS only (Trials 13 to 24) drops from 8.0 to 0.2 drops; after a 24-hour pause at Trial 25, the curve jumps back up to 4.6 drops on Trial 26 before declining again to 0.3 drops by Trial 30.",
+      "caption": "Acquisition, extinction, and post-pause recovery across 30 classical conditioning trials."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "psy-mixed-2-s1",
+      "title": "Classical Conditioning Acquisition and Extinction Record",
+      "text": "In a Pavlovian conditioning demonstration, researchers paired a 1,000 Hz tone with meat powder across Trials 1–12, then presented the tone alone during Trials 13–24, paused for 24 hours, and presented the tone alone again on Trials 26–30.",
+      "figureIds": [
+        "psy-mixed-2-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 24,
+          "calculator": "none",
+          "directions": "Choose the best answer for each of the 20 interleaved questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "psy-mixed-2-mc01",
+              "prompt": "On the classical conditioning graph, by how many drops did the conditioned salivation response jump after the 24-hour rest pause between Trial 24 and Trial 26?",
+              "choices": [
+                "0.2 drops",
+                "4.4 drops",
+                "4.6 drops",
+                "9.0 drops"
+              ],
+              "key": "B",
+              "rationale": "Salivation fell to 0.2 drops at Trial 24 and rebounded to 4.6 drops at Trial 26 immediately after the 24-hour pause, a jump of 4.6 − 0.2 = 4.4 drops.",
+              "distractorNotes": {
+                "A": "Reads only the extinguished level at Trial 24 without comparing it to the Trial 26 recovery spike.",
+                "C": "Reads the Trial 26 recovery peak without subtracting the 0.2-drop baseline at Trial 24.",
+                "D": "Compares the acquisition peak (9.2) to the extinguished floor (0.2) rather than measuring the post-pause recovery jump."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ],
+              "stimulusId": "psy-mixed-2-s1"
+            },
+            {
+              "id": "psy-mixed-2-mc02",
+              "prompt": "What classical conditioning phenomenon is demonstrated by the sudden rebound to 4.6 drops at Trial 26 after the 24-hour rest period, and what does it prove about extinction?",
+              "choices": [
+                "Stimulus generalization; the animal confused a new bell pitch with the original food bowl",
+                "Spontaneous recovery; extinction inhibits rather than erases the CS–UCS link",
+                "Higher-order overshadowing; food powder was secretly added during Trial 26",
+                "Latent shaping; the animal explored an unrewarded maze during the 24-hour break"
+              ],
+              "key": "B",
+              "rationale": "Spontaneous recovery is the temporary reappearance of an extinguished conditioned response after a rest interval, demonstrating that extinction creates new inhibitory learning rather than erasing original memory.",
+              "distractorNotes": {
+                "A": "The exact same CS was re-presented after a rest pause rather than introducing a novel similar stimulus.",
+                "C": "Spontaneous recovery occurs specifically when the CS is presented ALONE after a rest interval without any UCS.",
+                "D": "Shaping and latent learning describe operant and spatial learning, not post-extinction classical rebound."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ],
+              "stimulusId": "psy-mixed-2-s1"
+            },
+            {
+              "id": "psy-mixed-2-mc03",
+              "prompt": "During Trials 13 through 24 (the dashed Extinction phase), what exact procedural change caused the conditioned response to decline from 8.0 drops down to 0.2 drops?",
+              "choices": [
+                "Presenting the conditioned stimulus alone without the unconditioned stimulus",
+                "Doubling the intensity of the unconditioned food reward on every trial",
+                "Presenting food continuously without ever sounding the conditioned tone",
+                "Delivering painful electric punishment whenever the animal salivated"
+              ],
+              "key": "A",
+              "rationale": "Extinction in classical conditioning occurs when the CS is presented repeatedly alone without the UCS, weakening anticipatory CR strength.",
+              "distractorNotes": {
+                "B": "Increasing food reward would strengthen acquisition rather than extinguish the response.",
+                "C": "Omitting the tone does not test or extinguish the conditioned response to the tone.",
+                "D": "Classical extinction requires no punishment—only omitting the unconditioned stimulus (food) after the CS."
+              },
+              "topics": [
+                "PSY.3.CLASSICAL_OPERANT_CONDITIONING"
+              ],
+              "stimulusId": "psy-mixed-2-s1"
+            },
+            {
+              "id": "psy-mixed-2-mc04",
+              "prompt": "An athlete recovering from mild dehydration drinks water rapidly when receptors detect elevated blood osmolarity and low fluid volume. Which subcortical brain structure coordinates thirst, hunger, body temperature, and endocrine pituitary release?",
+              "choices": [
+                "Hypothalamus",
+                "Hippocampus",
+                "Reticular formation",
+                "Amygdala"
+              ],
+              "key": "A",
+              "rationale": "The hypothalamus maintains internal bodily homeostasis (hunger, thirst, temperature, circadian rhythms) and directs pituitary hormone secretion.",
+              "distractorNotes": {
+                "B": "The hippocampus consolidates explicit long-term memories rather than governing visceral thirst and temperature homeostasis.",
+                "C": "The reticular formation controls general cortical wakefulness and arousal filtering rather than hormonal thirst.",
+                "D": "The amygdala processes emotional salience and fear conditioning rather than fluid-balance homeostasis."
+              },
+              "topics": [
+                "PSY.1.BRAIN_STRUCTURES_IMAGING"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc05",
+              "prompt": "While listening to a violin solo, how does the human cochlea encode the difference between a very high-pitched piccolo note (4,000 Hz) and a low-pitched tuba note (120 Hz)?",
+              "choices": [
+                "High frequencies activate peripheral retinal rods, while low frequencies vibrate the semicircular canals",
+                "Low frequencies vibrate the narrow stiff base exclusively, while high frequencies silence the auditory nerve",
+                "Both high and low frequencies vibrate strictly the outer ear pinna without stimulating cochlear hair cells",
+                "High pitches use cochlear place coding; low pitches use firing rate (frequency/volley)"
+              ],
+              "key": "D",
+              "rationale": "Place theory best accounts for high-pitched sounds (peaking near the cochlear base), whereas frequency and volley principles explain low-frequency pitch coding.",
+              "distractorNotes": {
+                "A": "Rods detect dim light and semicircular canals detect head rotation, not auditory pitch.",
+                "B": "Reverses basilar-membrane mechanics: high pitches peak near the stiff oval-window base, whereas low pitches vibrate broadly toward the flexible apex.",
+                "C": "All acoustic pitch transduction occurs via hair cells along the basilar membrane inside the cochlea."
+              },
+              "topics": [
+                "PSY.1.SLEEP_SENSATION_PERCEPTION"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc06",
+              "prompt": "In an epigenetic study of stress resilience, researchers compare two genetically identical rat pups raised by either high-nurturing or low-nurturing foster mothers. What experimental advantage did cross-fostering pups provide?",
+              "choices": [
+                "It eliminated the need for any operational definition of maternal grooming",
+                "It proved that maternal genes mutate instantaneously after birth",
+                "It separated postnatal maternal care effects from inherited prenatal genetics",
+                "It ensured that rodent hormone findings transfer identically to human teenagers"
+              ],
+              "key": "C",
+              "rationale": "Cross-fostering breaks the natural confound between a biological mother's genes and her parenting style, isolating postnatal environmental effects on epigenetic gene expression.",
+              "distractorNotes": {
+                "A": "Researchers still operationally defined grooming and licking frequency in minutes per day.",
+                "B": "Cross-fostering tests environmental modulation of gene expression without altering underlying DNA sequences.",
+                "D": "Animal models clarify biological mechanisms but require caution before generalizing directly to humans."
+              },
+              "topics": [
+                "PSY.1.HEREDITY_EVOLUTION_GENETICS"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc07",
+              "prompt": "Which sequence correctly traces the path of an electrical and chemical signal through a single neuron and across to the next neuron?",
+              "choices": [
+                "Synaptic cleft → Myelin sheath → Axon terminals → Dendrites → Soma",
+                "Soma → Dendrites → Synaptic cleft → Axon → Postsynaptic vesicles",
+                "Axon terminals → Axon → Soma → Dendrites → Synaptic cleft → Myelin",
+                "Dendrites → Soma → Axon → Terminals → Synaptic cleft → Receptors"
+              ],
+              "key": "D",
+              "rationale": "Neurons receive input at dendrites/soma, fire an action potential down the axon to axon terminals, and release neurotransmitters across the synaptic cleft to postsynaptic receptors.",
+              "distractorNotes": {
+                "A": "Myelin insulates the axon shaft rather than serving as a receiving input port before the terminals.",
+                "B": "Action potentials travel from the soma down the axon, and vesicles reside in presynaptic terminals rather than postsynaptic membranes.",
+                "C": "Reverses normal unidirectional signaling from receiving dendrites down the axon to terminal release."
+              },
+              "topics": [
+                "PSY.1.NEURON_SYNAPTIC_TRANSMISSION"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc08",
+              "prompt": "In a perception lab, six volunteers completed a visual-search task with accuracy values of 55, 62, 68, 70, 75, and 90. What is the range of this dataset?",
+              "choices": [
+                "15",
+                "35",
+                "69",
+                "70"
+              ],
+              "key": "B",
+              "rationale": "The range equals maximum minus minimum: 90 − 55 = 35.",
+              "distractorNotes": {
+                "A": "Subtracts the two highest values (90 − 75) rather than subtracting the overall minimum from the overall maximum.",
+                "C": "Computes the median (average of 68 and 70) rather than the range.",
+                "D": "Computes the arithmetic mean (420 / 6 = 70) rather than the spread between highest and lowest values."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc09",
+              "prompt": "After a friend shows Carlos an ambiguous sketch right after talking about farm animals, Carlos immediately sees a duck; when another friend talks about Easter before showing the identical sketch, she sees a rabbit. Which cognitive process steered their differing interpretations?",
+              "choices": [
+                "Absolute sensory threshold",
+                "Retinal binocular disparity",
+                "Weber's proportional law",
+                "Perceptual set from priming"
+              ],
+              "key": "D",
+              "rationale": "A perceptual set is a mental predisposition shaped by context or schemas that steers top-down perception of ambiguous stimuli.",
+              "distractorNotes": {
+                "A": "The sketch is plainly visible above threshold; context shaped interpretation rather than detection sensitivity.",
+                "B": "Both viewers looked at the exact same flat drawing; expectations rather than binocular eye angles altered perception.",
+                "C": "Weber's law governs just-noticeable sensory intensity differences rather than semantic priming of ambiguous figures."
+              },
+              "topics": [
+                "PSY.2.PERCEPTION_ATTENTION_SCHEMAS"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc10",
+              "prompt": "A chess grandmaster can glance at a mid-game chessboard for five seconds and reconstruct all 24 piece positions nearly flawlessly, yet performs no better than a novice when the same 24 pieces are placed in completely random illegal squares. What does this classic result show about expert memory?",
+              "choices": [
+                "Expertise relies on meaningful schema chunking rather than photographic memory",
+                "Random board positions trigger anterograde amnesia in tournament players",
+                "Chess masters possess an enlarged sensory iconic buffer lasting ten full minutes",
+                "Chess skill depends strictly on procedural cerebellum reflexes without working memory"
+              ],
+              "key": "A",
+              "rationale": "Experts organize real game configurations into meaningful tactical chunks stored in long-term schemas; random placements break those schemas, shrinking working-memory recall back to ordinary limits.",
+              "distractorNotes": {
+                "B": "Random boards simply lack meaningful tactical patterns to chunk into familiar schemas.",
+                "C": "If masters had photographic iconic buffers, they would recall random boards just as effortlessly as real game boards.",
+                "D": "Reconstructing real game positions actively engages meaningful long-term schemas inside working memory."
+              },
+              "topics": [
+                "PSY.2.MEMORY_ENCODING_STORAGE"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc11",
+              "prompt": "A new math-readiness exam for incoming engineering majors correlates strongly (r = +0.76) with first-year calculus GPA measured nine months later. Which form of validity does this strong correlation support?",
+              "choices": [
+                "Predictive criterion validity",
+                "Face standardization validity",
+                "External cultural bias",
+                "Test-retest split reliability"
+              ],
+              "key": "A",
+              "rationale": "Criterion-related (specifically predictive) validity evaluates how accurately an assessment forecasts performance on an independent future criterion like first-year calculus grades.",
+              "distractorNotes": {
+                "B": "Face validity merely asks whether items look relevant on the surface without empirical GPA correlation.",
+                "C": "A strong positive correlation with actual calculus performance provides positive validity evidence rather than showing bias.",
+                "D": "Reliability assesses internal or temporal consistency of the test with itself, not how well it forecasts future real-world outcomes."
+              },
+              "topics": [
+                "PSY.2.INTELLIGENCE_ASSESSMENT_PSYCHOMETRICS"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc12",
+              "prompt": "In Diana Baumrind's parenting typology, which parenting style combines very high warmth and affectionate responsiveness with very low demands, few household limits, and rare behavioral discipline?",
+              "choices": [
+                "Authoritative parenting",
+                "Authoritarian parenting",
+                "Uninvolved parenting",
+                "Permissive parenting"
+              ],
+              "key": "D",
+              "rationale": "Permissive (indulgent) parents are warm and nurturing but set few consistent rules or expectations.",
+              "distractorNotes": {
+                "A": "Authoritative parents combine high warmth with clear, consistent, well-explained behavioral expectations.",
+                "B": "Authoritarian parents combine strict rigid demands with low emotional warmth.",
+                "C": "Uninvolved parents are low in both emotional responsiveness and behavioral expectations."
+              },
+              "topics": [
+                "PSY.3.SOCIAL_MORAL_ATTACHMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc13",
+              "prompt": "When asked to list why their community orchestra sounded great at Friday's concert, players credit their own dedication and musicality; when the brass section misses an entrance, they blame the auditorium's echoing acoustics. Which bias is evident?",
+              "choices": [
+                "Pluralistic ignorance",
+                "Just-world attribution",
+                "Self-serving attribution bias",
+                "Door-in-the-face compliance"
+              ],
+              "key": "C",
+              "rationale": "Crediting internal skill for positive outcomes while blaming situational factors for mistakes exemplifies self-serving (and group-serving) attribution bias.",
+              "distractorNotes": {
+                "A": "Pluralistic ignorance misinterprets bystanders' calm faces as signaling no emergency rather than explaining performance wins and errors.",
+                "B": "Just-world thinking assumes victims deserve misfortune rather than crediting oneself for success and blaming acoustics for errors.",
+                "D": "Door-in-the-face is a two-step persuasion request strategy rather than an attribution pattern."
+              },
+              "topics": [
+                "PSY.4.ATTRIBUTION_ATTITUDES_PERSUASION"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc14",
+              "prompt": "According to Robert Zajonc's drive theory of social facilitation, why does performing in front of an attentive audience hurt performance on an unfamiliar complex skill while helping performance on an overlearned routine skill?",
+              "choices": [
+                "Audiences induce social loafing whenever only one performer stands onstage",
+                "Observers drain oxygen from the room and lower alertness on simple tasks",
+                "Audience presence elevates physiological arousal, strengthening whichever response is currently dominant",
+                "Simple skills rely exclusively on external locus of control while complex skills rely on neuroticism"
+              ],
+              "key": "C",
+              "rationale": "Social facilitation raises arousal, which amplifies dominant responses—boosting accuracy on well-practiced tasks (where correct acts are dominant) and increasing mistakes on novel tasks (where errors are dominant).",
+              "distractorNotes": {
+                "A": "Social loafing occurs when individual effort is anonymous inside a group, not when a solo performer is spotlighted.",
+                "B": "Social facilitation occurs through heightened psychological and sympathetic arousal, not room oxygen changes.",
+                "D": "The task-difficulty split reflects arousal boosting dominant responses (correct for experts, errors for novices)."
+              },
+              "topics": [
+                "PSY.4.GROUP_DYNAMICS_CONFORMITY"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc15",
+              "prompt": "A researcher studies two groups of college freshmen who live on the same dorm floor and find that pairs assigned to neighboring rooms become close friends far more often than pairs living at opposite ends of the hall. Which predictor of interpersonal attraction is illustrated?",
+              "choices": [
+                "Scapegoat intergroup displacement",
+                "Proximity enabling repeated contact",
+                "Passionate triangular infatuation",
+                "Reciprocal altruism requiring costly sacrifice"
+              ],
+              "key": "B",
+              "rationale": "Physical and functional proximity strongly predicts friendship formation by increasing everyday interaction and the mere exposure effect.",
+              "distractorNotes": {
+                "A": "Scapegoating blames out-groups during hardship rather than forming friendships with neighbors.",
+                "C": "Dorm floor friendships arise primarily from physical proximity and mere exposure rather than romantic passion.",
+                "D": "Roommate friendships form through everyday accessible contact rather than costly emergency rescues."
+              },
+              "topics": [
+                "PSY.4.PREJUDICE_PROSOCIAL_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc16",
+              "prompt": "During a tense horror movie, a viewer notices her heart pounding and palms sweating, interprets those sensations together with the dark spooky soundtrack as terror, and consciously feels deeply afraid. Which theory of emotion best accounts for this sequence?",
+              "choices": [
+                "Maslow's need hierarchy",
+                "Drive-reduction homeostasis",
+                "Schachter-Singer two-factor theory",
+                "Cannon-Bard simultaneous theory"
+              ],
+              "key": "C",
+              "rationale": "Schachter-Singer's two-factor theory posits that conscious emotion emerges when physiological arousal is cognitively labeled using situational cues.",
+              "distractorNotes": {
+                "A": "Maslow's hierarchy describes broad motivational needs rather than rapid cognitive labeling of bodily arousal.",
+                "B": "Drive-reduction explains restoring biological deficits like hunger or thirst rather than emotional appraisal of a movie.",
+                "D": "Cannon-Bard proposes that bodily arousal and conscious fear arise simultaneously and independently without interpretive labeling."
+              },
+              "topics": [
+                "PSY.4.MOTIVATION_EMOTION_THEORIES"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc17",
+              "prompt": "A patient has survived three months of severe work layoffs and family caregiving stress; she reports catching her third respiratory cold in six weeks and feels persistently exhausted. Which stage of Selye's General Adaptation Syndrome best fits her current state?",
+              "choices": [
+                "Peak resistance plateau",
+                "Initial alarm stage",
+                "Parasympathetic recovery rebound",
+                "Exhaustion stage"
+              ],
+              "key": "D",
+              "rationale": "Prolonged unrelieved stress depletes adaptive reserves in Selye's Exhaustion stage, elevating vulnerability to infections and physical breakdown.",
+              "distractorNotes": {
+                "A": "During resistance, physiological defenses remain temporarily elevated before chronic depletion triggers frequent illness.",
+                "B": "The alarm stage represents the immediate acute sympathetic shock at stressor onset rather than immune depletion months later.",
+                "C": "Recovery occurs after the stressor ends and health rebounds, whereas her chronic stress persists and immunity is compromised."
+              },
+              "topics": [
+                "PSY.5.STRESS_COPING_HEALTH"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc18",
+              "prompt": "In positive psychology research, what distinguishes psychological resilience from simple absence of negative emotions?",
+              "choices": [
+                "Resilience occurs exclusively in people diagnosed with Bipolar I mania",
+                "Resilience is adapting constructively despite experiencing genuine distress",
+                "Resilience means feeling permanent euphoria and never mourning painful losses",
+                "Resilience is strictly an unchangeable genetic score fixed at conception"
+              ],
+              "key": "B",
+              "rationale": "Resilience reflects flexible adaptation, effective coping, and recovery of psychological well-being in the face of significant adversity.",
+              "distractorNotes": {
+                "A": "Clinical mania is a mood disorder involving impaired judgment, not healthy adaptive resilience.",
+                "C": "Resilient individuals still experience authentic grief and stress; resilience reflects adaptive recovery rather than numbness.",
+                "D": "Resilience is fostered dynamically by social support, coping skills, optimism, and community resources."
+              },
+              "topics": [
+                "PSY.5.POSITIVE_PSYCHOLOGY_WELLBEING"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc19",
+              "prompt": "A client experiencing severe fear of flying is placed inside a therapist-guided virtual-reality airplane cabin that simulates turbulence until her intense panic gradually subsides without escaping the simulation. Which behavioral therapy principle drives this reduction in fear?",
+              "choices": [
+                "Biomedical electroconvulsive shock",
+                "Psychodynamic free association",
+                "Extinction via controlled exposure",
+                "Aversive counterconditioning"
+              ],
+              "key": "C",
+              "rationale": "Remaining in the feared situation safely until anxiety naturally declines prevents avoidance reinforcement and extinguishes the conditioned fear response.",
+              "distractorNotes": {
+                "A": "Virtual-reality exposure is a behavioral psychotherapy without electrical brain stimulation.",
+                "B": "Free association verbally explores uncensored memories rather than conducting direct virtual-reality phobia exposure.",
+                "D": "Aversive conditioning pairs an unwanted habit with unpleasant discomfort rather than safely extinguishing a phobia."
+              },
+              "topics": [
+                "PSY.5.PSYCHOTHERAPY_BIOMEDICAL_TREATMENT"
+              ]
+            },
+            {
+              "id": "psy-mixed-2-mc20",
+              "prompt": "A man reports waking up in an unfamiliar city 400 miles from home with no recollection of his name, past life, or how he traveled there, following the sudden collapse of his family business, yet medical scans show zero brain trauma. Which rare dissociative phenomenon matches this description?",
+              "choices": [
+                "Dissociative amnesia with dissociative fugue",
+                "Anterograde hippocampal dementia",
+                "Paranoid schizophrenia spectrum episode",
+                "Bipolar I depressive stupor"
+              ],
+              "key": "A",
+              "rationale": "Dissociative fugue (a subtype of dissociative amnesia) involves sudden, unexpected travel away from home accompanied by inability to recall one's identity or autobiographical past following severe stress.",
+              "distractorNotes": {
+                "B": "Medical scans show zero neurological damage, and anterograde amnesia impairs forming new memories rather than forgetting one's identity.",
+                "C": "Schizophrenia centers on hallucinations, delusions, and disorganized speech rather than sudden autobiographical memory loss with travel.",
+                "D": "Depressive episodes cause persistent sadness and low energy without erasing personal identity during purposeful travel."
+              },
+              "topics": [
+                "PSY.5.ANXIETY_MOOD_SCHIZOPHRENIA"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

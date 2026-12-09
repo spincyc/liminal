@@ -1,0 +1,174 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Poetry I",
+  "author": "elit-review-author",
+  "summary": "A retrieval-first review of AP® English Literature Unit 2: poetic speaker and dramatic occasion, structural contrasts across stanzas, sensory imagery and diction, and simile/metaphor analysis. Complete all five checks cold before reviewing the summary.",
+  "minutes": 40,
+  "figures": [
+    {
+      "id": "elit-review-u2-g1",
+      "alt": "Four-tier vertical flowchart for Unit 2 Poetry Close Reading moving from Layer 1 Literal Situation (who speaks, to whom, on what occasion) to Layer 2 Craft and Imagery (diction, sensory details, simile, metaphor) to Layer 3 Structure and Contrasts (stanza shifts, juxtaposed images, tonal turns) down to Defensible Interpretation.",
+      "caption": "Always verify Layer 1 (literal dramatic situation) before leaping to figurative and thematic claims."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Cold close-reading checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Work through every check from memory first. Missed checks direct you straight to the section below to tighten your poetry habits."
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u2-c1",
+          "see": "core-concepts",
+          "prompt": "Why must AP® English Literature readers never assume the poetic 'I' is automatically the poet's own literal autobiography?",
+          "hint": "Consider poems written from the viewpoint of a historical duke, a caged captive, or a fictionalized persona.",
+          "answer": "A poet constructs a dramatic speaker (persona) suited to the poem's occasion—sometimes sharing values with the poet, other times serving as an ironic or fictional mask. Writing 'the speaker' keeps analysis grounded in the text rather than unverified biography.",
+          "steps": [
+            "Ask: Who speaks, to whom (explicit or implied audience), and in response to what immediate occasion?",
+            "Refer to 'the speaker' for feelings/attitudes and to the poet's name for artistic choices ('Keats juxtaposes...', 'Dunbar repeats...')."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u2-c2",
+          "see": "core-concepts",
+          "prompt": "Distinguish denotation from connotation using a concrete word pair (such as 'house' vs. 'cottage' vs. 'shanty'), and explain how connotation drives poetic tone.",
+          "hint": "Compare dictionary definition against emotional, sensory, and social associations.",
+          "answer": "Denotation is a word's literal dictionary meaning (all three name dwellings); connotation is the cluster of emotional and cultural associations ('cottage' evokes humble warmth; 'shanty' evokes fragile poverty). Accumulating shared connotations establishes the speaker's attitude (tone).",
+          "steps": [
+            "Circle emotionally charged nouns, verbs, and adjectives in each stanza.",
+            "Check whether connotations cluster consistently or clash sharply to create tension."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u2-c3",
+          "see": "traps-and-models",
+          "prompt": "Explain the two halves of any metaphor or simile—tenor (literal subject) and vehicle (figurative comparison)—and why naming ONLY 'the poet uses a metaphor' earns zero analytical credit.",
+          "hint": "Ask what exact qualities the vehicle transfers onto the tenor.",
+          "answer": "The tenor is what is literally being described, and the vehicle is the image compared to it. Merely spotting a metaphor proves nothing; true analysis explains which exact attributes of the vehicle reshape how we understand the tenor (for example, calling a caged bird's song 'a prayer' shifts birdsong from cheerful ornament to anguished spiritual supplication).",
+          "steps": [
+            "Identify literal subject (tenor) and figurative image (vehicle).",
+            "Name 2–3 exact qualities carried over—and note any ironic mismatch."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u2-c4",
+          "see": "worked-examples",
+          "prompt": "Read this original four-line practice stanza: 'The orchard sheds its gilded coat, / Bare boughs knock dry against the eaves; / Yet underneath the frozen moat / One stubborn root its pulse conceives.' Identify the structural contrast inside the stanza and explain how the figurative verbs shape its tone.",
+          "hint": "Spot the pivot word in line 3 and compare the imagery above ground with the imagery below.",
+          "answer": "Pivoting on 'Yet' at line 3, the stanza contrasts surface winter bareness ('sheds its gilded coat', 'knock dry') against hidden underground vitality ('stubborn root its pulse conceives'). Pairing loss of regal splendor with living heartbeat ('pulse') creates a tone of sober resilience rather than despair.",
+          "steps": [
+            "Locate the shift ('Yet' splitting lines 1–2 from lines 3–4).",
+            "Unpack both metaphors ('gilded coat' = autumn wealth shed; 'pulse conceives' = quiet life enduring beneath frost)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elit-review-u2-c5",
+          "see": "core-concepts",
+          "prompt": "How do stanza breaks function as structural tools in lyric poetry rather than mere visual decoration?",
+          "hint": "Think about shifts in time of day, sensory focus, setting, or speaker attitude from stanza to stanza.",
+          "answer": "Stanza breaks organize an evolving progression—often shifting time (morning to dusk), focus (outdoor freedom to indoor confinement), sensory channel (sight to sound), or stance (observation to inward realization). Tracking what changes between stanzas reveals a poem's skeleton.",
+          "steps": [
+            "Summarize each stanza's central focus in 4–5 words beside the margin.",
+            "Compare stanza 1 directly against the final stanza to spot evolution or circular return."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-concepts",
+      "title": "Core Unit 2 rules: Reading poetry from literal base to meaning",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "elit-review-u2-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Never skip the literal paraphrase",
+          "text": "Before hunting hidden symbols, read every sentence to its terminal punctuation and establish what literally happens. If a poem addresses Autumn as a gleaner beside a cider-press or watches a caged bird beat iron bars, anchor your interpretation cleanly in that concrete dramatic occasion first.",
+          "conditions": [
+            "Identify all five sensory modes in imagery: visual (sight), auditory (sound), tactile (touch), olfactory (smell), and kinesthetic (motion/weight).",
+            "Pair every contrast (bright vs. dark, freedom vs. bars, abundance vs. bareness) directly with the speaker's attitude."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 2 traps and model sentences",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing 'The poet uses imagery to help the reader visualize the autumn scene.'",
+          "fix": "Name the exact KIND of imagery and its emotional effect: 'Tactile verbs of swelling abundance (\"load\", \"bend\", \"plump\") saturate stanza 1 with mellow ripeness before twilight sounds gently introduce mortality.'"
+        },
+        {
+          "type": "trap",
+          "text": "Stopping at line breaks as if every line were a complete sentence.",
+          "fix": "Follow commas, semicolons, and periods across line breaks so you never misread subject-verb relationships or miss where a figurative comparison actually completes."
+        },
+        {
+          "type": "model",
+          "prompt": "Explaining a stanza-to-stanza contrast concisely.",
+          "text": "Whereas stanza 1 dwells on sunlit sensory abundance outside the cage—bright upland slopes and rivers 'like a stream of glass'—stanza 2 pivots abruptly to bruised flesh and 'blood... red on the cruel bars,' rendering confinement visceral through stark juxtaposition."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked close-reading example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Original practice poem snippet: 'At noon the harbor bells rang brass and clear, / Calling the coasters from the sunny quay; / At dusk one foghorn moaned across the pier / Like a lost hound that bays an empty sea.' Analyze how diction, sensory contrast, and simile build tonal progression.",
+          "answer": "The quatrain pivots cleanly from brisk midday community to lonely twilight mourning through contrasting sound imagery and an evocative closing simile.",
+          "steps": [
+            "Structural Contrast: Lines 1–2 ('At noon... sunny quay') pair with lines 3–4 ('At dusk... empty sea') across an exact midday-to-dusk split.",
+            "Sound & Diction: Crisp bright acoustics ('rang brass and clear', 'Calling') yield to heavy, mournful sound ('moaned', 'bays').",
+            "Simile Analysis: Comparing the foghorn to 'a lost hound that bays an empty sea' transfers abandonment, loyalty, and unanswered yearning onto the mechanical harbor warning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Poetry Analysis (Q1) workshop guide",
+              "ref": "guide:fr-poetry-analysis"
+            },
+            {
+              "label": "Unit 5 review: Poetry II",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

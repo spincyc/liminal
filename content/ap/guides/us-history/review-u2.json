@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Period 2: 1607–1754",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 2 (1607–1754): comparative European empires (Spain, France, Netherlands, Britain), British regional colonies, mercantilism, Bacon's Rebellion and chattel slavery, Indigenous diplomacy/wars, and the Great Awakening vs. Enlightenment.",
+  "minutes": 45,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 2 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u2-c1",
+          "see": "what-to-know",
+          "prompt": "Contrast the economic foundations, demographics, and religious environments of New England, the Middle Colonies, the Chesapeake, and the Lower South (1607–1754).",
+          "hint": "Pair family towns/timber, breadbasket pluralism, tobacco/indentures->slavery, and rice/indigo Black majorities.",
+          "answer": "New England: family Puritan migration, compact towns, rocky soil -> fishing, lumber, shipping, mixed farms. Middle Colonies (PA/NY): ethnically and religiously diverse ('breadbasket' wheat/grain exports, major commercial ports). Chesapeake (VA/MD): male-skewed early migration, tobacco plantations shifting from indentured servants to enslaved Africans. Lower South (SC/GA): subtropical rice and indigo estates with enslaved African majorities.",
+          "steps": [
+            "Name economy + labor for all four British colonial regions.",
+            "Link demographics and geography to each region's social order."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u2-c2",
+          "see": "what-to-know",
+          "prompt": "Explain how Bacon's Rebellion (1676) accelerated the shift from European indentured servitude to racialized hereditary chattel slavery in Virginia.",
+          "hint": "Connect former indentured land hunger and cross-racial rebellion to planter labor choices and slave codes.",
+          "answer": "When frustrated former indentured servants and enslaved allies joined Nathaniel Bacon to attack Indigenous villages and burn Jamestown, Chesapeake elites realized freed European servants posed an armed political threat. Planters turned decisively to perpetual African chattel slavery (codified in the 1662 and 1705 Virginia slave laws) while extending racial privileges to poor white Virginians.",
+          "steps": [
+            "Identify the cross-class frontier tension in 1676.",
+            "Link elite fear directly to racialized slavery and white racial solidarity."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u2-c3",
+          "see": "traps-and-models",
+          "prompt": "Compare Metacom's War (1675–1676) in New England and the Pueblo Revolt (1680) in New Mexico in terms of causes and long-term outcomes.",
+          "hint": "Both resisted European encroachment/coercion, yet one broke Indigenous regional power while the other forced Spanish accommodation.",
+          "answer": "Both wars united Indigenous coalitions against European land encroachment and cultural coercion. Metacom's (King Philip's) War devastated frontier towns before English militias and Mohawk allies broke organized Indigenous military power in southern New England. By contrast, Popé's 1680 Pueblo Revolt expelled Spain from Santa Fe for twelve years and forced Spanish authorities after 1692 to curb encomienda abuses and tolerate Pueblo religious rituals.",
+          "steps": [
+            "State the shared cause (encroachment and cultural/religious coercion).",
+            "Contrast the sharply different long-term outcomes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u2-c4",
+          "see": "what-to-know",
+          "prompt": "Explain how both the First Great Awakening (1730s–1740s) and the European Enlightenment reshaped colonial attitudes toward authority before 1754.",
+          "hint": "Pair Whitefield/Edwards's emotional conversion and New Light dissent with Locke/Franklin's reason and Zenger's press liberty.",
+          "answer": "The First Great Awakening emphasized personal spiritual conversion over established clerical hierarchy, fostering intercolonial identity and Baptist/Presbyterian growth. Simultaneously, Enlightenment thinkers spread Lockean natural rights, scientific inquiry, and press freedom (Zenger acquittal, 1735). Both currents accustomed colonists to questioning inherited authority.",
+          "steps": [
+            "Define Great Awakening's challenge to religious hierarchy.",
+            "Define Enlightenment's challenge to arbitrary political authority."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 2 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u2-c5",
+          "see": "worked-examples",
+          "prompt": "Explain how Britain's Navigation Acts reflected mercantilism—and why decades of 'salutary neglect' weakened imperial control by 1754.",
+          "hint": "Contrast mercantilist theory (enumerated staples routed through England) against colonial assembly growth and smuggling.",
+          "answer": "Mercantilist Navigation Acts required enumerated colonial exports (tobacco, sugar) to travel on British/colonial vessels through English ports to maximize metropolitan bullion and customs. Yet Britain's loose enforcement during European wars ('salutary neglect') fostered colonial smuggling and powerful elected assemblies that claimed local taxing autonomy.",
+          "steps": [
+            "State the goal of the Navigation Acts.",
+            "Explain the unintended political habit bred by salutary neglect."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u2-c6",
+          "see": "traps-and-models",
+          "prompt": "Give two specific ways enslaved Africans resisted bondage or preserved cultural identity in British North America between 1619 and 1754.",
+          "hint": "Think overt uprising (Stono 1739) alongside Lowcountry Gullah language, family networks, work slowdowns, and syncretic religion.",
+          "answer": "Enslaved Africans engaged in overt collective rebellion—most famously the 1739 Stono Rebellion in South Carolina—as well as covert resistance (breaking tools, feigning illness, escaping) and cultural preservation through kinship ties, West African spirituals, and Gullah Creole in the Lowcountry.",
+          "steps": [
+            "Include one overt act (Stono Rebellion, 1739).",
+            "Include one covert or cultural persistence example (Gullah, kinship, work slowdowns)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 2: 1607–1754)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 2 (1607–1754) foundational milestones and regional comparisons.",
+          "head": [
+            "Milestone / Institution",
+            "Date",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Jamestown & House of Burgesses",
+              "1607 / 1619",
+              "First permanent English settlement; first colonial representative assembly; first enslaved Africans reach VA"
+            ],
+            [
+              "Mayflower Compact & Mass. Bay",
+              "1620 / 1630",
+              "Puritan covenant self-government ('city upon a hill'); Roger Williams/Anne Hutchinson dissent -> Rhode Island"
+            ],
+            [
+              "Navigation Acts",
+              "1651+",
+              "Mercantilist trade rules channeling colonial staples to England, loosely enforced under salutary neglect"
+            ],
+            [
+              "Virginia Slave Codes & Bacon's Rebellion",
+              "1662–1705",
+              "Hereditary race-based slavery (status via mother) replaces European indentured servitude"
+            ],
+            [
+              "Metacom's War & Pueblo Revolt",
+              "1675 / 1680",
+              "Major Indigenous coalitions resist New England expansion and Spanish New Mexico coercion"
+            ],
+            [
+              "Zenger Trial & First Great Awakening",
+              "1735 / 1730s–40s",
+              "Press-freedom precedent; Edwards/Whitefield revivals unify colonies and question hierarchy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 2 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming colonial New England had no connection to Atlantic slavery because enslaved people were only 2–3% of its population.",
+          "fix": "New England merchants, shipbuilders, fisheries, and rum distillers were tightly integrated into the Atlantic slave economy, supplying West Indian sugar estates and participating in the triangle trade."
+        },
+        {
+          "type": "trap",
+          "text": "Conflating the First Great Awakening (1730s–1740s, Period 2) with the Second Great Awakening (early 1800s, Period 4).",
+          "fix": "First Great Awakening = Edwards, Whitefield, Old/New Lights, colonial identity. Second Great Awakening = Charles Finney, Burned-Over District, immediate abolitionism, temperance, and Seneca Falls."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 2 comparison sentence contrasting French and British colonial strategies:",
+          "text": "Whereas sparsely settled New France depended on fur-trading forts, Jesuit diplomacy, and kinship alliances with Algonquian and Huron partners, populous British agricultural colonies expanded aggressively onto fenced farmland, generating recurring borderland wars with neighboring Indigenous nations."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 2 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why colonial assemblies gained major political leverage over royal governors between 1689 and 1754.",
+          "answer": "Following England's 1688 Glorious Revolution and decades of salutary neglect, elected lower houses (such as Virginia's House of Burgesses and Massachusetts's General Court) asserted the 'power of the purse'—controlling local tax bills and royal governors' salaries—forcing governors to compromise with colonial elites on local legislation.",
+          "steps": [
+            "Anchor to post-1689 salutary neglect.",
+            "Explain the exact fiscal lever ('power of the purse' over governors' pay)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Proceed to Unit 3 review",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

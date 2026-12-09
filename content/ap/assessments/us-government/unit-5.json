@@ -1,0 +1,533 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Political Participation",
+  "author": "usgov-units-author",
+  "directions": "This Unit 5 practice test contains 15 multiple-choice questions (20 minutes) and 2 free-response questions: 1 Quantitative Analysis (4 points) and 1 Argument Essay (6 points) in 55 minutes (75 minutes total). No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "usgov-u5-f2",
+      "alt": "Two 5-by-5 grid diagrams representing an identical 25-precinct state with 15 shaded Party X squares (left three columns) and 10 open Party Y circles (right two columns), divided into 5 equal districts of 5 precincts each. Map A uses vertical districts yielding 3 Party X seats and 2 Party Y seats. Map B uses horizontal districts where every district has 3 Party X and 2 Party Y precincts, yielding 5 Party X seats and 0 Party Y seats.",
+      "caption": "Simulated redistricting comparison: how district lines reshape legislative seats from an identical voter map."
+    },
+    {
+      "id": "usgov-u5-f1",
+      "alt": "Grouped bar chart of simulated federal election spending in billions of dollars across four cycles. Candidate Committees: $2.2B (2012), $2.4B (2016), $3.2B (2020), $3.4B (2024). Independent Outside Groups (Super PACs): $1.0B (2012), $1.4B (2016), $2.8B (2020), $4.2B (2024).",
+      "caption": "Simulated post-Citizens United campaign finance dataset: candidate committee versus independent outside spending, 2012–2024."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "usgov-u5-s1",
+      "title": "Redistricting Plans in a 25-Precinct State",
+      "text": "Note: Simulated civic redistricting diagram created for practice. Every precinct has equal population; each district elects one representative by simple majority.",
+      "figureIds": [
+        "usgov-u5-f2"
+      ]
+    },
+    {
+      "id": "usgov-u5-s2",
+      "title": "Simulated Federal Election Spending: Candidate Committees vs. Independent Outside Groups",
+      "text": "Note: Simulated campaign-finance dataset created for practice. Candidate committees are subject to federal individual contribution limits ('hard money'); independent outside groups such as Super PACs may raise and spend unlimited sums so long as they do not coordinate directly with candidates.",
+      "figureIds": [
+        "usgov-u5-f1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-u5-mc01",
+              "prompt": "In Map B of the redistricting diagram, Party Y receives 40% of the statewide precincts (10 of 25) yet wins 0 of the 5 legislative seats. Which redistricting tactic produced this outcome?",
+              "choices": [
+                "Packing Party Y voters into one overwhelming district",
+                "Violating Baker v. Carr with uneven precinct counts",
+                "Cracking Party Y voters across all five districts as a minority",
+                "Using proportional multi-member representation across the state"
+              ],
+              "key": "C",
+              "rationale": "Map B illustrates partisan cracking: dispersing Party Y's 40% statewide population thinly across all five districts (3 X to 2 Y in each) so Party Y cannot win a majority in any district.",
+              "distractorNotes": {
+                "A": "Packing concentrates opposing voters into one or two overwhelming districts (leaving them at least those seats), whereas Map B splits them 2-to-3 across every district to win zero seats.",
+                "B": "Both maps contain exactly 5 equal-population precincts per district, satisfying the one-person, one-vote population rule.",
+                "D": "Proportional representation would award Party Y 2 of 5 seats (40%), not 0 of 5 seats."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ],
+              "stimulusId": "usgov-u5-s1"
+            },
+            {
+              "id": "usgov-u5-mc02",
+              "prompt": "Under the Supreme Court's decisions in Baker v. Carr (1962) and Shaw v. Reno (1993), which constitutional defect would make a real-world state redistricting map vulnerable to a Fourteenth Amendment Equal Protection challenge?",
+              "choices": [
+                "Allowing a state legislature rather than the Supreme Court to draw initial House maps",
+                "Ensuring every congressional district contains roughly equal numbers of total residents",
+                "Requiring congressional candidates to reside inside the state they seek to represent",
+                "Unequal district populations or using race as the main mapping factor"
+              ],
+              "key": "D",
+              "rationale": "Baker v. Carr opened federal courts to malapportionment suits enforcing equal population ('one person, one vote'), and Shaw v. Reno held that bizarrely shaped districts drawn predominantly on the basis of race trigger strict scrutiny under the Equal Protection Clause.",
+              "distractorNotes": {
+                "A": "State legislatures (or state commissions) hold primary constitutional authority to draw congressional maps after each census.",
+                "B": "Equal population across districts is constitutionally REQUIRED under Baker v. Carr and one-person, one-vote doctrine.",
+                "C": "Article I specifically requires U.S. Representatives to be inhabitants of the state in which they are elected."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS"
+              ],
+              "stimulusId": "usgov-u5-s1"
+            },
+            {
+              "id": "usgov-u5-mc03",
+              "prompt": "Which pairing correctly matches a constitutional voting amendment with the barrier it removed?",
+              "choices": [
+                "Nineteenth Amendment: lowered the national voting age to eighteen",
+                "Twenty-Sixth Amendment: extended suffrage regardless of race or color",
+                "Twenty-Fourth Amendment: abolished poll taxes in federal elections",
+                "Seventeenth Amendment: granted presidential electors to Washington, D.C."
+              ],
+              "key": "C",
+              "rationale": "Ratified in 1964, the Twenty-Fourth Amendment barred federal poll taxes, removing a major economic barrier long used to disenfranchise low-income and minority voters.",
+              "distractorNotes": {
+                "A": "The Nineteenth Amendment (1920) recognized women's suffrage; the Twenty-Sixth Amendment (1971) lowered the voting age to 18.",
+                "B": "The Fifteenth Amendment (1870) barred racial denial of voting rights; the Twenty-Sixth Amendment addressed 18-year-old voters.",
+                "D": "The Seventeenth Amendment established direct popular election of U.S. Senators; the Twenty-Third Amendment gave D.C. electoral votes."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc04",
+              "prompt": "A voter studies the past four years of local job growth and inflation under an incumbent governor and votes to reelect her solely because household incomes rose during her term. Which voting-behavior model does this represent?",
+              "choices": [
+                "Prospective voting",
+                "Retrospective voting",
+                "Straight-ticket party voting",
+                "Rational abstention voting"
+              ],
+              "key": "B",
+              "rationale": "Retrospective voters evaluate an incumbent's recent governing track record—especially economic performance—and reward success or punish failure at the ballot box.",
+              "distractorNotes": {
+                "A": "Prospective voting bases ballot choices on candidates' promises and anticipated future performance rather than past results.",
+                "C": "Party-line voting chooses every candidate of one's party reflexively without evaluating recent governing outcomes.",
+                "D": "Rational abstention refers to choosing not to vote because an individual perceives the personal costs exceed the expected impact."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc05",
+              "prompt": "Which structural feature of United States elections most strongly explains why voter turnout is consistently lower in the United States than in many Western European democracies?",
+              "choices": [
+                "Individual voter registration requirements and frequent weekday elections",
+                "Constitutional fines imposed on citizens who skip municipal elections",
+                "A constitutional rule barring mail-in or early voting in every state",
+                "Federal laws restricting ballots solely to citizens owning real estate"
+              ],
+              "key": "A",
+              "rationale": "Unlike countries with automatic citizen registration and Sunday or national-holiday voting, U.S. voters in many states must register in advance and navigate frequent Tuesday elections.",
+              "distractorNotes": {
+                "B": "Compulsory voting with fines raises turnout in countries like Australia; the United States has strictly voluntary voting.",
+                "C": "Most states permit early in-person or mail-in voting; states set their own election-administration procedures under federalism.",
+                "D": "Property qualifications for voting were eliminated across American states in the early nineteenth century."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc06",
+              "prompt": "Why do third-party candidates rarely win seats in the U.S. House of Representatives despite earning measurable public support in polls?",
+              "choices": [
+                "Article I bars minor-party candidates from state ballots.",
+                "Proportional party lists reserve House seats for two parties.",
+                "The Twelfth Amendment disqualifies third-party House nominees.",
+                "Single-member winner-take-all plurality rules penalize minor parties."
+              ],
+              "key": "D",
+              "rationale": "In single-member, winner-take-all districts, finishing second or third yields zero seats, encouraging strategic voters and donors to coalesce around the two major parties (Duverger's Law).",
+              "distractorNotes": {
+                "A": "The Constitution never mentions political parties; ballot-access thresholds are set by state statutes.",
+                "B": "Proportional representation actually HELPS minor parties win seats; the U.S. uses single-member winner-take-all districts.",
+                "C": "The Twelfth Amendment revised Electoral College balloting for president and vice president, not House races."
+              },
+              "topics": [
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc07",
+              "prompt": "How has the widespread adoption of candidate-centered primary elections affected the power of traditional political party organizations?",
+              "choices": [
+                "It ended candidate fundraising in favor of national treasuries.",
+                "It eliminated ideological factions inside the two major parties.",
+                "It shifted nomination control from party leaders to primary voters.",
+                "It shifted presidential nominations to state legislative caucuses."
+              ],
+              "key": "C",
+              "rationale": "Direct primaries allow voters—rather than party insiders—to choose nominees, enabling candidates to build personal fundraising networks and media brands independently of party leadership.",
+              "distractorNotes": {
+                "A": "Candidate-centered campaigns actually increased independent candidate fundraising and personal campaign organizations.",
+                "B": "Primary elections often sharpen internal party factions rather than eliminating ideological disagreements.",
+                "D": "Direct primaries replaced old legislative caucuses and smoke-filled party conventions with voter-decided contests."
+              },
+              "topics": [
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc08",
+              "prompt": "What political phenomenon occurs when a lasting shift takes place in the demographic groups forming each major party's core voting coalition across successive elections?",
+              "choices": [
+                "A closed primary lockout",
+                "A party realignment",
+                "A bureaucratic iron triangle",
+                "A cloture filibuster deal"
+              ],
+              "key": "B",
+              "rationale": "Party realignment marks a durable reorganization of voter loyalties and party coalitions—such as the New Deal realignment of the 1930s or shifts in regional party strength over later decades.",
+              "distractorNotes": {
+                "A": "A closed primary restricts nomination voting to registered party members in a single election cycle.",
+                "C": "An iron triangle is a policy subsystem among committees, agencies, and interest groups rather than an electoral coalition shift.",
+                "D": "Cloture is a 60-vote Senate rule to end floor debate on legislation, unrelated to voter coalition shifts."
+              },
+              "topics": [
+                "USGOV.5.POLITICAL_PARTIES_LINKAGE"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc09",
+              "prompt": "An environmental advocacy organization lobbies Congress to pass stricter clean-air rules that benefit every citizen regardless of membership. Many citizens support the goal yet decline to pay annual dues. Which collective-action obstacle is the group facing?",
+              "choices": [
+                "The free-rider problem",
+                "The franking gap",
+                "The revolving-door conflict",
+                "The winner-take-all bias"
+              ],
+              "key": "A",
+              "rationale": "When an interest group pursues a non-excludable public good like clean air, rational individuals can enjoy the benefit without paying dues—the classic free-rider problem (which groups counter with selective member benefits).",
+              "distractorNotes": {
+                "B": "The franking privilege lets members of Congress send constituent mail postage-free, unrelated to interest-group dues.",
+                "C": "The revolving door describes former officeholders becoming lobbyists (or vice versa), not citizens skipping group dues.",
+                "D": "Winner-take-all bias describes electoral rules in districts and states rather than non-paying beneficiaries of public goods."
+              },
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc10",
+              "prompt": "Besides lobbying congressional committees directly, how do organized interest groups commonly seek to influence Supreme Court constitutional rulings?",
+              "choices": [
+                "Running paid campaign ads supporting justices for reelection",
+                "Casting tie-breaking votes inside the Supreme Court conference",
+                "Issuing executive orders reversing federal appellate rulings",
+                "Filing amicus curiae briefs and backing test-case litigation"
+              ],
+              "key": "D",
+              "rationale": "Interest groups shape judicial outcomes by funding strategic test cases (such as the NAACP in Brown) and submitting amicus curiae ('friend of the court') briefs presenting legal arguments and empirical data.",
+              "distractorNotes": {
+                "A": "Federal Supreme Court justices are appointed for life during good behavior and never run for reelection.",
+                "B": "Only the nine justices attend conference and cast votes; interest groups have zero conference access.",
+                "C": "Only the president issues executive orders, and executive orders cannot overturn constitutional rulings."
+              },
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc11",
+              "prompt": "In Citizens United v. Federal Election Commission (2010), what did the Supreme Court rule regarding federal restrictions on independent political spending by corporations and labor unions?",
+              "choices": [
+                "Corporations may contribute unlimited cash directly into a federal candidate's personal campaign account.",
+                "Congress may outlaw all broadcast political documentaries within ninety days of any national primary.",
+                "Independent political spending is First Amendment speech corporations may make.",
+                "The Federal Election Commission may dissolve any Super PAC that buys television ads in swing states."
+              ],
+              "key": "C",
+              "rationale": "Holding that political spending is a form of protected First Amendment political speech, Citizens United invalidated federal bans on independent corporate and union expenditures, fueling the rise of Super PACs.",
+              "distractorNotes": {
+                "A": "Citizens United left bans on direct corporate contributions to candidates and individual hard-money limits intact; it lifted limits on INDEPENDENT expenditures.",
+                "B": "The Court struck down the Bipartisan Campaign Reform Act's ban on electioneering communications rather than upholding it.",
+                "D": "Citizens United paved the way for Super PACs to raise and spend unlimited sums independently of candidates."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc12",
+              "prompt": "Under the current Electoral College total of 538 electoral votes, what is the minimum number of electoral votes a presidential candidate must win to secure the presidency without the House deciding the race?",
+              "choices": [
+                "269 electoral votes",
+                "270 electoral votes",
+                "300 electoral votes",
+                "359 electoral votes"
+              ],
+              "key": "B",
+              "rationale": "There are 538 total electors (435 House + 100 Senate + 3 D.C. under the 23rd Amendment), so an absolute majority requires at least 538 / 2 + 1 = 270 electoral votes.",
+              "distractorNotes": {
+                "A": "269 is an exact 50% tie (269–269), which sends the presidential election to the House of Representatives.",
+                "C": "300 exceeds the constitutional majority threshold by 30 votes.",
+                "D": "359 represents roughly two-thirds of the Electoral College rather than the required simple majority."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc13",
+              "prompt": "Which advantage most consistently helps incumbent members of the U.S. House of Representatives win reelection at rates often exceeding 90%?",
+              "choices": [
+                "High name recognition, constituent casework, and easier donor fundraising",
+                "A constitutional rule giving incumbents twice as many ballot lines",
+                "Automatic public financing that bars challengers from buying television ads",
+                "Ten-year House terms that insulate representatives from midterm voters"
+              ],
+              "key": "A",
+              "rationale": "Incumbents enjoy strong name recognition, taxpayer-funded constituent service offices (casework), franking/communications outreach, and reliable PAC/donor access that deter strong challengers.",
+              "distractorNotes": {
+                "B": "Incumbents receive the exact same ballot listing and voting rules as challengers.",
+                "C": "Congressional races are privately financed, and challengers face no ban on buying media advertisements.",
+                "D": "House members serve two-year terms and face voters in every presidential and midterm cycle."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc14",
+              "prompt": "During a presidential primary season, television networks devote 75% of campaign segments to tracking weekly poll standings, fundraising totals, and debate gaffes while giving only 15% to candidate policy proposals. What media pattern does this exemplify?",
+              "choices": [
+                "Investigative watchdog reporting",
+                "Prior restraint censorship",
+                "Equal-time fairness enforcement",
+                "Horse-race journalism"
+              ],
+              "key": "D",
+              "rationale": "Horse-race journalism frames elections like sporting contests—focusing on polls, campaign tactics, and momentum rather than substantive policy analysis.",
+              "distractorNotes": {
+                "A": "Watchdog journalism uncovers corruption, abuses of power, or institutional failures rather than focusing on poll scorecards.",
+                "B": "Prior restraint occurs when government blocks publication before release, not when outlets choose poll coverage.",
+                "C": "Coverage focused on who is ahead or behind in polls reflects commercial audience strategy, not equal-time legal mandates."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS"
+              ]
+            },
+            {
+              "id": "usgov-u5-mc15",
+              "prompt": "How has the growth of partisan cable channels and algorithm-driven social-media feeds reshaped contemporary American political participation?",
+              "choices": [
+                "Voters across all parties now watch one identical evening broadcast together.",
+                "Citizens select aligned news feeds, deepening partisan polarization.",
+                "Social media eliminated fundraising costs so Super PACs ceased buying ads.",
+                "Federal regulators now review every online political post before it appears."
+              ],
+              "key": "B",
+              "rationale": "High-choice media and algorithmic feeds enable selective exposure—echo chambers where voters encounter reinforcing partisan narratives—deepening affective polarization and mistrust of opposing sources.",
+              "distractorNotes": {
+                "A": "Digital fragmentation ended the mid-twentieth-century era of three shared network evening broadcasts.",
+                "C": "Digital ad microtargeting expanded campaign spending alongside television rather than eliminating Super PACs.",
+                "D": "The First Amendment bars federal pre-clearance or prior restraint of online political commentary."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 55,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Quantitative Analysis, 4 points, ~18 minutes) and Question 2 (Argument Essay, 6 points, ~37 minutes) clearly by labeled subpart. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-u5-fr1",
+              "type": "QA",
+              "stimulusId": "usgov-u5-s2",
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ],
+              "prompt": "Use the bar chart comparing candidate committee spending and independent outside spending from 2012 to 2024 to answer parts (a)–(d).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the first election cycle shown in the graph in which independent outside spending exceeded candidate committee spending.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies the 2024 election cycle ($4.2 billion in independent outside spending versus $3.4 billion in candidate committee spending)."
+                    }
+                  ],
+                  "answer": "The 2024 election cycle was the first cycle shown in which independent outside spending ($4.2 billion) surpassed candidate committee spending ($3.4 billion).",
+                  "steps": [
+                    "Compare both bars in each year: outside spending stays below candidate committees in 2012, 2016, and 2020, then exceeds them in 2024 ($4.2B vs. $3.4B)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe the growth in independent outside spending from 2012 to 2024 using exact dollar values and percent change from the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately states that independent outside spending grew from $1.0 billion in 2012 to $4.2 billion in 2024—an increase of $3.2 billion, or 320% (more than quadrupling)."
+                    }
+                  ],
+                  "answer": "Independent outside spending climbed from $1.0 billion in 2012 to $4.2 billion in 2024, an increase of $3.2 billion—a 320% rise (more than four times its 2012 level).",
+                  "steps": [
+                    "Difference: $4.2B − $1.0B = $3.2B.",
+                    "Percent increase: ($3.2B / $1.0B) × 100% = 320%."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the Supreme Court's holding in Citizens United v. FEC (2010) helps account for the trend in independent outside spending shown in the graph.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that Citizens United struck down federal limits on independent political expenditures by corporations and unions as protected First Amendment political speech, enabling Super PACs and outside groups to raise and spend unlimited funds independently of campaigns while candidate committees remained capped by individual contribution limits."
+                    }
+                  ],
+                  "answer": "In Citizens United v. FEC (2010), the Supreme Court held that independent political spending is protected First Amendment speech and struck down bans on corporate and union independent expenditures. That ruling unlocked unlimited fundraising for Super PACs and outside groups, whereas direct candidate committees remained bound by federal contribution caps—causing outside spending to surge faster than candidate spending.",
+                  "steps": [
+                    "Connect Citizens United's First Amendment independent-expenditure ruling to uncapped Super PAC growth.",
+                    "Contrast uncapped outside groups with capped individual contributions to candidate committees."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one consequence this spending shift may have for accountability or candidate control during federal election campaigns.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid political consequence—such as candidates losing message discipline because Super PACs cannot legally coordinate directly with them and often run harsher negative ads, OR reduced voter accountability when outside dark-money groups obscure major donors, OR heightened influence of wealthy mega-donors relative to small individual contributors."
+                    }
+                  ],
+                  "answer": "Because independent outside groups are legally barred from coordinating directly with candidates and account for 55.3% of total spending in 2024 ($4.2B of $7.6B), candidates lose control over their own campaign messaging while voters face harder accountability tracking who funds attack advertisements.",
+                  "steps": [
+                    "Note the non-coordination rule and donor-influence dynamics.",
+                    "Link outside-group dominance (55.3% in 2024) to weaker candidate message control or voter accountability."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-u5-fr2",
+              "type": "ARG",
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE",
+                "USGOV.1.FEDERALIST_ANTIFEDERALIST"
+              ],
+              "prompt": "The framers designed the Electoral College rather than a direct national popular vote to select the president of the United States. Develop an argument about whether retaining the Electoral College or adopting a direct national popular vote better fulfills the constitutional principles of representative democracy and federalism. Use at least one piece of evidence from one of the following foundational documents: the U.S. Constitution (Article II and Twelfth Amendment), Federalist No. 10, Federalist No. 51, or Brutus No. 1, plus a second specific piece of evidence from another listed document or course knowledge.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Articulate a defensible claim or thesis taking a clear position on the Electoral College versus a national popular vote, with an explicit line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States a clear, defensible claim favoring either the Electoral College or a national popular vote paired with an explicit line of reasoning tied to representative democracy or federalism."
+                    }
+                  ],
+                  "answer": "Adopting a direct national popular vote would better fulfill American representative democracy because counting every citizen's ballot equally across all fifty states eliminates winner-take-all distortion and encourages presidential candidates to campaign nationwide rather than solely in a handful of swing states.",
+                  "steps": [
+                    "Take a clear stance (national popular vote OR Electoral College) and give a clear 'because...' rationale."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Provide two specific pieces of supporting evidence—at least one grounded in a listed foundational document and a second from another listed document or course knowledge.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately cites one specific piece of evidence from a listed foundational document (e.g., Federalist No. 10's emphasis on broad national coalitions across an extended republic rather than narrow regional majorities, OR Article II / Twelfth Amendment Electoral College rules, OR Federalist No. 51's federalism balance protecting state interests)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately develops and applies that foundational-document evidence specifically to presidential selection and democratic/federalist principles."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides and accurately describes a second distinct piece of specific evidence from another listed document or course knowledge (e.g., winner-take-all state electoral allocation concentrating campaign visits in 6–8 swing states, instances where the popular-vote winner lost the Electoral College such as 2000 or 2016, OR small-state electoral bonus from two senatorial electors)."
+                    }
+                  ],
+                  "answer": "First, in Federalist No. 10, James Madison argued that extending the political sphere across a large, diverse republic forces leaders to build broad coalitions among competing factions rather than relying on narrow regional blocs—an ideal undermined when state winner-take-all rules let campaigns ignore safe populous and small states alike. Second, under Article II's state-allocated Electoral College (where 48 states award all electoral votes winner-take-all), candidates concentrate the vast majority of general-election visits and advertisements in fewer than ten competitive swing states, and a candidate can win the national popular vote yet lose the presidency, as happened in 2000 and 2016.",
+                  "steps": [
+                    "Cite one listed foundational document and unpack its specific constitutional logic.",
+                    "Add a second concrete constitutional or empirical piece of evidence (winner-take-all swing-state concentration, Article II electoral allocation, or historical popular-vs.-electoral splits)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Connect your evidence explicitly back to your thesis through a coherent line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly HOW and WHY both pieces of evidence prove the main thesis (linking equal vote weight and nationwide coalition-building directly to representative legitimacy, or linking state-based coalitions to constitutional federalism)."
+                    }
+                  ],
+                  "answer": "Because winner-take-all electoral mechanics incentivize candidates to focus on a thin slice of battleground voters while leaving voters in safe states sidelined, replacing state-bloc allocation with a national popular vote would directly align presidential incentives with Madison's broad-coalition republican ideal and ensure every citizen's vote carries equal weight.",
+                  "steps": [
+                    "Bridge both pieces of evidence explicitly back to the claim."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Address an opposing or alternate perspective through refutation, concession, or rebuttal.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a strong counterargument (e.g., Federalist No. 51 and Article II defenders arguing the Electoral College preserves federalism by forcing candidates to win broad geographic coalitions across diverse states rather than running up margins in dense coastal metro areas) and rebuts or qualifies it logically."
+                    }
+                  ],
+                  "answer": "Defenders of the Electoral College invoke federalism and Federalist No. 51 to argue that state-based electors ensure smaller rural states remain politically relevant and prevent a candidate from winning solely through dense urban population centers. However, even under the current system, small safe states such as Wyoming, Vermont, and North Dakota receive almost no general-election campaign attention; a national popular vote still rewards winning votes in every rural county and small town because every single ballot adds directly to a candidate's national total, while the Senate already protects small-state federalism in Congress.",
+                  "steps": [
+                    "Present the strongest opposing constitutional argument fairly.",
+                    "Rebut it directly with civic evidence and institutional reasoning."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

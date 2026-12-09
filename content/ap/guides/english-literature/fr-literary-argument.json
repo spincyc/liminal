@@ -1,0 +1,141 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "fr-literary-argument",
+  "kind": "fr-archetype",
+  "title": "Free-response workshop: Literary Argument Essay (Q3)",
+  "author": "elit-fr-author",
+  "summary": "How to prepare for and write compelling 40-minute Q3 Literary Argument essays: curating a versatile 3-work literary repertoire, turning thematic prompts into arguable whole-work theses, selecting 2–3 concrete turning-point scenes without plot summary, and earning Row C sophistication.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elit-fr-literary-argument-g1",
+      "alt": "Claim-driven blueprint for Q3 Literary Argument essays showing an Interpretive Thesis at top branching into three connected scene blocks: Moment 1 Catalyst (establishing conflict or social pressure), Moment 2 Turning Point (foil clash, crisis, or shifting motif), and Moment 3 Resolution (cost of choice or ironic ending linked to whole-work meaning).",
+      "caption": "Anchor Q3 essays in three distinct turning-point moments proving an evolving line of reasoning."
+    }
+  ],
+  "sections": [
+    {
+      "id": "repertoire-and-structure",
+      "title": "Building a three-work repertoire and structuring Q3 in 6 minutes",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 3 supplies no reading passage. Instead, it names a recurring literary dynamic—such as secrecy, exile, an evolving object, defiance of social norms, or a disruptive minor character—and asks you to analyze how that element contributes to the meaning of a novel or play of literary merit as a whole. You do not need to memorize dozens of books; mastering 3–4 rich, contrasting works thoroughly beats fuzzy recall of ten."
+        },
+        {
+          "type": "figure",
+          "id": "elit-fr-literary-argument-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Designing a versatile 3-work personal repertoire before exam day (examples from canonical public-domain works; substitute any rich works from your class).",
+          "head": [
+            "Repertoire Slot",
+            "Canonical Example",
+            "Versatile Themes & Motifs Covered",
+            "3 Concrete Anchor Scenes to Know Cold"
+          ],
+          "rows": [
+            [
+              "Tragic Drama",
+              "Shakespeare, Hamlet or Othello or King Lear",
+              "Secrecy/disguise, competing loyalties, hubris, minor truth-tellers, political corruption, tragic resolution",
+              "Opening inciting clash; Act III central turning point (e.g., storm on the heath / nunnery trap); Act V tragic cost"
+            ],
+            [
+              "19th-Century Social / Gothic Novel",
+              "Brontë, Jane Eyre or Mary Shelley, Frankenstein or Austen, Pride and Prejudice",
+              "Social class/gender defiance, doubles/foils, frame narrative, recurring fire/ice or threshold motifs, illusion vs. reality",
+              "Inciting domestic/laboratory crisis; pivotal refusal or confrontation; final qualified resolution"
+            ],
+            [
+              "Modern / Psychological Fiction",
+              "Chopin, The Awakening or Wharton, Ethan Frome or Conrad, Heart of Darkness",
+              "Alienation, symbolic sea/winter landscapes, unreliable/framed perspective, epiphany, unresolved ambiguity",
+              "Opening atmospheric contrast; decisive transgression (midnight swim / sled run); haunting closing image"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "What 'meaning of the work as a whole' actually means",
+          "text": "Never write the hollow phrase 'contributes to the meaning of the work as a whole' as your thesis! Replace it with a concrete, arguable universal claim about what the author reveals regarding human nature, power, identity, morality, or society.",
+          "conditions": [
+            "Memorized word-for-word quotations are NOT required on Q3; specific, accurate character names, concrete physical details, and named turning-point scenes earn full 4/4 Row B credit.",
+            "Choose a work you remember in vivid detail—a deeply known play beats a prestigious novel whose character names you forgot."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q3-models-and-traps",
+      "title": "Claim-first Q3 models, pitfalls, and self-check",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Plot-summary thesis vs. defensible whole-work Q3 thesis (on Frankenstein and ambition/isolation).",
+          "text": "Plot Summary: 'In Frankenstein, Victor isolates himself to make a monster, runs away from it, and loses his family, which contributes to the meaning of the work as a whole.' Defensible Thesis: 'By framing Victor Frankenstein's solitary laboratory triumph as an act of domestic abandonment rather than heroic discovery, Mary Shelley argues that intellectual ambition divorced from moral kinship breeds the very monstrosity it fears.'"
+        },
+        {
+          "type": "trap",
+          "text": "Spending pages 1 and 2 retelling the entire opening half of the novel before finally reaching your argument in the last paragraph.",
+          "fix": "Assume your reader knows the book's basic plot. Orient a scene in one crisp clause ('When Victor recoils from the creature's outstretched hand on the night of creation...') and immediately analyze WHY that moment proves your claim."
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting the work's resolution or framing a nuanced tragedy as a neat children's moral ('Thus, pride is bad').",
+          "fix": "Dedicate your final body paragraph to the resolution's cost and ambiguity—showing what remains painful, ironical, or unsettled even when insight arrives. That honesty is a prime pathway to Row C Sophistication."
+        },
+        {
+          "type": "example",
+          "prompt": "Worked 6-minute Q3 planning scratchpad on an 'evolving physical threshold/setting' prompt using Jane Eyre.",
+          "answer": "Thesis + 3 claim-driven turning points tracing confined rooms from oppression to self-chosen equality.",
+          "steps": [
+            "Thesis: Transforming enclosed spaces from punitive cages (the Red Room) to tempting traps (Thornfield's third story) to self-owned refuge (Moor House), Brontë shows that female autonomy requires economic and moral independence before love can be equal.",
+            "Paragraph 1 (Catalyst — Gateshead Red Room): Aunt Reed locks young Jane inside the crimson chamber; enclosure enforces class and orphan subordination while sparking Jane's fierce refusal to accept degradation.",
+            "Paragraph 2 (Turning Point — Thornfield's Third Story): Jane paces the upper corridor voicing her manifesto against 'too rigid a restraint' right beside Bertha Mason's literal imprisonment—exposing how patriarchal marriage threatens to confine women regardless of wealth.",
+            "Paragraph 3 (Resolution — Moor House & Ferndean): Only after claiming her own inheritance and rejecting St. John's joyless duty can Jane walk freely into ruined Ferndean as Rochester's moral equal—proving home ceases to be a cage only when chosen from strength."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+        },
+        {
+          "type": "check",
+          "id": "elit-fr-literary-argument-c1",
+          "prompt": "A student chooses Great Expectations for a Q3 prompt on 'a character whose idealized illusion collides with reality,' writes three accurate paragraphs summarizing Chapters 8, 39, and 58, and finishes each paragraph with 'This proves Pip had illusions.' What Row B score (0–4) is most honest, and what revision moves it to 4/4?",
+          "hint": "Evaluate whether the essay explains HOW the shattered illusion develops Dickens's broader social critique.",
+          "answer": "An honest self-score is 2 of 4 (specific plot evidence with simplistic, repetitive commentary). To reach 4 of 4, replace plot retelling with claim-first paragraphs analyzing how Satis House fuels class shame, how London snobbery corrodes Pip's loyalty to Joe, and how Magwitch's revelation exposes Victorian gentility's hidden reliance on suffering.",
+          "steps": [
+            "Shift each paragraph's ratio from 80% summary / 20% commentary to 25% concrete scene anchor / 75% thematic analysis.",
+            "Connect each turning point explicitly back to Dickens's wider view of class and moral worth."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practise Q3 Literary Argument workshop set",
+              "ref": "test:fr-literary-argument"
+            },
+            {
+              "label": "Unit 3 review: Longer Fiction or Drama I",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 6 review: Longer Fiction or Drama II",
+              "ref": "guide:review-u6"
+            },
+            {
+              "label": "Unit 9 review: Longer Fiction or Drama III",
+              "ref": "guide:review-u9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

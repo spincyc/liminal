@@ -1,0 +1,101 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "cybersecurity",
+  "id": "logs-firewalls-and-defense-reference",
+  "kind": "strategy",
+  "title": "Logs, firewalls, permissions, and defense reference",
+  "author": "cybersecurity-author",
+  "summary": "Compact study reference summarizing core control layers, CIDR usable-host counts, first-match firewall evaluation, Unix permission octals, secure ports, and cryptographic scaling formulas.",
+  "minutes": 20,
+  "figures": [
+    {
+      "id": "cyb-logs-firewalls-and-defense-reference-g1",
+      "alt": "Three horizontal boxes connected by arrows showing Preventive controls (Firewalls, MFA, Least Privilege), Detective controls (IDS, Auth Logs, Integrity Checks), and Corrective controls (Isolation, Patching, 3-2-1 Backups).",
+      "caption": "Preventive, detective, and corrective security control functions."
+    }
+  ],
+  "sections": [
+    {
+      "id": "control-layers",
+      "title": "Core control functions and quantitative quick reference",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No standalone reference sheet is supplied on exam day, so commit these compact core patterns to memory before full-length practice."
+        },
+        {
+          "type": "figure",
+          "id": "cyb-logs-firewalls-and-defense-reference-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Common CIDR prefixes, Unix chmod modes, and key-scaling formulas.",
+          "head": [
+            "Domain",
+            "Pattern / Formula",
+            "Quick examples"
+          ],
+          "rows": [
+            [
+              "CIDR usable hosts",
+              "2^(32 − prefix) − 2",
+              "/24 -> 254, /25 -> 126, /26 -> 62, /27 -> 30, /28 -> 14, /29 -> 6, /30 -> 2"
+            ],
+            [
+              "Unix rwx octals",
+              "r=4, w=2, x=1 (Owner / Group / Other)",
+              "600 (-rw-------), 640 (-rw-r-----), 644 (-rw-r--r--), 700 (-rwx------), 750 (-rwxr-x---), 755 (-rwxr-xr-x)"
+            ],
+            [
+              "Secure vs legacy ports",
+              "Encrypted replaces cleartext",
+              "HTTPS 443 (vs HTTP 80), SSH 22 (vs Telnet 23), SFTP 22 (vs FTP 21), DNS 53, RDP 3389"
+            ],
+            [
+              "Key scaling & risk",
+              "Symmetric n(n−1)/2; Asymmetric 2n; ALE = SLE × ARO",
+              "n=10: 45 symmetric vs 20 asymmetric; search space = charset^length"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "First-match firewall ACL evaluation",
+          "text": "Compare packet protocol, source IP/CIDR, destination IP/CIDR, and destination port from Rule 1 downward. Stop at the first matching entry; unmatched packets hit the implicit deny at the end.",
+          "conditions": [
+            "Place specific deny or host-level exception rules above broader subnet or `ANY` rules to avoid rule shadowing.",
+            "Default-deny baselines permit only explicitly required services."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cyb-logs-firewalls-and-defense-reference-c1",
+          "prompt": "Without a calculator, determine (a) usable hosts in a `/27` subnet, (b) symbolic permissions for `chmod 640`, and (c) pairwise symmetric keys needed for 6 hosts.",
+          "hint": "Use 2^(32−p)−2, r=4/w=2/x=1, and n(n−1)/2.",
+          "answer": "(a) A /27 subnet has 32 − 27 = 5 host bits, giving 2^5 − 2 = 30 usable host addresses. (b) chmod 640 translates to -rw-r----- (owner: read and write; group: read only; others: no permissions). (c) Pairwise symmetric keying for n = 6 hosts requires n(n − 1)/2 = 6 × 5 / 2 = 15 shared keys.",
+          "steps": [
+            "Rapid mental verification of subnet capacity, permission masks, and cryptographic key scaling prevents simple arithmetic errors during timed no-calculator assessments."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 3 review: Securing Networks",
+              "ref": "guide:review-u3"
+            },
+            {
+              "label": "Unit 4 review: Securing Devices",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 5 review: Securing Applications and Data",
+              "ref": "guide:review-u5"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

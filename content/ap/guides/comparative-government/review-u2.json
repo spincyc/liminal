@@ -1,0 +1,223 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Political Institutions",
+  "author": "cgov-review-author",
+  "summary": "Retrieval-first review of AP® Comparative Government Unit 2 (22–33% of MC—the heaviest unit on the exam): parliamentary, presidential, and semi-presidential systems, dual executives, term limits, bicameral versus unicameral legislatures, judicial independence versus rule by law, and bureaucracy/military roles.",
+  "minutes": 45,
+  "figures": [
+    {
+      "id": "cgov-review-u2-g1",
+      "alt": "Horizontal institutional spectrum from Concentrated Executive and Subordinate Courts on the left to Institutional Checks and Independent Judiciary on the right, placing China (CCP Apex), Iran (Clerical Veto), Russia (Super-Presidential), Nigeria (Federal Checks), Mexico (Presidential/Congress), and UK (Parliamentary Checks) in order.",
+      "caption": "Illustrative Unit 2 spectrum comparing executive constraint and judicial autonomy across the six core countries."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 2 carries the largest multiple-choice weight on the exam (22–33%). Retrieve each institutional rule cold before opening answers."
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u2-c1",
+          "see": "core-institutions",
+          "prompt": "Name the Head of State AND Head of Government for all six core course countries.",
+          "hint": "Remember which two fuse both roles into one elected president and which four separate the titles.",
+          "answer": "UK: Monarch (Head of State) / Prime Minister (Head of Government). Mexico: President (both). Nigeria: President (both). Russia: President (Head of State, dominant) / Prime Minister (Head of Government). China: PRC President (Head of State, fused with CCP General Secretary) / Premier (Head of Government, State Council). Iran: Supreme Leader (Head of State, ultimate authority) / Elected President (Head of Government).",
+          "steps": [
+            "Verify Mexico and Nigeria = unified; UK, Russia, China, Iran = split formal titles."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u2-c2",
+          "see": "core-institutions",
+          "prompt": "Compare executive removal mechanisms across the United Kingdom, Mexico/Nigeria, Russia, and Iran.",
+          "hint": "Separate parliamentary confidence, presidential impeachment, super-presidential insulation, and clerical life tenure.",
+          "answer": "UK: Prime Minister removed anytime via House of Commons no-confidence vote or governing-party caucus revolt. Mexico & Nigeria: fixed terms; mid-term removal requires constitutional impeachment (plus Mexico's recall option). Russia: dominant President removable only via extreme multi-branch impeachment threshold while President easily dismisses Prime Minister. Iran: Supreme Leader serves for life (nominally overseen only by vetted Assembly of Experts); elected President can be impeached by Majles with Supreme Leader consent.",
+          "steps": [
+            "Link each removal pathway to its exact constitutional system."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u2-c3",
+          "see": "core-institutions",
+          "prompt": "Classify all six core legislatures as unicameral or bicameral (symmetric vs. asymmetric) and name each chamber.",
+          "hint": "Two countries are unicameral; four are bicameral.",
+          "answer": "Unicameral: China (National People's Congress + Standing Committee) and Iran (290-seat Majles; Guardian Council is a vetting/review council, not an upper chamber). Asymmetric bicameral: UK (House of Commons + unelected House of Lords). Bicameral federal: Mexico (Chamber of Deputies + Senate), Nigeria (House of Representatives + Senate), Russia (State Duma + delegated Federation Council).",
+          "steps": [
+            "Double-check Iran's Majles is unicameral and Russia's Federal Assembly is bicameral."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u2-c4",
+          "see": "traps-and-examples",
+          "prompt": "Explain why the UK Supreme Court has high judicial independence yet CANNOT strike down a primary Act of Parliament.",
+          "hint": "Cite the foundational doctrine of the United Kingdom's uncodified constitution.",
+          "answer": "Under the doctrine of parliamentary sovereignty, Westminster Parliament is the supreme legal authority; thus the independent UK Supreme Court interprets statutes, enforces devolution boundaries, and checks unlawful executive acts, but cannot invalidate a primary Act of Parliament.",
+          "steps": [
+            "Connect parliamentary sovereignty directly to the court's inability to overturn primary Acts."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u2-c5",
+          "see": "traps-and-examples",
+          "prompt": "State the exact institutional jobs of Iran's Guardian Council, Assembly of Experts, and Expediency Council so you never confuse them.",
+          "hint": "Think: vet/veto, pick the Supreme Leader, and break legislative deadlocks.",
+          "answer": "Guardian Council (12 members): vets election candidates and reviews/vetoes Majles bills for Sharia and constitutional compliance. Assembly of Experts (88 clerics): selects and nominally supervises the Supreme Leader. Expediency Council: resolves legislative deadlocks between the Majles and Guardian Council and advises the Supreme Leader.",
+          "steps": [
+            "Keep the three distinct jobs strictly separated."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-review-u2-c6",
+          "see": "worked-examples",
+          "prompt": "Compare civil-military and bureaucratic control in China (nomenklatura & PLA), Russia (siloviki), and Nigeria (Fourth Republic civilian control & federal character).",
+          "hint": "Contrast party armies and security elites with post-1999 civilian federal balance.",
+          "answer": "In China, the CCP controls bureaucracy via nomenklatura appointments and commands the PLA as a party army through the Central Military Commission. In Russia, security/intelligence elites (siloviki) answer to the President and wield major state-economic influence. In Nigeria, the 1999 Fourth Republic subordinated the military to elected civilian commanders while using the federal character principle to balance regional representation across ministries.",
+          "steps": [
+            "Anchor each country with its exact institutional mechanism (nomenklatura/CMC, siloviki, federal character)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-institutions",
+      "title": "Core Unit 2 institutional comparisons",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "cgov-review-u2-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Executive tenure and term-limit comparison across the six core countries.",
+          "head": [
+            "Country",
+            "Term length",
+            "Term limit rule",
+            "Recent institutional note"
+          ],
+          "rows": [
+            [
+              "United Kingdom",
+              "No fixed PM term (Commons max 5 yrs)",
+              "None",
+              "PMs serve while holding Commons confidence and party leadership."
+            ],
+            [
+              "Mexico",
+              "6-year presidential sexenio",
+              "Strict 1-term limit (no reelection)",
+              "Prevents personal dictatorship; creates late-term lame-duck effects."
+            ],
+            [
+              "Nigeria",
+              "4-year presidential term",
+              "Max 2 terms",
+              "Requires national plurality + ≥25% in ≥24 of 36 states."
+            ],
+            [
+              "Russia",
+              "6-year presidential term",
+              "2-term cap reset in 2020",
+              "2020 constitutional amendments reset incumbent counts, extending tenure."
+            ],
+            [
+              "China",
+              "5-year formal PRC presidential term",
+              "Removed 2-term cap in 2018",
+              "Real power centers in CCP General Secretary and CMC Chair (no constitutional caps)."
+            ],
+            [
+              "Iran",
+              "Supreme Leader: life; President: 4 yrs",
+              "President: max 2 consecutive terms",
+              "Supreme Leader holds ultimate authority regardless of presidential turnover."
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Fusion vs. separation of powers",
+          "text": "Parliamentary fusion (UK) draws Cabinet ministers from the legislature, accelerating decisive lawmaking while allowing quick political removal via confidence or caucus votes. Presidential separation (Mexico, Nigeria) gives executive and legislature separate ballots and fixed terms, strengthening mutual checks at the risk of divided-government gridlock.",
+          "conditions": [
+            "Collective cabinet responsibility binds UK ministers to support agreed policy publicly or resign.",
+            "Semi-presidentialism (Russia) can tilt heavily toward presidential supremacy when executive decree, appointment, and party powers dominate the legislature."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-examples",
+      "title": "Common Unit 2 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Calling Iran's Guardian Council the 'upper house of parliament.'",
+          "fix": "Iran's legislature (the 290-seat Majles) is unicameral. The 12-member Guardian Council is an unelected constitutional and Sharia vetting/review body, not an elected upper legislative chamber."
+        },
+        {
+          "type": "trap",
+          "text": "Confusing China's Politburo Standing Committee (top CCP executive body) with the NPC Standing Committee (year-round legislative committee).",
+          "fix": "Always specify the prefix: CCP Politburo Standing Committee = supreme party policymaking apex; NPC Standing Committee = state legislative body acting between annual full NPC plenaries."
+        },
+        {
+          "type": "model",
+          "prompt": "Model rule-of-law vs. rule-by-law contrast:",
+          "text": "Under genuine rule of law, independent courts constrain executive officials equally under transparent law; under rule by law, authoritarian regimes use formal statutes and subordinate courts selectively to punish rivals while shielding leaders."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 2 example",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why China's National People's Congress (~3,000 delegates) rarely rejects central CCP bills even though China's Constitution names the NPC 'the highest organ of state power.'",
+          "answer": "In China's dual party-state hierarchy, real policymaking authority rests inside the CCP Politburo Standing Committee and Central Committee. Because CCP nomenklatura mechanisms vet NPC delegates and leadership agendas—and the full NPC meets briefly only once a year—delegates refine technical implementation details rather than challenging core CCP initiatives.",
+          "steps": [
+            "Contrast formal constitutional text with practical CCP party-state supremacy.",
+            "Cite indirect vetting, nomenklatura control, and brief annual sessions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Review Unit 2 plan objectives",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test (15 MC + CON & COMP)",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Move to Unit 3 review: Political Culture & Participation",
+              "ref": "guide:review-u3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

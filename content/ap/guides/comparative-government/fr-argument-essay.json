@@ -1,0 +1,146 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "fr-argument-essay",
+  "kind": "fr-archetype",
+  "title": "Argument Essay (Q4) workshop guide",
+  "author": "cgov-fr-author",
+  "summary": "Blueprint for Question 4 of Section II (5 points, 35 minutes): building a defensible claim with a line of reasoning, deploying specific evidence from two core countries, and answering an alternative perspective through rebuttal or concession.",
+  "minutes": 30,
+  "sections": [
+    {
+      "id": "anatomy",
+      "title": "What Q4 asks and the 5-point Liminal rubric map",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On the May 2027 AP® Comparative Government and Politics Exam (checked 2026-12-09), Question 4 of Section II is the Argument Essay (5 points, suggested 35 minutes, no calculator). You evaluate a broad comparative political-science claim using specific, accurate evidence from at least TWO of the six core course countries."
+        },
+        {
+          "type": "text",
+          "text": "Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        },
+        {
+          "type": "table",
+          "caption": "Five atomic 1-point rubric rows practiced in Liminal Argument Essay prompts.",
+          "head": [
+            "Essay component",
+            "Points",
+            "What earns credit"
+          ],
+          "rows": [
+            [
+              "(a) Claim / Thesis",
+              "1 pt",
+              "Takes a clear evaluative stance responding directly to the prompt AND establishes a line of reasoning ('because...')."
+            ],
+            [
+              "(b) Country 1 evidence",
+              "1 pt",
+              "Provides specific, accurate institutional, historical, or policy evidence from ONE named core country."
+            ],
+            [
+              "(b) Reasoning link",
+              "1 pt",
+              "Explains explicitly HOW that Country 1 evidence proves the claim's line of reasoning (not mere summary)."
+            ],
+            [
+              "(c) Country 2 evidence & reasoning",
+              "1 pt",
+              "Provides specific, accurate evidence from a SECOND distinct core country AND ties it cleanly back to the claim."
+            ],
+            [
+              "(d) Alternative perspective",
+              "1 pt",
+              "Identifies a concrete opposing or qualifying perspective AND responds via refutation, rebuttal, or thoughtful concession."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blueprint-and-traps",
+      "title": "Five-minute planning routine, model thesis, and traps",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–5 (Plan): Pick your side, write your 'because' mechanism, select two core countries with crisp institutional facts, and jot one genuine counterexample for the alternative perspective.",
+            "Minutes 5–10 (Claim): Write a direct two-sentence thesis upfront—skip broad historical fluff.",
+            "Minutes 10–24 (Two evidence paragraphs): Dedicate one focused paragraph to Country 1 (specific institution/policy + explicit 'This supports my claim because...') and one paragraph to Country 2.",
+            "Minutes 24–32 (Alternative perspective): State the strongest counterargument fairly ('Critics might point to [Country 3 / opposing view]...'), then rebut or qualify it using concrete evidence.",
+            "Minutes 32–35 (Audit): Verify zero country mix-ups and confirm all five rubric rows are visibly answered."
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Defensible thesis with a line of reasoning (1 pt):",
+          "text": "Independent electoral commissions strengthen democratic legitimacy more effectively than constitutional term limits alone because fair ballot administration builds voter confidence across all elections, whereas incumbents can still capture biased electoral boards even before term caps expire."
+        },
+        {
+          "type": "trap",
+          "text": "Restating the prompt ('Whether economic liberalization strengthens stability has both pros and cons') without taking a defensible stance or stating a reason.",
+          "fix": "Commit to a clear evaluative judgment paired with a specific causal 'because' clause—even a nuanced claim ('strengthens fiscal growth while weakening policy sovereignty because...') earns thesis credit as long as its position and mechanism are unmistakable."
+        },
+        {
+          "type": "trap",
+          "text": "Citing non-course countries (like France, Japan, or Brazil) as your required evidence.",
+          "fix": "Always draw your core evidence strictly from the six AP® Comparative Government course countries: China, Iran, Mexico, Nigeria, Russia, and the United Kingdom."
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "title": "Quick Argument Essay self-checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "cgov-fr-argument-essay-c1",
+          "see": "blueprint-and-traps",
+          "prompt": "Upgrade this weak thesis into a credit-earning claim with a line of reasoning: 'Rentier oil wealth has many effects on governments in Nigeria and Iran.'",
+          "hint": "Take a clear evaluative stance on stability or accountability and add a 'because' mechanism.",
+          "answer": "Heavy dependence on hydrocarbon rents weakens long-term state accountability and fiscal stability in rentier regimes because external oil revenues reduce reliance on broad domestic taxation while exposing budgets to sudden global price crashes.",
+          "steps": [
+            "Verify the revision states a clear evaluative position (weakens accountability and stability) plus a causal mechanism (reduced tax bargaining + price-crash exposure)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "cgov-fr-argument-essay-c2",
+          "see": "anatomy",
+          "prompt": "Suppose your essay argues that written federal constitutions restrain executive power better than unitary states. Draft a 2-sentence alternative-perspective response citing a core country.",
+          "hint": "Consider unitary UK (strong checks despite no federal charter) OR federal Russia (weak checks despite a federal charter).",
+          "answer": "An opposing perspective argues that constitutional federalism does not reliably restrain executives, pointing to Russia—where a formally federal constitution did not stop the Kremlin's 'power vertical' from subordinating regional governors and courts. While conceding that federal text alone is insufficient without independent courts and free parties, democratic federations like Mexico and Nigeria show that federalism combined with competitive elections still creates durable subnational checks.",
+          "steps": [
+            "Name a concrete counter-case (Russia or UK) and respond via explicit concession or rebuttal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Start the Argument Essay workshop (3 ARG prompts)",
+              "ref": "test:fr-argument-essay"
+            },
+            {
+              "label": "Six core countries comparison guide",
+              "ref": "guide:six-countries-comparison-guide"
+            },
+            {
+              "label": "Take Practice exam B",
+              "ref": "test:practice-exam-b"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

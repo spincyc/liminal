@@ -1,0 +1,525 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-9",
+  "kind": "unit-test",
+  "unitId": "u9",
+  "title": "Unit 9 test: Globalization (c. 1900–Present)",
+  "author": "wh-unit-author",
+  "directions": "Unit 9 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u9-f1",
+      "alt": "Dual-series line graph comparing Developing Asia cereal yields per hectare against total regional population indexed to 1961 = 100: wheat and rice yields climb from 100 in 1961 to 134 (1970), 188 (1980), 254 (1990), and 308 (2000), while regional population rises from 100 to 122, 151, 183, and 211.",
+      "caption": "Green Revolution wheat and rice yield index versus regional population index in Developing Asia (1961 = 100)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u9-s1",
+      "title": "Green Revolution Cereal Yields vs. Population in Developing Asia (1961–2000)",
+      "text": "Examine the dual-series line graph comparing indexed wheat and rice yields per hectare against indexed total population across Developing Asia from 1961 to 2000 (1961 = 100).",
+      "figureIds": [
+        "wh-u9-f1"
+      ]
+    },
+    {
+      "id": "wh-u9-s2",
+      "title": "Liminal Illustrative Historical Document Summary: Deng Xiaoping's Economic Reforms and Special Economic Zones (1978–1992)",
+      "text": "Note: Original Liminal historical summary of China's post-1978 economic transition.\n\n\"Beginning in 1978, Chinese leader Deng Xiaoping shifted away from rigid Maoist communes by allowing rural families to sell surplus crops on open markets and establishing coastal Special Economic Zones such as Shenzhen. By welcoming foreign multinational capital, export assembly factories, and global container shipping while preserving Communist Party political control, China lifted hundreds of millions from poverty and became a premier global manufacturing hub.\""
+    },
+    {
+      "id": "wh-u9-s3",
+      "title": "Public-Domain Excerpt: Universal Declaration of Human Rights (United Nations General Assembly, December 10, 1948)",
+      "text": "Context: Drafted by an international committee chaired by Eleanor Roosevelt with contributors from Lebanon, China, France, and Chile, the Universal Declaration of Human Rights articulated post-WWII global norms.\n\n\"Article 1: All human beings are born free and equal in dignity and rights... Article 2: Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status.\""
+    },
+    {
+      "id": "wh-u9-s4",
+      "title": "Liminal Illustrative Historical Document Summary: Protests at the 1999 World Trade Organization Ministerial Meeting in Seattle",
+      "text": "Note: Original Liminal historical summary of anti-globalization debates.\n\n\"In November 1999, tens of thousands of labor unionists, environmental advocates, small farmers, and student activists gathered in Seattle to protest World Trade Organization trade negotiations. Protesters argued that corporate-led free-trade agreements encouraged factories to chase low wages and weak environmental rules, while WTO defenders countered that lower tariffs expanded export jobs and lowered consumer prices across developing nations.\""
+    },
+    {
+      "id": "wh-u9-s5",
+      "title": "Liminal Illustrative Historical Document Summary: Global Cultural Flows and Digital Networks (1990s–Present)",
+      "text": "Note: Original Liminal historical summary of late-twentieth- and early-twenty-first-century cultural exchange.\n\n\"Satellite broadcasts, fiber-optic internet cables, and smartphones transformed cultural exchange from a one-way Western export into a multidirectional global network. While multinational brands expanded across every continent, Bollywood cinema from India, Japanese anime, Korean pop music (K-pop), and West African Afrobeats gained vast worldwide audiences—and social media enabled grassroots movements to coordinate protests across borders within hours.\""
+    },
+    {
+      "id": "wh-u9-s6",
+      "title": "Liminal Practice Secondary Source: Promise and Inequality in Late-Twentieth-Century Globalization",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"Twentieth-century breakthroughs in container shipping, computing, vaccines, and agricultural science raised global life expectancy and expanded international commerce to unprecedented heights. Yet historians also stress deep trade-offs: rising greenhouse-gas emissions driving climate change, uneven exposure to global pandemics, and sharp debates over whether free-market deregulation enriched multinational corporations faster than displaced industrial workers and small-scale farmers.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u9-mc01",
+              "prompt": "Based on the Green Revolution graph, how did Developing Asia's grain yields compare with its population trajectory between 1961 and 2000?",
+              "choices": [
+                "Regional population grew twice as fast as wheat and rice yields throughout the period",
+                "Per-hectare cereal yields grew substantially faster than total population",
+                "Cereal yields stagnated near the 1961 baseline despite new seed varieties",
+                "Asian population declined sharply after 1980 due to famine"
+              ],
+              "key": "B",
+              "rationale": "The yield index climbed +208 points (100 to 308) while the population index rose +111 points (100 to 211), illustrating how Green Revolution agriculture averted predicted mass Asian famines.",
+              "distractorNotes": {
+                "A": "Yields tripled to index 308 while population roughly doubled to index 211 by 2000.",
+                "C": "Yields rose sharply every decade—reaching 134 (1970), 188 (1980), 254 (1990), and 308 (2000).",
+                "D": "Population continued growing steadily from index 151 in 1980 to 211 in 2000 alongside surging harvests."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-u9-s1"
+            },
+            {
+              "id": "wh-u9-mc02",
+              "prompt": "Which technological package drove the dramatic jump in wheat and rice yields depicted in the graph?",
+              "choices": [
+                "Replacing Asian rice paddies with imported American cattle ranches",
+                "Abandoning crop science for colonial mercantilism",
+                "Dwarf seed hybrids paired with chemical fertilizers and irrigation",
+                "Returning to medieval wooden plows and avoiding synthetic soil nutrients"
+              ],
+              "key": "C",
+              "rationale": "Scientifically bred high-yielding dwarf wheat and rice strains—combined with synthetic fertilizers, pesticides, and mechanized irrigation—multiplied grain harvests across Mexico, India, Pakistan, and Southeast Asia.",
+              "distractorNotes": {
+                "A": "The graph tracks staple cereal (wheat and rice) output per hectare, not livestock grazing.",
+                "B": "Agronomists such as Norman Borlaug and international crop institutes led scientific breeding programs.",
+                "D": "Green Revolution gains depended directly on synthetic fertilizers, pesticides, irrigation pumps, and engineered seeds."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-u9-s1"
+            },
+            {
+              "id": "wh-u9-mc03",
+              "prompt": "What major environmental OR socioeconomic drawback accompanied the Green Revolution's impressive grain increases?",
+              "choices": [
+                "Complete equality among large commercial farms and landless rural laborers",
+                "Immediate elimination of fossil-fuel use across all Asian rural villages",
+                "Widespread collapse of urban populations across India and Mexico by 1990",
+                "Aquifer depletion, chemical runoff, and debt squeezing small farmers"
+              ],
+              "key": "D",
+              "rationale": "While boosting total grain output, intensive Green Revolution farming depleted aquifers, caused fertilizer runoff, reduced crop biodiversity, and pushed debt-strapped smallholders off the land.",
+              "distractorNotes": {
+                "A": "Expensive commercial seeds, chemicals, and tube wells favored wealthier landowners over smallholders.",
+                "B": "Synthetic fertilizers and diesel irrigation pumps actually increased agriculture's dependence on fossil fuels.",
+                "C": "Higher food supplies supported rapid urbanization across South Asia and Latin America."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-u9-s1"
+            },
+            {
+              "id": "wh-u9-mc04",
+              "prompt": "How did Deng Xiaoping's economic strategy after 1978 align with broader late-twentieth-century global economic shifts championed by leaders such as Margaret Thatcher and Ronald Reagan?",
+              "choices": [
+                "It abolished private household enterprise in favor of strict Maoist collective communes",
+                "It introduced multiparty parliamentary democracy alongside immediate privatization of the army",
+                "It reduced rigid state controls to embrace market incentives and global export trade",
+                "It withdrew China from international shipping to enforce self-isolated autarky"
+              ],
+              "key": "C",
+              "rationale": "Parallel to neoliberal deregulation in Britain and the United States—and export-led growth across South Korea, Taiwan, and Singapore—China opened Special Economic Zones to foreign investment and world trade.",
+              "distractorNotes": {
+                "A": "Deng specifically dismantled Maoist communes via the Household Responsibility System and opened SEZs to foreign investors.",
+                "B": "Deng opened China's economy to global markets while firmly maintaining single-party CCP political authority.",
+                "D": "China integrated deeply into global supply chains, joining the World Trade Organization in 2001."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-u9-s2"
+            },
+            {
+              "id": "wh-u9-mc05",
+              "prompt": "As industrial assembly shifted heavily toward East and Southeast Asian manufacturing hubs like Shenzhen, Vietnam, and Bangladesh after 1980, how did the economies of Japan, the United States, and Western Europe evolve?",
+              "choices": [
+                "They barred multinational corporations from opening overseas factories",
+                "They transitioned heavily toward finance, software, design, and knowledge services",
+                "They severed digital communications with Asia to protect nineteenth-century steam mills",
+                "They returned primarily to subsistence wheat farming as cities emptied out"
+              ],
+              "key": "B",
+              "rationale": "Globalized manufacturing divided labor transnationally: developing Asian economies expanded factory export hubs while wealthy economies shifted heavily toward knowledge-economy services, engineering, finance, and consumer design.",
+              "distractorNotes": {
+                "A": "Western and Japanese multinationals actively built transnational supply chains spanning Asian factories.",
+                "C": "Fiber-optic networks, satellites, and standardized shipping containers tightly coordinated global production.",
+                "D": "Post-industrial economies remained overwhelmingly urban while expanding service, research, and technology sectors."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-u9-s2"
+            },
+            {
+              "id": "wh-u9-mc06",
+              "prompt": "Which mundane twentieth-century transport innovation slashed ocean freight costs and made the globalized export supply chains described in the excerpt economically viable?",
+              "choices": [
+                "Standardized intermodal shipping containers linking ships, trains, and trucks",
+                "Zeppelin passenger airships crossing the Pacific Ocean weekly",
+                "Sail-powered Iberian caravels guided by seasonal monsoon winds",
+                "Horse-drawn canal barges operating along rural river valleys"
+              ],
+              "key": "A",
+              "rationale": "Standardized steel shipping containers (popularized after 1956) allowed mechanized cranes to transfer cargo rapidly between mega-ships, freight trains, and trucks, slashing international shipping costs.",
+              "distractorNotes": {
+                "B": "Containerized ocean freight—not airships—carried the vast majority of global manufactured tonnage.",
+                "C": "Caravels were fifteenth-century sailing vessels replaced long before twentieth-century containerization.",
+                "D": "Globalized supply chains depended on massive motorized container ships and intermodal port cranes."
+              },
+              "topics": [
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY",
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-u9-s2"
+            },
+            {
+              "id": "wh-u9-mc07",
+              "prompt": "How did the 1948 Universal Declaration of Human Rights influence global political movements during the second half of the twentieth century?",
+              "choices": [
+                "It created a global police force arresting tyrants in 1949",
+                "It limited basic human rights to citizens of the five UN Security Council powers",
+                "It upheld European colonial empires as permanent guardians over Asian and African territories",
+                "It gave civil-rights, feminist, and anti-colonial activists a moral benchmark"
+              ],
+              "key": "D",
+              "rationale": "Although non-binding, the UDHR inspired international human-rights treaties, constitutional bills of rights in newly independent states, U.S. civil-rights advocacy, anti-apartheid campaigns, and global feminist movements.",
+              "distractorNotes": {
+                "A": "The UDHR was a non-binding declaration lacking an automatic global military enforcement agency.",
+                "B": "Articles 1 and 2 explicitly affirmed universal equality without distinction of race, sex, or national origin.",
+                "C": "Anti-colonial activists repeatedly invoked the UDHR to condemn colonial rule and racial segregation."
+              },
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-u9-s3"
+            },
+            {
+              "id": "wh-u9-mc08",
+              "prompt": "Which post-1945 reform movement in India directly challenged centuries-old hereditary social hierarchies in line with the equality principles voiced in Article 2 of the UDHR?",
+              "choices": [
+                "Mandating exclusive British citizenship for all Indian parliamentary candidates",
+                "Banning women from attending universities or holding national political office",
+                "Outlawing untouchability and advancing Dalit rights under Ambedkar",
+                "Restoring hereditary zamindar estates across India"
+              ],
+              "key": "C",
+              "rationale": "Dalit jurist B.R. Ambedkar chaired the drafting of India's 1950 Constitution, which outlawed caste-based untouchability and established educational and legislative reservations for historically marginalized Scheduled Castes and Tribes.",
+              "distractorNotes": {
+                "A": "India adopted universal adult suffrage for all citizens regardless of caste, religion, or gender in 1950.",
+                "B": "India expanded women's legal voting rights immediately and elected Indira Gandhi as prime minister in 1966.",
+                "D": "Independent India abolished the feudal zamindar intermediary system rather than restoring it."
+              },
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-u9-s3"
+            },
+            {
+              "id": "wh-u9-mc09",
+              "prompt": "Which twentieth-century medical breakthroughs dramatically extended human life expectancy worldwide while transforming women's family and career choices?",
+              "choices": [
+                "Eliminating all chronic age-related illnesses such as heart disease worldwide by 1970",
+                "Antibiotics, mass vaccines (polio, smallpox), and reliable oral birth control",
+                "Medieval bloodletting practices standardized by League of Nations hospitals",
+                "Outlawing international vaccination programs to preserve local disease strains"
+              ],
+              "key": "B",
+              "rationale": "Penicillin, vaccines (eradicating smallpox worldwide), clean water, and oral contraceptives reduced infectious mortality and gave women greater control over fertility, schooling, and employment.",
+              "distractorNotes": {
+                "A": "As infectious deaths fell and lifespans lengthened, chronic conditions like heart disease and Alzheimer's became larger shares of mortality.",
+                "C": "Modern public health relied on germ theory, penicillin, immunization campaigns, and sanitation.",
+                "D": "Global WHO campaigns actually eradicated smallpox completely by 1980 and slashed polio and childhood mortality."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT",
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE"
+              ],
+              "stimulusId": "wh-u9-s3"
+            },
+            {
+              "id": "wh-u9-mc10",
+              "prompt": "What core tension over economic globalization is illustrated by the 1999 Seattle WTO protests summarized in the excerpt?",
+              "choices": [
+                "Whether free trade lifts living standards or erodes labor and ecology",
+                "Universal agreement among all unions and corporations to outlaw international shipping",
+                "Cold War military rivalry between NATO and Warsaw Pact",
+                "Opposition by Seattle merchants to admitting Europe into the Atlantic slave trade"
+              ],
+              "key": "A",
+              "rationale": "The 'Battle in Seattle' captured enduring anti-globalization critiques—warning of a 'race to the bottom' on wages, small farms, and ecology—pitted against proponents emphasizing export growth and lower consumer prices.",
+              "distractorNotes": {
+                "B": "Protesters challenged corporate deregulation and weak labor/environmental protections, whereas WTO proponents backed tariff reductions.",
+                "C": "The Soviet Union and Warsaw Pact had already dissolved eight years earlier in 1991.",
+                "D": "The 1999 demonstrations focused on modern multinational trade treaties, wages, and environmental governance."
+              },
+              "topics": [
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE",
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY"
+              ],
+              "stimulusId": "wh-u9-s4"
+            },
+            {
+              "id": "wh-u9-mc11",
+              "prompt": "Which regional economic blocs similarly lowered internal trade tariffs during the late twentieth century to integrate neighboring economies?",
+              "choices": [
+                "The Dutch VOC, British EIC, and Spanish Casa de Contratacion",
+                "The League of Nations, Congress of Vienna, and Peace of Westphalia",
+                "The Hanseatic League, Delian League, and Triple Alliance",
+                "The European Union (EU), NAFTA/USMCA, and ASEAN"
+              ],
+              "key": "D",
+              "rationale": "Alongside global bodies like the WTO and IMF, regional blocs—including the European Union (with its shared Euro currency), North American Free Trade Agreement (NAFTA), Mercosur, and ASEAN—deepened cross-border trade.",
+              "distractorNotes": {
+                "A": "Those were early modern mercantilist monopoly institutions rather than late-twentieth-century regional trade blocs.",
+                "B": "Those were earlier diplomatic settlements rather than late-1900s regional common markets.",
+                "C": "Those alliances belonged to medieval Europe, ancient Greece, and pre-1914 European military diplomacy."
+              },
+              "topics": [
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-u9-s4"
+            },
+            {
+              "id": "wh-u9-mc12",
+              "prompt": "Which international environmental agreements reflected growing global cooperation—and persistent disputes between wealthy and developing nations—over industrial greenhouse emissions?",
+              "choices": [
+                "The Bretton Woods Gold Standard (1944) and the Kellogg-Briand Pact (1928)",
+                "The Treaty of Tordesillas (1494) and the Berlin Act (1885)",
+                "The Kyoto Protocol (1997) and the Paris Climate Agreement (2015)",
+                "The Treaty of Nanjing (1842) and the Sykes-Picot Agreement (1916)"
+              ],
+              "key": "C",
+              "rationale": "As fossil-fuel combustion accelerated anthropogenic climate change, the 1997 Kyoto Protocol and 2015 Paris Agreement sought coordinated carbon reductions while debating historical emissions responsibilities between developed and industrializing nations.",
+              "distractorNotes": {
+                "A": "Bretton Woods built postwar financial institutions (IMF/World Bank), and Kellogg-Briand renounced war in 1928.",
+                "B": "Those treaties divided colonial spheres of conquest rather than regulating greenhouse gases.",
+                "D": "Those agreements involved nineteenth-century Chinese treaty ports and World War I Middle Eastern spheres."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "stimulusId": "wh-u9-s4"
+            },
+            {
+              "id": "wh-u9-mc13",
+              "prompt": "What conclusion about twenty-first-century cultural globalization is directly supported by the examples of Bollywood, anime, K-pop, and Afrobeats?",
+              "choices": [
+                "Globalized communications erased all non-Western languages, music, and film traditions",
+                "Global media exchange flows multidirectionally rather than solely from West to East",
+                "Only United States Hollywood studios possessed access to satellite or internet distribution",
+                "National governments blocked foreign cultural imports from crossing borders after 1995"
+              ],
+              "key": "B",
+              "rationale": "While Western consumer brands spread globally, digital media amplified non-Western cultural exports—turning Indian cinema, Japanese animation, Korean pop, and Nigerian Afrobeats into worldwide phenomena.",
+              "distractorNotes": {
+                "A": "Digital streaming actually helped Asian and African creative industries win massive global audiences.",
+                "C": "South Asian, East Asian, Latin American, and African artists distribute content globally across digital platforms.",
+                "D": "Consumer entertainment, sports (World Cup, Olympics), and music crossed national borders faster than ever."
+              },
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE",
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-u9-s5"
+            },
+            {
+              "id": "wh-u9-mc14",
+              "prompt": "How did digital social media networks reshape grassroots political protest movements in the early twenty-first century, such as during the 2010–2011 Arab Spring?",
+              "choices": [
+                "They let activists share evidence and organize demonstrations rapidly without state media",
+                "They eliminated governments' ability to surveil citizens or shut down networks",
+                "They replaced physical street protests with online UN parliamentary ballots",
+                "They guaranteed effortless democratic stability across every nation automatically"
+              ],
+              "key": "A",
+              "rationale": "Smartphones and social platforms bypassed state-controlled television to mobilize rapid decentralized protests during the Arab Spring and global climate or rights demonstrations, though regimes also learned to monitor and restrict networks.",
+              "distractorNotes": {
+                "B": "Authoritarian states also adapted quickly using censorship, disinformation, and internet shutdowns.",
+                "C": "Social media amplified offline street assemblies rather than creating an online UN voting body.",
+                "D": "While digital tools sparked mass protests, outcomes varied widely—from reform to authoritarian backlash or civil war."
+              },
+              "topics": [
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE",
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-u9-s5"
+            },
+            {
+              "id": "wh-u9-mc15",
+              "prompt": "How did twentieth- and twenty-first-century global transportation and interconnectedness alter the spread of infectious diseases such as the 1918 influenza, HIV/AIDS, Ebola, and COVID-19?",
+              "choices": [
+                "Only impoverished rural villages experienced infectious pandemics after 1950",
+                "Modern jet travel prevented respiratory viruses from ever leaving their region of origin",
+                "Infectious diseases vanished worldwide after the discovery of penicillin in 1928",
+                "Rapid air and sea travel accelerated cross-border outbreaks, requiring global health response"
+              ],
+              "key": "D",
+              "rationale": "Just as World War I troopships spread the 1918 influenza globally, modern international air travel enabled rapid spread of viral outbreaks like HIV/AIDS and COVID-19, demanding international scientific and medical cooperation.",
+              "distractorNotes": {
+                "A": "Global pandemics affected wealthy urbanized nations and developing regions alike, spurring WHO vaccine and public-health coordination.",
+                "B": "Commercial aviation allowed novel pathogens to cross continents within days rather than months.",
+                "C": "While antibiotics treated bacterial infections, viral pandemics (HIV/AIDS, Ebola, COVID-19) remained major global health challenges."
+              },
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT"
+              ],
+              "stimulusId": "wh-u9-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u9-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above on late-twentieth-century globalization (c. 1900–Present) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.9.TECHNOLOGY_DISEASE_ENVIRONMENT",
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE specific twentieth-century technological innovation in energy, communication, OR transportation and explain how it accelerated global integration.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete innovation accurately (e.g., commercial air travel, standardized shipping containers, radio/television/internet/smartphones, or petroleum/nuclear energy) and explains how it shrank distance, sped commerce, or linked populations."
+                    }
+                  ],
+                  "answer": "Standardized intermodal shipping containers and commercial air freight drastically lowered transport costs and delivery times, enabling multinational firms to coordinate component production across multiple continents within a single global supply chain.",
+                  "steps": [
+                    "Name one concrete 20th-century technology and connect it explicitly to faster global integration."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE environmental consequence of rapid twentieth-century population growth, industrialization, and consumer globalization.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete environmental impact (e.g., fossil-fuel greenhouse emissions driving anthropogenic climate change; tropical deforestation in the Amazon/Southeast Asia for cattle and palm oil; desertification and freshwater depletion from intensive irrigation; or urban air/water pollution)."
+                    }
+                  ],
+                  "answer": "Surging global reliance on coal, oil, and natural gas to power factories, transport, and electricity sharply elevated atmospheric greenhouse gases, driving global climate warming, glacier melt, and extreme weather events.",
+                  "steps": [
+                    "Connect industrial/demographic growth directly to a concrete ecological impact."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE reason why critics or protest movements (such as anti-globalization activists, local farmers, or environmental groups) resisted free-market institutions like the WTO or IMF after 1980.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid critique (e.g., WTO tariff cuts exposing local small farmers and factory workers to multinational competition; IMF structural-adjustment loan conditions slashing public health/education budgets in developing nations; or corporations relocating to jurisdictions with weaker labor and environmental protections)."
+                    }
+                  ],
+                  "answer": "Critics protested IMF structural-adjustment conditions and WTO deregulation because cutting public social spending and tariffs often hurt small-scale farmers in developing nations while encouraging multinational corporations to relocate factories where wages and environmental rules were weakest.",
+                  "steps": [
+                    "Cite a specific institution (WTO, IMF, or World Bank) and explain a concrete social, economic, or ecological criticism.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u9-s6"
+            },
+            {
+              "id": "wh-u9-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) regarding human rights, economic transformation, and global culture since 1945. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.9.RIGHTS_REFORM_CULTURAL_EXCHANGE",
+                "WH.9.FREE_MARKET_GLOBAL_ECONOMY",
+                "WH.9.INTERNATIONAL_INSTITUTIONS_RESISTANCE"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Describe ONE specific way global human-rights norms OR women's rights expanded across the world after 1945.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes a concrete milestone or shift (e.g., 1948 Universal Declaration of Human Rights; women winning national suffrage across newly independent Asian/African nations and France/Japan; UN international women's conferences; India outlawing untouchability; or end of South African apartheid)."
+                    }
+                  ],
+                  "answer": "After 1945, women secured voting rights across Japan, France, and dozens of newly independent Asian and African nations, while international frameworks such as the 1948 Universal Declaration of Human Rights and UN women's conferences pressed for equal education and legal rights.",
+                  "steps": [
+                    "Cite a concrete post-1945 legal, political, or international human-rights advance."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE specific example of an Asian OR Latin American economy that grew rapidly after 1960 by integrating into global export markets.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete growth case (e.g., 'Asian Tigers' South Korea, Taiwan, Hong Kong, and Singapore exporting electronics/ships/textiles; Deng Xiaoping's China after 1978 via Special Economic Zones; India's post-1991 software/service export boom; or Chile/Mexico export integration)."
+                    }
+                  ],
+                  "answer": "South Korea achieved rapid industrial growth after the 1960s by pairing state-guided investment in education and conglomerates (chaebol) with export-oriented production of textiles, ships, steel, and consumer electronics for global markets.",
+                  "steps": [
+                    "Name the specific economy, policy approach, and global export sector."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE way global consumer culture OR sports/entertainment simultaneously created cultural homogenization AND preserved or spread regional cultural distinctiveness.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains both sides cleanly: multinational consumer brands (fast food, apparel, Hollywood) standardized urban consumption worldwide while global media/digital platforms simultaneously diffused localized forms (Bollywood, K-pop, anime, reggae, Afrobeats, World Cup national pride) or localized global brands (e.g., regional menus)."
+                    }
+                  ],
+                  "answer": "While multinational chains and global brands spread uniform consumer habits across cities worldwide, digital media and international platforms simultaneously carried distinctive regional arts—such as Indian Bollywood films, Japanese anime, and Korean K-pop—to global audiences and adapted foreign brands to local tastes.",
+                  "steps": [
+                    "Show both global standardization and regional cultural persistence/adaptation with concrete examples.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

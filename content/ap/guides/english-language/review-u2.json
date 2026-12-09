@@ -1,0 +1,241 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "review-u2",
+  "kind": "unit-review",
+  "unitId": "u2",
+  "title": "Unit 2 review: Claims and Evidence",
+  "author": "elang-review-author",
+  "summary": "A retrieval-first review of AP® English Language Unit 2 (Claims and Evidence): crafting defensible qualified theses, selecting specific credible evidence over generalizations, writing causal commentary, putting synthesis sources in conversation, and integrating concessions and refutations. Answer all six checks cold first.",
+  "minutes": 35,
+  "figures": [
+    {
+      "id": "elang-review-u2-g1",
+      "alt": "Two-row diagram. Top row contrasts a Vulnerable Absolute Claim ('Free transit always solves urban congestion and has no drawbacks') with an arrow to a Defensible Qualified Thesis ('Zero-fare transit expands access, yet reduces car use only when paired with dedicated frequent bus lanes'). Bottom row shows three linked boxes: Specific Evidence leading to Concession or Limit leading to Refutation or Pivot.",
+      "caption": "Qualification turns a brittle absolute assertion into a nuanced, defensible claim fortified against counterexamples."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first: Claims and Evidence cold checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Attempt every check below from memory before revealing the answer. Each missed check identifies the summary section to revisit."
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u2-c1",
+          "see": "thesis-and-evidence",
+          "prompt": "What three qualities make a thesis statement defensible on AP® English Language essays, and why does qualifying a claim strengthen rather than weaken an argument?",
+          "hint": "Test whether a claim is arguable, specific, and scoped to realistic conditions.",
+          "answer": "A defensible thesis (1) asserts an arguable claim a reasonable reader could dispute, (2) narrows the topic to specific stakes or criteria rather than a vague truism, and (3) previews a coherent line of reasoning. Qualifying a claim ('while X holds under condition A, Y governs when...') strengthens the argument by pre-empting obvious counterexamples and demonstrating intellectual honesty.",
+          "steps": [
+            "Absolute claims ('always', 'never', 'only') collapse as soon as a reader thinks of one valid exception.",
+            "Qualification is NOT sitting on the fence: the main clause must still commit decisively to a position."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u2-c2",
+          "see": "thesis-and-evidence",
+          "prompt": "Contrast 'sufficient, specific evidence' with 'vague generalization' in an Argument essay on technological convenience. Give one example of each.",
+          "hint": "Replace nameless 'people nowadays' assertions with a concrete named case, study, institution, or historical shift.",
+          "answer": "Vague generalization: 'Nowadays people rely too much on their phones and forget how to think for themselves.' Specific evidence: 'Studies of London taxi trainees memorizing the city's 25,000 streets show measurable hippocampal growth compared with drivers relying exclusively on turn-by-turn GPS routing, illustrating how spatial friction actively builds cognitive mapping.'",
+          "steps": [
+            "Specific evidence names a real place, event, book, policy, or observable mechanism that the reader can test.",
+            "Even a personal observation counts as specific evidence when anchored in concrete detail rather than sweeping assumptions about 'everyone'."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u2-c3",
+          "see": "synthesis-and-qualification",
+          "prompt": "In a Synthesis essay, what is the difference between 'citing three sources sequentially' and 'synthesizing sources in conversation'?",
+          "hint": "Compare one-source-per-paragraph summary against using two sources inside one claim paragraph to corroborate, limit, or challenge each other.",
+          "answer": "Citing sequentially devotes one paragraph to summarizing Source A, the next to Source B, and the next to Source C—letting sources dictate essay organization. Synthesizing in conversation organizes paragraphs by YOUR sub-claims and brings multiple sources together within a single paragraph (for example, pairing a quantitative chart in Source F with a stakeholder concern in Source B to qualify an enthusiast's claim in Source A).",
+          "steps": [
+            "Your claim controls the paragraph; sources serve as witnesses testifying for, qualifying, or complicating your point.",
+            "Look for explicit points of friction between sources (such as cost vs. access, or short-term gains vs. long-term maintenance)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u2-c4",
+          "see": "synthesis-and-qualification",
+          "prompt": "A student reading a quantitative chart showing that four-day school weeks cut bus fuel expenses by 14.2% writes: 'Source F proves four-day school weeks dramatically solve district budget crises.' What evidence-interpretation mistake did the student make if the same chart shows Total District Budget savings of only 1.8%?",
+          "hint": "Compare a slice of a small budget category against the whole budget denominator.",
+          "answer": "The student cherry-picked a high percentage from a small line item (bus fuel) while ignoring the total-budget figure (1.8%), overstating the chart's claim because fixed staff salaries dominate school spending.",
+          "steps": [
+            "Always read axis units, denominators, and footnotes on visual Synthesis sources before making causal leaps.",
+            "Highlighting the gap between 14.2% fuel savings and 1.8% total savings makes much stronger, more sophisticated commentary."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u2-c5",
+          "see": "traps-and-models",
+          "prompt": "Distinguish concession from refutation, and explain why strong arguments frequently pair them in sequence.",
+          "hint": "Think of concession as acknowledging valid ground and refutation as showing why that point does not overturn your main claim.",
+          "answer": "Concession acknowledges the valid evidence or legitimate concern inside an opposing view; refutation demonstrates the limits, counter-evidence, or outweighing priorities that keep the opposing view from defeating your thesis. Pairing them builds credibility (ethos) by proving you did not ignore tough objections before turning the debate back to your central claim.",
+          "steps": [
+            "Concession alone without a pivot can accidentally sound like you abandoned your own thesis.",
+            "Use clear pivot markers ('granted... yet', 'while... nevertheless') to show exactly where concession ends and refutation resumes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-review-u2-c6",
+          "see": "worked-examples",
+          "prompt": "A Writing-passage draft argues that dark-sky outdoor lighting ordinances protect migratory birds without harming pedestrian safety. To support the safety point, which addition provides the most credible evidence: (1) an anonymous online forum comment saying shielded lamps look attractive, or (2) a three-year municipal traffic audit showing crosswalk visibility improved when glaring unshielded floodlights were replaced with downward-directed amber fixtures?",
+          "hint": "Check relevance to pedestrian safety, source authority, and specificity of data.",
+          "answer": "Addition (2) provides far stronger evidence because a three-year municipal audit directly tests pedestrian visibility with measurable outcomes, whereas an anonymous aesthetic comment addresses neither safety nor credible authority.",
+          "steps": [
+            "Match evidence type to the exact claim being defended (safety claims require empirical safety data, not taste opinions).",
+            "Prefer institutional records, controlled comparisons, and concrete metrics over anecdotal endorsements."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thesis-and-evidence",
+      "title": "Defensible theses, evidence sufficiency, and commentary",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "elang-review-u2-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Diagnosing evidence and commentary strength across reading, writing, and essay tasks.",
+          "head": [
+            "Dimension",
+            "Weak execution",
+            "Strong AP® execution"
+          ],
+          "rows": [
+            [
+              "Thesis claim",
+              "Announcement ('In this essay I will discuss...') or fence-sitting ('has pros and cons')",
+              "Qualified, arguable claim committing to a specific stance and previewing key tensions"
+            ],
+            [
+              "Evidence selection",
+              "Sweeping generalizations ('throughout history', 'society today') or cherry-picked stats",
+              "Named cases, verified source figures, relevant stakeholder testimony, accurate visual-chart readings"
+            ],
+            [
+              "Commentary",
+              "Quote-dropping followed by 'This proves my point' or bare paraphrase",
+              "Explicit causal reasoning linking HOW the evidence substantiates or qualifies the paragraph's claim"
+            ],
+            [
+              "Counterargument",
+              "Ignored completely, dismissed as 'wrong', or allowed to contradict the thesis",
+              "Fairly articulated strongest objection, bounded by specific limits, and reconciled with the thesis"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Test every piece of evidence with the 'So what?' bridge",
+          "text": "Evidence never argues by itself. A quotation, statistic, or historical anecdote only advances a line of reasoning when your commentary states the underlying principle linking that specific case back to the thesis.",
+          "conditions": [
+            "In Reading MC, pay close attention to WHY a writer introduces a specific example—often it illustrates a broader principle or anticipates an objection.",
+            "In Writing MC, delete evidence that is accurate but irrelevant to the paragraph's exact sub-claim."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "synthesis-and-qualification",
+      "title": "Source conversation and productive qualification",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Corroboration: pair a qualitative narrative (Source C) with quantitative trend data (Source F) to show that individual experience reflects a systemic pattern.",
+            "Complication: place an enthusiastic advocate (Source A) beside a fiscal or maintenance audit (Source B or E) to reveal hidden trade-offs.",
+            "Qualification: specify the conditions under which a policy succeeds ('works in dense corridors with dedicated lanes, but stalls without service frequency').",
+            "Attribution discipline: cite sources cleanly in text ('According to Source B...' or parenthetically '(Source F)') and never distort a source's caveat into unconditional endorsement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps and model wording",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Quoting a source that quotes someone else and attributing the opponent's opinion to the source author.",
+          "fix": "Trace quotation marks and reporting verbs ('Critics contend...', 'Proponents claim...') carefully so you attribute every argument to the right voice."
+        },
+        {
+          "type": "trap",
+          "text": "Writing a concession paragraph so enthusiastically that it undermines your own thesis ('Actually, opponents make great points and maybe we shouldn't do this').",
+          "fix": "Keep the concession bounded inside a subordinate clause or first third of the paragraph, then pivot cleanly ('Yet these transition costs are manageable if...') back to your controlling claim."
+        },
+        {
+          "type": "model",
+          "prompt": "Model commentary integrating two sources in tension without summarizing either one mechanically.",
+          "text": "Although municipal budget analysts caution that eliminating bus fares sacrifices farebox revenue during recessions (Source B), pilot data from peer cities suggest the sharper issue is not revenue alone but ridership composition: zero-fare networks surged 29% to 34% in total boardings yet shifted only 5% to 6% of car commuters, whereas paid frequency upgrades tripled driver mode shift to 15% to 17% (Source F). Cities aiming to curb traffic emissions must therefore prioritize reliable headways before waiving fares."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "In Chapter VI of On the Origin of Species (1859), Charles Darwin opens by admitting that 'a crowd of difficulties'—some 'so grave that to this day I can never reflect on them without being staggered'—will occur to the reader. Explain how this move functions as evidence and qualification.",
+          "answer": "By candidly naming the strongest scientific objections upfront (missing transitional forms, complex organs like the eye, instincts, hybrid sterility) before answering them systematically, Darwin projects rigorous scientific candor (ethos) and frames the objections as solvable puzzles rather than fatal flaws.",
+          "steps": [
+            "Identify the move: preemptive procatalepsis (anticipating objections explicitly).",
+            "Connect candor ('staggered') to credibility with skeptical 19th-century naturalists.",
+            "Note the qualification: 'the greater number are only apparent, and those that are real are not, I think, fatal.'"
+          ]
+        },
+        {
+          "type": "example",
+          "prompt": "Revise this flat thesis into a qualified, defensible claim: 'Public libraries should keep buying both print books and digital e-books.'",
+          "answer": "'While public libraries must sustain digital lending to serve homebound and rural patrons, boards should resist diverting unchecked shares of their budgets into expiring e-book licenses that erode permanent print collections and civic gathering spaces.'",
+          "steps": [
+            "Replace neutral compromise ('both X and Y') with a clear priority and causal tension.",
+            "Embed the concession ('While... rural patrons') so the thesis immediately establishes nuance and direction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 2 course plan",
+              "ref": "unit:u2"
+            },
+            {
+              "label": "Take Unit 2 test",
+              "ref": "test:unit-2"
+            },
+            {
+              "label": "Synthesis workshop guide",
+              "ref": "guide:fr-synthesis"
+            },
+            {
+              "label": "Practise Mixed set 2",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

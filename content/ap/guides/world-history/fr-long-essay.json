@@ -1,0 +1,124 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "fr-long-essay",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Long Essay Question (LEQ)",
+  "author": "wh-fr-guide-author",
+  "summary": "How to earn up to 6 of 6 raw points in 40 minutes on the May 2027 single broad mandatory LEQ spanning multiple regions and eras: fast brainstorming across global regions, evaluative thesis, reasoning structure, and earned complexity.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "may-2027-broad-leq",
+      "title": "The May 2027 single broad mandatory LEQ format",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Under the May 2027 exam format, Section II Part B presents ONE broad mandatory Long Essay Question (40 minutes, 15% of exam weight)—there is no three-prompt choice. Because the prompt spans a wide chronological window (such as 1450–1750, 1750–1950, or 1900–2000) and multiple world regions, you have enormous freedom to showcase your strongest memorized historical cases across Africa, the Americas, Asia, and Europe."
+        },
+        {
+          "type": "table",
+          "caption": "Exact 6 atomic 1-point rows for the AP® World History: Modern LEQ.",
+          "head": [
+            "Row",
+            "Points",
+            "Requirement",
+            "High-reliability strategy"
+          ],
+          "rows": [
+            [
+              "Thesis / Claim",
+              "1",
+              "Defensible evaluative thesis + line of reasoning",
+              "Answer 'evaluate the extent' directly with 2–3 clear analytical claims + qualification."
+            ],
+            [
+              "Contextualization",
+              "1",
+              "Concrete broader developments framing the era",
+              "3–4 sentences bridging earlier developments into the prompt's opening period."
+            ],
+            [
+              "Specific Evidence",
+              "1",
+              "At least 2 specific accurately described examples",
+              "Deploy 4–6 concrete named empires, treaties, leaders, or institutions across >=2 regions."
+            ],
+            [
+              "Argument Support",
+              "1",
+              "Use evidence actively to prove your thesis",
+              "Connect every named example explicitly back to your thesis claim—no disconnected trivia."
+            ],
+            [
+              "Historical Reasoning",
+              "1",
+              "Clear Comparison, Causation, or CCOT structure",
+              "Organize body paragraphs explicitly by cause/effect, similarities/differences, or changes/continuities."
+            ],
+            [
+              "Complexity",
+              "1",
+              "Nuanced global evaluation throughout essay",
+              "Compare two contrasting regions AND evaluate limits or counter-patterns squarely."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "forty-minute-blueprint",
+      "title": "40-minute broad LEQ planning blueprint",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Minutes 0–6 (Region & Era Brainstorm): Draw a quick 3-column scratch table across at least 2–3 world regions (e.g., East/South Asia, Middle East/Africa, Europe/Americas) and drop 2 concrete proper nouns into each column before drafting.",
+            "Minutes 6–12 (Intro — Context + Thesis): Write 3–4 contextualization sentences followed by an evaluative 'Although..., X because...' thesis.",
+            "Minutes 12–34 (2–3 Analytical Body Paragraphs): Dedicate Paragraphs 2 and 3 to your primary supporting analytical categories (spanning multiple regions) and Paragraph 4 to evaluating limits, continuities, or a contrasting regional outcome—earning both Historical Reasoning and Complexity cleanly.",
+            "Minutes 34–40 (Conclusion & Check): Synthesize your evaluation concisely and check every paragraph for named proper nouns and explicit links to your thesis."
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Writing a purely Eurocentric LEQ when a broad global prompt covers multiple world regions.",
+          "fix": "Make it an unbreakable habit on every World History LEQ to pair at least one Afro-Eurasian non-Western or Americas case alongside any European example."
+        },
+        {
+          "type": "model",
+          "prompt": "Model high-scoring broad LEQ thesis (Nationalism, 1750–1950):",
+          "text": "Between 1750 and 1950, nationalism transformed global politics profoundly by dismantling dynastic and overseas empires and forging unified nation-states in Europe, the Americas, and Meiji Japan—yet its political effects proved sharply double-edged, fueling both anti-colonial liberation in India and destructive authoritarian war and violent partition in Europe and South Asia."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take LEQ workshop set (2 broad LEQs, 80 min)",
+              "ref": "test:fr-long-essay"
+            },
+            {
+              "label": "LEQ workshop answer key",
+              "ref": "key:fr-long-essay"
+            },
+            {
+              "label": "Take Practice exam A",
+              "ref": "test:practice-exam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

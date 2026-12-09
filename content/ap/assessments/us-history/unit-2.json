@@ -1,0 +1,527 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "unit-2",
+  "kind": "unit-test",
+  "unitId": "u2",
+  "title": "Unit 2 test: Period 2: 1607–1754",
+  "author": "ush-units-author",
+  "directions": "This Unit 2 practice test covers Period 2: 1607–1754 with 15 stimulus-based multiple-choice questions (19 minutes) and 2 Short-Answer Questions (26 minutes; 45 minutes total). No calculator is permitted. Record raw points by section only; they are practice tallies, not AP® scores. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "ush-u2-f1",
+      "alt": "Schematic flow diagram of the eighteenth-century British Atlantic mercantilist trade network connecting four regions: British North America sends tobacco, timber, and fish to Great Britain and flour and lumber to the British West Indies; Great Britain sends manufactured goods to North America and cloth and metalware to West Africa; West Africa sends enslaved captives via the Middle Passage to the British West Indies; the West Indies send molasses and enslaved labor north to British North America.",
+      "caption": "Primary flows of staples, manufactures, and enslaved people across the eighteenth-century British Atlantic network."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "ush-u2-s1",
+      "title": "Eighteenth-Century British Atlantic Mercantilist Trade Network",
+      "text": "Examine the directional diagram illustrating major eighteenth-century Atlantic trade circuits linking British North America, Great Britain, West Africa, and the British West Indies.",
+      "figureIds": [
+        "ush-u2-f1"
+      ]
+    },
+    {
+      "id": "ush-u2-s2",
+      "title": "Primary Source: John Winthrop, 'A Model of Christian Charity' (1630)",
+      "text": "Context: Sailing aboard the Arbella toward Massachusetts Bay, Puritan lawyer and governor John Winthrop addressed fellow migrating families.\n\n\"We must delight in each other, make others' conditions our own, rejoice together, mourn together, labor and suffer together, always having before our eyes our commission and community in the work, our community as members of the same body... For we must consider that we shall be as a city upon a hill. The eyes of all people are upon us. So that if we shall deal falsely with our God in this work we have undertaken, and so cause Him to withdraw His present help from us, we shall be made a story and a by-word through the world.\""
+    },
+    {
+      "id": "ush-u2-s3",
+      "title": "Primary Source: Virginia Colonial Statutes on Hereditary Slavery (1662 and 1705)",
+      "text": "Context: During the late seventeenth century, Virginia's House of Burgesses codified legal boundaries separating European indentured servants from enslaved Africans.\n\nAct XII (1662): \"Whereas some doubts have arisen whether children got by any Englishman upon a negro woman should be slave or free, Be it therefore enacted... that all children borne in this country shall be held bond or free only according to the condition of the mother.\"\n\nAn Act Concerning Servants and Slaves (1705): \"All servants imported and brought into this country, by sea or land, who were not christians in their native country... shall be accounted and be slaves... and as such be here bought and sold notwithstanding a conversion to christianity afterwards.\""
+    },
+    {
+      "id": "ush-u2-s4",
+      "title": "Primary Source: William Penn, Letter to the Committee of the Free Society of Traders (1683)",
+      "text": "Context: Quaker proprietor William Penn promoted settlement in Pennsylvania by describing the colony's soil, religious policies, and trade with the Lenape people.\n\n\"The land yields abundant wheat, barley, rye, and Indian corn... All persons living in this province who confess and acknowledge the one Almighty and Eternal God shall in no ways be molested or prejudiced for their religious persuasion or practice... We have agreed to buy their lands of the natives by fair treaty, and all differences between planters and natives shall be ended by twelve men—six planters and six natives.\""
+    },
+    {
+      "id": "ush-u2-s5",
+      "title": "Primary Source: Jonathan Edwards, 'Sinners in the Hands of an Angry God' (1741)",
+      "text": "Context: Delivered in Enfield, Connecticut during the First Great Awakening, Congregationalist minister Jonathan Edwards urged listeners to seek personal spiritual rebirth.\n\n\"The God that holds you over the pit of hell, much as one holds a spider, or some loathsome insect over the fire, abhors you, and is dreadfully provoked... There is nothing that keeps wicked men at any one moment out of hell, but the mere pleasure of God... And now you have an extraordinary opportunity, a day wherein Christ has thrown the door of mercy wide open, and stands in calling and crying with a loud voice to poor sinners.\""
+    },
+    {
+      "id": "ush-u2-s6",
+      "title": "Primary Source: The Mayflower Compact (November 1620)",
+      "text": "Context: Anchored off Cape Cod outside the jurisdiction of the Virginia Company, male passengers aboard the Mayflower signed a brief civil covenant before going ashore.\n\n\"We whose names are underwritten... do by these presents solemnly and mutually in the presence of God, and one of another, covenant and combine ourselves together into a civil body politic, for our better ordering and preservation and furtherance of the ends aforesaid; and by virtue hereof to enact, constitute, and frame such just and equal laws, ordinances, acts, constitutions, and offices, from time to time, as shall be thought most meet and convenient for the general good of the colony, unto which we promise all due submission and obedience.\""
+    },
+    {
+      "id": "ush-u2-s7",
+      "title": "Liminal Practice Secondary Source: Indigenous Power in Colonial Borderlands (1607–1754)",
+      "text": "Note: Original Liminal practice secondary summary synthesizing scholarship on colonial-era Indigenous diplomacy and resistance.\n\n\"Across seventeenth- and eighteenth-century North America, Indigenous nations were neither passive bystanders nor uniform victims of European settlement. Groups such as the Haudenosaunee (Iroquois) Confederacy leveraged rivalries between French Canada and British New York to preserve trade advantages and neutrality for decades. Yet where colonial expansion seized farmland aggressively or imposed coercive religious rule—as in southern New England during the 1670s and Spanish New Mexico in 1680—Indigenous coalitions launched coordinated wars of resistance that reshaped imperial frontiers.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 19,
+          "calculator": "none",
+          "directions": "Answer all 15 stimulus-based multiple-choice questions. Choose the single best option (A–D) for each question.",
+          "items": [
+            {
+              "id": "ush-u2-mc01",
+              "stimulusId": "ush-u2-s1",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "Which British imperial policy was enacted starting in 1651 to channel the commodity flows in the diagram for the benefit of Great Britain?",
+              "choices": [
+                "The Embargo Act of 1807 blocking American port departures to Britain and France",
+                "The Proclamation of 1763 banning European settlement west of the Appalachians",
+                "The Homestead Act awarding free western tracts to merchant ship captains",
+                "The Navigation Acts restricting colonial shipping and enumerated staples"
+              ],
+              "key": "D",
+              "rationale": "Mercantilist Navigation Acts required colonial exports like tobacco and sugar to move on British or colonial ships through English ports so the mother country captured customs duties and trade surpluses.",
+              "distractorNotes": {
+                "A": "President Jefferson's 1807 Embargo Act was an early U.S. republic measure, long after the colonial period.",
+                "B": "The Proclamation of 1763 occurred after the Seven Years' War to curb frontier clashes, not to structure seventeenth-century maritime trade.",
+                "C": "The Homestead Act was a Civil War-era U.S. statute of 1862 unrelated to British colonial mercantilism."
+              }
+            },
+            {
+              "id": "ush-u2-mc02",
+              "stimulusId": "ush-u2-s1",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "How did New England and Middle Colony merchants participate in the Atlantic slave economy shown in the diagram even where enslaved populations remained relatively small locally?",
+              "choices": [
+                "They exported timber, grain, fish, and rum supporting West Indian sugar plantations.",
+                "They imported raw sugar to replace wheat and fish as New England's primary harvest.",
+                "They barred shipping ties with Barbados and Jamaica to protest the Middle Passage.",
+                "They relied on Spanish silver galleons rather than British vessels for Atlantic trade."
+              ],
+              "key": "A",
+              "rationale": "Northern farms, fisheries, shipyards, and rum distilleries supplied Caribbean plantations with flour, salted fish, lumber, and barrels, tying every colonial region to enslaved labor.",
+              "distractorNotes": {
+                "B": "New England's cold climate prevented sugar cultivation; colonists instead distilled West Indian molasses into rum.",
+                "C": "Northern port cities like Boston, Newport, and Philadelphia profited heavily from provisioning Caribbean slave plantations.",
+                "D": "Northern merchants operated chiefly within British Atlantic and illicit intercolonial trade circuits."
+              }
+            },
+            {
+              "id": "ush-u2-mc03",
+              "stimulusId": "ush-u2-s1",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY",
+                "USH.2.AWAKENING_ENLIGHTENMENT_SOCIETY"
+              ],
+              "prompt": "What long-term political consequence resulted from Britain's inconsistent enforcement of mercantilist trade rules ('salutary neglect') before 1754?",
+              "choices": [
+                "Colonial legislatures voted to dissolve themselves and yield tax power to London.",
+                "Britain merged thirteen mainland colonies into the Dominion of New England.",
+                "Colonial assemblies expanded self-governance and merchants grew accustomed to autonomy.",
+                "Colonial smuggling faded as port merchants paid higher customs duties out of loyalty."
+              ],
+              "key": "C",
+              "rationale": "Decades of loose imperial enforcement nurtured powerful elected colonial assemblies and independent commercial habits that sparked fierce resistance once Britain tightened control after 1763.",
+              "distractorNotes": {
+                "A": "Colonial assemblies actively expanded their power of the purse during salutary neglect rather than surrendering it.",
+                "B": "The Dominion of New England collapsed after the Glorious Revolution of 1688–1689, long before 1754.",
+                "D": "Lax customs enforcement encouraged widespread colonial smuggling, especially of non-British molasses."
+              }
+            },
+            {
+              "id": "ush-u2-mc04",
+              "stimulusId": "ush-u2-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "How did the migration pattern and purpose reflected in Winthrop's 1630 sermon contrast most sharply with early Chesapeake settlement at Jamestown?",
+              "choices": [
+                "Puritans migrated in families to build covenanted towns; Chesapeake drew male laborers.",
+                "Massachusetts Bay used Spanish encomiendas, whereas Virginia banned cash-crop exports.",
+                "New England welcomed Quakers and Catholics early on, while Virginia mandated Puritanism.",
+                "Jamestown drew mostly elder clerical families seeking religious refuge from charters."
+              ],
+              "key": "A",
+              "rationale": "Winthrop's covenanted family communities produced balanced sex ratios, long life expectancies, and compact towns, contrasting sharply with Virginia's male-skewed, profit-driven plantation settlements.",
+              "distractorNotes": {
+                "B": "Neither English colony used Spanish encomiendas, and Virginia's economy centered overwhelmingly on export tobacco.",
+                "C": "Massachusetts Bay enforced strict Puritan orthodoxy and banished dissenters such as Roger Williams and Anne Hutchinson.",
+                "D": "Early Jamestown was funded by a joint-stock company and dominated by young single men pursuing tobacco wealth."
+              }
+            },
+            {
+              "id": "ush-u2-mc05",
+              "stimulusId": "ush-u2-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "Which development in seventeenth-century Massachusetts directly tested Winthrop's vision of strict communal unity?",
+              "choices": [
+                "The French capture of Boston during the Pueblo Revolt of 1680",
+                "The enactment of the Virginia House of Burgesses tobacco inspection law of 1619",
+                "Dissent by Roger Williams and Anne Hutchinson challenging clerical authority",
+                "The abolition of Harvard College following the adoption of the Half-Way Covenant"
+              ],
+              "key": "C",
+              "rationale": "Roger Williams's call for separation of church and state and Anne Hutchinson's antinomian challenge threatened Puritan orthodoxy, leading to their banishment and the founding of Rhode Island.",
+              "distractorNotes": {
+                "A": "The Pueblo Revolt took place in Spanish New Mexico, and France never captured Boston.",
+                "B": "The House of Burgesses governed Virginia rather than Massachusetts Bay.",
+                "D": "Harvard remained central to Puritan ministerial training, and the Half-Way Covenant expanded partial church membership."
+              }
+            },
+            {
+              "id": "ush-u2-mc06",
+              "stimulusId": "ush-u2-s2",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "How did New England's physical environment shape its economy relative to the Chesapeake and Lower South?",
+              "choices": [
+                "Gold deposits in Massachusetts funded royal mints replacing Atlantic commerce.",
+                "Rocky soils and short seasons favored mixed farming, shipbuilding, fishing, and trade.",
+                "Long frost-free seasons made rice and indigo New England's main export staples.",
+                "Arid inland zones kept New England towns from building coastal ports or mills."
+              ],
+              "key": "B",
+              "rationale": "Short growing seasons and stony soil prevented staple plantations in New England, steering settlers toward diversified family farms, lumber, fishing, and Atlantic shipping.",
+              "distractorNotes": {
+                "A": "New England lacked precious-metal mines and built prosperity on timber, cod fishing, shipping, and small farms.",
+                "C": "Rice and indigo thrived in the warm, humid coastal lowlands of South Carolina and Georgia, not New England.",
+                "D": "New England featured abundant forests, swift rivers, and deep natural harbors ideal for shipbuilding and trade."
+              }
+            },
+            {
+              "id": "ush-u2-mc07",
+              "stimulusId": "ush-u2-s3",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "What primary legal change did Virginia's 1662 and 1705 statutes institutionalize?",
+              "choices": [
+                "Legal protection granting Christian converts full freedom and suffrage in Virginia",
+                "Automatic freedom for enslaved laborers completing seven years of estate work",
+                "Equal wage scales for European indentured servants and enslaved African field hands",
+                "Racialized, hereditary, lifetime chattel slavery passing through enslaved mothers"
+              ],
+              "key": "D",
+              "rationale": "Making status follow the mother (partus sequitur ventrem) and barring freedom through baptism closed legal loopholes, entrenching perpetual race-based chattel slavery.",
+              "distractorNotes": {
+                "A": "The 1705 statute explicitly decreed that baptism or conversion to Christianity did NOT free enslaved people.",
+                "B": "Fixed multi-year contracts applied to indentured servants; the 1662 and 1705 laws made African slavery permanent and hereditary.",
+                "C": "The laws deepened racial legal hierarchy rather than establishing equal wages."
+              }
+            },
+            {
+              "id": "ush-u2-mc08",
+              "stimulusId": "ush-u2-s3",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "Which seventeenth-century Virginia uprising accelerated planters' shift away from European indentured servants toward enslaved African labor?",
+              "choices": [
+                "Bacon's Rebellion (1676)",
+                "Leisler's Rebellion (1689)",
+                "The Whiskey Rebellion (1794)",
+                "Shays' Rebellion (1786–1787)"
+              ],
+              "key": "A",
+              "rationale": "When landless former indentured servants joined Nathaniel Bacon to burn Jamestown, Chesapeake elites turned decisively toward enslaved Africans—who had no post-term land claims—while extending racial privileges to poor white Virginians.",
+              "distractorNotes": {
+                "B": "Leisler's Rebellion was a political uprising in New York following England's Glorious Revolution, not a Virginia labor revolt.",
+                "C": "The Whiskey Rebellion took place in western Pennsylvania protesting Hamilton's federal excise tax.",
+                "D": "Shays' Rebellion occurred over a century later in post-Revolutionary Massachusetts over farm debt and taxes."
+              }
+            },
+            {
+              "id": "ush-u2-mc09",
+              "stimulusId": "ush-u2-s3",
+              "topics": [
+                "USH.2.TRANSATLANTIC_TRADE_SLAVERY"
+              ],
+              "prompt": "Which 1739 event in South Carolina demonstrated overt collective resistance by enslaved Africans against colonial slave codes?",
+              "choices": [
+                "The Paxton Boys march",
+                "The Salem witchcraft crisis",
+                "The Stono Rebellion",
+                "The Regulator Movement"
+              ],
+              "key": "C",
+              "rationale": "During the 1739 Stono Rebellion near Charleston, dozens of enslaved Africans—many from Kongo—seized firearms and marched toward Spanish Florida before militias crushed the revolt and enacted harsher Negro Act restrictions.",
+              "distractorNotes": {
+                "A": "The 1763 Paxton Boys uprising involved backcountry Pennsylvania settlers attacking Indigenous communities, not an enslaved revolt.",
+                "B": "The 1692 Salem trials occurred in Puritan Massachusetts and did not involve a plantation uprising.",
+                "D": "The Carolinas Regulator Movement of the 1760s involved backcountry white farmers protesting eastern colonial corruption."
+              }
+            },
+            {
+              "id": "ush-u2-mc10",
+              "stimulusId": "ush-u2-s4",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "How did Middle Colonies such as Pennsylvania and New York differ economically and demographically from New England and the Chesapeake?",
+              "choices": [
+                "They barred grain exports and relied on enslaved rice cultivation instead.",
+                "They exported surplus cereal grains and attracted diverse European religious groups.",
+                "They limited settlement to English Anglicans under royal governors from 1620 on.",
+                "They lacked major port cities, routing trade overland to Boston or Charleston."
+              ],
+              "key": "B",
+              "rationale": "Fertile river valleys, religious toleration, and commercial ports turned the Middle Colonies into ethnically pluralistic grain-exporting hubs.",
+              "distractorNotes": {
+                "A": "Rice dominated South Carolina and Georgia; Pennsylvania and New York were dubbed the 'breadbasket colonies' for wheat and grain.",
+                "C": "New York began as Dutch New Netherland and Pennsylvania welcomed Quakers, German Pietists, and Scots-Irish Presbyterians.",
+                "D": "Philadelphia and New York City grew into British North America's largest commercial ports."
+              }
+            },
+            {
+              "id": "ush-u2-mc11",
+              "stimulusId": "ush-u2-s4",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES",
+                "USH.2.INDIGENOUS_RELATIONS_CONFLICT"
+              ],
+              "prompt": "How did French and Dutch colonial approaches in North America compare with the typical British settler pattern?",
+              "choices": [
+                "French colonists refused intermarriage with Indigenous peoples or learning languages.",
+                "France sent far more farming families to Quebec than Britain sent to Atlantic ports.",
+                "France and the Netherlands focused more on fur-trade alliances than mass settlement.",
+                "Dutch traders in New Netherland barred commercial exchanges with the Haudenosaunee."
+              ],
+              "key": "C",
+              "rationale": "Because New France and New Netherland prioritized beaver pelts and trade outposts over dense agricultural settlement, they relied heavily on Indigenous alliances and trade diplomacy.",
+              "distractorNotes": {
+                "A": "French fur traders frequently married Indigenous women and relied on kinship networks across the Great Lakes and Mississippi.",
+                "B": "British North America had vastly larger European settler populations than sparsely populated New France.",
+                "D": "Dutch merchants at Fort Orange (Albany) built lucrative fur-trading partnerships directly with the Iroquois."
+              }
+            },
+            {
+              "id": "ush-u2-mc12",
+              "stimulusId": "ush-u2-s4",
+              "topics": [
+                "USH.2.INDIGENOUS_RELATIONS_CONFLICT"
+              ],
+              "prompt": "Which later colonial episode demonstrated that Penn's early policy of peaceful land purchase failed to prevent settler encroachment in Pennsylvania?",
+              "choices": [
+                "The Walking Purchase of 1737 dispossessing the Lenape of extensive territory",
+                "The Royal Proclamation of 1649 transferring New Sweden directly to Virginia planters",
+                "Metacom's War of 1675–1676 destroying Philadelphia's shipyards",
+                "The Pueblo Revolt of 1680 expelling Quaker planters from Santa Fe"
+              ],
+              "key": "A",
+              "rationale": "William Penn's sons used a fraudulent 1737 'Walking Purchase' deed to strip the Lenape of roughly 1.2 million acres, showing how settler hunger for land eroded earlier diplomatic promises.",
+              "distractorNotes": {
+                "B": "New Sweden was absorbed by New Netherland in 1655, not transferred to Virginia in 1649.",
+                "C": "Metacom's War occurred in New England before Pennsylvania was founded in 1681.",
+                "D": "The Pueblo Revolt expelled Spanish Catholic colonizers from New Mexico, not Quakers from Pennsylvania."
+              }
+            },
+            {
+              "id": "ush-u2-mc13",
+              "stimulusId": "ush-u2-s5",
+              "topics": [
+                "USH.2.AWAKENING_ENLIGHTENMENT_SOCIETY"
+              ],
+              "prompt": "How did the First Great Awakening of the 1730s–1740s, exemplified by Edwards and George Whitefield, reshape colonial society?",
+              "choices": [
+                "It eliminated print culture by banning colonial newspapers and pamphlet sermons.",
+                "It united all thirteen colonies under a single state-funded Anglican bishopric in Boston.",
+                "It persuaded colonial assemblies to prohibit founding colleges such as Princeton or Dartmouth.",
+                "It fostered emotional piety, new denominations, and challenges to clerical hierarchy."
+              ],
+              "key": "D",
+              "rationale": "By stressing direct personal conversion over formal clerical credentials, the First Great Awakening democratized religious life and created a shared intercolonial experience.",
+              "distractorNotes": {
+                "A": "Itinerant revivals relied heavily on colonial newspapers, broadsides, and printed sermons to publicize meetings.",
+                "B": "The Great Awakening splintered established churches into Old Lights and New Lights and strengthened Baptist and Presbyterian growth.",
+                "C": "New Light revivalists founded colleges—including Princeton, Brown, Rutgers, and Dartmouth—to train evangelical ministers."
+              }
+            },
+            {
+              "id": "ush-u2-mc14",
+              "stimulusId": "ush-u2-s5",
+              "topics": [
+                "USH.2.AWAKENING_ENLIGHTENMENT_SOCIETY"
+              ],
+              "prompt": "Alongside Great Awakening revivalism, how did Enlightenment thought influence eighteenth-century British North America?",
+              "choices": [
+                "It rejected literacy and public print in favor of secret guild apprenticeships.",
+                "It ended transatlantic contact between colonial intellectuals and British universities.",
+                "It urged colonists to bolster royal divine-right monarchy over local assemblies.",
+                "It promoted reason, natural rights, scientific inquiry, and press liberty."
+              ],
+              "key": "D",
+              "rationale": "Enlightenment ideas—from John Locke's social contract to Benjamin Franklin's civic science and the 1735 Zenger press-freedom acquittal—encouraged colonists to question arbitrary authority.",
+              "distractorNotes": {
+                "A": "Enlightenment thinkers like Benjamin Franklin championed libraries, print journalism, and the American Philosophical Society.",
+                "B": "Enlightenment books, essays, and correspondence deepened intellectual exchange ('Anglicization') across the British Atlantic.",
+                "C": "Lockean Enlightenment ideas emphasized consent of the governed and constitutional limits rather than divine-right absolutism."
+              }
+            },
+            {
+              "id": "ush-u2-mc15",
+              "stimulusId": "ush-u2-s5",
+              "topics": [
+                "USH.2.AWAKENING_ENLIGHTENMENT_SOCIETY"
+              ],
+              "prompt": "What shared political implication linked both the First Great Awakening and the Enlightenment by 1754?",
+              "choices": [
+                "Both achieved the immediate abolition of chattel slavery across the Chesapeake colonies.",
+                "Both encouraged ordinary colonists to question inherited institutional authority.",
+                "Both rejected representative self-government in favor of military governors appointed by London.",
+                "Both demanded immediate violent secession from the British Empire in the 1740s."
+              ],
+              "key": "B",
+              "rationale": "Whether appealing to spiritual conscience or natural reason, both movements accustomed colonists to scrutinizing established religious and political hierarchies.",
+              "distractorNotes": {
+                "A": "Although a few Quakers and evangelicals questioned slavery, chattel slavery expanded sharply throughout the eighteenth century.",
+                "C": "Both intellectual currents reinforced confidence in individual conscience and self-governing communities.",
+                "D": "Mid-eighteenth-century colonists overwhelmingly identified as loyal British subjects; independence demands arose only in the 1770s."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 26,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely by labeled parts (a), (b), and (c). Suggested pace: 13 minutes per SAQ. Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "ush-u2-fr1",
+              "type": "SAQ",
+              "stimulusId": "ush-u2-s6",
+              "topics": [
+                "USH.2.COLONIAL_REGIONS_EMPIRES"
+              ],
+              "prompt": "Use the 1620 Mayflower Compact excerpt to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly describe one specific political principle reflected in the Mayflower Compact.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies self-government, consent of the governed, social covenant, or majority rule under 'just and equal laws' formed by a 'civil body politic.'"
+                    }
+                  ],
+                  "answer": "The Mayflower Compact reflects the principle of self-government by consent of the governed: settlers voluntarily covenanted together into a civil body politic to enact and obey laws for the community's general good.",
+                  "steps": [
+                    "Identify the principle (consent of the governed / self-government).",
+                    "Anchor it to the text ('covenant and combine... just and equal laws')."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain one similarity between early political development in New England (such as Plymouth or Massachusetts Bay) and early political development in the Chesapeake (such as Virginia) between 1607 and 1754.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a valid similarity—such as both regions developing participatory local representative institutions (New England town meetings / General Court and Virginia's House of Burgesses, founded 1619) that exercised local taxing and lawmaking powers under salutary neglect while restricting voting primarily to property-holding white men (or male church members)."
+                    }
+                  ],
+                  "answer": "Both New England and the Chesapeake established early representative institutions—New England town meetings and colonial courts alongside Virginia's House of Burgesses (1619)—that gave male property holders or church members a direct voice in local taxation and legislation.",
+                  "steps": [
+                    "Name parallel political institutions in both regions.",
+                    "Identify the shared trait (local self-governance or restricted male franchise)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain one key difference between New England society and Chesapeake society between 1607 and 1754.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a clear, historically accurate contrast in economy, labor, religion, or demographics—such as New England's compact towns, family migration, and mixed maritime/farming economy versus the Chesapeake's dispersed tobacco plantations, heavily male early migration, and growing reliance on indentured servants and enslaved Africans."
+                    }
+                  ],
+                  "answer": "New England developed compact, church-centered towns sustained by migrating Puritan families and diversified fishing, timber, and small farming, whereas the Chesapeake evolved into dispersed tobacco plantations dependent first on European indentured servants and increasingly on enslaved African labor.",
+                  "steps": [
+                    "Contrast a specific dimension (economy, labor, demographics, or religion).",
+                    "Name concrete features for both New England and the Chesapeake.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ush-u2-fr2",
+              "type": "SAQ",
+              "stimulusId": "ush-u2-s7",
+              "topics": [
+                "USH.2.INDIGENOUS_RELATIONS_CONFLICT"
+              ],
+              "prompt": "Use the Liminal practice secondary summary on Indigenous power in colonial borderlands to answer parts (a), (b), and (c).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Briefly explain how one specific conflict in New England during the 1670s supports the author's claim about coordinated Indigenous resistance reshaping colonial frontiers.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies Metacom's War (King Philip's War, 1675–1676) and explains how Wampanoag leader Metacom forged a multi-tribal alliance against English land encroachment, inflicting devastating frontier losses before English militias and Mohawk allies broke Indigenous military power in southern New England."
+                    }
+                  ],
+                  "answer": "Metacom's War (King Philip's War, 1675–1676) supports the claim: Wampanoag chief Metacom united neighboring New England nations to attack dozens of encroaching English towns, though brutal colonial retaliation ultimately destroyed organized Indigenous resistance across southern New England.",
+                  "steps": [
+                    "Name Metacom's War (King Philip's War, 1675–1676).",
+                    "Connect its cause (land encroachment) and outcome to the frontier."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Briefly explain how the 1680 uprising in Spanish New Mexico referenced in the passage reshaped Spanish colonial policy.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately identifies the Pueblo Revolt (Popé's Rebellion, 1680) and explains that Pueblo forces expelled Spanish colonists and missionaries from Santa Fe for twelve years, forcing Spain upon reconquest in 1692 to abolish encomienda tribute there and tolerate Pueblo religious practices more pragmatically."
+                    }
+                  ],
+                  "answer": "In the Pueblo Revolt of 1680, Pueblo communities led by Popé drove Spanish settlers and Franciscan friars out of New Mexico for twelve years; when Spain returned in 1692, authorities curtailed forced labor demands and accommodated traditional Pueblo religious ceremonies to keep the peace.",
+                  "steps": [
+                    "Name the Pueblo Revolt (1680) and Popé.",
+                    "Explain how Spanish accommodation changed after 1692."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Briefly explain one way European rivalries in North America benefited or empowered an Indigenous confederacy between 1607 and 1754.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains how the Haudenosaunee (Iroquois) Confederacy (or Creek/Cherokee) used competition between Britain and France (or Spain) to obtain firearms, trade goods, diplomatic gifts, and territorial neutrality—such as the Iroquois Grand Settlement of 1701 playing French and British diplomats against each other."
+                    }
+                  ],
+                  "answer": "The Haudenosaunee Confederacy exploited British-French rivalry by negotiating the 1701 Grand Settlement, maintaining neutrality while leveraging both empires for firearms, manufactured goods, and diplomatic recognition that preserved Iroquois control over interior trade routes.",
+                  "steps": [
+                    "Name an Indigenous group (e.g., Haudenosaunee/Iroquois).",
+                    "Explain how playing competing European empires off one another yielded trade or diplomatic leverage.",
+                    "Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

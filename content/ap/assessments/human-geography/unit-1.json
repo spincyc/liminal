@@ -1,0 +1,535 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "human-geography",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Thinking Geographically",
+  "author": "hg-author",
+  "directions": "This Unit 1 practice test contains 15 five-choice multiple-choice questions (20 minutes) and 1 seven-point One-Stimulus free-response question (25 minutes), totaling 45 minutes. No calculator is permitted. Record raw points only; they are practice diagnostics, not AP® scores. Free-response rubrics (No Stimulus, One Stimulus, and Two Stimuli) are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "hg-u1-f1",
+      "alt": "Two side-by-side choropleth maps of household broadband access in Valenora. The left panel maps two provinces, North Province at 60% and South Province at 60%. The right panel maps eight counties in a two-by-four grid: the top row reads 90%, 80%, 40%, 30% from west to east, and the bottom row reads 85%, 75%, 45%, 35% from west to east.",
+      "caption": "Simulated broadband coverage dataset for Valenora mapped at two administrative scales."
+    },
+    {
+      "id": "hg-u1-f2",
+      "alt": "Three three-by-three geographic information system grid layers covering Sectors A1 through C3 of Metropolitan Oakhaven. Layer 1 shows Flood Risk: High in A1, A2, B3, and C1; Low in A3, B1, B2, C2, and C3. Layer 2 shows Rail Line access: Yes in A1, A2, A3, B2, B3, and C1; No in B1, C2, and C3. Layer 3 shows Population Density per square kilometer: A1 4.8k, A2 5.5k, A3 1.8k, B1 3.2k, B2 5.2k, B3 6.1k, C1 4.1k, C2 4.6k, C3 2.4k.",
+      "caption": "Three-layer municipal GIS screening dataset for siting a new public health clinic in Oakhaven."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "hg-u1-s1",
+      "title": "Broadband Access in Valenora Across Two Scales",
+      "text": "The two thematic maps below depict the exact same household broadband survey conducted across Valenora, aggregated first by province and then by county.",
+      "figureIds": [
+        "hg-u1-f1"
+      ]
+    },
+    {
+      "id": "hg-u1-s2",
+      "title": "Municipal GIS Site-Selection Layers for Oakhaven",
+      "text": "City planners in Metropolitan Oakhaven are selecting one 4 km² sector from a 3 × 3 grid (Sectors A1–C3) for a new public health clinic. To qualify, a sector must simultaneously have Low flood risk, direct Rail Line access (Yes), and population density of at least 4,000 residents per km² (4.0k).",
+      "figureIds": [
+        "hg-u1-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 20,
+          "calculator": "none",
+          "directions": "Select the single best answer (A–E) for each question. Each question is worth 1 raw point. No calculator is permitted.",
+          "items": [
+            {
+              "id": "hg-u1-mc01",
+              "prompt": "A maritime navigation officer charting open-ocean shipping routes needs a map projection that displays every constant compass bearing as a straight line, even though high-latitude landmasses appear severely enlarged. Which map projection best meets this requirement?",
+              "choices": [
+                "Gall-Peters projection, because it preserves relative continental land areas across all latitudes.",
+                "Robinson projection, because it balances moderate distortion across area, distance, and shape.",
+                "Mercator projection, because it preserves local angles and compass directions across the grid.",
+                "Goode homolosine projection, because its interrupted oceans keep continental shapes intact.",
+                "Azimuthal equidistant projection, because it keeps exact distances outward from a single pole."
+              ],
+              "key": "C",
+              "rationale": "The Mercator projection is conformal, preserving local angles so lines of constant compass bearing (rhumb lines) plot as straight segments despite extreme areal exaggeration near the poles.",
+              "distractorNotes": {
+                "A": "Gall-Peters is an equal-area projection that distorts shape and compass bearings rather than keeping rhumb lines straight.",
+                "B": "Robinson is a compromise projection for thematic reference, not a conformal chart for constant-bearing sea navigation.",
+                "D": "Interrupted ocean lobes make Goode homolosine unusable for plotting continuous transoceanic navigation courses.",
+                "E": "Azimuthal equidistant preserves radial distance from one center point rather than straight compass bearings everywhere."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-u1-mc02",
+              "prompt": "An agricultural ministry wants to show the exact spatial clustering of individual dairy barns across a river valley without shading whole counties uniformly. Which thematic map type is most appropriate for this display?",
+              "choices": [
+                "Dot-distribution map, where each plotted symbol represents a fixed number of dairy farms.",
+                "Choropleth map, where each county polygon receives one color shade based on a mean rate.",
+                "Isoline map, where continuous lines connect locations sharing equal atmospheric pressure.",
+                "Cartogram, where county boundaries expand or shrink in proportion to total milk volume.",
+                "Topographic map, where closely spaced contour lines represent steep hillside elevation gradients."
+              ],
+              "key": "A",
+              "rationale": "Dot-distribution (dot-density) maps place symbols at or near actual phenomenon locations, directly revealing clustering, dispersion, and linear patterns across a landscape.",
+              "distractorNotes": {
+                "B": "Choropleth shading averages data across administrative polygons and cannot show fine-scale clustering within a county.",
+                "C": "Isolines depict continuous fields like elevation or temperature rather than discrete point clusters of farms.",
+                "D": "A cartogram distorts geographic shapes and areas by total value rather than mapping exact farm locations.",
+                "E": "Topographic maps are reference maps focused on terrain elevation and landforms rather than thematic farm counts."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-u1-mc03",
+              "prompt": "Which geospatial technology relies on airborne or orbital sensors measuring reflected electromagnetic energy from Earth's surface to track seasonal deforestation over time?",
+              "choices": [
+                "Global Positioning System receivers triangulating coordinates.",
+                "Decennial household census enumeration recording demographic counts by residential address.",
+                "Mental mapping interviews asking longtime residents to sketch perceived neighborhood boundaries.",
+                "Remote sensing from satellites or aircraft capturing multi-temporal land-cover imagery.",
+                "Field survey triangulation using optical transit levels to mark county property boundaries."
+              ],
+              "key": "D",
+              "rationale": "Remote sensing gathers data about Earth's surface from a distance via satellite or aerial sensors, enabling systematic monitoring of deforestation, urban sprawl, and crop health.",
+              "distractorNotes": {
+                "A": "GPS determines absolute receiver coordinates via satellite timing signals rather than imaging surface vegetation change.",
+                "B": "Census enumeration collects self-reported demographic counts rather than electromagnetic reflectance of forest canopy.",
+                "C": "Mental maps capture subjective human spatial perception rather than objective orbital land-cover monitoring.",
+                "E": "Ground parcel surveying measures local legal boundaries rather than broad orbital reflectance across forest basins."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-u1-mc04",
+              "prompt": "On a large-scale topographic map drawn at a representative fraction of 1:24,000, a straight hiking trail measures exactly 5 centimeters in length. What is the actual ground length of the hiking trail in kilometers?",
+              "choices": [
+                "0.48 km",
+                "1.2 km",
+                "2.4 km",
+                "12.0 km",
+                "24.0 km"
+              ],
+              "key": "B",
+              "rationale": "Multiply 5 cm × 24,000 = 120,000 cm on the ground. Since 1 km = 100,000 cm, the actual length is 120,000 / 100,000 = 1.2 km.",
+              "distractorNotes": {
+                "A": "Divides 24,000 by 5 instead of multiplying 5 cm by 24,000 before converting centimeters to kilometers.",
+                "C": "Doubles the correct ground distance by misapplying a 10 cm map distance instead of the given 5 cm.",
+                "D": "Drops a factor of 10 when converting 120,000 centimeters into kilometers (1 km equals 100,000 cm, not 10,000 cm).",
+                "E": "Reports the scale denominator in thousands without multiplying by 5 cm or converting properly to kilometers."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS",
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-u1-mc05",
+              "prompt": "Refer to the two broadband maps of Valenora above. Which conclusion is best supported by comparing the province-scale map with the county-scale map?",
+              "choices": [
+                "Aggregating data at the province scale conceals a sharp east–west broadband disparity.",
+                "North Province provides much faster internet than South Province.",
+                "Broadband access is randomly scattered with no coherent directional trend across counties.",
+                "Switching from province to county scale lowers the national mean coverage below 50 percent.",
+                "Eastern counties possess higher broadband adoption than western counties in South Province."
+              ],
+              "key": "A",
+              "rationale": "At the province scale, both units read 60%, suggesting uniformity. Disaggregating to the county scale reveals a steep gradient between western counties (75%–90%) and eastern counties (30%–45%).",
+              "distractorNotes": {
+                "B": "Both North Province and South Province average exactly 60%, showing no aggregate north–south difference.",
+                "C": "County values exhibit strong east–west spatial clustering: western counties average 82.5% versus 37.5% in the east.",
+                "D": "Changing the scale of analysis changes visible internal patterns, not the mathematical national mean of 60%.",
+                "E": "In South Province, western counties record 85% and 75% while eastern counties record only 45% and 35%."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS"
+              ],
+              "stimulusId": "hg-u1-s1"
+            },
+            {
+              "id": "hg-u1-mc06",
+              "prompt": "A telecommunications planner uses ONLY the province-scale map of Valenora to allocate equal rural broadband subsidies to North Province and South Province. Which geographic error is this planner most likely to commit?",
+              "choices": [
+                "Applying a conformal projection exaggerating northern land.",
+                "Confusing a functional nodal region with a subjective vernacular region during planning.",
+                "Overestimating population growth by treating physiological density as arithmetic density.",
+                "Ignoring environmental determinism when choosing fiber-optic cable manufacturing sites.",
+                "Misallocating funds because coarse scale hides eastern broadband gaps."
+              ],
+              "key": "E",
+              "rationale": "Using an overly coarse scale of analysis obscures localized pockets of deprivation, leading planners to distribute funds evenly when needs are concentrated in the eastern counties.",
+              "distractorNotes": {
+                "A": "The issue here is spatial aggregation (scale of analysis), not angular or polar map-projection distortion.",
+                "B": "Provinces and counties are formal administrative jurisdictions, not perceptual vernacular regions.",
+                "C": "The broadband maps display household adoption percentages rather than agricultural or physiological density ratios.",
+                "D": "Misallocating subsidies across counties stems from scale aggregation rather than deterministic environmental theory."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS"
+              ],
+              "stimulusId": "hg-u1-s1"
+            },
+            {
+              "id": "hg-u1-mc07",
+              "prompt": "A port city lies on a deep, naturally sheltered limestone harbor with fresh river water, and it also sits midway along the busiest maritime container route between East Asia and Europe. How do geographers classify these two sets of location attributes?",
+              "choices": [
+                "The sheltered harbor describes situation, whereas the shipping corridor describes site.",
+                "The sheltered harbor describes site, whereas the position along trade routes describes situation.",
+                "Both attributes describe absolute location because they remain unchanged over historical time.",
+                "Both attributes describe vernacular regions defined by sailors' subjective mental maps.",
+                "The harbor represents time-space compression, while the trade corridor represents distance decay."
+              ],
+              "key": "B",
+              "rationale": "Site refers to a place's internal physical and human characteristics (harbor depth, limestone terrain, fresh water); situation refers to its relative location and connectivity to outside places.",
+              "distractorNotes": {
+                "A": "This reverses the concepts: internal physical traits are site, and external relative connections are situation.",
+                "C": "Absolute location uses exact latitude and longitude; trade-route centrality is relative situation and shifts over time.",
+                "D": "Harbor depth and shipping corridors are observable spatial traits of a place, not perceptual cultural regions.",
+                "E": "Time-space compression and distance decay describe changing interaction friction rather than site versus situation."
+              },
+              "topics": [
+                "HG.1.SPATIAL_CONCEPTS_DIFFUSION"
+              ]
+            },
+            {
+              "id": "hg-u1-mc08",
+              "prompt": "When high-speed undersea fiber-optic cables and air-freight hubs dramatically cut the time and cost required to exchange financial data and perishable goods between distant cities, which geographic process has occurred?",
+              "choices": [
+                "Environmental determinism dictating identical economic output across contrasting climate zones.",
+                "Absolute distance contraction physically moving continental plates closer across ocean basins.",
+                "Arithmetic dispersion scattering urban financial headquarters evenly across remote rural areas.",
+                "Time-space compression reducing the effective friction of distance between connected hubs.",
+                "Sequent occupance erasing all historical architectural landmarks along coastal shipping terminals."
+              ],
+              "key": "D",
+              "rationale": "Time-space compression describes how advances in transportation and telecommunications reduce travel time and cost, weakening the friction of distance between linked places.",
+              "distractorNotes": {
+                "A": "Environmental determinism claims physical climate rigidly controls society, which is unrelated to transport technology.",
+                "B": "Absolute kilometer distance stays unchanged; connectivity technologies shrink travel time and relative cost.",
+                "C": "Faster transport and communications typically strengthen concentration in connected hubs rather than dispersing them uniformly.",
+                "E": "Sequent occupance refers to successive layers of cultural settlement rather than faster global connectivity."
+              },
+              "topics": [
+                "HG.1.SPATIAL_CONCEPTS_DIFFUSION"
+              ]
+            },
+            {
+              "id": "hg-u1-mc09",
+              "prompt": "A survey of retail shoppers finds that 75 percent of customers live within 5 kilometers of a grocery store, 20 percent live 5 to 15 kilometers away, and only 5 percent travel farther than 15 kilometers. Which spatial principle does this pattern illustrate?",
+              "choices": [
+                "Cultural convergence, as suburban shoppers adopt uniform architectural storefront tastes.",
+                "Chain migration, as relatives relocate sequentially into neighborhoods near a retail center.",
+                "Distance decay, as frequency of interaction declines sharply as travel distance increases.",
+                "Environmental possibilism, as urban planners modify topography to construct parking lots.",
+                "Cartographic generalization, as small-scale maps omit minor neighborhood grocery outlets."
+              ],
+              "key": "C",
+              "rationale": "Distance decay states that interaction between two places diminishes as the distance separating them increases, visible here in the steep drop from 75% to 5% beyond 15 km.",
+              "distractorNotes": {
+                "A": "Cultural convergence involves growing similarity across distant societies rather than trip falloff with distance.",
+                "B": "Chain migration describes permanent residential movement following kin networks rather than routine shopping trips.",
+                "D": "Possibilism concerns human technological adaptation to physical limits rather than diminishing travel frequency.",
+                "E": "Cartographic generalization simplifies map detail at small scale rather than explaining shopper travel behavior."
+              },
+              "topics": [
+                "HG.1.SPATIAL_CONCEPTS_DIFFUSION"
+              ]
+            },
+            {
+              "id": "hg-u1-mc10",
+              "prompt": "A metropolitan transit authority maps the exact service zone within which commuters ride its commuter rail lines into the central station each weekday morning. What type of region is this commuter catchment area?",
+              "choices": [
+                "A formal region defined by uniform legal language statutes across every municipality.",
+                "A perceptual region grounded solely in residents' informal nostalgia about downtown life.",
+                "A physical biome defined by shared annual rainfall totals and native grassland vegetation.",
+                "A cartogram region whose boundaries shift daily to match absolute latitude coordinates.",
+                "A functional region organized around the central rail terminal as a focal node."
+              ],
+              "key": "E",
+              "rationale": "A functional (nodal) region is organized around a central node (the rail terminal) linked to surrounding areas through transportation, communication, or economic flows.",
+              "distractorNotes": {
+                "A": "Formal regions share a uniform measurable trait throughout; commuter rail zones are defined by radial movement to a node.",
+                "B": "Perceptual (vernacular) regions exist in collective mental identity rather than measurable rail ridership flows.",
+                "C": "Biomes are uniform ecological formal regions rather than human transport-network service areas.",
+                "D": "Cartograms are map distortion techniques, not one of the three geographic region categories."
+              },
+              "topics": [
+                "HG.1.REGIONS_HUMAN_ENVIRONMENT"
+              ]
+            },
+            {
+              "id": "hg-u1-mc11",
+              "prompt": "Which of the following examples best illustrates a perceptual (vernacular) region rather than a formal or functional region?",
+              "choices": [
+                "The American Midwest, whose boundaries vary across residents' cultural mental maps.",
+                "The delivery zone of a local bakery extending five kilometers from its central kitchen.",
+                "The state of Colorado, bounded by surveyed legal borders enclosing one shared jurisdiction.",
+                "The Mediterranean climate belt, mapped strictly by dry summers and mild wet winters.",
+                "The broadcast reach of a regional radio tower measured by decibel signal strength."
+              ],
+              "key": "A",
+              "rationale": "Perceptual (vernacular) regions emerge from shared cultural beliefs and mental maps, so their boundaries are informal and often disputed by different observers.",
+              "distractorNotes": {
+                "B": "A delivery zone tied to a central storefront node is a classic functional (nodal) region.",
+                "C": "A legally bounded state governed by uniform laws is a formal (uniform) political region.",
+                "D": "A climate zone defined by measurable precipitation and temperature thresholds is a formal physical region.",
+                "E": "A broadcast signal footprint radiating outward from a transmitter tower defines a functional region."
+              },
+              "topics": [
+                "HG.1.REGIONS_HUMAN_ENVIRONMENT"
+              ]
+            },
+            {
+              "id": "hg-u1-mc12",
+              "prompt": "Engineers in an arid coastal nation construct solar-powered desalination plants and drip-irrigated greenhouses to cultivate year-round vegetables despite receiving less than 100 millimeters of annual rainfall. Which human-environment concept does this case best support?",
+              "choices": [
+                "Environmental determinism, because arid rainfall strictly prevents any agricultural production.",
+                "Distance decay, because desert isolation halts diffusion of modern farming machinery.",
+                "Possibilism, because technology expands human choices within physical environmental constraints.",
+                "Absolute location, because latitude alone guarantees profitable horticultural exports.",
+                "Cartographic scale, because small-scale national maps omit small irrigated desert farms."
+              ],
+              "key": "C",
+              "rationale": "Possibilism holds that while the physical environment presents constraints and opportunities, humans exercise agency and technology to modify and adapt to those conditions.",
+              "distractorNotes": {
+                "A": "Determinism claims climate dictates fixed human outcomes; cultivating crops via desalination refutes strict determinism.",
+                "B": "Building solar desalination and drip irrigation shows technological adoption overcoming distance rather than stopping it.",
+                "D": "Latitude influences solar angle, but human engineering—not coordinates alone—enables year-round greenhouse farming.",
+                "E": "Map scale describes representation ratio rather than human technological adaptation to arid environments."
+              },
+              "topics": [
+                "HG.1.REGIONS_HUMAN_ENVIRONMENT"
+              ]
+            },
+            {
+              "id": "hg-u1-mc13",
+              "prompt": "Compare two paper maps of the same size: Map X has a scale of 1:10,000 showing one city neighborhood, while Map Y has a scale of 1:10,000,000 showing an entire continent. Which comparison is geographically accurate?",
+              "choices": [
+                "Map Y is a large-scale map because it covers a larger continental landmass overall.",
+                "Map X shows less detail per square kilometer because its denominator is mathematically smaller.",
+                "Map Y minimizes map generalization by drawing individual residential buildings accurately.",
+                "Map X is a large-scale map showing fine detail across a small geographic area.",
+                "Both maps share the same scale of analysis because their printed paper dimensions match."
+              ],
+              "key": "D",
+              "rationale": "Map scale is a ratio: 1/10,000 is mathematically much larger than 1/10,000,000, so Map X is a large-scale map depicting a small area in rich local detail.",
+              "distractorNotes": {
+                "A": "A common misconception: 1/10,000,000 is a much smaller fraction than 1/10,000, making Map Y a small-scale map.",
+                "B": "A smaller denominator (10,000) yields a larger scale fraction, displaying buildings and streets in high detail.",
+                "C": "Small-scale continental maps require heavy generalization and cannot depict individual houses.",
+                "E": "Paper dimensions do not determine scale; representative fraction and unit of aggregation differ drastically."
+              },
+              "topics": [
+                "HG.1.SCALE_OF_ANALYSIS",
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-u1-mc14",
+              "prompt": "A city housing agency collects qualitative data alongside census tables before redesigning a public plaza. Which source represents qualitative geographic data rather than quantitative data?",
+              "choices": [
+                "Automated pedestrian counters tallying hourly foot traffic crossing the plaza entrance.",
+                "Open-ended resident interviews describing personal safety perceptions and neighborhood heritage.",
+                "Satellite thermal readings logging midday pavement temperatures in degrees Celsius.",
+                "Municipal tax records listing median residential property assessments by census tract.",
+                "Transit smart-card logs measuring average weekday rail boardings at adjacent stations."
+              ],
+              "key": "B",
+              "rationale": "Qualitative data capture non-numerical observations, lived experiences, interviews, and visual interpretations of place, complementing numerical quantitative counts.",
+              "distractorNotes": {
+                "A": "Hourly pedestrian tallies are numerical counts, which constitute quantitative geographic data.",
+                "C": "Temperature measurements expressed numerically in degrees Celsius are quantitative remote-sensing data.",
+                "D": "Median dollar assessments per tract are numerical statistics, not qualitative narrative accounts.",
+                "E": "Daily boarding counts recorded digitally are quantitative transportation-flow data."
+              },
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL"
+              ]
+            },
+            {
+              "id": "hg-u1-mc15",
+              "prompt": "Which urban forestry policy best aligns with the geographic principle of environmental sustainability?",
+              "choices": [
+                "Clearing mature hillside watersheds rapidly to maximize short-term municipal timber revenue.",
+                "Replacing native drought-adapted woodland with water-intensive ornamental lawns across parks.",
+                "Expanding paved surface parking lots over permeable river floodplains to ease downtown traffic.",
+                "Relying exclusively on imported tropical hardwood while banning local ecological forest restoration.",
+                "Harvesting timber no faster than replanted trees regenerate while preserving watershed soils."
+              ],
+              "key": "E",
+              "rationale": "Sustainability means using Earth's renewable and nonrenewable resources in ways that meet present human needs without compromising the ability of future generations to meet theirs.",
+              "distractorNotes": {
+                "A": "Rapid clear-cutting degrades soil stability and exceeds ecological regeneration capacity, violating sustainability.",
+                "B": "High-water ornamental landscaping depletes local aquifers and undermines long-term ecological balance.",
+                "C": "Paving floodplains increases stormwater runoff, heat islands, and flood damage rather than conserving resources.",
+                "D": "Shifting deforestation abroad without sustainable management fails to meet global resource stewardship goals."
+              },
+              "topics": [
+                "HG.1.REGIONS_HUMAN_ENVIRONMENT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "No calculator",
+          "minutes": 25,
+          "calculator": "none",
+          "directions": "Answer all seven parts (a–g) of the free-response question clearly using exact AP® Human Geography terminology and scale-of-analysis precision. Total: 7 raw points.",
+          "items": [
+            {
+              "id": "hg-u1-fr1",
+              "type": "FR1S",
+              "topics": [
+                "HG.1.MAPS_PROJECTIONS_GEOSPATIAL",
+                "HG.1.SCALE_OF_ANALYSIS",
+                "HG.1.SPATIAL_CONCEPTS_DIFFUSION",
+                "HG.1.REGIONS_HUMAN_ENVIRONMENT"
+              ],
+              "prompt": "Refer to the three-layer municipal GIS screening dataset for Metropolitan Oakhaven above. Planners must select ONE 4 km² sector (A1–C3) for a new public health clinic meeting all three suitability rules: Low flood risk, Rail Line access (Yes), and population density of at least 4,000 residents per km² (4.0k).",
+              "stimulusId": "hg-u1-s2",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the ONLY sector in Metropolitan Oakhaven that satisfies all three GIS siting criteria.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies Sector B2 as the sole sector satisfying Low flood risk, Rail Line = Yes, and population density >= 4.0k (5.2k/km²)."
+                    }
+                  ],
+                  "answer": "Sector B2 is the only sector that meets all three criteria (Low flood risk, Rail Line access = Yes, and population density of 5.2k residents per km²).",
+                  "steps": [
+                    "Filter Layer 1 (Low flood risk): A3, B1, B2, C2, C3.",
+                    "Intersect with Layer 2 (Rail Line = Yes): A3, B2.",
+                    "Intersect with Layer 3 (Density >= 4.0k): only B2 (5.2k/km²) qualifies; A3 has only 1.8k/km²."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe why Sector B3 is disqualified even though it has the highest population density in Oakhaven.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes that Sector B3 has High flood risk on Layer 1 despite having rail access and the highest density (6.1k/km²)."
+                    }
+                  ],
+                  "answer": "Although Sector B3 has the highest population density (6.1k/km²) and direct rail access, Layer 1 shows it lies in a High flood-risk zone, violating the flood-safety requirement.",
+                  "steps": [
+                    "Check Sector B3 across all three layers: Density = 6.1k (pass), Rail = Yes (pass), Flood Risk = High (disqualified)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Calculate the total resident population living inside Sector B2 based on the grid dimensions and Layer 3 density. Show your work.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly calculates 5,200 residents/km² × 4 km² = 20,800 residents with work shown."
+                    }
+                  ],
+                  "answer": "20,800 residents (5,200 residents/km² × 4 km² = 20,800).",
+                  "steps": [
+                    "Each sector spans 2 km × 2 km = 4 km².",
+                    "Multiply B2 density (5,200/km²) by area (4 km²): 5,200 × 4 = 20,800 residents."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain how a Geographic Information System (GIS) enables planners to combine multiple spatial datasets more effectively than using a single paper reference map.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that GIS stores georeferenced thematic datasets as aligned digital layers that can be queried, overlaid, and updated dynamically to evaluate multi-criteria spatial overlap."
+                    }
+                  ],
+                  "answer": "A GIS stores separate georeferenced datasets (flood zones, transit lines, census density) as stacked digital layers aligned to exact coordinates, allowing planners to overlay layers, run multi-variable suitability queries, and rapidly test alternative thresholds without redrawing maps by hand.",
+                  "steps": [
+                    "Define GIS layering of georeferenced spatial data.",
+                    "Connect layering directly to multi-criteria overlay analysis and dynamic updating."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain how changing the scale of analysis from the 4 km² sector grid to a citywide municipal average would affect planners' ability to site the health clinic.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that aggregating to a single citywide average obscures localized pockets of high flood hazard, rail connectivity, and population concentration needed to locate the optimal site."
+                    }
+                  ],
+                  "answer": "Aggregating data to a single citywide scale of analysis averages away critical neighborhood-level differences in flood exposure, transit access, and density, hiding which exact blocks face high hazard or lack clinic proximity.",
+                  "steps": [
+                    "Contrast local 4 km² sector scale with coarse municipal-wide scale.",
+                    "Explain that aggregation masks spatial clustering and site-specific risk."
+                  ]
+                },
+                {
+                  "label": "f",
+                  "prompt": "Identify ONE site factor and ONE situation factor present in the GIS dataset for Sector B2.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies Low flood risk (or terrain/elevation) as an internal site factor AND Rail Line connectivity (or central proximity to dense adjacent sectors) as a relative situation factor."
+                    }
+                  ],
+                  "answer": "Site factor: Low flood risk (an internal physical characteristic of Sector B2's land). Situation factor: Direct connection to the Rail Line (or its central position linking adjacent populated sectors like A2, B3, and C2).",
+                  "steps": [
+                    "Site = internal physical attribute (Low flood risk).",
+                    "Situation = external connectivity or relative location (Rail Line access / central connectivity)."
+                  ]
+                },
+                {
+                  "label": "g",
+                  "prompt": "Explain how constructing flood levees or elevated foundation engineering in Sector B3 would reflect environmental possibilism rather than environmental determinism.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that engineering modifications (levees or elevated structures) demonstrate humans using technology to adapt to and overcome physical floodplain constraints rather than being rigidly prevented from developing the site."
+                    }
+                  ],
+                  "answer": "Under environmental determinism, high flood risk would permanently dictate that Sector B3 cannot host critical clinics; by contrast, constructing levees, permeable drainage, or elevated foundations exemplifies environmental possibilism because humans deploy technology to adapt to physical hazards and expand land-use choices.",
+                  "steps": [
+                    "Contrast determinism (physical risk dictates fixed prohibition) with possibilism (human engineering modifies or adapts to constraints).",
+                    "Tie directly to levees/elevated foundations in Sector B3."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

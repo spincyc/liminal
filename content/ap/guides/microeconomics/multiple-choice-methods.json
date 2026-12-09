@@ -1,0 +1,126 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "multiple-choice-methods",
+  "kind": "strategy",
+  "title": "Solving five-choice microeconomics questions cleanly",
+  "author": "mic-guides-author",
+  "summary": "Tactical workflow for 60 five-choice (A–E) AP® Microeconomics questions in 70 minutes: 5-second margin sketches, predicting answers before reading options, eliminating paired-direction distractors, spotting calculation traps (missing 1/2, input vs. output tables, lump-sum vs. per-unit), and verifying every choice cleanly.",
+  "minutes": 25,
+  "sections": [
+    {
+      "id": "five-choice-workflow",
+      "title": "The predict-first workflow for A–E questions",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "With five options (A–E) instead of four, reading all five choices before thinking invites confusion between near-identical phrases like 'price rises, quantity falls' versus 'price falls, quantity rises.' Always derive your directional or numeric answer BEFORE scanning A–E."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Tag the model in 3 seconds: Is this a PPC, S/D shift, elasticity, cost curve, perfect competition, monopoly, game matrix, monopsony, or externality?",
+            "Make a tiny 5-second thumbnail sketch in the margin for any shift or market-structure item (e.g., S left + D right → P↑, Q?). Never shift two curves strictly in your head.",
+            "Compute numbers with exact formulas before looking at the five numeric options so classic trap numbers (forgetting 1/2 on a triangle, using AVC instead of ATC, inverting %ΔP/%ΔQ) cannot bait you.",
+            "Eliminate systematically on two-variable items: locking in ONE definite direction (say, 'Q increases') immediately eliminates two or three of the five choices."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "High-frequency five-choice distractor patterns in AP® Microeconomics",
+          "head": [
+            "Question family",
+            "Classic distractor trap",
+            "Fast defense"
+          ],
+          "rows": [
+            [
+              "Comparative advantage",
+              "Treating an INPUT (hours/unit) table like an OUTPUT (units/hour) table",
+              "Write 'IOU' (Input: Other goes Under) vs. 'OOO' (Output: Other goes Over) immediately."
+            ],
+            [
+              "Welfare & DWL geometry",
+              "Omitting the 1/2 factor on CS/PS/DWL triangles or counting Tax Revenue as DWL",
+              "Write Area = 0.5 × base × height explicitly and shade triangles vs. rectangles."
+            ],
+            [
+              "Elasticity",
+              "Inverting formula (%ΔP/%ΔQ) or using endpoint base instead of midpoint average",
+              "Remember Q over P ('Q before P in elasticity') and average both pairs."
+            ],
+            [
+              "Firm profit & shutdown",
+              "Subtracting AVC instead of ATC for profit, or shutting down whenever P < ATC",
+              "Profit uses ATC: (P − ATC)×Q. Shutdown checks AVC: P < min AVC."
+            ],
+            [
+              "Taxes & fees on firms",
+              "Shifting MC for a lump-sum tax or failing to shift MC for a per-unit tax",
+              "Lump-sum = FC/ATC ONLY (Q, P unchanged). Per-unit = MC + ATC (Q↓, P↑)."
+            ],
+            [
+              "Monopoly & Monopsony",
+              "Reading monopoly price off MR=MC instead of D, or monopsony wage off MRC=MRP instead of S_L",
+              "Set marginal = marginal for Q or L first, then jump vertically to D (monopoly) or S_L (monopsony)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-checks",
+      "title": "Self-checks on distractor elimination",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Assuming that 'price rises' and 'demand shifts right' mean the same thing on multiple-choice stems.",
+          "fix": "Separate own-price movements ALONG a curve (change in quantity demanded/supplied) from non-price shifters OF the entire curve (income, input prices, substitutes, technology)."
+        },
+        {
+          "type": "check",
+          "id": "mic-multiple-choice-methods-c1",
+          "prompt": "A competitive market experiences two simultaneous shocks: an input subsidy shifts supply rightward while a substitute's price drops, shifting demand leftward. Before looking at any choices, what are the definite and indeterminate outcomes for equilibrium P and Q?",
+          "hint": "Write the individual arrow pairs for each shift separately, then combine.",
+          "answer": "Equilibrium price definitely DECREASES; the change in equilibrium quantity is INDETERMINATE.",
+          "steps": [
+            "Supply rightward: P↓, Q↑.",
+            "Demand leftward (cheaper substitute): P↓, Q↓.",
+            "Combine: both shifts push P downward (definite P↓), while Q moves in opposite directions (Q indeterminate)."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mic-multiple-choice-methods-c2",
+          "prompt": "A single-price monopolist producing at MR = MC = $18 charges P = $34 on demand at Q = 25 units, where ATC = $26 and AVC = $20. Which exact expression computes short-run economic profit, and what two distractor errors would yield $400 and $350?",
+          "hint": "Economic profit per unit equals P minus ATC, never P minus MC or P minus AVC.",
+          "answer": "Economic profit = ($34 − $26) × 25 = $200. Subtracting MC ($18) yields $400; subtracting AVC ($20) yields $350 (ignoring fixed cost).",
+          "steps": [
+            "True profit = (P − ATC) × Q = ($34 − $26) × 25 = $8 × 25 = $200.",
+            "Trap 1: ($34 − $18) × 25 = $400 uses MC instead of ATC.",
+            "Trap 2: ($34 − $20) × 25 = $350 uses AVC instead of ATC, omitting $150 of fixed cost."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Practice Mixed set 1 (20 MC, 23 min)",
+              "ref": "test:mixed-1"
+            },
+            {
+              "label": "Practice Mixed set 2 (20 MC, 23 min)",
+              "ref": "test:mixed-2"
+            },
+            {
+              "label": "Exam format and pacing",
+              "ref": "guide:exam-format"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "microeconomics",
+  "id": "mixed-2",
+  "kind": "mixed-set",
+  "title": "Mixed set 2: elasticity, cost curves, and market failures",
+  "author": "mic-prep-author",
+  "directions": "This original Liminal mixed set interleaves 20 five-choice (A–E) questions across all six units of the Course for AP® Microeconomics at exam pace: 23 minutes, with a four-function calculator allowed and no formula sheet. Record raw points out of 20; totals are practice tallies, not AP® scores.",
+  "figures": [
+    {
+      "id": "mic-mixed-2-f1",
+      "alt": "Short-run cost curves for Riverbend Glassworks with Quantity from 0 to 10 crates and Cost/Price from $0 to $62. Rising MC cuts dashed AVC at minimum (4, $14), cuts solid ATC at minimum (6, $28), and passes through (8, $54). At Q = 8, ATC is plotted at (8, $31).",
+      "caption": "Short-run cost curves for Riverbend Glassworks"
+    },
+    {
+      "id": "mic-mixed-2-f2",
+      "alt": "Negative consumption externality graph for peak gasoline use with Quantity from 0 to 55 gallons and Price/Benefit from $0 to $75. Solid MPB runs from (0, 70) through (30, 40). Dashed MSB sits $20 lower from (0, 50) through (20, 30) and (30, 20). Upward-sloping MPC = MSC runs from (0, 10) through (20, 30) and (30, 40). The triangle between Q = 20 and Q = 30 is shaded and labeled DWL.",
+      "caption": "Negative consumption externality in peak gasoline use"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 23,
+          "calculator": "four-function",
+          "directions": "Choose the single best answer (A–E) for each of the 20 questions. Each question is worth 1 raw point.",
+          "items": [
+            {
+              "id": "mic-mixed-2-mc01",
+              "prompt": "Liam allocates a $16 lunch budget between bowls of soup ($4 each) and garlic rolls ($2 each) with marginal utilities: soup = [28, 20, 14] and rolls = [16, 12, 8, 4]. What is Liam's maximum total utility?",
+              "choices": [
+                "62 utils",
+                "76 utils",
+                "84 utils",
+                "88 utils",
+                "90 utils"
+              ],
+              "key": "E",
+              "rationale": "MU/P for soup ($4) is [7, 5, 3.5]; MU/P for rolls ($2) is [8, 6, 4, 2]. Spending $16 on highest MU/P yields roll 1 ($2), soup 1 ($6), roll 2 ($8), soup 2 ($12), roll 3 ($14)—wait: check 3 soups ($12) + 2 rolls ($4) = $16 gives (28+20+14) + (16+12) = 62 + 28 = 90 utils, beating 2 soups + 4 rolls (88 utils)!",
+              "distractorNotes": {
+                "A": "Sixty-two utils sums only the 3 bowls of soup (28 + 20 + 14) and omits the 2 garlic rolls.",
+                "B": "Buying 2 soups ($8) and 3 rolls ($6) totals only $14 and 84 utils (or omits part of the budget).",
+                "C": "Buying 2 soups ($8) and 3 rolls ($6) leaves $2 unspent, missing positive marginal utility.",
+                "D": "Buying 2 soups ($8) and 4 rolls ($8) gives 48 + 40 = 88 utils, strictly below 3 soups + 2 rolls (90 utils)."
+              },
+              "topics": [
+                "MIC.1.MARGINAL_ANALYSIS_CHOICE"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc02",
+              "prompt": "When a farm stand increases berry basket prices from $8 to $12, daily sales fall from 45 baskets to 35 baskets. Using the midpoint formula, what is the absolute value of the price elasticity of demand?",
+              "choices": [
+                "0.500",
+                "0.625",
+                "0.800",
+                "1.000",
+                "1.600"
+              ],
+              "key": "B",
+              "rationale": "Midpoint %ΔQ = (35 − 45)/40 = −25%; midpoint %ΔP = (12 − 8)/10 = +40%. Thus |E_d| = 25% / 40% = 0.625 (inelastic).",
+              "distractorNotes": {
+                "A": "Using initial price $8 (+50%) with midpoint quantity (−25%) yields 0.500 instead of the midpoint price change (+40%).",
+                "C": "Using final price $12 and initial quantity 45 mixes bases rather than averaging endpoints.",
+                "D": "Treating percentage changes as equal ignores that %ΔP (+40%) exceeds |%ΔQ| (25%).",
+                "E": "Dividing %ΔP (40%) by %ΔQ (25%) inverts the price elasticity ratio."
+              },
+              "topics": [
+                "MIC.2.ELASTICITY_PRICE_INCOME_CROSS"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc03",
+              "prompt": "Refer to the short-run cost curves for Riverbend Glassworks. At what market prices does the competitive firm break even in the long run and shut down in the short run, respectively?",
+              "choices": [
+                "Break even at $28; shut down below $14.",
+                "Break even at $28; shut down below $22.",
+                "Break even at $31; shut down below $14.",
+                "Break even at $14; shut down below $28.",
+                "Break even at $54; shut down below $28."
+              ],
+              "key": "A",
+              "rationale": "Minimum ATC is $28 (at Q = 6), marking zero-profit breakeven. Minimum AVC is $14 (at Q = 4), marking the short-run shutdown threshold.",
+              "distractorNotes": {
+                "B": "Twenty-two dollars is AVC at Q = 8, not the minimum AVC of $14 attained at Q = 4.",
+                "C": "Thirty-one dollars is ATC at Q = 8, strictly above the minimum ATC of $28 at Q = 6.",
+                "D": "This reverses the two thresholds: min ATC ($28) is breakeven and min AVC ($14) is shutdown.",
+                "E": "At $54 the firm earns $184 in economic profit; shutting down occurs only below min AVC ($14)."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN",
+                "MIC.3.SHORT_RUN_COST_CURVES"
+              ],
+              "figureIds": [
+                "mic-mixed-2-f1"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc04",
+              "prompt": "Refer to the negative consumption externality graph for peak gasoline commuting. What is the exact deadweight loss at the unregulated market equilibrium, and what corrective policy restores Q_s = 20?",
+              "choices": [
+                "Deadweight loss is $200; impose a $20 per-gallon Pigouvian tax.",
+                "Deadweight loss is $100; grant a $20 per-gallon Pigouvian subsidy.",
+                "Deadweight loss is $100; impose a $10 per-gallon Pigouvian tax.",
+                "Deadweight loss is $50; grant a $10 per-gallon Pigouvian subsidy.",
+                "Deadweight loss is $100; impose a $20 per-gallon Pigouvian tax."
+              ],
+              "key": "E",
+              "rationale": "Marginal external harm is MPB − MSB = $70 − $50 = $20/gal. Overconsumption is 30 − 20 = 10 gallons, so DWL = 0.5 × $20 × 10 = $100, corrected by a $20/gal Pigouvian tax.",
+              "distractorNotes": {
+                "A": "Multiplying $20 × (30 − 20) = $200 omits the factor of 1/2 in the DWL triangle.",
+                "B": "A subsidy would expand commuting past 30 gallons and enlarge deadweight loss.",
+                "C": "Although equilibrium price changes by $10 ($40 to $30), the vertical external cost gap MPB − MSB is $20 per gallon.",
+                "D": "Negative externalities cause overconsumption (30 > 20) requiring a tax, not a subsidy, and DWL is $100."
+              },
+              "topics": [
+                "MIC.6.EXTERNALITIES_PIGOUVIAN_POLICY"
+              ],
+              "figureIds": [
+                "mic-mixed-2-f2"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc05",
+              "prompt": "Which change moves an economy from a productively inefficient point inside its PPC to a productively efficient point directly on its PPC?",
+              "choices": [
+                "Shifting fully employed engineers from building bridges into building solar arrays",
+                "Training all college students in advanced software engineering over the next decade",
+                "Discovering vast new offshore geothermal energy reserves across the country",
+                "Re-employing idle factory workers and unused equipment during an economic recovery",
+                "A natural disaster that permanently destroys coastal shipping ports and rail lines"
+              ],
+              "key": "D",
+              "rationale": "Idle labor and unused plants place an economy inside its PPC; putting them back to work moves production outward to the existing boundary without shifting the PPC.",
+              "distractorNotes": {
+                "A": "Reallocating already-employed inputs moves the economy along the frontier rather than from inside to on the curve.",
+                "B": "Expanding human capital increases long-run productivity and shifts the entire PPC outward.",
+                "C": "Discovering new resources expands total capacity and shifts the entire PPC outward.",
+                "E": "Destroying capital stock shrinks productive capacity and shifts the PPC inward."
+              },
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc06",
+              "prompt": "In a market where demand is strictly downward-sloping and supply is perfectly inelastic (vertical), suppose the government levies a $10 per-unit excise tax on buyers. Who bears the economic burden of the tax, and what is the deadweight loss?",
+              "choices": [
+                "Sellers bear 100% of the $10 tax, and deadweight loss is large.",
+                "Buyers and sellers each bear $5 of the tax, and deadweight loss is positive.",
+                "Buyers bear 100% of the $10 tax because the statute collects the tax from buyers.",
+                "Buyers bear 100% of the $10 tax, and deadweight loss is $0.",
+                "Sellers bear 100% of the $10 tax, and deadweight loss is $0."
+              ],
+              "key": "E",
+              "rationale": "With vertical supply (E_s = 0), shifting demand down by $10 leaves Q unchanged and lowers sellers' net price by the full $10—so sellers pay 100% and DWL = $0.",
+              "distractorNotes": {
+                "A": "Because quantity traded along a vertical supply curve does not decrease at all, zero mutually beneficial trades are lost (DWL = $0).",
+                "B": "Splitting tax burden requires both sides to have non-zero elasticity; vertical supply absorbs 100% of any tax.",
+                "C": "Economic tax incidence depends on relative elasticities, never on which side legally remits the tax.",
+                "D": "Because supply is vertical, sellers cannot reduce quantity at all and must cut their price by the full $10 to keep buyers purchasing."
+              },
+              "topics": [
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc07",
+              "prompt": "A bakery increases daily output from 100 loaves to 101 loaves. Before the expansion, ATC was $4.00 per loaf, and the marginal cost of the 101st loaf is $5.50. What happens to ATC?",
+              "choices": [
+                "ATC stays exactly at $4.00 because one additional loaf cannot alter an average.",
+                "ATC jumps immediately to $5.50 to match the marginal cost of the 101st loaf.",
+                "ATC decreases below $4.00 because spreading fixed cost always lowers average total cost.",
+                "ATC increases above $4.00 because MC ($5.50) exceeds ATC ($4.00).",
+                "ATC falls to $1.50 because marginal cost exceeds average cost by $1.50."
+              ],
+              "key": "D",
+              "rationale": "Whenever MC > ATC, the incremental unit costs more than the prior average, pulling ATC strictly upward (here from $4.00 to $4.015).",
+              "distractorNotes": {
+                "A": "Adding any unit costing $5.50 > $4.00 strictly raises the average to ($400 + $5.50)/101 = $4.015.",
+                "B": "ATC rises incrementally toward MC rather than jumping all the way to $5.50.",
+                "C": "Once rising MC exceeds ATC, higher marginal variable costs overpower falling AFC and pull ATC upward.",
+                "E": "The gap $1.50 is MC − ATC, which pushes ATC slightly above $4.00 rather than down to $1.50."
+              },
+              "topics": [
+                "MIC.3.SHORT_RUN_COST_CURVES"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc08",
+              "prompt": "On the Riverbend Glassworks cost curves, if the competitive market price is $54 per crate, what is the firm's maximum short-run economic profit?",
+              "choices": [
+                "$72",
+                "$156",
+                "$184",
+                "$256",
+                "$432"
+              ],
+              "key": "C",
+              "rationale": "Equating P = MC ($54) yields Q = 8 crates, where ATC = $31. Economic profit = ($54 − $31) × 8 = $23 × 8 = $184.",
+              "distractorNotes": {
+                "A": "Seventy-two dollars is the firm's total fixed cost (($28 − $16) × 6), not its economic profit at $54.",
+                "B": "Producing 6 crates earns ($54 − $28) × 6 = $156, stopping short of profit-maximizing output Q = 8 where P = MC.",
+                "D": "Computing ($54 − $22) × 8 subtracts AVC instead of ATC ($31), omitting the $72 fixed cost.",
+                "E": "Four hundred thirty-two dollars is total revenue ($54 × 8) without subtracting total cost ($31 × 8 = $248)."
+              },
+              "topics": [
+                "MIC.3.PROFIT_MAXIMIZATION_SHUTDOWN"
+              ],
+              "figureIds": [
+                "mic-mixed-2-f1"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc09",
+              "prompt": "In long-run equilibrium of monopolistic competition, which pair of conditions holds for every surviving firm?",
+              "choices": [
+                "P = ATC (zero economic profit) and P = MC (allocative efficiency)",
+                "P < ATC (economic loss) and MR = P (price-taking behavior)",
+                "P = ATC (zero economic profit) and P > MC (allocative inefficiency)",
+                "P > ATC (positive economic profit) and P > MC (allocative inefficiency)",
+                "P = minimum ATC (productive efficiency) and P = MC (allocative efficiency)"
+              ],
+              "key": "C",
+              "rationale": "Free entry forces D tangent to ATC (P = ATC, zero profit), while downward-sloping demand ensures tangency lies left of min ATC with MR = MC < P (allocatively inefficient).",
+              "distractorNotes": {
+                "A": "Downward-sloping demand keeps MR < P, so equating MR = MC guarantees P > MC even at zero profit.",
+                "B": "Firms exit until losses vanish, and product differentiation keeps MR strictly below P.",
+                "D": "Low entry barriers eliminate positive economic profit in the long run, driving P down to ATC.",
+                "E": "Both efficiency conditions hold simultaneously in long-run perfect competition, not monopolistic competition."
+              },
+              "topics": [
+                "MIC.4.MONOPOLISTIC_COMPETITION"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc10",
+              "prompt": "A single-price monopolist increases output by 1 unit by cutting its uniform price from $40 to $39, raising quantity sold from 15 units to 16 units. What is the marginal revenue of the 16th unit?",
+              "choices": [
+                "$24",
+                "$39",
+                "$40",
+                "$600",
+                "$624"
+              ],
+              "key": "A",
+              "rationale": "TR(15) = 15 × $40 = $600; TR(16) = 16 × $39 = $624. Thus MR_16 = $624 − $600 = $24 (or $39 output effect − $15 price effect = $24).",
+              "distractorNotes": {
+                "B": "Thirty-nine dollars is the selling price of the 16th unit before subtracting the $1 price cut lost on the first 15 units.",
+                "C": "Forty dollars is the initial selling price before the discount, not marginal revenue.",
+                "D": "Six hundred dollars is total revenue at 15 units ($40 × 15), not marginal revenue.",
+                "E": "Six hundred twenty-four dollars is total revenue at 16 units ($39 × 16) without subtracting $600."
+              },
+              "topics": [
+                "MIC.4.MONOPOLY_PRICING_EFFICIENCY"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc11",
+              "prompt": "Why does a price-discriminating concert venue charge lower ticket prices to students who present student IDs than to corporate patrons buying box seats?",
+              "choices": [
+                "Students have more elastic demand, and IDs prevent reselling discounted tickets.",
+                "Concert venues operate in perfectly competitive markets where every buyer sets their own price.",
+                "Students have more price-inelastic demand, so discounting maximizes consumer welfare.",
+                "Allowing students to resell discounted tickets on secondary markets boosts venue profits.",
+                "Student seats have lower fixed construction costs than corporate box seats."
+              ],
+              "key": "A",
+              "rationale": "Separating buyers by price elasticity and blocking resale via ID checks allows the venue to charge a lower markup to more elastic student buyers and a higher markup to more inelastic corporate buyers.",
+              "distractorNotes": {
+                "B": "Price discrimination requires market power (downward-sloping demand), not perfect competition.",
+                "C": "More inelastic buyers are charged HIGHER prices under profit-maximizing price discrimination, not lower prices.",
+                "D": "Ticket resale erodes price discrimination by letting high-willingness-to-pay patrons buy discounted seats.",
+                "E": "Price discrimination reflects differing demand elasticities for comparable marginal seating costs."
+              },
+              "topics": [
+                "MIC.4.PRICE_DISCRIMINATION"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc12",
+              "prompt": "In an oligopoly with two firms, why can a Nash equilibrium exist even when neither firm has a dominant strategy?",
+              "choices": [
+                "Dominant strategies exist only in perfectly competitive markets with horizontal demand.",
+                "Every two-player payoff matrix mathematically guarantees that at least one player holds a dominant strategy.",
+                "Each firm chooses its best response to the rival, so neither gains by switching alone.",
+                "Firms sign binding contracts forcing both players to pick the highest-sum payoff cell.",
+                "Randomly selecting either strategy always produces a Nash equilibrium in any 2×2 matrix."
+              ],
+              "key": "C",
+              "rationale": "A Nash equilibrium requires only mutual best responses (neither player wants to deviate unilaterally given the rival's play), which is weaker than requiring dominant strategies.",
+              "distractorNotes": {
+                "A": "Dominant strategies are a game-theory concept specific to strategic oligopoly interactions.",
+                "B": "Many games (such as coordination games or battle-of-the-sexes) have pure-strategy Nash equilibria with zero dominant strategies.",
+                "D": "Nash equilibrium describes self-enforcing non-cooperative best responses without binding contracts.",
+                "E": "A Nash equilibrium requires mutual best responses; non-best-response cells give one player an incentive to switch."
+              },
+              "topics": [
+                "MIC.4.OLIGOPOLY_GAME_THEORY"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc13",
+              "prompt": "A competitive orchard's marginal product of the 4th picker is 12 baskets/hr, and apples sell competitively at $8/basket. If the competitive wage rises from $80/hr to $100/hr, what happens to the orchard's decision regarding the 4th picker?",
+              "choices": [
+                "The orchard's MRP curve shifts upward automatically to match the new $100 wage.",
+                "The orchard drops the 4th picker because its MRP ($96) falls below $100.",
+                "The orchard raises apple prices from $8 to $10 to raise the 4th picker's MRP.",
+                "The orchard hires a 5th picker to offset higher wages through higher total sales.",
+                "The orchard keeps hiring the 4th picker because $100 is close to $96."
+              ],
+              "key": "B",
+              "rationale": "MRP_4 = 12 × $8 = $96. At $80/hr, $96 ≥ $80 (profitable to hire); at $100/hr, $96 < $100 (loses $4/hr), so the orchard drops the 4th picker.",
+              "distractorNotes": {
+                "A": "A wage hike shifts horizontal MRC upward without changing physical MP_L or product price.",
+                "C": "As a competitive product seller, the orchard takes the $8 apple price as given and cannot raise it.",
+                "D": "Hiring a 5th picker with even lower MP loses even more money per hour at a $100 wage.",
+                "E": "Profit maximization stops strictly where MRP ≥ MRC; hiring a worker adding $96 at a $100 cost loses $4/hr."
+              },
+              "topics": [
+                "MIC.5.DERIVED_DEMAND_MRP_MRC",
+                "MIC.5.COMPETITIVE_LABOR_MARKETS"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc14",
+              "prompt": "Which change shifts the competitive market demand curve for registered nurses RIGHTWARD?",
+              "choices": [
+                "A 10% reduction in average hourly wages paid to hospital nurses",
+                "Expansion of state nursing-school scholarships that increases new graduates each spring",
+                "A state payroll tax levied on hospitals per hour of nursing labor employed",
+                "An aging regional population that increases consumer demand for hospital and clinic care",
+                "Rising wages in competing software careers that draw students away from nursing"
+              ],
+              "key": "D",
+              "rationale": "Because labor demand is derived from final output demand, greater consumer demand for healthcare raises hospital output prices/needs and shifts nurse labor demand rightward.",
+              "distractorNotes": {
+                "A": "A wage cut moves hospitals downward along a stationary labor demand curve rather than shifting demand.",
+                "B": "More nursing graduates shift labor SUPPLY rightward rather than shifting labor demand.",
+                "C": "An employer payroll tax lowers net marginal willingness to pay for labor, shifting labor demand leftward.",
+                "E": "Fewer entrants into nursing shift nursing labor SUPPLY leftward rather than shifting demand."
+              },
+              "topics": [
+                "MIC.5.COMPETITIVE_LABOR_MARKETS",
+                "MIC.5.DERIVED_DEMAND_MRP_MRC"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc15",
+              "prompt": "Why does a monopsony employer generate deadweight loss in the labor market?",
+              "choices": [
+                "It prevents product-market prices from matching consumer willingness to pay.",
+                "It causes workers' marginal product of labor to turn negative on every shift.",
+                "It pays workers a wage strictly above their marginal revenue product, creating losses.",
+                "It stops at MRC = MRP_L, leaving workers unhired whose MRP_L exceeds S_L.",
+                "It hires too many workers past the competitive equilibrium where S_L exceeds MRP_L."
+              ],
+              "key": "D",
+              "rationale": "Between L_m and L_c, workers' marginal revenue product exceeds the wage required to attract them (MRP_L > S_L), so restricting employment to L_m sacrifices mutually beneficial jobs and creates deadweight loss.",
+              "distractorNotes": {
+                "A": "Labor-market monopsony DWL arises from restricted employment (L_m < L_c) even if the firm sells in a competitive product market.",
+                "B": "Deadweight loss stems from restricting hiring below L_c, not from negative physical productivity.",
+                "C": "Monopsonies pay a wage W_m strictly BELOW MRP_L, capturing monopsony rents.",
+                "E": "Monopsonies underhire (L_m < L_c) rather than overhire."
+              },
+              "topics": [
+                "MIC.5.MONOPSONY_FACTOR_MARKETS"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc16",
+              "prompt": "Suppose a local government passes an ordinance prohibiting asymmetric hidden repair histories by requiring every used-car dealer to disclose full accident records prior to sale. Which market failure does this disclosure rule directly reduce?",
+              "choices": [
+                "Excess capacity in monopolistically competitive retail markets",
+                "The free-rider problem in non-excludable public parks",
+                "A negative production externality from factory exhaust",
+                "Natural monopoly pricing caused by declining long-run average costs",
+                "Adverse selection in the used-car market"
+              ],
+              "key": "E",
+              "rationale": "Mandatory accident-history disclosure removes hidden pre-transaction quality differences between sellers and buyers, directly mitigating adverse selection (the lemons problem).",
+              "distractorNotes": {
+                "A": "Mandatory quality disclosure directly addresses hidden pre-sale quality information (adverse selection).",
+                "B": "Used cars are rivalrous and excludable private goods, not non-excludable public goods.",
+                "C": "Disclosure laws equalize buyer and seller information rather than taxing industrial emissions.",
+                "D": "Used-car dealerships face many local competitors rather than natural-monopoly cost structures."
+              },
+              "topics": [
+                "MIC.6.ANTITRUST_REGULATION_INFO"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc17",
+              "prompt": "A bakery operates in a competitive market currently earning zero economic profit. If the price of wheat flour drops permanently, what happens to the bakery's output and profit in the SHORT RUN?",
+              "choices": [
+                "Market supply shifts leftward immediately, raising price and cutting bakery output.",
+                "MC and ATC shift downward, output expands, and short-run profit turns positive.",
+                "Only AFC shifts downward, leaving MC, output, and short-run profit unchanged.",
+                "The bakery shuts down in the short run because lower costs push price below AVC.",
+                "MC and ATC shift downward, output stays unchanged, and profit stays at zero."
+              ],
+              "key": "B",
+              "rationale": "Lower variable flour costs shift MC, AVC, and ATC downward. At the initial price (or before full long-run entry eliminates profit), P > new minimum ATC and firms expand along lower MC, earning short-run economic profit.",
+              "distractorNotes": {
+                "A": "Lower input prices shift market supply rightward, not leftward.",
+                "C": "Wheat flour is a variable input, shifting MC, AVC, and ATC downward—not AFC.",
+                "D": "Lower variable input costs push AVC downward too, improving profitability rather than forcing shutdown.",
+                "E": "Lower MC intersects price P at a larger quantity and lowers ATC below P, creating positive short-run profit."
+              },
+              "topics": [
+                "MIC.3.PERFECT_COMPETITION_SHORT_LONG"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc18",
+              "prompt": "If an economy's production possibilities curve is a straight line with a constant slope of −3 (Good Y on the vertical axis, Good X on the horizontal axis), what is true about its resources?",
+              "choices": [
+                "Resources are highly specialized, causing opportunity cost to rise with each unit of X.",
+                "Economic growth is impossible because linear frontiers can never shift outward.",
+                "Resources adapt perfectly between X and Y, giving a constant cost of 3 Y per X.",
+                "The economy suffers from persistent unemployment at every point along the line.",
+                "The opportunity cost of 1 unit of Good Y is 3 units of Good X."
+              ],
+              "key": "C",
+              "rationale": "A straight-line PPC with slope −3 reflects perfectly substitutable resources and a constant opportunity cost of 3 units of Y per 1 unit of X.",
+              "distractorNotes": {
+                "A": "Specialized resources create increasing opportunity costs and a bowed-out (concave) PPC, not a straight line.",
+                "B": "New resources or better technology shift even a linear PPC outward.",
+                "D": "Every point on the PPC boundary represents full employment and productive efficiency.",
+                "E": "With slope −3 (ΔY/ΔX = −3), 1 unit of X costs 3 Y, so 1 unit of Y costs the reciprocal: 1/3 unit of X."
+              },
+              "topics": [
+                "MIC.1.PPC_EFFICIENCY_GROWTH"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc19",
+              "prompt": "In a competitive market, consumer surplus equals $300 and producer surplus equals $250 at equilibrium. After a binding price ceiling is imposed, consumer surplus becomes $320 and producer surplus falls to $150. What is the deadweight loss of the price ceiling?",
+              "choices": [
+                "$20",
+                "$80",
+                "$100",
+                "$170",
+                "$470"
+              ],
+              "key": "B",
+              "rationale": "Pre-ceiling total surplus = $300 + $250 = $550. Post-ceiling total surplus = $320 + $150 = $470. Deadweight loss = $550 − $470 = $80.",
+              "distractorNotes": {
+                "A": "Twenty dollars ($320 − $300) is the net gain in consumer surplus, not the total welfare lost across both sides.",
+                "C": "One hundred dollars ($250 − $150) is the drop in producer surplus, $20 of which transferred to consumers rather than becoming DWL.",
+                "D": "Subtracting new PS ($150) from new CS ($320) compares CS and PS instead of measuring lost total surplus.",
+                "E": "Four hundred seventy dollars ($320 + $150) is remaining total surplus after the ceiling, not the $80 lost."
+              },
+              "topics": [
+                "MIC.2.CONSUMER_PRODUCER_SURPLUS",
+                "MIC.2.PRICE_CONTROLS_TAXES_DWL"
+              ]
+            },
+            {
+              "id": "mic-mixed-2-mc20",
+              "prompt": "In a competitive market for wooden kayaks, market demand shifts rightward while market supply simultaneously shifts leftward. What is the definite effect on equilibrium price and quantity?",
+              "choices": [
+                "Equilibrium price increases, while the change in equilibrium quantity is indeterminate.",
+                "Equilibrium price increases, and equilibrium quantity definitely decreases.",
+                "Equilibrium quantity increases, while the change in equilibrium price is indeterminate.",
+                "Both equilibrium price and equilibrium quantity definitely increase.",
+                "Equilibrium price decreases, while equilibrium quantity definitely decreases."
+              ],
+              "key": "A",
+              "rationale": "Rightward demand raises P and Q; leftward supply raises P and lowers Q. Together, equilibrium price definitely rises while the net quantity change is indeterminate.",
+              "distractorNotes": {
+                "B": "A larger demand shift can expand quantity even as supply shifts left, leaving Q* indeterminate.",
+                "C": "Rightward demand (P↑, Q↑) and leftward supply (P↑, Q↓) push price UP together while pulling quantity in opposite directions.",
+                "D": "The leftward supply shift pulls quantity downward, so net quantity depends on which shift is larger.",
+                "E": "Both rightward demand and leftward supply push equilibrium price strictly upward."
+              },
+              "topics": [
+                "MIC.2.DEMAND_SUPPLY_EQUILIBRIUM"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

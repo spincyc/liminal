@@ -1,0 +1,364 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "unit-1",
+  "kind": "unit-test",
+  "unitId": "u1",
+  "title": "Unit 1 test: Short Fiction I",
+  "author": "elit-units-author",
+  "directions": "This Unit 1 test contains 12 multiple-choice questions across two short-fiction excerpts (15 minutes) and 1 Prose Fiction Analysis essay (40 minutes; 55 minutes total). No calculator or reference sheet is allowed. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "stimuli": [
+    {
+      "id": "elit-u1-s1",
+      "title": "Passage 1: James Joyce, 'Eveline' from Dubliners (1914)",
+      "text": "Context: In this opening excerpt from 'Eveline,' a young Dublin woman pauses at her window on the evening she plans to leave home.\n\nShe sat at the window watching the evening invade the avenue. Her head was leaned against the window curtains and in her nostrils was the odour of dusty cretonne. She was tired.\n\nFew people passed. The man out of the last house passed on his way home; she heard his footsteps clacking along the concrete pavement and afterwards crunching on the cinder path before the new red houses. One time there used to be a field there in which they used to play every evening with other people's children. Then a man from Belfast bought the field and built houses in it—not like their little brown houses but bright brick houses with shining roofs. The children of the avenue used to play together in that field—the Devines the Waters, the Dunns, little Keogh the cripple, she and her brothers and sisters. Ernest, however, never played: he was too grown up. Her father used often to hunt them in out of the field with his blackthorn stick; but usually little Keogh used to keep nix and call out when he saw her father coming. Still they seemed to have been rather happy then. Her father was not so bad then; and besides, her mother was alive. That was a long time ago; she and her brothers and sisters were all grown up; her mother was dead. Tizzie Dunn was dead, too, and the Waters had gone back to England. Everything changes. Now she was going to go away like the others, to leave her home.\n\nHome! She looked round the room, reviewing all its familiar objects which she had dusted once a week for so many years, wondering where on earth all the dust came from. Perhaps she would never see again those familiar objects from which she had never dreamed of being divided. And yet during all those years she had never found out the name of the priest whose yellowing photograph hung on the wall above the broken harmonium beside the coloured print of the promises made to Blessed Margaret Mary Alacoque. He had been a school friend of her father. Whenever he showed the photograph to a visitor her father used to pass it with a casual word:\n\n\"He is in Melbourne now.\"\n\nShe had consented to go away, to leave her home. Was that wise? She tried to weigh each side of the question. In her home anyway she had shelter and food; she had those whom she had known all her life about her. Of course she had to work hard, both in the house and at business. What would they say of her in the Stores when they found out that she had run away with a fellow? Say she was a fool, perhaps; and her place would be filled up by advertisement. Miss Gavan would be glad. She had always had an edge on her, especially whenever there were people listening.\n\n\"Miss Hill, don't you see these ladies are waiting?\"\n\n\"Look lively, Miss Hill, please.\"\n\nShe would not cry many tears at leaving the Stores."
+    },
+    {
+      "id": "elit-u1-s2",
+      "title": "Passage 2: O. Henry, 'The Furnished Room' from The Four Million (1906)",
+      "text": "Context: In this opening excerpt from 'The Furnished Room,' a young man searches New York City's transient boarding-house district for a missing woman.\n\nRestless, shifting, fugacious as time itself is a certain vast bulk of the population of the red brick district of the lower West Side. Homeless, they have a hundred homes. They flit from furnished room to furnished room, transients forever—transients in abode, transients in heart and mind. They sing “Home, Sweet Home” in ragtime; they carry their lares et penates in a bandbox; their vine is entwined about a picture hat; a rubber plant is their fig tree.\n\nHence the houses of this district, having had a thousand dwellers, should have a thousand tales to tell, mostly dull ones, no doubt; but it would be strange if there could not be found a ghost or two in the wake of all these vagrant guests.\n\nOne evening after dark a young man prowled among these crumbling red mansions, ringing their bells. At the twelfth he rested his lean hand-baggage upon the step and wiped the dust from his hatband and forehead. The bell sounded faint and far away in some remote, hollow depths.\n\nTo the door of this, the twelfth house whose bell he had rung, came a housekeeper who made him think of an unwholesome, surfeited worm that had eaten its nut to a hollow shell and now sought to fill the vacancy with edible lodgers.\n\nHe asked if there was a room to let.\n\n“Come in,” said the housekeeper. Her voice came from her throat; her throat seemed lined with fur. “I have the third floor back, vacant since a week back. Should you wish to look at it?”\n\nThe young man followed her up the stairs. A faint light from no particular source mitigated the shadows of the halls. They trod noiselessly upon a stair carpet that its own loom would have forsworn. It seemed to have become vegetable; to have degenerated in that rank, sunless air to lush lichen or spreading moss that grew in patches to the staircase and was viscid under the foot like organic matter. At each turn of the stairs were vacant niches in the wall. Perhaps plants had once been set within them. If so they had died in that foul and tainted air. It may be that statues of the saints had stood there, but it was not difficult to conceive that imps and devils had dragged them forth in the darkness and down to the unholy depths of some furnished pit below.\n\n“This is the room,” said the housekeeper, from her furry throat. “It’s a nice room. It ain’t often vacant. I had some most elegant people in it last summer—no trouble at all, and paid in advance to the minute. The water’s at the end of the hall. Sprowls and Mooney kept it three months. They done a vaudeville sketch. Miss B’retta Sprowls—you may have heard of her—Oh, that was just the stage names—right there over the dresser is where the marriage certificate hung, framed. The gas is here, and you see there is plenty of closet room. It’s a room everybody likes. It never stays idle long.”"
+    },
+    {
+      "id": "elit-u1-s3",
+      "title": "Passage 3 (Free Response): James Joyce, 'Araby' from Dubliners (1914)",
+      "text": "Context: In this opening excerpt from 'Araby,' an adult narrator recalls his Dublin boyhood and his secret devotion to a neighbor's sister.\n\nNorth Richmond Street, being blind, was a quiet street except at the hour when the Christian Brothers' School set the boys free. An uninhabited house of two storeys stood at the blind end, detached from its neighbours in a square ground. The other houses of the street, conscious of decent lives within them, gazed at one another with brown imperturbable faces.\n\nThe former tenant of our house, a priest, had died in the back drawing-room. Air, musty from having been long enclosed, hung in all the rooms, and the waste room behind the kitchen was littered with old useless papers. Among these I found a few paper-covered books, the pages of which were curled and damp: The Abbot, by Walter Scott, The Devout Communicant and The Memoirs of Vidocq. I liked the last best because its leaves were yellow. The wild garden behind the house contained a central apple-tree and a few straggling bushes under one of which I found the late tenant's rusty bicycle-pump. He had been a very charitable priest; in his will he had left all his money to institutions and the furniture of his house to his sister.\n\nWhen the short days of winter came dusk fell before we had well eaten our dinners. When we met in the street the houses had grown sombre. The space of sky above us was the colour of ever-changing violet and towards it the lamps of the street lifted their feeble lanterns. The cold air stung us and we played till our bodies glowed. Our shouts echoed in the silent street. The career of our play brought us through the dark muddy lanes behind the houses where we ran the gauntlet of the rough tribes from the cottages, to the back doors of the dark dripping gardens where odours arose from the ashpits, to the dark odorous stables where a coachman smoothed and combed the horse or shook music from the buckled harness. When we returned to the street light from the kitchen windows had filled the areas. If my uncle was seen turning the corner we hid in the shadow until we had seen him safely housed. Or if Mangan's sister came out on the doorstep to call her brother in to his tea we watched her from our shadow peer up and down the street. We waited to see whether she would remain or go in and, if she remained, we left our shadow and walked up to Mangan's steps resignedly. She was waiting for us, her figure defined by the light from the half-opened door. Her brother always teased her before he obeyed and I stood by the railings looking at her. Her dress swung as she moved her body and the soft rope of her hair tossed from side to side.\n\nEvery morning I lay on the floor in the front parlour watching her door. The blind was pulled down to within an inch of the sash so that I could not be seen. When she came out on the doorstep my heart leaped. I ran to the hall, seized my books and followed her. I kept her brown figure always in my eye and, when we came near the point at which our ways diverged, I quickened my pace and passed her. This happened morning after morning. I had never spoken to her, except for a few casual words, and yet her name was like a summons to all my foolish blood."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 15,
+          "calculator": "none",
+          "directions": "Read each short-fiction excerpt carefully and choose the single best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elit-u1-mc01",
+              "stimulusId": "elit-u1-s1",
+              "topics": [
+                "ELIT.1.SETTING_ATMOSPHERE"
+              ],
+              "prompt": "In the opening paragraph of Passage 1, the verb 'invade' and the sensory detail 'odour of dusty cretonne' work together primarily to establish",
+              "choices": [
+                "an encroaching weariness that mirrors Eveline's quiet exhaustion",
+                "a sudden military threat disrupting an otherwise vibrant city neighborhood",
+                "Eveline's keen excitement about packing her belongings for a long voyage",
+                "the narrator's harsh criticism of Eveline for neglecting her weekly chores"
+              ],
+              "key": "A",
+              "rationale": "Evening 'invading' the avenue and the stale smell of dusty curtains create an atmosphere of heaviness and confinement that aligns immediately with 'She was tired.'",
+              "distractorNotes": {
+                "B": "No military threat occurs in the passage; 'invade' describes twilight advancing passively down a quiet residential street.",
+                "C": "Eveline leans tiredly against dusty curtains and doubts her departure rather than packing excitedly.",
+                "D": "She explicitly dusts the room once a week, so the dust signals perpetual stagnation rather than laziness."
+              }
+            },
+            {
+              "id": "elit-u1-mc02",
+              "stimulusId": "elit-u1-s1",
+              "topics": [
+                "ELIT.1.CHARACTER_PERSPECTIVE"
+              ],
+              "prompt": "What does Eveline's recollection of the Belfast developer's 'bright brick houses with shining roofs' reveal about her perspective on the past?",
+              "choices": [
+                "She admires urban modernization because it increased her father's household income.",
+                "She associates encroaching change with the steady erosion of childhood security.",
+                "She resents the Waters and Dunn families for abandoning their brown brick cottages.",
+                "She feels nostalgic mainly because Ernest organized neighborhood games every night."
+              ],
+              "key": "B",
+              "rationale": "Contrasting the vanished playfield against the stranger's bright brick houses initiates a chain of losses—dead mother, departed neighbors, grown siblings—framing change as estrangement.",
+              "distractorNotes": {
+                "A": "Nothing indicates financial gain for her father; the new houses replaced the field where the children played.",
+                "C": "She lists Tizzie Dunn's death and the Waters' move neutrally as evidence that 'Everything changes,' not with resentment.",
+                "D": "The passage specifically notes that 'Ernest, however, never played: he was too grown up.'"
+              }
+            },
+            {
+              "id": "elit-u1-mc03",
+              "stimulusId": "elit-u1-s1",
+              "topics": [
+                "ELIT.1.NARRATOR_POINT_OF_VIEW"
+              ],
+              "prompt": "How does the narrator's point of view function in the third and fourth paragraphs ('Home! She looked round the room...' and 'Was that wise?')?",
+              "choices": [
+                "A first-person narrator addresses the reader directly to confess past cowardice.",
+                "An omniscient narrator steps back to analyze Dublin's nineteenth-century labor laws.",
+                "A third-person limited narrator filters domestic details through Eveline's anxious thoughts.",
+                "An objective narrator records physical gestures while withholding all interior reflection."
+              ],
+              "key": "C",
+              "rationale": "Exclamations and self-questioning ('Home!', 'Was that wise?') blend third-person narration with Eveline's immediate consciousness, revealing her ambivalence from inside her mind.",
+              "distractorNotes": {
+                "A": "The passage uses third-person pronouns ('She looked', 'She tried') rather than first-person narration.",
+                "B": "No broad sociological commentary on labor laws appears; the scope stays tightly bound to Eveline's room and job.",
+                "D": "The narrator repeatedly reveals Eveline's private doubts, memories, and imagined gossip at the Stores."
+              }
+            },
+            {
+              "id": "elit-u1-mc04",
+              "stimulusId": "elit-u1-s1",
+              "topics": [
+                "ELIT.1.CHARACTER_PERSPECTIVE"
+              ],
+              "prompt": "The detail that Eveline dusted the yellowing photograph of the unnamed priest for years without ever learning his name emphasizes her",
+              "choices": [
+                "secret hostility toward her father's distant school acquaintances in Australia",
+                "refusal to listen whenever visitors came to the family parlor on Sundays",
+                "keen determination to sell her family's broken harmonium before departing",
+                "habitual devotion to stale domestic routines that hold little living meaning"
+              ],
+              "key": "D",
+              "rationale": "Faithfully tending a yellowing picture of a stranger her father dismisses casually encapsulates how Eveline clings to inherited objects out of habit rather than genuine fulfillment.",
+              "distractorNotes": {
+                "A": "Eveline displays no anger toward the priest; his anonymity reflects passive routine rather than hostility.",
+                "B": "She vividly recalls her father's casual refrain to visitors ('He is in Melbourne now'), proving she listened.",
+                "C": "She contemplates never seeing the familiar objects again rather than planning to sell any of them."
+              }
+            },
+            {
+              "id": "elit-u1-mc05",
+              "stimulusId": "elit-u1-s1",
+              "topics": [
+                "ELIT.1.PLOT_CONFLICT_STRUCTURE"
+              ],
+              "prompt": "Eveline's central internal conflict in the final paragraphs arises from the tension between",
+              "choices": [
+                "her gratitude for Miss Gavan's mentorship and her wish to pursue a musical career",
+                "familiar material shelter at home and her longing to escape joyless drudgery",
+                "her father's plea that she move to England and her loyalty to her brother Ernest",
+                "her desire to inherit the family house and her fear of the Belfast landlord"
+              ],
+              "key": "B",
+              "rationale": "Weighing 'shelter and food' and lifelong familiarity against hard household labor and Miss Gavan's sharp reprimands crystallizes Eveline's paralysis over leaving.",
+              "distractorNotes": {
+                "A": "Miss Gavan treats her sharply ('always had an edge on her'), and no musical career is mentioned.",
+                "C": "Neither her father nor Ernest urges her to emigrate to England; the Waters family went to England.",
+                "D": "She expresses no ambition to own the house and shows no fear of the developer from Belfast."
+              }
+            },
+            {
+              "id": "elit-u1-mc06",
+              "stimulusId": "elit-u1-s1",
+              "topics": [
+                "ELIT.1.PLOT_CONFLICT_STRUCTURE"
+              ],
+              "prompt": "Including Miss Gavan's brief quoted commands near the end of the excerpt primarily serves to",
+              "choices": [
+                "illustrate the petty daily humiliation that makes leaving the Stores appealing",
+                "prove that Eveline's coworkers genuinely admired her quickness with customers",
+                "introduce a subplot in which Miss Gavan tries to intercept Eveline's departure",
+                "suggest that Eveline regrets losing her high social standing as a shop clerk"
+              ],
+              "key": "A",
+              "rationale": "Replaying Miss Gavan's public scolding immediately justifies the dry closing understatement—'She would not cry many tears at leaving the Stores'—sharpening one side of her dilemma.",
+              "distractorNotes": {
+                "B": "Miss Gavan specifically criticizes Eveline when customers are listening, showing condescension rather than admiration.",
+                "C": "Miss Gavan does not know Eveline is leaving; Eveline merely imagines her gladness afterward.",
+                "D": "Her job brings public sharpness and quick replacement by advertisement, not enviable social standing."
+              }
+            },
+            {
+              "id": "elit-u1-mc07",
+              "stimulusId": "elit-u1-s2",
+              "topics": [
+                "ELIT.1.SETTING_ATMOSPHERE"
+              ],
+              "prompt": "In the opening paragraph of Passage 2, the narrator's ironic pairing of domestic phrases ('Home, Sweet Home', 'lares et penates', 'vine', 'fig tree') with 'ragtime', 'a bandbox', and 'a rubber plant' primarily characterizes the West Side lodgers as",
+              "choices": [
+                "wealthy collectors displaying exotic antiques across fashionable New York townhouses",
+                "deeply rooted immigrant families maintaining ancestral orchards behind their tenements",
+                "uprooted urban transients improvising flimsy substitutes for enduring permanence",
+                "carefree musicians celebrating their freedom from burdensome property ownership"
+              ],
+              "key": "C",
+              "rationale": "Reducing classical household gods and biblical permanence ('vine' and 'fig tree') to portable hats, bandboxes, and potted rubber plants underscores the district's rootless impermanence.",
+              "distractorNotes": {
+                "A": "The residents live in crumbling furnished rooms with portable belongings, not wealthy collector townhouses.",
+                "B": "The opening explicitly calls them 'Homeless' and 'transients forever,' the opposite of deeply rooted families.",
+                "D": "The tone is wistful and restless ('fugacious as time itself'), not celebratory of carefree artistic freedom."
+              }
+            },
+            {
+              "id": "elit-u1-mc08",
+              "stimulusId": "elit-u1-s2",
+              "topics": [
+                "ELIT.1.NARRATOR_POINT_OF_VIEW"
+              ],
+              "prompt": "Which statement best describes the shift in narrative focus between the first two paragraphs and the third paragraph ('One evening after dark...')?",
+              "choices": [
+                "The narrator zooms from a sweeping urban overview onto one tired seeker.",
+                "The narrator switches from first-person confession into an objective police report.",
+                "The narrator abandons New York City to recall a rural legend from the young man's childhood.",
+                "The narrator stops describing physical settings in order to debate municipal housing reforms."
+              ],
+              "key": "A",
+              "rationale": "After sketching the district's transient crowd and hinted 'ghost or two' in broad strokes, the third paragraph narrows directly onto one dusty, persistent young man at the twelfth door.",
+              "distractorNotes": {
+                "B": "Both parts remain in evocative third-person narration; neither uses first-person confession or dry police language.",
+                "C": "The scene stays firmly in the lower West Side's crumbling red brick mansions at night.",
+                "D": "Physical atmosphere intensifies rather than disappears, and no policy debate enters the story."
+              }
+            },
+            {
+              "id": "elit-u1-mc09",
+              "stimulusId": "elit-u1-s2",
+              "topics": [
+                "ELIT.1.CHARACTER_PERSPECTIVE"
+              ],
+              "prompt": "The young man's mental comparison of the housekeeper to 'an unwholesome, surfeited worm that had eaten its nut to a hollow shell' reveals that he perceives her as",
+              "choices": [
+                "an eccentric amateur botanist devoted to preserving aging architectural details",
+                "a sympathetic mother figure eager to comfort lonely travelers after dark",
+                "a cautious guardian protecting respectable tenants from suspicious prowlers",
+                "a predatory parasite quietly feeding on desperate lodgers inside a decayed house"
+              ],
+              "key": "D",
+              "rationale": "Casting her as a gorged worm seeking 'edible lodgers' projects the young man's instinctive revulsion at her mercenary, hollow world.",
+              "distractorNotes": {
+                "A": "The organic imagery expresses disgust and decay, not scholarly interest in plants or architecture.",
+                "B": "Calling her 'unwholesome' and 'surfeited' precludes any warm maternal comfort.",
+                "C": "She promptly invites him upstairs to inspect a vacant back room without questioning his intentions."
+              }
+            },
+            {
+              "id": "elit-u1-mc10",
+              "stimulusId": "elit-u1-s2",
+              "topics": [
+                "ELIT.1.SETTING_ATMOSPHERE"
+              ],
+              "prompt": "In the final paragraph, describing the stair carpet as having 'degenerated in that rank, sunless air to lush lichen or spreading moss' primarily deepens the setting's mood of",
+              "choices": [
+                "pastoral freshness contrasting sharply with the dusty city streets outside",
+                "clinging, subterranean decay where human comforts rot into eerie neglect",
+                "quiet luxury carefully preserved beneath dim evening chandelier lighting",
+                "comic absurdity mocking the young man's exaggerated aristocratic manners"
+              ],
+              "key": "B",
+              "rationale": "Transforming woven wool into 'viscid' lichen and moss in 'rank, sunless air' makes the boarding house feel damp, spectral, and claustrophobic.",
+              "distractorNotes": {
+                "A": "Words like 'degenerated', 'rank', and 'viscid' create clammy repulsion rather than pastoral freshness.",
+                "C": "The narrator notes the carpet's own loom would have 'forsworn' it, emphasizing ruin rather than luxury.",
+                "D": "The young man carries 'lean hand-baggage' and dusty clothes, showing weariness rather than aristocratic pretension."
+              }
+            },
+            {
+              "id": "elit-u1-mc11",
+              "stimulusId": "elit-u1-s2",
+              "topics": [
+                "ELIT.1.PLOT_CONFLICT_STRUCTURE"
+              ],
+              "prompt": "How does the second paragraph's remark that 'it would be strange if there could not be found a ghost or two in the wake of all these vagrant guests' contribute to the passage's structure?",
+              "choices": [
+                "It establishes a humorous tall-tale frame proving the upcoming search will end happily.",
+                "It explains why the housekeeper refuses to rent out the third-floor back room.",
+                "It plants an unsettling expectation that links the district's transience to the young man's quest.",
+                "It summarizes the exact fate of the missing woman before the protagonist arrives on the street."
+              ],
+              "key": "C",
+              "rationale": "Raising the prospect of lingering 'ghosts' primes readers to read the young man's nocturnal prowling and the hollow, shadowed staircase as haunted by vanished lives.",
+              "distractorNotes": {
+                "A": "The eerie diction ('prowled', 'hollow depths', 'viscid') builds somber tension rather than a comic tall tale.",
+                "B": "The housekeeper immediately offers to show him the third-floor back room vacant for a week.",
+                "D": "No missing woman's fate is revealed or summarized in this opening excerpt."
+              }
+            },
+            {
+              "id": "elit-u1-mc12",
+              "stimulusId": "elit-u1-s2",
+              "topics": [
+                "ELIT.1.CHARACTER_PERSPECTIVE"
+              ],
+              "prompt": "The details that the young man has rung twelve bells, carries 'lean hand-baggage,' and wipes dust from his hatband characterize him primarily as",
+              "choices": [
+                "a newly wealthy visitor shopping leisurely for an upscale permanent apartment",
+                "a timid newcomer afraid to speak clearly to unfamiliar city landladies",
+                "a bored journalist gathering light gossip for a neighborhood society column",
+                "a weary, dogged searcher driven by an urgent personal errand after dark"
+              ],
+              "key": "D",
+              "rationale": "Prowling twelve dark houses with minimal luggage and dusty exhaustion conveys stubborn persistence fueled by quiet desperation.",
+              "distractorNotes": {
+                "A": "'Lean hand-baggage' and crumbling lodging houses signal modest means and urgency, not leisurely luxury shopping.",
+                "B": "He asks directly for a room and follows the unsettling housekeeper up the shadowed stairs without hesitation.",
+                "C": "His exhausted 'prowling' through twelve houses suggests deeply personal stakes rather than casual gossip hunting."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Prose Fiction Analysis Essay (Q2)",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Read Passage 3 carefully and write a well-organized essay in 40 minutes. Support your interpretation with specific textual evidence and analytical commentary rather than plot summary.",
+          "items": [
+            {
+              "id": "elit-u1-fr1",
+              "type": "PRO",
+              "stimulusId": "elit-u1-s3",
+              "topics": [
+                "ELIT.1.CHARACTER_PERSPECTIVE",
+                "ELIT.1.SETTING_ATMOSPHERE",
+                "ELIT.1.NARRATOR_POINT_OF_VIEW"
+              ],
+              "prompt": "In Passage 3 above, from the opening of James Joyce's short story 'Araby' (1914), an adult narrator looks back on his Dublin neighborhood and his boyhood fascination with a friend's older sister.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay analyzing how Joyce uses literary elements and techniques—such as setting, sensory imagery, contrast, and first-person retrospective narration—to portray the narrator's complex boyhood perspective.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Advances a defensible claim interpreting how Joyce's craft (setting, light-and-shadow imagery, retrospective narration, sensory contrast) reveals the boy's yearning to romanticize an austere, confining Dublin world."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — General Evidence & Summary (1 of 4): Offers general references to the narrator's street or crush with heavy plot summary and minimal explanation of literary craft."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Details with Partial Commentary (2 of 4): Cites concrete textual phrases (such as 'blind' street, 'imperturbable faces', 'feeble lanterns', or 'foolish blood') with uneven or mostly descriptive commentary."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Clear Line of Reasoning & Analysis (3 of 4): Explains clearly how specific contrasts—dull brown confinement versus intense sensory glow, youthful obsession versus adult irony—build a coherent line of reasoning about the boy's perspective."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Craft-to-Meaning Analysis (4 of 4): Sustains cohesive craft-to-meaning analysis across all four paragraphs, connecting the stagnant domestic setting and dusky alley play directly to the boy's secretive, almost worshipful fixation on Mangan's sister."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Illuminates broader interpretive tensions—such as how the adult narrator's detached self-irony ('foolish blood') coexists with lingering lyrical wonder, or how religious and romantic diction quietly fuse inside the boy's imagination."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Through a claustrophobic setting personified as somber and watchful, stark contrasts between urban grime and luminous silhouette, and a first-person retrospective voice that balances lyrical yearning with crisp self-irony, Joyce portrays the narrator's boyhood perspective as an ardent yet fragile effort to conjure romance out of a stagnant Dublin street.\n\nModel Analytical Outline:\n1. Confinement and Spiritual Stagnation (Paragraphs 1–2): Opening with the pun 'North Richmond Street, being blind,' Joyce signals both a dead-end lane and limited vision. Personifying the houses with 'brown imperturbable faces' creates a stifling aura of respectable conformity. Inside the boy's home, the dead priest's 'musty' air, curled damp books, and 'rusty bicycle-pump' amid a wild apple-tree garden subtly echo a fallen Eden—hinting that inherited routines have grown stale.\n2. Boyish Energy Piercing Winter Dusk (Paragraph 3): Against 'sombre' houses and 'feeble lanterns,' the boys' shouting and glowing bodies inject fleeting vitality into 'dark muddy lanes' and 'odorous stables.' Yet Joyce immediately folds reverence back into shadow: watching Mangan's sister from hiding, the narrator frames her figure 'defined by the light from the half-opened door,' elevating an ordinary sibling errand into a luminous vision.\n3. Secretive Devotion and Retrospective Irony (Paragraph 4): Lying flat beneath the pulled blind 'within an inch of the sash,' the boy acts as both devoted admirer and timid voyeur—racing past her silently morning after morning. The adult narrator's closing confession that her name felt 'like a summons to all my foolish blood' crystallizes the dual perspective: his younger self felt a quasi-sacred romantic call, while his older voice gently exposes the illusion.",
+                  "steps": [
+                    "Check Row A: Does your thesis make a defensible claim about the boy's COMPLEX perspective (not merely 'the narrator likes a girl and lives on a gloomy street')?",
+                    "Check Evidence & Commentary: Did you connect concrete details ('blind', 'brown imperturbable faces', 'defined by the light', 'foolish blood') to HOW they reveal perspective instead of recapping events?",
+                    "Check Perspective Depth: Did you notice the subtle split between the younger boy experiencing longing and the older narrator judging his 'foolish blood'?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-argument-essay",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Argument Essay (Q4)",
+  "author": "usgov-fr-author",
+  "directions": "This single-type workshop contains 2 Argument Essay (ARG) prompts (6 raw points each, 40 minutes per essay; 80 minutes total). No calculator is permitted. Score every essay strictly across all 6 atomic 1-point rubric rows: 1 pt Defensible Claim + 3 pts Supporting Evidence (including at least one listed foundational document + a second specific piece of evidence) + 1 pt Line of Reasoning + 1 pt Alternate Perspective / Counterargument. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 80,
+          "calculator": "none",
+          "directions": "Complete both Argument Essays cleanly by labeled subpart (a)–(d), or write a unified essay and map each paragraph to its rubric row during self-scoring. Suggested pace: 40 minutes per essay. Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "usgov-fr-argument-essay-fr1",
+              "type": "ARG",
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ],
+              "prompt": "Over the past century, presidents have increasingly relied on executive orders, executive agreements, regulatory rulemaking, and national media outreach to shape domestic and foreign policy. Develop an argument about whether the expansion of modern presidential power is necessary for effective national governance or undermines the constitutional balance of powers established by the framers. Use at least one piece of evidence from one of the following foundational documents: the U.S. Constitution (Article I and Article II), Federalist No. 70, Federalist No. 51, or Brutus No. 1, plus a second specific piece of evidence from another listed document or course knowledge.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Articulate a defensible claim or thesis taking a clear position on the expansion of modern presidential power, with an explicit line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States a defensible claim arguing either that modern presidential power expansion undermines constitutional balance OR is necessary for effective governance, paired with an explicit line of reasoning ('because...')."
+                    }
+                  ],
+                  "answer": "The expansion of unilateral modern presidential power undermines the framers' constitutional balance because executive orders, executive agreements, and undeclared military actions increasingly bypass congressional lawmaking and accountability.",
+                  "steps": [
+                    "Take a clear stance on modern presidential power and include a specific 'because...' reasoning clause."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Provide two specific pieces of supporting evidence—at least one from a listed foundational document and a second from another listed document or course knowledge.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately cites one specific piece of evidence from a listed foundational document (e.g., Article I & II of the U.S. Constitution vesting lawmaking, appropriations, treaty ratification, and declaring war in Congress, OR Federalist No. 51's insistence on reciprocal interbranch checks, OR Federalist No. 70's defense of an energetic single executive)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately develops and applies that foundational-document evidence directly to modern presidential authority."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides and accurately describes a second distinct piece of specific evidence from another listed document or course knowledge (e.g., reliance on executive orders and executive agreements bypassing Senate two-thirds treaty votes, undeclared foreign deployments prompting the War Powers Resolution of 1973, OR judicial limits such as United States v. Nixon [1974])."
+                    }
+                  ],
+                  "answer": "First, Article I and Article II of the U.S. Constitution carefully separate lawmaking from execution, assigning Congress the sole power to enact statutes, control appropriations, declare war, and ratify treaties by two-thirds Senate vote so major national commitments reflect broad deliberative consent. Second, in modern practice, presidents routinely bypass those legislative hurdles—negotiating major international accords as unilateral executive agreements rather than Senate-ratified treaties and using executive orders to redirect federal regulatory agencies during divided government, alongside prolonged overseas military engagements that prompted Congress to pass the War Powers Resolution of 1973.",
+                  "steps": [
+                    "Cite Article I/II (or Federalist No. 51/70) accurately and tie it to executive checks.",
+                    "Add concrete modern institutional evidence (executive agreements, executive orders, War Powers Resolution, or judicial checks)."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain explicitly how and why your evidence proves your claim through a unified line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explicitly connects both pieces of evidence back to the thesis, demonstrating why unilateral executive governance erodes deliberative constitutional checks and creates policy whiplash across administrations (or alternatively why rapid unified leadership is indispensable)."
+                    }
+                  ],
+                  "answer": "When unilateral executive orders and executive agreements substitute for bicameral legislation and Senate-ratified treaties, major national policies lose the broad constitutional consent Article I requires and become vulnerable to abrupt reversal every four years, eroding both separation of powers and institutional stability.",
+                  "steps": [
+                    "Bridge both pieces of evidence directly back to the claim."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Respond to an opposing or alternate perspective through refutation, concession, or rebuttal.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a strong competing argument (e.g., Hamilton's argument in Federalist No. 70 that an energetic, unified single executive is indispensable for rapid national crisis response, foreign diplomacy, and clear public accountability when a slow 535-member Congress stalls) and logically refutes, rebuts, or qualifies it."
+                    }
+                  ],
+                  "answer": "Supporters of a strong modern presidency invoke Alexander Hamilton's Federalist No. 70, arguing that an energetic single executive can act decisively during economic panics, pandemics, or sudden national-security threats while 535 competing lawmakers remain gridlocked. While Hamilton rightly valued executive energy in executing laws and responding to acute emergencies, he explicitly assumed the president would remain bounded by congressional statutes, appropriations, and Senate treaty checks; stretching emergency dispatch into routine domestic lawmaking replaces constitutional balance with unilateral rule.",
+                  "steps": [
+                    "Present Federalist No. 70's strongest argument for executive energy fairly.",
+                    "Qualify or rebut it by distinguishing bounded crisis dispatch from routine legislative circumvention."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "usgov-fr-argument-essay-fr2",
+              "type": "ARG",
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES",
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS"
+              ],
+              "prompt": "From civil rights and voting access to environmental standards and education, American federalism continually tests where national authority should end and state autonomy should begin. Develop an argument about whether expanding national authority or preserving stronger state autonomy better protects individual rights and promotes effective public policy in the United States. Use at least one piece of evidence from one of the following foundational documents: the U.S. Constitution (Tenth and Fourteenth Amendments), Federalist No. 10, Brutus No. 1, or Martin Luther King Jr.'s Letter from Birmingham Jail (analyzed conceptually), plus a second specific piece of evidence from another listed document or course knowledge.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Articulate a defensible claim or thesis taking a clear position on national authority versus state autonomy, with an explicit line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States a defensible claim arguing either that stronger national authority OR stronger state autonomy better protects individual rights and public policy, paired with an explicit line of reasoning ('because...')."
+                    }
+                  ],
+                  "answer": "Strong national constitutional authority better protects individual rights and promotes equitable public policy because uniform federal standards prevent local state majorities from denying fundamental civil rights or creating stark regional disparities.",
+                  "steps": [
+                    "Choose a clear position (national authority OR state autonomy) and attach a 'because...' line of reasoning."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Provide two specific pieces of supporting evidence—at least one from a listed foundational document and a second from another listed document or course knowledge.",
+                  "points": 3,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Names and accurately cites one specific piece of evidence from a listed foundational document (e.g., the Fourteenth Amendment Due Process and Equal Protection Clauses binding state governments, OR Federalist No. 10's warning that small localized majorities more easily oppress minorities, OR Brutus No. 1's defense of small local state governments close to citizens, OR King's conceptual argument in Letter from Birmingham Jail challenging unjust local segregation statutes)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Accurately develops and applies that foundational-document evidence directly to protecting rights or shaping effective policy."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Provides and accurately describes a second distinct piece of specific evidence from another listed document or course knowledge (e.g., selective incorporation rulings such as Gideon v. Wainwright or McDonald v. Chicago, Brown v. Board of Education paired with the Voting Rights Act of 1965, McCulloch v. Maryland, OR United States v. Lopez / state policy laboratories)."
+                    }
+                  ],
+                  "answer": "First, the Fourteenth Amendment of the U.S. Constitution explicitly restricts state power through its Due Process and Equal Protection Clauses, empowering federal courts through selective incorporation—such as Gideon v. Wainwright (1963) requiring state-appointed felony counsel—to establish a uniform national floor of constitutional liberties. Second, James Madison's insight in Federalist No. 10 explains why local majorities can more easily coalesce to infringe minority rights, a danger confirmed historically when state-level Jim Crow statutes suppressed Black citizens' voting and education until federal intervention through Brown v. Board of Education (1954), the Civil Rights Act of 1964, and the Voting Rights Act of 1965 enforced national equality.",
+                  "steps": [
+                    "Cite at least one listed foundational document accurately (e.g., 14th Amendment, Federalist No. 10, Brutus No. 1, or King's conceptual framework without verbatim quotes).",
+                    "Add a second concrete constitutional or historical case/statute demonstrating national or state impact."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Connect your evidence explicitly back to your thesis through a clear line of reasoning.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains clearly HOW and WHY both pieces of evidence prove the main claim (linking uniform national constitutional floors and broader national coalitions directly to safeguarding vulnerable minorities and interstate policy consistency)."
+                    }
+                  ],
+                  "answer": "Together, Fourteenth Amendment selective incorporation and Federalist No. 10's warning about local majorities confirm that leaving core liberties solely to fifty separate state legislatures risks severe unequal treatment; strong national constitutional enforcement safeguards every citizen's baseline rights regardless of state residence.",
+                  "steps": [
+                    "Synthesize both pieces of evidence into a clear logical proof of your thesis."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Respond to an opposing or alternate perspective through refutation, concession, or rebuttal.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a strong competing perspective (e.g., Brutus No. 1 and Tenth Amendment advocates arguing that states are closer to local voters, reflect regional cultural and economic diversity, act as innovative 'laboratories of democracy,' and prevent distant federal overreach as bounded in United States v. Lopez) and logically refutes, rebuts, or qualifies it."
+                    }
+                  ],
+                  "answer": "Proponents of stronger state autonomy invoke Brutus No. 1, the Tenth Amendment, and United States v. Lopez (1995), arguing that state governments stay closer to local communities, tailor regulations to regional needs, and serve as 'laboratories of democracy' testing policies like automatic voter registration. While state experimentation adds real value in economic and administrative policy, states can safely act as policy laboratories only above a firm national constitutional floor: history shows that without federal Fourteenth Amendment safeguards, state autonomy too often shielded entrenched local exclusion rather than protecting equal liberty.",
+                  "steps": [
+                    "Present Brutus No. 1 / Tenth Amendment / policy-laboratory counterarguments fairly.",
+                    "Qualify or rebut them by distinguishing healthy policy experimentation from basic rights protection."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "key-graphs-and-formulas",
+  "kind": "strategy",
+  "title": "The seven core graphs and essential formulas to memorize",
+  "author": "mac-author",
+  "summary": "Because no formula sheet is supplied on the AP® Macroeconomics Exam, this reference guide consolidates all seven core macroeconomic graphs (with exact axis labels and shifters) and every formula you must recall cleanly under exam timing.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "mac-key-graphs-and-formulas-g1",
+      "alt": "Side-by-side comparison of monetary graphs. Left: Ample-reserves reserve market (Policy Rate vs. Quantity of Reserves) with vertical S_R on the flat floor as demand shifts downward from D_{R1} (IORB_1, DR_1) to D_{R2} (IORB_2, DR_2). Right: Limited-reserves money market (Nominal Interest Rate vs. Quantity of Money) with vertical MS_1 shifting right to MS_2 along MD_1, lowering i_1 to i_2."
+    },
+    {
+      "id": "mac-key-graphs-and-formulas-g2",
+      "alt": "Side-by-side long-run equilibrium graphs. Left: AD-AS model (Price Level vs. Real GDP) with AD_1, SRAS_1, and vertical LRAS intersecting at E_1 (Y_f, PL_1). Right: Phillips curve (Inflation Rate vs. Unemployment Rate) with downward SRPC_1 and vertical LRPC intersecting at point A (u_n, π_1)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "seven-graphs",
+      "title": "The seven AP® Macroeconomics graphs and exact axis labels",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Every major free-response chain combines two or three of the seven standard macroeconomic graphs below. Memorize each vertical and horizontal axis pair word-for-word so you never lose a labeling point."
+        },
+        {
+          "type": "table",
+          "caption": "Master checklist of all seven AP® Macroeconomics graphs.",
+          "head": [
+            "Graph",
+            "Vertical axis",
+            "Horizontal axis",
+            "Curves & key shifters"
+          ],
+          "rows": [
+            [
+              "1. PPC",
+              "Good Y (e.g., Capital Goods)",
+              "Good X (e.g., Consumer Goods)",
+              "Bowed-out (increasing OC) or linear (constant OC); shifts outward with resources, capital, technology."
+            ],
+            [
+              "2. AD-AS",
+              "Price Level (PL)",
+              "Real GDP (Y)",
+              "AD (C, I, G, NX), SRAS (input costs, nominal wages, expected PL, productivity), vertical LRAS at Y_f (resources, capital, technology)."
+            ],
+            [
+              "3. Money Market (Limited Reserves)",
+              "Nominal Interest Rate (i)",
+              "Quantity of Money (Q_M)",
+              "Vertical MS (OMOs, rr, discount rate); downward MD (PL, real GDP, payment tech)."
+            ],
+            [
+              "4. Reserve Market (Ample Reserves)",
+              "Policy Rate (PR)",
+              "Quantity of Reserves (Q_R)",
+              "Vertical S_R crossing flat floor of kinked D_R (ceiling = Discount Rate, floor = IORB). Shift administered rates (IORB, DR) to change PR."
+            ],
+            [
+              "5. Loanable Funds",
+              "Real Interest Rate (r)",
+              "Quantity of Loanable Funds",
+              "Upward S_{LF} (private saving, public saving, net capital inflows); downward D_{LF} (business investment expectations, deficit borrowing)."
+            ],
+            [
+              "6. Phillips Curve",
+              "Inflation Rate (%)",
+              "Unemployment Rate (%)",
+              "Downward SRPC (AD moves ALONG; SRAS & expected inflation SHIFT); vertical LRPC at natural rate u_n."
+            ],
+            [
+              "7. Foreign Exchange",
+              "Foreign Currency / Domestic Currency",
+              "Quantity of Domestic Currency",
+              "Upward S, downward D (relative real interest rates, relative incomes, relative inflation, tastes)."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "mac-key-graphs-and-formulas-g1"
+        },
+        {
+          "type": "figure",
+          "id": "mac-key-graphs-and-formulas-g2"
+        }
+      ]
+    },
+    {
+      "id": "formulas",
+      "title": "Essential formulas to memorize (no formula sheet on exam day)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Core AP® Macroeconomics equations by unit.",
+          "head": [
+            "Unit",
+            "Concept",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "Unit 1",
+              "Opportunity cost",
+              "Output table: OC(X) = Y / X.  Input table (hours): OC(X) = Hours_X / Hours_Y."
+            ],
+            [
+              "Unit 2",
+              "Expenditure GDP",
+              "GDP = C + I + G + (X − M)"
+            ],
+            [
+              "Unit 2",
+              "GDP Deflator & Real GDP",
+              "GDP Deflator = (Nominal GDP / Real GDP) × 100;  Real GDP = (Nominal GDP / Deflator) × 100"
+            ],
+            [
+              "Unit 2",
+              "CPI & Inflation Rate",
+              "CPI = (Cost of Basket_t / Cost of Basket_base) × 100;  Inflation = ((Index_2 − Index_1) / Index_1) × 100"
+            ],
+            [
+              "Unit 2",
+              "Labor Force Metrics",
+              "LF = E + U;  UR = (U / LF) × 100;  LFPR = (LF / Working-Age Pop) × 100;  NRU = Frictional + Structural"
+            ],
+            [
+              "Unit 3",
+              "Spending & Tax Multipliers",
+              "MPC + MPS = 1;  Spending Mult = 1 / MPS;  Tax Mult = −MPC / MPS;  Balanced-Budget Mult = 1"
+            ],
+            [
+              "Unit 4",
+              "Banking & Money Multiplier",
+              "Required Reserves = rr × DD;  Excess Reserves = Total Reserves − Required;  Money Mult = 1 / rr"
+            ],
+            [
+              "Unit 4",
+              "Fisher Equation",
+              "Expected real rate r = i − π^e  (Realized real rate r = i − actual π)"
+            ],
+            [
+              "Unit 5",
+              "Quantity Theory of Money",
+              "M × V = P × Y;  percentage form: %ΔM + %ΔV ≈ %ΔP + %ΔY"
+            ],
+            [
+              "Unit 6",
+              "Balance of Payments",
+              "CA + CFA = 0 (under floating exchange rates);  CA = (X − M) + Net Primary Income + Net Transfers"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-key-graphs-and-formulas-c1",
+          "prompt": "Without looking at the table above, state the exact vertical and horizontal axis labels for (a) the ample-reserves reserve market, (b) the market for loanable funds, and (c) the foreign exchange market for Japanese yen priced in U.S. dollars.",
+          "hint": "Check which interest rate (Policy, Nominal, or Real) belongs to each financial market, and match the currency on the horizontal axis to the denominator of the FX vertical axis.",
+          "answer": "(a) Reserve market: Policy Rate (vertical) vs. Quantity of Reserves (horizontal). (b) Loanable funds: Real Interest Rate (vertical) vs. Quantity of Loanable Funds (horizontal). (c) FX market for yen: U.S. Dollars per Yen (USD / Yen, vertical) vs. Quantity of Yen (horizontal).",
+          "steps": [
+            "Reserve market → Policy Rate vs. Quantity of Reserves.",
+            "Loanable funds → Real Interest Rate vs. Quantity of Loanable Funds.",
+            "FX market for Yen → currency being traded (Yen) sits on the horizontal axis AND in the denominator of the vertical price (USD / Yen)."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 4 review: Financial Sector & Ample Reserves",
+              "ref": "guide:review-u4"
+            },
+            {
+              "label": "Unit 5 review: Phillips Curve & Crowding Out",
+              "ref": "guide:review-u5"
+            },
+            {
+              "label": "Unit 6 review: Foreign Exchange & Balance of Payments",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

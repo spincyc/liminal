@@ -1,0 +1,365 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "unit-8",
+  "kind": "unit-test",
+  "unitId": "u8",
+  "title": "Unit 8 test: Poetry III",
+  "author": "elit-units-author",
+  "directions": "This Unit 8 test contains 12 multiple-choice questions across two poems (15 minutes) and 1 Poetry Analysis essay (40 minutes; 55 minutes total). No calculator or reference sheet is allowed. Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion.",
+  "stimuli": [
+    {
+      "id": "elit-u8-s1",
+      "title": "Poem 1: Robert Browning, 'My Last Duchess' (1842)",
+      "text": "Context: Read the following dramatic monologue set in Renaissance Ferrara carefully before answering the questions.\n\n[1] That's my last Duchess painted on the wall,\nLooking as if she were alive. I call\nThat piece a wonder, now: Frà Pandolf's hands\nWorked busily a day, and there she stands.\n[5] Will't please you sit and look at her? I said\n\"Frà Pandolf\" by design: for never read\nStrangers like you that pictured countenance,\nThe depth and passion of its earnest glance,\nBut to myself they turned (since none puts by\n[10] The curtain I have drawn for you, but I)\nAnd seemed as they would ask me, if they durst,\nHow such a glance came there; so, not the first\nAre you to turn and ask thus. Sir, 'twas not\nHer husband's presence only, called that spot\n[15] Of joy into the Duchess' cheek: perhaps\nFrà Pandolf chanced to say \"Her mantle laps\nOver my lady's wrist too much,\" or \"Paint\nMust never hope to reproduce the faint\nHalf-flush that dies along her throat:\" such stuff\n[20] Was courtesy, she thought, and cause enough\nFor calling up that spot of joy. She had\nA heart—how shall I say?—too soon made glad,\nToo easily impressed; she liked whate'er\nShe looked on, and her looks went everywhere.\n[25] Sir, 'twas all one! My favour at her breast,\nThe dropping of the daylight in the West,\nThe bough of cherries some officious fool\nBroke in the orchard for her, the white mule\nShe rode with round the terrace—all and each\n[30] Would draw from her alike the approving speech,\nOr blush, at least. She thanked men,—good! but thanked\nSomehow—I know not how—as if she ranked\nMy gift of a nine-hundred-years-old name\nWith anybody's gift. Who'd stoop to blame\n[35] This sort of trifling? Even had you skill\nIn speech—(which I have not)—to make your will\nQuite clear to such an one, and say, \"Just this\nOr that in you disgusts me; here you miss,\nOr there exceed the mark\"—and if she let\n[40] Herself be lessoned so, nor plainly set\nHer wits to yours, forsooth, and made excuse,\n—E'en then would be some stooping: and I choose\nNever to stoop. Oh, sir, she smiled, no doubt,\nWhene'er I passed her; but who passed without\n[45] Much the same smile? This grew; I gave commands;\nThen all smiles stopped together. There she stands\nAs if alive. Will't please you rise? We'll meet\nThe company below, then. I repeat,\nThe Count your master's known munificence\n[50] Is ample warrant that no just pretence\nOf mine for dowry will be disallowed;\nThough his fair daughter's self, as I avowed\nAt starting, is my object. Nay, we'll go\nTogether down, sir. Notice Neptune, though,\n[55] Taming a sea-horse, thought a rarity,\nWhich Claus of Innsbruck cast in bronze for me!"
+    },
+    {
+      "id": "elit-u8-s2",
+      "title": "Poem 2: Thomas Hardy, 'Neutral Tones' (1898)",
+      "text": "Context: Read the following poem carefully before answering the questions.\n\n[1] WE stood by a pond that winter day,\nAnd the sun was white, as though chidden of God,\nAnd a few leaves lay on the starving sod,\n—They had fallen from an ash, and were gray.\n\n[5] Your eyes on me were as eyes that rove\nOver tedious riddles solved years ago;\nAnd some words played between us to and fro—\nOn which lost the more by our love.\n\nThe smile on your mouth was the deadest thing\n[10] Alive enough to have strength to die;\nAnd a grin of bitterness swept thereby\nLike an ominous bird a-wing . . .\n\nSince then, keen lessons that love deceives,\nAnd wrings with wrong, have shaped to me\n[15] Your face, and the God-curst sun, and a tree,\nAnd a pond edged with grayish leaves."
+    },
+    {
+      "id": "elit-u8-s3",
+      "title": "Poem 3 (Free Response): Wilfred Owen, 'Anthem for Doomed Youth' (published 1920)",
+      "text": "Context: Read the following First World War sonnet carefully before writing your Poetry Analysis essay.\n\n[1] What passing-bells for these who die as cattle?\nOnly the monstrous anger of the guns.\nOnly the stuttering rifles' rapid rattle\nCan patter out their hasty orisons.\n[5] No mockeries for them; no prayers nor bells,\nNor any voice of mourning save the choirs,—\nThe shrill, demented choirs of wailing shells;\nAnd bugles calling for them from sad shires.\n\nWhat candles may be held to speed them all?\n[10] Not in the hands of boys, but in their eyes\nShall shine the holy glimmers of goodbyes.\nThe pallor of girls' brows shall be their pall;\nTheir flowers the tenderness of patient minds,\nAnd each slow dusk a drawing-down of blinds."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 15,
+          "calculator": "none",
+          "directions": "Read each poem carefully and choose the single best answer (A–D) for every question.",
+          "items": [
+            {
+              "id": "elit-u8-mc01",
+              "stimulusId": "elit-u8-s1",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "In Poem 1, the Duke's parenthetical remark in lines 9–10—'(since none puts by / The curtain I have drawn for you, but I)'—primarily reveals his",
+              "choices": [
+                "jealous compulsion to control who looks at the Duchess even in death",
+                "practical effort to shield an oil portrait from fading afternoon sun",
+                "deep grief making him too fragile to view his late wife's likeness alone",
+                "modest embarrassment over his modest collection of Renaissance art"
+              ],
+              "key": "A",
+              "rationale": "Keeping the portrait hidden behind a curtain only he draws grants the Duke total possessive command over her glance—the exact exclusive power he lacked while she lived.",
+              "distractorNotes": {
+                "B": "He never mentions sunlight; the aside explains why strangers dare not question him unless he draws the curtain.",
+                "C": "He admires the painting coolly as 'a wonder' while negotiating a fresh dowry, showing zero tender grief.",
+                "D": "He boasts proudly of Frà Pandolf, Claus of Innsbruck, and his 'nine-hundred-years-old name.'"
+              }
+            },
+            {
+              "id": "elit-u8-mc02",
+              "stimulusId": "elit-u8-s1",
+              "topics": [
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY"
+              ],
+              "prompt": "What dramatic irony arises from the Duke's complaint in lines 25–34 that the Duchess thanked both 'My favour at her breast' and 'The bough of cherries some officious fool / Broke in the orchard' alike?",
+              "choices": [
+                "It proves the Duchess secretly plotted treason with an orchard gardener.",
+                "His intended indictment inadvertently reveals her warm, egalitarian grace.",
+                "It demonstrates that the Count's envoy already knows the Duchess was unfaithful.",
+                "His anger confirms he regrets failing to thank Frà Pandolf generously enough."
+              ],
+              "key": "B",
+              "rationale": "Attempting to expose her as undiscriminating, the Duke accidentally paints a radiant portrait of a gentle woman who delighted equally in sunsets, cherries, and simple kindness—while exposing his own pettiness.",
+              "distractorNotes": {
+                "A": "No treason or literal affair appears; she merely smiled and blushed politely at everyday kindnesses.",
+                "C": "The envoy sits silently listening; nothing suggests he believes the Duchess was unfaithful.",
+                "D": "The Duke boasts casually of Frà Pandolf's name 'by design' to impress his guest, not out of regret."
+              }
+            },
+            {
+              "id": "elit-u8-mc03",
+              "stimulusId": "elit-u8-s1",
+              "topics": [
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY"
+              ],
+              "prompt": "In lines 35–36, the Duke's disclaimer 'Even had you skill / In speech—(which I have not)' functions ironically because",
+              "choices": [
+                "he speaks haltingly and forgets the envoy's noble employer mid-sentence",
+                "he refuses to discuss marriage terms until they descend to dinner",
+                "he orchestrates a sly, velvety monologue designed to intimidate his listener",
+                "he relies on written notes prepared earlier by Claus of Innsbruck"
+              ],
+              "key": "C",
+              "rationale": "Feigning rhetorical clumsiness while seamlessly steering the envoy's seating, expectations for the Count's daughter, and dowry terms exposes his polished, manipulative vanity.",
+              "distractorNotes": {
+                "A": "His syntax flows smoothly across enjambed couplets, and he names 'The Count your master's known munificence' deftly.",
+                "B": "Lines 48–53 directly raise the dowry and 'fair daughter's self' right before they walk downstairs.",
+                "D": "Claus of Innsbruck is the sculptor of his bronze Neptune statue, not a speechwriter."
+              }
+            },
+            {
+              "id": "elit-u8-mc04",
+              "stimulusId": "elit-u8-s1",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "How does the chilling shift in lines 45–47 ('This grew; I gave commands; / Then all smiles stopped together. There she stands / As if alive.') alter the poem's pacing and tension?",
+              "choices": [
+                "Long, lyrical clauses slow down to evoke wistful nostalgia for lost youth.",
+                "Playful banter interrupts the monologue to confirm the Duchess merely left Ferrara.",
+                "An abrupt rhyme break signals that the envoy has challenged the Duke's honor.",
+                "Clipped, stark semicolons strip away polite polish to expose cold lethality."
+              ],
+              "key": "D",
+              "rationale": "After rambling justifications, three stark, clipped clauses ('This grew; I gave commands; / Then all smiles stopped together') deliver a euphemistic confession of murder before gliding calmly back to art.",
+              "distractorNotes": {
+                "A": "These three brusque clauses are the shortest, starkest units in the poem, devoid of tender nostalgia.",
+                "B": "Stopping 'all smiles... together' paired with 'As if alive' points grimly to silencing or killing her, not casual departure.",
+                "C": "The heroic couplets continue unbroken ('commands / stands') and the envoy never speaks a word."
+              }
+            },
+            {
+              "id": "elit-u8-mc05",
+              "stimulusId": "elit-u8-s1",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "Why does Browning end the monologue (lines 54–56) with the Duke pointing out a bronze statue of 'Neptune... Taming a sea-horse' right after mentioning his next bride?",
+              "choices": [
+                "The statue proves the Duke prefers marine mythology over painted family portraits.",
+                "The sudden shift shows the Duke has forgotten his negotiation with the envoy.",
+                "The closing allusion suggests the Count's daughter loves ocean voyages.",
+                "The juxtaposition casts the Duke as a collector determined to subdue women."
+              ],
+              "key": "D",
+              "rationale": "Pivoting seamlessly from the Count's 'fair daughter' to Neptune dominating a sea-horse—'cast in bronze for me!'—frames marriage itself as possession and subjugation.",
+              "distractorNotes": {
+                "A": "Both the portrait and bronze serve the same possessive purpose: trophies proving his singular prestige.",
+                "B": "The abrupt pivot is a veiled warning to the envoy about what obedience the Duke expects from his next wife.",
+                "C": "No hint of the Count's daughter's hobbies appears; Neptune mirrors the Duke's own imperious ego."
+              }
+            },
+            {
+              "id": "elit-u8-mc06",
+              "stimulusId": "elit-u8-s1",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "Which pair of adjectives most accurately captures the Duke's tone throughout Poem 1?",
+              "choices": [
+                "Frightened yet apologetic",
+                "Urbane yet menacing",
+                "Melancholic yet forgiving",
+                "Playful yet self-deprecating"
+              ],
+              "key": "B",
+              "rationale": "Courteous phrasing ('Will't please you sit', 'Nay, we'll go / Together down, sir') wraps ruthless arrogance ('I choose / Never to stoop') and lethal command inside aristocratic polish.",
+              "distractorNotes": {
+                "A": "The Duke expresses zero fear or apology, boasting of his refusal ever to stoop.",
+                "C": "Far from forgiving her, he silenced her smiles permanently and objects to her warmth even in memory.",
+                "D": "His false modesty ('skill in speech—which I have not') masks towering pride rather than genuine humor."
+              }
+            },
+            {
+              "id": "elit-u8-mc07",
+              "stimulusId": "elit-u8-s2",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "In stanza 1 of Poem 2, how do the 'white' sun 'as though chidden of God,' the 'starving sod,' and the 'gray' ash leaves establish the poem's opening mood?",
+              "choices": [
+                "They create a drained, bloodless landscape stripping romance of all warmth.",
+                "They celebrate winter clarity as a refreshing cure for passionate conflict.",
+                "They foreshadow a joyful springtime reunion beside the same village pond.",
+                "They evoke cozy pastoral nostalgia for quiet childhood afternoon walks."
+              ],
+              "key": "A",
+              "rationale": "Bleached colors ('white', 'gray'), divine rebuke ('chidden of God'), and 'starving' earth drain color and life from the scene, embodying the death of love before a single word is spoken.",
+              "distractorNotes": {
+                "B": "The landscape feels cursed and depleted ('starving', 'God-curst'), not refreshingly restorative.",
+                "C": "Stanza 4 confirms that 'keen lessons that love deceives' have scarred the speaker permanently.",
+                "D": "Every visual detail radiates desolation and emotional chill rather than warm nostalgia."
+              }
+            },
+            {
+              "id": "elit-u8-mc08",
+              "stimulusId": "elit-u8-s2",
+              "topics": [
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY"
+              ],
+              "prompt": "In lines 9–10 of Poem 2 ('The smile on your mouth was the deadest thing / Alive enough to have strength to die'), how does Hardy's paradox illuminate the lovers' parting?",
+              "choices": [
+                "It praises the beloved's gentle effort to cheer the speaker during grief.",
+                "It captures a hollow gesture clinging just barely to life before expiring.",
+                "It suggests neither lover truly understood why they met beside the pond.",
+                "It argues that physical smiles outlast spoken bitterness after romance ends."
+              ],
+              "key": "B",
+              "rationale": "Calling a smile simultaneously 'the deadest thing' and barely 'Alive enough to have strength to die' distills agonizing finality: affection is already necrotic yet lingers long enough to perish visibly.",
+              "distractorNotes": {
+                "A": "The very next line transforms that smile into 'a grin of bitterness' like an 'ominous bird,' ruling out gentle comfort.",
+                "C": "Line 6 calls their relationship 'tedious riddles solved years ago,' showing grim exhaustion rather than mystery.",
+                "D": "Here the smile itself dies into bitterness and haunts the speaker as proof that 'love deceives.'"
+              }
+            },
+            {
+              "id": "elit-u8-mc09",
+              "stimulusId": "elit-u8-s2",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "What crucial temporal and thematic shift occurs at the opening of stanza 4 ('Since then, keen lessons that love deceives...')?",
+              "choices": [
+                "The speaker abandons winter imagery to describe a lively summer festival.",
+                "The speaker forgives the beloved and invites a fresh exchange of letters.",
+                "One bitter past afternoon expands into a lasting emblem of betrayal.",
+                "The speaker realizes his memory of the gray leaves was wholly imagined."
+              ],
+              "key": "C",
+              "rationale": "Moving from past tense ('WE stood') to enduring present consequence ('Since then... have shaped to me'), stanza 4 returns circularly to face, sun, tree, and pond as permanent icons of disillusionment.",
+              "distractorNotes": {
+                "A": "Stanza 4 explicitly reassembles the exact same bleak winter scene: 'God-curst sun', 'tree', and 'grayish leaves.'",
+                "B": "Rather than forgiving, the speaker concludes that love 'deceives, / And wrings with wrong.'",
+                "D": "Subsequent painful lessons reinforce and sharpen the memory rather than disproving it."
+              }
+            },
+            {
+              "id": "elit-u8-mc10",
+              "stimulusId": "elit-u8-s2",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA"
+              ],
+              "prompt": "Notice how line 2 calls the sun 'white, as though chidden of God' while line 15 calls it 'the God-curst sun.' What does this subtle escalation reveal?",
+              "choices": [
+                "The speaker forgot his original metaphor by the poem's concluding stanza.",
+                "A sudden winter eclipse actually darkened the sky later that same afternoon.",
+                "The speaker now blames religious doctrine rather than love for his sorrow.",
+                "Years of bitterness have hardened tentative simile into stark conviction."
+              ],
+              "key": "D",
+              "rationale": "Dropping the tentative 'as though' to declare the sun outright 'God-curst' tracks how accumulated betrayals ('Since then, keen lessons...') have calcified initial chill into bleak certainty.",
+              "distractorNotes": {
+                "A": "Echoing every stanza-1 element in stanza 4 (sun, tree, pond, gray leaves) is deliberate circular symmetry.",
+                "B": "Line 15 reflects years later ('Since then'), not a literal astronomical change on that afternoon.",
+                "C": "Line 13 explicitly identifies the source of pain as 'keen lessons that love deceives.'"
+              }
+            },
+            {
+              "id": "elit-u8-mc11",
+              "stimulusId": "elit-u8-s2",
+              "topics": [
+                "ELIT.8.COMPLEX_TONE_SPEAKER"
+              ],
+              "prompt": "In lines 5–8 of Poem 2, comparing the beloved's gaze to 'eyes that rove / Over tedious riddles solved years ago' conveys that their bond had degenerated into",
+              "choices": [
+                "numb weariness where even scorekeeping feels stale and empty",
+                "playful intellectual rivalry enlivening a quiet winter walk",
+                "passionate anger erupting unexpectedly after years of harmony",
+                "shy hesitation between two strangers meeting for the first time"
+              ],
+              "key": "A",
+              "rationale": "Even their back-and-forth argument ('On which lost the more by our love') plays out beneath 'tedious' boredom—showing an exhaustion colder and bleaker than fiery rage.",
+              "distractorNotes": {
+                "B": "'Tedious' and 'solved years ago' strip all playfulness or lively intrigue from the comparison.",
+                "C": "Rather than sudden explosive passion, their words drift dryly 'to and fro' in drained apathy.",
+                "D": "'Solved years ago' proves a long, worn-out history rather than a first meeting."
+              }
+            },
+            {
+              "id": "elit-u8-mc12",
+              "stimulusId": "elit-u8-s2",
+              "topics": [
+                "ELIT.8.COHESIVE_POETRY_ESSAYS"
+              ],
+              "prompt": "Which thesis statement best integrates form, figurative craft, and tonal complexity for an essay on Poem 2?",
+              "choices": [
+                "In 'Neutral Tones,' Thomas Hardy describes a couple breaking up beside a gray pond in winter and explains that love always hurts.",
+                "Hardy uses similes, metaphors, and stark imagery throughout his four stanzas to create a very depressing mood for the reader.",
+                "Hardy's circular structure, paradoxical imagery, and bleached landscape turn one hollow parting into a stark emblem of lasting disillusionment.",
+                "Because the speaker remembers a smile and ash leaves beside a pond, the poem shows that nature mirrors happy and sad relationships."
+              ],
+              "key": "C",
+              "rationale": "Naming exact structural and figurative craft (circular return, paradox, bleached landscape) and tying them directly to how a single parting hardens into lasting disillusionment forms a cohesive Q1 thesis.",
+              "distractorNotes": {
+                "A": "This summarizes literal situation and broad message without naming poetic craft or analytical nuance.",
+                "B": "Listing broad devices ('similes, metaphors, imagery') to produce a 'depressing mood' lacks interpretive precision.",
+                "D": "Claiming nature mirrors 'happy and sad relationships' misses the poem's relentless bleakness and circular irony."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Poetry Analysis Essay (Q1)",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Read Poem 3 carefully and write a well-organized essay in 40 minutes. Synthesize sonnet form, the octave-to-sestet shift, sound imagery, and irony into a unified interpretation.",
+          "items": [
+            {
+              "id": "elit-u8-fr1",
+              "type": "POE",
+              "stimulusId": "elit-u8-s3",
+              "topics": [
+                "ELIT.8.SHIFTS_JUXTAPOSITION_VOLTA",
+                "ELIT.8.IRONY_PARADOX_AMBIGUITY",
+                "ELIT.8.COMPLEX_TONE_SPEAKER",
+                "ELIT.8.COHESIVE_POETRY_ESSAYS"
+              ],
+              "prompt": "In Poem 3 above, Wilfred Owen's First World War sonnet 'Anthem for Doomed Youth' (published 1920), the speaker asks what funeral rites attend young soldiers killed on the battlefield.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Write an essay analyzing how Owen uses sonnet structure, juxtaposition, auditory and visual imagery, and irony to convey the speaker's complex attitude toward war and mourning.",
+                  "points": 6,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Row A — Thesis (1 pt): Advances a defensible claim analyzing how Owen uses the Petrarchan octave-sestet turn, savage sound imagery, ironic liturgical metaphors, and hushed domestic imagery to condemn mechanized slaughter while honoring private human grief."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B1 — General Evidence & Summary (1 of 4): States generally that Owen criticizes war and feels sad for soldiers while paraphrasing lines with sparse craft analysis."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B2 — Specific Details with Partial Commentary (2 of 4): Cites concrete phrases ('die as cattle', 'stuttering rifles' rapid rattle', 'holy glimmers', 'drawing-down of blinds') with uneven commentary that treats the poem's tone as uniformly angry."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B3 — Clear Line of Reasoning & Analysis (3 of 4): Explains clearly how the pivotal shift at line 9 transforms bitter battlefield cacophony into tender private mourning, building a cohesive line of reasoning."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row B4 — Uniform, Cohesive Craft-to-Meaning Analysis (4 of 4): Synthesizes form (hybrid Petrarchan/Shakespearean sonnet), acoustics (harsh alliteration vs. soft sibilance/long vowels), and paradoxical liturgical imagery seamlessly throughout."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Row C — Sophistication (1 pt): Illuminates the poem's productive tension—showing how Owen strips away hollow civic/religious 'mockeries' not to reject reverence altogether, but to consecrate ordinary human sorrow ('tenderness of patient minds') as the only authentic 'anthem' worthy of the dead."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Splitting a traditional sonnet across a stark volta from deafening battlefield noise to hushed domestic grief, Wilfred Owen uses savage auditory imagery, ironic church metaphors, and tender visual parallels in 'Anthem for Doomed Youth' to reject hollow institutional rituals as 'mockeries' while elevating quiet, personal mourning into the only honest tribute to slaughtered youth.\n\nModel Analytical Outline:\n1. Savage Dehumanization and Ironic Liturgy (Octave, Lines 1–8): Opening with a blunt rhetorical question—'What passing-bells for these who die as cattle?'—Owen pairs sacred funeral bells with slaughterhouse imagery, exposing how industrial war erases individual dignity. In lines 2–7, battlefield weapons grotesquely usurp church rites: guns supply 'monstrous anger,' 'stuttering rifles' rapid rattle' mimics hurried prayers ('patter out their hasty orisons') through harsh plosive alliteration, and artillery shells become 'shrill, demented choirs.' Dismissing formal ceremonies as 'mockeries,' the speaker leaves only distant 'bugles calling for them from sad shires' to bridge front line and home.\n2. The Volta from Public Noise to Private Reverence (Sestet, Lines 9–14): Line 9 poses a parallel question ('What candles may be held to speed them all?'), yet its tone pivots abruptly from caustic anger to aching tenderness. Replacing church altar tapers with 'the holy glimmers of goodbyes' shining in dying boys' eyes—and funeral palls and flowers with 'The pallor of girls' brows' and 'the tenderness of patient minds'—Owen softens both sound and tempo with long vowels and hushed sibilance.\n3. Quiet Finality and Complex Meaning (Closing Line): The haunting final line—'And each slow dusk a drawing-down of blinds'—replaces pompous war memorials with an intimate household custom of bereavement that repeats every single evening. Rather than offering patriotic consolation, the sonnet preserves an enduring tension: bitter outrage at mechanized waste paired with austere reverence for private love.",
+                  "steps": [
+                    "Check Row A: Does your thesis unite BOTH sides of the speaker's attitude (bitter condemnation of mechanical war/hollow rituals AND hushed reverence for private grief) through specific poetic choices?",
+                    "Check Volta Analysis: Did you explicitly contrast the octave's harsh sound/ironic church imagery against the sestet's quiet visual/domestic mourning?",
+                    "Check Acoustic & Diction Craft: Did you unpack specific sonic effects ('stuttering rifles' rapid rattle' vs. 'each slow dusk a drawing-down of blinds') rather than writing 'Owen uses imagery'?",
+                    "Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

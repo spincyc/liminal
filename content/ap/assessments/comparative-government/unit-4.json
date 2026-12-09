@@ -1,0 +1,552 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "comparative-government",
+  "id": "unit-4",
+  "kind": "unit-test",
+  "unitId": "u4",
+  "title": "Unit 4 test: Party and Electoral Systems and Citizen Organizations",
+  "author": "cgov-units-author",
+  "directions": "This Unit 4 practice test contains 15 multiple-choice questions (18 minutes) and 2 free-response questions—1 Quantitative Analysis (5 points, 20 minutes) and 1 Comparative Analysis (5 points, 20 minutes)—for 58 minutes total. No calculator is permitted. Record raw points only; they are practice tallies, not AP® scores. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "cgov-u4-f1",
+      "alt": "Grouped bar chart of an original practice 650-seat SMD plurality election comparing National Vote Share (%) and Lower-House Seat Share (%) across five groups: Party A (Plurality) 36% vote and 60% seats, Party B (Runner-up) 24% vote and 20% seats, Party C (Dispersed) 16% vote and 3% seats, Party D (Targeted) 14% vote and 11% seats, and Regional Parties 10% vote and 6% seats.",
+      "caption": "Original Practice Election Dataset: Vote share versus lower-house seat share under UK-style SMD plurality."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "cgov-u4-s1",
+      "title": "Selected Electoral Rules across Core Countries",
+      "text": "| Country | National Election Feature | Seat / Threshold Mechanics |\n| --- | --- | --- |\n| United Kingdom | House of Commons (650 seats) | 100% single-member district (SMD) plurality (first-past-the-post) |\n| Mexico | Chamber of Deputies (500 seats) | Mixed-member: 300 SMD plurality + 200 proportional representation (5 regional lists); gender parity rules |\n| Nigeria | Presidential Election | National plurality PLUS at least 25% of votes in at least two-thirds (24) of the 36 states |\n| Russia | State Duma (450 seats) | Mixed-member parallel (since 2016): 225 SMD plurality + 225 national PR (5% threshold) |"
+    },
+    {
+      "id": "cgov-u4-s2",
+      "title": "Scholarly Excerpt: Pluralism and State Corporatism",
+      "text": "Governments structure the relationship between organized social interests and policymakers in sharply contrasting ways. In pluralist systems, multiple voluntary interest groups—representing business, labor, consumers, and advocacy causes—form autonomously without state charters and compete openly to influence legislators and agencies. In state-corporatist systems, the state licenses and supervises a single sanctioned umbrella federation for each major economic sector, granting privileged consultation to state-backed peak organizations while restricting independent rivals from mobilizing."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "cgov-u4-mc01",
+              "prompt": "Based on the institutional table, what percentage of seats in Mexico's 500-seat Chamber of Deputies is allocated through proportional representation (PR) party lists?",
+              "choices": [
+                "40%",
+                "50%",
+                "60%",
+                "75%"
+              ],
+              "key": "A",
+              "rationale": "Mexico's Chamber of Deputies allocates 200 of 500 seats via regional proportional representation lists, which equals 200 / 500 = 40%.",
+              "distractorNotes": {
+                "B": "Matches Russia's 50%-50% State Duma split (225 SMD / 225 PR) rather than Mexico's 300 SMD / 200 PR split.",
+                "C": "Reports the SMD plurality share (300 / 500 = 60%) rather than the proportional-representation share.",
+                "D": "Overstates the PR share by dividing 300 by 400 rather than dividing 200 PR seats by 500 total seats."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ],
+              "stimulusId": "cgov-u4-s1"
+            },
+            {
+              "id": "cgov-u4-mc02",
+              "prompt": "According to the table, what is the primary political purpose of Nigeria's requirement that a winning presidential candidate capture at least 25% of the vote in two-thirds (24) of the 36 states?",
+              "choices": [
+                "To guarantee that minor single-region parties win proportional seats in the federal cabinet.",
+                "To compel presidential candidates to build cross-regional, multiethnic national coalitions.",
+                "To transfer presidential selection from direct popular voting to indirect state-governor caucuses.",
+                "To ensure that incumbent presidents automatically win reelection without facing runoff contests."
+              ],
+              "key": "B",
+              "rationale": "By requiring both a national plurality and at least 25% support in 24 of 36 states, Nigeria's rule prevents a candidate from winning solely by mobilizing one populous ethnic or religious region.",
+              "distractorNotes": {
+                "A": "The 25%-in-24-states threshold applies to winning the presidency directly, penalizing narrowly regional candidates.",
+                "C": "Nigerian voters directly elect the president; the geographic-distribution rule sets a nationwide breadth condition.",
+                "D": "The rule makes winning on the first ballot harder for regionally narrow incumbents and triggers runoffs if unmet."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.3.SOCIAL_CLEAVAGES_IDENTITY"
+              ],
+              "stimulusId": "cgov-u4-s1"
+            },
+            {
+              "id": "cgov-u4-mc03",
+              "prompt": "Comparing Mexico's Chamber of Deputies and the United Kingdom's House of Commons in the table, which institutional outcome is most directly produced by Mexico's 200 proportional-representation seats?",
+              "choices": [
+                "Smaller national parties gain legislative seats even when they win few single-member districts.",
+                "Proportional lists eliminate all local constituency links by abolishing single-member districts.",
+                "Gender parity quotas prevent any political party from nominating male candidates in regional districts.",
+                "The winning party automatically receives a supermajority regardless of its national vote total."
+              ],
+              "key": "A",
+              "rationale": "In a mixed-member legislature, the proportional tier enables smaller parties with dispersed national support to secure representation that pure SMD plurality rules (as in the UK) tend to squeeze out.",
+              "distractorNotes": {
+                "B": "Mexico retains 300 single-member districts alongside its 200 PR seats in a mixed-member system.",
+                "C": "Parity rules require balanced gender representation across party lists and candidacies, not excluding men.",
+                "D": "Mexico's constitutional overrepresentation cap restricts a single party from exceeding a set seat ceiling relative to votes."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ],
+              "stimulusId": "cgov-u4-s1"
+            },
+            {
+              "id": "cgov-u4-mc04",
+              "prompt": "According to the passage, how does state corporatism differ from pluralist interest-group competition?",
+              "choices": [
+                "Pluralism assigns one state-chartered monopoly federation to represent every economic sector in parliament.",
+                "State corporatism bans all business and labor associations from interacting with executive ministries.",
+                "State corporatism channels representation through state-licensed peak groups, limiting rivals.",
+                "Pluralism operates exclusively inside single-party authoritarian regimes with state-owned enterprises."
+              ],
+              "key": "C",
+              "rationale": "Under state corporatism, the government charters and supervises sanctioned umbrella associations to manage social demands, whereas pluralism lets independent groups form and compete freely.",
+              "distractorNotes": {
+                "A": "State-chartered monopoly federations define corporatism; pluralism features multiple competing, self-organized groups.",
+                "B": "Corporatist states actively integrate sanctioned peak associations into policy consultation while restricting unauthorized rivals.",
+                "D": "Pluralism requires political freedoms and autonomous association characteristic of democracies like the UK."
+              },
+              "topics": [
+                "CGOV.4.PLURALISM_CORPORATISM"
+              ],
+              "stimulusId": "cgov-u4-s2"
+            },
+            {
+              "id": "cgov-u4-mc05",
+              "prompt": "Which historical or contemporary example among the six core countries best illustrates state corporatism as defined in the passage?",
+              "choices": [
+                "Independent British environmental, consumer, and business groups competing openly to lobby MPs.",
+                "China's All-China Federation of Trade Unions (ACFTU) serving as the sole legal national union body.",
+                "Nigeria's decentralized ethnic and religious associations organizing independently across 36 states.",
+                "Mexico's post-2000 multiparty electoral commission certifying opposition presidential victories."
+              ],
+              "key": "B",
+              "rationale": "The ACFTU is a classic state-corporatist peak organization supervised by the CCP that preempts independent national trade unions (parallel to Mexico's historical PRI union federations).",
+              "distractorNotes": {
+                "A": "Open multi-group lobbying competition in the United Kingdom is a textbook example of pluralism.",
+                "C": "Nigeria's diverse voluntary associations operate outside a single state-chartered corporatist federation.",
+                "D": "Independent electoral certification reflects democratization away from the PRI's earlier corporatist control."
+              },
+              "topics": [
+                "CGOV.4.PLURALISM_CORPORATISM",
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS"
+              ],
+              "stimulusId": "cgov-u4-s2"
+            },
+            {
+              "id": "cgov-u4-mc06",
+              "prompt": "According to Duverger's Law, why does the United Kingdom's first-past-the-post single-member district system foster two-party dominance at the national level while allowing strong regional parties?",
+              "choices": [
+                "The House of Lords appoints regional MPs whenever national parties fail to win an absolute majority.",
+                "British electoral law restricts ballot access to two registered parties in every parliamentary constituency.",
+                "A 15 percent nationwide proportional threshold disqualifies third parties from holding Commons seats.",
+                "Winner-take-all rules hurt dispersed rivals while rewarding concentrated regional parties."
+              ],
+              "key": "D",
+              "rationale": "SMD plurality encourages strategic voting toward two leading national contenders (Labour and Conservative) yet still awards seats to parties whose votes are concentrated in specific regions (such as the SNP in Scotland).",
+              "distractorNotes": {
+                "A": "All 650 House of Commons seats are filled by direct constituency elections, never appointed by the Lords.",
+                "B": "Multiple parties freely contest UK constituencies; the two-party pressure stems from electoral incentives, not legal bans.",
+                "C": "The UK does not use proportional representation or a national vote threshold for the House of Commons."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc07",
+              "prompt": "How did Russia's 2016 return to a mixed-member parallel system (225 SMD + 225 PR with a 5% threshold) for the State Duma affect party competition?",
+              "choices": [
+                "Lowering the threshold eliminated all 'systemic opposition' parties from sitting in the State Duma.",
+                "Switching to a mixed system removed United Russia from power and produced a multiparty coalition cabinet.",
+                "Restoring single-member districts boosted United Russia's seat majority by leveraging local incumbency.",
+                "The mixed-member reform transferred authority to nominate prime ministers away from the presidency."
+              ],
+              "key": "C",
+              "rationale": "Because United Russia commands superior administrative resources and local name recognition, reintroducing 225 single-member districts enabled it to win a disproportionate supermajority of Duma seats.",
+              "distractorNotes": {
+                "A": "Systemic opposition parties (such as the CPRF and LDPR) continued winning seats via the 5% PR tier.",
+                "B": "United Russia expanded its parliamentary majority by sweeping the vast majority of the 225 single-member districts.",
+                "D": "Presidential dominance over executive appointments remained intact regardless of the Duma's electoral formula."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc08",
+              "prompt": "Why does Iran lack durable, institutionalized mass political parties despite holding regular parliamentary and presidential elections?",
+              "choices": [
+                "Voters elect only local city councils and never cast direct ballots for national executive officials.",
+                "Iran's Constitution mandates a single legal Communist Party modeled on China's Politburo structure.",
+                "All 290 Majles seats are filled by hereditary regional monarchs rather than popular campaigns.",
+                "Guardian Council vetting and clerical supremacy favor fluid factions over autonomous parties."
+              ],
+              "key": "D",
+              "rationale": "In Iran, Guardian Council disqualifications, restrictions on organized opposition, and supreme clerical authority discourage permanent mass parties, yielding shifting conservative/principlist and reformist coalitions instead.",
+              "distractorNotes": {
+                "A": "Iranian citizens cast direct popular ballots for both the President and Majles deputies.",
+                "B": "Iran does not have a single ruling mass party; politics revolves around competing conservative and reformist factions.",
+                "C": "Majles deputies are directly elected by voters from Guardian-Council-vetted candidate lists."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc09",
+              "prompt": "Which transformation best describes the evolution of Mexico's party system from the late twentieth century to the 2020s?",
+              "choices": [
+                "From proportional multiparty coalitions under military rule to a two-party parliamentary cabinet system.",
+                "From a rigid British-style two-party monarchy to a formal single-party constitutional ban on opposition.",
+                "From 71 years of PRI dominance to competitive multiparty alternation and recent Morena dominance.",
+                "From decentralized regional factions without national parties to clerical vetting of presidential candidates."
+              ],
+              "key": "C",
+              "rationale": "Mexico ended 71 years of PRI dominance in 2000, experienced competitive alternation among PAN, PRI, and PRD, and subsequently saw Morena emerge as the leading governing force winning the 2018 and 2024 presidencies.",
+              "distractorNotes": {
+                "A": "Mexico remained a civilian presidential republic throughout both the PRI era and the post-2000 multiparty era.",
+                "B": "Mexico transitioned away from PRI dominance into competitive multiparty elections with multiple legal parties.",
+                "D": "Mexico has institutionalized national parties (PRI, PAN, Morena) and a secular electoral institute (INE), not clerical vetting."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc10",
+              "prompt": "What role do 'systemic opposition' parties (such as the Communist Party of the Russian Federation and LDPR) play in Russia's State Duma?",
+              "choices": [
+                "They operate strictly underground as banned rebel armies refusing to register candidates on ballots.",
+                "They regularly form parliamentary coalitions that dismiss the president and redirect foreign security policy.",
+                "They contest managed elections and voice bounded policy critiques without challenging Kremlin core authority.",
+                "They appoint half of the Federation Council and hold statutory veto power over presidential decrees."
+              ],
+              "key": "C",
+              "rationale": "Systemic opposition parties provide a controlled outlet for nationalist or economic discontent and lend procedural legitimacy to Duma elections while remaining loyal to the overarching regime.",
+              "distractorNotes": {
+                "A": "Non-systemic opposition faces bans and exclusion; systemic opposition parties are legally registered and hold Duma seats.",
+                "B": "Systemic opposition parties hold a minority of seats and broadly back core Kremlin security and constitutional lines.",
+                "D": "Neither opposition parties nor the Duma exercise veto power over the presidency's strategic security agenda."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc11",
+              "prompt": "How does Nigeria's legal requirement that political parties maintain national headquarters in Abuja and executive offices in at least two-thirds of states shape its party system?",
+              "choices": [
+                "It encourages broad multiethnic 'catch-all' parties like the APC and PDP rather than narrow ethnic parties.",
+                "It legally restricts Nigeria to a single ruling party supervised by military commanders.",
+                "It guarantees proportional parliamentary seats to every state-level ethnic separatist movement.",
+                "It prohibits Nigerian parties from nominating vice-presidential candidates from a different region."
+              ],
+              "key": "A",
+              "rationale": "Combined with the 25%-in-24-states presidential rule, national party-registration requirements push Nigerian parties to operate as cross-regional catch-all coalitions rather than purely ethnic factions.",
+              "distractorNotes": {
+                "B": "Nigeria has competitive multiparty politics with peaceful alternation between the PDP and APC since 1999.",
+                "C": "National registration rules actively discourage purely ethnic or separatist parties from gaining ballot access.",
+                "D": "Parties routinely balance presidential and vice-presidential tickets across north-south regional lines."
+              },
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION",
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc12",
+              "prompt": "Which term describes the Nigerian pattern in which state officials distribute public contracts, jobs, and oil revenues through personal patronage networks in exchange for political loyalty?",
+              "choices": [
+                "Pluralist interest aggregation",
+                "Democratic centralism",
+                "Parliamentary collective responsibility",
+                "Prebendalism (patron-clientelism)"
+              ],
+              "key": "D",
+              "rationale": "Prebendalism—an intense form of patron-clientelism widely studied in Nigeria—treats public offices as personal sources of revenue distributed to ethnic, regional, or political clients.",
+              "distractorNotes": {
+                "A": "Pluralism refers to transparent, autonomous interest-group competition rather than personal appropriation of public offices.",
+                "B": "Democratic centralism is the Leninist party discipline rule requiring lower CCP organs to obey higher party decisions.",
+                "C": "Collective cabinet responsibility requires UK ministers to publicly back Cabinet policy or resign."
+              },
+              "topics": [
+                "CGOV.4.PLURALISM_CORPORATISM",
+                "CGOV.2.BUREAUCRACY_MILITARY_STATE_CAPACITY"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc13",
+              "prompt": "How do grassroots social movements such as Nigeria's #EndSARS demonstrations or Mexico's feminist anti-violence marches differ from formal political parties?",
+              "choices": [
+                "Social movements exist solely to distribute state-corporatist welfare subsidies to party loyalists.",
+                "Social movements are constitutionally required to hold legislative seats before organizing public marches.",
+                "Social movements never use digital media or street protests to influence national policy agendas.",
+                "Social movements mobilize outside ballots to press specific causes without contesting offices directly."
+              ],
+              "key": "D",
+              "rationale": "Unlike political parties—which nominate candidates to win and exercise governing offices—social movements are decentralized collective efforts seeking policy, legal, or cultural change from outside office.",
+              "distractorNotes": {
+                "A": "State-corporatist welfare distribution is a top-down state channel, unlike bottom-up grassroots social movements.",
+                "B": "Social movements operate primarily outside formal legislatures and electoral party rosters.",
+                "C": "Digital mobilization and public protest are signature tools of contemporary social movements."
+              },
+              "topics": [
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc14",
+              "prompt": "In the United Kingdom, which pair accurately represents the classic pluralist interest-group competition between major business and labor organizations?",
+              "choices": [
+                "The Politburo Standing Committee and the All-China Federation of Trade Unions",
+                "The Confederation of British Industry (CBI) and the Trades Union Congress (TUC)",
+                "The Guardian Council and the Assembly of Experts",
+                "PEMEX and the Institutional Revolutionary Party camarillas"
+              ],
+              "key": "B",
+              "rationale": "In the UK's pluralist arena, the Confederation of British Industry (business umbrella) and the Trades Union Congress (labor umbrella) lobby independently alongside hundreds of other advocacy groups.",
+              "distractorNotes": {
+                "A": "Both are Chinese party-state and state-corporatist institutions, not British pluralist interest groups.",
+                "C": "Both are unelected or vetted clerical constitutional bodies in the Islamic Republic of Iran.",
+                "D": "PEMEX is Mexico's state oil enterprise and camarillas were PRI patron-client networks."
+              },
+              "topics": [
+                "CGOV.4.PLURALISM_CORPORATISM",
+                "CGOV.4.SOCIAL_MOVEMENTS_INTEREST_GROUPS"
+              ]
+            },
+            {
+              "id": "cgov-u4-mc15",
+              "prompt": "How did gender quotas introduced in Mexico's electoral laws reshape legislative representation between 2005 and 2025?",
+              "choices": [
+                "Voluntary guidelines failed to raise women's legislative representation above ten percent nationwide.",
+                "Mandatory candidate parity lifted women's share in the Chamber of Deputies to roughly half of all seats.",
+                "Gender quotas replaced direct single-member district voting with appointed judicial panels.",
+                "Quotas applied solely to the presidency, requiring alternating male and female chief executives."
+              ],
+              "key": "B",
+              "rationale": "Enforceable gender-parity rules requiring parties to nominate equal numbers of women and men transformed Mexico's Congress into one of the world's most gender-balanced legislatures (~50%).",
+              "distractorNotes": {
+                "A": "Mexico's enforceable statutory and constitutional gender-parity mandates made it a global leader near 50% parity.",
+                "C": "Mexico preserved its mixed-member 300 SMD / 200 PR system while enforcing gender parity across nominations.",
+                "D": "Parity mandates governed legislative, local, and party-list candidacies rather than alternating presidential gender by rule."
+              },
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 40,
+          "calculator": "none",
+          "directions": "Answer Question 1 (Quantitative Analysis, 5 points, ~20 min) and Question 2 (Comparative Analysis, 5 points, ~20 min) in clearly labeled subparts. Conceptual Analysis, Quantitative Analysis, Comparative Analysis, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "cgov-u4-fr1",
+              "type": "QA",
+              "topics": [
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES",
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION",
+                "CGOV.1.EMPIRICAL_NORMATIVE_DATA"
+              ],
+              "prompt": "Refer to the grouped bar chart showing National Vote Share (%) versus Lower-House Seat Share (%) in an original UK-style 650-seat Single-Member District (SMD) plurality practice election to answer parts (a)–(e).",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify the party that received the largest seat bonus (seat share exceeding vote share) and the party that suffered the largest seat penalty (seat share below vote share).",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Correctly identifies Party A as receiving the largest seat bonus (60% of seats on 36% of votes) AND Party C as suffering the largest seat penalty (3% of seats on 16% of votes)."
+                    }
+                  ],
+                  "answer": "Party A received the largest seat bonus (60% of seats from 36% of the national vote), while Party C suffered the largest seat penalty (only 3% of seats from 16% of the vote).",
+                  "steps": [
+                    "Compare seat share minus vote share for every group: Party A +24, Party B −4, Party C −13, Party D −3, Regional −4."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Calculate BOTH the exact percentage-point seat bonus for Party A AND the exact number of seats Party A won out of the 650-seat chamber.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately calculates Party A's seat bonus = 60% − 36% = +24 percentage points AND exact seats = 0.60 × 650 = 390 seats."
+                    }
+                  ],
+                  "answer": "Party A's seat bonus is 60% − 36% = +24 percentage points. Out of 650 seats, 60% equals 0.60 × 650 = 390 seats.",
+                  "steps": [
+                    "Subtract 60 − 36 = 24 percentage points, and multiply 0.60 × 650 = 390 seats."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain why Party D (14% national vote, 11% seat share) captured nearly four times the seat share of Party C (16% national vote, 3% seat share) despite winning a smaller total national vote.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains accurately that under SMD plurality rules, geographic concentration matters decisively: Party D concentrated its 14% vote in targeted constituencies where it finished first, whereas Party C's 16% vote was spread thinly across many districts where it finished second or third and won zero seats."
+                    }
+                  ],
+                  "answer": "Under winner-take-all SMD plurality, finishing second or third nationwide yields zero seats. Party C's 16% vote was dispersed evenly across constituencies (winning few pluralities), whereas Party D concentrated its 14% vote geographically in targeted districts where it could finish first—much like the Liberal Democrats or regional SNP in the United Kingdom.",
+                  "steps": [
+                    "Contrast geographically dispersed votes (wasted under SMD) with geographically concentrated votes winning district pluralities."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Describe how replacing this SMD plurality system with a purely proportional representation (PR) system would likely change BOTH Party A's legislative majority AND the government-formation process in a parliamentary system.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Describes clearly that under pure PR, Party A would drop from a 60% majority (390 seats) down to roughly 36% of seats (losing its single-party majority), requiring Party A or rival parties to negotiate a multiparty coalition government to command parliamentary confidence."
+                    }
+                  ],
+                  "answer": "Under pure proportional representation, Party A's seat share would fall from 60% to roughly 36%—stripping it of a single-party majority. In a parliamentary system, no party would hold over 50% of seats, forcing Party A (or an alternative bloc) to negotiate a multiparty coalition cabinet to survive confidence votes.",
+                  "steps": [
+                    "Show loss of single-party majority (60% → ~36%) and connect directly to coalition bargaining."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain one political advantage AND one democratic drawback of the SMD plurality seat-translation pattern illustrated in the chart.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains one clear advantage (e.g., manufactures decisive single-party majorities for clear accountability/swift policy enactment, or preserves direct local constituency representation) AND one clear drawback (e.g., severe disproportionality/wasted votes marginalizing smaller national parties like Party C, or a party governing with 60% of seats despite 64% of voters choosing other parties)."
+                    }
+                  ],
+                  "answer": "Advantage: SMD plurality manufactures a decisive single-party majority (60% of seats) that enables cohesive policymaking and clear voter accountability for the governing party. Drawback: It produces sharp disproportionality—64% of voters cast ballots for other parties, and Party C's 16% electorate is severely underrepresented at 3% of seats.",
+                  "steps": [
+                    "Pair one genuine governance advantage (majority stability/clear accountability) with one genuine representation drawback (disproportionality/wasted votes)."
+                  ]
+                }
+              ],
+              "figureIds": [
+                "cgov-u4-f1"
+              ]
+            },
+            {
+              "id": "cgov-u4-fr2",
+              "type": "COMP",
+              "topics": [
+                "CGOV.4.PARTY_SYSTEMS_COMPETITION",
+                "CGOV.4.PLURALISM_CORPORATISM",
+                "CGOV.4.ELECTORAL_SYSTEMS_RULES"
+              ],
+              "prompt": "Party systems and state-society linkage networks shape how effectively citizens can organize independent political opposition. Compare party competition and interest-group relations in Mexico and Russia.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Define a dominant-party system.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Defines a dominant-party system as a multiparty system in which multiple parties legally exist and contest elections, but one party repeatedly wins governing majorities over an extended period (whether via electoral popularity, patronage, or unequal institutional advantages)."
+                    }
+                  ],
+                  "answer": "A dominant-party system is a political system in which multiple parties are legally permitted to compete in elections, yet a single party consistently dominates executive and legislative power across consecutive electoral cycles.",
+                  "steps": [
+                    "Distinguish dominant-party (legal rival parties exist, one party keeps winning) from single-party systems (rivals banned)."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Describe how Mexico's party system and interest-group relations transformed after 2000.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Mexico's shift from 71-year PRI dominant-party state corporatism (patronage camarillas and state-linked unions) to competitive multiparty alternation among PAN, PRI, and Morena alongside more autonomous civil-society and interest groups (while noting Morena's recent electoral dominance and ongoing debates over institutional checks)."
+                    }
+                  ],
+                  "answer": "Mexico moved away from seven decades of PRI dominant-party state corporatism—where state-chartered labor and peasant federations exchanged loyalty for patronage—into competitive multiparty elections with peaceful presidential alternation across PAN, PRI, and Morena, accompanied by wider pluralist advocacy from independent NGOs and business groups.",
+                  "steps": [
+                    "Contrast historical PRI corporatism with post-2000 multiparty alternation (PAN, PRI, Morena) and broader interest-group autonomy."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Describe how Russia's party system and interest-group environment operate under United Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Accurately describes Russia's dominant-party authoritarian framework centered on United Russia (backed by presidential administrative resources and state media), bounded 'systemic opposition' parties in the State Duma, registration/legal barriers excluding non-systemic rivals, and 'foreign agent' laws constraining independent interest groups."
+                    }
+                  ],
+                  "answer": "In Russia, United Russia operates as a dominant 'party of power' closely tied to the presidency and state media, winning commanding Duma majorities alongside compliant 'systemic opposition' parties (such as the CPRF and LDPR). Meanwhile, strict registration rules, candidate disqualifications, and 'foreign agent' statutes severely restrict independent opposition parties and autonomous interest groups.",
+                  "steps": [
+                    "Name United Russia, systemic vs. non-systemic opposition, and legal/media barriers on independent associations."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Explain one direct similarity OR one direct difference between electoral and party competition in Mexico and Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States an explicit direct comparison: e.g., DIFFERENCE—both use mixed-member lower-house ballots (Mexico 300 SMD/200 PR; Russia 225 SMD/225 PR), yet Mexico's elections feature competitive opposition parties capable of winning the presidency and alternating power, whereas Russia's elections exclude serious presidential challengers and perpetuate executive-backed United Russia dominance; OR SIMILARITY—both countries use mixed SMD/PR lower chambers and have experienced periods where one dominant party leveraged state patronage and executive popularity."
+                    }
+                  ],
+                  "answer": "Although both Mexico's Chamber of Deputies (300 SMD, 200 PR) and Russia's State Duma (225 SMD, 225 PR) employ mixed-member electoral rules, competition differs sharply in practice: Mexico has achieved genuine multiparty presidential alternation across rival parties (PRI, PAN, Morena) overseen by an electoral institute, whereas Russia restricts non-systemic opposition and uses state media and administrative barriers to preserve unbroken executive-aligned dominance.",
+                  "steps": [
+                    "Use explicit comparative framing linking both countries directly on one concrete dimension."
+                  ]
+                },
+                {
+                  "label": "e",
+                  "prompt": "Explain how this institutional difference affects citizen representation or political legitimacy in either Mexico or Russia.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete consequence for representation or legitimacy in the chosen country—e.g., in Mexico, competitive alternation gives dissatisfied voters a peaceful electoral channel to oust ruling parties (though clientelism and executive centralization remain contested); OR in Russia, excluding authentic opposition depresses genuine political choice and pushes dissent outside formal party channels."
+                    }
+                  ],
+                  "answer": "In Mexico, competitive multiparty alternation allows dissatisfied voters to replace incumbent parties peacefully at the ballot box—shifting from PRI to PAN, back to PRI, and then to Morena—strengthening procedural electoral legitimacy even amid heated policy disputes.",
+                  "steps": [
+                    "Link the electoral/party contrast directly to representation or legitimacy outcomes in one named country."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-history",
+  "id": "review-u6",
+  "kind": "unit-review",
+  "unitId": "u6",
+  "title": "Unit 6 review: Period 6: 1865–1898",
+  "author": "ush-review-author",
+  "summary": "Retrieval-first review of Period 6 (1865–1898): transcontinental expansion and Dawes Act assimilation, industrial trusts and labor conflict, New Immigration and urban machines/settlement houses, the New South and Plessy v. Ferguson, and Populist agrarian revolt.",
+  "minutes": 50,
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Answer these four Unit 6 cold-recall checks from memory before looking at the summary table below. Every missed check points directly to the section you should review."
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u6-c1",
+          "see": "what-to-know",
+          "prompt": "Explain how the federal government combined military force, ecological disruption, and the 1887 Dawes Severalty Act to dismantle Plains Indigenous sovereignty between 1865 and 1890.",
+          "hint": "Railroads + commercial bison slaughter + Plains wars/Wounded Knee (1890) + Dawes land allotments + Carlisle boarding schools.",
+          "answer": "Federal rail land grants poured settlers and commercial hunters onto the Plains, decimating bison herds while U.S. Army campaigns confined tribes to reservations (culminating in the 1890 Wounded Knee Massacre). Congress then passed the Dawes Act (1887) breaking communal reservations into 160-acre individual plots—selling roughly two-thirds of tribal lands as 'surplus'—alongside off-reservation boarding schools like Carlisle forcing cultural assimilation.",
+          "steps": [
+            "Pair military/ecological destruction with statutory assimilation.",
+            "Explain the land-loss effect of the Dawes Act."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u6-c2",
+          "see": "what-to-know",
+          "prompt": "Distinguish vertical integration (Andrew Carnegie) from horizontal integration (John D. Rockefeller) and contrast the Knights of Labor with the American Federation of Labor (AFL).",
+          "hint": "Supply-chain control vs. buying competing refiners; inclusive utopian union vs. skilled 'bread-and-butter' craft unions.",
+          "answer": "Carnegie used vertical integration—owning iron mines, ships, railways, and Bessemer steel mills—whereas Rockefeller used horizontal integration, buying out or undercutting rival oil refiners into the Standard Oil Trust. The Knights of Labor welcomed unskilled, female, and Black workers behind broad reform before fading after the 1886 Haymarket Riot; Samuel Gompers's AFL organized skilled white male craft unions focused practically on wages, hours, and workplace safety.",
+          "steps": [
+            "Define both corporate consolidation methods cleanly.",
+            "Contrast both labor federations' membership and tactics."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u6-c3",
+          "see": "traps-and-models",
+          "prompt": "Compare how urban political machines (Tammany Hall), settlement houses (Jane Addams's Hull House), and nativists (Chinese Exclusion Act 1882) each responded to Gilded Age immigration.",
+          "hint": "Patronage votes vs. neighborhood civic reform vs. legal racial/ethnic exclusion.",
+          "answer": "Machines like Tammany Hall traded immediate jobs, coal, and legal favors for loyal immigrant votes while skimming city contracts. Settlement houses like Hull House provided classes, childcare, and sanitation advocacy while respecting immigrant cultures. Nativists blamed newcomers for wage drops and cultural threats, winning the 1882 Chinese Exclusion Act and lobbying for literacy restrictions.",
+          "steps": [
+            "Cover all three distinct urban responses cleanly.",
+            "Name concrete institutions or statutes."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u6-c4",
+          "see": "what-to-know",
+          "prompt": "List four specific demands of the 1892 Populist Omaha Platform and explain why Populist-Democratic nominee William Jennings Bryan lost the 1896 election.",
+          "hint": "Free silver (16:1), graduated income tax, direct Senate election, rail ownership/regulation; urban workers feared inflation.",
+          "answer": "Omaha Platform demands: free coinage of silver (16:1) to inflate farm prices and ease debt, a graduated income tax, direct popular election of U.S. senators, government ownership/regulation of railroads, secret ballot, and 8-hour workdays. In 1896, Republican William McKinley outspent Bryan heavily and persuaded northern urban factory workers that silver inflation would raise grocery costs and threaten industrial jobs.",
+          "steps": [
+            "Name four concrete 1892 Populist planks.",
+            "Explain why urban industrial voters favored McKinley over Bryan in 1896."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 6 checks",
+      "blocks": [
+        {
+          "type": "check",
+          "id": "ush-review-u6-c5",
+          "see": "worked-examples",
+          "prompt": "Compare the strategies of Booker T. Washington, Ida B. Wells, and W. E. B. Du Bois for confronting Jim Crow segregation and violence during the 1890s–1900s.",
+          "hint": "Vocational accommodation (Atlanta Compromise) vs. antilynching journalism/boycotts vs. immediate civil/voting equality (NAACP).",
+          "answer": "In his 1895 Atlanta Compromise, Booker T. Washington urged Black Southerners to focus on vocational training and economic self-help while temporarily deferring demands for social integration. Ida B. Wells exposed lynching as economic terrorism via investigative journalism and boycotts, while W. E. B. Du Bois demanded immediate political rights, liberal higher education, and federal litigation (co-founding the NAACP in 1909).",
+          "steps": [
+            "Give each leader's distinct method clearly.",
+            "Anchor all three to the 1890s Jim Crow/Plessy context."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "ush-review-u6-c6",
+          "see": "traps-and-models",
+          "prompt": "Explain why Gilded Age federal statutes like the Interstate Commerce Act (1887) and Sherman Antitrust Act (1890) proved weak initially—yet mattered historically.",
+          "hint": "Note narrow Supreme Court rulings (E. C. Knight) and anti-union injunctions (In re Debs) vs. setting the federal regulatory precedent.",
+          "answer": "Initially, pro-business courts weakened ICC rate enforcement and narrowed the Sherman Act in United States v. E. C. Knight Co. (1895) while applying it against labor unions during the 1894 Pullman Strike. Nonetheless, both statutes broke pure laissez-faire precedent and gave Progressive presidents (Roosevelt, Taft, Wilson) legal foundations for active federal regulation.",
+          "steps": [
+            "State the initial judicial limitations accurately.",
+            "Explain why both laws remained significant precedents."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "Core chronology and turning points (Period 6: 1865–1898)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Period 6 (1865–1898) western, industrial, urban, Southern, and Populist turning points.",
+          "head": [
+            "Milestone / Policy",
+            "Date",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Transcontinental Railroad & Homestead Growth",
+              "1869–1890",
+              "Integrated national market; fueled bison slaughter and Plains wars ending at Wounded Knee"
+            ],
+            [
+              "Chinese Exclusion Act & Pendleton Act",
+              "1882 / 1883",
+              "First nationality-based immigration ban; merit civil-service reform curbing spoils"
+            ],
+            [
+              "Haymarket, Homestead & Pullman Strikes",
+              "1886–1894",
+              "Violent labor clashes broken by Pinkertons, court injunctions, and federal troops"
+            ],
+            [
+              "Dawes Act, ICC & Sherman Antitrust Act",
+              "1887 / 1890",
+              "Broke tribal lands for assimilation; initiated federal railroad and trust oversight"
+            ],
+            [
+              "Omaha Platform & 1896 Election",
+              "1892 / 1896",
+              "Agrarian free-silver revolt; McKinley's win cemented urban Republican industrial era"
+            ],
+            [
+              "Plessy v. Ferguson & New South Reality",
+              "1896",
+              "'Separate but equal' legalized Jim Crow; mills grew yet cotton sharecropping persisted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common Unit 6 traps and model phrasing",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Claiming the Populist Party permanently failed because none of its platform ideas ever became law.",
+          "fix": "Although the third party faded after 1896, major Omaha Platform ideas—graduated income tax (16th Amendment), direct Senate election (17th Amendment), secret ballot, and stronger rail/banking oversight—became law during the Progressive Era."
+        },
+        {
+          "type": "trap",
+          "text": "Conflating 'Old Immigration' (1840s–1850s Irish/German) with 'New Immigration' (1880s–1910s Southern/Eastern European).",
+          "fix": "Period 4 Old Immigrants came mainly from Ireland and Germany; Period 6–7 New Immigrants arrived predominantly from Italy, Poland, Russia, Greece, and Austria-Hungary, clustering in industrial cities."
+        },
+        {
+          "type": "model",
+          "prompt": "Model Period 6 nuance sentence on Andrew Carnegie's Gospel of Wealth:",
+          "text": "While Andrew Carnegie's 'Gospel of Wealth' softened harsh Social Darwinism by urging industrialists to fund public libraries and universities, his violent suppression of steelworkers during the 1892 Homestead Strike revealed how philanthropy coexisted with uncompromising resistance to collective bargaining."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked Unit 6 historical reasoning",
+      "blocks": [
+        {
+          "type": "example",
+          "prompt": "Explain why falling agricultural crop prices hurt western farmers simultaneously with rising railroad dependence between 1865 and 1895.",
+          "answer": "Mechanization and expanded western acreage multiplied grain harvests just as global competition pushed wheat down from $1.52/bu (1865) to $0.51/bu (1895). Because farmers depended on monopolistic railroads and grain elevators while repaying fixed gold-standard mortgages, falling crop prices squeezed farm margins relentlessly—sparking the Grange, Farmers' Alliances, and Populist free-silver agitation.",
+          "steps": [
+            "Pair supply-driven price deflation with fixed gold-standard debt.",
+            "Connect monopoly rail rates directly to agrarian political organizing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Unit 6 course plan",
+              "ref": "unit:u6"
+            },
+            {
+              "label": "Take Unit 6 test (15 MC + 2 SAQ)",
+              "ref": "test:unit-6"
+            },
+            {
+              "label": "Practice Mixed set 2",
+              "ref": "test:mixed-2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "mixed-4",
+  "kind": "mixed-set",
+  "title": "Mixed set 4: Constitutional doctrine, public opinion, and linkage",
+  "author": "usgov-mixed-author",
+  "directions": "This timed mixed set contains 20 four-choice multiple-choice questions spanning all five AP® U.S. Government and Politics units in 29 minutes (exam pace). No calculator is permitted. Record raw points out of 20 only; they are practice tallies, not AP® scores.",
+  "stimuli": [
+    {
+      "id": "usgov-mixed-4-s1",
+      "title": "Simulated Four-State Presidential Electoral Table (October Polling)",
+      "text": "Note: Simulated electoral dataset created for practice. All four states award their presidential electoral votes on a winner-take-all basis.\n\n| State | Electoral Votes | Pre-Election Polling Margin | Classification |\n| --- | --- | --- | --- |\n| State Alpha | 38 | Party A +18.0% | Safe |\n| State Beta | 16 | Party B +1.2% | Competitive Swing |\n| State Gamma | 11 | Party A +0.8% | Competitive Swing |\n| State Delta | 3 | Party B +24.0% | Safe |"
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 29,
+          "calculator": "none",
+          "directions": "Choose the best answer for each question. No calculator is permitted.",
+          "items": [
+            {
+              "id": "usgov-mixed-4-mc01",
+              "prompt": "Based on the simulated four-state election table, how many combined electoral votes are at stake in the two states with polling margins inside ±2 percentage points?",
+              "choices": [
+                "14 electoral votes",
+                "27 electoral votes",
+                "41 electoral votes",
+                "54 electoral votes"
+              ],
+              "key": "B",
+              "rationale": "The two close states with margins within ±2 points are State Beta (16 electoral votes, +1.2%) and State Gamma (11 electoral votes, +0.8%), totaling 16 + 11 = 27 electoral votes.",
+              "distractorNotes": {
+                "A": "Sums State Gamma (11) and State Delta (3), misidentifying safe State Delta (+24%) as a close race.",
+                "C": "Sums the two safe states (State Alpha 38 + State Delta 3) instead of the two competitive states.",
+                "D": "Adds State Alpha (38) and State Beta (16) even though State Alpha has a wide +18% safe margin."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ],
+              "stimulusId": "usgov-mixed-4-s1"
+            },
+            {
+              "id": "usgov-mixed-4-mc02",
+              "prompt": "Why would both major-party presidential tickets likely allocate far more October advertising dollars to State Beta and State Gamma than to much larger State Alpha?",
+              "choices": [
+                "Federal law caps ad spending in big states.",
+                "State Alpha's electors are chosen directly by Congress rather than by state popular vote.",
+                "Small states like State Delta award bonus electoral votes whenever ad spending rises.",
+                "Winner-take-all rules make close swing states decisive over safe states."
+              ],
+              "key": "D",
+              "rationale": "Because 48 states award all electoral votes winner-take-all, winning State Alpha by 18 points or 28 points yields the exact same 38 electors, pushing rational campaigns toward narrow swing states.",
+              "distractorNotes": {
+                "A": "No federal law caps general-election television spending based on a state's electoral vote size.",
+                "B": "Every state awards its presidential electors based on statewide (or district) popular balloting.",
+                "C": "Electoral vote counts are fixed by congressional representation (House + 2 Senators) after each census, never by campaign ads."
+              },
+              "topics": [
+                "USGOV.5.ELECTIONS_CAMPAIGN_FINANCE"
+              ],
+              "stimulusId": "usgov-mixed-4-s1"
+            },
+            {
+              "id": "usgov-mixed-4-mc03",
+              "prompt": "Why did the Declaration of Independence list specific grievances against King George III after stating universal principles of natural rights?",
+              "choices": [
+                "To outline a detailed bicameral federal budget and Senate confirmation schedule",
+                "To request immediate incorporation of the First Amendment against colonial courts",
+                "To demonstrate repeated breaches of the social contract justifying colonial separation",
+                "To argue that hereditary monarchy provides stronger protection for individual property"
+              ],
+              "key": "C",
+              "rationale": "Following Lockean social-contract logic, Jefferson paired natural-rights theory with a factual bill of grievances proving the Crown violated citizens' rights and forfeited legitimate consent.",
+              "distractorNotes": {
+                "A": "Institutional branches and confirmation rules were created eleven years later in the 1787 U.S. Constitution.",
+                "B": "The Bill of Rights and Fourteenth Amendment did not exist in 1776.",
+                "D": "The Declaration indicted hereditary royal abuses as incompatible with consent of the governed."
+              },
+              "topics": [
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc04",
+              "prompt": "Which amendment to the U.S. Constitution explicitly declares that powers not delegated to the United States nor prohibited to the states are reserved to the states or the people?",
+              "choices": [
+                "The Tenth Amendment",
+                "The First Amendment",
+                "The Sixth Amendment",
+                "The Fourteenth Amendment"
+              ],
+              "key": "A",
+              "rationale": "The Tenth Amendment codifies constitutional federalism by affirming that undelegated governing authority remains with the states or the people.",
+              "distractorNotes": {
+                "B": "The First Amendment protects religion, speech, press, assembly, and petition rather than reserved state powers.",
+                "C": "The Sixth Amendment guarantees criminal trial rights such as counsel and a speedy jury trial.",
+                "D": "The Fourteenth Amendment restricts state governments via due process and equal protection rather than reserving state police powers."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc05",
+              "prompt": "What major structural problem did the Constitutional Convention's Electoral College compromise aim to solve?",
+              "choices": [
+                "Dispute over two-year versus four-year judicial terms",
+                "Dispute over whether Congress, states, or voters pick the president",
+                "Debate over whether states could levy sales taxes on intrastate retail markets",
+                "Conflict over how many senators populous states would receive in the upper chamber"
+              ],
+              "key": "B",
+              "rationale": "Delegates feared legislative selection would make the president dependent on Congress while some distrusted direct national balloting across a vast country, settling on state-appointed electors.",
+              "distractorNotes": {
+                "A": "Delegates agreed on good-behavior lifetime judicial tenure separately under Article III.",
+                "C": "State intrastate taxation remained a concurrent power unrelated to the Electoral College.",
+                "D": "Equal two-senator representation was resolved by the Great Compromise, not the Electoral College."
+              },
+              "topics": [
+                "USGOV.1.ARTICLES_CONVENTION_COMPROMISES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc06",
+              "prompt": "A state legalizes medical research practices banned by a valid federal statute enacted under Congress's enumerated Commerce Clause authority. Which constitutional principle resolves the direct clash?",
+              "choices": [
+                "State nullification under the Articles of Confederation",
+                "Executive privilege under Article II foreign-affairs rules",
+                "Judicial restraint under the Seventh Amendment jury rule",
+                "Federal preemption under the Article VI Supremacy Clause"
+              ],
+              "key": "D",
+              "rationale": "When Congress acts validly within its constitutional powers, federal law preempts conflicting state statutes under the Article VI Supremacy Clause.",
+              "distractorNotes": {
+                "A": "The Constitution replaced the Articles and rejected unilateral state nullification of valid federal law.",
+                "B": "Executive privilege concerns confidential presidential communications, not resolving federal-state statutory clashes.",
+                "C": "The Seventh Amendment preserves civil jury trials in federal courts rather than resolving federal-state statutory preemption."
+              },
+              "topics": [
+                "USGOV.1.FEDERALISM_CONSTITUTIONAL_CASES",
+                "USGOV.1.SEPARATION_CHECKS_BALANCES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc07",
+              "prompt": "Why do all federal tax and revenue-raising bills have to originate in the House of Representatives under Article I, Section 7?",
+              "choices": [
+                "The Senate cannot amend or vote on tax bills.",
+                "House members are appointed by state treasurers with accounting credentials.",
+                "The framers tied taxation to the chamber elected every two years.",
+                "The Supreme Court audits House revenue bills before sending them to the Senate."
+              ],
+              "key": "C",
+              "rationale": "Because the original 1787 House was the only federal body elected directly by voters every two years, the Origination Clause anchored taxation in direct popular accountability.",
+              "distractorNotes": {
+                "A": "The Senate regularly amends tax legislation and must pass identical text before any revenue bill reaches the president.",
+                "B": "House members are directly elected by district citizens with no accounting credential requirement.",
+                "D": "Courts do not pre-audit pending bills; judicial review occurs only in live legal cases after enactment."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc08",
+              "prompt": "How does the Twenty-Second Amendment (1951) formally constrain presidential power?",
+              "choices": [
+                "It caps any person at two elected presidential terms.",
+                "It requires Senate confirmation of pardons.",
+                "It abolishes the presidential veto during the final year of a term.",
+                "It transfers cabinet appointment authority to the House Speaker."
+              ],
+              "key": "A",
+              "rationale": "Following Franklin D. Roosevelt's four presidential elections, the Twenty-Second Amendment codified the two-term limit (with a maximum of ten years if succeeding mid-term).",
+              "distractorNotes": {
+                "B": "The Article II pardon power for federal offenses does not require Senate confirmation.",
+                "C": "Presidents retain full veto authority throughout every day of their term, even as lame ducks.",
+                "D": "Cabinet nomination remains a presidential power checked by Senate confirmation."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc09",
+              "prompt": "A House member balances voting her own conscience on foreign policy with closely mirroring home-district preferences on high-profile local jobs bills. Which representational style does this describe?",
+              "choices": [
+                "The strict delegate model",
+                "The politico model",
+                "The pure trustee model",
+                "The cabinet whip model"
+              ],
+              "key": "B",
+              "rationale": "Under the politico model, lawmakers blend delegate and trustee roles depending on issue salience—acting as delegates when constituents watch closely and as trustees on technical or lower-salience votes.",
+              "distractorNotes": {
+                "A": "A pure delegate always mirrors constituent preferences without switching to independent trustee judgment.",
+                "C": "A pure trustee consistently votes personal judgment even on high-salience district bills.",
+                "D": "A party whip counts votes and builds party discipline rather than describing this dual delegate-trustee blend."
+              },
+              "topics": [
+                "USGOV.2.CONGRESS_STRUCTURE_BEHAVIOR"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc10",
+              "prompt": "Why might a federal court vacate a new safety regulation issued by the Occupational Safety and Health Administration (OSHA)?",
+              "choices": [
+                "A majority of cable television commentators criticized the agency's press briefing.",
+                "Federal agencies are constitutionally barred from issuing binding workplace rules.",
+                "The president declined to submit the regulation to state governors for ratification.",
+                "The court finds the rule exceeded the agency's statutory grant from Congress."
+              ],
+              "key": "D",
+              "rationale": "Judicial review serves as a vital check on bureaucratic discretion: courts strike down agency rules that go beyond congressional statutory authority or violate constitutional or procedural limits.",
+              "distractorNotes": {
+                "A": "Media criticism carries zero legal authority to vacate an administrative regulation.",
+                "B": "Agencies routinely issue valid binding rules whenever Congress delegates statutory authority.",
+                "C": "Federal regulations follow Administrative Procedure Act notice-and-comment rules, not state governor ratification."
+              },
+              "topics": [
+                "USGOV.2.FEDERAL_BUREAUCRACY_OVERSIGHT",
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc11",
+              "prompt": "Which presidential communication shift has expanded modern presidents' ability to shape the national legislative agenda compared with nineteenth-century presidents?",
+              "choices": [
+                "Delivering written messages privately to the Senate without public speeches",
+                "Serving simultaneously as presiding officer of the House Ways and Means Committee",
+                "Using televised addresses and rapid digital outreach to appeal directly to citizens",
+                "Censoring critical newspaper editorials before publication under Article II"
+              ],
+              "key": "C",
+              "rationale": "From radio fireside chats to State of the Union broadcasts and real-time social media, modern presidents bypass traditional filters to rally public pressure directly behind legislative priorities.",
+              "distractorNotes": {
+                "A": "Private written messages were the norm in the nineteenth century, not the modern bully-pulpit shift.",
+                "B": "Separation of powers bars the president from holding any seat or committee chair in Congress.",
+                "D": "Prior restraint of critical press violates the First Amendment as reaffirmed in New York Times Co. v. United States."
+              },
+              "topics": [
+                "USGOV.2.PRESIDENCY_POWERS_COMMUNICATION",
+                "USGOV.5.MEDIA_DIGITAL_POLITICS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc12",
+              "prompt": "Which First Amendment clause did the Supreme Court invoke in New York Times Co. v. United States (1971) to block the Nixon administration from halting publication of the Pentagon Papers?",
+              "choices": [
+                "Freedom of the press",
+                "The Free Exercise Clause",
+                "The Establishment Clause",
+                "The Right to Petition Clause"
+              ],
+              "key": "A",
+              "rationale": "New York Times Co. v. United States reinforced First Amendment freedom of the press by affirming an extraordinarily heavy presumption against government prior restraint.",
+              "distractorNotes": {
+                "B": "Free Exercise protects religious observance and belief rather than newspaper publication against prior restraint.",
+                "C": "The Establishment Clause bars government sponsorship of religion, not press censorship.",
+                "D": "Petition protects appealing to government for redress of grievances, whereas Pentagon Papers centered on freedom of the press."
+              },
+              "topics": [
+                "USGOV.3.FIRST_AMENDMENT_LIBERTIES"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc13",
+              "prompt": "In Baker v. Carr (1962), why did Tennessee urban voters argue that the state's failure to redraw legislative districts for sixty years violated the Fourteenth Amendment?",
+              "choices": [
+                "Tennessee banned urban voters from joining parties.",
+                "Overpopulated urban districts diluted urban votes relative to rural ones.",
+                "Tennessee required urban residents to pay higher federal income tax brackets than rural residents.",
+                "Urban counties were denied equal two-senator representation in the U.S. Senate."
+              ],
+              "key": "B",
+              "rationale": "By letting urban districts hold ten times more residents per legislator than rural districts, Tennessee diluted urban votes—leading the Court to declare malapportionment justiciable under the Equal Protection Clause.",
+              "distractorNotes": {
+                "A": "The dispute centered on drastically unequal district populations, not a ban on party registration.",
+                "C": "Baker v. Carr concerned unequal state legislative apportionment, not federal income tax brackets.",
+                "D": "The U.S. Constitution expressly gives every state—not every county—two U.S. Senators; Baker challenged state legislative maps."
+              },
+              "topics": [
+                "USGOV.3.EQUAL_PROTECTION_CIVIL_RIGHTS",
+                "USGOV.2.JUDICIAL_REVIEW_PRECEDENT"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc14",
+              "prompt": "How does Martin Luther King Jr.'s conceptual argument in Letter from Birmingham Jail connect grassroots nonviolent protest directly to the American constitutional tradition?",
+              "choices": [
+                "It urges abandoning the U.S. Constitution completely in favor of military dictatorship.",
+                "It contends that federal courts lack authority to review municipal segregation ordinances.",
+                "It advises activists to obey discriminatory local laws indefinitely until state leaders volunteer change.",
+                "It invokes natural-rights equality to demand immediate constitutional reform."
+              ],
+              "key": "D",
+              "rationale": "King linked nonviolent direct action to the Declaration's natural-rights heritage and the Fourteenth Amendment's promise of equal justice, urging cautious bystanders not to prioritize calm order over constitutional justice.",
+              "distractorNotes": {
+                "A": "King explicitly affirmed American democratic ideals and sought their faithful realization through nonviolent reform.",
+                "B": "King welcomed Brown v. Board of Education and judicial support while stressing that direct action was needed to realize compliance.",
+                "C": "King rejected indefinite delay, arguing that oppressed citizens must challenge unjust statutes openly and peacefully."
+              },
+              "topics": [
+                "USGOV.3.SOCIAL_MOVEMENTS_LITIGATION",
+                "USGOV.1.DEMOCRATIC_IDEALS_DOCUMENTS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc15",
+              "prompt": "Which statement accurately captures a core ideological difference between modern liberals and libertarians on domestic policy?",
+              "choices": [
+                "Liberals oppose free speech protections; libertarians favor strict state press censorship.",
+                "Liberals seek to abolish federal welfare programs; libertarians favor expanding national entitlements.",
+                "Liberals back market regulation; libertarians oppose most economic rules.",
+                "Liberals demand eliminating all federal taxes; libertarians advocate 90% income tax rates."
+              ],
+              "key": "C",
+              "rationale": "While liberals and libertarians often overlap on personal privacy and free expression, they diverge sharply on economics: liberals favor federal regulation and social safety nets, while libertarians favor minimal state economic roles.",
+              "distractorNotes": {
+                "A": "Both modern liberals and libertarians generally defend strong First Amendment speech and press liberties.",
+                "B": "That reverses the two ideologies: liberals support federal social safety nets, whereas libertarians favor sharply shrinking them.",
+                "D": "Libertarians favor minimal taxation and limited government, not 90% tax brackets."
+              },
+              "topics": [
+                "USGOV.4.IDEOLOGIES_SOCIAL_POLICY",
+                "USGOV.4.FISCAL_MONETARY_IDEOLOGY"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc16",
+              "prompt": "Why might two reputable polling organizations surveying likely voters in the exact same week publish slightly different approval numbers (e.g., 48% vs. 51%)?",
+              "choices": [
+                "Random sampling variation and slight differences in likely-voter screening models",
+                "One firm must have illegally forged survey ballots without contacting respondents.",
+                "Federal polling rules require competing firms to rotate candidate leads every week.",
+                "Sampling error vanishes completely only when surveys exclude young voters."
+              ],
+              "key": "A",
+              "rationale": "Normal random sampling variation (typically ±3% to ±4%) plus differing likely-voter screens and weighting formulas naturally create small differences across legitimate polls.",
+              "distractorNotes": {
+                "B": "A 3-point spread falls squarely within normal ±3% sampling error and standard methodological choices.",
+                "C": "No federal agency dictates polling percentages or forces alternating leads.",
+                "D": "Excluding young voters introduces severe coverage bias rather than removing sampling error."
+              },
+              "topics": [
+                "USGOV.4.PUBLIC_OPINION_POLLING_DATA"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc17",
+              "prompt": "Which core American political value is most directly reflected when citizens from across the political spectrum insist that even a sitting president or Supreme Court justice must obey federal law?",
+              "choices": [
+                "Laissez-faire free enterprise",
+                "Rule of law",
+                "Unchecked majoritarianism",
+                "Bureaucratic patronage"
+              ],
+              "key": "B",
+              "rationale": "Rule of law means constitutional and statutory limits bind every citizen and public officeholder equally—no leader stands above the law.",
+              "distractorNotes": {
+                "A": "Free enterprise describes market-based economic production rather than equal legal accountability for officeholders.",
+                "C": "Unchecked majoritarianism lets 51% override legal protections, whereas rule of law constrains both majorities and leaders.",
+                "D": "Patronage distributes government jobs for political loyalty rather than upholding neutral constitutional legality."
+              },
+              "topics": [
+                "USGOV.4.POLITICAL_SOCIALIZATION_CULTURE"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc18",
+              "prompt": "Why did the National Voter Registration Act of 1993 ('Motor Voter' law) seek to allow citizens to register to vote when applying for a driver's license or public assistance?",
+              "choices": [
+                "To require every licensed driver to cast a ballot under threat of fines",
+                "To transfer administration of federal elections from states to the Department of Transportation",
+                "To abolish primary elections in favor of state legislative conventions",
+                "To lower procedural registration barriers and encourage broader voter participation"
+              ],
+              "key": "D",
+              "rationale": "Because individual registration requirements are a major structural hurdle to U.S. turnout, linking registration to routine state DMV visits lowered participation costs.",
+              "distractorNotes": {
+                "A": "The Motor Voter law makes registering easier without imposing compulsory voting or fines.",
+                "B": "States continue to administer elections and maintain voter rolls under federal statutory standards.",
+                "C": "The statute addresses voter registration access, not primary-election formats."
+              },
+              "topics": [
+                "USGOV.5.VOTING_RIGHTS_TURNOUT_MODELS"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc19",
+              "prompt": "Which strategy helps an interest group overcome the free-rider problem and persuade supporters to pay annual membership dues?",
+              "choices": [
+                "Refusing to lobby Congress until 100% of American households pay dues",
+                "Asking the Supreme Court to levy mandatory federal taxes on non-members",
+                "Offering exclusive discounts or trade journals solely to dues-paying members",
+                "Eliminating all member newsletters so non-members never hear about the group's work"
+              ],
+              "key": "C",
+              "rationale": "Interest groups such as AARP or professional associations overcome free-riding by offering exclusive material benefits (insurance discounts, publications, networking) available only to dues-paying members.",
+              "distractorNotes": {
+                "A": "Waiting for unanimous participation would permanently paralyze advocacy rather than solving free-riding.",
+                "B": "Courts cannot tax citizens to fund private interest groups.",
+                "D": "Hiding a group's mission reduces visibility and recruitment rather than supplying private incentives to join."
+              },
+              "topics": [
+                "USGOV.5.INTEREST_GROUPS_LOBBYING"
+              ]
+            },
+            {
+              "id": "usgov-mixed-4-mc20",
+              "prompt": "Why has the rise of twenty-four-hour partisan news outlets and social-media echo chambers made bipartisan legislative compromise harder in Congress?",
+              "choices": [
+                "Lawmakers face instant partisan backlash from base voters and primary challengers when compromising.",
+                "Cable news networks hold constitutional authority to veto Senate committee bills.",
+                "Social media eliminated all roll-call voting records inside the House and Senate.",
+                "Partisan broadcasts convinced every independent voter to boycott federal elections."
+              ],
+              "key": "A",
+              "rationale": "Constant partisan scrutiny amplifies primary-election threats against lawmakers who cross party lines, raising the political cost of bipartisan legislative bargains.",
+              "distractorNotes": {
+                "B": "News media have no formal legislative veto; their influence operates through public framing and electoral incentives.",
+                "C": "Digital media actually made roll-call votes MORE instantly visible to activists and primary voters.",
+                "D": "Independents continue voting actively; partisan media primarily intensify polarization among engaged partisans."
+              },
+              "topics": [
+                "USGOV.5.MEDIA_DIGITAL_POLITICS",
+                "USGOV.2.INTERBRANCH_TENSIONS_BUDGET"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

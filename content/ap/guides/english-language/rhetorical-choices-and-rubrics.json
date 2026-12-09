@@ -1,0 +1,181 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "rhetorical-choices-and-rubrics",
+  "kind": "strategy",
+  "title": "Rhetorical choices, active-verb analysis, and the 6-point essay rubrics",
+  "author": "elang-strategy-author",
+  "summary": "Your core reference for AP® English Language: the rhetorical triangle and appeals, active verbs that replace sterile device-spotting, and a complete breakdown of the 6-point analytic essay rubric (Row A Thesis, Row B Evidence and Commentary, Row C Sophistication) for honest practice scoring.",
+  "minutes": 30,
+  "figures": [
+    {
+      "id": "elang-rhetorical-choices-and-rubrics-g1",
+      "alt": "Rhetorical triangle enclosed inside a dashed frame labeled Historical Context, Cultural Constraints, and Exigence. The three vertices are Speaker or Persona at top, Audience at bottom left, and Message or Purpose at bottom right, connected by Ethos on the left side, Logos on the right side, and Pathos along the base, with Rhetorical Choices (diction, syntax, structure) at the center.",
+      "caption": "Every rhetorical choice responds to the interaction among speaker, audience, purpose, and historical exigence."
+    }
+  ],
+  "sections": [
+    {
+      "id": "rhetorical-choices",
+      "title": "Analyzing rhetorical choices with active verbs",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Students often stall in Rhetorical Analysis by hunting for rare Greek terms and writing 'The author uses ethos, pathos, and diction.' Every writer uses words (diction) and builds credibility (ethos); naming a noun proves nothing. High-scoring analysis replaces vague device nouns with precise rhetorical action verbs that describe what the writer DOES to shape an audience's response."
+        },
+        {
+          "type": "figure",
+          "id": "elang-rhetorical-choices-and-rubrics-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Translating generic device labels into precise rhetorical-choice analysis.",
+          "head": [
+            "Instead of vague label...",
+            "Name the rhetorical choice (active verb)",
+            "Connect to audience effect"
+          ],
+          "rows": [
+            [
+              "Uses ethos",
+              "Establishes shared moral footing by acknowledging national shortcomings alongside achievements",
+              "Lowers defensive resistance among skeptical listeners before requesting collective sacrifice"
+            ],
+            [
+              "Uses pathos",
+              "Juxtaposes concrete domestic imagery of grief against abstract civic statistics",
+              "Transforms a distant policy debate into an immediate ethical obligation"
+            ],
+            [
+              "Uses logos / comparison",
+              "Contrasts two competing definitions of 'practicality' through a reductio analogy",
+              "Exposes the narrowness of opponents' assumptions without dismissing material needs"
+            ],
+            [
+              "Uses diction",
+              "Shifts from clinical administrative language to stark botanical or judicial metaphors",
+              "Signals moral urgency and reframes routine custom as active harm"
+            ],
+            [
+              "Uses syntax",
+              "Builds rhythmic parallel clauses before landing a blunt, four-word declarative sentence",
+              "Accelerates emotional momentum and isolates the core claim so readers cannot skim past it"
+            ]
+          ]
+        },
+        {
+          "type": "model",
+          "prompt": "Upgrade a device-spotting sentence into active-verb rhetorical commentary.",
+          "text": "Device-spotting: 'Douglass uses juxtaposition and pathos when talking about the songs of enslaved people to get his point across.' Upgraded: 'By contrasting the seemingly exuberant melody of the songs with the anguish embedded in their lyrics, Douglass dismantles Northern readers' comforting myth that singing signaled contentment, compelling them to confront slavery's psychological brutality.'"
+        }
+      ]
+    },
+    {
+      "id": "six-point-rubric",
+      "title": "The 6-point AP® English Language essay rubric",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Liminal models its self-scoring guidelines on the three-row, 6-point structure used across AP® English Language essays: Row A Thesis (0–1 point), Row B Evidence and Commentary (0–4 points), and Row C Sophistication (0–1 point). Remember that Liminal rubrics are for self- or teacher-guided practice only, are not scored by official College Board readers, and produce raw practice points with no score conversion."
+        },
+        {
+          "type": "table",
+          "caption": "Atomic 6-point rubric criteria across Synthesis, Rhetorical Analysis, and Argument.",
+          "head": [
+            "Rubric row",
+            "Points",
+            "What earns full credit in Liminal practice",
+            "What loses credit"
+          ],
+          "rows": [
+            [
+              "Row A: Thesis",
+              "0 or 1",
+              "Responds directly to the prompt with a defensible claim that establishes a clear line of reasoning (in RA, analyzing rhetorical choices rather than merely restating the author's message).",
+              "Restates the prompt, announces the topic ('will discuss'), or sits neutrally on the fence ('both pros and cons')."
+            ],
+            [
+              "Row B: Evidence & Commentary — Level 1",
+              "1 of 4",
+              "Provides evidence relevant to the topic (at least 2 sources in SYN, general textual references in RA, broad examples in ARG) with minimal or mostly summary commentary.",
+              "Off-topic response or bare assertion with no supporting evidence."
+            ],
+            [
+              "Row B: Evidence & Commentary — Level 2",
+              "2 of 4",
+              "Supplies some specific evidence (at least 3 sources in SYN, concrete references in RA, specific examples in ARG) with uneven, formulaic, or repetitive commentary.",
+              "Stops at summarizing sources or listing devices without explaining how they support the claim."
+            ],
+            [
+              "Row B: Evidence & Commentary — Level 3",
+              "3 of 4",
+              "Integrates specific, relevant evidence throughout (≥3 sources in SYN) and explains how most evidence supports a clear line of reasoning; minor gaps remain.",
+              "Leaves major leaps between quotations/examples and the thesis unexplained."
+            ],
+            [
+              "Row B: Evidence & Commentary — Level 4",
+              "4 of 4",
+              "Consistently integrates specific, well-chosen evidence (putting sources in conversation in SYN; linking choices to audience/purpose in RA) with uniform, persuasive commentary advancing a coherent line of reasoning.",
+              "Uneven final paragraph that reverts to summary or drops the line of reasoning."
+            ],
+            [
+              "Row C: Sophistication",
+              "0 or 1",
+              "Sustains complexity throughout: crafts a nuanced argument engaging tensions/limitations, situates rhetoric in broader historical or cultural context, illuminates subtle style shifts, or employs vivid, persuasive prose.",
+              "Tacks on one cliché global remark in the conclusion or substitutes inflated thesaurus vocabulary for real nuance."
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "text": "Chasing the Row C Sophistication point with ornamental vocabulary ('myriad', 'ubiquitous', 'plethora') while leaving Row B commentary thin.",
+          "fix": "Row B carries 4 of the 6 points—two-thirds of the entire essay. Build rock-solid specific evidence and thorough causal commentary first; genuine sophistication emerges naturally when you weigh tensions, qualify limits, and write with crisp precision."
+        },
+        {
+          "type": "check",
+          "id": "elang-rhetorical-choices-and-rubrics-c1",
+          "prompt": "Evaluate this Rhetorical Analysis thesis for Row A: 'In her 1792 introduction, Mary Wollstonecraft argues passionately that women deserve a stronger education.' Does it earn the Row A thesis point? Why or why not, and how would you revise it?",
+          "hint": "Check whether the sentence identifies HOW Wollstonecraft argues (rhetorical choices) or only WHAT she argues.",
+          "answer": "No — it merely summarizes Wollstonecraft's message without making a defensible claim about her rhetorical choices. Revision: 'In her 1792 introduction, Wollstonecraft indicts superficial female education by pairing an extended botanical metaphor of stunted flowers with ironic concessions to male physical superiority, urging skeptical readers to measure women by rational capacity rather than fleeting ornament.'",
+          "steps": [
+            "A Rhetorical Analysis thesis must analyze the writer's rhetorical choices, not simply paraphrase the topic or claim.",
+            "Naming specific strategies (botanical metaphor, ironic concession) and tying them to audience/purpose immediately establishes a defensible line of reasoning."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-rhetorical-choices-and-rubrics-c2",
+          "prompt": "An essay scores 1 on Row A and 4 on Row B, and ends with a single concluding sentence: 'Ultimately, this issue has shaped humanity since ancient Rome and will matter for generations to come.' Does that final sentence earn the Row C Sophistication point?",
+          "hint": "Check whether Row C rewards a brief concluding flourish or sustained complexity across the essay.",
+          "answer": "No — Row C requires complexity, nuance, broader contextualization, or vivid rhetorical craft sustained across the essay, not a generic closing sentence tacked onto the end.",
+          "steps": [
+            "Generic historical sweeps ('since ancient Rome') add neither genuine nuance nor specific context.",
+            "Earn Row C by weaving tensions, competing stakeholder constraints, or structural shifts directly through body paragraphs."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Free-response writing conventions",
+              "ref": "guide:free-response-writing"
+            },
+            {
+              "label": "Synthesis workshop guide",
+              "ref": "guide:fr-synthesis"
+            },
+            {
+              "label": "Rhetorical Analysis workshop guide",
+              "ref": "guide:fr-rhetorical-analysis"
+            },
+            {
+              "label": "Argument workshop guide",
+              "ref": "guide:fr-argument"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

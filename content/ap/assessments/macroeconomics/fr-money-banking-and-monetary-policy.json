@@ -1,0 +1,280 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "fr-money-banking-and-monetary-policy",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Money, Banking, and Monetary Policy",
+  "author": "mac-author",
+  "directions": "This workshop contains 1 Long (10 points, 30 minutes) and 2 Short (5 points, 15 minutes each) free-response questions totaling 20 raw points in 60 minutes. Only a four-function calculator is permitted; no formula sheet is provided. Distinguish ample-reserves reserve-market graphs from limited-reserves money-market graphs and show all T-account arithmetic clearly. Raw points are practice diagnostics only, not AP® scores.",
+  "figures": [
+    {
+      "id": "mac-fr-money-banking-and-monetary-policy-f1",
+      "alt": "Completed side-by-side graphs. Left panel: Ample-reserves reserve market with vertical S_R and demand shifting downward from D_{R1} (IORB_1, DR_1) to dashed D_{R2} (IORB_2, DR_2), lowering policy rate from E_1 to E_2. Right panel: AD-AS graph initially in a recessionary gap (Y_1 < Y_f) with AD_1 shifting right to dashed AD_2, raising output to Y_2 and price level to PL_2."
+    },
+    {
+      "id": "mac-fr-money-banking-and-monetary-policy-f2",
+      "alt": "Completed limited-reserves money market graph with Nominal Interest Rate vs. Quantity of Money. Vertical MS_1 shifts rightward to dashed MS_2 along downward MD_1, lowering equilibrium nominal interest rate from i_1 to i_2."
+    },
+    {
+      "id": "mac-fr-money-banking-and-monetary-policy-f3",
+      "alt": "Completed loanable funds market graph with Real Interest Rate vs. Quantity of Loanable Funds. Supply shifts rightward from S_{LF1} to dashed S_{LF2} along downward D_{LF}, lowering equilibrium real interest rate from r_1 to r_2 and raising quantity from Q_1 to Q_2."
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Four-function calculator allowed",
+          "minutes": 60,
+          "calculator": "four-function",
+          "directions": "Answer all three questions in 60 minutes (suggested: 30 min for Question 1, 15 min each for Questions 2 and 3). Label all reserve-market, money-market, loanable-funds, and AD-AS axes carefully.",
+          "items": [
+            {
+              "id": "mac-fr-money-banking-and-monetary-policy-fr1",
+              "type": "LONG",
+              "topics": [
+                "MAC.4.MONEY_MARKET_RESERVES",
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS",
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ],
+              "prompt": "The country of Maris operates a central bank under an AMPLE-RESERVES monetary regime. Currently, Maris faces a recessionary output gap with actual unemployment well above its natural rate and inflation below target.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Explain why a small open-market purchase of Treasury bills by Maris's central bank would NOT lower the overnight policy interest rate in this ample-reserves regime.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains that under ample reserves, vertical reserve supply S_R already intersects reserve demand D_R along its flat horizontal floor anchored at IORB."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that shifting S_R slightly rightward merely moves along that horizontal floor without changing the equilibrium policy rate."
+                    }
+                  ],
+                  "answer": "Under ample reserves, vertical reserve supply S_R intersects reserve demand D_R on its horizontal floor set by IORB. A small open-market purchase shifts S_R slightly right along that flat segment, leaving the equilibrium policy rate unchanged at IORB.",
+                  "steps": [
+                    "Ample reserves → S_R on flat IORB floor → horizontal shift of S_R leaves equilibrium policy rate unchanged."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Identify the specific ample-reserves monetary policy action Maris's central bank should enact to close the recessionary gap. Draw correctly labeled side-by-side graphs of (i) Maris's reserve market and (ii) Maris's AD-AS model showing the impact of this action on the policy rate, real GDP (Y_1 → Y_2), and the price level (PL_1 → PL_2).",
+                  "points": 4,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies lowering administered rates — specifically lowering Interest on Reserve Balances (IORB) (and the discount rate)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled reserve-market graph (Policy Rate vs. Quantity of Reserves) with vertical S_R on the flat floor, shifting D_{R1} downward to D_{R2} (IORB_1 → IORB_2) so the equilibrium policy rate drops."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled AD-AS graph initially in a recessionary gap (Y_1 < Y_f) and shifts AD rightward from AD_1 to AD_2."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shows real GDP rising (Y_1 → Y_2) and price level rising (PL_1 → PL_2) on AD-AS."
+                    }
+                  ],
+                  "answer": "Maris's central bank lowers administered rates (reducing IORB and the discount rate). On the reserve-market graph (left panel of mac-fr-money-banking-and-monetary-policy-f1), D_{R1} shifts downward to D_{R2}, cutting the policy rate from E_1 to E_2. On the AD-AS graph (right panel), lower borrowing costs shift AD_1 rightward to AD_2, lifting real GDP from Y_1 to Y_2 and price level from PL_1 to PL_2.",
+                  "steps": [
+                    "Ample-reserves easing: lower IORB and discount rate.",
+                    "Reserve market: D_{R1} shifts down to D_{R2} → lower policy rate.",
+                    "AD-AS: start at Y_1 < Y_f → AD_1 shifts right to AD_2 → Y ↑ and PL ↑."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-money-banking-and-monetary-policy-f1"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Trace the explicit causal transmission chain explaining how the lower policy rate shifts aggregate demand rightward, and state what happens to the resale price of previously issued fixed-rate bonds in Maris.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Traces the chain: lower policy rate → lower short- and medium-term borrowing rates → higher business investment (I) and interest-sensitive household consumption (C) → AD shifts right."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that the resale price of previously issued fixed-rate bonds INCREASES because bond prices move inversely with nominal interest rates."
+                    }
+                  ],
+                  "answer": "The lower policy rate lowers bank lending rates across the economy, encouraging firms to expand capital investment (I) and households to finance durable purchases (C), shifting AD rightward. Because bond prices move inversely with nominal interest rates, resale prices of previously issued fixed-rate bonds increase.",
+                  "steps": [
+                    "Policy rate ↓ → borrowing rates ↓ → I ↑, C ↑ → AD right.",
+                    "Nominal interest rates ↓ → resale prices of existing bonds ↑."
+                  ]
+                },
+                {
+                  "label": "d",
+                  "prompt": "Assuming Maris initially had expected inflation of 2.0% that stays constant in the short run, state how the policy-rate cut affects Maris's expected real interest rate (citing the Fisher equation) and how it affects Maris's cyclical unemployment.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that by the Fisher equation (r = i − expected inflation), lowering the nominal rate i with constant expected inflation lowers the expected real interest rate r."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "States that higher aggregate demand and output reduce cyclical unemployment."
+                    }
+                  ],
+                  "answer": "By the Fisher equation (r = i − π^e), lowering nominal interest rates with constant 2.0% expected inflation lowers the expected real interest rate r. Higher real output raises labor demand and reduces cyclical unemployment.",
+                  "steps": [
+                    "i ↓ with constant π^e → r ↓; AD right & Y ↑ → cyclical unemployment ↓."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-fr-money-banking-and-monetary-policy-fr2",
+              "type": "SHORT",
+              "topics": [
+                "MAC.4.BANKING_MONEY_MULTIPLIER",
+                "MAC.4.MONEY_MARKET_RESERVES"
+              ],
+              "prompt": "Bayview Bank operates in a LIMITED-RESERVES banking system with a 20% required reserve ratio. Its simplified balance sheet is below:\n\n| Assets | Amount | Liabilities | Amount |\n| --- | --- | --- | --- |\n| Reserves | $100,000 | Demand Deposits | $400,000 |\n| Loans | $240,000 | | |\n| Treasury Bonds | $60,000 | | |",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Calculate Bayview Bank's current excess reserves and the maximum total amount of new loans the entire banking system can create from those current excess reserves. Show your work.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates required reserves = 0.20 × $400,000 = $80,000 and excess reserves = $100,000 − $80,000 = $20,000."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Calculates money multiplier = 1 / 0.20 = 5 and maximum system-wide new loans = $20,000 × 5 = $100,000."
+                    }
+                  ],
+                  "answer": "Current excess reserves = $20,000; maximum system-wide new loans = $100,000.",
+                  "steps": [
+                    "Required reserves = 0.20 × $400,000 = $80,000; excess reserves = $100,000 − $80,000 = $20,000.",
+                    "Max new loans across system = $20,000 × (1 / 0.20) = $100,000."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Starting from the initial balance sheet above (before any new loans are made), suppose a depositor withdraws $10,000 in cash from her checking account at Bayview Bank. State the immediate change in M1 and calculate Bayview Bank's NEW excess reserves after the withdrawal.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States M1 is initially unchanged ($0 change, as checking converts to currency) AND calculates new demand deposits = $390,000, new reserves = $90,000, new required reserves = $78,000, and new excess reserves = $90,000 − $78,000 = $12,000."
+                    }
+                  ],
+                  "answer": "M1 is initially unchanged ($0 change). After the withdrawal, reserves fall to $90,000 and demand deposits fall to $390,000; new required reserves = 0.20 × $390,000 = $78,000, leaving $12,000 in excess reserves.",
+                  "steps": [
+                    "Cash withdrawal swaps checking deposit for currency (both in M1) → $0 initial M1 change.",
+                    "New reserves = $90,000; new DD = $390,000; req = $78,000 → new ER = $12,000."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Separately, suppose the central bank conducts an open-market purchase of Treasury bonds in this limited-reserves system. Draw a correctly labeled money market graph showing the effect on the equilibrium nominal interest rate (labeling MS_1, MS_2, i_1, i_2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled money market graph (Nominal Interest Rate vs. Quantity of Money) with vertical MS_1, downward MD_1, and initial equilibrium (Q_1, i_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts vertical MS_1 rightward to MS_2, showing the equilibrium nominal interest rate falling from i_1 to i_2."
+                    }
+                  ],
+                  "answer": "See completed money market graph (mac-fr-money-banking-and-monetary-policy-f2): open-market bond purchases expand reserves and money supply, shifting MS_1 rightward to MS_2 and lowering the nominal interest rate from i_1 to i_2.",
+                  "steps": [
+                    "OMO purchase → reserves ↑ → MS_1 shifts right to MS_2 → nominal interest rate falls (i_1 → i_2)."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-money-banking-and-monetary-policy-f2"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mac-fr-money-banking-and-monetary-policy-fr3",
+              "type": "SHORT",
+              "topics": [
+                "MAC.4.MONETARY_POLICY_LOANABLE_FUNDS",
+                "MAC.4.FINANCIAL_ASSETS_RATES"
+              ],
+              "prompt": "In the economy of Nordland, one-year commercial bonds currently pay a nominal interest rate of 7.2% while expected annual inflation is 2.7%. Now Nordland's legislature introduces generous tax-free household retirement savings accounts while maintaining a balanced government budget.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Using the Fisher equation, calculate the initial expected real interest rate in Nordland before the savings policy takes effect. Show your work.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Calculates expected real interest rate r = 7.2% − 2.7% = 4.5%."
+                    }
+                  ],
+                  "answer": "Initial expected real interest rate r = 7.2% − 2.7% = 4.5%.",
+                  "steps": [
+                    "r = i − π^e = 7.2% − 2.7% = 4.5%."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Draw a correctly labeled graph of Nordland's market for loanable funds showing the effect of the tax-free retirement savings accounts on the equilibrium real interest rate (r_1 → r_2) and equilibrium quantity of loanable funds (Q_1 → Q_2).",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Draws a correctly labeled loanable funds graph (Real Interest Rate vs. Quantity of Loanable Funds) with initial equilibrium (Q_1, r_1)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Shifts supply of loanable funds rightward from S_{LF1} to S_{LF2}, showing r falling (r_1 → r_2) and Q rising (Q_1 → Q_2)."
+                    }
+                  ],
+                  "answer": "See completed loanable funds graph (mac-fr-money-banking-and-monetary-policy-f3): stronger incentives to save shift S_{LF1} rightward to S_{LF2}, lowering the real interest rate from r_1 to r_2 and raising equilibrium quantity of loanable funds from Q_1 to Q_2.",
+                  "steps": [
+                    "Higher household saving → S_{LF} shifts right → r ↓ and Q_{LF} ↑."
+                  ],
+                  "answerFigureIds": [
+                    "mac-fr-money-banking-and-monetary-policy-f3"
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain how the higher equilibrium quantity of loanable funds Q_2 affects Nordland's long-run aggregate supply (LRAS) over the coming decade.",
+                  "points": 2,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "States that vertical LRAS shifts rightward (long-run economic growth accelerates)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Explains that lower real interest rates and larger Q_2 expand private capital investment in factories and equipment, increasing capital per worker and labor productivity."
+                    }
+                  ],
+                  "answer": "Nordland's LRAS curve shifts rightward over the coming decade because the lower real interest rate encourages businesses to borrow and invest more (Q_2 > Q_1), expanding physical capital per worker and raising labor productivity.",
+                  "steps": [
+                    "r ↓ → higher private investment I → larger physical capital stock → higher productivity → LRAS shifts right."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

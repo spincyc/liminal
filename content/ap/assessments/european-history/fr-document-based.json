@@ -1,0 +1,168 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "european-history",
+  "id": "fr-document-based",
+  "kind": "fr-set",
+  "title": "Free-response workshop: Document-Based Questions (DBQ)",
+  "author": "eh-fr-author",
+  "directions": "Single-type DBQ workshop featuring 2 complete seven-document prompts—each containing an original visual document—paced at 60 minutes per prompt including a 15-minute reading period (120 minutes total). No calculator is permitted. Score each essay independently across the seven atomic 1-point rubric criteria. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in European History are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "eh-fr-document-based-f1",
+      "alt": "Schematic map titled Doc 7: Political and Confessional Settlement of Westphalia (1648) showing French gains in Alsace, Swedish gains in Western Pomerania, newly recognized independence of the Dutch Republic and Swiss Confederation, over 300 sovereign principalities inside the Holy Roman Empire with Catholic, Lutheran, and Calvinist options, and Habsburg Austria consolidating its hereditary lands.",
+      "caption": "Document 7 (Question 1 DBQ): Schematic map of territorial and political shifts under the 1648 Peace of Westphalia."
+    },
+    {
+      "id": "eh-fr-document-based-f2",
+      "alt": "Line graph titled Doc 7: Intra-Community Share of EEC/EC Merchandise Exports (1958–1992) showing intra-Community exports rising steadily from 34% in 1958 to 43% in 1964, 51% in 1972, 55% in 1982, 57% in 1986 (Single European Act), and 61% in 1992 (Maastricht Treaty).",
+      "caption": "Document 7 (Question 2 DBQ): Share of EEC/EC member states' merchandise exports traded within the Community, 1958–1992."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "eh-fr-document-based-s1",
+      "title": "DBQ Packet 1 (Documents 1–7): Religion vs. Dynastic Politics in European Conflicts (1517–1648)",
+      "text": "Note: Document 2 is a pre-1931 public-domain historical text; Documents 1 and 3 through 6 are original Liminal historical summaries; Document 7 is an original Liminal schematic map of the 1648 Peace of Westphalia.\n\nDocument 1 — Source: Liminal Historical Summary of Martin Luther, Address to the Christian Nobility of the German Nation (1520): Appealing to the doctrine of the priesthood of all baptized believers, Luther argued that secular magistrates share Christian spiritual standing and therefore hold rightful authority to reform a corrupt Church. He urged German princes and imperial cities to curb Roman financial exactions, halt papal annate revenues leaving Germany, and convene a free reform council.\n\nDocument 2 — Source: Holy Roman Emperor Charles V, statement read to the Imperial Diet of Worms (April 1521): \"You know that I am descended from the most Christian emperors of the noble German nation, from the Catholic kings of Spain, the archdukes of Austria, and the dukes of Burgundy, all of whom remained faithful sons of the Roman Church... A single friar who goes counter to all Christianity for a thousand years must be wrong. Therefore I am resolved to stake my kingdoms, my dominions, my body, and my soul upon this cause.\"\n\nDocument 3 — Source: Liminal Historical Summary of the Peace of Augsburg, imperial decree issued in the Holy Roman Empire (September 1555): Seeking to restore civil order across the Empire, the decree barred both the Emperor and territorial rulers from attacking any imperial estate on account of the Augsburg Confession (Lutheranism). Each territorial prince received legal authority to choose either Catholicism or Lutheranism for his realm, while dissenting subjects received the right to sell their property and emigrate peacefully.\n\nDocument 4 — Source: Liminal Historical Summary of King Henry IV of France, address to the Catholic Parlement of Paris urging registration of the Edict of Nantes (1599): Speaking informally in his royal cabinet like a father appealing to his household, Henry IV defended limited Huguenot toleration as essential for national survival. He urged Parisian magistrates to stop dividing the kingdom into warring Catholics and Huguenots, insisting that all subjects act as loyal Frenchmen and win converts through peaceful example rather than civil bloodshed that invited Spanish intervention.\n\nDocument 5 — Source: Liminal Historical Summary of King Gustavus Adolphus of Sweden, War Manifesto justifying Swedish military intervention in Germany (1630): Explaining Sweden's entry into the Thirty Years' War, Gustavus Adolphus denounced Imperial Habsburg armies for crushing northern German Protestant princes and suppressing Evangelical liberties while seizing Baltic coastal ports. He framed Sweden's expedition as simultaneously defending oppressed fellow Protestants and safeguarding Swedish maritime commerce and Baltic security.\n\nDocument 6 — Source: Liminal Historical Summary of Cardinal Armand-Jean du Plessis de Richelieu, Chief Minister of Catholic France, Political Testament (written c. 1635–1642): Counseling King Louis XIII, Richelieu insisted that the public interest of the state must stand above every other political aim. Even though the French monarch bore the title of eldest son of the Catholic Church, reason of state forbade letting Habsburg Spain and Austria establish universal dominance over Europe—making French subsidies to Protestant Sweden and alliances with German princes indispensable to break Habsburg encirclement.\n\nDocument 7 — Source: Schematic Map of the Peace of Westphalia (1648, Visual Map): Examine the schematic map below detailing territorial transfers, newly recognized independent republics, and imperial political-confessional fragmentation in 1648.",
+      "figureIds": [
+        "eh-fr-document-based-f1"
+      ]
+    },
+    {
+      "id": "eh-fr-document-based-s2",
+      "title": "DBQ Packet 2 (Documents 1–7): Cold War Rivalry vs. Internal European Initiatives in European Integration (1945–1993)",
+      "text": "Note: Documents 1 and 5 are original Liminal historical summaries; Documents 2, 3, 4, and 6 are public diplomatic declarations and international treaty texts; Document 7 is an original Liminal trade-share chart.\n\nDocument 1 — Source: Liminal Historical Summary of Former British Prime Minister Winston Churchill's Public Address at the University of Zurich (September 19, 1946): Surveying postwar Europe's ruined cities and destitute populations, Churchill warned that lingering nationalist hatreds threatened renewed catastrophe unless Europeans built a cooperative regional federation resembling a United States of Europe. He argued that European reconciliation had to begin with a direct partnership between historic adversaries France and Germany, supported by Great Britain, the Commonwealth, and the United States as sympathetic partners.\n\nDocument 2 — Source: U.S. Secretary of State George C. Marshall, public address at Harvard University proposing the European Recovery Program (June 5, 1947): \"Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist... Before the United States Government can proceed much further, there must be some agreement among the countries of Europe as to the requirements of the situation—the initiative, I think, must come from Europe.\"\n\nDocument 3 — Source: French Foreign Minister Robert Schuman, Schuman Declaration proposing the European Coal and Steel Community (May 9, 1950): \"World peace cannot be safeguarded without the making of creative efforts proportionate to the dangers which threaten it... The French Government proposes that Franco-German production of coal and steel as a whole be placed under a common High Authority, within the framework of an organization open to the participation of the other countries of Europe. The solidarity in production thus established will make it plain that any war between France and Germany becomes not merely unthinkable, but materially impossible.\"\n\nDocument 4 — Source: Treaty of Rome establishing the European Economic Community, Preamble and Core Clauses signed by France, West Germany, Italy, Belgium, the Netherlands, and Luxembourg (March 25, 1957): \"Determined to lay the foundations of an ever closer union among the peoples of Europe; resolved to ensure the economic and social progress of their countries by common action to eliminate the barriers which divide Europe... The Community shall establish a common market abolishing customs duties and quantitative restrictions between Member States and setting a common customs tariff toward third countries.\"\n\nDocument 5 — Source: Liminal Historical Summary of French President Charles de Gaulle's Press Conference on European Policy (January 14, 1963): Vetoing Great Britain's first application to join the European Economic Community, President de Gaulle argued that Britain's deep military, financial, and Commonwealth ties to the United States would turn the continental common market into a vast Atlantic bloc subordinated to American leadership. Instead, de Gaulle championed a cooperative Europe of sovereign nation-states capable of acting as an independent diplomatic force between Washington and Moscow.\n\nDocument 6 — Source: Treaty on European Union (Maastricht Treaty), Core Provisions signed by twelve EC member states following the collapse of the Soviet Union (February 7, 1992): \"Resolved to mark a new stage in the process of European integration undertaken with the establishment of the European Communities, recalling the historic importance of the ending of the division of the European continent... The Union sets itself the objective of establishing an economic and monetary union, ultimately including a single currency, introducing citizenship of the Union, and asserting its identity on the international scene through a common foreign and security policy.\"\n\nDocument 7 — Source: Historical Intra-Community Share of EEC/EC Merchandise Exports (1958–1992, Visual Chart): Examine the line graph below tracking the rising percentage of EEC/EC member states' total merchandise exports shipped to fellow member states from 1958 through 1992.",
+      "figureIds": [
+        "eh-fr-document-based-f2"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Document-Based Questions",
+          "minutes": 120,
+          "calculator": "none",
+          "directions": "Complete both 7-document DBQ essays (60 minutes each, including 15 minutes of active reading and clustering plus 45 minutes of drafting). Use at least 4 documents to support your argument (aim for 6–7), integrate specific evidence beyond the documents, and explain HIPP sourcing for at least 2 documents.",
+          "items": [
+            {
+              "id": "eh-fr-document-based-fr1",
+              "type": "DBQ",
+              "topics": [
+                "EH.2.WARS_OF_RELIGION_WESTPHALIA",
+                "EH.2.PROTESTANT_REFORMATIONS",
+                "EH.2.CATHOLIC_COUNTER_REFORMATION"
+              ],
+              "prompt": "Question 1 (DBQ — suggested time: 60 minutes, including 15-minute reading period). Carefully read Documents 1 through 7 in DBQ Packet 1 above, including the schematic map of the 1648 Peace of Westphalia in Document 7.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which religious beliefs, rather than political and dynastic ambitions, shaped European conflicts between 1517 and 1648.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Advances a defensible claim evaluating the relative weight and chronological evolution of religious convictions versus political/dynastic ambitions across 1517–1648 (e.g., arguing that sincere confessional zeal ignited early Reformation wars and mobilized societies, yet dynastic state-building and balance-of-power ambitions increasingly overtook religion and ultimately dictated the secular Westphalian order by 1648)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates 1517–1648 conflicts within broader developments—such as late medieval papal-secular friction, printing-press pamphlet spread, New Monarchs' state centralization, Habsburg imperial consolidation under Charles V, and the explosive break triggered by Luther's 1517 Ninety-Five Theses."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Document Description >=3 Docs (1 pt): Accurately describes relevant content from at least three documents in Packet 1 relating to religious motives or dynastic statecraft."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Document Argument Support >=4 Docs (1 pt): Deploys at least four documents (ideally 6–7) actively to substantiate the argument—pairing Docs 1, 2 & 5 on confessional devotion with Docs 3, 4, 5, 6 & 7 on princely sovereignty, politique unity, and anti-Habsburg geopolitics."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Integrates at least one specific piece of historical evidence outside the packet—such as the 1524–1525 German Peasants' War, Henry VIII's 1534 Act of Supremacy, the 1572 St. Bartholomew's Day Massacre, the Dutch Revolt against Philip II, the 1588 Spanish Armada, the 1618 Defenestration of Prague, or Albrecht von Wallenstein's mercenary campaigns."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — HIPP Sourcing >=2 Docs (1 pt): Explains clearly how HIPP (Historical situation, Intended audience, Purpose, or POV) shapes at least two documents—such as Luther appealing directly to German nobles' anti-Roman financial resentment (Doc 1); Charles V speaking as dynastic Habsburg emperor linking Catholic faith to imperial legitimacy (Doc 2); Henry IV addressing hostile Catholic magistrates in Paris to sell pragmatic toleration (Doc 4); or Richelieu writing confidentially as a Catholic cardinal prioritizing French raison d'etat over religious unity (Doc 6)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Demonstrates sustained complexity—explicitly tracing the chronological shift from confessional warfare (1520s–1560s) to secular raison d'etat (1630s–1648), analyzing hybrid motives INSIDE a single actor like Gustavus Adolphus (Doc 5) or Luther's appeal to secular princes (Doc 1), OR using all 7 docs while sourcing >=4 insightfully."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Although genuine theological convictions over salvation and papal authority ignited sixteenth-century European conflicts and mobilized rulers and commoners alike, political and dynastic ambitions were entangled with religion from the start and progressively superseded confessional loyalty—culminating by 1648 in a secularized balance-of-power order driven by raison d'etat.\n\nContextualization: Gutenberg's printing press rapidly amplified Martin Luther's 1517 critique of papal indulgences just as centralizing 'New Monarchs' and Charles V's vast Habsburg Empire were vying for supremacy across Western and Central Europe.\n\nModel Body Paragraph Architecture:\n1. Authentic Confessional Zeal and Dynastic Entanglement in the Early Reformation (Docs 1, 2, 5 + Outside Evidence): Show that religious conviction truly mattered—Charles V declared at the 1521 Diet of Worms (Doc 2) that he would stake his kingdoms and soul to defend a thousand years of Catholic orthodoxy [HIPP Doc 2: As heir to both Spanish and Austrian Habsburg crowns, Charles V's POV fused personal Catholic devotion with dynastic authority over a fragile German empire]. Even a century later, Swedish King Gustavus Adolphus (Doc 5) framed his 1630 entry into the Thirty Years' War as rescuing oppressed fellow Protestants (following outside-evidence triggers like the 1618 Defenestration of Prague and Ferdinand II's 1629 Edict of Restitution). Yet show how political motives appeared immediately even in Doc 1: Luther in 1520 shrewdly appealed to German princes' resentment over papal annate revenues leaving Germany—an appeal to secular sovereignty that helped rulers confiscate monastic lands.\n2. Pragmatic Politique Compromises Placing Civic Survival Above Uniformity (Docs 3, 4 + Outside Evidence): Demonstrate how devastating religious wars forced rulers to prioritize territorial peace over doctrinal victory. The 1555 Peace of Augsburg (Doc 3) institutionalized princely sovereignty (cuius regio, eius religio), granting rulers legal control over religion to stabilize the Empire. In France—after bloody sectarian horrors like the 1572 St. Bartholomew's Day Massacre (outside evidence)—former Huguenot Henry IV defended the Edict of Nantes before the skeptical Catholic Parlement of Paris (Doc 4) by insisting all subjects act as loyal Frenchmen to prevent Spanish armies from exploiting French civil war [HIPP Doc 4: Addressing resistant Catholic judges informally like a father appealing to his household, Henry IV tailored patriotic anti-Spanish rhetoric to persuade magistrates that religious compromise saved the French monarchy].\n3. Triumph of Secular Raison d'Etat and Balance of Power (Docs 5, 6, 7): Prove the decisive shift during the Thirty Years' War's later phases. Notice Gustavus Adolphus's dual motive in Doc 5: he intervened equally to safeguard Baltic coastal ports and Swedish maritime commerce. Most starkly, Catholic Cardinal Richelieu (Doc 6) explicitly proclaimed the public interest of the state as the crown's supreme goal, subsidizing Protestant Sweden against Catholic Habsburg Spain and Austria to block universal Habsburg dominance [HIPP Doc 6: Writing privately in his Political Testament for King Louis XIII, Richelieu spoke with blunt candor unrestrained by public pious slogans]. Document 7's schematic map of the 1648 Peace of Westphalia seals the proof: rather than a Catholic or Protestant crusade victory, France gained Alsace, Sweden took Baltic mouths, Dutch and Swiss independence was confirmed, and 300+ German states won sovereign foreign-policy rights—cementing political balance of power over confessional unity.",
+                  "steps": [
+                    "Check Thesis: Does your thesis evaluate BOTH religious and political/dynastic motives and trace how their balance shifted by 1648?",
+                    "Check Visual Map Use: Did you cite concrete outcomes from Document 7's Westphalia map (French Alsace, Swedish Pomerania, 300+ sovereign HRE states, independent Dutch/Swiss)?",
+                    "Check HIPP & Outside Evidence: Did you analyze HIPP on >=2 docs (e.g., Luther 1520, Charles V 1521, Henry IV 1599, Richelieu) AND cite >=1 outside event (St. Bartholomew's Day, Dutch Revolt, Armada, Defenestration of Prague)?",
+                    "Self-scoring notice: Award 0 or 1 point independently on each of the 7 rubric criteria (Thesis/Claim, Contextualization, Document Description >=3 docs, Document Argument Support >=4 docs, Evidence Beyond Documents, HIPP Sourcing >=2 docs, Complexity; 7 raw points maximum). Liminal DBQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-fr-document-based-s1"
+            },
+            {
+              "id": "eh-fr-document-based-fr2",
+              "type": "DBQ",
+              "topics": [
+                "EH.9.EUROPEAN_INTEGRATION_MIGRATION",
+                "EH.9.COLD_WAR_BLOCS_DECOLONIZATION",
+                "EH.9.COLLAPSE_OF_COMMUNISM_1989"
+              ],
+              "prompt": "Question 2 (DBQ — suggested time: 60 minutes, including 15-minute reading period). Carefully read Documents 1 through 7 in DBQ Packet 2 above, including the intra-Community export graph in Document 7.",
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Evaluate the extent to which Cold War rivalry, rather than internal European initiatives, drove Western European economic and political integration between 1945 and 1993.",
+                  "points": 7,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Thesis / Claim (1 pt): Advances a defensible claim evaluating the relative roles of Cold War superpower pressures versus internal European peace and economic initiatives across 1945–1993 with a clear line of reasoning (for example, arguing that while U.S. Marshall Plan leverage and Soviet Cold War threats provided the vital initial security umbrella and urgency in 1947–1957, internal European determination to end Franco-German warfare and capture self-reinforcing common-market trade ultimately sustained and deepened integration even after the Cold War ended in 1992–1993)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Contextualization (1 pt): Situates post-1945 integration within the catastrophic devastation of World War I, interwar protectionism/Great Depression, World War II's destruction of European empires and cities, and the emerging U.S.-Soviet Iron Curtain split across Germany in 1945–1949."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Document Description >=3 Docs (1 pt): Accurately describes relevant content from at least three documents in Packet 2 regarding Cold War pressures or internal European integration motives."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence — Document Argument Support >=4 Docs (1 pt): Uses at least four documents (ideally 6–7) actively to prove the thesis—pairing Doc 2 (Marshall Plan/Cold War urgency) and Doc 5 (de Gaulle's anti-hegemonic Cold War autonomy) against Docs 1, 3, 4, 6 & 7 (Franco-German peace, common market, post-Cold War Maastricht deepening, and rising intra-EC trade)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Evidence Beyond the Documents (1 pt): Integrates at least one specific historical fact outside the packet—such as the 1948–1949 Berlin Airlift, 1949 NATO founding, West Germany's Wirtschaftswunder, the 1956 Suez Crisis accelerating continental unity, the 1973 UK/Ireland/Denmark accession, the 1986 Single European Act, or 1990 German reunification fueling French eagerness for monetary union."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — HIPP Sourcing >=2 Docs (1 pt): Explains convincingly how HIPP (Historical situation, Intended audience, Purpose, or POV) shapes at least two documents—such as Marshall speaking at Harvard in June 1947 right after the Truman Doctrine to rally U.S. congressional support without overtly provoking Moscow (Doc 2); Schuman proposing the ECSC in May 1950 to solve French security fears over reviving West German industry safely (Doc 3); de Gaulle's nationalist French POV after the 1956 Suez humiliation and 1962 Algerian exit motivating his 1963 British veto (Doc 5); or Maastricht's 1992 drafting immediately after German reunification and Soviet dissolution (Doc 6)."
+                    },
+                    {
+                      "points": 1,
+                      "criterion": "Analysis & Reasoning — Complexity (1 pt): Demonstrates sustained complexity—explicitly distinguishing EARLY Cold War catalysis (1947–1951) from LATER self-sustaining European dynamics proven by Maastricht AFTER the Soviet collapse (Doc 6) and Doc 7's steady rise from 34% to 61% intra-EC exports, OR analyzing how Cold War resentment of American dominance itself paradoxically motivated European autonomy (Doc 5)."
+                    }
+                  ],
+                  "answer": "Model Defensible Thesis: Although American Cold War strategy and fear of Soviet expansion supplied essential initial funding and military security that catalyzed early Western European cooperation between 1947 and 1957, internal European determination to make another Franco-German war impossible and capture deep common-market prosperity ultimately drove integration—a reality proven both by French efforts to build independence from Washington and by the deepening of the European Union at Maastricht after the Cold War had already ended.\n\nContextualization: Emerging from two catastrophic world wars, interwar tariff nationalism, and 1945 rubble, Western European democracies faced both economic collapse and Soviet control over Eastern Europe as the Iron Curtain descended across divided Germany.\n\nModel Body Paragraph Architecture:\n1. Cold War Catalysis and American Leverage (Docs 2, 5 + Outside Evidence): Acknowledge the indispensable Cold War spark. In June 1947, U.S. Secretary of State George Marshall (Doc 2) pledged American reconstruction aid to fight 'hunger, poverty, desperation, and chaos'—explicitly conditioning U.S. dollars on cooperative European planning (creating the OEEC). [HIPP Doc 2: Speaking weeks after the Truman Doctrine amid rising communist party strength in France and Italy, Marshall framed anti-Soviet containment in neutral humanitarian terms to win broad American and European backing.] Combined with the 1948–1949 Berlin Airlift and 1949 NATO founding (outside evidence), the U.S. security umbrella gave Western Europeans the safety needed to rebuild West Germany without fearing renewed aggression. Yet Document 5 complicates any simplistic claim that integration was merely an American Cold War project: in 1963, Charles de Gaulle vetoed British EEC entry specifically to prevent the common market from becoming an Atlantic bloc subordinated to American leadership [HIPP Doc 5: Reflecting Gaullist French pride after the 1956 Suez humiliation showed Anglo-American dominance, de Gaulle sought continental European integration as an autonomous diplomatic force].\n2. Internal European Peace Imperatives: Healing the Franco-German Rift (Docs 1, 3, 4): Prove that Europe's own horror at three Franco-German wars (1870, 1914, 1939) preceded and transcended superpower rivalry. Before the Marshall Plan even existed, Winston Churchill urged audiences in Zurich in September 1946 (Doc 1) to construct a cooperative regional union anchored in Franco-German reconciliation. Four years later, French Foreign Minister Robert Schuman (Doc 3) unveiled Jean Monnet's ECSC blueprint—placing French and West German coal and steel under a supranational High Authority so war would become 'materially impossible' [HIPP Doc 3: Facing inevitable Allied pressure to rebuild West Germany's Ruhr factories in 1950, Schuman brilliantly turned potential German industrial revival from a French security threat into shared supranational control]. The 1957 Treaty of Rome (Doc 4) built directly on this European initiative to abolish internal tariffs and establish 'an ever closer union.'\n3. Self-Sustaining Economic Interdependence and Post-Cold War Deepening (Docs 6, 7 + Outside Evidence): Deliver the decisive chronological test using Documents 6 and 7. Document 7 shows that once the EEC customs union took effect in 1958, intra-Community exports rose inexorably from 34% (1958) to 51% (1972), 57% (1986 Single European Act), and 61% (1992)—creating powerful internal commercial constituencies for deeper single-market rules regardless of superpower tensions. Most decisively, Document 6's February 1992 Maastricht Treaty did NOT unravel when the Soviet Union dissolved in December 1991; instead, member states explicitly cited 'the ending of the division of the European continent'—and outside evidence of 1990 German reunification prompting France to anchor unified Germany inside a single euro currency—to launch EU citizenship, monetary union, and common foreign policy.",
+                  "steps": [
+                    "Check Thesis: Does your thesis weigh Cold War pressures against internal European peace/economic drivers across the full 1945–1993 timeline?",
+                    "Check Quantitative Chart Integration: Did you cite Document 7's steady climb from 34% (1958) to 61% (1992) as proof of self-reinforcing internal trade integration?",
+                    "Check Chronological Test: Did you use Document 6 (1992 Maastricht AFTER the Soviet collapse) + HIPP on >=2 docs + outside evidence (NATO, Berlin Airlift, Suez 1956, German reunification 1990)?",
+                    "Self-scoring notice: Award 0 or 1 point independently on each of the 7 rubric criteria (Thesis/Claim, Contextualization, Document Description >=3 docs, Document Argument Support >=4 docs, Evidence Beyond Documents, HIPP Sourcing >=2 docs, Complexity; 7 raw points maximum). Liminal DBQ rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "eh-fr-document-based-s2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "world-history",
+  "id": "unit-5",
+  "kind": "unit-test",
+  "unitId": "u5",
+  "title": "Unit 5 test: Revolutions (c. 1750–1900)",
+  "author": "wh-unit-author",
+  "directions": "Unit 5 assessment aligned with AP® World History: Modern (45 minutes total): Section I contains 15 stimulus-based four-choice (A–D) multiple-choice questions (18 minutes), and Section II contains 2 three-part Short-Answer Questions (27 minutes, 3 raw points each). No calculator is permitted. Record raw points by section only. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+  "figures": [
+    {
+      "id": "wh-u5-f1",
+      "alt": "Multi-series line graph of estimated share of world manufacturing output from 1750 to 1900: China falls from 33% to 6%, India falls from 25% to 2%, Britain rises from 2% to 23% in 1880 and 19% in 1900, and the United States climbs from 2% in 1830 to 24% in 1900.",
+      "caption": "Estimated regional shares of world manufacturing output, 1750–1900 (illustrative synthesis)."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "wh-u5-s1",
+      "title": "Public-Domain Excerpt: Simon Bolivar, Letter from Jamaica (1815)",
+      "text": "Context: Writing from exile in Jamaica during the Latin American wars of independence, Venezuelan revolutionary leader Simon Bolivar explained why Spanish-American creoles broke with Madrid.\n\n\"We are neither Indian nor European, but a species midway between the legitimate proprietors of this country and the Spanish usurpers. Americans today, and perhaps to a greater extent than ever before, occupy no other place in society than that of serfs fit for work, and at the most that of simple consumers... We were never viceroys or governors, save in the rarest instances; seldom archbishops and bishops; diplomats never; in the army only subordinates.\""
+    },
+    {
+      "id": "wh-u5-s2",
+      "title": "Public-Domain Excerpt: Mary Wollstonecraft, A Vindication of the Rights of Woman (1792)",
+      "text": "Context: Writing during the French Revolution in response to Enlightenment thinkers who excluded women from civic education and citizenship, British philosopher Mary Wollstonecraft argued for women's rational equality.\n\n\"If children are to be educated to understand the true principle of patriotism, their mother must be a patriot; and the love of mankind, from which an orderly train of virtues spring, can only be produced by considering the moral and civil interest of mankind; but the education and situation of woman, at present, shuts her out from such investigations.\""
+    },
+    {
+      "id": "wh-u5-s3",
+      "title": "Estimated Share of World Manufacturing Output (1750–1900)",
+      "text": "Analyze the multi-series line graph tracing estimated shares of global manufacturing output for China, India, Britain, and the United States between 1750 and 1900.",
+      "figureIds": [
+        "wh-u5-f1"
+      ]
+    },
+    {
+      "id": "wh-u5-s4",
+      "title": "Public-Domain Excerpt: Meiji Charter Oath of Japan (April 1868)",
+      "text": "Context: Following the overthrow of the Tokugawa Shogunate and the arrival of Western gunboats, Emperor Meiji's new government proclaimed five guiding principles for national transformation.\n\n\"1. Deliberative assemblies shall be widely established and all matters decided by public discussion. 2. All classes, high and low, shall unite in vigorously carrying out the administration of affairs of state. 3. The common people, no less than the civil and military officials, shall each be allowed to pursue his own calling. 4. Evil customs of the past shall be broken off and everything based upon the just laws of Nature. 5. Knowledge shall be sought throughout the world so as to strengthen the foundations of imperial rule.\""
+    },
+    {
+      "id": "wh-u5-s5",
+      "title": "Public-Domain Excerpt: Karl Marx and Friedrich Engels, Manifesto of the Communist Party (1848; Samuel Moore Translation, 1888)",
+      "text": "Context: Observing rapid British and Continental factory urbanization, Karl Marx and Friedrich Engels critiqued industrial capitalism and predicted class struggle.\n\n\"Modern industry has converted the little workshop of the patriarchal master into the great factory of the industrial capitalist. Masses of labourers, crowded into the factory, are organised like soldiers... Not only are they slaves of the bourgeois class, and of the bourgeois State; they are daily and hourly enslaved by the machine, by the overlooker, and, above all, by the individual bourgeois manufacturer himself.\""
+    },
+    {
+      "id": "wh-u5-s6",
+      "title": "Liminal Practice Secondary Source: Comparing State-Led vs. Market-Led Industrialization",
+      "text": "Note: Original Liminal practice historiographical summary.\n\n\"While Britain's first wave of cotton and iron mechanization grew primarily from private entrepreneurs, accessible coal seams, colonial markets, and legal property rights, late nineteenth-century industrializers such as Meiji Japan, Tsarist Russia, and earlier Ottoman Egypt relied heavily on state ministries to build railroads, charter banks, hire foreign engineers, and launch strategic steel and textile enterprises.\""
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "minutes": 18,
+          "calculator": "none",
+          "directions": "Choose the single best option (A–D) for each of the 15 stimulus-based questions. No calculator is permitted.",
+          "items": [
+            {
+              "id": "wh-u5-mc01",
+              "prompt": "What primary grievance of Spanish-American creoles does Simon Bolivar highlight in the Letter from Jamaica?",
+              "choices": [
+                "British armies invaded Venezuela to suppress Catholic parishes in 1810",
+                "Spanish mercantilist restrictions and exclusion of creoles from top colonial offices",
+                "Spanish viceroys granted Indigenous peasants control over all creole haciendas",
+                "Madrid forced creole merchants to adopt industrial communism across Caracas"
+              ],
+              "key": "B",
+              "rationale": "Bolivar voices classic creole frustration: wealthy American-born Spaniards were treated as economic 'simple consumers' under mercantilism while European-born peninsulares monopolized high imperial offices.",
+              "distractorNotes": {
+                "A": "Bolivar actually looked to Britain for diplomatic sympathy while fighting Spanish imperial monopolies.",
+                "C": "Indigenous communities remained heavily marginalized rather than controlling creole land estates.",
+                "D": "Spain enforced royal mercantilism; socialist industrial movements emerged decades later in Europe."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "stimulusId": "wh-u5-s1"
+            },
+            {
+              "id": "wh-u5-mc02",
+              "prompt": "How did the Haitian Revolution (1791–1804) differ most dramatically from the creole-led Spanish-American revolutions Bolivar championed?",
+              "choices": [
+                "Haiti maintained plantation slavery until 1888 while remaining loyal to France",
+                "Haitian revolutionaries rejected all Enlightenment ideals of universal natural rights",
+                "Enslaved Africans led Haiti's revolt, abolishing slavery and colonial rule together",
+                "Haiti relied on Spanish royal armies to defeat French colonial planters"
+              ],
+              "key": "C",
+              "rationale": "Unlike creole-led movements in mainland Spanish America that preserved elite social hierarchies, Saint-Domingue's revolution was driven by enslaved Africans who overturned chattel slavery and European rule simultaneously.",
+              "distractorNotes": {
+                "A": "Haiti abolished slavery permanently and became the world's first independent Black republic in 1804.",
+                "B": "Toussaint Louverture explicitly appealed to French Revolutionary declarations of universal human liberty.",
+                "D": "While alliances shifted during the 1790s, Black insurgent armies led by Louverture and Dessalines defeated French expeditionary forces themselves."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "stimulusId": "wh-u5-s1"
+            },
+            {
+              "id": "wh-u5-mc03",
+              "prompt": "Which immediate European political upheaval triggered the rapid outbreak of Spanish-American independence juntas after 1808?",
+              "choices": [
+                "Otto von Bismarck's unification of the German Empire after Sedan",
+                "The Ottoman conquest of Lisbon blocking Atlantic silver galleons",
+                "The signing of the Treaty of Versailles dissolving European empires",
+                "Napoleon's 1808 invasion of Spain and deposition of the Bourbon king"
+              ],
+              "key": "D",
+              "rationale": "When Napoleon deposed Spain's King Ferdinand VII in 1808 and placed Joseph Bonaparte on the throne, colonial creoles formed local juntas questioning Madrid's legitimacy, accelerating full independence wars.",
+              "distractorNotes": {
+                "A": "German unification occurred in 1871, nearly half a century after South American independence.",
+                "B": "Ottoman naval forces never conquered Lisbon or disrupted nineteenth-century Iberian thrones.",
+                "C": "The Treaty of Versailles ended World War I in 1919, over a century after Spanish-American revolutions."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "stimulusId": "wh-u5-s1"
+            },
+            {
+              "id": "wh-u5-mc04",
+              "prompt": "How does Mary Wollstonecraft frame her argument for women's education in the 1792 excerpt?",
+              "choices": [
+                "She opposes patriotic citizenship as incompatible with family upbringing",
+                "She argues women should abandon literacy to preserve medieval guild customs",
+                "She applies Enlightenment reason and civic virtue to demand women's inclusion",
+                "She insists only hereditary aristocrats deserve voting rights in parliamentary states"
+              ],
+              "key": "C",
+              "rationale": "Wollstonecraft turned Enlightenment thinkers' own premises—rationality, natural rights, and civic patriotism—against male-only citizenship, insisting women needed equal education to participate morally in public life.",
+              "distractorNotes": {
+                "A": "She links women's civic education directly to raising informed, patriotic citizens.",
+                "B": "Wollstonecraft explicitly challenges educational exclusion and demands rigorous intellectual training for women.",
+                "D": "She invokes 'the moral and civil interest of mankind,' pushing beyond aristocratic exclusion."
+              },
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS",
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-u5-s2"
+            },
+            {
+              "id": "wh-u5-mc05",
+              "prompt": "Which nineteenth-century movement continued Wollstonecraft's arguments by issuing a public manifesto demanding women's legal equality and suffrage?",
+              "choices": [
+                "The 1815 Congress of Vienna restoring European kings",
+                "The 1848 Seneca Falls Convention's Declaration of Sentiments",
+                "The 1884 Berlin Conference partitioning sub-Saharan African territories",
+                "The 1842 Treaty of Nanjing opening Chinese treaty ports to British merchants"
+              ],
+              "key": "B",
+              "rationale": "At Seneca Falls in 1848, activists like Elizabeth Cady Stanton and Lucretia Mott modeled the Declaration of Sentiments on the Declaration of Independence, pressing for women's education, property rights, and voting.",
+              "distractorNotes": {
+                "A": "The Congress of Vienna sought conservative monarchical restoration, not women's political suffrage.",
+                "C": "The Berlin Conference established European colonial ground rules for Africa, unrelated to feminism.",
+                "D": "The Treaty of Nanjing ended the First Opium War between Britain and Qing China."
+              },
+              "topics": [
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS",
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS"
+              ],
+              "stimulusId": "wh-u5-s2"
+            },
+            {
+              "id": "wh-u5-mc06",
+              "prompt": "How did nineteenth-century industrialization reshape gender roles differently for middle-class versus working-class women in Europe and North America?",
+              "choices": [
+                "Middle-class norms stressed domesticity while working-class women took factory wages",
+                "Early textile factories barred female workers in favor of rural cottage craft",
+                "Working-class wives left paid jobs as high factory wages supported families",
+                "Both middle-class and working-class women gained equal factory pay and parliamentary seats by 1850"
+              ],
+              "key": "A",
+              "rationale": "Industrialization sharpened class-based gender splits: prosperous bourgeois families idealized the 'cult of domesticity' at home, while economic necessity drew working-class women into paid mill and domestic labor.",
+              "distractorNotes": {
+                "B": "Early textile mills actively recruited young unmarried women and working-class mothers as lower-wage machine operators.",
+                "C": "Low industrial wages forced working-class women and children into textile mills, domestic service, and mines.",
+                "D": "Women received far lower factory wages than men and did not win national suffrage until the twentieth century in most industrial states."
+              },
+              "topics": [
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-u5-s2"
+            },
+            {
+              "id": "wh-u5-mc07",
+              "prompt": "What overarching global economic transformation between 1750 and 1900 is documented by the manufacturing output graph?",
+              "choices": [
+                "Industrialization spread evenly so every region held identical 25% shares by 1860",
+                "China and India retained over half of global manufacturing output through 1900",
+                "Britain's share peaked in 1750 before steadily declining during the entire nineteenth century",
+                "Mechanized Western factories overtook Asian handicraft producers in global share"
+              ],
+              "key": "D",
+              "rationale": "The graph illustrates the Great Divergence: steam-powered mechanization lifted Britain and the United States to dominant manufacturing shares while China and India's shares plunged from 58% combined in 1750 to 8% in 1900.",
+              "distractorNotes": {
+                "A": "By 1860, stark divergence had opened as Britain matched China while India fell to 9%.",
+                "B": "Combined Chinese and Indian output share fell sharply from 58% in 1750 to just 8% by 1900.",
+                "C": "Britain surged from 2% in 1750 to 23% by 1880 before the United States surpassed it in 1900."
+              },
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS",
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "wh-u5-s3"
+            },
+            {
+              "id": "wh-u5-mc08",
+              "prompt": "Which combination of local and imperial advantages best explains why Britain's manufacturing curve rose first between 1750 and 1860?",
+              "choices": [
+                "Direct subsidies paid by Qing emperors to modernize Yorkshire cotton looms",
+                "Abolishing private property in favor of state-owned agricultural collectives",
+                "Coal, iron, waterways, capital, property rights, and colonial cotton",
+                "Complete absence of urban urbanization or overseas colonial markets"
+              ],
+              "key": "C",
+              "rationale": "Britain combined cheap near-surface coal, navigable rivers and canals, agricultural enclosure freeing labor, banking capital, patent protections, and colonial cotton imports to pioneer factory mechanization.",
+              "distractorNotes": {
+                "A": "Qing China did not subsidize British industrialization; British mills undercut Asian handloom weavers.",
+                "B": "Britain's Enclosure Acts and parliamentary property protections favored private capital accumulation, not collectives.",
+                "D": "Rapid urban growth and vast overseas markets across India and the Americas absorbed British factory textiles."
+              },
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS"
+              ],
+              "stimulusId": "wh-u5-s3"
+            },
+            {
+              "id": "wh-u5-mc09",
+              "prompt": "What technological wave most directly propelled the United States past Britain to 24% of global manufacturing output by 1900?",
+              "choices": [
+                "Conquering British coal mines in Wales during the late 1880s",
+                "The Second Industrial Revolution in steel, chemicals, electricity, and rail",
+                "Banning all foreign immigration and closing transcontinental rail tracks",
+                "Returning from steam power back to hand-spun wool cottages across New England"
+              ],
+              "key": "B",
+              "rationale": "During the Second Industrial Revolution (post-1870), Bessemer steel, precision machine tools, chemicals, electricity, and continental rail networks propelled the United States and Germany ahead of Britain's older textile-coal base.",
+              "distractorNotes": {
+                "A": "United States growth drew on massive domestic coal, iron ore, oil, and continental railroad networks.",
+                "C": "Millions of European and Asian immigrants supplied labor while transcontinental rails unified national markets.",
+                "D": "American manufacturing surged through capital-intensive mechanized assembly lines and heavy steel, not cottage craft."
+              },
+              "topics": [
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "wh-u5-s3"
+            },
+            {
+              "id": "wh-u5-mc10",
+              "prompt": "What immediate external pressure prompted Japan's 1868 Meiji Restoration and the sweeping reforms outlined in the Charter Oath?",
+              "choices": [
+                "Western gunboat pressure and unequal treaties after Perry's arrival",
+                "Popular peasant demands to restore medieval feudal samurai privileges",
+                "A Russian Bolshevik military invasion of Tokyo following the 1917 revolution",
+                "Qing China's annexation of Japanese shipyards after the First Opium War"
+              ],
+              "key": "A",
+              "rationale": "Seeing Qing China humiliated by unequal treaties after the Opium Wars—and facing U.S. Commodore Perry's 1853 fleet—Meiji leaders overthrew the shogunate to industrialize defensively and preserve sovereignty.",
+              "distractorNotes": {
+                "B": "Meiji reformers actually abolished samurai stipends and hereditary domain fiefs to build a modern national army.",
+                "C": "The Bolshevik Revolution occurred in 1917, nearly fifty years after the 1868 Meiji Charter Oath.",
+                "D": "Qing China was defeated by Britain in the First Opium War, serving as a cautionary warning to Japanese reformers."
+              },
+              "topics": [
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION",
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "stimulusId": "wh-u5-s4"
+            },
+            {
+              "id": "wh-u5-mc11",
+              "prompt": "Which concrete policy carried out the Charter Oath's pledge that 'knowledge shall be sought throughout the world'?",
+              "choices": [
+                "Reimposing strict Tokugawa bans barring Japanese subjects from foreign travel",
+                "Closing domestic silk mills to import all finished textiles from Lancashire",
+                "Replacing the emperor with a French colonial governor",
+                "Sending the Iwakura Mission abroad, hiring Western advisors, and building model plants"
+              ],
+              "key": "D",
+              "rationale": "Meiji officials sent the Iwakura Mission to study Western legal, military, and industrial institutions, imported foreign specialists, and built state-funded model factories, telegraph lines, and railways.",
+              "distractorNotes": {
+                "A": "Meiji leaders reversed Tokugawa isolation completely by sending students and officials to Europe and North America.",
+                "B": "Japan modernized silk reeling and built state-backed shipyards, rail lines, and zaibatsu conglomerates.",
+                "C": "Meiji reforms strengthened imperial sovereignty under a modern constitutional state."
+              },
+              "topics": [
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "wh-u5-s4"
+            },
+            {
+              "id": "wh-u5-mc12",
+              "prompt": "How did the outcome of Japan's Meiji industrialization compare with Muhammad Ali's earlier state-led industrial effort in Egypt (c. 1805–1848)?",
+              "choices": [
+                "Both states rejected all foreign military advisors",
+                "Neither state attempted to build textile factories or reform traditional tax systems",
+                "Japan industrialized durably while British tariffs curbed Egyptian mills",
+                "Egypt became East Asia's leading steel exporter while Japan remained purely agrarian"
+              ],
+              "key": "C",
+              "rationale": "While Muhammad Ali built state cotton mills and modern armies in Egypt, British military intervention and free-trade treaties forced Egypt back into raw cotton exports, whereas Meiji Japan avoided Western conquest and industrialized rapidly.",
+              "distractorNotes": {
+                "A": "Both Muhammad Ali and Meiji leaders actively imported European military and engineering expertise.",
+                "B": "Both rulers centralized state taxes and constructed state-backed cotton and armaments workshops.",
+                "D": "Japan defeated Russia in 1905 as an industrial power, whereas Egypt shifted back toward raw cotton exports for British mills."
+              },
+              "topics": [
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION"
+              ],
+              "stimulusId": "wh-u5-s4"
+            },
+            {
+              "id": "wh-u5-mc13",
+              "prompt": "How did the diagnosis of industrial society in the 1848 Communist Manifesto clash directly with Adam Smith's earlier economic theory in The Wealth of Nations (1776)?",
+              "choices": [
+                "Marx argued industrial workers held no political capacity to organize collectively",
+                "Marx saw inevitable class exploitation where Smith saw mutual market gains",
+                "Smith demanded immediate state seizure of factories while Marx defended free markets",
+                "Both thinkers agreed medieval guilds should outlaw all mechanized factory tools"
+              ],
+              "key": "B",
+              "rationale": "Whereas Adam Smith argued that self-interested market competition guided by the 'invisible hand' enriched society broadly, Marx and Engels contended capitalist private ownership alienated workers and drove inevitable class conflict.",
+              "distractorNotes": {
+                "A": "Marx argued crowding workers into factories forged class solidarity capable of revolutionary organization.",
+                "C": "This reverses their positions: Smith championed laissez-faire private markets while Marx urged proletarian socialization of production.",
+                "D": "Both recognized industrial mechanization's vast productive power, disagreeing sharply on ownership and distribution."
+              },
+              "topics": [
+                "WH.5.ECONOMIC_THEORIES_REFORM",
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "stimulusId": "wh-u5-s5"
+            },
+            {
+              "id": "wh-u5-mc14",
+              "prompt": "Alongside revolutionary Marxism, how did many industrial workers and Western governments respond to the harsh factory conditions Marx and Engels described between 1848 and 1900?",
+              "choices": [
+                "Through labor unions, shorter-hour laws, public schooling, and social insurance",
+                "By dismantling all urban factories and relocating citizens back onto medieval manors",
+                "By barring propertyless male citizens from voting across Western Europe",
+                "By ending private joint-stock corporations in favor of royal bullion monopolies"
+              ],
+              "key": "A",
+              "rationale": "Gradualist reformers and labor unions pressed for factory safety regulations, limits on child labor, legalized collective bargaining, expanded male suffrage, and state pensions (such as Bismarck's social insurance in Germany).",
+              "distractorNotes": {
+                "B": "Urban industrial populations grew continuously even as reform movements mitigated worst workplace abuses.",
+                "C": "Suffrage expanded steadily across Britain, France, and Germany during the late nineteenth century.",
+                "D": "Transnational joint-stock corporations and limited-liability banks expanded enormously throughout the late 1800s."
+              },
+              "topics": [
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS",
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "stimulusId": "wh-u5-s5"
+            },
+            {
+              "id": "wh-u5-mc15",
+              "prompt": "Which defensive reform program did the Ottoman Empire launch between 1839 and 1876 to modernize legal codes, taxation, and military training in response to European industrial pressure?",
+              "choices": [
+                "The Enclosure Movement",
+                "The Continental System",
+                "The New Economic Policy (NEP)",
+                "The Tanzimat reforms"
+              ],
+              "key": "D",
+              "rationale": "Ottoman Tanzimat reformers abolished tax farming on paper, introduced secular commercial courts and modern schools, and declared legal equality for non-Muslim subjects—though conservative backlash later slowed implementation.",
+              "distractorNotes": {
+                "A": "Parliamentary enclosure consolidated open agricultural fields in early modern Britain.",
+                "B": "Napoleon's Continental System was an early-1800s French trade blockade aimed against Britain.",
+                "C": "Lenin's New Economic Policy operated in Soviet Russia during the 1920s, not the Ottoman Empire."
+              },
+              "topics": [
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "stimulusId": "wh-u5-s5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "title": "Free response",
+      "kind": "fr",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Short Answer",
+          "minutes": 27,
+          "calculator": "none",
+          "directions": "Answer both Short-Answer Questions completely (parts a, b, and c for each; 3 raw points per SAQ). Cite concrete historical evidence in complete sentences. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+          "items": [
+            {
+              "id": "wh-u5-fr1",
+              "type": "SAQ",
+              "prompt": "Use the secondary-source excerpt above comparing market-led and state-led industrialization (c. 1750–1900) to answer parts (a), (b), and (c). Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.5.INDUSTRIAL_REVOLUTION_ORIGINS",
+                "WH.5.GLOBAL_SPREAD_INDUSTRIALIZATION",
+                "WH.5.ECONOMIC_THEORIES_REFORM"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE geographic OR economic factor that explains why the Industrial Revolution began in Great Britain during the eighteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Identifies a concrete British advantage (e.g., abundant near-surface coal and iron deposits, navigable rivers/canals and natural harbors, agricultural enclosure expanding urban labor, colonial raw cotton/markets, or strong private property and banking institutions)."
+                    }
+                  ],
+                  "answer": "Great Britain possessed abundant, easily mined coal and iron deposits located near navigable rivers and ports, allowing entrepreneurs to power steam engines and transport heavy textiles cheaply.",
+                  "steps": [
+                    "Name a specific British geographic or institutional factor and link it to mechanization."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE specific state-led industrializing policy enacted by EITHER Meiji Japan OR Tsarist Russia between 1860 and 1900.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete policy (e.g., Meiji abolition of samurai domains, model state factories sold to zaibatsu, rail/telegraph buildout, or Russian Finance Minister Sergei Witte's Trans-Siberian Railway, protective tariffs, and foreign loans attracting French capital)."
+                    }
+                  ],
+                  "answer": "Under Finance Minister Sergei Witte in the 1890s, Tsarist Russia secured foreign investment loans, adopted protective tariffs, and directed state construction of the Trans-Siberian Railway to stimulate domestic steel, coal, and grain export industries.",
+                  "steps": [
+                    "Pick Japan or Russia, name a specific state initiative, and explain how it accelerated industrial growth."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE reason why state-led defensive modernization efforts in EITHER Qing China (Self-Strengthening Movement) OR the Ottoman Empire (Tanzimat) achieved more limited industrial transformation than Meiji Japan before 1900.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains concrete structural obstacles (e.g., conservative court/bureaucratic opposition such as Empress Dowager Cixi or Ottoman ulema/Janissary-era vested elites; foreign unequal treaties stripping tariff autonomy; massive war indemnities and debt; or regional fragmentation weakening central revenue)."
+                    }
+                  ],
+                  "answer": "Unlike Meiji Japan, Qing China's Self-Strengthening Movement was hampered by conservative imperial officials who resisted institutional overhaul, foreign unequal treaties that stripped China's ability to levy protective tariffs, and massive war indemnities draining state funds.",
+                  "steps": [
+                    "Identify specific internal resistance or external imperial constraints limiting Qing or Ottoman industrialization compared with Japan.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ],
+              "stimulusId": "wh-u5-s6"
+            },
+            {
+              "id": "wh-u5-fr2",
+              "type": "SAQ",
+              "prompt": "Answer parts (a), (b), and (c) regarding Enlightenment ideas and political revolutions between 1750 and 1900. Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction.",
+              "topics": [
+                "WH.5.ENLIGHTENMENT_ATLANTIC_REVOLUTIONS",
+                "WH.5.SOCIAL_CLASS_GENDER_SHIFTS"
+              ],
+              "parts": [
+                {
+                  "label": "a",
+                  "prompt": "Identify ONE Enlightenment political concept (such as popular sovereignty, social contract, or natural rights) and explain how it influenced ONE specific revolution between 1775 and 1830.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Connects a named Enlightenment concept accurately to a specific revolutionary document or event (e.g., Locke's natural rights in the 1776 U.S. Declaration of Independence, Rousseau's popular sovereignty in the 1789 French Declaration of the Rights of Man, or universal liberty in Haiti's 1804 independence)."
+                    }
+                  ],
+                  "answer": "John Locke's social-contract theory—that governments derive authority from the consent of the governed to protect natural rights—directly underpinned the 1776 American Declaration of Independence justifying colonial separation from Britain.",
+                  "steps": [
+                    "Name the Enlightenment concept and connect it explicitly to one named revolution."
+                  ]
+                },
+                {
+                  "label": "b",
+                  "prompt": "Explain ONE way nineteenth-century nationalism fostered political unification OR imperial fragmentation between 1815 and 1900.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete nationalist outcome (e.g., German unification under Bismarck [1871] or Italian Risorgimento unification [1861–1870], OR nationalist revolts fracturing the multi-ethnic Ottoman Empire in Greece/Serbia/Balkans or challenging Habsburg Austria-Hungary)."
+                    }
+                  ],
+                  "answer": "Nineteenth-century ethnic nationalism fractured the multi-ethnic Ottoman Empire as Greek, Serbian, and Bulgarian independence movements won autonomy or sovereign statehood across the Balkans, weakening imperial unity.",
+                  "steps": [
+                    "Cite either unification (Germany/Italy) or fragmentation (Ottoman/Austro-Hungarian) with named regions or leaders."
+                  ]
+                },
+                {
+                  "label": "c",
+                  "prompt": "Explain ONE social reform movement (abolitionism, labor unionism, or feminism) that drew on Enlightenment principles or responded to industrial conditions during the nineteenth century.",
+                  "points": 1,
+                  "rubric": [
+                    {
+                      "points": 1,
+                      "criterion": "Explains a concrete reform movement accurately (e.g., abolitionism ending the British slave trade [1807] and slavery [1833] or Brazilian abolition [1888]; labor unions campaigning for 8-hour days and factory safety; or women's suffrage/education campaigns from Wollstonecraft to Seneca Falls)."
+                    }
+                  ],
+                  "answer": "Transatlantic abolitionists such as Olaudah Equiano and William Wilberforce drew on Enlightenment natural-rights arguments and moral petitions to outlaw the British transatlantic slave trade in 1807 and emancipate enslaved people across British colonies in 1833.",
+                  "steps": [
+                    "Name the reform movement, concrete actors or milestones, and its connection to Enlightenment or industrial forces.",
+                    "Analytical, Short-Answer (SAQ), Document-Based (DBQ), and Long Essay (LEQ) rubrics in World History: Modern are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

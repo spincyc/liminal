@@ -1,0 +1,219 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "macroeconomics",
+  "id": "review-u5",
+  "kind": "unit-review",
+  "unitId": "u5",
+  "title": "Unit 5 review: Long-Run Consequences of Stabilization Policies",
+  "author": "mac-author",
+  "summary": "Retrieval-first review of AP® Macroeconomics Unit 5: fiscal-monetary policy combinations, short-run movements versus shifts on the Phillips curve and vertical LRPC, quantity theory of money (MV = PY) and money neutrality, budget deficits, national debt, crowding out, and physical/human-capital drivers of long-run economic growth.",
+  "minutes": 55,
+  "figures": [
+    {
+      "id": "mac-review-u5-g1",
+      "alt": "Phillips curve with Inflation Rate on vertical axis and Unemployment Rate on horizontal axis. Vertical LRPC sits at u_n. Initial equilibrium point A (u_n, π_1) on SRPC_1 moves up-left along SRPC_1 to point B (u_2, π_2), then SRPC_1 shifts rightward to dashed SRPC_2 reaching long-run equilibrium point C (u_n, π_3)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "recall-first",
+      "title": "Recall first",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Unit 5 is the single highest-weighted unit on Section I (20–30%). Answer every check cold before consulting the summary tables."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u5-c1",
+          "see": "what-to-know",
+          "prompt": "Complete the four fiscal-monetary policy mix outcomes: state which variable (real GDP or interest rate) is DEFINITE and which is INDETERMINATE for (a) Expansionary Fiscal + Contractionary Monetary, and (b) Expansionary Fiscal + Expansionary Monetary.",
+          "hint": "Remember that fiscal deficits push interest rates UP while expansionary monetary policy pushes interest rates DOWN.",
+          "answer": "(a) Expansionary Fiscal + Contractionary Monetary: interest rates DEFINITELY RISE; real GDP/AD is indeterminate. (b) Expansionary Fiscal + Expansionary Monetary: real GDP/AD DEFINITELY RISES; interest rates are indeterminate.",
+          "steps": [
+            "(a) Both push r ↑; fiscal pushes AD right while monetary pushes AD left → AD indeterminate.",
+            "(b) Both push AD right; fiscal deficit pushes r ↑ while monetary easing pushes r ↓ → r indeterminate."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u5-c2",
+          "see": "what-to-know",
+          "prompt": "State the exact mapping between AD-AS shifts and the Phillips curve: what moves an economy ALONG SRPC, what SHIFTS SRPC, and what SHIFTS vertical LRPC?",
+          "hint": "Match AD shifts, SRAS/expected inflation shifts, and natural unemployment (frictional/structural) shifts.",
+          "answer": "AD shifts cause movements ALONG a fixed SRPC (AD right = up-left; AD left = down-right). SRAS supply shocks and changes in expected inflation SHIFT SRPC (SRAS left or higher expected inflation = SRPC right/up; SRAS right or lower expected inflation = SRPC left/down). Changes in frictional or structural unemployment shift vertical LRPC.",
+          "steps": [
+            "AD ↔ movement along SRPC (opposite direction along horizontal axis because GDP ↑ means unemployment ↓).",
+            "SRAS & expected inflation ↔ shift of SRPC (mirror direction: SRAS left = SRPC right!).",
+            "Natural rate of unemployment ↔ shift of vertical LRPC."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u5-c3",
+          "see": "what-to-know",
+          "prompt": "Write both the level form and percentage-change form of the quantity equation of exchange, and state the long-run neutrality of money.",
+          "hint": "Connect M, V, P, and Y.",
+          "answer": "Level form: M × V = P × Y (nominal GDP). Percentage form: %ΔM + %ΔV ≈ %ΔP + %ΔY. Long-run neutrality of money states that when V is stable and Y is fixed at potential output Y_f, changes in the money supply affect nominal variables (P, nominal GDP, nominal wages) proportionally without changing real output or natural unemployment.",
+          "steps": [
+            "If %ΔV = 0 and %ΔY = 0, then %ΔP = %ΔM."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u5-c4",
+          "see": "traps-and-models",
+          "prompt": "Trace the complete causal chain explaining how a large deficit-financed increase in government spending causes crowding out and slows long-run economic growth.",
+          "hint": "Move from deficit borrowing → loanable funds → real interest rate → private investment → physical capital → LRAS.",
+          "answer": "Deficit borrowing shifts demand for loanable funds right (or lowers public saving, shifting S_{LF} left), raising the equilibrium real interest rate r. Higher real borrowing costs crowd out private business investment (I ↓), reducing physical capital formation and slowing future rightward shifts of LRAS (and outward PPC growth).",
+          "steps": [
+            "Deficit ↑ → D_{LF} right → r ↑ → private investment I ↓ → slower capital stock & LRAS growth."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applied-checks",
+      "title": "Applied Unit 5 checks",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Apply Unit 5 equations and multi-graph mappings cold."
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u5-c5",
+          "see": "what-to-know",
+          "prompt": "In an economy where M = $700 billion, V = 4, and real GDP Y = 1,400 billion units, calculate the aggregate price level P. If money supply subsequently grows by 7% per year while velocity stays constant and real GDP grows by 2.5% per year, find the approximate annual inflation rate.",
+          "hint": "Use P = (M × V) / Y first, then %ΔP ≈ %ΔM + %ΔV − %ΔY.",
+          "answer": "P = ($700B × 4) / 1,400B = 2.0. Subsequent approximate annual inflation = 7% + 0% − 2.5% = 4.5%.",
+          "steps": [
+            "P = 2,800 / 1,400 = 2.0.",
+            "%ΔP ≈ 7% − 2.5% = 4.5%."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u5-c6",
+          "see": "traps-and-models",
+          "prompt": "An economy begins in long-run equilibrium on its Phillips curve at point A (5% unemployment, 3% inflation). A sudden jump in global energy prices causes stagflation. Does the economy move along SRPC_1 or shift SRPC_1, and in which direction?",
+          "hint": "Is an energy price shock an AD shock or an SRAS shock?",
+          "answer": "An energy price spike shifts SRAS leftward, so the entire SRPC_1 shifts UPWARD and RIGHTWARD to SRPC_2, causing BOTH inflation (> 3%) and unemployment (> 5%) to rise simultaneously.",
+          "steps": [
+            "Cost-push shock = SRAS left = SRPC shifts right/up."
+          ]
+        },
+        {
+          "type": "check",
+          "id": "mac-review-u5-c7",
+          "see": "what-to-know",
+          "prompt": "Identify three distinct supply-side determinants or government policies that shift vertical LRAS rightward and accelerate real GDP per capita growth.",
+          "hint": "Think about physical capital per worker, human capital, technology/R&D, and infrastructure.",
+          "answer": "Examples include: (1) investment tax credits or higher saving that expand physical capital per worker; (2) education and vocational training that build human capital; (3) R&D funding, patent/property-rights protection, or public infrastructure upgrades that raise labor productivity.",
+          "steps": [
+            "Long-run growth always comes from more/better resources, physical capital, human capital, or technology."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-know",
+      "title": "What to know",
+      "blocks": [
+        {
+          "type": "figure",
+          "id": "mac-review-u5-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Fiscal and monetary policy coordination matrix.",
+          "head": [
+            "Fiscal policy",
+            "Monetary policy",
+            "Real GDP / AD",
+            "Interest rates"
+          ],
+          "rows": [
+            [
+              "Expansionary (G ↑ or T ↓)",
+              "Expansionary (IORB ↓ / MS ↑)",
+              "Definitely increases",
+              "Indeterminate"
+            ],
+            [
+              "Contractionary (G ↓ or T ↑)",
+              "Contractionary (IORB ↑ / MS ↓)",
+              "Definitely decreases",
+              "Indeterminate"
+            ],
+            [
+              "Expansionary (G ↑ or T ↓)",
+              "Contractionary (IORB ↑ / MS ↓)",
+              "Indeterminate",
+              "Definitely increases"
+            ],
+            [
+              "Contractionary (G ↓ or T ↑)",
+              "Expansionary (IORB ↓ / MS ↑)",
+              "Indeterminate",
+              "Definitely decreases"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Deficit (flow) versus National Debt (stock)",
+          "text": "A budget deficit occurs when annual government spending plus transfers exceed annual tax revenues (a single-year flow). National debt is the cumulative stock of all prior deficits minus surpluses."
+        }
+      ]
+    },
+    {
+      "id": "traps-and-models",
+      "title": "Common traps, model wording, and worked example",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Shifting SRPC leftward during a negative supply shock (energy price spike) because SRAS shifted leftward.",
+          "fix": "SRAS and SRPC move in MIRROR directions! SRAS left raises prices and lowers output (raising unemployment), which means higher inflation AND higher unemployment — shifting SRPC UPWARD and RIGHTWARD."
+        },
+        {
+          "type": "model",
+          "prompt": "Explain how a demand-driven inflationary gap returns to the natural rate of unemployment on a Phillips curve without policy action.",
+          "text": "In the short run, higher AD moves the economy up and left along SRPC_1 (lower unemployment, higher inflation). Because actual inflation now exceeds expected inflation, workers and firms revise expected inflation upward and negotiate higher nominal wages, shifting SRPC_1 rightward to SRPC_2 until unemployment returns to u_n on vertical LRPC at a permanently higher inflation rate."
+        },
+        {
+          "type": "example",
+          "prompt": "National debt starts at $3,000B. Over three years, fiscal balances are −$200B (deficit), −$150B (deficit), and +$50B (surplus). Find ending national debt.",
+          "answer": "$3,300 billion.",
+          "steps": [
+            "Ending debt = $3,000B + $200B + $150B − $50B = $3,300 billion."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next practice steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take the Unit 5 test (15 MC + 2 FR)",
+              "ref": "test:unit-5"
+            },
+            {
+              "label": "Open Economy & Long-Run FR workshop guide",
+              "ref": "guide:fr-open-economy-and-long-run"
+            },
+            {
+              "label": "Continue to Unit 6 review",
+              "ref": "guide:review-u6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

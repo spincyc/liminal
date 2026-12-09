@@ -1,0 +1,142 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-language",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions and Section II execution",
+  "author": "elang-strategy-author",
+  "summary": "How to manage the 135-minute Section II essay block on the AP® English Language Exam: building a defensible thesis in 3 minutes, writing commentary that sustains a line of reasoning instead of summarizing, integrating concessions cleanly, and self-scoring honestly.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "elang-free-response-writing-g1",
+      "alt": "Flowchart of a 6-point AP English Language essay showing a Defensible Thesis (Row A, 1 point) branching into Body Claim 1 with specific evidence and commentary, pivoting to Body Claim 2 with counterargument and qualification, and converging on a Broadened Conclusion that supports Sophistication (Row C, 1 point), with a footer noting that Row B (0 to 4 points) rewards sustained commentary linking evidence to the thesis.",
+      "caption": "Every body paragraph must connect specific evidence back to your thesis through explicit analytical commentary."
+    }
+  ],
+  "sections": [
+    {
+      "id": "line-of-reasoning",
+      "title": "Building a visible line of reasoning across all three essays",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II accounts for 55% of the AP® English Language Exam and asks for three distinct essays—Synthesis (Q1), Rhetorical Analysis (Q2), and Argument (Q3)—in 135 minutes. Although each task uses different evidence (six provided sources, a nonfiction text, or your own knowledge), all three essays reward the same structural engine: a defensible thesis supported by specific evidence and sustained commentary."
+        },
+        {
+          "type": "figure",
+          "id": "elang-free-response-writing-g1"
+        },
+        {
+          "type": "rule",
+          "title": "Summary tells what happened; commentary explains why it proves your claim",
+          "text": "The single fastest way essays stall at 2 of 4 points in Row B (Evidence and Commentary) is replacing analysis with paraphrase. After every quotation, chart figure, or historical example, devote at least two sentences to explaining the mechanism: how this detail substantiates your sub-claim, qualifies a tension, or moves the writer's audience.",
+          "conditions": [
+            "In Q1 Synthesis, never end a paragraph with a source quotation—close with your own synthesis explaining how that source confirms, limits, or challenges another source.",
+            "In Q2 Rhetorical Analysis, name what the writer DOES with active verbs ('reframes', 'contrasts', 'anticipates') and tie each choice to the specific audience's beliefs.",
+            "In Q3 Argument, anchor abstract values ('freedom', 'progress', 'tradition') in named historical, civic, scientific, or literary cases rather than generic hypotheticals ('Suppose someone...')."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Comparing the three Section II essays at a glance (Liminal 6-point practice convention).",
+          "head": [
+            "Essay",
+            "Suggested time",
+            "Required evidence",
+            "Core thesis requirement"
+          ],
+          "rows": [
+            [
+              "Q1: Synthesis (SYN)",
+              "55 min (15m read + 40m write)",
+              "At least 3 of the 6 supplied sources, clearly cited (for example, Source A, Source F)",
+              "Defensible position on the policy or cultural issue, not a neutral list of pros and cons"
+            ],
+            [
+              "Q2: Rhetorical Analysis (RA)",
+              "40 min (8m read + 32m write)",
+              "Specific textual moments and rhetorical choices from the provided passage",
+              "Defensible claim analyzing the writer's rhetorical choices to achieve a specific purpose for a specific audience"
+            ],
+            [
+              "Q3: Argument (ARG)",
+              "40 min (6m plan + 34m write)",
+              "Specific evidence from history, current events, science, arts, literature, or concrete observation",
+              "Defensible, ideally qualified claim taking a clear stance on the prompt's central concept"
+            ]
+          ]
+        },
+        {
+          "type": "check",
+          "id": "elang-free-response-writing-c1",
+          "prompt": "Compare these two draft Q3 Argument thesis statements on digital permanence: Draft 1 — 'Digital archives have both benefits and drawbacks in modern society.' Draft 2 — 'Although permanent digital records strengthen public accountability for institutions, preserving every ordinary individual's past mistakes indefinitely erodes the psychological space required for moral growth.' Which earns the Row A thesis point, and why?",
+          "hint": "Test whether a reasonable reader could disagree with the statement and whether it establishes a clear line of reasoning.",
+          "answer": "Draft 2 earns the Row A thesis point because it takes a clear, defensible, qualified stance distinguishing institutional accountability from individual growth. Draft 1 merely restates that the topic has two sides without committing to a defensible claim.",
+          "steps": [
+            "A defensible thesis must assert a claim that requires evidence and reasoning to support—not a truism ('both benefits and drawbacks').",
+            "Using an 'Although X, Y' structure previews both a concession and your controlling argument."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drafting-craft",
+      "title": "Drafting discipline, transitions, and honest self-scoring",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Weak topic sentence vs. line-of-reasoning topic sentence transitioning from paragraph 2 to paragraph 3 in a Synthesis essay on free-fare buses.",
+          "text": "Weak: 'Another source that talks about buses is Source D.' Stronger: 'While eliminating fares removes an immediate financial barrier for low-income riders (Source C), zero-fare pilots fail to reduce automobile congestion unless cities first invest in frequent, reliable bus corridors (Sources D and F).'"
+        },
+        {
+          "type": "trap",
+          "text": "Writing a five-sentence funnel introduction starting 'Since the dawn of human civilization...' that burns six minutes and forces a rushed final paragraph.",
+          "fix": "Write a tight 2-to-3-sentence introduction: one sentence establishing the concrete tension or historical context, followed directly by your defensible thesis. Spend your saved minutes deepening commentary in body paragraphs."
+        },
+        {
+          "type": "trap",
+          "text": "Treating counterarguments as straw men ('Some ignorant people think...') or contradicting your own thesis halfway through the essay.",
+          "fix": "Engage the strongest version of the opposing concern fairly, grant its real boundary conditions, and show why your qualified claim still governs the central decision."
+        },
+        {
+          "type": "text",
+          "text": "Self-scoring notice: Liminal's essay rubrics and model outlines are designed for self- or teacher-guided practice only. They are not scored by official College Board readers and never convert raw essay points into AP® scores. When self-scoring, withhold a point whenever evidence is vague or commentary merely summarizes—strict self-scoring builds real exam gains."
+        },
+        {
+          "type": "check",
+          "id": "elang-free-response-writing-c2",
+          "prompt": "A student writes an essay with a strong thesis and three accurate quotations from Sources A, B, and C, but each body paragraph simply paraphrases one source and ends with 'This shows why my thesis is right.' What Row B level (0 to 4) is most honest during self-scoring, and what single rewrite fixes it?",
+          "hint": "Check whether the essay links evidence to reasoning explicitly or merely summarizes sources with repetitive taglines.",
+          "answer": "An honest self-score is 2 of 4 in Row B (adequate evidence with simplistic or repetitive commentary). To reach 3 or 4 of 4, replace the generic closing sentence with 2 to 3 sentences putting at least two sources in direct conversation and explaining HOW their evidence supports or qualifies the paragraph's specific sub-claim.",
+          "steps": [
+            "Row B awards 3 to 4 points only when commentary consistently explains how specific evidence builds a coherent line of reasoning.",
+            "Swapping 'Source A says...' organization for claim-first topic sentences naturally pulls sources into analytical conversation."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Rhetorical choices and the 6-point essay rubrics",
+              "ref": "guide:rhetorical-choices-and-rubrics"
+            },
+            {
+              "label": "Synthesis Essay (Q1) workshop guide",
+              "ref": "guide:fr-synthesis"
+            },
+            {
+              "label": "Rhetorical Analysis Essay (Q2) workshop guide",
+              "ref": "guide:fr-rhetorical-analysis"
+            },
+            {
+              "label": "Argument Essay (Q3) workshop guide",
+              "ref": "guide:fr-argument"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "format": "liminal-ap-assessment",
+  "version": 1,
+  "courseId": "business-personal-finance",
+  "id": "mixed-1",
+  "kind": "mixed-set",
+  "title": "Mixed set 1: Break-even, channels, statements, and bottlenecks",
+  "author": "bpf-author",
+  "directions": "Complete all 20 multiple-choice questions across Units 1–4 in 24 minutes (exam pace). A four-function calculator is permitted; no formula sheet is provided. Unit 5 is not tested on mixed sets. Record raw points only.",
+  "figures": [
+    {
+      "id": "bpf-mixed-1-f1",
+      "alt": "Monthly break-even graph for StudioPod USB Microphones with Monthly Units Sold from 0 to 800 on the horizontal axis and Dollars from $0 to $48k on the vertical axis. A dashed Fixed Cost line sits at $14,000, a dashed Total Cost line rises from (0, $14,000) to (800, $34,000), and a solid Total Revenue line rises from (0, $0) to (800, $48,000), crossing at the break-even point (400, $24,000).",
+      "caption": "StudioPod USB Microphones monthly break-even revenue and cost chart."
+    }
+  ],
+  "stimuli": [
+    {
+      "id": "bpf-mixed-1-s1",
+      "title": "StudioPod USB Microphones — Launch Break-Even & Pricing",
+      "text": "StudioPod manufactures desk microphones for podcasters at $25 variable cost per unit, selling direct for $60 with $14,000 in monthly fixed overhead.",
+      "figureIds": [
+        "bpf-mixed-1-f1"
+      ]
+    },
+    {
+      "id": "bpf-mixed-1-s2",
+      "title": "BrightTrail Hiking Sandals — Marketing Mix & Channels",
+      "text": "BrightTrail sells waterproof hiking sandals direct online for $80 ($28 COGS, $12 DTC shipping/fees → $40 contribution) and to outdoor stores at $48 wholesale ($28 COGS, $4 freight → $16 contribution). A recent $3,200 search-ad run produced 40,000 impressions, a 4.0% click-through rate, and a 5.0% checkout conversion rate."
+    },
+    {
+      "id": "bpf-mixed-1-s3",
+      "title": "Nadia's Savings & Personal Debt Budget",
+      "text": "Nadia earns $4,200/month gross ($3,400 net) and puts $4,000 into a 3-year savings account earning 6.0% APR compounded monthly. Her recurring monthly debt obligations total $630 (student loan $310, auto loan $240, credit card minimum $80), and her card carries a $2,000 balance at 24.0% APR against a $4,000 limit."
+    },
+    {
+      "id": "bpf-mixed-1-s4",
+      "title": "CopperKettle Ciderworks — Financial Statement Summary",
+      "text": "CopperKettle Ciderworks ended the year with $350,000 Revenue, $175,000 COGS, $127,000 Operating Expenses (including $12,000 depreciation), $10,000 Interest, and $10,000 Taxes (Net Income = $28,000). On its year-end balance sheet: Current Assets $90,000, Long-Term Equipment $160,000, Current Liabilities $60,000, and Long-Term Debt $90,000. During the year, Accounts Receivable rose $14,000 and Accounts Payable rose $6,000 (Inventory flat)."
+    },
+    {
+      "id": "bpf-mixed-1-s5",
+      "title": "SwiftStitch Custom Jerseys — Operations & Supply Chain",
+      "text": "SwiftStitch prints team jerseys across four sequential stations in an 8-hour shift: Cutting (95/hr), Printing (80/hr), Sewing (65/hr), and Packing (90/hr). The plant consumes 22 rolls of transfer vinyl per day with a 5-day supplier lead time and 40 rolls of safety stock."
+    }
+  ],
+  "sections": [
+    {
+      "id": "I",
+      "title": "Multiple choice",
+      "kind": "mc",
+      "parts": [
+        {
+          "id": "A",
+          "title": "Calculator allowed",
+          "minutes": 24,
+          "calculator": "four-function",
+          "directions": "Select the single best answer (A–D) for each question.",
+          "items": [
+            {
+              "id": "bpf-mixed-1-mc01",
+              "prompt": "Using the StudioPod break-even graph ($60 price, $25 variable cost, $14,000 fixed cost), how many microphones must StudioPod sell per month to earn a $7,000 monthly operating profit?",
+              "choices": [
+                "350 units",
+                "400 units",
+                "500 units",
+                "600 units"
+              ],
+              "key": "D",
+              "rationale": "Contribution margin = $60 − $25 = $35. Target volume = ($14,000 + $7,000) / $35 = 600 microphones.",
+              "distractorNotes": {
+                "A": "Divides $21,000 by the $60 selling price instead of the $35 unit contribution margin.",
+                "B": "Reports the zero-profit break-even point ($14,000 / $35) without covering the $7,000 profit goal.",
+                "C": "Adds only 100 units above break-even ($3,500 profit) instead of 200 units ($7,000 profit)."
+              },
+              "topics": [
+                "BPF.1.ENTREPRENEURIAL_FEASIBILITY",
+                "BPF.1.VALUE_PROPOSITION_MODELS"
+              ],
+              "stimulusId": "bpf-mixed-1-s1"
+            },
+            {
+              "id": "bpf-mixed-1-mc02",
+              "prompt": "At StudioPod's $60 price and $25 variable unit cost, what are StudioPod's markup percentage on cost and contribution margin ratio on price?",
+              "choices": [
+                "58.3% markup on cost and 140.0% contribution margin ratio",
+                "140.0% markup on cost and 58.3% contribution margin ratio",
+                "41.7% markup on cost and 58.3% contribution margin ratio",
+                "140.0% markup on cost and 41.7% contribution margin ratio"
+              ],
+              "key": "B",
+              "rationale": "Unit contribution = $60 − $25 = $35. Markup on cost = $35 / $25 = 140.0%. Contribution margin ratio = $35 / $60 = 58.3%.",
+              "distractorNotes": {
+                "A": "Swaps markup ($35 / $25 = 140%) with contribution margin ratio ($35 / $60 = 58.3%).",
+                "C": "Uses variable-cost ratio ($25 / $60 = 41.7%) instead of markup on cost ($35 / $25).",
+                "D": "Uses variable cost over price ($25 / $60 = 41.7%) rather than contribution over price ($35 / $60)."
+              },
+              "topics": [
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-mixed-1-s1"
+            },
+            {
+              "id": "bpf-mixed-1-mc03",
+              "prompt": "StudioPod currently operates as a two-person general partnership and wants to raise $200,000 from outside investors seeking preferred equity while protecting founders' personal savings. Which legal structure matches both goals?",
+              "choices": [
+                "Sole Proprietorship",
+                "General Partnership",
+                "C-Corporation",
+                "Informal Joint Venture"
+              ],
+              "key": "C",
+              "rationale": "A C-Corporation shields owners' personal assets with limited liability and supports preferred equity shares required by institutional investors.",
+              "distractorNotes": {
+                "A": "Sole proprietorships allow only one owner, offer zero liability shield, and cannot issue stock.",
+                "B": "General partnerships carry unlimited personal liability and cannot issue preferred stock classes.",
+                "D": "Informal ventures lack standard corporate preferred-stock governance and personal liability protection."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_STRUCTURES_ETHICS"
+              ],
+              "stimulusId": "bpf-mixed-1-s1"
+            },
+            {
+              "id": "bpf-mixed-1-mc04",
+              "prompt": "On StudioPod's Business Canvas, management promises 'plug-and-play studio audio in 60 seconds' to novice podcasters. Which pairing best validates coherence across Key Activities and Customer Relationships?",
+              "choices": [
+                "Restricting microphone sales exclusively to broadcast engineers owning $10,000 studio mixers",
+                "Requiring buyers to solder custom audio preamps paired with zero technical support documentation",
+                "Expanding warehouse floor space paired with raising monthly fixed office rent by $6,000",
+                "Pre-calibrated USB firmware testing paired with 1-minute video setup guides and live chat onboarding"
+              ],
+              "key": "D",
+              "rationale": "Delivering a plug-and-play value proposition requires factory calibration (Key Activities) and accessible onboarding guides/chat (Customer Relationships).",
+              "distractorNotes": {
+                "A": "Broadcast engineers are not novice podcasters seeking simple USB plug-and-play microphones.",
+                "B": "Forcing complex hardware assembly contradicts a 60-second plug-and-play promise for beginners.",
+                "C": "Adding fixed overhead does not deliver easy software setup or onboarding support for novice podcasters."
+              },
+              "topics": [
+                "BPF.1.BUSINESS_CANVAS_FOUNDATIONS"
+              ],
+              "stimulusId": "bpf-mixed-1-s1"
+            },
+            {
+              "id": "bpf-mixed-1-mc05",
+              "prompt": "Based on BrightTrail's $3,200 search-ad run (40,000 impressions, 4.0% CTR, 5.0% checkout conversion), what was BrightTrail's Customer Acquisition Cost (CAC)?",
+              "choices": [
+                "$40.00",
+                "$64.00",
+                "$80.00",
+                "$160.00"
+              ],
+              "key": "A",
+              "rationale": "Site visitors = 40,000 × 0.04 = 1,600. Buyers = 1,600 × 0.05 = 80. CAC = $3,200 / 80 = $40.00.",
+              "distractorNotes": {
+                "B": "Divides $3,200 by 50 customers instead of 40,000 × 0.04 × 0.05 = 80 customers.",
+                "C": "Halves the completed customer count to 40 buyers, doubling true CAC.",
+                "D": "Divides $3,200 by 20 buyers, miscalculating the funnel percentage product."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-mixed-1-s2"
+            },
+            {
+              "id": "bpf-mixed-1-mc06",
+              "prompt": "How many pairs of sandals must BrightTrail sell through outdoor-store wholesale ($16 unit contribution) to generate the same total contribution as 200 Direct Website pairs ($40 unit contribution)?",
+              "choices": [
+                "333 pairs",
+                "400 pairs",
+                "500 pairs",
+                "667 pairs"
+              ],
+              "key": "C",
+              "rationale": "Direct contribution = 200 × $40 = $8,000. Wholesale pairs needed = $8,000 / $16 = 500 pairs.",
+              "distractorNotes": {
+                "A": "Compares selling prices ($80 / $48 × 200) instead of unit contribution margins ($40 vs. $16).",
+                "B": "Assumes wholesale contribution is $20/pair instead of $48 − $28 − $4 = $16/pair.",
+                "D": "Deducts the $12 DTC shipping fee from wholesale as well, understating wholesale contribution at $12."
+              },
+              "topics": [
+                "BPF.2.DISTRIBUTION_CHANNELS",
+                "BPF.2.PRICING_STRATEGIES_MARGINS"
+              ],
+              "stimulusId": "bpf-mixed-1-s2"
+            },
+            {
+              "id": "bpf-mixed-1-mc07",
+              "prompt": "Because BrightTrail's $40 search-ad CAC exactly equals its $40 first-order DTC contribution, what determines whether scaling search ads is profitable?",
+              "choices": [
+                "Whether search ads automatically eliminate the $28 manufacturing COGS on future pairs",
+                "Whether customers generate repeat orders or referrals that lift LTV well above $40",
+                "Whether BrightTrail hides ad spend on the balance sheet instead of expensing it",
+                "Whether BrightTrail cuts its direct price to $50 while keeping CAC fixed at $40"
+              ],
+              "key": "B",
+              "rationale": "Breaking even on Order 1 ($40 CM = $40 CAC) works cleanly if repeat purchases (e.g., 3 pairs over lifetime = $120 LTV → 3:1 LTV:CAC) supply strong net profit.",
+              "distractorNotes": {
+                "A": "Ad spend does not reduce direct sandal manufacturing costs; repeat retention is what drives profit above CAC.",
+                "C": "Accounting classification does not alter actual cash profitability per customer.",
+                "D": "Cutting price shrinks first-order contribution below CAC, making unit economics worse."
+              },
+              "topics": [
+                "BPF.2.PROMOTION_CUSTOMER_ACQUISITION"
+              ],
+              "stimulusId": "bpf-mixed-1-s2"
+            },
+            {
+              "id": "bpf-mixed-1-mc08",
+              "prompt": "BrightTrail discovers via customer interviews that river-rafting guides value quick-drying heel straps far more than fashion colors. Realigning ad copy and product photos around rapid-dry traction illustrates which marketing step?",
+              "choices": [
+                "Entering the Decline life-cycle phase by liquidating all waterproof sandal molds immediately",
+                "Switching to intensive gas-station distribution across urban downtown commuters",
+                "Positioning the brand around a differentiated functional benefit verified by primary customer research",
+                "Replacing value-based pricing with below-cost predatory clearance pricing"
+              ],
+              "key": "C",
+              "rationale": "Primary buyer feedback identifies the highest-value attribute (quick-drying traction), allowing sharper positioning toward outdoor segments.",
+              "distractorNotes": {
+                "A": "Aligning messaging with a core user need strengthens Growth/Maturity demand rather than signaling Decline.",
+                "B": "Refining messaging around river-guide durability sharpens positioning rather than broadening into mass convenience stores.",
+                "D": "Emphasizing specialized performance supports stronger value-based pricing rather than below-cost discounting."
+              },
+              "topics": [
+                "BPF.2.SEGMENTATION_TARGETING_POSITIONING",
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-mixed-1-s2"
+            },
+            {
+              "id": "bpf-mixed-1-mc09",
+              "prompt": "If Nadia leaves her $4,000 deposit untouched for 3 years at 6.0% APR compounded monthly (36 months at 0.5%/month), what is her ending balance rounded to the nearest dollar? (Reference factors: (1.06)^3 ≈ 1.19102; (1.005)^12 ≈ 1.06168; (1.005)^36 ≈ 1.19668.)",
+              "choices": [
+                "$4,720",
+                "$4,764",
+                "$4,787",
+                "$5,400"
+              ],
+              "key": "C",
+              "rationale": "A = $4,000 × (1 + 0.06/12)^(12×3) = $4,000 × (1.005)^36 = $4,786.72 ≈ $4,787.",
+              "distractorNotes": {
+                "A": "Computes simple interest ($4,000 × (1 + 0.06 × 3) = $4,720) rather than monthly compounding.",
+                "B": "Uses annual compounding ($4,000 × (1.06)^3 = $4,764) rather than 36 monthly compounding periods.",
+                "D": "Applies an excessive 35% cumulative return rather than 6% APR compounded monthly over 3 years."
+              },
+              "topics": [
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-mixed-1-s3"
+            },
+            {
+              "id": "bpf-mixed-1-mc10",
+              "prompt": "Based on Nadia's $4,200 gross monthly income and $630 total recurring monthly debt payments, what is her Debt-to-Income (DTI) ratio?",
+              "choices": [
+                "15.0%",
+                "18.5%",
+                "24.0%",
+                "50.0%"
+              ],
+              "key": "A",
+              "rationale": "DTI = $630 / $4,200 = 0.15, or 15.0%.",
+              "distractorNotes": {
+                "B": "Divides $630 by $3,400 net take-home pay; standard lender DTI divides recurring debt by gross monthly income ($4,200).",
+                "C": "Confuses Nadia's credit card APR (24.0%) with her monthly Debt-to-Income ratio.",
+                "D": "Reports Nadia's credit card utilization ($2,000 / $4,000 = 50%) rather than her DTI ratio."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT"
+              ],
+              "stimulusId": "bpf-mixed-1-s3"
+            },
+            {
+              "id": "bpf-mixed-1-mc11",
+              "prompt": "How much interest accrues in Month 1 on Nadia's $2,000 credit card balance at 24.0% APR (2.0% monthly periodic rate), and why should paying this card down rank ahead of adding extra money to a 5% savings account?",
+              "choices": [
+                "$80.00/month interest; high-APR credit cards compound only once every five years",
+                "$20.00/month interest; credit card interest is deductible from gross wages at 100% on personal tax returns",
+                "$480.00/month interest; paying off revolving balances lowers a credit score by eliminating utilization",
+                "$40.00/month interest; eliminating 24% debt earns a guaranteed 24% return far above 5% savings yield"
+              ],
+              "key": "D",
+              "rationale": "Month 1 interest = $2,000 × 0.02 = $40.00. Paying off a 24% APR balance avoids far more interest cost than a 5–6% savings account can earn (once a basic emergency cushion is set).",
+              "distractorNotes": {
+                "A": "$80 is Nadia's minimum payment (not monthly interest of $40), and credit cards compound monthly.",
+                "B": "Monthly interest at 2% of $2,000 is $40 (not $20), and personal credit card interest is not tax-deductible.",
+                "C": "$480 is an entire year's simple interest rather than one month ($40), and lowering utilization from 50% boosts scores."
+              },
+              "topics": [
+                "BPF.3.CREDIT_LOANS_DEBT_MANAGEMENT",
+                "BPF.3.BUDGETING_SAVING_COMPOUNDING"
+              ],
+              "stimulusId": "bpf-mixed-1-s3"
+            },
+            {
+              "id": "bpf-mixed-1-mc12",
+              "prompt": "From CopperKettle Ciderworks's balance sheet ($90k Current Assets, $160k Equipment, $60k Current Liabilities, $90k Long-Term Debt), what are Total Owner's Equity and the Current Ratio?",
+              "choices": [
+                "Owner's Equity $100,000 and Current Ratio 1.50",
+                "Owner's Equity $150,000 and Current Ratio 1.50",
+                "Owner's Equity $100,000 and Current Ratio 1.67",
+                "Owner's Equity $190,000 and Current Ratio 1.50"
+              ],
+              "key": "A",
+              "rationale": "Total Assets = $90k + $160k = $250k; Total Liabilities = $60k + $90k = $150k → Equity = $100k. Current Ratio = $90k / $60k = 1.50.",
+              "distractorNotes": {
+                "B": "Reports Total Liabilities ($60k + $90k = $150k) as Owner's Equity instead of subtracting from $250k Total Assets.",
+                "C": "Divides Total Assets by Total Liabilities ($250k / $150k = 1.67) rather than Current Assets by Current Liabilities ($90k / $60k).",
+                "D": "Subtracts only Current Liabilities ($60k) from $250k Total Assets and omits $90k Long-Term Debt."
+              },
+              "topics": [
+                "BPF.3.INCOME_STATEMENT_BALANCE_SHEET",
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-mixed-1-s4"
+            },
+            {
+              "id": "bpf-mixed-1-mc13",
+              "prompt": "Starting from CopperKettle's $28,000 Net Income, adding $12,000 depreciation, and adjusting for AR (+$14,000) and AP (+$6,000), what was CopperKettle's Operating Cash Flow?",
+              "choices": [
+                "$20,000",
+                "$32,000",
+                "$40,000",
+                "$48,000"
+              ],
+              "key": "B",
+              "rationale": "OCF = $28,000 + $12,000 − $14,000 + $6,000 = $32,000.",
+              "distractorNotes": {
+                "A": "Omits the $12,000 non-cash depreciation add-back when computing Operating Cash Flow.",
+                "C": "Adds depreciation ($28k + $12k) while ignoring the −$8,000 net working-capital cash drain.",
+                "D": "Adds the $14,000 AR increase instead of subtracting it and subtracts AP instead of adding."
+              },
+              "topics": [
+                "BPF.3.CASH_FLOW_WORKING_CAPITAL"
+              ],
+              "stimulusId": "bpf-mixed-1-s4"
+            },
+            {
+              "id": "bpf-mixed-1-mc14",
+              "prompt": "Using CopperKettle's $28,000 Net Income, $350,000 Revenue, and $100,000 Owner's Equity, what are its Net Profit Margin and Return on Equity (ROE)?",
+              "choices": [
+                "11.2% net profit margin and 28.0% ROE",
+                "8.0% net profit margin and 28.0% ROE",
+                "50.0% net profit margin and 28.0% ROE",
+                "8.0% net profit margin and 11.2% ROE"
+              ],
+              "key": "B",
+              "rationale": "Net Profit Margin = $28,000 / $350,000 = 8.0%. ROE = $28,000 / $100,000 = 28.0%.",
+              "distractorNotes": {
+                "A": "Divides Net Income by Total Assets ($28k / $250k = 11.2% ROA) rather than Revenue ($350k).",
+                "C": "Confuses Gross Profit Margin ($175k / $350k = 50%) with Net Profit Margin ($28k / $350k = 8%).",
+                "D": "Reports ROA ($28k / $250k = 11.2%) instead of ROE ($28k / $100k = 28.0%)."
+              },
+              "topics": [
+                "BPF.3.FINANCIAL_RATIOS_BREAKEVEN"
+              ],
+              "stimulusId": "bpf-mixed-1-s4"
+            },
+            {
+              "id": "bpf-mixed-1-mc15",
+              "prompt": "A bank offers CopperKettle a $50,000 bottling-line loan at 8% APR while an outside investor offers $50,000 for 25% equity. Why would the Debt-to-Equity ratio jump from 1.50 to 2.00 under the loan?",
+              "choices": [
+                "The loan eliminates $50,000 of Current Assets while doubling Revenue overnight",
+                "Owner's Equity drops to $50,000 immediately on the day the bank wires $50,000 cash",
+                "Total Liabilities rise to $200,000 while Owner's Equity stays $100,000",
+                "Banks always classify 25% of every term loan as preferred shareholder equity"
+              ],
+              "key": "C",
+              "rationale": "Adding a $50,000 loan lifts Total Liabilities from $150k to $200k while Equity remains $100k, pushing Debt-to-Equity from 1.50 to $200k / $100k = 2.00.",
+              "distractorNotes": {
+                "A": "Loan proceeds increase Cash (an asset) rather than reducing Current Assets.",
+                "B": "Borrowing increases Cash and Liabilities equally, leaving Owner's Equity unchanged at $100,000.",
+                "D": "Term loans sit strictly inside Liabilities on the balance sheet, not Owner's Equity."
+              },
+              "topics": [
+                "BPF.3.CAPITAL_FUNDING_RISK"
+              ],
+              "stimulusId": "bpf-mixed-1-s4"
+            },
+            {
+              "id": "bpf-mixed-1-mc16",
+              "prompt": "Based on SwiftStitch's four sequential stations (Cutting 95/hr, Printing 80/hr, Sewing 65/hr, Packing 90/hr), what is the maximum jersey output during one 8-hour shift?",
+              "choices": [
+                "520 jerseys",
+                "640 jerseys",
+                "660 jerseys",
+                "760 jerseys"
+              ],
+              "key": "A",
+              "rationale": "Sewing is the bottleneck at 65 jerseys/hour, capping an 8-hour shift at 65 × 8 = 520 jerseys.",
+              "distractorNotes": {
+                "B": "Uses Printing capacity (80 × 8) while ignoring the slower Sewing bottleneck at 65/hr.",
+                "C": "Uses the average of all four stations (82.5 × 8) rather than the minimum bottleneck station.",
+                "D": "Uses Cutting capacity (95 × 8), the fastest station rather than the system constraint."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY"
+              ],
+              "stimulusId": "bpf-mixed-1-s5"
+            },
+            {
+              "id": "bpf-mixed-1-mc17",
+              "prompt": "Using SwiftStitch's vinyl usage (22 rolls/day, 5-day supplier lead time, 40 rolls safety stock), what is the Reorder Point (ROP) for transfer vinyl?",
+              "choices": [
+                "110 rolls",
+                "150 rolls",
+                "200 rolls",
+                "222 rolls"
+              ],
+              "key": "B",
+              "rationale": "ROP = (22 rolls/day × 5 days) + 40 safety stock = 110 + 40 = 150 rolls.",
+              "distractorNotes": {
+                "A": "Computes 5-day lead-time demand (22 × 5 = 110) while forgetting to include the 40-roll safety stock.",
+                "C": "Multiplies safety stock (40) by lead time (5) instead of daily usage (22) by lead time (5).",
+                "D": "Miscomputes (40 × 5) + 22 instead of (22 × 5) + 40 = 150 rolls."
+              },
+              "topics": [
+                "BPF.4.SUPPLY_CHAIN_INVENTORY"
+              ],
+              "stimulusId": "bpf-mixed-1-s5"
+            },
+            {
+              "id": "bpf-mixed-1-mc18",
+              "prompt": "SwiftStitch cross-trains one Cutting operator to assist Sewing, shifting Cutting to 85/hr and lifting Sewing to 82/hr. Which station is now the bottleneck, and what is the new hourly output?",
+              "choices": [
+                "Sewing remains the bottleneck at 82 jerseys/hour",
+                "Printing becomes the new bottleneck at 80 jerseys/hour",
+                "Cutting becomes the bottleneck at 85 jerseys/hour",
+                "Packing becomes the bottleneck at 90 jerseys/hour"
+              ],
+              "key": "B",
+              "rationale": "Updated station rates are Cutting 85, Printing 80, Sewing 82, Packing 90. The slowest stage is now Printing at 80 jerseys/hour (+23.1% throughput gain).",
+              "distractorNotes": {
+                "A": "Once Sewing reaches 82/hr, Printing at 80/hr is slower and caps line output first.",
+                "C": "Both Printing (80/hr) and Sewing (82/hr) sit below Cutting's 85/hr rate.",
+                "D": "Packing (90/hr) is the fastest station on the line after cross-training."
+              },
+              "topics": [
+                "BPF.4.OPERATIONS_CAPACITY_QUALITY",
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-mixed-1-s5"
+            },
+            {
+              "id": "bpf-mixed-1-mc19",
+              "prompt": "Before cross-training, SwiftStitch tracked only 'total jerseys cut per shift' to award bonuses. Why did that KPI backfire?",
+              "choices": [
+                "Tracking jerseys cut prevented SwiftStitch from reordering transfer vinyl at its 150-roll ROP",
+                "Rewarding Cutting speed automatically raised Sewing capacity from 65 to 95 jerseys per hour",
+                "Rewarding Cutting speed piled up uncut-vs.-unsewn fabric queues ahead of the 65/hr Sewing bottleneck",
+                "Cutting bonuses lowered raw fabric defect rates to zero across every sewing shift"
+              ],
+              "key": "C",
+              "rationale": "Incentivizing an upstream non-bottleneck (Cutting) creates mounds of idle work-in-process inventory waiting at Sewing without adding a single finished jersey.",
+              "distractorNotes": {
+                "A": "Vinyl reordering is an inventory policy; the KPI flaw is creating excessive WIP queues before Sewing.",
+                "B": "Pushing work faster out of an upstream non-bottleneck never increases downstream bottleneck capacity.",
+                "D": "Speed-only piece bonuses tend to increase cutting errors and fabric waste rather than lowering defects."
+              },
+              "topics": [
+                "BPF.4.KPI_PERFORMANCE_DASHBOARDS",
+                "BPF.4.ORGANIZATIONAL_LEADERSHIP_HR"
+              ],
+              "stimulusId": "bpf-mixed-1-s5"
+            },
+            {
+              "id": "bpf-mixed-1-mc20",
+              "prompt": "Before launching StudioPod, the founders surveyed 400 podcast hobbyists online and reviewed industry podcast-growth reports from a trade association. How are those two research sources classified?",
+              "choices": [
+                "Both sources are primary research because both include quantitative listener statistics",
+                "The 400-hobbyist survey is secondary research; the trade-association report is primary research",
+                "Both sources are secondary research because neither involves in-person retail store sales",
+                "The 400-hobbyist survey is primary research; the trade-association growth report is secondary research"
+              ],
+              "key": "D",
+              "rationale": "Firsthand surveys collected directly by StudioPod are primary research; published industry trade reports compiled by outside organizations are secondary research.",
+              "distractorNotes": {
+                "A": "Primary vs. secondary depends on who originally collected the data, not whether numbers appear.",
+                "B": "Primary data is gathered firsthand by the venture itself; existing trade reports are secondary data.",
+                "C": "Online surveys designed and fielded directly by the founding team count as primary research."
+              },
+              "topics": [
+                "BPF.1.MARKET_RESEARCH_COMPETITION"
+              ],
+              "stimulusId": "bpf-mixed-1-s1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "english-literature",
+  "id": "free-response-writing",
+  "kind": "strategy",
+  "title": "Free-response writing conventions and Section II execution",
+  "author": "elit-strategy-author",
+  "summary": "How to execute all three Section II essays (Poetry Analysis, Prose Fiction Analysis, Literary Argument) in 120 minutes: drafting defensible interpretive theses, embedding micro-quotations inside commentary, escaping plot summary, and self-scoring honestly.",
+  "minutes": 25,
+  "figures": [
+    {
+      "id": "elit-free-response-writing-g1",
+      "alt": "Architecture diagram of a 6-point AP English Literature essay showing a Defensible Interpretive Thesis (Row A, 1 point) branching into Body Claim 1 (Initial Pattern with embedded phrases and craft commentary) shifting to Body Claim 2 (Shift or Tension deepening the thesis) and converging on Synthesis and Complexity supporting Sophistication (Row C, 1 point), with a footer noting Row B (0 to 4 points) rewards craft-to-meaning commentary rather than plot summary.",
+      "caption": "Claim-driven essay architecture linking specific literary craft directly to a defensible thesis."
+    }
+  ],
+  "sections": [
+    {
+      "id": "line-of-reasoning",
+      "title": "Building a visible line of reasoning across Q1, Q2, and Q3",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Section II accounts for 55% of the AP® English Literature Exam and asks for three distinct analytical essays—Poetry Analysis (Q1), Prose Fiction Analysis (Q2), and Literary Argument (Q3)—across 120 minutes. All three essays share the same 6-point analytic rubric: Row A Thesis (0–1), Row B Evidence and Commentary (0–4), and Row C Sophistication (0–1)."
+        },
+        {
+          "type": "figure",
+          "id": "elit-free-response-writing-g1"
+        },
+        {
+          "type": "table",
+          "caption": "Comparing the three Section II essays at a glance (Liminal 6-point practice convention).",
+          "head": [
+            "Essay",
+            "Suggested Time",
+            "Evidence Source",
+            "Core Interpretive Task"
+          ],
+          "rows": [
+            [
+              "Q1: Poetry Analysis (POE)",
+              "40 min (8m read + 32m write)",
+              "Supplied poem (short embedded phrases and line-level craft)",
+              "Explain how poetic elements and shifts convey a complex attitude, relationship, or meaning"
+            ],
+            [
+              "Q2: Prose Fiction Analysis (PRO)",
+              "40 min (8m read + 32m write)",
+              "Supplied fiction/drama excerpt (brief quotes, perspective, structure)",
+              "Explain how narrative elements and techniques portray complex character, conflict, or perspective"
+            ],
+            [
+              "Q3: Literary Argument (LA)",
+              "40 min (6m plan + 34m write)",
+              "One novel or play of literary merit from your study (2–3 concrete scenes)",
+              "Argue how the prompt's tension, motif, or character dynamic illuminates the meaning of the work as a whole"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Organize chronologically or by evolving claims—never by 'device shopping lists'",
+          "text": "Essays built around isolated device paragraphs ('Paragraph 1: Imagery, Paragraph 2: Diction, Paragraph 3: Syntax') routinely stall at 2 of 4 in Row B because they fracture the text into disconnected fragments. Instead, track how meaning evolves across beginning, turning point/volta, and resolution, analyzing whichever devices work together at each beat.",
+          "conditions": [
+            "Embed micro-quotations (2 to 6 words) seamlessly inside your own analytical sentences rather than dropping whole 4-line block quotes.",
+            "After every quotation or concrete scene detail, write at least 2–3 sentences explaining HOW that choice generates tension, irony, or thematic complexity.",
+            "Replace empty verbs ('shows', 'uses', 'highlights') with exact analytical verbs ('exposes', 'undercuts', 'elevates', 'conflates', 'destabilizes')."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drafting-and-scoring",
+      "title": "Drafting discipline, traps to avoid, and honest self-scoring",
+      "blocks": [
+        {
+          "type": "model",
+          "prompt": "Weak device-list thesis vs. defensible complex thesis for a Poetry Analysis essay.",
+          "text": "Weak: 'The poet uses imagery, metaphor, and rhyme scheme to express sad feelings about winter.' Stronger: 'By juxtaposing funereal metaphors of a dying century against an aged thrush flinging unbidden music into dusk, the speaker moves from numb turn-of-century despair toward wistful—yet still skeptical—openness to unseen hope.'"
+        },
+        {
+          "type": "trap",
+          "text": "Writing a long throat-clearing introduction ('Since ancient times, poets have written about nature and human emotions...') that burns 6 minutes without earning a single rubric point.",
+          "fix": "Write a focused 2-to-3-sentence opening: one sentence anchoring the text's concrete dramatic tension, followed immediately by your defensible thesis. Spend your saved minutes sharpening commentary in body paragraphs."
+        },
+        {
+          "type": "trap",
+          "text": "Retelling the plot of a novel chapter by chapter in Q3 and slapping one thematic sentence onto the end of each paragraph ('This shows how secrecy affects the work as a whole.').",
+          "fix": "Open every body paragraph with an interpretive claim, summarize only the 1–2 sentences of scene context needed to orient the reader, and devote 70% of the paragraph to analyzing character motives, foils, irony, and thematic consequences."
+        },
+        {
+          "type": "text",
+          "text": "Self-scoring notice: Liminal essay rubrics are for self- or teacher-guided practice only; they are not scored by official College Board readers and provide raw practice points with no score conversion. When auditing your own draft, withhold a Row B point whenever a paragraph mainly summarizes or repeats generic taglines—strict self-scoring builds real exam readiness."
+        },
+        {
+          "type": "check",
+          "id": "elit-free-response-writing-c1",
+          "prompt": "Compare two Q2 topic sentences on a prose excerpt where a nervous visitor meets an unsettling landlady: Draft 1 — 'Next, the young man follows the housekeeper up the stairs where the carpet is mossy.' Draft 2 — 'Turning the worn stair carpet into viscid, sunless moss mirrors the young man's creeping sense that the boarding house absorbs its transient lodgers into decay.' Which sustains a Row B line of reasoning, and why?",
+          "hint": "Ask which sentence narrates literal movement versus asserting an interpretive claim about craft and effect.",
+          "answer": "Draft 2 sustains a line of reasoning because it states an arguable claim linking a specific figurative choice ('viscid, sunless moss') directly to psychological and thematic atmosphere. Draft 1 merely recaps plot movement.",
+          "steps": [
+            "Test every topic sentence: if a reader could verify it merely by watching a silent film of the plot, it is summary rather than an analytical claim.",
+            "Lead paragraphs with ideas and tensions, letting textual evidence serve your claim."
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Literary terms and 6-point rubrics",
+              "ref": "guide:literary-terms-and-rubrics"
+            },
+            {
+              "label": "Poetry Analysis (Q1) workshop guide",
+              "ref": "guide:fr-poetry-analysis"
+            },
+            {
+              "label": "Prose Fiction Analysis (Q2) workshop guide",
+              "ref": "guide:fr-prose-fiction-analysis"
+            },
+            {
+              "label": "Literary Argument (Q3) workshop guide",
+              "ref": "guide:fr-literary-argument"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "format": "liminal-ap-guide",
+  "version": 1,
+  "courseId": "us-government",
+  "id": "fr-quantitative-analysis",
+  "kind": "fr-archetype",
+  "title": "Workshop guide: Quantitative Analysis (Q2)",
+  "author": "usgov-fr-guide-author",
+  "summary": "How to earn 4 of 4 raw points in 20 minutes on Question 2 (Quantitative Analysis): reading axes and margins of error accurately, quantifying exact trends without a calculator, drawing supported conclusions, and linking data to AP® U.S. Government principles.",
+  "minutes": 20,
+  "sections": [
+    {
+      "id": "pattern",
+      "title": "Anatomy of a Quantitative Analysis prompt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Question 2 supplies an original civic bar chart, line graph, map, or data table—covering topics like federal budgets, public-opinion polls, voter turnout, incumbency, or campaign finance—and asks four 1-point subparts (a)–(d) in 20 minutes (no calculator)."
+        },
+        {
+          "type": "table",
+          "caption": "Standard 4-point Quantitative Analysis rubric sequence.",
+          "head": [
+            "Subpart",
+            "Points",
+            "Standard task",
+            "How to lock in the point"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "1",
+              "Identify a specific category, peak, or year from the visual",
+              "Double-check legend shading/line style and name the exact category label"
+            ],
+            [
+              "(b)",
+              "1",
+              "Describe a pattern, gap, or trend over time",
+              "Quote exact start/end numbers AND state the percentage-point or dollar difference"
+            ],
+            [
+              "(c)",
+              "1",
+              "Draw a conclusion or explain a political mechanism behind the data",
+              "Connect the observed pattern to a named course concept (e.g., Citizens United, winner-take-all, mandatory spending)"
+            ],
+            [
+              "(d)",
+              "1",
+              "Explain a broader democratic consequence or methodological limitation",
+              "Address either polling caution (margin of error, subgroup sample size) or institutional/electoral impact"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Concept Application, Quantitative Analysis, SCOTUS Comparison, and Argument Essay rubrics are for self- or teacher-guided practice only. They are not scored by official College Board readers and give no score conversion or prediction."
+        }
+      ]
+    },
+    {
+      "id": "models-and-traps",
+      "title": "Data traps and model sentences",
+      "blocks": [
+        {
+          "type": "trap",
+          "text": "Writing 'Turnout went up' or 'Outside spending rose a lot' in part (b) without citing exact numbers from the chart.",
+          "fix": "Always anchor part (b) with exact pairs of numbers and their difference: 'Outside spending quadrupled from $1.0B in 2012 to $4.2B in 2024, an increase of $3.2B (+320%).'"
+        },
+        {
+          "type": "trap",
+          "text": "Forgetting that subgroup margins of error are WIDER than a poll's full-sample margin of error, or calling a 52% figure with ±3% error a 'guaranteed majority.'",
+          "fix": "Compute 52% − 3% = 49% immediately: because the interval dips below 50%, you cannot be statistically certain an absolute majority supports the measure."
+        },
+        {
+          "type": "model",
+          "prompt": "Model sentence bridging exact chart figures to a constitutional concept:",
+          "text": "Because combined mandatory spending (62%) and net interest (13%) automatically consume 75% of FY 2025 outlays, Congress and the president bargain over only a 25% discretionary slice in annual appropriations bills, intensifying partisan budget gridlock."
+        },
+        {
+          "type": "example",
+          "prompt": "Worked mini-model: In a simulated poll (n = 1,000, MOE ±3.1%), 51% of respondents favor a state gas-tax holiday and 47% oppose it. Explain whether the poll proves a majority of voters support the holiday.",
+          "answer": "No. With a ±3.1% margin of error, support ranges plausibly from 47.9% to 54.1% and opposition ranges from 43.9% to 50.1%. Because the two confidence intervals overlap and support could fall below 50%, the race is a statistical tie.",
+          "steps": [
+            "Compute both intervals: 51% ± 3.1% = [47.9%, 54.1%]; 47% ± 3.1% = [43.9%, 50.1%].",
+            "Note the overlap [47.9%, 50.1%] and lower bound below 50% -> statistical tie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "links",
+          "items": [
+            {
+              "label": "Take Quantitative Analysis workshop set (3 Qs, 60 min)",
+              "ref": "test:fr-quantitative-analysis"
+            },
+            {
+              "label": "Quantitative Analysis workshop answer key",
+              "ref": "key:fr-quantitative-analysis"
+            },
+            {
+              "label": "Unit 4 polling & ideologies review",
+              "ref": "guide:review-u4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
