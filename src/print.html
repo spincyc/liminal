@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <meta
       name="description"
-      content="Build printable two-column SAT and ACT practice booklets: SAT forms built from fresh templates to the digital test's module structure, ACT forms from fixed banks, each with a bubble answer sheet and an answer key."
+      content="Build printable two-column SAT, PSAT/NMSQT & PSAT 10, and ACT practice booklets: SAT and PSAT forms built from fresh templates to the digital tests' module structure, ACT forms from fixed banks, each with a bubble answer sheet and an answer key."
     />
     <title>Printable booklets — Liminal</title>
     <!-- liminal:reading-font-license -->
@@ -25,6 +25,7 @@
         <p class="prep-label">Test prep</p>
         <div class="test-switch" role="group" aria-label="Test">
           <button class="test-switch-option" type="button" data-test-option="SAT" aria-pressed="true">SAT</button>
+          <button class="test-switch-option" type="button" data-test-option="PSAT" aria-pressed="false">PSAT</button>
           <button class="test-switch-option" type="button" data-test-option="ACT" aria-pressed="false">ACT</button>
         </div>
         <nav class="site-nav" aria-label="Test prep">
@@ -46,6 +47,13 @@
           test's module structure, with directions, a section schedule, a
           bubble answer sheet, and the answer key and explanations at the end.
           Print it, or save it as a PDF.
+        </p>
+        <p class="lede" data-test-only="PSAT" hidden>
+          A two-column PSAT/NMSQT and PSAT 10 booklet built from fresh
+          questions to the digital test's module structure (98 questions in
+          2 hours 14 minutes for a full test, or a 20-question mini check),
+          with directions, a section schedule, a bubble answer sheet, and the
+          answer key and explanations at the end. Print it, or save it as a PDF.
         </p>
         <p class="lede" data-test-only="ACT" hidden>
           A two-column ACT test booklet with directions, a section schedule,
@@ -90,8 +98,8 @@
                 <button id="rerollBtn" class="button secondary" type="button">New booklet</button>
               </div>
               <p id="seedNote" class="field-note">
-                <span data-test-only="SAT">New booklets avoid recent questions and topics saved in this browser.
-                Keep the completed form code to rebuild the identical test.</span>
+                <span data-test-only="SAT PSAT">New booklets avoid recent questions and topics saved in this browser.
+                Keep the completed form code to rebuild the identical module test.</span>
                 <span data-test-only="ACT" hidden>Keep the seed to rebuild the identical test;
                 change it for a new one.</span>
               </p>
@@ -116,6 +124,11 @@
               print only the pages you need. Downloads are self-contained web
               pages: open one in any browser and print it to get a PDF.
             </p>
+            <p class="note" data-test-only="PSAT" hidden>
+              PSAT booklets already end with their answer key and explanations;
+              print only the pages you need. Downloads are self-contained web
+              pages: open one in any browser and print it to get a PDF.
+            </p>
             <p class="note" data-test-only="ACT" hidden>
               Downloads are self-contained web pages. Open one in any browser and
               print it to get a PDF; there is nothing else to install.
@@ -133,6 +146,12 @@
                 answer key. The code names the templates and draws of every module, so
                 it rebuilds the same booklet even after new templates are added.
               </p>
+              <p data-test-only="PSAT" hidden>
+                Full-length, section, and single-module PSAT booklets print a
+                <code>psat-</code> form code on the cover and in the answer key, so you
+                can rebuild that exact booklet even after new templates are added.
+                Mini tests share by link and seed.
+              </p>
               <p data-test-only="ACT" hidden>
                 Anyone who opens this link builds the same test from the same seed,
                 so your results are comparable.
@@ -144,11 +163,11 @@
                   <button id="copyLinkBtn" class="button secondary" type="button">Copy link</button>
                 </div>
               </div>
-              <div class="field" data-test-only="SAT">
+              <div class="field" data-test-only="SAT PSAT">
                 <label for="codeInput">Rebuild from code</label>
                 <div class="input-row">
                   <input id="codeInput" type="text" autocomplete="off" spellcheck="false"
-                    aria-describedby="codeNote" placeholder="r1rhm1mh-…" />
+                    aria-describedby="codeNote" placeholder="r1rhm1mh-… or psat-…" />
                   <button id="rebuildBtn" class="button secondary" type="button">Rebuild</button>
                 </div>
                 <p id="codeNote" class="field-note">
@@ -178,6 +197,16 @@
           booklet always gives the harder Module 2. Time yourself honestly, and
           treat the percentage as practice feedback, not a score prediction.
         </p>
+        <p data-test-only="PSAT" hidden>
+          PSAT booklets draw fresh questions from the same reviewed templates as
+          SAT practice, using the digital PSAT/NMSQT and PSAT 10 module lengths
+          and times with a moderated PSAT difficulty mix. Domain counts use a
+          practice allocation of published section-wide shares. The real test
+          chooses Module 2 from Module 1 performance by rules that are not
+          published, so a full-length booklet gives the harder PSAT Module 2.
+          Time yourself honestly, and treat accuracy as practice feedback — not
+          a 320–1520 score prediction or an NMSC Selection Index estimate.
+        </p>
         <p data-test-only="ACT" hidden>
           Use them for pacing, endurance, and answer-sheet practice. The question
           banks are generated from a limited set of templates, so accuracy on a
@@ -196,9 +225,12 @@
         </p>
         <p>
           Independent educational practice. Not affiliated with, endorsed by, or
-          sponsored by College Board or ACT, Inc. SAT® is a registered trademark
-          of College Board. ACT® is a registered trademark of ACT, Inc. All
-          questions and passages here are original.
+          sponsored by College Board, National Merit Scholarship Corporation, or
+          ACT, Inc. SAT® is a registered trademark of College Board. PSAT/NMSQT®
+          is a registered trademark of College Board and National Merit
+          Scholarship Corporation. PSAT™ 10 is a trademark of College Board.
+          ACT® is a registered trademark of ACT, Inc. All questions and passages
+          here are original.
         </p>
       </div>
     </footer>

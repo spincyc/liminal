@@ -1,11 +1,11 @@
 (function () {
   "use strict";
 
-  // The booklet page. SAT forms are built from templates to the module
-  // blueprint in lib/modules.js and rendered with the practice screen's own
-  // renderer (app/render.js), so a booklet shows exactly what practice shows;
-  // each prints a form code that rebuilds it. ACT forms still draw from their
-  // fixed banks through core.js blueprints.
+  // The booklet page. SAT and PSAT forms are built from templates to the module
+  // blueprint in lib/modules.js (or the PSAT mini blueprint) and rendered with
+  // the practice screen's own renderer (app/render.js), so a booklet shows
+  // exactly what practice shows; module forms print a form code that rebuilds
+  // them. ACT forms still draw from their fixed banks through core.js blueprints.
 
   const core = window.PracticeCore;
   const booklet = window.PracticeBooklet;
@@ -65,6 +65,7 @@
     {
       id: "sat-full",
       test: "SAT",
+      kind: "modules",
       label: "SAT full-length practice test",
       summary:
         "Reading and Writing, a ten-minute break, then Math, two modules " +
@@ -75,6 +76,7 @@
     {
       id: "sat-reading-writing",
       test: "SAT",
+      kind: "modules",
       label: "SAT Reading and Writing section",
       summary: "Module 1 and Module 2 on the harder route.",
       slots: () => modules.sectionSlots(RW, "h"),
@@ -82,6 +84,7 @@
     {
       id: "sat-math",
       test: "SAT",
+      kind: "modules",
       label: "SAT Math section",
       summary: "Module 1 and Module 2 on the harder route. Calculator allowed throughout.",
       slots: () => modules.sectionSlots(MATH, "h"),
@@ -89,29 +92,90 @@
     {
       id: "sat-module",
       test: "SAT",
+      kind: "modules",
       label: "One SAT module",
       summary: "Choose the section and the module below.",
       slots: () => [satModuleSlot()],
     },
   ];
 
+  const PSAT_FORMS = [
+    {
+      id: "psat-full",
+      test: "PSAT",
+      kind: "modules",
+      label: "PSAT/NMSQT & PSAT 10 full-length practice test",
+      summary:
+        "Reading and Writing, a ten-minute break, then Math, two modules " +
+        "each (98 questions, 2 hr 14 min). Module 2 is the harder PSAT " +
+        "route, with a moderated PSAT difficulty mix.",
+      slots: () => modules.fullLengthSlots("h"),
+    },
+    {
+      id: "psat-reading-writing",
+      test: "PSAT",
+      kind: "modules",
+      label: "PSAT Reading and Writing section",
+      summary: "Module 1 and Module 2 on the harder PSAT route.",
+      slots: () => modules.sectionSlots(RW, "h"),
+    },
+    {
+      id: "psat-math",
+      test: "PSAT",
+      kind: "modules",
+      label: "PSAT Math section",
+      summary: "Module 1 and Module 2 on the harder PSAT route. Calculator allowed throughout.",
+      slots: () => modules.sectionSlots(MATH, "h"),
+    },
+    {
+      id: "psat-module",
+      test: "PSAT",
+      kind: "modules",
+      label: "One PSAT module",
+      summary: "Choose the section and the module below.",
+      slots: () => [satModuleSlot()],
+    },
+    {
+      id: "psat-mini",
+      test: "PSAT",
+      kind: "mini",
+      blueprintId: "psat-mini",
+      label: "PSAT/NMSQT & PSAT 10 mini test",
+      summary:
+        "A proportional 20-question PSAT check: 11 Reading and Writing " +
+        "questions and 9 Math questions in 28 minutes, using the moderated " +
+        "PSAT difficulty mix.",
+    },
+  ];
+
+  function templateFormsFor(test) {
+    return test === "PSAT" ? PSAT_FORMS : SAT_FORMS;
+  }
+
   function satForm(id) {
     return SAT_FORMS.find((form) => form.id === id) || null;
   }
 
+  function psatForm(id) {
+    return PSAT_FORMS.find((form) => form.id === id) || null;
+  }
+
   // The form a slot list matches, so a code can select its card.
-  function satFormForSlots(slots) {
-    const tag = (list) => list.map((entry) => `${entry.sectionKey}:${entry.module}`).join(",");
-    if (slots.length === 1) return satForm("sat-module");
-    return SAT_FORMS.find((form) => form.id !== "sat-module" && tag(form.slots()) === tag(slots)) || null;
+  function templateFormForSlots(slots, profile) {
+    const test = profile === "PSAT" ? "PSAT" : "SAT";
+    const list = templateFormsFor(test).filter((form) => form.kind === "modules");
+    const singleId = test === "PSAT" ? "psat-module" : "sat-module";
+    const tag = (entries) => entries.map((entry) => `${entry.sectionKey}:${entry.module}`).join(",");
+    if (slots.length === 1) return list.find((form) => form.id === singleId) || null;
+    return list.find((form) => form.id !== singleId && tag(form.slots()) === tag(slots)) || null;
   }
 
-  function slotsSize(slots) {
-    return slots.reduce((sum, entry) => sum + modules.moduleSpec(entry.sectionKey, entry.module).size, 0);
+  function slotsSize(slots, profile) {
+    return slots.reduce((sum, entry) => sum + modules.moduleSpec(entry.sectionKey, entry.module, { profile }).size, 0);
   }
 
-  function slotsMinutes(slots) {
-    return slots.reduce((sum, entry) => sum + modules.moduleSpec(entry.sectionKey, entry.module).minutes, 0);
+  function slotsMinutes(slots, profile) {
+    return slots.reduce((sum, entry) => sum + modules.moduleSpec(entry.sectionKey, entry.module, { profile }).minutes, 0);
   }
 
   function moduleLabel(entry) {
@@ -121,15 +185,25 @@
 
   /* ------------------------------------------------------- form selection */
 
-  function isSat() {
-    return site.getTest() === "SAT";
+  function isTemplateTest() {
+    const test = site.getTest();
+    return test === "SAT" || test === "PSAT";
+  }
+
+  function isModuleForm(form) {
+    return Boolean(form && form.kind === "modules");
+  }
+
+  function isSingleModuleSelected() {
+    return selectedId === "sat-module" || selectedId === "psat-module";
   }
 
   // Only the forms of the test chosen in the header are offered.
   function testForms() {
-    return isSat()
-      ? SAT_FORMS
-      : core.ALL_BLUEPRINTS.filter((blueprint) => blueprint.test === site.getTest() && core.blueprintAvailable(blueprint));
+    const test = site.getTest();
+    if (test === "SAT") return SAT_FORMS;
+    if (test === "PSAT") return PSAT_FORMS;
+    return core.ALL_BLUEPRINTS.filter((blueprint) => blueprint.test === test && core.blueprintAvailable(blueprint));
   }
 
   function selectedForm() {
@@ -163,7 +237,7 @@
 
   function currentSeed() {
     const typed = elements.seedInput.value.trim();
-    if (!isSat()) return typed || randomSeed();
+    if (!isTemplateTest()) return typed || randomSeed();
     try {
       return modules.normalizeSeed(typed);
     } catch (error) {
@@ -174,8 +248,9 @@
   // Points the page at a form code: its test, its form card, its seed.
   function pinCode(code) {
     const parsed = modules.parseFormCode(code);
-    site.setTest("SAT");
-    const form = satFormForSlots(parsed.slots);
+    const profile = parsed.profile === "PSAT" ? "PSAT" : "SAT";
+    site.setTest(profile);
+    const form = templateFormForSlots(parsed.slots, profile);
     if (form) selectedId = form.id;
     else ensureSelection();
     if (parsed.slots.length === 1) {
@@ -194,8 +269,8 @@
   }
 
   // A shared link names a form and a seed (?form=&seed=, plus &module= for
-  // one SAT module) or, for SAT, a form code (?code=), which wins. Opening an
-  // ACT link switches the site to ACT.
+  // one SAT/PSAT module) or, for SAT/PSAT module forms, a form code (?code=),
+  // which wins. Opening another test's link switches the site to that test.
   function readUrl() {
     const params = new URLSearchParams(window.location.search);
     const code = (params.get("code") || "").trim();
@@ -211,11 +286,14 @@
     const id = params.get("form") || "";
     const blueprint = core.blueprintById(id);
     if (satForm(id)) {
-      selectedId = id;
       site.setTest("SAT");
+      selectedId = id;
+    } else if (psatForm(id)) {
+      site.setTest("PSAT");
+      selectedId = id;
     } else if (blueprint && blueprint.test === "ACT") {
-      selectedId = blueprint.id;
       site.setTest("ACT");
+      selectedId = blueprint.id;
     }
     const module = /^([rm])([1he])$/.exec(params.get("module") || "");
     if (module) {
@@ -230,11 +308,11 @@
   function updateShareLink() {
     const url = new URL(window.location.href);
     url.search = "";
-    if (isSat() && pinnedCode) {
+    if (isTemplateTest() && pinnedCode) {
       url.searchParams.set("code", pinnedCode);
     } else {
       url.searchParams.set("form", selectedId);
-      if (selectedId === "sat-module") {
+      if (isSingleModuleSelected()) {
         const entry = satModuleSlot();
         url.searchParams.set("module", `${modules.SECTIONS[entry.sectionKey].letter}${entry.module}`);
       }
@@ -254,14 +332,15 @@
   /* --------------------------------------------------------------- rendering */
 
   function formMeta(form) {
-    if (form.test === "SAT") {
+    if (isModuleForm(form)) {
       const slots = form.slots();
       const count = slots.length;
-      return `${slotsSize(slots)} questions · ${slotsMinutes(slots)} minutes · ` +
+      return `${slotsSize(slots, form.test)} questions · ${slotsMinutes(slots, form.test)} minutes · ` +
         `${count} module${count === 1 ? "" : "s"}`;
     }
-    return `${core.blueprintTotal(form)} questions · ${form.minutes} minutes · ` +
-      `${form.sections.length} section${form.sections.length === 1 ? "" : "s"}`;
+    const blueprint = form.blueprintId ? core.blueprintById(form.blueprintId) : form;
+    return `${core.blueprintTotal(blueprint)} questions · ${blueprint.minutes} minutes · ` +
+      `${blueprint.sections.length} section${blueprint.sections.length === 1 ? "" : "s"}`;
   }
 
   // Real radio buttons: the choice is a selection, separate from the build
@@ -310,26 +389,27 @@
       input.checked = input.value === selectedId;
       option.classList.toggle("is-selected", input.checked);
     });
-    elements.moduleOptions.hidden = !(isSat() && selectedId === "sat-module");
+    elements.moduleOptions.hidden = !(isTemplateTest() && isSingleModuleSelected());
   }
 
   function updateSummary() {
     const form = selectedForm();
     if (!form) return;
-    if (form.test === "SAT") {
+    if (isModuleForm(form)) {
       const slots = form.slots();
       const parts = slots.map((entry) => {
-        const spec = modules.moduleSpec(entry.sectionKey, entry.module);
+        const spec = modules.moduleSpec(entry.sectionKey, entry.module, { profile: form.test });
         return `${moduleLabel(entry)}, ${spec.size} questions in ${spec.minutes} min`;
       });
       elements.formSummary.textContent = `${slots.length === 1 ? "One module" : form.label}: ${parts.join("; ")}.`;
       return;
     }
-    const parts = form.sections.map(
+    const blueprint = form.blueprintId ? core.blueprintById(form.blueprintId) : form;
+    const parts = blueprint.sections.map(
       (entry) => `${entry.label}, ${entry.count} questions in ${entry.minutes} min`,
     );
     const unavailable = (window.PRACTICE_CATALOG.sections || []).filter((section) =>
-      section.test === form.test && !core.sectionAvailable(section));
+      section.test === blueprint.test && !core.sectionAvailable(section));
     elements.formSummary.textContent = `${form.label}: ${parts.join("; ")}. ` +
       unavailable.map((section) => section.practiceNote || `${section.shortLabel} practice is temporarily unavailable.`).join(" ");
   }
@@ -452,25 +532,38 @@
   // The booklet's cover: the form the code's slots match, or a generic
   // title for a code no card offers (the easier route of a whole section).
   function satBlueprint(form) {
-    const card = satFormForSlots(form.slots);
+    const profile = modules.normalizeProfile(form);
+    const isPsat = profile === "PSAT";
+    const card = templateFormForSlots(form.slots, profile);
     const single = form.modules.length === 1;
     const routes = [...new Set(form.modules.map((entry) => entry.route).filter(Boolean))];
     const notes = [
-      "Built from original questions to the digital SAT's module structure: " +
-        "official module lengths and times, with a practice allocation of section-wide domain shares and a practice " +
-        "approximation of each module's difficulty mix.",
+      isPsat
+        ? "Built from original questions to the digital PSAT/NMSQT and PSAT 10 module structure: " +
+          "official module lengths and times, with a practice allocation of section-wide domain shares and a moderated " +
+          "PSAT difficulty mix."
+        : "Built from original questions to the digital SAT's module structure: " +
+          "official module lengths and times, with a practice allocation of section-wide domain shares and a practice " +
+          "approximation of each module's difficulty mix.",
     ];
     if (routes.length) {
       notes.push(
-        `Module 2 here is the ${routes.join(" and ")} route. On the real test, ` +
+        `Module 2 here is the ${routes.join(" and ")}${isPsat ? " PSAT" : ""} route. On the real test, ` +
           "Module 1 performance decides which Module 2 a student sees, by rules " +
           "that are not published; this booklet approximates it.",
       );
     }
+    if (isPsat) {
+      notes.push(
+        "Accuracy practice only: this booklet does not produce a 320–1520 PSAT score or an NMSC Selection Index.",
+      );
+    }
     return {
-      id: card ? card.id : "sat-form",
-      test: "SAT",
-      label: single ? `SAT ${moduleLabel(form.modules[0])}` : card ? card.label : "SAT practice test",
+      id: card ? card.id : isPsat ? "psat-form" : "sat-form",
+      test: profile,
+      label: single
+        ? `${profile} ${moduleLabel(form.modules[0])}`
+        : card ? card.label : isPsat ? "PSAT/NMSQT & PSAT 10 practice test" : "SAT practice test",
       summary: single
         ? `${form.modules[0].size} questions in ${form.modules[0].minutes} minutes.`
         : `${form.modules.map((entry) => moduleLabel(entry)).join("; ")}.`,
@@ -522,8 +615,9 @@
   }
 
   async function buildSatBuild(form) {
-    if (cachedBuild && cachedBuild.code === pinnedCode) return cachedBuild;
+    if (cachedBuild && cachedBuild.code === pinnedCode && pinnedCode) return cachedBuild;
     const rebuildCode = pinnedCode;
+    const profile = form && form.test === "PSAT" ? "PSAT" : "SAT";
     let slots;
     let seed;
     if (pinnedCode) {
@@ -542,7 +636,7 @@
     const history = Object.fromEntries(keys.map((key) => [key, Progress.historyFor(progress, key)]));
     const built = rebuildCode
       ? modules.rebuildForm(sectionTemplates, rebuildCode)
-      : modules.buildForm(sectionTemplates, { seed, slots, history });
+      : modules.buildForm(sectionTemplates, { seed, slots, history, profile });
     const drawn = modules.drawForm(built, window.LiminalFamilyShared.instantiate);
     const groups = drawn.modules.map((entry) => ({
       label: moduleLabel(entry),
@@ -559,8 +653,143 @@
     const model = booklet.buildModel(groups, blueprint, built.seed, { code: drawn.code });
     pinnedCode = drawn.code;
     elements.codeInput.value = drawn.code;
-    cachedBuild = { model, code: drawn.code, served: drawn.modules,
+    cachedBuild = { model, code: drawn.code, cacheKey: drawn.code, served: drawn.modules,
       options: { render: RENDER }, warnings };
+    return cachedBuild;
+  }
+
+  function domainWeightsFor(sectionKey) {
+    const section = (window.PRACTICE_CATALOG && window.PRACTICE_CATALOG.sections || [])
+      .find((entry) => entry.key === sectionKey);
+    if (!section || !Array.isArray(section.domains) || !section.domains.length) return null;
+    const weights = {};
+    section.domains.forEach((domain) => {
+      if (domain.name && Number(domain.weight) > 0) weights[domain.name] = Number(domain.weight);
+    });
+    return Object.keys(weights).length ? weights : null;
+  }
+
+  function recencyFromHistory(history, templates) {
+    const Mask = window.LiminalTemplateMask;
+    const recency = {};
+    const lastServed = (history && history.lastServed) || {};
+    let seen = Mask ? Mask.EMPTY : null;
+    if (Mask && history && history.mask) {
+      try { seen = Mask.fromCode(history.mask); } catch (error) { seen = Mask.EMPTY; }
+    }
+    (templates || []).forEach((template) => {
+      if (Object.prototype.hasOwnProperty.call(lastServed, template.id)) {
+        recency[template.id] = lastServed[template.id];
+      } else if (Mask && seen && Mask.has(seen, template.bit)) {
+        recency[template.id] = 0;
+      }
+    });
+    return recency;
+  }
+
+  async function buildTemplateMiniBuild(form) {
+    const seed = currentSeed();
+    elements.seedInput.value = seed;
+    const cacheKey = `${form.id}:${seed}`;
+    if (cachedBuild && cachedBuild.cacheKey === cacheKey) return cachedBuild;
+    const baseBlueprint = core.blueprintById(form.blueprintId);
+    if (!baseBlueprint) throw new Error("This mini test blueprint is not available.");
+    const keys = [...new Set(baseBlueprint.sections.map((entry) => entry.sectionKey))];
+    const loaded = await Promise.all(keys.map((key) => loadFamilies(key)));
+    const templateMap = Object.fromEntries(keys.map((key, index) => [key, loaded[index]]));
+    const progress = store.refresh();
+    const Mask = window.LiminalTemplateMask;
+    const mix = baseBlueprint.difficultyMix || core.MINI_TEST_DIFFICULTY_MIX;
+    const psatPrefix = baseBlueprint.test === "PSAT" ? "psat" : "";
+    const groups = [];
+    const served = [];
+    const repeats = [];
+    const skipped = [];
+
+    baseBlueprint.sections.forEach((entry, sectionIndex) => {
+      const templates = templateMap[entry.sectionKey] || [];
+      const byId = new Map(templates.map((template) => [template.id, template]));
+      const history = Progress.historyFor(progress, entry.sectionKey);
+      const recency = recencyFromHistory(history, templates);
+      const weights = domainWeightsFor(entry.sectionKey);
+      const counts = core.allocateByWeight(entry.count, mix.map((tier) => tier.weight));
+      const sectionQuestions = [];
+      const avoidScenes = [];
+      const avoidItems = [];
+      const scenes = {};
+      const servedBits = [];
+      const itemIdentities = [];
+
+      mix.forEach((tier, tierIndex) => {
+        if (!counts[tierIndex]) return;
+        const tierSeed = `${psatPrefix}${seed}${sectionIndex}${tierIndex}`;
+        const choice = {
+          count: counts[tierIndex],
+          seed: tierSeed,
+          filters: { difficulties: [tier.difficulty] },
+          recency,
+        };
+        if (weights) choice.domainWeights = weights;
+        const chosen = runs.chooseTemplates(templates, choice);
+        const drawn = runs.drawQuestions(chosen.templates, tierSeed, window.LiminalFamilyShared.instantiate,
+          `${entry.sectionKey}:`, runs.exposureOptions(history, { avoidScenes, avoidItems }));
+        Array.from(drawn).forEach((question) => {
+          sectionQuestions.push(question);
+          const identity = runs.visibleIdentity(question);
+          if (identity) {
+            itemIdentities.push(identity);
+            avoidItems.push(identity);
+          }
+          if (question.scene) {
+            scenes[question.templateId] = question.scene;
+            avoidScenes.push(question.scene);
+          }
+          const template = byId.get(question.templateId);
+          if (template) servedBits.push(template.bit);
+        });
+        if (drawn.repeats) repeats.push(...drawn.repeats);
+        if (drawn.skipped) skipped.push(...drawn.skipped);
+      });
+
+      const ordered = core.deterministicShuffle(sectionQuestions, `${psatPrefix}${seed}-${entry.sectionKey}`);
+      groups.push({
+        label: entry.label,
+        minutes: entry.minutes,
+        directions: entry.directions,
+        questions: ordered.map(withPassage),
+      });
+      served.push({
+        sectionKey: entry.sectionKey,
+        templateIds: ordered.map((question) => question.templateId).filter(Boolean),
+        scenes,
+        itemIdentities,
+        servedMaskCode: Mask ? Mask.toCode(Mask.fromBits(servedBits)) : "0",
+      });
+    });
+
+    if (!groups.some((group) => group.questions.length)) {
+      throw new Error("No questions could be drawn for this form.");
+    }
+    const warnings = [];
+    const repeatedItems = repeats.filter((entry) => entry.withinRunItem || entry.recentItem).length;
+    const repeatedScenes = repeats.filter((entry) => entry.withinRunScene || entry.recentScene).length;
+    if (repeatedItems || repeatedScenes) {
+      warnings.push(`The available draws could not avoid ${repeatedItems} repeated question${repeatedItems === 1 ? "" : "s"}` +
+        ` and ${repeatedScenes} familiar topic${repeatedScenes === 1 ? "" : "s"}. Reuse did not change the selected section lengths or difficulty mix.`);
+    }
+    if (skipped.length) {
+      warnings.push(`${skipped.length} question${skipped.length === 1 ? "" : "s"} could not be drawn and ${skipped.length === 1 ? "was" : "were"} left out.`);
+    }
+    const blueprint = {
+      ...baseBlueprint,
+      notes: [
+        "Built from original questions using a proportional PSAT/NMSQT & PSAT 10 mini check (11 Reading and Writing and 9 Math questions) with a moderated PSAT difficulty mix.",
+        "Accuracy practice only: this booklet does not produce a 320–1520 PSAT score or an NMSC Selection Index.",
+        ...warnings,
+      ],
+    };
+    const model = booklet.buildModel(groups, blueprint, `${psatPrefix ? `${psatPrefix}-` : ""}${seed}`, {});
+    cachedBuild = { model, code: null, cacheKey, served, options: { render: RENDER }, warnings };
     return cachedBuild;
   }
 
@@ -570,16 +799,21 @@
     const form = selectedForm();
     if (!form) return Promise.reject(new Error("Choose a form first."));
     if (pendingBuild) return pendingBuild;
-    pendingBuild = (form.test === "SAT" ? buildSatBuild(form) : buildActBuild(form))
-      .finally(() => { pendingBuild = null; });
+    const work = isModuleForm(form)
+      ? buildSatBuild(form)
+      : form.kind === "mini"
+        ? buildTemplateMiniBuild(form)
+        : buildActBuild(form);
+    pendingBuild = work.finally(() => { pendingBuild = null; });
     return pendingBuild;
   }
 
   // Only an explicit open/download records exposure. Opening the answer key
   // or re-rendering the same pinned form does not serve every template again.
   function recordBuild(build) {
-    const exposureKey = `${store.refresh().epoch}:${build.code}`;
-    if (!build.served || recordedCodes.has(exposureKey)) return;
+    const key = build.code || build.cacheKey;
+    const exposureKey = `${store.refresh().epoch}:${key}`;
+    if (!build.served || !key || recordedCodes.has(exposureKey)) return;
     const result = store.update((progress) => build.served.reduce((current, entry) =>
       Progress.serveTemplates(current, entry.sectionKey, {
         templateIds: entry.templateIds, scenes: entry.scenes,
@@ -607,13 +841,13 @@
     return printAssets;
   }
 
-  // SAT booklets end with their answer key; ACT keeps the key separate.
+  // SAT and PSAT booklets end with their answer key; ACT keeps the key separate.
   async function documentFor(build, kind) {
     const options = { ...build.options, ...await loadPrintAssets() };
     if (kind === "key") return booklet.renderKeyHtml(build.model, options);
     return booklet.renderBookletHtml(build.model, {
       ...options,
-      key: build.model.blueprint.test === "SAT",
+      key: build.model.blueprint.test === "SAT" || build.model.blueprint.test === "PSAT",
     });
   }
 
@@ -688,9 +922,10 @@
 
   async function copyShareLink() {
     updateShareLink();
+    const form = selectedForm();
     try {
       await navigator.clipboard.writeText(elements.shareLink.value);
-      setStatus(pinnedCode || !isSat() ? "Link copied. Anyone who opens it gets this exact form." :
+      setStatus(pinnedCode || !isModuleForm(form) ? "Link copied. Anyone who opens it gets this exact form." :
         "Link copied. Build the booklet first to share its exact questions by form code.");
     } catch (error) {
       elements.shareLink.select();
@@ -746,6 +981,7 @@
     if (event.key === "Enter") rebuildFromCode();
   });
   site.onTestChange(() => {
+    unpin();
     ensureSelection();
     renderForms();
     updateSummary();

@@ -149,8 +149,17 @@
     return site.getTest();
   }
 
+  function catalogTest(test) {
+    return test === "PSAT" ? "SAT" : test;
+  }
+
+  function isSatSuite(test) {
+    return test === "SAT" || test === "PSAT";
+  }
+
   function testSections(test) {
-    return catalog.sections.filter((section) => section.test === (test || currentTest()));
+    const scope = catalogTest(test || currentTest());
+    return catalog.sections.filter((section) => section.test === scope);
   }
 
   function sectionByKey(key) {
@@ -178,7 +187,9 @@
 
   function sectionName(sectionKey) {
     const section = sectionByKey(sectionKey);
-    return section ? `${section.test} ${section.shortLabel}` : sectionKey;
+    if (!section) return sectionKey;
+    const labelTest = section.test === "SAT" && currentTest() === "PSAT" ? "PSAT" : section.test;
+    return `${labelTest} ${section.shortLabel}`;
   }
 
   function plural(value, one, many) {
@@ -404,7 +415,7 @@
     // It creates no attempts; existing flights and their budgets stay intact.
     let progress = store.get();
     const initialMath = catalog.sections.find((section) => section.key === "sat-math");
-    if (which === "SAT" && initialMath &&
+    if (isSatSuite(which) && initialMath &&
         !Number.isFinite(((progress.planLedger || {})[initialMath.key] || {}).orderFrom)) {
       const saved = store.update(withPlanLedger);
       if (!saved.ok) warnStorage("progress");
@@ -460,7 +471,7 @@
       reviewOptions: () => reviewOptions(which, plans),
       step: (sectionKeys) => {
         const scoped = sectionKeys && sectionKeys.length ? sectionKeys : keys;
-        const broadSat = (!sectionKeys || !sectionKeys.length) && which === "SAT";
+        const broadSat = (!sectionKeys || !sectionKeys.length) && isSatSuite(which);
         const mathFlying = Boolean(plans["sat-math"] && plans["sat-math"].tracks.some((track) => track.inFlight));
         const rwFlying = Boolean(plans["sat-reading-writing"] && plans["sat-reading-writing"].tracks.some((track) => track.inFlight));
         const rwDue = Boolean(broadSat && mathFlying && rwFlying && Analytics.rwMaintenanceDue(progress.sessions, now));
@@ -840,7 +851,7 @@
   function diagnosticNotes(meta) {
     const section = sectionByKey(meta.sectionKey);
     if (!section) return [];
-    const placement = guide(section.test).placements[section.key];
+    const placement = guide(section.test === "SAT" && currentTest() === "PSAT" ? "PSAT" : section.test).placements[section.key];
     if (!placement || placement.sessionId !== meta.sessionId) return [];
     const skills = section.domains.reduce((total, domain) => total + Object.keys(domain.skills || {}).length, 0);
     const stages = Analytics.planStages(section);
@@ -1459,6 +1470,7 @@
     if (!(await confirmReplace("test"))) return false;
     const state = Simulation.create({
       ...request,
+      test: request.test || (currentTest() === "PSAT" ? "PSAT" : "SAT"),
       id: Progress.newId("t"),
       seed: practice.newRunSeed(),
       now: Date.now(),
@@ -1535,6 +1547,7 @@
     const run = practice.buildModuleRun({
       sectionKey: step.sectionKey,
       module: step.module,
+      test: step.test || state.test || "SAT",
       templates: templatesNow(step.sectionKey),
       seed: Simulation.moduleSeed(state),
       history: Progress.historyFor(store.get(), step.sectionKey),
@@ -1572,6 +1585,7 @@
       sessionId,
       simulation: next,
       sessionFields: {
+        test: next.test || "SAT",
         testId: next.id,
         testKind: next.kind,
         module: step.module,
@@ -1635,13 +1649,17 @@
 
   function testCaveat(state) {
     const share = Math.round(Modules.ROUTING_THRESHOLD * 100);
+    const isPsat = state.test === "PSAT";
     const routing = state.kind === "module"
-      ? "Each module's mix of easy, medium, and hard questions is a practice approximation."
-      : `Module 2 was chosen by a practice rule (${share}% correct on Module 1 or more gives the harder one), ` +
-        "and each module's mix of easy, medium, and hard questions is a practice approximation.";
+      ? (isPsat
+        ? "Each module's moderated PSAT mix of easy, medium, and hard questions is a practice approximation."
+        : "Each module's mix of easy, medium, and hard questions is a practice approximation.")
+      : `Module 2 was chosen by a practice rule (${share}% correct on Module 1 or more gives the harder${isPsat ? " PSAT" : ""} one), ` +
+        `and each module's ${isPsat ? "moderated PSAT " : ""}mix of easy, medium, and hard questions is a practice approximation.`;
     return `This is accuracy on practice questions, not a scaled score. ${routing} ` +
-      "The College Board does not publish its routing or scoring rules, so percent correct here does not " +
-      "convert to an SAT score.";
+      (isPsat
+        ? "The College Board does not publish its routing or scoring rules, so percent correct here does not convert to a 320–1520 PSAT score or an NMSC Selection Index."
+        : "The College Board does not publish its routing or scoring rules, so percent correct here does not convert to an SAT score.");
   }
 
   // Results by module, for the combined report.
@@ -1857,8 +1875,8 @@
       : 0;
     const opened = await launch({
       title: passageDrill
-        ? `${section.test} ${section.shortLabel}: ${request.skill} (passage set)`
-        : `${section.test} ${section.shortLabel}: ${request.skill}${level ? `, ${level}` : ""}`,
+        ? `${sectionName(request.sectionKey)}: ${request.skill} (passage set)`
+        : `${sectionName(request.sectionKey)}: ${request.skill}${level ? `, ${level}` : ""}`,
       sectionKey: request.sectionKey,
       kind: "drill",
       questions,
@@ -1914,7 +1932,8 @@
       };
     }
     const sectionKeys = [...new Set(report.items.map((item) => item.question.sectionKey).filter(Boolean))];
-    const test = Progress.testOf(sectionKeys[0] || meta.sectionKey);
+    const rawTest = Progress.testOf(sectionKeys[0] || meta.sectionKey);
+    const test = rawTest === "SAT" && currentTest() === "PSAT" ? "PSAT" : rawTest;
     const next = stepAction(guide(test).step(sectionKeys));
     // The next step leads (primary) after every set; what was missed second.
     return [next, missedAction].filter(Boolean);

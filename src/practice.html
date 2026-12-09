@@ -6,9 +6,9 @@
     <meta name="color-scheme" content="light dark" />
     <meta
       name="description"
-      content="Independent SAT and ACT practice with original questions, detailed answer guides, and private on-device progress."
+      content="Independent SAT, PSAT/NMSQT & PSAT 10, and ACT practice with original questions, detailed answer guides, and private on-device progress."
     />
-    <title>Liminal — SAT &amp; ACT Practice</title>
+    <title>Liminal — SAT, PSAT &amp; ACT Practice</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles/tokens.css" />
     <link rel="stylesheet" href="styles/app.css" />
@@ -28,6 +28,7 @@
         <p class="prep-label">Test prep</p>
         <div class="test-switch" role="group" aria-label="Test">
           <button class="test-switch-option" type="button" data-test-option="SAT" aria-pressed="true">SAT</button>
+          <button class="test-switch-option" type="button" data-test-option="PSAT" aria-pressed="false">PSAT</button>
           <button class="test-switch-option" type="button" data-test-option="ACT" aria-pressed="false">ACT</button>
         </div>
         <nav class="site-nav" aria-label="Test prep">
@@ -88,7 +89,27 @@
           </div>
         </details>
 
-        <details id="testArea" class="prep-disclosure test-area" data-test-only="SAT">
+        <section id="psatOverview" class="notice" data-test-only="PSAT" hidden aria-labelledby="psatOverviewHeading">
+          <h2 id="psatOverviewHeading">PSAT/NMSQT &amp; PSAT 10 format</h2>
+          <p>
+            Same two-section multistage adaptive structure as the digital SAT:
+            Reading and Writing (two 27-question, 32-minute modules), a
+            10-minute break, then Math (two 22-question, 35-minute modules with
+            Desmos permitted throughout) — 98 questions in 2 hours 14 minutes.
+            Timed PSAT tests here draw from the shared reviewed template library
+            with a moderated PSAT difficulty mix.
+          </p>
+          <p>
+            Official scores run 320–1520 (160–760 per section). For PSAT/NMSQT
+            only, the NMSC Selection Index is (2 &times; RW + Math) / 10 on a
+            48–228 scale; PSAT 10 does not qualify for National Merit. Liminal
+            reports practice accuracy only and never estimates scores.
+            <a href="learn.html#sat/general/psat-nmsqt-and-psat-10">Read the PSAT/NMSQT &amp; PSAT 10 guide</a>
+            or <a href="print.html?test=PSAT">build a printable PSAT booklet</a>.
+          </p>
+        </section>
+
+        <details id="testArea" class="prep-disclosure test-area" data-test-only="SAT PSAT">
           <summary>
             <h2 id="testHeading">Take a timed SAT test</h2>
           </summary>
@@ -129,16 +150,16 @@
               </div>
               <div class="test-option">
                 <div class="test-option-text">
-                  <h3>Full-length SAT</h3>
-                  <p>Both sections, four modules, and a 10-minute break: 2 hours 24 minutes in all.</p>
+                  <h3 id="testFullHeading">Full-length SAT</h3>
+                  <p id="testFullDesc">Both sections, four modules, and a 10-minute break: 2 hours 24 minutes in all.</p>
                 </div>
                 <div class="test-option-actions">
-                  <button class="button secondary" type="button" data-test-kind="full">Start full-length SAT</button>
+                  <button id="testFullBtn" class="button secondary" type="button" data-test-kind="full">Start full-length SAT</button>
                 </div>
               </div>
             </div>
             <div id="testStatus" class="status-line" role="status" aria-live="polite"></div>
-            <p class="note">
+            <p id="testNote" class="note">
               How Module 2 is chosen, and each module's mix of easy and hard
               questions, are practice approximations: the College Board does not
               publish its own. Results show percent correct, never a scaled score.
@@ -364,7 +385,7 @@
                 </div>
               </details>
 
-              <details id="hardRepsCard" data-test-only="SAT" class="prep-disclosure">
+              <details id="hardRepsCard" data-test-only="SAT PSAT" class="prep-disclosure">
                 <summary>
                   <h3><span id="hardRepsHeading">Hard math reps</span>
                   <span class="prep-summary-note">Ten Hard-tier SAT Math problems</span></h3>
@@ -382,7 +403,7 @@
                 </div>
               </details>
 
-              <details data-test-only="SAT" class="prep-disclosure">
+              <details data-test-only="SAT PSAT" class="prep-disclosure">
                 <summary>
                   <h3><span id="retakeHeading">Retake a set</span>
                   <span class="prep-summary-note">Use a set code to repeat the same questions</span></h3>
@@ -418,7 +439,7 @@
                   answer key. Print it or save it as a PDF.
                 </p>
                 <div class="card-actions">
-                  <a class="button secondary" href="print.html">Build a booklet</a>
+                  <a id="printBookletLink" class="button secondary" href="print.html">Build a booklet</a>
                 </div>
               </section>
             </aside>
@@ -465,8 +486,8 @@
           <div>
             <h2 id="clearHeading">Saved progress</h2>
             <p id="clearNote" class="muted">
-              Everything is stored in this browser only. Clearing removes SAT and
-              ACT history, review lists, and marked questions.
+              Everything is stored in this browser only. Clearing removes SAT,
+              PSAT, and ACT history, review lists, and marked questions.
             </p>
           </div>
           <button id="clearProgressBtn" class="button danger" type="button" aria-describedby="clearNote">
@@ -507,6 +528,12 @@
           For how to solve each kind of SAT question, with worked examples and
           the cases where a shortcut fails, see <a href="learn.html">Learn</a>.
         </p>
+        <p class="learn-note" data-test-only="PSAT" hidden>
+          PSAT/NMSQT and PSAT 10 share the digital SAT's Reading &amp; Writing
+          and Math domains. See the
+          <a href="learn.html#sat/general/psat-nmsqt-and-psat-10">PSAT/NMSQT &amp; PSAT 10 guide</a>
+          or browse every worked lesson in <a href="learn.html">Learn</a>.
+        </p>
         <section class="card" aria-labelledby="signsPrinciplesHeading">
           <h2 id="signsPrinciplesHeading">Principles for every section</h2>
           <div id="signsPrinciples" class="principle-grid"></div>
@@ -524,9 +551,12 @@
         </p>
         <p>
           Independent educational practice. Not affiliated with, endorsed by, or
-          sponsored by College Board or ACT, Inc. SAT® is a registered trademark
-          of College Board. ACT® is a registered trademark of ACT, Inc. All
-          questions and passages here are original.
+          sponsored by College Board, National Merit Scholarship Corporation, or
+          ACT, Inc. SAT® is a registered trademark of College Board. PSAT/NMSQT®
+          is a registered trademark of College Board and National Merit
+          Scholarship Corporation. PSAT™ 10 is a trademark of College Board.
+          ACT® is a registered trademark of ACT, Inc. All questions and passages
+          here are original.
         </p>
       </div>
     </footer>

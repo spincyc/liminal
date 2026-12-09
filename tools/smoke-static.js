@@ -359,9 +359,9 @@ if (fs.existsSync(learnFile)) {
 if (!html.includes('href="learn.html"')) throw new Error("practice.html does not link to the Learn page.");
 
 const practiceHeader = headerContract(html);
-if (practiceHeader.tests !== "SAT,ACT" || !practiceHeader.nav.includes("print.html") ||
+if (practiceHeader.tests !== "SAT,PSAT,ACT" || !practiceHeader.nav.includes("print.html") ||
   !practiceHeader.nav.includes("learn.html Learn")) {
-  throw new Error("practice.html is missing the SAT | ACT switch, the Learn link, or the Booklets link.");
+  throw new Error("practice.html is missing the SAT | PSAT | ACT switch, the Learn link, or the Booklets link.");
 }
 for (const page of ["print.html", "learn.html"]) {
   const file = path.join(root, page);

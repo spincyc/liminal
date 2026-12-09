@@ -57,15 +57,21 @@
     return steps;
   }
 
-  // `options`: { kind, sectionKey (module and section tests), module (a
-  // module test's "1", "h", or "e"; default "1"), id, seed, now }.
+  function testOfState(state) {
+    return state && state.test === "PSAT" ? "PSAT" : "SAT";
+  }
+
+  // `options`: { test ("SAT" | "PSAT", default "SAT"), kind, sectionKey
+  // (module and section tests), module (a module test's "1", "h", or "e";
+  // default "1"), id, seed, now }.
   function create(options) {
     const settings = options || {};
+    const test = settings.test === "PSAT" ? "PSAT" : "SAT";
     const kind = settings.kind;
     if (!KINDS.includes(kind)) throw new RangeError(`Unknown test kind "${kind}" (use module, section, or full)`);
     const sectionKey = kind === "full" ? null : settings.sectionKey;
     if (kind !== "full" && !Modules.SECTIONS[sectionKey]) {
-      throw new RangeError(`No SAT modules for section "${sectionKey}"`);
+      throw new RangeError(`No ${test} modules for section "${sectionKey}"`);
     }
     const moduleKey = kind === "module" ? String(settings.module || "1") : null;
     if (moduleKey && !MODULE_KEYS.includes(moduleKey)) {
@@ -74,6 +80,7 @@
     return {
       schema: SCHEMA,
       version: VERSION,
+      test,
       id: String(settings.id || `t${Number(settings.now) || 0}`),
       kind,
       sectionKey,
@@ -129,10 +136,11 @@
 
   // The whole test's name.
   function runTitle(state) {
-    if (state.kind === "full") return "Full-length SAT";
+    const test = testOfState(state);
+    if (state.kind === "full") return test === "PSAT" ? "Full-length PSAT/NMSQT & PSAT 10" : "Full-length SAT";
     const label = sectionLabel(state.sectionKey);
-    if (state.kind === "section") return `SAT ${label} section`;
-    return `SAT ${titleFor(state, 0)}`;
+    if (state.kind === "section") return `${test} ${label} section`;
+    return `${test} ${titleFor(state, 0)}`;
   }
 
   // Where the student goes after the step at `index`.
@@ -166,11 +174,13 @@
     }
     const module = resolvedModule(state, step);
     if (!module) throw new Error(`Module 2 of ${step.sectionKey} has no route yet`);
-    const spec = Modules.moduleSpec(step.sectionKey, module);
+    const test = testOfState(state);
+    const spec = Modules.moduleSpec(step.sectionKey, module, { profile: test });
     const all = moduleSteps(state);
     const started = Boolean(state.current && state.current.step === index);
     return {
       type: "module",
+      test,
       index,
       sectionKey: step.sectionKey,
       module,
@@ -207,8 +217,11 @@
   }
 
   // Each module's own seed, so its draw is independent of the others'.
+  // PSAT simulations carry a distinct alphanumeric "psat" prefix so they
+  // never recycle SAT seeds while staying valid base-36 run codes.
   function moduleSeed(state, index) {
-    return `${state.seed}${Number(index === undefined ? state.index : index).toString(36)}`;
+    const prefix = testOfState(state) === "PSAT" ? "psat" : "";
+    return `${prefix}${state.seed}${Number(index === undefined ? state.index : index).toString(36)}`;
   }
 
   // A correct answer counts only when it came without a hint, as in the
@@ -374,6 +387,7 @@
   // removed once instead of failing on every Resume.
   function restore(saved) {
     if (!isObject(saved) || saved.schema !== SCHEMA || saved.version !== VERSION) return null;
+    if (saved.test !== undefined && saved.test !== "SAT" && saved.test !== "PSAT") return null;
     if (!KINDS.includes(saved.kind) || !Array.isArray(saved.steps) || !saved.steps.length) return null;
     const stepsOk = saved.steps.every((step) => isObject(step) && (
       (step.type === "break" && Number(step.minutes) > 0) ||
@@ -485,6 +499,7 @@
         state.routes[sectionKey]));
     const totals = tally(items);
     return Object.assign(totals, {
+      test: testOfState(state),
       kind: state.kind,
       title: runTitle(state),
       answered: items.filter((item) => item.answered).length,
@@ -557,6 +572,7 @@
       byTier[row.tier] = { total: row.total, correct: row.correct };
     });
     return {
+      test: testOfState(state),
       modules: state.modules.map((entry) => ({
         sessionId: entry.sessionId,
         sectionKey: entry.sectionKey,

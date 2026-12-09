@@ -372,17 +372,42 @@
 
   const ACT_SCORE_KINDS = ["act-practice", "act"];
   const SAT_SCORE_KINDS = ["practice", "sat"];
+  const PSAT_NMSQT_KINDS = ["psat-nmsqt-practice", "psat-nmsqt"];
+  const PSAT_10_KINDS = ["psat-10-practice", "psat-10"];
+  const PSAT_SCORE_KINDS = [...PSAT_NMSQT_KINDS, ...PSAT_10_KINDS];
   const ACT_SECTION_SCORE = { min: 1, max: 36, step: 1 };
   const ACT_WRITING_SCORE = { min: 2, max: 12, step: 1 };
+  const PSAT_SECTION_SCORE = { min: 160, max: 760, step: 10 };
+  const PSAT_TOTAL_SCORE = { min: 320, max: 1520, step: 10 };
+  const NMSC_INDEX_RANGE = { min: 48, max: 228 };
   const SCORE_LABEL_MAX = 60;
+
+  // SAT and PSAT share the same reviewed template sections ("sat-reading-writing"
+  // and "sat-math"), while plans and official scores stay separate per test.
+  function contentTest(test) {
+    return test === "PSAT" ? "SAT" : test;
+  }
 
   function officialScoreTest(score) {
     if (!isObject(score)) return null;
     if (score.test === "ACT" || ACT_SCORE_KINDS.includes(score.kind)) return "ACT";
+    if (score.test === "PSAT" || PSAT_SCORE_KINDS.includes(score.kind)) return "PSAT";
     if (score.test === "SAT" || SAT_SCORE_KINDS.includes(score.kind)) return "SAT";
     if (score.composite !== undefined || score.english !== undefined || score.reading !== undefined ||
         score.science !== undefined || score.writing !== undefined) return "ACT";
     return "SAT";
+  }
+
+  // Official NMSC Selection Index: (2 * Reading & Writing + Math) / 10 (48-228).
+  // Applies strictly to logged PSAT/NMSQT score reports with valid section
+  // scores; PSAT 10 does not qualify for National Merit and always returns null.
+  // Never computed or estimated from Liminal practice accuracy.
+  function nmscSelectionIndex(score) {
+    if (!isObject(score) || !PSAT_NMSQT_KINDS.includes(score.kind)) return null;
+    const rw = boundedWholeScore(score.readingWriting, PSAT_SECTION_SCORE);
+    const math = boundedWholeScore(score.math, PSAT_SECTION_SCORE);
+    if (!rw.ok || !math.ok || rw.value === null || math.value === null) return null;
+    return (2 * rw.value + math.value) / 10;
   }
 
   function officialScoresFor(progress, test) {
@@ -442,6 +467,62 @@
     Object.entries(fields).forEach(([name, parsed]) => {
       if (parsed.value !== null) score[name] = parsed.value;
     });
+    if (typeof raw.id === "string" && raw.id) score.id = raw.id;
+    if (Number.isFinite(Number(raw.at)) && Number(raw.at) > 0) score.at = Number(raw.at);
+    return { score, errors };
+  }
+
+  // An official PSAT/NMSQT or PSAT 10 score record: Total (320-1520 step 10),
+  // Reading and Writing (160-760 step 10), Math (160-760 step 10), real date
+  // (not after options.now when given), kind in PSAT_SCORE_KINDS, optional
+  // label. When both section scores are given, total defaults to RW + Math and
+  // any explicitly entered total must match RW + Math.
+  function cleanPsatOfficialScore(input, options) {
+    const raw = isObject(input) ? input : {};
+    const settings = options || {};
+    const errors = [];
+    const date = parseCalendarDate(raw.date);
+    if (!date) errors.push("date");
+    else if (settings.now !== undefined) {
+      const today = new Date(Number(settings.now));
+      const limit = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
+      if (date.getTime() > limit) errors.push("date");
+    }
+    if (!PSAT_SCORE_KINDS.includes(raw.kind)) errors.push("kind");
+    const total = boundedWholeScore(raw.total, PSAT_TOTAL_SCORE);
+    const readingWriting = boundedWholeScore(raw.readingWriting, PSAT_SECTION_SCORE);
+    const math = boundedWholeScore(raw.math, PSAT_SECTION_SCORE);
+    if (!total.ok) errors.push("total");
+    if (!readingWriting.ok) errors.push("readingWriting");
+    if (!math.ok) errors.push("math");
+    if (total.ok && readingWriting.ok && math.ok) {
+      if (total.value === null && readingWriting.value === null && math.value === null) {
+        errors.push("scores");
+      } else if (total.value !== null && readingWriting.value !== null && math.value !== null &&
+          total.value !== readingWriting.value + math.value) {
+        errors.push("total-mismatch");
+      } else if (total.value !== null && readingWriting.value !== null && math.value === null) {
+        const impliedMath = total.value - readingWriting.value;
+        if (impliedMath < PSAT_SECTION_SCORE.min || impliedMath > PSAT_SECTION_SCORE.max) {
+          errors.push("total-mismatch");
+        }
+      } else if (total.value !== null && math.value !== null && readingWriting.value === null) {
+        const impliedRw = total.value - math.value;
+        if (impliedRw < PSAT_SECTION_SCORE.min || impliedRw > PSAT_SECTION_SCORE.max) {
+          errors.push("total-mismatch");
+        }
+      }
+    }
+    if (errors.length) return { score: null, errors };
+    const score = { test: "PSAT", date: String(raw.date), kind: raw.kind };
+    const label = typeof raw.label === "string" ? raw.label.trim().replace(/\s+/g, " ").slice(0, SCORE_LABEL_MAX) : "";
+    if (label) score.label = label;
+    if (readingWriting.value !== null) score.readingWriting = readingWriting.value;
+    if (math.value !== null) score.math = math.value;
+    if (total.value !== null) score.total = total.value;
+    else if (readingWriting.value !== null && math.value !== null) {
+      score.total = readingWriting.value + math.value;
+    }
     if (typeof raw.id === "string" && raw.id) score.id = raw.id;
     if (Number.isFinite(Number(raw.at)) && Number(raw.at) > 0) score.at = Number(raw.at);
     return { score, errors };
@@ -539,11 +620,12 @@
     return changed ? marked : attempts;
   }
 
-  const PLAN_TESTS = ["SAT", "ACT"];
+  const PLAN_TESTS = ["SAT", "PSAT", "ACT"];
+  const LEGACY_SHARED_PLAN_TESTS = ["SAT", "ACT"];
   const PLAN_FIELDS = ["testDate", "weeklyQuestions"];
 
-  // A plan as { SAT?, ACT? }, each holding only plan fields; the older
-  // shared plan becomes the plan of both tests.
+  // A plan as { SAT?, PSAT?, ACT? }, each holding only plan fields; the older
+  // shared plan (from before per-test plans) becomes SAT and ACT.
   function planShape(raw) {
     if (!isObject(raw)) return {};
     const pick = (value) => (isObject(value)
@@ -553,7 +635,8 @@
     const plan = {};
     PLAN_TESTS.forEach((test) => {
       const own = pick(raw[test]);
-      const chosen = own || (shared && Object.keys(shared).length ? shared : null);
+      const fallback = LEGACY_SHARED_PLAN_TESTS.includes(test) && shared && Object.keys(shared).length ? shared : null;
+      const chosen = own || fallback;
       if (chosen) plan[test] = Object.assign({}, chosen);
     });
     return plan;
@@ -804,14 +887,12 @@
     // Plans track each test's fields separately so concurrent date and goal
     // edits do not overwrite each other. Undefined records a removal.
     function mutableEntries(progress) {
-      const fields = {
+      const fields = Object.assign({
         marked: Object.fromEntries(progress.marked.map((id) => [id, true])),
         errorLog: progress.errorLog,
         officialScores: Object.fromEntries(progress.officialScores.map((score) => [score.id, score])),
         officialChecks: Object.fromEntries((progress.officialChecks || []).map((check) => [check.id, check])),
-        SAT: planFor(progress, "SAT"),
-        ACT: planFor(progress, "ACT"),
-      };
+      }, Object.fromEntries(PLAN_TESTS.map((test) => [test, planFor(progress, test)])));
       return Object.fromEntries(Object.entries(fields).map(([field, values]) => [field,
         new Map(Object.entries(values).map(([id, value]) => [id, JSON.stringify(value)]))]));
     }
@@ -994,14 +1075,18 @@
   }
 
   // Adds an official score (LiminalAnalytics.cleanOfficialScore checks SAT
-  // scores; cleanActOfficialScore validates ACT scores), replacing one with
-  // the same id; the list stays in date order and keeps the newest
-  // LIMITS.officialScores.
+  // scores; cleanPsatOfficialScore validates PSAT scores; cleanActOfficialScore
+  // validates ACT scores), replacing one with the same id; the list stays in
+  // date order and keeps the newest LIMITS.officialScores.
   function addOfficialScore(progress, score) {
     if (!isObject(score) || typeof score.id !== "string" || !score.id) return progress;
     let stored = Object.assign({}, score);
     if (score.test === "ACT" || ACT_SCORE_KINDS.includes(score.kind)) {
       const cleaned = cleanActOfficialScore(score);
+      if (!cleaned.score) return progress;
+      stored = cleaned.score;
+    } else if (score.test === "PSAT" || PSAT_SCORE_KINDS.includes(score.kind)) {
+      const cleaned = cleanPsatOfficialScore(score);
       if (!cleaned.score) return progress;
       stored = cleaned.score;
     }
@@ -1257,10 +1342,12 @@
     return attempt.sectionKey || sectionOfId(attempt.questionId);
   }
 
-  // `filter`: { test, sectionKey, sectionKeys }.
+  // `filter`: { test, sectionKey, sectionKeys }. SAT and PSAT share the same
+  // template sections, so filtering by "PSAT" matches SAT template attempts
+  // and marks while leaving plans and official scores distinct per test.
   function matchesFilter(filter, test, sectionKey) {
     const settings = filter || {};
-    if (settings.test && test !== settings.test) return false;
+    if (settings.test && contentTest(test) !== contentTest(settings.test)) return false;
     if (settings.sectionKey && sectionKey !== settings.sectionKey) return false;
     if (settings.sectionKeys && !settings.sectionKeys.includes(sectionKey)) return false;
     return true;
@@ -1444,6 +1531,7 @@
     TEMPLATE_SECTIONS,
     // identity
     testOf,
+    contentTest,
     parseQuestionId,
     sectionOfId,
     sourceOf,
@@ -1464,15 +1552,24 @@
     setMarks,
     tagError,
     recordSession,
+    PLAN_TESTS,
     setPlan,
     planFor,
     planShape,
     ACT_SCORE_KINDS,
     ACT_SECTION_SCORE,
     ACT_WRITING_SCORE,
+    PSAT_NMSQT_KINDS,
+    PSAT_10_KINDS,
+    PSAT_SCORE_KINDS,
+    PSAT_SECTION_SCORE,
+    PSAT_TOTAL_SCORE,
+    NMSC_INDEX_RANGE,
     officialScoreTest,
     officialScoresFor,
     cleanActOfficialScore,
+    cleanPsatOfficialScore,
+    nmscSelectionIndex,
     addOfficialScore,
     removeOfficialScore,
     CHECK_DIFFICULTIES,

@@ -330,7 +330,7 @@
     const progress = Object.assign({}, merged, unknown, {
       marked,
       errorLog: Object.assign({}, errorLog, current.errorLog),
-      plan: Object.fromEntries(["SAT", "ACT"]
+      plan: Object.fromEntries((Progress.PLAN_TESTS || ["SAT", "PSAT", "ACT"])
         .map((test) => [test, Object.assign({}, (imported.plan || {})[test], (current.plan || {})[test])])
         .filter(([, own]) => Object.keys(own).length)),
       officialScores,

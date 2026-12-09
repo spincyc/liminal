@@ -148,9 +148,13 @@
       return date.toLocaleDateString(undefined, options);
     }
 
+    const isSatSuite = (test) => test === "SAT" || test === "PSAT";
+
     function sectionName(sectionKey) {
       const section = ctx.sectionByKey(sectionKey);
-      return section ? `${section.test} ${section.shortLabel}` : sectionKey;
+      if (!section) return sectionKey;
+      const labelTest = section.test === "SAT" && ctx.currentTest() === "PSAT" ? "PSAT" : section.test;
+      return `${labelTest} ${section.shortLabel}`;
     }
 
     // Learn and Practice links for a skill; Practice opens the drill at the
@@ -261,6 +265,15 @@
         field("Reading and Writing", rwInput),
         field("Math", mathInput),
       ];
+      const psatTotalInput = numericInput("psatTotal", Progress.PSAT_TOTAL_SCORE || { min: 320, max: 1520, step: 10 });
+      const psatRwInput = numericInput("psatReadingWriting", Progress.PSAT_SECTION_SCORE || { min: 160, max: 760, step: 10 });
+      const psatMathInput = numericInput("psatMath", Progress.PSAT_SECTION_SCORE || { min: 160, max: 760, step: 10 });
+      const psatInputs = [psatTotalInput, psatRwInput, psatMathInput];
+      const psatFields = [
+        field("Total (320–1520, opt.)", psatTotalInput),
+        field("Reading and Writing (160–760)", psatRwInput),
+        field("Math (160–760)", psatMathInput),
+      ];
       const compositeInput = numericInput("composite", Progress.ACT_SECTION_SCORE);
       const englishInput = numericInput("english", Progress.ACT_SECTION_SCORE);
       const actMathInput = numericInput("actMath", Progress.ACT_SECTION_SCORE);
@@ -283,6 +296,7 @@
         field("Test", kindSelect),
         field("Name (optional)", labelInput),
         ...satFields,
+        ...psatFields,
         ...actFields,
         save,
       );
@@ -293,6 +307,7 @@
       return {
         card, lede, form, dateInput, kindSelect, labelInput,
         rwInput, mathInput, satFields,
+        psatTotalInput, psatRwInput, psatMathInput, psatInputs, psatFields,
         compositeInput, englishInput, actMathInput, readingInput, scienceInput, writingInput,
         actInputs, actFields, status, tableWrap, note, kindTest: null,
       };
@@ -518,7 +533,8 @@
     // labels are unverified and do not guide practice targets.
     function buildModel(test, progress, attempts) {
       const guide = ctx.guide(test, attempts);
-      const trend = Analytics.sessionTrend(progress.sessions, attempts, (session) => sessionTest(session) === test);
+      const scopeTest = Progress.contentTest ? Progress.contentTest(test) : (test === "PSAT" ? "SAT" : test);
+      const trend = Analytics.sessionTrend(progress.sessions, attempts, (session) => sessionTest(session) === scopeTest);
       return {
         test,
         tiered: guide.sections.some(core.supportsDifficulty),
@@ -570,7 +586,7 @@
       renderOfficial();
       renderChecks();
       sectionNav.querySelector('[data-section="scores"]').hidden = false;
-      sectionNav.querySelector('[data-section="checks"]').hidden = model.test !== "SAT";
+      sectionNav.querySelector('[data-section="checks"]').hidden = !isSatSuite(model.test);
       populateMapSections();
       renderMap();
       renderPacing();
@@ -648,8 +664,11 @@
     }
 
     function renderNotes() {
-      const { summary } = model;
+      const { summary, test } = model;
       const notes = [];
+      if (test === "PSAT") {
+        notes.push("Skill accuracy, review, and practice plans are shared across SAT and PSAT because both exams use the same Reading & Writing and Math domains. Your PSAT test date, weekly goal, and official 320–1520 PSAT scores are tracked separately.");
+      }
       if (summary.hintedCorrect) {
         notes.push(`${ctx.formatNumber(summary.hintedCorrect)} correct answer${summary.hintedCorrect === 1 ? "" : "s"} ` +
           "came after a hint. They count as answered but not as correct: following a hint is not yet finding the method.");
@@ -698,7 +717,7 @@
       start.list.replaceChildren(...sections.map((section) => {
         const item = el("div", "start-item");
         const text = el("div", "start-text");
-        text.appendChild(el("strong", null, `${section.test} ${section.shortLabel}`));
+        text.appendChild(el("strong", null, sectionName(section.key)));
         const last = model.trend.filter((point) => point.kind === "diagnostic" && point.sectionKey === section.key).pop();
         const placement = model.guide.placements[section.key];
         let detail;
@@ -821,6 +840,20 @@
             : "For a score, take an ";
         plan.score.append(lead, link, " and add it under Official scores. Liminal reports " +
           "accuracy only and never estimates a score: its questions are not calibrated against real test results.");
+      } else if (model.test === "PSAT") {
+        const link = el("a", null, "official PSAT/NMSQT or PSAT 10 practice test in Bluebook");
+        link.href = BLUEBOOK;
+        link.target = "_blank";
+        link.rel = "noopener";
+        const scores = Progress.officialScoresFor(model.progress, "PSAT");
+        const last = scores.length ? Analytics.parseDate(scores[scores.length - 1].date) : null;
+        const since = last ? Analytics.daysUntil(Analytics.formatDate(new Date()), last.getTime()) : null;
+        const lead = since === null
+          ? "No official PSAT score recorded yet. Take an "
+          : since >= 21
+            ? `Your last recorded PSAT test was ${count(since, "day")} ago. Take an `
+            : "For a 320–1520 score, take an ";
+        plan.score.append(lead, link, " and record it under Official scores (for PSAT/NMSQT, your NMSC Selection Index is calculated directly from official section scores). Liminal reports accuracy only and never estimates a 320–1520 score or NMSC Selection Index.");
       } else {
         const scores = Progress.officialScoresFor(model.progress, "ACT");
         const last = scores.length ? Analytics.parseDate(scores[scores.length - 1].date) : null;
@@ -881,7 +914,7 @@
     }
 
     function appendTransferFocus(hasMathLesson) {
-      if (model.test !== "SAT") return;
+      if (!isSatSuite(model.test)) return;
       const region = el("div", "transfer-focus");
       region.appendChild(el("h4", null, "Learn, then check"));
       region.appendChild(el("p", "muted", "Solve the lesson's Try it problems, then check your method on fresh Easy and Medium Math. " +
@@ -1035,17 +1068,32 @@
             `(${percent(check.accuracy)}, ${shortDay(check.date)})`).join("; ")
           : "None this week"));
       }
+      const scoreKindTag = (kind) => ({
+        sat: ", real SAT",
+        practice: ", practice test",
+        "psat-nmsqt": ", official PSAT/NMSQT",
+        "psat-nmsqt-practice": ", Bluebook PSAT/NMSQT",
+        "psat-10": ", official PSAT 10",
+        "psat-10-practice": ", Bluebook PSAT 10",
+      }[kind] || "");
       if (report.scores) {
         rows.push(factRow("Official Math scores", report.scores.length
-          ? report.scores.slice().reverse().map((score) => `${score.math} (${shortDay(score.date)}` +
-            `${score.kind === "sat" ? ", real SAT" : score.kind === "practice" ? ", practice test" : ""})`).join("; ")
+          ? report.scores.slice().reverse().map((score) => `${score.math} (${shortDay(score.date)}${scoreKindTag(score.kind)})`).join("; ")
           : "None recorded"));
       }
       if (report.rwScores && (report.rwScores.length || report.rwTargets)) {
         rows.push(factRow("Official Reading & Writing scores", report.rwScores.length
-          ? report.rwScores.slice().reverse().map((score) => `${score.readingWriting} (${shortDay(score.date)}` +
-            `${score.kind === "sat" ? ", real SAT" : score.kind === "practice" ? ", practice test" : ""})`).join("; ")
+          ? report.rwScores.slice().reverse().map((score) => `${score.readingWriting} (${shortDay(score.date)}${scoreKindTag(score.kind)})`).join("; ")
           : "None recorded"));
+      }
+      if (model.test === "PSAT") {
+        const indexed = Progress.officialScoresFor(model.progress, "PSAT")
+          .map((score) => ({ score, index: Progress.nmscSelectionIndex ? Progress.nmscSelectionIndex(score) : null }))
+          .filter((entry) => entry.index !== null);
+        if (indexed.length) {
+          rows.push(factRow("NMSC Selection Index (PSAT/NMSQT)", indexed.slice().reverse()
+            .map(({ score, index }) => `${index} (${shortDay(score.date)}${scoreKindTag(score.kind)})`).join("; ")));
+        }
       }
       if (report.rwMediumTrend && (report.rwMediumTrend.recent.attempted || report.rwMediumTrend.prior.attempted)) {
         rows.push(factRow("Reading & Writing Medium trend",
@@ -1065,7 +1113,7 @@
         : "Not set: add it under Your plan"));
       weekly.facts.replaceChildren(...rows);
       weekly.note.textContent = report.unavailable.length
-        ? `Timed modules, plan tracks, and official checks are SAT-only, so they are not included in the ${model.test} weekly summary ` +
+        ? `Timed modules, plan tracks, and official checks are SAT/PSAT-only, so they are not included in the ${model.test} weekly summary ` +
           "(record official ACT scores under Official scores). Accuracy here is practice feedback, not a score."
         : "Accuracy here is practice feedback. Liminal never estimates or predicts a score; official practice tests are the score gauge.";
       weekly.fallback.classList.add("hidden");
@@ -1140,14 +1188,15 @@
     let removeCheckArmed = null;
 
     function renderChecks() {
-      checks.card.classList.toggle("hidden", model.test !== "SAT");
-      if (model.test !== "SAT") return;
+      checks.card.classList.toggle("hidden", !isSatSuite(model.test));
+      if (!isSatSuite(model.test)) return;
       populateCheckSkills();
       checks.dateInput.max = Analytics.formatDate(new Date());
       if (!checks.form.contains(document.activeElement) && !checks.dateInput.value) {
         checks.dateInput.value = Analytics.formatDate(new Date());
       }
-      const list = (model.progress.officialChecks || []).filter((check) => Progress.testOf(check.sectionKey) === model.test);
+      const scopeTest = Progress.contentTest ? Progress.contentTest(model.test) : "SAT";
+      const list = (model.progress.officialChecks || []).filter((check) => Progress.testOf(check.sectionKey) === scopeTest);
       const prompts = Analytics.checkPromptList(model.rows, list, model.guide.plans);
       checks.prompts.replaceChildren(...(prompts.length ? [el("h3", null, "Check it on official questions")] : []),
         ...prompts.map(({ row, reason }) => {
@@ -1296,11 +1345,21 @@
     const OFFICIAL_KIND_LABELS = {
       practice: "Bluebook practice test",
       sat: "Real SAT",
+      "psat-nmsqt-practice": "Bluebook PSAT/NMSQT",
+      "psat-nmsqt": "Official PSAT/NMSQT",
+      "psat-10-practice": "Bluebook PSAT 10",
+      "psat-10": "Official PSAT 10",
       "act-practice": "Official ACT practice test",
       act: "Real ACT",
     };
     const OFFICIAL_KIND_OPTIONS = {
       SAT: [["practice", "Bluebook practice test"], ["sat", "Real SAT"]],
+      PSAT: [
+        ["psat-nmsqt-practice", "Bluebook PSAT/NMSQT"],
+        ["psat-nmsqt", "Official PSAT/NMSQT"],
+        ["psat-10-practice", "Bluebook PSAT 10"],
+        ["psat-10", "Official PSAT 10"],
+      ],
       ACT: [["act-practice", "Official ACT practice test"], ["act", "Real ACT"]],
     };
     let removeArmed = null;
@@ -1335,14 +1394,20 @@
 
     function renderOfficial() {
       const isAct = model.test === "ACT";
+      const isPsat = model.test === "PSAT";
+      const isSat = model.test === "SAT";
       official.card.classList.remove("hidden");
       official.lede.textContent = isAct
         ? "Record each official ACT practice test and real ACT score (1–36; optional Science 1–36 and Writing 2–12). " +
           `Each one sits beside your Liminal accuracy in the ${Analytics.COMPARISON_DAYS} days up to the test, so you can see ` +
           "whether practice here tracks the real test. Liminal never estimates or predicts a 1–36 score."
-        : "Record each official practice test you take in Bluebook, and real SAT scores. Each one sits beside your " +
-          `Liminal accuracy in the ${Analytics.COMPARISON_DAYS} days up to the test, so you can see whether practice here ` +
-          "tracks the real test. Liminal never turns accuracy into a score.";
+        : isPsat
+          ? "Record each official PSAT/NMSQT or PSAT 10 score report and Bluebook practice test (Total 320–1520; Reading and Writing 160–760; Math 160–760). " +
+            "For PSAT/NMSQT scores, the NMSC Selection Index is calculated strictly from your official section scores as (2 × RW + Math) / 10 (48–228); PSAT 10 does not qualify for National Merit. " +
+            `Each score sits beside your Liminal accuracy in the ${Analytics.COMPARISON_DAYS} days up to the test — Liminal never estimates scores or Selection Indexes from practice accuracy.`
+          : "Record each official practice test you take in Bluebook, and real SAT scores. Each one sits beside your " +
+            `Liminal accuracy in the ${Analytics.COMPARISON_DAYS} days up to the test, so you can see whether practice here ` +
+            "tracks the real test. Liminal never turns accuracy into a score.";
       if (official.kindTest !== model.test) {
         official.kindTest = model.test;
         official.kindSelect.replaceChildren(...(OFFICIAL_KIND_OPTIONS[model.test] || OFFICIAL_KIND_OPTIONS.SAT).map(([value, text]) => {
@@ -1351,11 +1416,20 @@
           return option;
         }));
       }
-      official.labelInput.placeholder = isAct ? "e.g. Official ACT Practice 1" : "e.g. Practice Test 4";
+      official.labelInput.placeholder = isAct
+        ? "e.g. Official ACT Practice 1"
+        : isPsat
+          ? "e.g. Bluebook PSAT/NMSQT 1"
+          : "e.g. Practice Test 4";
       official.satFields.forEach((fieldNode) => {
-        fieldNode.hidden = isAct;
+        fieldNode.hidden = !isSat;
         const input = fieldNode.querySelector("input");
-        if (input) input.disabled = isAct;
+        if (input) input.disabled = !isSat;
+      });
+      official.psatFields.forEach((fieldNode) => {
+        fieldNode.hidden = !isPsat;
+        const input = fieldNode.querySelector("input");
+        if (input) input.disabled = !isPsat;
       });
       official.actFields.forEach((fieldNode) => {
         fieldNode.hidden = !isAct;
@@ -1375,7 +1449,9 @@
       const headRow = el("tr");
       const columns = isAct
         ? ["Test date", "Test", "Composite", "English", "Math", "Reading", "Science", "Writing", ""]
-        : ["Test date", "Test", "Reading and Writing", "Math", ""];
+        : isPsat
+          ? ["Test date", "Test", "Total", "Reading and Writing", "Math", "NMSC Selection Index", ""]
+          : ["Test date", "Test", "Reading and Writing", "Math", ""];
       columns.forEach((text) => {
         const th = el("th", null, text);
         th.scope = "col";
@@ -1416,6 +1492,32 @@
             actComparisonCell("Writing", score.writing, null, score.writing === undefined ? "" : "Self-reviewed only"),
             actions,
           );
+        } else if (isPsat) {
+          const totalCell = el("td", "num");
+          totalCell.dataset.label = "Total";
+          totalCell.appendChild(el("strong", null, row.total !== null && row.total !== undefined ? String(row.total) : "—"));
+          totalCell.appendChild(el("span", "cell-note", "320–1520 scale"));
+          const nmscCell = el("td", "num");
+          nmscCell.dataset.label = "NMSC Selection Index";
+          const isPsat10 = (Progress.PSAT_10_KINDS || []).includes(score.kind);
+          if (row.nmscIndex !== null && row.nmscIndex !== undefined) {
+            nmscCell.appendChild(el("strong", null, String(row.nmscIndex)));
+            nmscCell.appendChild(el("span", "cell-note",
+              score.kind === "psat-nmsqt" ? "Official (2×RW + Math) / 10" : "From Bluebook PSAT/NMSQT scores"));
+          } else {
+            nmscCell.appendChild(el("strong", null, "—"));
+            nmscCell.appendChild(el("span", "cell-note",
+              isPsat10 ? "PSAT 10 does not qualify for National Merit" : "Needs both RW and Math scores"));
+          }
+          tr.append(
+            date,
+            name,
+            totalCell,
+            comparisonCell("Reading and Writing", score.readingWriting, row.sections.readingWriting),
+            comparisonCell("Math", score.math, row.sections.math),
+            nmscCell,
+            actions,
+          );
         } else {
           tr.append(date, name,
             comparisonCell("Reading and Writing", score.readingWriting, row.sections.readingWriting),
@@ -1430,8 +1532,12 @@
         ? `Liminal accuracy covers the ${Analytics.COMPARISON_DAYS} days up to each test day, ` +
           "counts a blank as wrong and a hinted answer as not correct, leaves out questions seen before, " +
           "and is never converted to a 1–36 score."
-        : `Liminal accuracy covers the ${Analytics.COMPARISON_DAYS} days up to each test day, ` +
-          "counts a blank as wrong and a hinted answer as not correct, leaves out questions seen before, and is not a score.";
+        : isPsat
+          ? `Liminal accuracy covers the ${Analytics.COMPARISON_DAYS} days up to each test day, ` +
+            "counts a blank as wrong and a hinted answer as not correct, leaves out questions seen before, " +
+            "and is never converted to a 320–1520 PSAT score or NMSC Selection Index."
+          : `Liminal accuracy covers the ${Analytics.COMPARISON_DAYS} days up to each test day, ` +
+            "counts a blank as wrong and a hinted answer as not correct, leaves out questions seen before, and is not a score.";
     }
 
     function addOfficial(event) {
@@ -1460,6 +1566,43 @@
               : errors.includes("writing")
                 ? `Enter Writing as a whole number from ${Progress.ACT_WRITING_SCORE.min} to ${Progress.ACT_WRITING_SCORE.max}.`
                 : `Enter Composite and section scores as whole numbers from ${Progress.ACT_SECTION_SCORE.min} to ${Progress.ACT_SECTION_SCORE.max}.`,
+          "error");
+          return;
+        }
+        const score = Object.assign(cleaned.score, { id: Progress.newId("o"), at: Date.now() });
+        const result = ctx.update((progress) => Progress.addOfficialScore(progress, score));
+        if (result.ok) {
+          official.form.reset();
+          official.dateInput.focus();
+        }
+        ctx.setStatus(official.status, result.ok ? "Score added." : "The score could not be saved in this browser.",
+          result.ok ? "success" : "error");
+        return;
+      }
+      if (model && model.test === "PSAT") {
+        const bad = [official.dateInput, ...official.psatInputs].some(isBad);
+        const cleaned = Analytics.cleanOfficialScore({
+          test: "PSAT",
+          date: official.dateInput.value,
+          kind: official.kindSelect.value,
+          label: official.labelInput.value,
+          total: official.psatTotalInput.value.trim(),
+          readingWriting: official.psatRwInput.value.trim(),
+          math: official.psatMathInput.value.trim(),
+        }, { now: Date.now() });
+        if (bad || !cleaned.score) {
+          const errors = cleaned.errors;
+          const sec = Progress.PSAT_SECTION_SCORE || { min: 160, max: 760, step: 10 };
+          const tot = Progress.PSAT_TOTAL_SCORE || { min: 320, max: 1520, step: 10 };
+          ctx.setStatus(official.status, errors.includes("date") || isBad(official.dateInput)
+            ? "Enter the day you took the test; it cannot be after today."
+            : errors.includes("scores")
+              ? "Enter at least one PSAT score."
+              : errors.includes("total-mismatch")
+                ? "Total must equal Reading and Writing plus Math (or leave Total blank to sum them automatically)."
+                : errors.includes("total")
+                  ? `Enter Total from ${tot.min} to ${tot.max} in steps of ${tot.step}.`
+                  : `Enter Reading and Writing and Math from ${sec.min} to ${sec.max} in steps of ${sec.step}.`,
           "error");
           return;
         }
@@ -1608,7 +1751,7 @@
     // at its target with no check yet, or one whose turn ended short of it.
     function studyCell(row) {
       const cell = studyLinks(row);
-      if (model.test === "SAT" && Analytics.checkPrompts([row], model.progress.officialChecks, model.guide.plans).length) {
+      if (isSatSuite(model.test) && Analytics.checkPrompts([row], model.progress.officialChecks, model.guide.plans).length) {
         const button = el("button", "text-link", "Check it on official questions");
         button.type = "button";
         button.setAttribute("aria-label", `Check ${row.skill} on official questions`);
@@ -2088,7 +2231,7 @@
       link.remove();
       window.setTimeout(() => URL.revokeObjectURL(url), 10000);
       ctx.setStatus(data.status, `Saved ${file.name}: ${count(progress.attempts.length, "answer")} and ` +
-        `${count(progress.sessions.length, "finished set")}, SAT and ACT.`, "success");
+        `${count(progress.sessions.length, "finished set")}, SAT, PSAT, and ACT.`, "success");
     }
 
     let replaceArmed = false;

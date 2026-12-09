@@ -403,23 +403,26 @@
   // section order and the runs to record.
   function templateMiniTest(options) {
     const settings = options || {};
+    const blueprint = settings.blueprint;
     const seed = settings.seed || newRunSeed();
+    const mix = (blueprint && blueprint.difficultyMix) || Core.MINI_TEST_DIFFICULTY_MIX;
+    const psatPrefix = blueprint && blueprint.test === "PSAT" ? "psat" : "";
     const questions = [];
     const runs = [];
-    settings.blueprint.sections.forEach((entry, sectionIndex) => {
+    blueprint.sections.forEach((entry, sectionIndex) => {
       const info = settings.sections[entry.sectionKey] || {};
-      const counts = Core.allocateByWeight(entry.count, Core.MINI_TEST_DIFFICULTY_MIX.map((tier) => tier.weight));
+      const counts = Core.allocateByWeight(entry.count, mix.map((tier) => tier.weight));
       const sectionQuestions = [];
       const avoidScenes = [];
       const avoidItems = [];
-      Core.MINI_TEST_DIFFICULTY_MIX.forEach((tier, tierIndex) => {
+      mix.forEach((tier, tierIndex) => {
         if (!counts[tierIndex]) return;
         const run = buildTemplateRun({
           sectionKey: entry.sectionKey,
           templates: info.templates,
           count: counts[tierIndex],
           filters: { difficulties: [tier.difficulty] },
-          seed: `${seed}${sectionIndex}${tierIndex}`,
+          seed: `${psatPrefix}${seed}${sectionIndex}${tierIndex}`,
           history: info.history,
           avoidScenes,
           avoidItems,
@@ -431,26 +434,29 @@
         avoidItems.push(...run.itemIdentities);
         runs.push(run);
       });
-      questions.push(...Core.deterministicShuffle(sectionQuestions, `${seed}-${entry.sectionKey}`));
+      questions.push(...Core.deterministicShuffle(sectionQuestions, `${psatPrefix}${seed}-${entry.sectionKey}`));
     });
     return { questions, runs };
   }
 
-  // One module of an on-screen SAT test (lib/simulation.js): the module
+  // One module of an on-screen SAT or PSAT test (lib/simulation.js): the module
   // blueprint's templates (lib/modules.js), templates served least recently
   // first, never one in `exclude` (the test's earlier modules). Scenes the
   // student has seen, and `avoidScenes` (the earlier modules' scenes), are
   // drawn around when a template has others. `options`: { sectionKey,
-  // module ("1", "h", or "e"), templates, seed?, history, exclude?,
-  // avoidScenes?, instantiate }. Returns a run like buildTemplateRun's, with
-  // the questions in module order, plus `spec`, `chosenIds` (every template
-  // chosen, drawn or not), and `shortfalls` (lib/modules.js chooseModule).
+  // module ("1", "h", or "e"), test? ("SAT" | "PSAT"), profile?, templates,
+  // seed?, history, exclude?, avoidScenes?, instantiate }. Returns a run like
+  // buildTemplateRun's, with the questions in module order, plus `spec`,
+  // `chosenIds` (every template chosen, drawn or not), and `shortfalls`
+  // (lib/modules.js chooseModule).
   function buildModuleRun(options) {
     const settings = options || {};
     const templates = settings.templates || [];
     const history = settings.history || { serve: 0, lastServed: {}, scenes: {}, mask: "0" };
-    const seed = settings.seed || newRunSeed();
-    const spec = Modules.moduleSpec(settings.sectionKey, settings.module || "1");
+    const profile = Modules.normalizeProfile(settings);
+    const rawSeed = settings.seed || newRunSeed();
+    const seed = profile === "PSAT" && !/^psat/i.test(String(rawSeed)) ? `psat${rawSeed}` : rawSeed;
+    const spec = Modules.moduleSpec(settings.sectionKey, settings.module || "1", { profile });
     const chosen = Modules.chooseModule(templates, spec, {
       seed,
       exclude: settings.exclude || [],
@@ -467,6 +473,7 @@
     run.itemIdentities = run.questions.map(Runs.visibleIdentity).filter(Boolean);
     run.shortfall = Math.max(0, spec.size - run.questions.length);
     run.spec = spec;
+    run.profile = profile;
     run.chosenIds = chosen.templates.map((template) => template.id);
     run.shortfalls = chosen.shortfalls;
     return run;

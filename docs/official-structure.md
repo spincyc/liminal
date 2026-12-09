@@ -4,7 +4,8 @@ Verified against primary official sources on 2026-07-29; the SAT section
 structure, module counts, and domain counts were rechecked on 2026-09-25
 against the Assessment Framework and the SAT structure page. The 2026-10-02
 cold review rechecked question ordering, passage length and enhanced ACT
-specifications. This document
+specifications. PSAT/NMSQT and PSAT 10 specifications were added and verified
+on 2026-12-09. This document
 records the public test blueprints used to organize independent original
 practice content; it does not reproduce test questions. The Learn pages keep
 the student-facing numbers, each with its source and date, in
@@ -73,6 +74,38 @@ The practice app uses difficulty labels for transparent study filtering. It
 does not claim to implement College Board's multistage adaptive routing or
 scaled scoring.
 
+## PSAT/NMSQT and PSAT 10
+
+The digital PSAT/NMSQT and PSAT 10 share the SAT Suite's two-section
+multistage adaptive format in Bluebook, with the same module counts, lengths,
+and time limits as the digital SAT:
+
+| Section | Modules | Questions per module | Time per module | Section total |
+| --- | ---: | --- | ---: | --- |
+| Reading and Writing | 2 | 27 (25 scored + 2 unscored pretest) | 32 min | 54 questions (50 scored), 64 min |
+| Math | 2 | 22 (20 scored + 2 unscored pretest) | 35 min | 44 questions (40 scored), 70 min |
+
+- **Total length and break:** 98 questions in 2 hours 14 minutes (134 minutes)
+  of testing time, plus a 10-minute break between Reading and Writing and Math.
+- **Calculator policy:** Built-in Desmos graphing calculator (or an approved
+  handheld calculator) is permitted throughout both Math modules.
+- **Score scale:** Total score **320–1520**, composed of Reading and Writing
+  **160–760** and Math **160–760** (10-point increments). Vertically aligned
+  with the SAT 400–1600 / 200–800 scale.
+- **NMSC Selection Index (PSAT/NMSQT only):** Runs **48–228**, computed
+  strictly from official section scores as `(2 × Reading and Writing + Math) / 10`.
+  Reading and Writing carries twice the weight of Math. The **PSAT 10 does not
+  qualify** for the National Merit Scholarship Program.
+- **Content domains and platform profile:** PSAT/NMSQT and PSAT 10 share the
+  SAT's four Reading and Writing domains and four Math domains. Liminal reuses
+  its reviewed SAT template library without duplicating templates, applying a
+  moderated PSAT difficulty profile in `src/lib/modules.js` (slightly heavier
+  Easy/Medium in Module 1 and a moderated Hard ceiling in Module 2) and
+  distinct `psat-` seed/form scoping. Liminal never estimates or predicts a
+  320–1520 score or NMSC Selection Index from practice accuracy; the Selection
+  Index is calculated only for official PSAT/NMSQT score reports logged by the
+  student.
+
 ## ACT
 
 The enhanced ACT has three required multiple-choice sections and two optional
@@ -139,6 +172,14 @@ all four rubric domains.
   Overview”: https://satsuite.collegeboard.org/media/pdf/digital-sat-test-spec-overview.pdf
 - College Board, “What Are Content Domains?”:
   https://satsuite.collegeboard.org/practice/content-domains
+- College Board, "PSAT/NMSQT Structure":
+  https://satsuite.collegeboard.org/psat-nmsqt/whats-on-the-test/structure
+- College Board, "PSAT/NMSQT: How Scores Are Calculated":
+  https://satsuite.collegeboard.org/psat-nmsqt/scores/understanding-scores/how-scores-are-calculated
+- College Board, "National Merit Scholarship Program":
+  https://satsuite.collegeboard.org/psat-nmsqt/scholarships-recognition/national-merit-scholarship-program
+- College Board, "PSAT 10 Overview":
+  https://satsuite.collegeboard.org/psat-10
 - ACT, “ACT Exam Sections, Structure & Timing”:
   https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/act-exam-sections-and-structure.html
 - ACT, “ACT Test Enhancements: Higher Ed”:
@@ -148,6 +189,8 @@ all four rubric domains.
 - ACT, “Design Framework for the ACT Enhancements” (February 2026):
   https://www.act.org/content/dam/act/unsecured/documents/R2519-Design-Framework-for-the-ACT-Enhancements-2026-02.pdf
 
-SAT® is a registered trademark of College Board. ACT® is a registered trademark
-of ACT, Inc. This independent project is not affiliated with, endorsed by, or
-sponsored by College Board or ACT, Inc.
+SAT® is a registered trademark of College Board. PSAT/NMSQT® is a registered
+trademark of College Board and National Merit Scholarship Corporation. PSAT™ 10
+is a trademark of College Board. ACT® is a registered trademark of ACT, Inc.
+This independent project is not affiliated with, endorsed by, or sponsored by
+College Board, National Merit Scholarship Corporation, or ACT, Inc.

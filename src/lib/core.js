@@ -65,6 +65,14 @@
     { difficulty: "Hard", weight: 0.25 },
   ];
 
+  // PSAT/NMSQT & PSAT 10 practice mini tests weight slightly heavier toward
+  // Easy and Medium and moderate the Hard share relative to the SAT.
+  const PSAT_MINI_TEST_DIFFICULTY_MIX = [
+    { difficulty: "Easy", weight: 0.35 },
+    { difficulty: "Medium", weight: 0.5 },
+    { difficulty: "Hard", weight: 0.15 },
+  ];
+
   // Printed booklets need a label, a time box, and directions for every
   // section, so both the mini and full blueprints draw from one source.
   const SECTION_LABELS = {
@@ -166,6 +174,20 @@
       ],
     },
     {
+      id: "psat-mini",
+      test: "PSAT",
+      label: "PSAT/NMSQT & PSAT 10 mini test",
+      minutes: 28,
+      difficultyMix: PSAT_MINI_TEST_DIFFICULTY_MIX,
+      summary:
+        "Eleven Reading and Writing items and nine Math items, weighted like " +
+        "the digital PSAT/NMSQT and PSAT 10's 54/44 split with a moderated PSAT difficulty mix.",
+      sections: [
+        section("sat-reading-writing", 11, 13),
+        section("sat-math", 9, 15),
+      ],
+    },
+    {
       id: "act",
       test: "ACT",
       label: "ACT mini test",
@@ -211,6 +233,23 @@
       summary:
         "Ninety-eight questions in four modules, matching the digital SAT's " +
         "54 Reading and Writing and 44 Math structure.",
+      sections: [
+        section("sat-reading-writing", 27, 32, "Reading and Writing — Module 1"),
+        section("sat-reading-writing", 27, 32, "Reading and Writing — Module 2"),
+        section("sat-math", 22, 35, "Math — Module 1"),
+        section("sat-math", 22, 35, "Math — Module 2"),
+      ],
+    },
+    {
+      id: "psat-full",
+      test: "PSAT",
+      label: "PSAT/NMSQT & PSAT 10 full-length practice test",
+      minutes: 134,
+      breakAfter: 1,
+      difficultyMix: PSAT_MINI_TEST_DIFFICULTY_MIX,
+      summary:
+        "Ninety-eight questions in four modules (2 hours 14 minutes), matching the " +
+        "digital PSAT/NMSQT and PSAT 10's 54 Reading and Writing and 44 Math structure.",
       sections: [
         section("sat-reading-writing", 27, 32, "Reading and Writing — Module 1"),
         section("sat-reading-writing", 27, 32, "Reading and Writing — Module 2"),
@@ -412,7 +451,7 @@
   // Draws `count` scoreable items from one section. SAT's editorial tiers
   // set its mix, backfilled when a tier is short; unverified ACT labels do
   // not affect selection. Shared passages stay together (drawPassageSets).
-  function drawSectionItems(bank, count, seed, excludeIds) {
+  function drawSectionItems(bank, count, seed, excludeIds, difficultyMix) {
     requireAvailable(bank.map((question) => question.sectionKey));
     const blocked = excludeIds || new Set();
     const science = bank.some((question) => question.sectionKey === "act-science");
@@ -427,13 +466,14 @@
     if (!scoreable.every((question) => supportsDifficulty(question.sectionKey))) {
       return spreadByFamily(deterministicShuffle(scoreable, `${seed}-order`), count);
     }
+    const mix = Array.isArray(difficultyMix) && difficultyMix.length ? difficultyMix : MINI_TEST_DIFFICULTY_MIX;
     const targets = allocateByWeight(
       count,
-      MINI_TEST_DIFFICULTY_MIX.map((entry) => entry.weight),
+      mix.map((entry) => entry.weight),
     );
     const chosen = [];
     const used = new Set();
-    MINI_TEST_DIFFICULTY_MIX.forEach((entry, index) => {
+    mix.forEach((entry, index) => {
       const pool = deterministicShuffle(
         scoreable.filter((question) => question.difficulty === entry.difficulty),
         `${seed}-${entry.difficulty}`,
@@ -460,11 +500,12 @@
   function buildMiniTest(bankBySection, blueprint, seed) {
     if (!blueprint) return [];
     requireAvailable(blueprint.sections.map((entry) => entry.sectionKey));
+    const prefix = blueprint.test === "PSAT" ? "psat-" : "";
     const questions = [];
     blueprint.sections.forEach((entry) => {
       const bank = bankBySection[entry.sectionKey] || [];
       questions.push(
-        ...drawSectionItems(bank, entry.count, `${seed}-${entry.sectionKey}`),
+        ...drawSectionItems(bank, entry.count, `${prefix}${seed}-${entry.sectionKey}`, null, blueprint.difficultyMix),
       );
     });
     return questions;
@@ -476,14 +517,16 @@
   function buildTestForm(bankBySection, blueprint, seed) {
     if (!blueprint) return [];
     requireAvailable(blueprint.sections.map((entry) => entry.sectionKey));
+    const prefix = blueprint.test === "PSAT" ? "psat-" : "";
     const used = new Set();
     return blueprint.sections.map((entry, index) => {
       const bank = bankBySection[entry.sectionKey] || [];
       const questions = drawSectionItems(
         bank,
         entry.count,
-        `${seed}-${index}-${entry.sectionKey}`,
+        `${prefix}${seed}-${index}-${entry.sectionKey}`,
         used,
+        blueprint.difficultyMix,
       );
       questions.forEach((question) => used.add(question.id));
       return {
@@ -497,9 +540,10 @@
   }
 
   // The ACT alternates answer labels between odd and even questions so a
-  // misread row on the answer sheet is obvious. The SAT uses A-D throughout.
+  // misread row on the answer sheet is obvious. The SAT and PSAT use A-D throughout.
   const ANSWER_LETTERS = {
     SAT: [["A", "B", "C", "D"]],
+    PSAT: [["A", "B", "C", "D"]],
     ACT: [["A", "B", "C", "D"], ["F", "G", "H", "J"]],
   };
 
@@ -923,6 +967,7 @@
     FULL_TEST_BLUEPRINTS,
     MINI_TEST_BLUEPRINTS,
     MINI_TEST_DIFFICULTY_MIX,
+    PSAT_MINI_TEST_DIFFICULTY_MIX,
     allocateByWeight,
     answerLetters,
     blueprintById,

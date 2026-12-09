@@ -1,11 +1,11 @@
 (function () {
   "use strict";
 
-  // Shared by the test-prep pages. The SAT | ACT switch scopes those pages
-  // to one test at a time; the choice is stored so it follows the
+  // Shared by the test-prep pages. The SAT | PSAT | ACT switch scopes those
+  // pages to one test at a time; the choice is stored so it follows the
   // student between pages and visits. Pages listen with onTestChange.
   const TEST_KEY = "liminal:test:v1";
-  const TESTS = ["SAT", "ACT"];
+  const TESTS = ["SAT", "PSAT", "ACT"];
   const DEFAULT_TEST = "SAT";
   const listeners = [];
 
@@ -49,7 +49,8 @@
       node.textContent = current;
     });
     document.querySelectorAll("[data-test-only]").forEach((node) => {
-      node.hidden = node.dataset.testOnly !== current;
+      const allowed = String(node.dataset.testOnly || "").split(/[\s,]+/).filter(Boolean);
+      node.hidden = !allowed.includes(current);
     });
   }
 

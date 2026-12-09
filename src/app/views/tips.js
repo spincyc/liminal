@@ -22,7 +22,8 @@
 
     function groupsForTest(data) {
       const test = ctx.currentTest();
-      return (data.groups || []).filter((group) => group.test === test || /^both$/i.test(group.test));
+      const target = test === "PSAT" ? "SAT" : test;
+      return (data.groups || []).filter((group) => group.test === target || /^both$/i.test(group.test));
     }
 
     function labelled(className, label, value) {
@@ -105,7 +106,7 @@
         head.className = "signs-group-head";
         const badge = document.createElement("span");
         badge.className = "badge";
-        badge.textContent = group.test;
+        badge.textContent = ctx.currentTest() === "PSAT" && group.test === "SAT" ? "PSAT / SAT" : group.test;
         const title = document.createElement("h2");
         title.textContent = group.title;
         head.append(badge, title);

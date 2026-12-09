@@ -29,6 +29,38 @@
   "use strict";
 
   const TIERS = ["Easy", "Medium", "Hard"];
+  const PROFILES = ["SAT", "PSAT"];
+
+  // PSAT/NMSQT & PSAT 10 share the Digital SAT module lengths, times, and
+  // domain counts, but calibrate each module's difficulty profile slightly
+  // heavier toward Easy/Medium and moderate Module 2's Hard ceiling while
+  // preserving distinct harder vs. easier adaptive routing.
+  const PSAT_MIXES = {
+    "sat-reading-writing": {
+      1: { Easy: 11, Medium: 11, Hard: 5 },
+      h: { Easy: 5, Medium: 13, Hard: 9 },
+      e: { Easy: 13, Medium: 12, Hard: 2 },
+    },
+    "sat-math": {
+      1: { Easy: 9, Medium: 9, Hard: 4 },
+      h: { Easy: 4, Medium: 10, Hard: 8 },
+      e: { Easy: 11, Medium: 9, Hard: 2 },
+    },
+  };
+
+  function normalizeProfile(options) {
+    const raw = typeof options === "string"
+      ? options
+      : options && (options.profile || options.test);
+    return raw === "PSAT" ? "PSAT" : "SAT";
+  }
+
+  // Distinct psat- seed scoping ensures PSAT forms never recycle SAT seeds
+  // even when given the same raw seed string.
+  function scopedSeed(seed, profile) {
+    const text = String(seed === undefined ? "" : seed);
+    return normalizeProfile(profile) === "PSAT" && !text.startsWith("psat-") ? `psat-${text}` : text;
+  }
 
   // When a domain x tier cell runs short, it borrows from the nearest tier of
   // the same domain. Medium borrows Hard before Easy: a short module then errs
@@ -214,13 +246,17 @@
   }
 
   // Everything one module needs: its length, time, label, tier mix, domain
-  // counts, and the domain x tier cells a chooser fills.
-  function moduleSpec(sectionKey, key) {
+  // counts, and the domain x tier cells a chooser fills. Optional `options`
+  // accepts `"PSAT"` or `{ profile: "PSAT" }` / `{ test: "PSAT" }` for the
+  // calibrated PSAT/NMSQT & PSAT 10 difficulty profile; SAT is the default.
+  function moduleSpec(sectionKey, key, options) {
     const section = sectionBlueprint(sectionKey);
     const kind = moduleKind(key);
-    const mix = section.mixes[kind.key];
+    const profile = normalizeProfile(options);
+    const mix = profile === "PSAT" ? PSAT_MIXES[sectionKey][kind.key] : section.mixes[kind.key];
     return {
       sectionKey,
+      profile,
       module: kind.key,
       route: kind.route,
       label: `${section.label} — ${kind.label}`,
@@ -428,40 +464,44 @@
   // versions. A rebuild recomputes it: a mismatch means a template was
   // relabeled, revised, or retired since the code was made (or the code was
   // mistyped), so the booklet may differ from the printed one.
-  function checkDigits(tag, seed, modules, attempts) {
+  function checkDigits(tag, seed, modules, attempts, profile) {
     const body = modules
       .map((entry) => entry.templates.map((template) => `${template.id}@${template.version || 1}`).join(","))
       .join("/");
     const draws = attempts ? `|${attempts.map((digits) => digits.join("")).join(".")}` : "";
-    return (hash(`${tag}|${seed}|${body}${draws}`) % 36 ** 4).toString(36).padStart(4, "0");
+    const scopedTag = normalizeProfile(profile) === "PSAT" ? `psat-${tag}` : tag;
+    return (hash(`${scopedTag}|${seed}|${body}${draws}`) % 36 ** 4).toString(36).padStart(4, "0");
   }
 
   // A form's code: its module slots, its seed, one template mask per module,
-  // and check digits, e.g. "r1rhm1mh-k3x9q2-<mask>.<mask>.<mask>.<mask>-7qx4".
+  // and check digits, e.g. "r1rhm1mh-k3x9q2-<mask>.<mask>.<mask>.<mask>-7qx4"
+  // (or "psat-r1rhm1mh-..." for PSAT forms).
   // Masks use the permanent registry bits (template-mask.js), so a code names
   // the same templates however many are added later; the seed fixes each
   // question's draw and the order within each tier. New completed forms add
   // one attempt digit per mask bit in each module, separated by dots.
   function formCode(form) {
-    const base = `${form.tag}-${form.seed}-${form.modules.map((entry) => Mask.toCode(entry.mask)).join(".")}-${form.check}`;
+    const prefix = normalizeProfile(form) === "PSAT" ? "psat-" : "";
+    const base = `${prefix}${form.tag}-${form.seed}-${form.modules.map((entry) => Mask.toCode(entry.mask)).join(".")}-${form.check}`;
     return form.attempts ? `${base}-${form.attempts.map((digits) => digits.join("")).join(".")}` : base;
   }
 
-  const CODE = /^((?:[rm][1he])+)-([0-9a-z]+)-([0-9a-z]+(?:\.[0-9a-z]+)*)-([0-9a-z]{4})(?:-([0-9a-z]*(?:\.[0-9a-z]*)*))?$/;
+  const CODE = /^(psat-)?((?:[rm][1he])+)-([0-9a-z]+)-([0-9a-z]+(?:\.[0-9a-z]+)*)-([0-9a-z]{4})(?:-([0-9a-z]*(?:\.[0-9a-z]*)*))?$/;
   const LETTERS = { r: "sat-reading-writing", m: "sat-math" };
 
   function parseFormCode(code) {
     const text = String(code || "").trim().toLowerCase().replace(/\s+/g, "");
     const match = CODE.exec(text);
     if (!match) throw new SyntaxError(`"${String(code || "").trim()}" is not a form code.`);
-    const slots = match[1].match(/[rm][1he]/g).map((pair) => slot(LETTERS[pair[0]], pair[1]));
-    const masks = match[3].split(".").map((part) => Mask.fromCode(part));
+    const profile = match[1] ? "PSAT" : "SAT";
+    const slots = match[2].match(/[rm][1he]/g).map((pair) => slot(LETTERS[pair[0]], pair[1]));
+    const masks = match[4].split(".").map((part) => Mask.fromCode(part));
     if (masks.length !== slots.length) {
       throw new SyntaxError(`Form code has ${masks.length} masks for ${slots.length} modules.`);
     }
-    const result = { code: text, tag: match[1], slots, seed: match[2], masks, check: match[4] };
-    if (match[5] !== undefined) {
-      const attempts = match[5].split(".").map((digits) => [...digits]);
+    const result = { code: text, test: profile, profile, tag: match[2], slots, seed: match[3], masks, check: match[5] };
+    if (match[6] !== undefined) {
+      const attempts = match[6].split(".").map((digits) => [...digits]);
       if (attempts.length !== masks.length || attempts.some((digits, index) => digits.length !== Mask.size(masks[index]))) {
         throw new SyntaxError("Form code attempts do not match its module masks.");
       }
@@ -470,9 +510,12 @@
     return result;
   }
 
-  function finishForm(slots, seed, modules, attempts) {
+  function finishForm(slots, seed, modules, attempts, profile) {
+    const resolvedProfile = normalizeProfile(profile);
     const tag = slotTag(slots);
     const form = {
+      test: resolvedProfile,
+      profile: resolvedProfile,
       seed,
       tag,
       slots,
@@ -480,7 +523,7 @@
       minutes: modules.reduce((sum, entry) => sum + entry.minutes, 0),
       modules,
       shortfalls: modules.flatMap((entry) => entry.shortfalls || []),
-      check: checkDigits(tag, seed, modules, attempts),
+      check: checkDigits(tag, seed, modules, attempts, resolvedProfile),
     };
     if (attempts) form.attempts = attempts;
     form.code = formCode(form);
@@ -490,6 +533,7 @@
   function moduleEntry(spec, templates, mask, shortfalls) {
     return {
       sectionKey: spec.sectionKey,
+      profile: spec.profile,
       module: spec.module,
       route: spec.route,
       label: spec.label,
@@ -506,15 +550,19 @@
   // Builds a form from each section's templates (runs.catalogTemplates
   // output, keyed by section): the full-length test by default, with
   // Module 2 on `route` ("h" harder, the default, or "e" easier), or any
-  // `slots`. Modules of one section never share a template.
+  // `slots`. Modules of one section never share a template. Pass `profile: "PSAT"`
+  // or `test: "PSAT"` for PSAT/NMSQT & PSAT 10 difficulty mixes and `psat-`
+  // form/seed scoping.
   function buildForm(sectionTemplates, options) {
     const settings = options || {};
+    const profile = normalizeProfile(settings);
     const seed = normalizeSeed(settings.seed);
+    const drawSeed = scopedSeed(seed, profile);
     const slots = (settings.slots || fullLengthSlots(settings.route))
       .map((entry) => slot(entry.sectionKey, entry.module));
     const used = new Map();
     const modules = slots.map((entry) => {
-      const spec = moduleSpec(entry.sectionKey, entry.module);
+      const spec = moduleSpec(entry.sectionKey, entry.module, { profile });
       const exclude = used.get(entry.sectionKey) || new Set();
       used.set(entry.sectionKey, exclude);
       const pool = (sectionTemplates || {})[entry.sectionKey] || [];
@@ -528,11 +576,11 @@
           if (Mask.has(seen, template.bit) && recency[template.id] === undefined) recency[template.id] = 0;
         });
       }
-      const chosen = chooseModule(pool, spec, { seed, exclude, recency });
+      const chosen = chooseModule(pool, spec, { seed: drawSeed, exclude, recency });
       chosen.templates.forEach((template) => exclude.add(template.id));
       return moduleEntry(spec, chosen.templates, chosen.mask, chosen.shortfalls);
     });
-    const form = finishForm(slots, seed, modules);
+    const form = finishForm(slots, seed, modules, undefined, profile);
     form.history = settings.history || {};
     return form;
   }
@@ -542,19 +590,20 @@
   // `drift` is true when the check digits no longer match.
   function rebuildForm(sectionTemplates, code) {
     const parsed = parseFormCode(code);
+    const drawSeed = scopedSeed(parsed.seed, parsed.profile);
     const missing = [];
     const modules = parsed.slots.map((entry, index) => {
-      const spec = moduleSpec(entry.sectionKey, entry.module);
+      const spec = moduleSpec(entry.sectionKey, entry.module, { profile: parsed.profile });
       const pool = (sectionTemplates || {})[entry.sectionKey] || [];
       const mask = parsed.masks[index];
-      const templates = orderModule(Runs.templatesForMask(pool, mask), entry.sectionKey, parsed.seed);
+      const templates = orderModule(Runs.templatesForMask(pool, mask), entry.sectionKey, drawSeed);
       const live = new Set(templates.map((template) => template.bit));
       Mask.bits(mask).filter((bit) => !live.has(bit)).forEach((bit) => {
         missing.push({ sectionKey: entry.sectionKey, module: entry.module, bit });
       });
       return moduleEntry(spec, templates, mask, []);
     });
-    const form = finishForm(parsed.slots, parsed.seed, modules, parsed.attempts);
+    const form = finishForm(parsed.slots, parsed.seed, modules, parsed.attempts, parsed.profile);
     form.legacy = !parsed.attempts;
     form.drift = form.check !== parsed.check;
     form.check = parsed.check;
@@ -577,6 +626,8 @@
   // buildForm cannot describe steering around the student's history.
   function drawForm(form, instantiate, options) {
     const settings = options || {};
+    const profile = normalizeProfile(form);
+    const drawSeed = scopedSeed(form.seed, profile);
     const history = settings.history || form.history || {};
     const bySection = new Map();
     form.modules.forEach((entry) => {
@@ -595,7 +646,7 @@
       });
       const drawOptions = form.legacy ? { legacy: true } : form.attempts ? { attempts: pinned } :
         Runs.exposureOptions(history[sectionKey]);
-      const questions = Runs.drawQuestions(templates, form.seed, instantiate, `${sectionKey}:`, drawOptions);
+      const questions = Runs.drawQuestions(templates, drawSeed, instantiate, `${sectionKey}:`, drawOptions);
       attemptsBySection.set(sectionKey, questions.attempts);
       (questions.repeats || []).forEach((entry) => repeats.push({ sectionKey, ...entry }));
       (questions.skipped || []).forEach((entry) => reasons.set(`${sectionKey}:${entry.templateId}`, entry.reason));
@@ -640,7 +691,7 @@
         const sectionAttempts = attemptsBySection.get(entry.sectionKey) || {};
         return Mask.bits(entry.mask).map((bit) => (sectionAttempts[byBit.get(bit)] || 0).toString(36));
       });
-      finalized = { ...form, attempts, check: checkDigits(form.tag, form.seed, form.modules, attempts) };
+      finalized = { ...form, attempts, check: checkDigits(form.tag, form.seed, form.modules, attempts, profile) };
       finalized.code = formCode(finalized);
     }
     return { modules, skipped, repeats, form: finalized, code: finalized.code,
@@ -652,6 +703,8 @@
     BREAK_MINUTES,
     MODULES,
     NEAREST,
+    PROFILES,
+    PSAT_MIXES,
     ROUTING_THRESHOLD,
     SECTIONS,
     SECTION_ORDER,
@@ -663,12 +716,14 @@
     formCode,
     fullLengthSlots,
     moduleSpec,
+    normalizeProfile,
     normalizeSeed,
     orderModule,
     parseFormCode,
     rebuildForm,
     routeCutoff,
     routeFor,
+    scopedSeed,
     sectionSlots,
     slot,
   };

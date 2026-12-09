@@ -103,8 +103,14 @@
       retakeBtn: byId("retakeBtn"),
       retakeStatus: byId("retakeStatus"),
       testArea: byId("testArea"),
+      testHeading: byId("testHeading"),
+      testFullHeading: byId("testFullHeading"),
+      testFullDesc: byId("testFullDesc"),
+      testFullBtn: byId("testFullBtn"),
+      testNote: byId("testNote"),
       testModuleKind: byId("testModuleKind"),
       testStatus: byId("testStatus"),
+      printBookletLink: byId("printBookletLink"),
       drillForm: byId("drillForm"),
       drillLede: byId("drillLede"),
       drillSection: byId("drillSection"),
@@ -150,6 +156,15 @@
     const sectionKey = () => elements.section.value;
     const usesTemplates = () => practice.usesTemplates(sectionKey());
     const availableSections = (test) => ctx.testSections(test).filter(core.sectionAvailable);
+    const isSatSuite = (test) => {
+      const which = test || ctx.currentTest();
+      return which === "SAT" || which === "PSAT";
+    };
+    const sectionDisplayName = (section) => {
+      if (!section) return "";
+      const labelTest = section.test === "SAT" && ctx.currentTest() === "PSAT" ? "PSAT" : section.test;
+      return `${labelTest} ${section.shortLabel}`;
+    };
 
     function mathSection(key) {
       return key === "sat-math" || key === "act-mathematics";
@@ -194,20 +209,46 @@
         : planSection(sections).key;
     }
 
-    // SAT questions are generated from finite designs, so the honest number is
-    // how many kinds of question there are; ACT sections are fixed banks.
+    // SAT/PSAT questions are generated from finite designs, so the honest number
+    // is how many kinds of question there are; ACT sections are fixed banks.
     function renderSetupCopy() {
       const test = ctx.currentTest();
+      const psat = test === "PSAT";
       // Keep the first screen about the student's choice; detailed generation
       // and score limitations remain with the relevant setup and reports.
-      elements.drillLede.textContent = test === "SAT"
+      elements.drillLede.textContent = isSatSuite(test)
         ? "Practice one skill with fresh variations. Limited pools may repeat."
         : "Practice one skill from fixed question banks. Difficulty labels are unverified.";
       elements.setupLede.textContent = test === "SAT"
         ? "Choose a skill to practice, or open a timed SAT test."
-        : "Choose a skill to practice, or build a custom ACT set. " +
-          ctx.testSections(test).filter((section) => !core.sectionAvailable(section))
-            .map((section) => section.practiceNote || `${section.shortLabel} practice is temporarily unavailable.`).join(" ");
+        : psat
+          ? "Choose a skill to practice, or open a timed PSAT/NMSQT & PSAT 10 test."
+          : "Choose a skill to practice, or build a custom ACT set. " +
+            ctx.testSections(test).filter((section) => !core.sectionAvailable(section))
+              .map((section) => section.practiceNote || `${section.shortLabel} practice is temporarily unavailable.`).join(" ");
+      if (elements.testHeading) {
+        elements.testHeading.textContent = psat ? "Take a timed PSAT test" : "Take a timed SAT test";
+      }
+      if (elements.testFullHeading) {
+        elements.testFullHeading.textContent = psat ? "Full-length PSAT/NMSQT & PSAT 10" : "Full-length SAT";
+      }
+      if (elements.testFullDesc) {
+        elements.testFullDesc.textContent = psat
+          ? "Both sections, four modules with a moderated PSAT difficulty mix, and a 10-minute break: 98 questions in 2 hours 14 minutes of testing time (2 hours 24 minutes with break)."
+          : "Both sections, four modules, and a 10-minute break: 2 hours 24 minutes in all.";
+      }
+      if (elements.testFullBtn) {
+        elements.testFullBtn.textContent = psat ? "Start full-length PSAT" : "Start full-length SAT";
+      }
+      if (elements.testNote) {
+        elements.testNote.textContent = psat
+          ? "How Module 2 is chosen, and each module's moderated PSAT mix of easy, medium, and hard questions, are practice approximations: the College Board does not publish its own. Results show percent correct, never a 320–1520 PSAT score or NMSC Selection Index."
+          : "How Module 2 is chosen, and each module's mix of easy and hard questions, are practice approximations: the College Board does not publish its own. Results show percent correct, never a scaled score.";
+      }
+      if (elements.printBookletLink) {
+        elements.printBookletLink.href = psat ? "print.html?test=PSAT" : "print.html";
+        elements.printBookletLink.textContent = psat ? "Build a PSAT booklet" : "Build a booklet";
+      }
     }
 
     /* ---------------------------------------------------------- loading */
@@ -236,18 +277,20 @@
       stale = false;
       const requestId = ++bankRequestId;
       const section = ctx.sectionByKey(sectionKey());
-      sectionByTest[section.test] = section.key;
+      sectionByTest[ctx.currentTest()] = section.key;
       renderFilterState(elements.mode.value);
       elements.start.disabled = true;
       elements.recommendBtn.disabled = true;
       elements.matchCount.className = "match-count";
       elements.matchCount.textContent = "";
-      ctx.setStatus(elements.bankStatus, `Loading ${section.test} ${section.shortLabel}…`, "loading");
+      ctx.setStatus(elements.bankStatus, `Loading ${sectionDisplayName(section)}…`, "loading");
       elements.sectionNote.textContent = section.optional
         ? "An optional ACT section. It is not part of the ACT Composite score."
         : section.test === "ACT"
           ? "A required section that counts toward the ACT Composite score."
-          : "One of the digital SAT's two sections.";
+          : ctx.currentTest() === "PSAT"
+            ? "One of the digital PSAT/NMSQT & PSAT 10's two sections (shared with the digital SAT)."
+            : "One of the digital SAT's two sections.";
       try {
         if (needsTemplates(elements.mode.value)) await ctx.sectionTemplates(section.key);
         const bank = needsBank(elements.mode.value)
@@ -571,7 +614,7 @@
     }
 
     function renderTransfer() {
-      const sat = ctx.currentTest() === "SAT";
+      const sat = isSatSuite();
       elements.transfer.classList.toggle("hidden", !sat);
       if (!sat) return;
       const current = guide();
@@ -638,7 +681,7 @@
       if (!(await ctx.confirmReplace("set"))) return;
       const mode = elements.mode.value;
       const section = ctx.sectionByKey(sectionKey());
-      const title = `${section.test} ${section.shortLabel}`;
+      const title = sectionDisplayName(section);
       if (buildsTemplateRun(mode)) {
         // The section's templates load the first time a set needs them.
         if (!ctx.templatesNow(section.key).length) {
@@ -725,7 +768,7 @@
       elements.hardRepsBtn.disabled = false;
       ctx.setStatus(elements.hardRepsStatus, "");
       await tryLaunch({
-        title: "SAT Math — Hard",
+        title: `${ctx.currentTest() === "PSAT" ? "PSAT" : "SAT"} Math — Hard`,
         sectionKey: "sat-math",
         kind: "hard-reps",
         questions: run.questions,
@@ -744,7 +787,7 @@
     // Sets the practice form to SAT Math, Hard only, so the count, feedback,
     // and timer are the student's to choose.
     async function customizeHardReps() {
-      if (ctx.currentTest() !== "SAT") return;
+      if (!isSatSuite()) return;
       if (sectionKey() !== "sat-math") {
         elements.section.value = "sat-math";
         await changeSection();
@@ -755,22 +798,24 @@
       });
       updateMatches();
       scrollToForm();
-      ctx.setStatus(elements.hardRepsStatus, "The practice form is set to SAT Math, Hard only. Choose the count, feedback, and timer there.", "success");
+      const label = ctx.currentTest() === "PSAT" ? "PSAT" : "SAT";
+      ctx.setStatus(elements.hardRepsStatus, `The practice form is set to ${label} Math, Hard only. Choose the count, feedback, and timer there.`, "success");
     }
 
     /* ------------------------------------------------- tools: Desmos, Hard */
 
-    // The Desmos drill's card among the practice tools (SAT only), built
+    // The Desmos drill's card among the practice tools (SAT and PSAT), built
     // here so it sits with them; #desmos/sat-math opens it.
     const desmos = (() => {
       const card = node("details", "prep-disclosure desmos-card");
       card.id = "desmosCard";
-      card.dataset.testOnly = "SAT";
+      card.dataset.testOnly = "SAT PSAT";
       const summary = node("summary");
       const heading = node("h3");
       const title = node("span", null, "Desmos drill");
       title.id = "desmosHeading";
-      heading.append(title, " ", node("span", "prep-summary-note", "SAT Math questions where graphing is a real route"));
+      const summaryNote = node("span", "prep-summary-note", "SAT Math questions where graphing is a real route");
+      heading.append(title, " ", summaryNote);
       summary.appendChild(heading);
       const body = node("div", "prep-disclosure-body");
       const text = node("p");
@@ -784,7 +829,7 @@
       status.setAttribute("aria-live", "polite");
       body.append(text, actions, status);
       card.append(summary, body);
-      return { card, text, button, actions, status };
+      return { card, summaryNote, text, button, actions, status };
     })();
 
     // Shown among the tools when the routes loaded; without them it hides,
@@ -792,10 +837,14 @@
     let desmosAsked = false;
     function renderDesmos() {
       const available = Boolean(ctx.desmosRoutes("sat-math"));
-      desmos.card.hidden = ctx.currentTest() !== "SAT" || (!available && !desmosAsked);
+      const psat = ctx.currentTest() === "PSAT";
+      desmos.card.hidden = !isSatSuite() || (!available && !desmosAsked);
       desmos.actions.firstChild.hidden = !available;
+      desmos.summaryNote.textContent = psat
+        ? "PSAT / SAT Math questions where graphing in Desmos is a real route"
+        : "SAT Math questions where graphing is a real route";
       desmos.text.textContent = available
-        ? `${Analytics.ROTATION.desmos.count} SAT Math questions, each one where graphing in Desmos is a real route, ` +
+        ? `${Analytics.ROTATION.desmos.count} ${psat ? "PSAT / SAT" : "SAT"} Math questions, each one where graphing in Desmos is a real route, ` +
           "skills you have started first. Feedback comes after each question, and the explanation shows the route. " +
           "Open desmos.com/calculator yourself, in another window beside the practice."
         : "The Desmos drill is unavailable: its solution routes did not load with this page. Refresh the page to try " +
@@ -975,7 +1024,7 @@
       if (!(await ctx.confirmReplace("set"))) return;
       const section = ctx.sectionByKey(parsed.sectionKey);
       await tryLaunch({
-        title: `${section.test} ${section.shortLabel}: set ${run.setCode}`,
+        title: `${sectionDisplayName(section)}: set ${run.setCode}`,
         sectionKey: parsed.sectionKey,
         kind: "retake",
         questions: run.questions,
@@ -993,7 +1042,7 @@
     // data-test-kind and data-section.
     async function startTest(button) {
       const kind = button.dataset.testKind;
-      const request = { kind };
+      const request = { kind, test: ctx.currentTest() === "PSAT" ? "PSAT" : "SAT" };
       if (kind !== "full") request.sectionKey = button.dataset.section;
       if (kind === "module") request.module = elements.testModuleKind.value;
       const buttons = elements.testArea.querySelectorAll("[data-test-kind]");
@@ -1336,16 +1385,25 @@
         elements.startHere.open = true;
       }
       const steps = [];
-      if (test === "SAT") {
-        elements.startHereLede.textContent = "Three steps to a plan. Liminal reports accuracy and suggests what to " +
-          "study next; it never estimates a score.";
-        const scores = Progress.officialScoresFor(record, "SAT");
+      if (isSatSuite(test)) {
+        const psat = test === "PSAT";
+        elements.startHereLede.textContent = psat
+          ? "Three steps to a PSAT/NMSQT or PSAT 10 plan. Liminal reports accuracy and suggests what to study next; it never estimates a 320–1520 score or NMSC Selection Index."
+          : "Three steps to a plan. Liminal reports accuracy and suggests what to study next; it never estimates a score.";
+        const scores = Progress.officialScoresFor(record, test);
         const last = scores[scores.length - 1];
-        steps.push(startItem(Boolean(last), "Get a baseline score", [
-          "Take a full-length official practice test in ", link(BLUEBOOK, "Bluebook", true),
-          ", then record the score under ", link("#progress/scores", "Progress, Official scores"), ".",
-          last ? ` Recorded: ${last.label || "an official test"} on ${last.date}.` : "",
-        ]));
+        steps.push(startItem(Boolean(last), psat ? "Get a baseline PSAT score" : "Get a baseline score", psat
+          ? [
+            "Take a full-length official PSAT/NMSQT or PSAT 10 practice test in ", link(BLUEBOOK, "Bluebook", true),
+            ", then record the 320–1520 score under ", link("#progress/scores", "Progress, Official scores"),
+            " (or read the ", link("learn.html#sat/general/psat-nmsqt-and-psat-10", "PSAT/NMSQT & PSAT 10 guide"), ").",
+            last ? ` Recorded: ${last.label || "an official PSAT"} on ${last.date}.` : "",
+          ]
+          : [
+            "Take a full-length official practice test in ", link(BLUEBOOK, "Bluebook", true),
+            ", then record the score under ", link("#progress/scores", "Progress, Official scores"), ".",
+            last ? ` Recorded: ${last.label || "an official test"} on ${last.date}.` : "",
+          ]));
         const buttons = node("div", "start-actions");
         // SAT Math first, then Reading and Writing.
         diagnosable.slice().sort((left, right) => Number(right.key === "sat-math") - Number(left.key === "sat-math")).forEach((section) => {
@@ -1423,7 +1481,7 @@
       if (sectionKey && sectionKey !== "sat-math") {
         ctx.setStatus(desmos.status, "The Desmos drill is for SAT Math.", "error");
       }
-      if (ctx.currentTest() !== "SAT") ctx.site.setTest("SAT");
+      if (!isSatSuite()) ctx.site.setTest("SAT");
       desmosAsked = true;
       renderDesmos();
       desmos.card.open = true;
@@ -1436,7 +1494,8 @@
       const [key, skillSlug] = params;
       const section = ctx.sectionByKey(key);
       if (!section || section.test === undefined) return;
-      if (ctx.currentTest() !== section.test) ctx.site.setTest(section.test);
+      const keepPsat = section.test === "SAT" && ctx.currentTest() === "PSAT";
+      if (!keepPsat && ctx.currentTest() !== section.test) ctx.site.setTest(section.test);
       if (!core.sectionAvailable(section)) {
         ctx.setStatus(elements.drillStatus, section.practiceNote || "This section is temporarily unavailable.", "error");
         scrollToCard(elements.drillForm);

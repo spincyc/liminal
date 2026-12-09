@@ -611,7 +611,12 @@ function renderBookletHtml(model, options) {
     <tbody>${schedule}</tbody>
   </table>${formCodeHtml(model)}
   <p style="margin-top:auto;font-size:8.4pt">Original practice content.
-  Not affiliated with, endorsed by, or published by the College Board or ACT, Inc.
+  Not affiliated with, endorsed by, or published by the College Board,
+  National Merit Scholarship Corporation, or ACT, Inc.${
+    model.blueprint && model.blueprint.test === "PSAT"
+      ? " PSAT/NMSQT® is a registered trademark of College Board and National Merit Scholarship Corporation; PSAT™ 10 is a trademark of College Board."
+      : ""
+  }
   Accuracy practice only — this form does not produce a scaled score.</p>
 </div>`;
 
@@ -789,6 +794,42 @@ const TEX_UNICODE = [
   ["\u010D", "\\v{c}"],
   ["\u0159", "\\v{r}"],
   ["\u0161", "\\v{s}"],
+  ["\u2122", "\\texttrademark{}"],
+  ["\u00AE", "\\textregistered{}"],
+  ["\u00A0", "~"],
+  ["\u2208", "$\\in$"],
+  ["\u22A5", "$\\perp$"],
+  ["\u2194", "$\\leftrightarrow$"],
+  ["\u2225", "$\\parallel$"],
+  ["\u25B3", "$\\triangle$"],
+  ["\u2245", "$\\cong$"],
+  ["\u223C", "$\\sim$"],
+  ["\u00C0", "\\`{A}"],
+  ["\u00C1", "\\'{A}"],
+  ["\u00C2", "\\^{A}"],
+  ["\u00C4", "\\\"{A}"],
+  ["\u00C7", "\\c{C}"],
+  ["\u00C8", "\\`{E}"],
+  ["\u00C9", "\\'{E}"],
+  ["\u00CA", "\\^{E}"],
+  ["\u00CB", "\\\"{E}"],
+  ["\u00CD", "\\'{I}"],
+  ["\u00CE", "\\^{I}"],
+  ["\u00CF", "\\\"{I}"],
+  ["\u00D1", "\\~{N}"],
+  ["\u00D3", "\\'{O}"],
+  ["\u00D4", "\\^{O}"],
+  ["\u00D6", "\\\"{O}"],
+  ["\u00DA", "\\'{U}"],
+  ["\u00DB", "\\^{U}"],
+  ["\u00DC", "\\\"{U}"],
+  ["\u0106", "\\'{C}"],
+  ["\u010C", "\\v{C}"],
+  ["\u0158", "\\v{R}"],
+  ["\u015E", "\\c{S}"],
+  ["\u015F", "\\c{s}"],
+  ["\u0160", "\\v{S}"],
+  ["\u017D", "\\v{Z}"],
   ["\u017E", "\\v{z}"],
 ];
 
@@ -800,6 +841,10 @@ function tex(value) {
   // A radical binds to the token that follows it in the source text.
   out = out.replace(/\u221A\s*([0-9]+(?:\.[0-9]+)?|[A-Za-z])/g, "$\\sqrt{$1}$");
   out = out.replace(/\u221A/g, "$\\surd$");
+  out = out.replace(/\u221B\s*([0-9]+(?:\.[0-9]+)?|[A-Za-z])/g, "$\\sqrt[3]{$1}$");
+  out = out.replace(/\u221B/g, "$\\sqrt[3]{}$");
+  out = out.replace(/\u221C\s*([0-9]+(?:\.[0-9]+)?|[A-Za-z])/g, "$\\sqrt[4]{$1}$");
+  out = out.replace(/\u221C/g, "$\\sqrt[4]{}$");
   out = out.replace(/([A-Za-z])\u0304/g, "$\\bar{$1}$");
   out = out.replace(/\u0304/g, "");
   TEX_UNICODE.forEach(([character, macro]) => {
@@ -992,7 +1037,11 @@ ${questions}
 \\put(0,2){\\line(1,0){28}}
 \\end{picture}\\hspace{6pt}{\\LARGE\\rmfamily Liminal.}\\par\\endgroup\\medskip
 {\\Huge\\bfseries ${tex(blueprint.label)}}\\par\\medskip
-{\\large\\itshape ${tex(blueprint.summary)}}\\par\\bigskip
+{\\large\\itshape ${tex(blueprint.summary)}}\\par\\bigskip${
+  (blueprint.notes || []).length
+    ? `\n${blueprint.notes.map((note) => `\\noindent{\\small ${tex(note)}}\\par\\smallskip`).join("\n")}\n\\medskip`
+    : ""
+}
 \\noindent\\rule{\\linewidth}{1.5pt}\\par\\smallskip
 \\noindent\\textsc{Form} ${tex(model.formCode)} \\hfill \\textsc{Questions} ${
     model.total
@@ -1016,7 +1065,11 @@ ${schedule}
 \\hline\\end{tabular}
 \\vfill
 \\noindent\\footnotesize Original practice content. Not affiliated with, endorsed by,
-or published by the College Board or ACT, Inc.\\par
+or published by the College Board, National Merit Scholarship Corporation, or ACT, Inc.${
+    model.blueprint && model.blueprint.test === "PSAT"
+      ? " PSAT/NMSQT\\textregistered{} is a registered trademark of College Board and National Merit Scholarship Corporation; PSAT\\texttrademark{} 10 is a trademark of College Board."
+      : ""
+  }\\par
 
 ${body}
 

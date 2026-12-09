@@ -1434,7 +1434,8 @@
 
   function reviewDoneToday(sessions, scope, now) {
     const inScope = (session) => (!scope ? true
-      : typeof scope === "string" ? sessionTest(session) === scope
+      : typeof scope === "string"
+        ? Progress.contentTest(sessionTest(session)) === Progress.contentTest(scope)
         : scope.some((key) => sessionInSection(session, key)));
     const day = startOfDay(now);
     const from = day.getTime();
@@ -1953,13 +1954,18 @@
 
   // A score the student typed or a file carried, with only valid values
   // kept: { score, errors }. `score` is null when anything required is
-  // wrong. Supports SAT (200-800 step 10, kind "practice" | "sat") and ACT
+  // wrong. Supports SAT (200-800 step 10, kind "practice" | "sat"), PSAT
+  // (total 320-1520, sections 160-760 step 10, kind in PSAT_SCORE_KINDS,
+  // validated in LiminalProgress.cleanPsatOfficialScore), and ACT
   // (1-36 / Writing 2-12, kind "act-practice" | "act", validated in
   // LiminalProgress.cleanActOfficialScore). `id` and `at` pass through.
   function cleanOfficialScore(input, options) {
     const raw = input || {};
     if (raw.test === "ACT" || Progress.ACT_SCORE_KINDS.includes(raw.kind)) {
       return Progress.cleanActOfficialScore(raw, options);
+    }
+    if (raw.test === "PSAT" || Progress.PSAT_SCORE_KINDS.includes(raw.kind)) {
+      return Progress.cleanPsatOfficialScore(raw, options);
     }
     const settings = options || {};
     const errors = [];
@@ -1985,9 +1991,10 @@
 
   // Each official score beside the student's Liminal accuracy in each section
   // over the COMPARISON_DAYS ending on the test day, oldest first:
-  //   SAT: { score, from, to, sections: { readingWriting, math } } (with Hard)
-  //   ACT: { score, from, to, sections: { composite, english, math, reading, science } } (accuracy only, no Hard)
-  // `options.test` ("SAT" | "ACT") narrows scores to one test. Nothing is
+  //   SAT:  { score, from, to, sections: { readingWriting, math } } (with Hard)
+  //   PSAT: { score, from, to, total, nmscIndex, sections: { readingWriting, math } } (with Hard; nmscIndex is null for PSAT 10)
+  //   ACT:  { score, from, to, sections: { composite, english, math, reading, science } } (accuracy only, no Hard)
+  // `options.test` ("SAT" | "PSAT" | "ACT") narrows scores to one test. Nothing is
   // predicted: the rows exist only so the student can compare official results
   // beside raw Liminal practice accuracy.
   function officialComparison(attempts, scores, options) {
@@ -2007,8 +2014,9 @@
           const at = Number(attempt && attempt.timestamp) || 0;
           return at >= from && at < to;
         });
+        const scoreTest = Progress.officialScoreTest(score);
         const sections = {};
-        if (Progress.officialScoreTest(score) === "ACT") {
+        if (scoreTest === "ACT") {
           Object.keys(ACT_OFFICIAL_SECTIONS).forEach((field) => {
             const summary = Progress.stats(inWindow.filter((attempt) => sectionOf(attempt) === ACT_OFFICIAL_SECTIONS[field]));
             sections[field] = { attempted: summary.attempted, accuracy: summary.accuracy };
@@ -2016,16 +2024,31 @@
           const coreSummary = Progress.stats(inWindow.filter((attempt) =>
             ACT_COMPOSITE_SECTIONS.includes(sectionOf(attempt))));
           sections.composite = { attempted: coreSummary.attempted, accuracy: coreSummary.accuracy };
-        } else {
-          Object.keys(OFFICIAL_SECTIONS).forEach((field) => {
-            const summary = Progress.stats(inWindow.filter((attempt) => sectionOf(attempt) === OFFICIAL_SECTIONS[field]));
-            const hard = summary.byDifficulty.Hard;
-            sections[field] = {
-              attempted: summary.attempted,
-              accuracy: summary.accuracy,
-              hard: { attempted: hard.attempted, accuracy: hard.accuracy },
-            };
-          });
+          return { score, from, to, sections };
+        }
+        Object.keys(OFFICIAL_SECTIONS).forEach((field) => {
+          const summary = Progress.stats(inWindow.filter((attempt) => sectionOf(attempt) === OFFICIAL_SECTIONS[field]));
+          const hard = summary.byDifficulty.Hard;
+          sections[field] = {
+            attempted: summary.attempted,
+            accuracy: summary.accuracy,
+            hard: { attempted: hard.attempted, accuracy: hard.accuracy },
+          };
+        });
+        if (scoreTest === "PSAT") {
+          const total = score.total !== undefined
+            ? Number(score.total)
+            : Number.isFinite(Number(score.readingWriting)) && Number.isFinite(Number(score.math))
+              ? Number(score.readingWriting) + Number(score.math)
+              : null;
+          return {
+            score,
+            from,
+            to,
+            total,
+            nmscIndex: Progress.nmscSelectionIndex(score),
+            sections,
+          };
         }
         return { score, from, to, sections };
       });
@@ -2151,16 +2174,18 @@
   //            covered, perWeek }
   function weeklyReport(input) {
     const settings = input || {};
-    const test = settings.test === "ACT" ? "ACT" : "SAT";
-    const sat = test === "SAT";
+    const test = settings.test === "ACT" ? "ACT" : settings.test === "PSAT" ? "PSAT" : "SAT";
+    const sat = test === "SAT" || test === "PSAT";
+    const scopeTest = Progress.contentTest(test);
     const now = settings.now === undefined ? Date.now() : Number(settings.now);
     const today = startOfDay(now);
     const from = new Date(today.getFullYear(), today.getMonth(), today.getDate() - (SIGNALS.days - 1)).getTime();
     const inWindow = (at) => at >= from && at <= now;
     const attempts = Progress.markRepeats((settings.attempts || []).filter((attempt) => attempt &&
-      Progress.attemptTest(attempt) === test));
+      Progress.contentTest(Progress.attemptTest(attempt)) === scopeTest));
     const recent = attempts.filter((attempt) => inWindow(Number(attempt.timestamp) || 0));
-    const sessions = (settings.sessions || []).filter((session) => session && sessionTest(session) === test);
+    const sessions = (settings.sessions || []).filter((session) => session &&
+      Progress.contentTest(sessionTest(session)) === scopeTest);
     const recentSessions = sessions.filter((session) => inWindow(finishedAt(session)));
     const practiceDays = new Set(recent.filter((attempt) => attempt.answered === true)
       .map((attempt) => dayOf(attempt.timestamp))).size;
@@ -2216,7 +2241,7 @@
         check.date <= formatDate(today)).slice().sort(byCheck)
         .map((check) => Object.assign({}, check, { accuracy: checkAccuracy(check) }));
       const satScores = (settings.officialScores || [])
-        .filter((score) => score && parseDate(score.date) && Progress.officialScoreTest(score) === "SAT")
+        .filter((score) => score && parseDate(score.date) && Progress.officialScoreTest(score) === test)
         .slice()
         .sort((left, right) => String(left.date).localeCompare(String(right.date)) || (Number(left.at) || 0) - (Number(right.at) || 0));
       report.scores = satScores.filter((score) => Number.isFinite(Number(score.math))).slice(-2);
@@ -2428,13 +2453,30 @@
       lines.push(`Official practice questions: ${report.checks.map((check) => `${check.skill} ${check.correct} of ${check.attempted} ` +
         `${check.difficulty} right (${pct(check.accuracy)}), ${monthDay(check.date)}`).join("; ") || "none this week"}`);
     }
+    const scoreKindTag = (score) => ({
+      sat: " (real SAT)",
+      practice: " (practice test)",
+      "psat-nmsqt": " (official PSAT/NMSQT)",
+      "psat-nmsqt-practice": " (Bluebook PSAT/NMSQT)",
+      "psat-10": " (official PSAT 10)",
+      "psat-10-practice": " (Bluebook PSAT 10)",
+    }[score.kind] || "");
     if (report.scores) {
       lines.push(`Official Math scores: ${report.scores.slice().reverse().map((score) => `${score.math} on ${monthDay(score.date)}` +
-        `${score.kind === "sat" ? " (real SAT)" : score.kind === "practice" ? " (practice test)" : ""}`).join("; ") || "none recorded"}`);
+        scoreKindTag(score)).join("; ") || "none recorded"}`);
     }
     if (report.rwScores && report.rwScores.length) {
       lines.push(`Official Reading and Writing scores: ${report.rwScores.slice().reverse().map((score) => `${score.readingWriting} on ${monthDay(score.date)}` +
-        `${score.kind === "sat" ? " (real SAT)" : score.kind === "practice" ? " (practice test)" : ""}`).join("; ")}`);
+        scoreKindTag(score)).join("; ")}`);
+    }
+    if (report.test === "PSAT" && report.scores) {
+      const indexed = report.scores.slice().reverse()
+        .map((score) => ({ score, index: Progress.nmscSelectionIndex ? Progress.nmscSelectionIndex(score) : null }))
+        .filter((entry) => entry.index !== null);
+      if (indexed.length) {
+        lines.push(`Official NMSC Selection Index (PSAT/NMSQT): ${indexed.map(({ score, index }) => `${index} on ${monthDay(score.date)}` +
+          scoreKindTag(score)).join("; ")}`);
+      }
     }
     if (report.pace && !report.pace.enough) lines.push("Pace: not enough history yet");
     else if (report.pace) {
@@ -2524,6 +2566,13 @@
     OFFICIAL_SECTIONS,
     ACT_OFFICIAL_SECTIONS,
     ACT_COMPOSITE_SECTIONS,
+    PSAT_NMSQT_KINDS: Progress.PSAT_NMSQT_KINDS,
+    PSAT_10_KINDS: Progress.PSAT_10_KINDS,
+    PSAT_SCORE_KINDS: Progress.PSAT_SCORE_KINDS,
+    PSAT_SECTION_SCORE: Progress.PSAT_SECTION_SCORE,
+    PSAT_TOTAL_SCORE: Progress.PSAT_TOTAL_SCORE,
+    NMSC_INDEX_RANGE: Progress.NMSC_INDEX_RANGE,
+    nmscSelectionIndex: Progress.nmscSelectionIndex,
     cleanOfficialScore,
     officialComparison,
     // official checks
