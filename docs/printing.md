@@ -108,8 +108,10 @@ that crosses a week boundary keeps it. While it runs, progress shows under the
 toolbar and the menu item becomes **Cancel PDF**; opening another reading
 cancels it. **Print readings for several levels** (`#print/…`) makes one PDF
 with `printTeX` for a range of up to 31 dates or a school night: level by
-level, each level's readings in date order, every reading on an odd page. Holiday weeks use the same TeX style, with each reading starting on a new page
-and each grade starting on an odd page. Without the runtime the PDF controls are
+level, each level's readings in date order, with each reading starting on a new
+page (using the back of a sheet within a level) and each level starting on an
+odd page (inserting an unnumbered blank verso only when switching levels).
+Holiday weeks use the same TeX style and sheet-break rule. Without the runtime the PDF controls are
 disabled and say that PDF generation is unavailable; browser print and the
 HTML student download remain.
 
@@ -118,7 +120,8 @@ filename, onProgress, signal })` typesets and saves. `LiminalPdfAction.control({
 prepare })` builds the button, progress text and license link, where
 `prepare()` returns `{ tex, engine, filename }`. `LiminalReadingTeX.nightTeX`,
 `nightsTeX`, `dayTeX` (one level per night, each on a fresh sheet) and
-`printTeX` (levels of readings, every reading on a fresh sheet) produce the TeX
+`printTeX` (levels of readings, each level on a fresh sheet and later readings
+within a level on the next page) produce the TeX
 and name the engine; `documentTeX(levels, { oddStarts })` underlies them.
 
 The runner fetches only from the site's origin. It verifies every file's size
@@ -179,9 +182,9 @@ Known limits:
 
 - `node tools/check-pdf.js [--out DIR]`, part of `tools/check-all.js`, typesets
   the corpus above with the real engines against `dist/`. It requires a
-  complete PDF, every level starting on an odd page, every night on a page of
-  its own, and in the print view's document (a week across Christmas for
-  three levels) every night on an odd page. It skips without a
+  complete PDF, every level starting on an odd page, and every night on a page
+  of its own (including the print view's week across Christmas for three
+  levels, where blank versos appear only when switching levels). It skips without a
   runtime unless `LIMINAL_REQUIRE_NATIVE_TEX=1`.
 - `test/reading-tex.test.js` walks every character of every published night,
   and pins engine choice, level starts, continued-night titles and

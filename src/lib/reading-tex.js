@@ -321,8 +321,10 @@
   const nightsTeX = entries => documentTeX([{ nights: entries }]);
   const dayTeX = entries => documentTeX(entries.map(entry => ({ nights: [entry] })));
   // The print view's document: levels in order, each level's readings in date
-  // order, every reading starting on an odd page.
-  const printTeX = levels => documentTeX(levels, { oddStarts: true });
+  // order; each level starts on a fresh sheet (odd page, inserting a blank
+  // verso when needed), while later readings within a level start on the next
+  // page (including the back of a sheet).
+  const printTeX = levels => documentTeX(levels);
 
   // A night with its source resolved from a course or week slice, and its
   // place in a continued reading when the course holds the whole run.

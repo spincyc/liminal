@@ -292,9 +292,10 @@ reading title a clickable link, and explains any unavailable level or invalid
 range. A print link without a day opens today's date when
 a chosen level has a calendar, otherwise a school night. **Generate PDF**
 typesets a single document (`LiminalReadingTeX.printTeX`): level by level in
-the order listed, each level's readings in date order, and every reading
-starting on an odd page, with a blank verso inserted where needed, so
-two-sided printing gives each reading sheets of its own. Footers name a school
+the order listed, each level's readings in date order, with each reading
+starting on a new page (including the back of a sheet within a level) and each
+level starting on an odd page, inserting a blank verso only when switching
+levels so two-sided printing separates levels cleanly. Footers name a school
 night by week and day and a calendar reading by its date. The view loads each
 reading's file a few at a time; the largest print (31 days, 13 levels: 403
 readings, about 850 pages) typesets in seconds. Without the typesetter the

@@ -102,19 +102,25 @@ test("levels start on fresh sheets and every night numbers its own pages", () =>
   assert.equal(tex.match(/LIMINAL-READING-START/g).length, 3);
 });
 
-test("the print view's document starts every reading on an odd page, level by level", () => {
+test("the print view's document starts each level on an odd page and later readings within a level on the next page", () => {
   const levels = [{ nights: ["a", "b", "c"].map(id => ({ day: night(id), source, meta: "Grade 1 · " + id })) }, { nights: [{ day: night("d"), source, meta: "Grade 2 · d" }] }];
   const { tex, nights, oddStarts } = T.printTeX(levels);
-  assert.equal(nights, 4); assert.equal(oddStarts, true);
-  assert.equal(tex.match(/^\\cleardoublepage$/gm).length, 4); assert.doesNotMatch(tex, /^\\clearpage$/m);
+  assert.equal(nights, 4); assert.equal(oddStarts, false);
+  assert.equal(tex.match(/^\\cleardoublepage$/gm).length, 2);
+  assert.equal(tex.match(/^\\clearpage$/gm).length, 2);
   assert.equal(tex.match(/LIMINAL-LEVEL-START/g).length, 2); assert.equal(tex.match(/LIMINAL-READING-START/g).length, 4);
   assert.deepEqual([...tex.matchAll(/\\papermeta\}\{Grade (\d) \\textperiodcentered\{\} (\w)\}/g)].map(match => match[1] + match[2]), ["1a", "1b", "1c", "2d"]);
+  // Optional oddStarts still forces a fresh sheet on every night when requested.
+  const odd = T.documentTeX(levels, { oddStarts: true });
+  assert.equal(odd.oddStarts, true);
+  assert.equal(odd.tex.match(/^\\cleardoublepage$/gm).length, 4); assert.doesNotMatch(odd.tex, /^\\clearpage$/m);
   // check-pdf holds the typeset document to the same rule, from the log.
   const { inspect } = require("../tools/check-pdf");
   const pdf = new TextEncoder().encode("%PDF-1.5\n%%EOF"), log = pages => "Output written on main.pdf (9 pages)\n" + pages;
   assert.deepEqual(inspect(pdf, log("LIMINAL-LEVEL-START 1\nLIMINAL-READING-START 1\nLIMINAL-READING-START 3\nLIMINAL-LEVEL-START 5\nLIMINAL-READING-START 5"), 2, { nights: 3, oddStarts: true }).problems, []);
   assert.deepEqual(inspect(pdf, log("LIMINAL-LEVEL-START 1\nLIMINAL-READING-START 1\nLIMINAL-READING-START 2"), 1, { nights: 2, oddStarts: true }).problems, ["nights start on even pages 2"]);
   assert.deepEqual(inspect(pdf, log("LIMINAL-LEVEL-START 1\nLIMINAL-READING-START 1\nLIMINAL-READING-START 2"), 1, { nights: 2 }).problems, []);
+  assert.deepEqual(inspect(pdf, log("LIMINAL-LEVEL-START 1\nLIMINAL-READING-START 1\nLIMINAL-READING-START 2\nLIMINAL-LEVEL-START 5\nLIMINAL-READING-START 5"), 2, { nights: 3 }).problems, []);
   assert.deepEqual(inspect(pdf, log("LIMINAL-LEVEL-START 1\nLIMINAL-READING-START 1"), 1, { nights: 2 }).problems, ["2 nights but 1 reading starts"]);
 });
 

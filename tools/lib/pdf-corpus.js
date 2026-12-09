@@ -86,7 +86,8 @@ function documents() {
     ["day-2026-11-19", dayEntries(13, 4, "Thu, Nov 19, 2026").map(item => ({ nights: [item] }))],
   ];
   // A week across Christmas for three levels, as the print view makes it:
-  // level by level, in date order, every reading on an odd page.
+  // level by level, in date order, each level on an odd page and each reading
+  // within a level on a new page.
   const week = D.printDates("2026-12-21", "2026-12-27");
   return [...list.map(([name, levels]) => ({ name, levels: levels.length, document: T.documentTeX(levels) })),
     { name: "dates-2026-12-21-to-2026-12-27", levels: 3, document: T.printTeX(["k", "5", "12"].map(key => ({ nights: rangeEntries(key, week) }))) }];

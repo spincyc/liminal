@@ -18,8 +18,7 @@
     if (!T || !A) { placeholder.disabled = true; note.before(R.el("p", "PDF generation is unavailable in this copy of the site.", "daily-pdf")); return null; }
     const control = A.control({ prepare: () => {
       if (!job) return null;
-      const levels = printLevels();
-      return { ...(job.holiday ? T.documentTeX(levels) : T.printTeX(levels)), filename: job.filename };
+      return { ...T.printTeX(printLevels()), filename: job.filename };
     } });
     control.button.id = "dailyPrintPdf"; control.button.classList.add("daily-primary"); placeholder.replaceWith(control.button);
     const line = R.el("p", undefined, "daily-pdf"); line.append(control.status, " ", control.credits); note.before(line);
@@ -291,8 +290,7 @@
     pdfButton.disabled = !canPdf || !job; browserButton.disabled = !job;
     if (!complete && !problem) note.textContent = "A selected level could not be loaded. Reload the page to retry, or change the selected levels.";
     else if (!canPdf) note.textContent = "Printing from this browser starts every reading on a new page. On a two-sided printer a reading can share a sheet with the one before it.";
-    else if (chosen.holiday) note.textContent = "In the PDF, each reading starts on a new page and each level starts on a new sheet for double-sided printing.";
-    else note.textContent = "Each reading starts on an odd page in the PDF, so it has its own sheets for double-sided printing.";
+    else note.textContent = "In the PDF, each reading starts on a new page and each level starts on a fresh sheet for double-sided printing.";
   }
 
   // The PDF's levels, each a list of its readings in date order.
